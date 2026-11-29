@@ -19,8 +19,25 @@ writeFileSync(path.join(out,'combat-source-inspection.txt'),selected.map(m=>m[0]
 assert.ok(selected.length,'no source selected');
 const probe = `
 window.af310EncounterProbe=(()=>{
-  let ids=new WeakMap(),next=1, samples=[],active=false,last=-1;
+  let ids=new WeakMap(),next=1, samples=[],active=false,last=-1,moves=0,opposedMoves=0,ordinaryCrossings=[];
   const id=u=>{if(!ids.has(u))ids.set(u,next++);return ids.get(u);};
+  // Record ordinary movement at its actual call boundary, not just after a rendered frame.
+  const originalMove=moveUnitWithSpacing;
+  moveUnitWithSpacing=function(u,delta){
+    if(!active||!u||!Number.isFinite(delta))return originalMove.apply(this,arguments);
+    const from=u.x,lane=u.lane;
+    const excluded=v=>af264Hidden(v)||af264Buried(v)||afp179IsBuried(v)||v._afp177CaptiveBy;
+    const rivals=excluded(u)?[]:units.filter(v=>v!==u&&v.hp>0&&v.team!==u.team&&v.lane===lane&&!v.isBarrier&&!excluded(v))
+      .map(v=>({id:id(v),x:v.x,type:v.heroType||v.enemyType}));
+    const result=originalMove.apply(this,arguments);
+    moves++;
+    if(rivals.length)opposedMoves++;
+    for(const v of rivals){
+      if((v.x-from)*(v.x-u.x)<0)
+        ordinaryCrossings.push({t:elapsed,id:id(u),type:u.heroType||u.enemyType,lane,from,to:u.x,delta,rival:v});
+    }
+    return result;
+  };
   const capture=()=>{
     if(active&&playing&&elapsed>last){
       last=elapsed;
@@ -33,11 +50,11 @@ window.af310EncounterProbe=(()=>{
     if(active)requestAnimationFrame(capture);
   };
   return {
-    start(){samples=[];last=-1;ids=new WeakMap();next=1;active=true;
+    start(){samples=[];last=-1;ids=new WeakMap();next=1;moves=0;opposedMoves=0;ordinaryCrossings=[];active=true;
       requestAnimationFrame(capture);},
     beginArena(){window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;try{startGame('arena');}finally{window.__afVsPass=false;}},
     state(){return {playing,elapsed,mode:gameMode,units:units.length};},
-    stop(){active=false;return samples;}
+    stop(){active=false;return {frames:samples,moves,opposedMoves,ordinaryCrossings};}
   };
 })();
 `;
@@ -81,7 +98,7 @@ async function main(){
       if(i===10||i===25||i===40)await page.screenshot({path:path.join(out,'battle-'+i+'.png')});
       await page.waitForTimeout(1000);
     }
-    const frames=await page.evaluate(()=>window.af310EncounterProbe.stop());
+    const {frames,moves,opposedMoves,ordinaryCrossings}=await page.evaluate(()=>window.af310EncounterProbe.stop());
     const crossings=[], order=new Map(), contacts=new Set(), seen=new Set();
     let encounterFrames=0;
     for(let i=1;i<frames.length;i++){
@@ -102,12 +119,14 @@ async function main(){
       }
       if(contact)encounterFrames++;
     }
-    writeFileSync(path.join(out,'trace.json'),JSON.stringify({frames,commands,crossings,errors,coverage:{encounterFrames,contactPairs:contacts.size,types:[...seen]}}));
+    writeFileSync(path.join(out,'trace.json'),JSON.stringify({frames,commands,crossings,errors,moves,opposedMoves,ordinaryCrossings,coverage:{encounterFrames,contactPairs:contacts.size,types:[...seen]}}));
     assert.ok(frames.length>20,'real combat did not run: no usable evidence');
     assert.ok(commands.some(c=>c.ok),'no card played: encounter test inconclusive');
     assert.ok(contacts.size>0,'no opposing units met in attack range');
+    assert.ok(opposedMoves>0,'ordinary movement near enemies was not exercised');
+    assert.equal(ordinaryCrossings.length,0,'ordinary movement crossed a living opponent');
     assert.deepEqual(errors,[]);
-    console.log(JSON.stringify({frames:frames.length,successfulPlays:commands.filter(c=>c.ok).length,crossingCandidates:crossings.length,encounterFrames,contactPairs:contacts.size,types:[...seen],
+    console.log(JSON.stringify({frames:frames.length,successfulPlays:commands.filter(c=>c.ok).length,crossingCandidates:crossings.length,moves,opposedMoves,ordinaryCrossings:ordinaryCrossings.length,encounterFrames,contactPairs:contacts.size,types:[...seen],
       note:'Crossings require review for legal dash/jump/pass-through abilities; diagnostic is not a fix.'}));
   }finally{await browser?.close();server.close();}
 }
