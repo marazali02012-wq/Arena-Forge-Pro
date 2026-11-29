@@ -127,3 +127,7 @@ Her yeni oturumda bu dosyayı ve son commit/test raporlarını oku; açık göre
 ### Kullanıcı talimatı — APK/AAB kesinlikle en son
 - Öncelik listesi sırasıyla uygulanacak. 310-14 öncesinde APK/AAB paketleme, imzalama veya yayın yapılmayacak; fiziksel Android ve canlı kabul testlerinin paket gerektiren kısmı final kabul aşamasına kalacak ve bu testler yapılmış sayılmayacak. 310-01 için mevcut kaynak/oyun motoru kabulü ayrı, fiziksel cihaz/online kabulü ayrı raporlanacak.
 - fa86d6da4dff1d499b9d8a5730d64beb562e355f: 50 aktif grup savaşının gerçek tick döngüsünde normal hareket, portal önünde bekleme ve portal çıkışı fonksiyonlarına geçiş gözlemcileri eklendi. Her yol için çağrı, rakipli çağrı ve izinsiz geçiş ayrı sayılıyor; kapsanmayan yol başarılı sayılmaz. 352d1f3d8c1734a5f21011b3031a088abb298db8: onaylı ateş topu görsel yaması aynı testin oyun HTML hazırlığına eklendi. Bu değişiklik yalnız QA; sonuç henüz yok. 310-01 açık, 310-02 başlamadı. APK/AAB üretilmedi, Studio ve 309 korunuyor.
+
+### 310-01 — son hareket yolu kapsamı
+- 46309548289: HTML hazırlığı ve 118 odaklı yetenek senaryosu başarılı, tüm yetenekler açık grup savaşları çalışıyor (son kontrol anında). Sonuç henüz alınmadı.
+- 86993e2b640096c1e4ca2061e9b7779563366872: gerçek kart yarıçap/menzilleriyle portal önünde tutma ve portal çıkış hareketi için iki ayrı 20.886 eşleşmeli kontrollü matris eklendi (41.772 toplam). Gerçek fonksiyon çağrısıdır, tam maç değildir. CI sonucu alınmadan başarılı sayılmayacak. APK/AAB üretilmedi, 310-02 başlamadı.
