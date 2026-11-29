@@ -9,6 +9,8 @@ on:
       - 'test/v310-collision.test.cjs'
       - 'test/v309-combat.cjs'
       - 'onarim-v310/patch-collision.py'
+      - 'test/v310-portal-collision.test.cjs'
+      - 'onarim-v310/patch-portal-collision.py'
 permissions:
   contents: read
 jobs:
@@ -31,7 +33,16 @@ jobs:
       - name: Reproduce baseline collision and validate candidate
         run: |
           set +e
-          node --test test/v310-collision.test.cjs > baseline-collision.log 2>&1
+          node --test test/v310-collision.test.cjs
+          set +e
+          node --test test/v310-portal-collision.test.cjs > portal-red.log 2>&1
+          red=$?
+          set -e
+          cat portal-red.log
+          test "$red" -ne 0
+          grep -q '# fail 12' portal-red.log
+          python3 onarim-v310/patch-portal-collision.py
+          node --test test/v310-collision.test.cjs test/v310-portal-collision.test.cjs > baseline-collision.log 2>&1
           red=$?
           set -e
           cat baseline-collision.log
