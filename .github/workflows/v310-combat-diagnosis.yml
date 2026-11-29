@@ -6,6 +6,8 @@ on:
     paths:
       - '.github/workflows/v310-combat-diagnosis.yml'
       - 'test/v310-encounter-diagnostic.cjs'
+      - 'test/v310-collision.test.cjs'
+      - 'onarim-v310/patch-collision.py'
 permissions:
   contents: read
 jobs:
@@ -25,6 +27,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Reproduce baseline collision and validate candidate
+        run: |
+          set +e
+          node --test test/v310-collision.test.cjs > baseline-collision.log 2>&1
+          red=$?
+          set -e
+          cat baseline-collision.log
+          test "$red" -ne 0
+          grep -q '# fail 12' baseline-collision.log
+          python3 onarim-v310/patch-collision.py
+          node --test test/v310-collision.test.cjs
       - name: Syntax check and prepare browser
         run: |
           node --check test/v310-encounter-diagnostic.cjs
@@ -32,6 +45,8 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Capture real combat traces
         run: node test/v310-encounter-diagnostic.cjs v310-combat-evidence
+      - name: Existing 59-unit combat regression
+        run: node test/v309-combat.cjs v310-combat-evidence
       - uses: actions/upload-artifact@v4
         if: always()
         with:
