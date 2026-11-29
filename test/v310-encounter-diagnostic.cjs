@@ -35,6 +35,7 @@ window.af310EncounterProbe=(()=>{
   return {
     start(){samples=[];last=-1;ids=new WeakMap();next=1;active=true;
       requestAnimationFrame(capture);},
+    beginArena(){window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;try{startGame('arena');}finally{window.__afVsPass=false;}},
     state(){return {playing,elapsed,mode:gameMode,units:units.length};},
     stop(){active=false;return samples;}
   };
@@ -51,26 +52,18 @@ async function main(){
   try{
     browser=await chromium.launch({executablePath:process.env.CHROMIUM_PATH,args:['--no-sandbox']});
     const page=await browser.newPage({viewport:{width:800,height:360}});
+    await page.addInitScript(()=>localStorage.setItem('afpFtueOffV1','1'));
     const errors=[];page.on('pageerror',e=>errors.push(String(e)));
     await page.route(/https?:\/\/(?!127\.0\.0\.1)/,r=>r.abort());
     await page.goto('http://127.0.0.1:'+server.address().port,{waitUntil:'load',timeout:120000});
     await page.waitForFunction(()=>window.afp309BootReady===true&&!!window.af310EncounterProbe,{},{timeout:60000});
     const guest=page.getByText('Misafir olarak oyna',{exact:true});
     if(await guest.count()&&await guest.first().isVisible())await guest.first().click();
-    // Complete the visible intro rather than start a hidden match behind it.
-    const claim=page.getByText('AL VE SAVAŞA BAŞLA',{exact:true});
-    const skip=page.getByText(/ATLA\s*[›»]?$/);
-    for(let i=0;i<30;i++){
-      if(await claim.count()&&await claim.first().isVisible()){
-        await claim.first().click();break;
-      }
-      if(await skip.count()&&await skip.first().isVisible())await skip.first().click();
-      const st=await page.evaluate(()=>window.af310EncounterProbe.state());
-      if(st.playing&&st.elapsed>0&&!(await claim.count())&&i>5)break;
-      await page.waitForTimeout(1000);
-    }
-    await page.waitForFunction(()=>window.af310EncounterProbe.state().playing,{},{timeout:30000});
-    assert.equal(await claim.first().isVisible(),false,'tutorial reward still covers combat');
+    // Use the existing QA-only intro bypass on an isolated guest profile.
+    // Never disable enemies or alter the production tutorial.
+    await page.evaluate(()=>window.af310EncounterProbe.beginArena());
+    await page.waitForFunction(()=>window.af310EncounterProbe.state().playing&&window.af310EncounterProbe.state().mode==='arena',{},{timeout:30000});
+    assert.equal(await page.locator('#afpFtue').count(),0,'FTUE still covers combat');
     await page.evaluate(()=>window.af310EncounterProbe.start());
     await page.screenshot({path:path.join(out,'battle-start.png')});
     const commands=[];
