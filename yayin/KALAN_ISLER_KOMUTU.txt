@@ -24,3 +24,8 @@ Kaynak olarak bu ZIP’teki Android Studio projesini ve içindeki index.html oyu
 - 13 Kasım 2023 sonrasında açılan kişisel Play Console hesabıysa Google’ın 12 testçi ve 14 kesintisiz gün kapalı test şartını kontrol et. Uygunsa kapalı testi tamamladıktan sonra üretim erişimine başvur.
 
 Teslimde imzalı yayın AAB’sini, telefonda denenmiş APK’yı, gerçek ekran görüntülerini, çalışan gizlilik ve hesap silme bağlantılarını ve kısa test raporunu ver. Canlı yayını kendi başına başlatma.
+
+5. Güncel savaş hatası — 29 Kasım 2026 (açık, v309 sonrası)
+- Kullanıcı bildirimi: Bazı karakterler birbirlerine saldırmıyor ve rakip karakterlerin içinden geçiyor. Hangi karakterlerin ve modların etkilendiği henüz doğrulanmadı.
+- 59 minyonun ve ilgili kahramanların hedef seçimi, koridor eşleşmesi, temas/çarpışma mesafesi, saldırı menzili, hareket ve hasar uygulama mantığını incele. Gerçek kök nedeni belirle; mevcut çalışan savaş kurallarını bozma. Yakın dövüş ve menzilli birimlerin kendi kurallarını koru; özel geçiş yeteneklerini yanlışlıkla engelleme.
+- Kabul testi: Normal düşman birimleri geçerli hedefi menzilde algılayıp saldırmalı ve hasar uygulamalı; izinsiz iç içe geçme olmamalı. Üç koridorda, farklı birim eşleşmelerinde, bot ve çevrim içi maçlarda iki cihazla doğrula. Görsel denetim ve gerçek test kanıtı olmadan tamamlandı işaretleme.
