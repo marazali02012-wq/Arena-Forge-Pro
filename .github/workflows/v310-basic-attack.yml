@@ -1,0 +1,43 @@
+name: v310 basic attack diagnosis
+on:
+  workflow_dispatch:
+  push:
+    branches: ['repair/v310']
+    paths:
+      - '.github/workflows/v310-basic-attack.yml'
+      - 'test/v310-basic-attack-diagnostic.cjs'
+permissions:
+  contents: read
+jobs:
+  attack:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare verified engine
+        run: |
+          if ! python3 tools/set-version.py 309 --check; then
+            python3 tools/recovery/restore-html.py
+            python3 onarim-v309/patch-html.py
+            python3 tools/set-version.py 309
+          fi
+          python3 tools/set-version.py 309 --check
+          python3 onarim-v310/patch-collision.py
+          python3 onarim-v310/patch-portal-collision.py
+          python3 onarim-v310/patch-fireball.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check syntax and install Chromium
+        run: |
+          node --check test/v310-basic-attack-diagnostic.cjs
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Observe real movement and attack loop
+        run: node test/v310-basic-attack-diagnostic.cjs v310-attack-evidence
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v310-attack-evidence
+          path: v310-attack-evidence/
+          if-no-files-found: warn
