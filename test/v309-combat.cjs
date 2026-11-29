@@ -45,6 +45,27 @@ window.af309CombatTest = () => {
   units=[];af323Shots=[];af323Resolved=[];
   return results;
 };
+// 310-01: use actual card ranges/radii and the production movement function.
+window.af310PairMatrix=()=>{
+  gameMode='arena';elapsed=10;
+  const failures=[];let checked=0;
+  for(const lane of [0,1,2])for(const team of ['ally','enemy']){
+    const dir=team==='ally'?1:-1;
+    for(const aid of AF59_SELECTED_IDS)for(const bid of AF59_SELECTED_IDS){
+      const make=(type,side,x)=>({heroType:type,team:side,x,lane,hp:1500,maxHp:1500,isHero:true,isRoster:true});
+      const a=make(aid,team,.5-dir*.16),b=make(bid,team==='ally'?'enemy':'ally',.5);
+      units=[a,b];
+      const initial=a.x;
+      moveUnitWithSpacing(a,dir*.24);
+      const gap=dir*(b.x-a.x),reach=Math.min(unitAttackRange(a),unitAttackRange(b));
+      checked++;
+      if(!Number.isFinite(gap)||gap<=0||gap>reach+1e-9||dir*(a.x-initial)<0){
+        if(failures.length<100)failures.push({aid,bid,lane,team,gap,reach,initial,x:a.x});
+      }
+    }
+  }
+  units=[];return {checked,failures};
+};
 window.af309MirrorTest=()=>{
   elapsed=5;gameMode='duel';
   const mage={uid:101,heroType:'mage',team:'ally',x:.4,lane:1,hp:85,maxHp:85,atk:22,isHero:true,isRoster:true};
@@ -119,6 +140,11 @@ async function main() {
       assert.deepEqual(layout.modeIds.filter(id=>id!=='lhs').sort(),['arena','boss','campaign','colossus','dark','flag','secret','sky','tower']);
       await page.screenshot({path:path.join(out,`v309-giris-${width}x${height}.png`)});
       if(width===740){
+        const matrix=await page.evaluate(()=>window.af310PairMatrix());
+        writeFileSync(path.join(out,'v310-pair-matrix.json'),JSON.stringify(matrix,null,2));
+        console.log('v310-pair-matrix '+JSON.stringify(matrix));
+        assert.equal(matrix.checked,59*59*3*2);
+        assert.deepEqual(matrix.failures,[]);
         const rows=await page.evaluate(()=>window.af309CombatTest());
         writeFileSync(path.join(out,'v309-59-minyon.json'),JSON.stringify(rows,null,2));
         assert.deepEqual(await page.evaluate(()=>window.af309MirrorTest()),{kind:'bolt',visualOnly:true,hitMarker:1,damage:0});
