@@ -11,7 +11,7 @@ permissions:
 jobs:
   ability-audit:
     runs-on: ubuntu-24.04
-    timeout-minutes: 18
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - name: Reconstruct the exact 309 game and collision candidates
@@ -34,6 +34,17 @@ jobs:
           npx playwright install --with-deps chromium
       - name: Run grouped ability observations
         run: node test/v310-ability-batches.cjs v310-ability-evidence
+      - name: Run all-active 2v2 and 3v3 battle fixtures
+        if: always()
+        env:
+          AFP_ACTIVE_GROUPS: '1'
+        run: node test/v310-ability-batches.cjs v310-active-group-evidence
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v310-active-group-evidence
+          path: v310-active-group-evidence/
+          if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         if: always()
         with:
