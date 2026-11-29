@@ -15,6 +15,26 @@ assert.equal(base.split(marker).length,2);
 const probe = `
 window.af310AbilityAudit=(()=>{
   let current=null,groupAudit=null;
+  // Observe every ordinary movement entry point while the real group tick runs.
+  // A special ability may legitimately reposition units outside these functions.
+  function observeMovement(name,fn){
+    return function(u,...args){
+      const g=groupAudit;
+      if(!g||!u||!g.movement)return fn.call(this,u,...args);
+      const m=g.movement[name],from=u.x,lane=u.lane;
+      const excluded=v=>af264Hidden(v)||af264Buried(v)||afp179IsBuried(v)||v._afp177CaptiveBy;
+      const rivals=excluded(u)?[]:units.filter(v=>v!==u&&v.hp>0&&v.team!==u.team&&v.lane===lane&&!v.isBarrier&&!excluded(v)).map(v=>({x:v.x,type:v.heroType||v.enemyType}));
+      const result=fn.call(this,u,...args);
+      m.calls++;
+      if(rivals.length)m.opposed++;
+      for(const v of rivals)if((v.x-from)*(v.x-u.x)<0)m.crossings.push({t:elapsed,type:u.heroType||u.enemyType,team:u.team,lane,from,to:u.x,rival:v});
+      return result;
+    };
+  }
+  moveUnitWithSpacing=observeMovement('ordinary',moveUnitWithSpacing);
+  af305HoldLine=observeMovement('portalHold',af305HoldLine);
+  af331MarchOut=observeMovement('portalExit',af331MarchOut);
+
   const originalStat=af285Stat;
   af285Stat=function(type,key,n){if(current&&current.id===type)current.stats[key]=(current.stats[key]||0)+(n==null?1:n);if(groupAudit){const row=groupAudit.stats[type]||(groupAudit.stats[type]={});row[key]=(row[key]||0)+(n==null?1:n);}return originalStat.apply(this,arguments);};
   const originalEmit=af285Emit;
@@ -125,7 +145,7 @@ window.af310AbilityAudit=(()=>{
       this.begin();af285ResetBattleEffects();elapsed=10;enemyClock=0;eventClock=0;
       const spawnGroup=(ids,team)=>ids.map((id,i)=>make(id,team,(team==='ally'?.34:.66)+(team==='ally'?-1:1)*i*.045,lane,(team==='ally'?100:200)+i));
       units=[...spawnGroup(left,'ally'),...spawnGroup(right,'enemy')];
-      groupAudit={left,right,lane,stats:{},initial:units.map(snapshot),frames:0,ended:false,errorsBefore:window.__arenaForgeTickErrors||0};
+      groupAudit={left,right,lane,stats:{},movement:Object.fromEntries(['ordinary','portalHold','portalExit'].map(name=>[name,{calls:0,opposed:0,crossings:[]}])),initial:units.map(snapshot),frames:0,ended:false,errorsBefore:window.__arenaForgeTickErrors||0};
       last=performance.now();lastPresentedFrame=last;
       return groupAudit.initial;
     },
@@ -207,6 +227,11 @@ async function main(){
     const covered=new Set(cases.flatMap(c=>[...c.left,...c.right]));
     const used=new Set(cases.flatMap(c=>Object.keys(c.stats).filter(id=>c.stats[id].cast||c.stats[id].effect)));
     writeFileSync(path.join(out,'active-summary.json'),JSON.stringify({cases:cases.length,covered:[...covered],abilityObserved:[...used],notObserved:[...covered].filter(id=>!used.has(id)),ended:cases.filter(c=>c.ended).length,unfinished:cases.filter(c=>!c.ended).map(c=>({size:c.size,index:c.index,left:c.left,right:c.right,final:c.final,progress:c.progress})),errors},null,2));
+    const movement=Object.fromEntries(['ordinary','portalHold','portalExit'].map(name=>[name,{calls:cases.reduce((n,c)=>n+c.movement[name].calls,0),opposed:cases.reduce((n,c)=>n+c.movement[name].opposed,0),crossings:cases.flatMap(c=>c.movement[name].crossings)}]));
+    writeFileSync(path.join(out,'movement-summary.json'),JSON.stringify(movement,null,2));
+    console.log('all active movement '+JSON.stringify(movement));
+    assert.ok(movement.ordinary.opposed>0,'ordinary hostile movement not covered');
+    for(const [name,entry] of Object.entries(movement))assert.equal(entry.crossings.length,0,name+' ordinary hostile crossing');
     assert.equal(cases.length,50);assert.equal(covered.size,59);
     assert.ok(cases.every(c=>c.frames>0&&!c.tickErrors&&!c.paused),'battle loop failure');
     assert.deepEqual(errors,[]);
