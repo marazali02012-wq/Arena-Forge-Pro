@@ -6,6 +6,7 @@ on:
     paths:
       - '.github/workflows/v310-m01-integrated.yml'
       - 'onarim-v310/apply-m01.py'
+      - 'onarim-v310/patch-m01-*.py'
 permissions:
   contents: read
 jobs:
@@ -56,6 +57,8 @@ jobs:
               assert final==ref.read_bytes(),'bundle differs from tested individual patches'
               subprocess.run([sys.executable,str(tool),str(p)],check=True)
               assert final==p.read_bytes(),'reapply changed output'
+              subprocess.run([sys.executable,'onarim-v310/patch-m01-label.py',str(p)],check=True)
+              assert final==p.read_bytes(),'label reapply changed output'
               report={'baseline_sha256':digest(baseline),'candidate_sha256':digest(final),'identical_to_individual_patches':True,'idempotent':True,'failed_anchor_rollback':True,'partial_state_rejected':True}
               pathlib.Path('m01-integration-evidence/integrity.json').write_text(json.dumps(report,indent=2))
               print('M01 integrity '+json.dumps(report))
