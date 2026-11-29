@@ -1,0 +1,26 @@
+# Arena Forge Pro v310 — Öncelik ve kabul listesi
+Başlangıç: repair/v309 (309 korunacak). Dal: repair/v310. 29.11.2026.
+Mevcut yayın ve oyuncu verileri değiştirilmeyecek. Sürüm ancak test kanıtıyla teslim edilecek.
+
+## P0 — Savaş motoru
+- [ ] 310-01 Rakip minyonların/karakterlerin birbirinin içinden geçmesini yeniden üret; hareket, hedef seçimi, koridor, temas ve menzil kök nedenini bul; normal düşman birimlerinde geçişi engelle. Özel geçiş yetenekleri korunacak.
+- [ ] 310-02 Bazı karakterlerin saldırmaması/hasar vermemesi; 59 minyon ve ilgili kahramanlar, iki takım, üç koridor, yakın/uzak menzil, bot ve online savaş. Sadece doğrudan attack() çağrısı değil, gerçek hareket ve savaş döngüsü test edilecek.
+- [ ] 310-03 59 minyonun animasyonları ve özel yetenekleri; saldırı efektleri ve gerçek hasar eşleşmesi.
+- [ ] 310-04 Kolosus 2v2 boss görünürlüğü, senkronizasyonu ve hasar.
+## P1 — Online ve ilerleme
+- [ ] 310-05 Kupa, ödül, sıralama: sunucu otoritesi, tek ödül, iki cihaz, hile koruması korunacak.
+- [ ] 310-06 Sancak/Bayrak savaşı ve sohbet: maç sonucu, dünya/özel sohbetin mevcut işlevleri.
+- [ ] 310-07 Sandıklardan yalnızca açılmış minyon parçaları.
+- [ ] 310-08 Sezon bileti: yalnızca dört özel Mitik minyon; diğer minyonlar Kupa Yolu'na taşınacak. Mevcut kazanımlar korunacak.
+- [ ] 310-09 Etkinlik ödülleri.
+- [ ] 310-10 Ödüllü reklam: sandık süresi 30 dakika azalacak; ödül doğrulaması olmadan süre değişmeyecek.
+- [ ] 310-11 Google OAuth Android dönüşü ve iki cihazda hesap verisi koruma; Supabase ayarları kullanıcı tarafından yapıldı, cihaz testi bekliyor.
+## P2 — Yayın
+- [ ] 310-12 Play Console uyarısı androidx.fragment:fragment:1.0.0; Gradle dependencyInsight ile kök bağımlılığı bul, uyumlu güncel kararlı sürüm, derleme/regresyon.
+- [ ] 310-13 Dokuz mod, 800x360, 740x360 ve diğer mevcut ekran boyutları, gerçek görsel denetim. Test raporu ve ekran görüntüleri.
+- [ ] 310-14 Sürüm kodu 310, imza kimliği korunmuş Play AAB ve test APK; bundletool validate/apksigner; kullanıcı onayı olmadan yayın yok.
+## Başlangıç incelemesi
+- v309 test/v309-combat.cjs 59 minyon için sabit koordinatlarda speed:0 ile attack(a,b) çağırıyor. Bu test doğrudan hasar/menzil kontrolü yapıyor ancak hareket sırasında karşılaşma ve hedef edinme hatasını kapsamıyor.
+- İlk adım: gerçek savaş tick'inde iki karşıt birimi yürütüp hedef edinme, hasar ve geçişi ölçmek. 309 testinin geçtiği varsayılmayacak.
+- GitHub HTML yaklaşık 69 MB; kaynak kurtarma ve v309 patch zinciri doğrulanmadan motoru düzenleme.
+- Tüm maddeler açık; bu belge tamir veya test başarısı anlamına gelmez.
