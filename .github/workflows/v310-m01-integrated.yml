@@ -1,0 +1,81 @@
+name: M01 integrated source acceptance
+on:
+  workflow_dispatch:
+  push:
+    branches: ['experiment/v310-m01-kilicli']
+    paths:
+      - '.github/workflows/v310-m01-integrated.yml'
+      - 'onarim-v310/apply-m01.py'
+permissions:
+  contents: read
+jobs:
+  integrity:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore verified baseline
+        run: |
+          if ! python3 tools/set-version.py 309 --check; then
+            python3 tools/recovery/restore-html.py
+            python3 onarim-v309/patch-html.py
+            python3 tools/set-version.py 309
+          fi
+          python3 tools/set-version.py 309 --check
+          python3 onarim-v310/patch-collision.py
+          python3 onarim-v310/patch-portal-collision.py
+          python3 onarim-v310/patch-fireball.py
+      - name: Atomic patch, failure rollback and identical reference
+        run: |
+          mkdir -p m01-integration-evidence
+          python3 - <<'PY'
+          import hashlib, pathlib, subprocess, tempfile, sys, json
+          p=pathlib.Path('app/src/main/assets/www/index.html')
+          baseline=p.read_bytes()
+          tool=pathlib.Path('onarim-v310/apply-m01.py').resolve()
+          def digest(x):return hashlib.sha256(x).hexdigest()
+          with tempfile.TemporaryDirectory() as td:
+              ref=pathlib.Path(td)/'reference.html'
+              ref.write_bytes(baseline)
+              for name in ['sword','locomotion','formation','snapshot','label']:
+                  subprocess.run([sys.executable,'onarim-v310/patch-m01-'+name+'.py',str(ref)],check=True)
+              broken=pathlib.Path(td)/'broken.html'
+              anchor=b'AF285_VFX.label=function(f,p){'
+              assert baseline.count(anchor)==1
+              bad=baseline.replace(anchor,b'AF285_VFX.label=function(f,q){',1)
+              broken.write_bytes(bad)
+              assert subprocess.run([sys.executable,str(tool),str(broken)]).returncode!=0
+              assert broken.read_bytes()==bad,'failure mutated original'
+              partial=pathlib.Path(td)/'partial.html'
+              partial.write_bytes(baseline+b'/* AF310_M01_ANIMATION */')
+              before=partial.read_bytes()
+              assert subprocess.run([sys.executable,str(tool),str(partial)]).returncode!=0
+              assert partial.read_bytes()==before
+              subprocess.run([sys.executable,str(tool),str(p)],check=True)
+              final=p.read_bytes()
+              assert final==ref.read_bytes(),'bundle differs from tested individual patches'
+              subprocess.run([sys.executable,str(tool),str(p)],check=True)
+              assert final==p.read_bytes(),'reapply changed output'
+              report={'baseline_sha256':digest(baseline),'candidate_sha256':digest(final),'identical_to_individual_patches':True,'idempotent':True,'failed_anchor_rollback':True,'partial_state_rejected':True}
+              pathlib.Path('m01-integration-evidence/integrity.json').write_text(json.dumps(report,indent=2))
+              print('M01 integrity '+json.dumps(report))
+          PY
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install Chromium
+        run: |
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Combined card and renderer regressions
+        run: |
+          node --test test/v310-m01-sword.test.cjs
+          AFP_M01_CLEAR_LABEL=1 node test/v310-m01-label-visual.cjs m01-integration-evidence/touch
+          node test/v310-m01-snapshot.cjs m01-integration-evidence/snapshot
+          node test/v310-basic-attack-diagnostic.cjs m01-integration-evidence/attacks
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: m01-integration-evidence
+          path: m01-integration-evidence/
+          if-no-files-found: warn
