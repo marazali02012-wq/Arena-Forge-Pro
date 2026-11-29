@@ -1,0 +1,58 @@
+name: M01 sword animation acceptance
+on:
+  workflow_dispatch:
+  push:
+    branches: ['experiment/v310-m01-kilicli']
+    paths:
+      - '.github/workflows/v310-m01-sword.yml'
+      - 'test/v310-m01-*.cjs'
+      - 'onarim-v310/patch-m01-sword.py'
+permissions:
+  contents: read
+jobs:
+  m01:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore verified game
+        run: |
+          if ! python3 tools/set-version.py 309 --check; then
+            python3 tools/recovery/restore-html.py
+            python3 onarim-v309/patch-html.py
+            python3 tools/set-version.py 309
+          fi
+          python3 tools/set-version.py 309 --check
+          python3 onarim-v310/patch-collision.py
+          python3 onarim-v310/patch-portal-collision.py
+          python3 onarim-v310/patch-fireball.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Red test and browser setup
+        run: |
+          mkdir -p m01-evidence
+          if node --test test/v310-m01-sword.test.cjs > m01-evidence/red.log 2>&1; then
+            echo 'Expected visual deficiency not reproduced'; exit 1
+          fi
+          cat m01-evidence/red.log
+          grep -q '# fail 3' m01-evidence/red.log
+          node --check test/v310-m01-ability-browser.cjs
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Baseline real ability frames
+        run: node test/v310-m01-ability-browser.cjs m01-evidence/baseline
+      - name: Apply first card visual-only change and test
+        run: |
+          python3 onarim-v310/patch-m01-sword.py
+          node --test test/v310-m01-sword.test.cjs
+          AFP_M01_CANDIDATE=1 node test/v310-m01-ability-browser.cjs m01-evidence/candidate
+      - name: Compare gameplay
+        run: |
+          node -e "const a=require('./m01-evidence/baseline/m01-ability-results.json'),b=require('./m01-evidence/candidate/m01-ability-results.json');const f=v=>v.map(c=>({side:c.side,lane:c.lane,stats:c.row.stats,damage:c.row.damage,phases:c.row.phases,before:c.row.before,after:c.row.after}));require('node:assert/strict').deepEqual(f(a),f(b));console.log('M01 actual damage, phases, unit positions and HP unchanged')"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: m01-animation-evidence
+          path: m01-evidence/
+          if-no-files-found: warn
