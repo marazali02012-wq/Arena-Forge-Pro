@@ -121,7 +121,7 @@ window.af310AbilityAudit=(()=>{
   }
   return {roster:()=>roster.map(id=>({id,name:HERO_INFO[id].name,ability:AF285_DEFS[id]?.name,group:AF285_DEFS[id]?.group,description:AF285_DEFS[id]?.desc})),
     begin(){window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;try{startGame('arena');}finally{window.__afVsPass=false;}if(af316Raf)cancelAnimationFrame(af316Raf);},
-    setup,step,render,result};
+    setup,step,render,result,sceneReady(){draw(.016);return !!battlefieldCacheCanvas&&!!battlefieldCacheKey&&window.__AFPBattleSceneFrameReady===true;}};
 })();
 `;
 const html=base.replace(marker,probe+marker);
@@ -143,6 +143,8 @@ async function main(){
   await guest.first().waitFor({state:'hidden',timeout:30000});
   await page.evaluate(()=>window.af310AbilityAudit.begin());
   await page.waitForFunction(()=>!Array.from(document.querySelectorAll('button[data-act="guest"]')).some(e=>e.getBoundingClientRect().width>0&&getComputedStyle(e).visibility!=='hidden'),{},{timeout:30000});
+  // drawBackground deliberately returns before artwork loads. Require a real cached arena frame.
+  await page.waitForFunction(()=>window.af310AbilityAudit.sceneReady(),{},{timeout:45000});
   const roster=await page.evaluate(()=>window.af310AbilityAudit.roster());
   assert.equal(roster.length,59);assert.equal(new Set(roster.map(r=>r.id)).size,59);
   assert.ok(roster.every(r=>r.ability&&r.description));
