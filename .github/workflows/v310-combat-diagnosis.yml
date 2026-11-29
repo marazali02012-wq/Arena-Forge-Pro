@@ -32,24 +32,21 @@ jobs:
           node-version: '22'
       - name: Reproduce baseline collision and validate candidate
         run: |
-          set +e
-          node --test test/v310-collision.test.cjs
-          set +e
-          node --test test/v310-portal-collision.test.cjs > portal-red.log 2>&1
-          red=$?
-          set -e
-          cat portal-red.log
-          test "$red" -ne 0
-          grep -q '# fail 12' portal-red.log
-          python3 onarim-v310/patch-portal-collision.py
-          node --test test/v310-collision.test.cjs test/v310-portal-collision.test.cjs > baseline-collision.log 2>&1
-          red=$?
-          set -e
-          cat baseline-collision.log
-          test "$red" -ne 0
-          grep -q '# fail 12' baseline-collision.log
+          mkdir -p v310-combat-evidence
+          if node --test test/v310-collision.test.cjs > v310-combat-evidence/baseline-collision.log 2>&1; then
+            echo 'Expected baseline collision failure'; exit 1
+          fi
+          cat v310-combat-evidence/baseline-collision.log
+          grep -q '# fail 12' v310-combat-evidence/baseline-collision.log
           python3 onarim-v310/patch-collision.py
           node --test test/v310-collision.test.cjs
+          if node --test test/v310-portal-collision.test.cjs > v310-combat-evidence/portal-red.log 2>&1; then
+            echo 'Expected baseline portal collision failure'; exit 1
+          fi
+          cat v310-combat-evidence/portal-red.log
+          grep -q '# fail 12' v310-combat-evidence/portal-red.log
+          python3 onarim-v310/patch-portal-collision.py
+          node --test test/v310-collision.test.cjs test/v310-portal-collision.test.cjs
       - name: Syntax check and prepare browser
         run: |
           node --check test/v310-encounter-diagnostic.cjs
