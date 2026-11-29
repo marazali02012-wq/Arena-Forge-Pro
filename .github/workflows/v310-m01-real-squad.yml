@@ -6,6 +6,7 @@ on:
     paths:
       - '.github/workflows/v310-m01-real-squad.yml'
       - 'test/v310-m01-real-squad.cjs'
+      - 'onarim-v310/patch-m01-formation.py'
 permissions:
   contents: read
 jobs:
@@ -35,8 +36,29 @@ jobs:
           node --check test/v310-m01-real-squad.cjs
           npm install --no-save --package-lock=false playwright@1.51.1
           npx playwright install --with-deps chromium
-      - name: Observe real squad formation and attack
-        run: node test/v310-m01-real-squad.cjs m01-real-squad-evidence
+      - name: Reproduce overlapping squad
+        run: |
+          node test/v310-m01-real-squad.cjs m01-real-squad-evidence/baseline
+          node -e "const r=require('./m01-real-squad-evidence/baseline/m01-real-squad.json');require('node:assert/strict').ok(r.some(c=>c.stat.strikeDepth.some(d=>d.gap<d.px*.36)),'overlap was not reproduced')"
+      - name: Apply only M01 visual depth and repeat
+        run: |
+          python3 onarim-v310/patch-m01-formation.py
+          node test/v310-m01-real-squad.cjs m01-real-squad-evidence/candidate
+      - name: Verify pair depth and unchanged gameplay
+        run: |
+          node - <<'JS'
+          const a=require('./m01-real-squad-evidence/baseline/m01-real-squad.json'),b=require('./m01-real-squad-evidence/candidate/m01-real-squad.json'),assert=require('node:assert/strict'),fs=require('node:fs');
+          const report=a.map((c,i)=>({label:c.stat.label,old:c.stat.strikeDepth.map(d=>d.gap),new:b[i].stat.strikeDepth.map(d=>d.gap)}));
+          console.log('M01 depth comparison '+JSON.stringify(report));
+          fs.writeFileSync('m01-real-squad-evidence/depth-compare.json',JSON.stringify(report,null,2));
+          assert.equal(a.length,12);assert.equal(b.length,12);
+          for(let i=0;i<a.length;i++){
+            assert.ok(b[i].stat.strikeDepth.length>=2);
+            for(const d of b[i].stat.strikeDepth)assert.ok(d.gap>=d.px*.36,'insufficient strike separation '+b[i].stat.label);
+            const game=c=>c.trace.map(v=>({time:v.time,frames:v.frames,targetHP:v.targetHP,fx:v.fx,units:v.units.map(({x,hp,atk,phase})=>({x,hp,atk,phase}))}));
+            assert.deepEqual(game(a[i]),game(b[i]),'M01 formation changed simulation');
+          }
+          JS
       - uses: actions/upload-artifact@v4
         if: always()
         with:
