@@ -14,9 +14,9 @@ const marker='})();\n\n\n\n</script>\n<script id="v246HeroicHomeLayout">';
 assert.equal(base.split(marker).length,2);
 const probe = `
 window.af310AbilityAudit=(()=>{
-  let current=null;
+  let current=null,groupAudit=null;
   const originalStat=af285Stat;
-  af285Stat=function(type,key,n){if(current&&current.id===type)current.stats[key]=(current.stats[key]||0)+(n==null?1:n);return originalStat.apply(this,arguments);};
+  af285Stat=function(type,key,n){if(current&&current.id===type)current.stats[key]=(current.stats[key]||0)+(n==null?1:n);if(groupAudit){const row=groupAudit.stats[type]||(groupAudit.stats[type]={});row[key]=(row[key]||0)+(n==null?1:n);}return originalStat.apply(this,arguments);};
   const originalEmit=af285Emit;
   af285Emit=function(k,u,o){const result=originalEmit.apply(this,arguments);if(current&&u===current.actor&&current.fx.length<100)current.fx.push({t:elapsed,k,detail:o?.a});return result;};
   const originalDamage=af327DealDamage;
@@ -121,6 +121,29 @@ window.af310AbilityAudit=(()=>{
   }
   return {roster:()=>roster.map(id=>({id,name:HERO_INFO[id].name,ability:AF285_DEFS[id]?.name,group:AF285_DEFS[id]?.group,description:AF285_DEFS[id]?.desc})),
     begin(){window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;try{startGame('arena');}finally{window.__afVsPass=false;}if(af316Raf)cancelAnimationFrame(af316Raf);},
+    groupSetup(left,right,lane){
+      this.begin();af285ResetBattleEffects();elapsed=10;enemyClock=0;eventClock=0;
+      const spawnGroup=(ids,team)=>ids.map((id,i)=>make(id,team,(team==='ally'?.34:.66)+(team==='ally'?-1:1)*i*.045,lane,(team==='ally'?100:200)+i));
+      units=[...spawnGroup(left,'ally'),...spawnGroup(right,'enemy')];
+      groupAudit={left,right,lane,stats:{},initial:units.map(snapshot),frames:0,ended:false,errorsBefore:window.__arenaForgeTickErrors||0};
+      last=performance.now();lastPresentedFrame=last;
+      return groupAudit.initial;
+    },
+    groupAdvance(count){
+      for(let i=0;i<count&&playing&&!battlePaused;i++){
+        if(af316Raf)cancelAnimationFrame(af316Raf);
+        // Keep only these groups on the field. The actual production tick still
+        // runs movement, attacks, special abilities, projectile impacts and rendering.
+        enemyClock=0;tick(last+100);if(af316Raf)cancelAnimationFrame(af316Raf);
+        groupAudit.frames++;
+        if(!units.some(u=>u.team==='ally'&&u.hp>0)||!units.some(u=>u.team==='enemy'&&u.hp>0))break;
+      }
+      groupAudit.ended=!playing||battlePaused||!units.some(u=>u.team==='ally'&&u.hp>0)||!units.some(u=>u.team==='enemy'&&u.hp>0);
+      return {ended:groupAudit.ended,frames:groupAudit.frames,time:elapsed,stats:groupAudit.stats};
+    },
+    groupResult(){
+      const g=groupAudit;const result={...g,final:units.map(snapshot),tickErrors:(window.__arenaForgeTickErrors||0)-g.errorsBefore,lastError:window.__arenaForgeLastTickError||null,paused:battlePaused};groupAudit=null;playing=false;return result;
+    },
     setup,step,render,result,sceneReady(){draw(.016);return !!battlefieldCacheCanvas&&!!battlefieldCacheKey&&window.__AFPBattleSceneFrameReady===true;}};
 })();
 `;
@@ -153,8 +176,41 @@ async function main(){
   const batches=[ordered.slice(0,3),ordered.slice(3,5)];
   for(let i=5;i<ordered.length;i+=3)batches.push(ordered.slice(i,i+3));
   writeFileSync(path.join(out,'roster-and-batches.json'),JSON.stringify(batches,null,2));
+  if(process.env.AFP_ACTIVE_GROUPS==='1'){
+    const cases=[];
+    for(const size of [2,3]){
+      const groups=[];
+      for(let i=0;i<ordered.length;i+=size){
+        const members=ordered.slice(i,i+size).map(r=>r.id);
+        for(const entry of ordered){if(members.length===size)break;if(!members.includes(entry.id))members.push(entry.id);}
+        groups.push(members);
+      }
+      for(let i=0;i<groups.length;i++){
+        const left=groups[i],right=groups[(i+1)%groups.length],lane=i%3;
+        await page.evaluate(({left,right,lane})=>window.af310AbilityAudit.groupSetup(left,right,lane),{left,right,lane});
+        await page.waitForFunction(()=>window.af310AbilityAudit.sceneReady(),{},{timeout:45000});
+        let signal;
+        for(let b=0;b<12;b++){
+          signal=await page.evaluate(()=>window.af310AbilityAudit.groupAdvance(15));
+          if(b===2||b===6||signal.ended)await page.screenshot({path:path.join(out,'group-'+size+'-'+i+'-'+b+'.png'),timeout:15000});
+          if(signal.ended)break;
+        }
+        const row=await page.evaluate(()=>window.af310AbilityAudit.groupResult());
+        cases.push({...row,size,index:i});
+        writeFileSync(path.join(out,'active-group-results.json'),JSON.stringify(cases,null,2));
+        console.log('active group '+size+' '+i+' '+JSON.stringify({frames:row.frames,stats:row.stats,tickErrors:row.tickErrors,lastError:row.lastError,paused:row.paused}));
+      }
+    }
+    const covered=new Set(cases.flatMap(c=>[...c.left,...c.right]));
+    const used=new Set(cases.flatMap(c=>Object.keys(c.stats).filter(id=>c.stats[id].cast||c.stats[id].effect)));
+    writeFileSync(path.join(out,'active-summary.json'),JSON.stringify({cases:cases.length,covered:[...covered],abilityObserved:[...used],notObserved:[...covered].filter(id=>!used.has(id)),errors},null,2));
+    assert.equal(cases.length,50);assert.equal(covered.size,59);
+    assert.ok(cases.every(c=>c.frames>0&&!c.tickErrors&&!c.paused),'battle loop failure');
+    assert.deepEqual(errors,[]);
+    return;
+  }
   const results=[];
-  for(let g=0;g<batches.length;g++){
+  for(let g=g<batches.length;g++){
    for(const entry of batches[g])for(const size of [2,3]){
     const options={id:entry.id,size,side:size===2?'ally':'enemy',lane:g%3};
     try{
