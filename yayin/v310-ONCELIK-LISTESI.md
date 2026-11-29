@@ -24,3 +24,18 @@ Mevcut yayın ve oyuncu verileri değiştirilmeyecek. Sürüm ancak test kanıt�
 - İlk adım: gerçek savaş tick'inde iki karşıt birimi yürütüp hedef edinme, hasar ve geçişi ölçmek. 309 testinin geçtiği varsayılmayacak.
 - GitHub HTML yaklaşık 69 MB; kaynak kurtarma ve v309 patch zinciri doğrulanmadan motoru düzenleme.
 - Tüm maddeler açık; bu belge tamir veya test başarısı anlamına gelmez.
+
+## Zorunlu geliştirme araçları ve çalışma yöntemi
+Her yeni oturumda bu dosyayı ve son commit/test raporlarını oku; açık görevden devam et.
+- Superpowers: mevcut; systematic-debugging, test-driven-development, verification-before-completion, plan ve kod inceleme becerilerini göreve uygun kullan.
+- GitHub / GitHub Actions: repair/v310 dalı, küçük doğrulanabilir commitler, regresyon testleri, gerektiğinde güvenli rollback. v309 ve canlı yayın korunacak.
+- Playwright / Chromium: gerçek savaş döngüsü, 59 minyon, dokuz mod, arayüz ve regresyon testleri; test ortamı Ubuntu 24.04.
+- /GÖRSEL-DENETİM: gerçek oyun ekran görüntüleri ve gerektiğinde kare dizileri; 800x360 (Realme C55), 740x360 ve diğer mevcut boyutlarda taşma, hizalama, renk, animasyon, saldırı ve hareket kontrolü. Kanıtları görev numarasıyla sakla; simüle edilmiş görselleri gerçek test olarak sunma.
+- TinyFish: erişim varsa canlı web oyunu ve yönetim paneli testi; fiziksel Android cihaz testinin yerine geçmez.
+- Supabase: hesap, kupa, ödül, sıralama ve sohbet verilerini yetkili test hesaplarıyla doğrula; güvenlik kurallarını kapatma.
+- Render: online savaş sunucusu, eşleşme, loglar, senkronizasyon ve performans.
+- Android SDK, Gradle, adb, bundletool, apksigner: bağımlılık analizi, derleme, emülatör/cihaz testi, AAB/APK ve imza doğrulaması.
+- Replica Skill (kullanıcı talebi; Retrica olarak da anıldı): erişilebilirliği henüz doğrulanmadı; erişim sağlanırsa referans oyunla görsel/işlevsel karşılaştırma için kullan. Yoksa Playwright ve gerçek ekran görüntüleriyle denetimi sürdür; kullanılmış gibi raporlama.
+- PostHog: bağlantısı doğrulanmadı; erişim sağlanırsa mevcut hata ve performans verilerini incele. Onaysız ücretli hizmet veya yeni takip sistemi ekleme.
+- X10, RED TEAM, KÖK NEDEN, FACT CHECK, gerektiğinde ALT3, TEST ve rollback: her görevde uygulanabilir kontrolleri yap. Başarısız testleri ve erişim engellerini açıkça kaydet. Görsel ve işlevsel kabul testleri tamamlanmadan görev kapatma.
+- Araç erişimi, gerçek cihaz ve canlı servis testi durumlarını ayrı raporla. Kullanılmayan aracı kullanılmış, yapılmayan testi geçmiş gösterme.
