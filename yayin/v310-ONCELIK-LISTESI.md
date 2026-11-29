@@ -44,3 +44,8 @@ Her yeni oturumda bu dosyayı ve son commit/test raporlarını oku; açık göre
 - Kullanıcı talimatı: Bir görev bitmeden diğerine geçme. Aktif görev yalnızca 310-01. Kök neden, düzeltme, regresyon ve gerçek savaş görsel kanıtı doğrulanmadan 310-02 başlatılmayacak.
 - 310-01 ilk teşhis: GitHub Actions 46295587182, 676 örnek, 11 başarılı kart oynama, 0 geçiş adayı. Ancak ekran görüntüleri giriş hikâyesi ve ücretsiz minyon eğitim ekranı gösterdi; gerçek savaş görsel kanıtı yok ve tüm karakterler kapsanmadı. Sonuç kabul testi değildir.
 - 310-01 yeni teşhis: eğitim akışının tamamlanması, karşılaşma kapsamı ve gerçek motor kodunun inceleme çıktısı eklendi (74e2a3a7d8e9bdcf83659fddee6188afc23ffde1). Motor kodu henüz değiştirilmedi; görev açık.
+
+### 310-01 — ilk ham kayıt ayrıntısı
+- Run 46295587182 / artifact 15323902339: 676 kare, 46.5185 oyun saniyesi, 57 aynı koridordaki karşıt çift, 43 menzilde karşılaşan çift. Sadece 10 müttefik karakter türü (büyücü dahil), 2 rakip türü; 59 minyon kapsamı yok.
+- Somut bulgu: Alize Bıçaklı (id 29) ve grunt (id 32), koridor 2. t=35.0523: x=0.912499 / 0.965; t=35.1523: ikisi de x=0.965, t=36.2524'e kadar aynı konumda. Bu aralıkta karşılıklı hasar var. Rakip sonraki örnekte ölüyor. Bu, konum çakışması kanıtıdır; normal yürüyerek geçiş ya da saldırmama kök nedeni kanıtı değildir. Özel yetenek ve sınır konumu kontrol edilecek.
+- Görsel: battle-25.png ücretsiz Alize Bıçaklı eğitim ekranı; bu yüzden önceki görsel kanıt geçersiz. Yeni run 46296350378, kaynak incelemesi ve gerçek savaş gözlemi için başlatıldı. Üretim motorunda değişiklik yapılmadı.
