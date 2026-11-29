@@ -1,0 +1,58 @@
+name: Heroic-inspired motion pilot
+on:
+  workflow_dispatch:
+  push:
+    branches: ['experiment/v310-heroic-motion']
+    paths:
+      - '.github/workflows/v310-heroic-motion.yml'
+      - 'test/v310-heroic-motion*.cjs'
+      - 'onarim-v310/patch-heroic-motion-pilot.py'
+permissions:
+  contents: read
+jobs:
+  motion:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore game and apply accepted fixes
+        run: |
+          if ! python3 tools/set-version.py 309 --check; then
+            python3 tools/recovery/restore-html.py
+            python3 onarim-v309/patch-html.py
+            python3 tools/set-version.py 309
+          fi
+          python3 tools/set-version.py 309 --check
+          python3 onarim-v310/patch-collision.py
+          python3 onarim-v310/patch-portal-collision.py
+          python3 onarim-v310/patch-fireball.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare Chromium
+        run: |
+          node --check test/v310-heroic-motion-browser.cjs
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Baseline RED and actual motion captures
+        run: |
+          mkdir -p replica-motion-evidence
+          if node --test test/v310-heroic-motion.test.cjs > replica-motion-evidence/red.log 2>&1; then
+            echo 'Expected distinct timing failure'; exit 1
+          fi
+          grep -q '# fail 3' replica-motion-evidence/red.log
+          node test/v310-heroic-motion-browser.cjs replica-motion-evidence/baseline
+      - name: Apply candidate and GREEN
+        run: |
+          python3 onarim-v310/patch-heroic-motion-pilot.py
+          node --test test/v310-heroic-motion.test.cjs
+          node test/v310-heroic-motion-browser.cjs replica-motion-evidence/candidate
+      - name: Compare real gameplay results
+        run: |
+          node -e "const a=require('./replica-motion-evidence/baseline/motion-results.json'),b=require('./replica-motion-evidence/candidate/motion-results.json'); const f=r=>r.map(({id,team,attacks,hits,damage,actorHP,targetHP,finalX,frames})=>({id,team,attacks,hits,damage,actorHP,targetHP,finalX,frames})); require('node:assert/strict').deepEqual(f(a),f(b)); console.log('Pilot gameplay unchanged')"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: replica-motion-evidence
+          path: replica-motion-evidence/
+          if-no-files-found: warn
