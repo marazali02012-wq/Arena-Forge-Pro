@@ -39,3 +39,8 @@ Her yeni oturumda bu dosyayı ve son commit/test raporlarını oku; açık göre
 - PostHog: bağlantısı doğrulanmadı; erişim sağlanırsa mevcut hata ve performans verilerini incele. Onaysız ücretli hizmet veya yeni takip sistemi ekleme.
 - X10, RED TEAM, KÖK NEDEN, FACT CHECK, gerektiğinde ALT3, TEST ve rollback: her görevde uygulanabilir kontrolleri yap. Başarısız testleri ve erişim engellerini açıkça kaydet. Görsel ve işlevsel kabul testleri tamamlanmadan görev kapatma.
 - Araç erişimi, gerçek cihaz ve canlı servis testi durumlarını ayrı raporla. Kullanılmayan aracı kullanılmış, yapılmayan testi geçmiş gösterme.
+
+## Kesin sıralı çalışma kuralı — 29.11.2026
+- Kullanıcı talimatı: Bir görev bitmeden diğerine geçme. Aktif görev yalnızca 310-01. Kök neden, düzeltme, regresyon ve gerçek savaş görsel kanıtı doğrulanmadan 310-02 başlatılmayacak.
+- 310-01 ilk teşhis: GitHub Actions 46295587182, 676 örnek, 11 başarılı kart oynama, 0 geçiş adayı. Ancak ekran görüntüleri giriş hikâyesi ve ücretsiz minyon eğitim ekranı gösterdi; gerçek savaş görsel kanıtı yok ve tüm karakterler kapsanmadı. Sonuç kabul testi değildir.
+- 310-01 yeni teşhis: eğitim akışının tamamlanması, karşılaşma kapsamı ve gerçek motor kodunun inceleme çıktısı eklendi (74e2a3a7d8e9bdcf83659fddee6188afc23ffde1). Motor kodu henüz değiştirilmedi; görev açık.
