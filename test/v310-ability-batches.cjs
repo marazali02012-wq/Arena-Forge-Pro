@@ -190,20 +190,23 @@ async function main(){
         await page.evaluate(({left,right,lane})=>window.af310AbilityAudit.groupSetup(left,right,lane),{left,right,lane});
         await page.waitForFunction(()=>window.af310AbilityAudit.sceneReady(),{},{timeout:45000});
         let signal;
-        for(let b=0;b<12;b++){
+        // Extend all scenarios up to 54 simulated seconds; preserve natural termination.
+        const progress=[];
+        for(let b=0;b<36;b++){
           signal=await page.evaluate(()=>window.af310AbilityAudit.groupAdvance(15));
-          if(b===2||b===6||signal.ended)await page.screenshot({path:path.join(out,'group-'+size+'-'+i+'-'+b+'.png'),timeout:15000});
+          progress.push({frames:signal.frames,time:signal.time,stats:signal.stats,ended:signal.ended});
+          if(b===2||b===6||b===11||b===23||signal.ended||b===35)await page.screenshot({path:path.join(out,'group-'+size+'-'+i+'-'+b+'.png'),timeout:15000});
           if(signal.ended)break;
         }
         const row=await page.evaluate(()=>window.af310AbilityAudit.groupResult());
-        cases.push({...row,size,index:i});
+        cases.push({...row,size,index:i,progress});
         writeFileSync(path.join(out,'active-group-results.json'),JSON.stringify(cases,null,2));
         console.log('active group '+size+' '+i+' '+JSON.stringify({frames:row.frames,stats:row.stats,tickErrors:row.tickErrors,lastError:row.lastError,paused:row.paused}));
       }
     }
     const covered=new Set(cases.flatMap(c=>[...c.left,...c.right]));
     const used=new Set(cases.flatMap(c=>Object.keys(c.stats).filter(id=>c.stats[id].cast||c.stats[id].effect)));
-    writeFileSync(path.join(out,'active-summary.json'),JSON.stringify({cases:cases.length,covered:[...covered],abilityObserved:[...used],notObserved:[...covered].filter(id=>!used.has(id)),errors},null,2));
+    writeFileSync(path.join(out,'active-summary.json'),JSON.stringify({cases:cases.length,covered:[...covered],abilityObserved:[...used],notObserved:[...covered].filter(id=>!used.has(id)),ended:cases.filter(c=>c.ended).length,unfinished:cases.filter(c=>!c.ended).map(c=>({size:c.size,index:c.index,left:c.left,right:c.right,final:c.final,progress:c.progress})),errors},null,2));
     assert.equal(cases.length,50);assert.equal(covered.size,59);
     assert.ok(cases.every(c=>c.frames>0&&!c.tickErrors&&!c.paused),'battle loop failure');
     assert.deepEqual(errors,[]);
