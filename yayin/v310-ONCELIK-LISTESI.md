@@ -3,7 +3,7 @@ Başlangıç: repair/v309 (309 korunacak). Dal: repair/v310. 29.11.2026.
 Mevcut yayın ve oyuncu verileri değiştirilmeyecek. Sürüm ancak test kanıtıyla teslim edilecek.
 
 ## P0 — Savaş motoru
-- [ ] 310-01 Rakip minyonların/karakterlerin birbirinin içinden geçmesini yeniden üret; hareket, hedef seçimi, koridor, temas ve menzil kök nedenini bul; normal düşman birimlerinde geçişi engelle. Özel geçiş yetenekleri korunacak.
+- [x] 310-01 (motor ve kaynak kabulü; cihaz/online final kabulü açık) Rakip minyonların/karakterlerin birbirinin içinden geçmesini yeniden üret; hareket, hedef seçimi, koridor, temas ve menzil kök nedenini bul; normal düşman birimlerinde geçişi engelle. Özel geçiş yetenekleri korunacak.
 - [ ] 310-02 Bazı karakterlerin saldırmaması/hasar vermemesi; 59 minyon ve ilgili kahramanlar, iki takım, üç koridor, yakın/uzak menzil, bot ve online savaş. Sadece doğrudan attack() çağrısı değil, gerçek hareket ve savaş döngüsü test edilecek.
 - [ ] 310-03 59 minyonun animasyonları ve özel yetenekleri; saldırı efektleri ve gerçek hasar eşleşmesi.
 - [ ] 310-04 Kolosus 2v2 boss görünürlüğü, senkronizasyonu ve hasar.
@@ -131,3 +131,8 @@ Her yeni oturumda bu dosyayı ve son commit/test raporlarını oku; açık göre
 ### 310-01 — son hareket yolu kapsamı
 - 46309548289: HTML hazırlığı ve 118 odaklı yetenek senaryosu başarılı, tüm yetenekler açık grup savaşları çalışıyor (son kontrol anında). Sonuç henüz alınmadı.
 - 86993e2b640096c1e4ca2061e9b7779563366872: gerçek kart yarıçap/menzilleriyle portal önünde tutma ve portal çıkış hareketi için iki ayrı 20.886 eşleşmeli kontrollü matris eklendi (41.772 toplam). Gerçek fonksiyon çağrısıdır, tam maç değildir. CI sonucu alınmadan başarılı sayılmayacak. APK/AAB üretilmedi, 310-02 başlamadı.
+
+### 310-01 — motor kabulü ve 310-02 başlangıcı
+- 46309810438 başarılı: 67/67 izole test, normal hareket 20.886/20.886, portal tutma 20.886/20.886, portal çıkışı 20.886/20.886, toplam 62.658 kontrollü eşleşme, 0 hata. Gerçek arena 592 kare, 1839 hareket, 186 rakipli hareket, 0 izinsiz geçiş. Artifact 15329143528 içindeki battle-25.png gerçek arena görüntüsü incelendi.
+- 46309548289 başarılı: ateş topu dahil 118 odaklı senaryo ve 50 aktif grup savaşı; normal 7.869 çağrı/7.781 rakipli, portal tutma 806 çağrı/805 rakipli, 0 izinsiz geçiş. Portal çıkışı gerçek grup savaşında tetiklenmedi (0 çağrı); ayrı gerçek fonksiyon matrisi geçti. Bu kapsam sınırı fiziksel/online final kabulünde açık tutulur.
+- Motor düzeyi 310-01 kabul edildi. Kullanıcının APK/AAB en son talimatı nedeniyle fiziksel Android, gerçek online maç ve paket entegrasyonu 310-13/14 final kabulünde ayrıca doğrulanmalı; tamamlanmış sayılmaz. 310-02 (saldırmayan karakterler) artık aktif; önce gerçek tick üzerinden hedef edinme/normal saldırı/hasar kanıtı, sonra gerekiyorsa kök neden onarımı. Özel yetenekleri, 309 ve Studio'yu değiştirme.
