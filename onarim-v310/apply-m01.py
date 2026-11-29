@@ -17,7 +17,7 @@ PATCHES = (
     ("locomotion", b"// AF310_M01_LOCOMOTION:"),
     ("formation", b"function af310M01FormationDY("),
     ("snapshot", b"/* AF310_M01_SNAPSHOT */"),
-    ("label", b"/* AF310_M01_CLEAR_LABEL */"),
+    ("label", b"/* AF310_M01_CLEAR_LABEL:"),
 )
 
 def sha(data):
