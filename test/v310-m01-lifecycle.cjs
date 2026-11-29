@@ -145,7 +145,8 @@ window.af310AbilityAudit=(()=>{
   return {roster:()=>roster.map(id=>({id,name:HERO_INFO[id].name,ability:AF285_DEFS[id]?.name,group:AF285_DEFS[id]?.group,description:AF285_DEFS[id]?.desc})),
     begin(){window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;try{startGame('arena');}finally{window.__afVsPass=false;}if(af316Raf)cancelAnimationFrame(af316Raf);},
     lifeSetup(team,lane){
-      this.begin();af285ResetBattleEffects();elapsed=10;enemyClock=0;eventClock=0;
+      // QA-only fixed combat RNG. The production RNG and damage rules remain untouched.
+      window.__afSeed=0x310001;this.begin();af285ResetBattleEffects();elapsed=10;enemyClock=0;eventClock=0;af330State=0x310001;
       const actor=make('af37_kilicli_asker',team,team==='ally'?.20:.80,lane,701);
       const foe=team==='ally'?'enemy':'ally';
       const target=make('af37_kilicli_asker',foe,team==='ally'?.70:.30,lane,702);
