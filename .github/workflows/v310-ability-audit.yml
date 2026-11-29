@@ -24,6 +24,7 @@ jobs:
           python3 tools/set-version.py 309 --check
           python3 onarim-v310/patch-collision.py
           python3 onarim-v310/patch-portal-collision.py
+          python3 onarim-v310/patch-fireball.py
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
