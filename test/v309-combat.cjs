@@ -66,6 +66,37 @@ window.af310PairMatrix=()=>{
   }
   units=[];return {checked,failures};
 };
+// Portal-line paths are uncommon in short group fixtures. Verify the real
+// functions with every actual card pairing, including both movement directions.
+window.af310PortalPairMatrix=()=>{
+  gameMode='arena';elapsed=10;
+  const result={hold:{checked:0,failed:0,failures:[]},exit:{checked:0,failed:0,failures:[]}};
+  for(const lane of [0,1,2])for(const team of ['ally','enemy']){
+    const dir=team==='ally'?1:-1;
+    const foe=team==='ally'?'enemy':'ally';
+    for(const aid of AF59_SELECTED_IDS)for(const bid of AF59_SELECTED_IDS){
+      const make=(type,side,x)=>({heroType:type,team:side,x,lane,hp:1500,maxHp:1500,speed:.12,isHero:true,isRoster:true});
+      for(const mode of ['hold','exit']){
+        const a=make(aid,team,.5),line=af305Line(a);
+        const start=line-dir*.12;
+        a.x=start;
+        const b=make(bid,foe,start+dir*.08);
+        units=[a,b];
+        if(mode==='hold')af305HoldLine(a,4);
+        else af331MarchOut(a,dir*.24);
+        const row=result[mode];row.checked++;
+        const gap=dir*(b.x-a.x);
+        // Do not require backward motion when the initial spacing is already
+        // narrower than the clearance. Never move through the opposing unit.
+        if(!Number.isFinite(gap)||gap<=0||dir*(a.x-start)<-1e-9){
+          row.failed++;
+          if(row.failures.length<20)row.failures.push({aid,bid,lane,team,start,enemy:b.x,to:a.x,gap});
+        }
+      }
+    }
+  }
+  units=[];return result;
+};
 window.af309MirrorTest=()=>{
   elapsed=5;gameMode='duel';
   const mage={uid:101,heroType:'mage',team:'ally',x:.4,lane:1,hp:85,maxHp:85,atk:22,isHero:true,isRoster:true};
@@ -145,6 +176,13 @@ async function main() {
         console.log('v310-pair-matrix '+JSON.stringify(matrix));
         assert.equal(matrix.checked,59*59*3*2);
         assert.deepEqual(matrix.failures,[]);
+        const portalMatrix=await page.evaluate(()=>window.af310PortalPairMatrix());
+        writeFileSync(path.join(out,'v310-portal-pair-matrix.json'),JSON.stringify(portalMatrix,null,2));
+        console.log('v310-portal-pair-matrix '+JSON.stringify(portalMatrix));
+        for(const row of Object.values(portalMatrix)){
+          assert.equal(row.checked,59*59*3*2);
+          assert.equal(row.failed,0);
+        }
         const rows=await page.evaluate(()=>window.af309CombatTest());
         writeFileSync(path.join(out,'v309-59-minyon.json'),JSON.stringify(rows,null,2));
         assert.deepEqual(await page.evaluate(()=>window.af309MirrorTest()),{kind:'bolt',visualOnly:true,hitMarker:1,damage:0});
