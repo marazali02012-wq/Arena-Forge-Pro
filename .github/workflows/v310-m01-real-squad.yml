@@ -1,0 +1,45 @@
+name: M01 real card squad diagnosis
+on:
+  workflow_dispatch:
+  push:
+    branches: ['experiment/v310-m01-kilicli']
+    paths:
+      - '.github/workflows/v310-m01-real-squad.yml'
+      - 'test/v310-m01-real-squad.cjs'
+permissions:
+  contents: read
+jobs:
+  squad:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore and apply M01 candidates
+        run: |
+          if ! python3 tools/set-version.py 309 --check; then
+            python3 tools/recovery/restore-html.py
+            python3 onarim-v309/patch-html.py
+            python3 tools/set-version.py 309
+          fi
+          python3 tools/set-version.py 309 --check
+          python3 onarim-v310/patch-collision.py
+          python3 onarim-v310/patch-portal-collision.py
+          python3 onarim-v310/patch-fireball.py
+          python3 onarim-v310/patch-m01-sword.py
+          python3 onarim-v310/patch-m01-locomotion.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare browser
+        run: |
+          node --check test/v310-m01-real-squad.cjs
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Observe real squad formation and attack
+        run: node test/v310-m01-real-squad.cjs m01-real-squad-evidence
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: m01-real-squad-evidence
+          path: m01-real-squad-evidence/
+          if-no-files-found: warn
