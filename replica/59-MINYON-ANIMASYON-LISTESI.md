@@ -1,0 +1,67 @@
+# Arena Forge Pro — 59 minyon sıralı animasyon listesi
+Kaynak: gerçek AF59 roster ve 46309548289 yetenek doğrulaması; kimlikler ayrıca yayin/v301-test-araclari/minions_all.json ile çapraz kontrol (59/59). Yetenek adları mevcut oyun metnidir. Hareket tasarımları önerilen özgün animasyonlardır; yeni mekanik, hasar, menzil, hız veya yetenek eklenmez.
+## Kesin sıra
+M01 bitmeden M02'ye geçme. Her minyon için ayrı kabul: 1 mevcut görünüm/rig denetimi; 2 bekleme; 3 yürüyüş ve ayak teması; 4 hedefe yönelme; 5 normal saldırıda hazırlık-vuruş-toparlanma; 6 gerçek hasarla eşzamanlı efekt; 7 mevcut özel yeteneğin tam hareketi ve iptal/karşı etkileşimi; 8 hasar alma; 9 ölüm; 10 iki takım, üç koridor, 800x360 ve 740x360 ekranlarda gerçek motor kareleri, hasar/enerji/yetenek/konum regresyonu ve performans. Özel hareket yalnız mevcut yetenek kuralına uygunsa fiziksel yer değiştirebilir; dönüş/sıçrama süsü yeni hasar veya hareket hakkı vermez. Gerekmedikçe yeni çizim yok; ayrıştırılamayan uzuv/ekipman varsa sadece ilgili minyon yeniden çizilir. Görsel kalite görülmeden geçildi sayılmaz. 0/59 kabul, M01 aktif. APK/AAB en son; ana repair/v310, Studio, canlı 309 korunur.
+| Sıra | Minyon | Mevcut özel yetenek | Yapılacak özgün hareket/efekt | Durum |
+|---|---|---|---|---|
+| M01 | Kılıçlı Asker | Yan Yana | Kalkan önde adım, çapraz kılıç savuruşu, iki askerin sırayla vuruşu | Aktif |
+| M02 | Ağır Zırhlı | Çelik Siper | Ağır adım, kalkanla itiş, yere kalkan çakma | Bekliyor |
+| M03 | Orman Okçusu | Donduran Ok | Yayı germe, ok bırakma, buzlu ok ve isabet | Bekliyor |
+| M04 | Sıçrayan Koçbaşı | Koçbaşı İnişi | Çömelme, sıçrama, inişte koç darbesi ve yer çatlağı | Bekliyor |
+| M05 | Alize Bıçaklı | Rüzgâr Kesiği | Hızlı çapraz kesik ve mevcut geçiş yeteneğinde dönüşlü savuruş | Bekliyor |
+| M06 | Bulut Dalgıcı | Bulut Dalışı | Havaya çıkış, dalış, iniş ve toparlanma | Bekliyor |
+| M07 | Toprak Yarıcı | Toprak Çıkışı | Toprağa gömülme, yeraltı izi, çıkış ve darbe | Bekliyor |
+| M08 | Gölge Suikastçı | Gölge Kesiği | Çömelme, gölge atlayışı ve X kesik | Bekliyor |
+| M09 | Cüce Savaşçı | Kısa Çekiç | Çekici baş üstüne kaldırıp indirme | Bekliyor |
+| M10 | Kızıl Düellocu | Düello İmzası | Eskrim duruşu, kısa hamle, geri toparlanma | Bekliyor |
+| M11 | Dövüş Ustası | Asa Karşılığı | Asa savunması, savuşturma ve karşı vuruş | Bekliyor |
+| M12 | Mızrak Ustası | İkinci Basış | İki ayrı mızrak saplama ve ikinci vuruş tepkisi | Bekliyor |
+| M13 | Elit Kadın Savaşçı | Orak Geçidi | Gövde dönüşlü geniş balta savuruşu | Bekliyor |
+| M14 | Samuray | Karşı Kesik | Bekleme, kılıçla savuşturma, hızlı karşı kesik | Bekliyor |
+| M15 | Ork Savaşçı | Omuz Darbesi | Güçlü koşu, omuz hamlesi ve geri itme | Bekliyor |
+| M16 | İskelet Savaşçı | Son Kemik | Kemikli yürüyüş, kılıç darbesi ve son ölüm vuruşu | Bekliyor |
+| M17 | İskelet Kalkanlı | Kemik Duvarı | Kalkan kaldırma, blok tepkisi ve kemik dağılması | Bekliyor |
+| M18 | Buz Şövalyesi | Kar Hattı | Kılıcı yere sürtme ve öne buz sırtı | Bekliyor |
+| M19 | Buz Muhafızı | Buz Siperi | Kılıcı yere saplama ve çatlayan buz kubbesi | Bekliyor |
+| M20 | Alev Bekçisi | Köz Zırhı | Zırhta köz toplama ve yakın alan patlaması | Bekliyor |
+| M21 | Altın Muhafız | Altın Nöbet | Koruma duruşu ve dost üzerinde altın kubbe | Bekliyor |
+| M22 | Ayaz Kalkanlısı | Ayaz Kabuğu | Buz kalkanı kurma ve kırılma tepkisi | Bekliyor |
+| M23 | Kehribar Şövalye | Kehribar Muhafaza | Dost önüne geçme, koruma ve karşı darbe | Bekliyor |
+| M24 | Kutup Kırıcısı | Kutup Çatlağı | Ağır yere vuruş, ilerleyen buz çatlağı | Bekliyor |
+| M25 | Ocak Dövücüsü | Ocak Kıvılcımı | Ağır çekiç hareketi ve güçlendirme kıvılcımı | Bekliyor |
+| M26 | Taş Devi | Yer Sarsıntısı | Ağır adım, iki kol hazırlığı, yere yumruk | Bekliyor |
+| M27 | Kristal Golem | Kristal Kabuk | Ağır eklem hareketi ve kristal kabuk parçalanması | Bekliyor |
+| M28 | Lav Golemi | Lav Havuzu | Lavlı ağır yürüyüş ve hedef altında havuz | Bekliyor |
+| M29 | Kök Titanı | Kök Kuşatması | Kök gibi ayak basma, yerden kök yükseltme | Bekliyor |
+| M30 | Ateş Elementali | Alev Dalgası | Köz toplama, yere darbe, ilerleyen alev duvarı | Bekliyor |
+| M31 | Buz Elementali | Kırılgan Buz | Yumrukta kristal, ileri buz dalgası ve kırılma | Bekliyor |
+| M32 | Keşifçi | İz Oku | Çevik adım, nişan, işaretli ok; grup yönü | Bekliyor |
+| M33 | Arbaletçi | Çifte Nişan | Diz çökme, nişan çizgisi, iki ayrı ok ve geri tepme | Bekliyor |
+| M34 | Mühendis Nişancı | Zırh Delen Mermi | Omuzlama, nişan, namlu geri tepmesi | Bekliyor |
+| M35 | Savaş Mühendisi | Patlayıcı Mermi | Silah hazırlama, patlayıcı mermi ve alan isabeti | Bekliyor |
+| M36 | Alev Silahçısı | Köz Yelpazesi | Ayak sabitleme, silah ısınması ve alev püskürtme | Bekliyor |
+| M37 | El Arabalı Topçu | Ağır Top Atışı | Top arabası teker hareketi, geri tepme ve yay çizerek giden mermi | Bekliyor |
+| M38 | Donuk Mızrakçı | Delen Buz Mızrağı | Mızrak germe, fırlatma ve iki gerçek isabet | Bekliyor |
+| M39 | Büyücü | Büyü Mührü | Asa/el hazırlığı, mühür ve büyü darbesi | Bekliyor |
+| M40 | Mavi Büyücü | İkiz Kıvılcım | İki farklı salım hareketi ve iki mermi izi | Bekliyor |
+| M41 | Ateş Büyücüsü | Kor Çemberi | Avuçta ateş, fırlatma, çember ve gecikmeli patlama | Bekliyor |
+| M42 | Gece Büyücüsü | Kesilen Soluk | Kürede gölge toplama ve hedefe karanlık mermi | Bekliyor |
+| M43 | Işık Şifacısı | İlk Işık | Asa kaldırma, dost üzerinde ışık ve şifa | Bekliyor |
+| M44 | Nekromancı | Ruh Payı | Ruh çekme, şifa veya çağırma animasyonu | Bekliyor |
+| M45 | Ruh Çağırıcı | Ruh Askerleri | Çağırma hareketi ve ruh askerlerinin belirmesi | Bekliyor |
+| M46 | Zehirci | Zehir Şişesi | Şişeyi kaldırma, atma, isabet ve zehir etkisi | Bekliyor |
+| M47 | Orman Ruhu | Taze Filiz | Kök/filiz hareketi ve dostta şifa sarmaşığı | Bekliyor |
+| M48 | Gölge Avcı | Yaranın Peşinde | Gölgeye çömelme, hedefe atılma ve kesik | Bekliyor |
+| M49 | Fırtına Bağlayıcı | Zincir Yıldırım | Elde şimşek birikmesi ve hedefler arasında sıçrama | Bekliyor |
+| M50 | Buz Zurnacısı | Ayaz Ezgisi | Zurnaya üfleme, dost güçlendirme ve soğuk dalga | Bekliyor |
+| M51 | Kar Fenercisi | Kar Feneri | Fener kaldırma ve yaralı dostlara ışık | Bekliyor |
+| M52 | Kapı Ustası | Kapı Tamiri | Onarım aleti hareketi ve portal/dost koruması | Bekliyor |
+| M53 | Kırağı Dokuyucusu | Kırağı Düğümü | İplik çekme, buz ipi ve hedef bağlama | Bekliyor |
+| M54 | Kırık Kuklacı | Kırık İp | Kukla kontrol hareketi ve ip çekişi | Bekliyor |
+| M55 | Kırık Saat Efendisi | Kırık Saat Alanı | Saat mekanizması hareketi ve zaman alanı | Bekliyor |
+| M56 | Mantar Davulcusu | Spor Ritmi | Davul vuruşu ve güçlendirme dalgaları | Bekliyor |
+| M57 | Sedef Pervane | Sedef Saptırması | Pervane açma, dönerek savunma ve mermi saptırma | Bekliyor |
+| M58 | Gece Yırtıcısı | Gölge Çenesi | Çene açma, hedef çekme ve ısırık | Bekliyor |
+| M59 | Zincir Kıran | Zincir Kancası | Kanca savurma, zincir çekme ve yakın darbe | Bekliyor |
+## M01 ilk inceleme
+Kılıçlı Asker kartı iki birlik çıkarır; Yan Yana yakındaki dostla aynı hedefe ardışık kılıç darbeleri verir. Önceki 46311808029 deneyinden gerçek 800×360 kareler incelendi: hazırlık eğrisi değiştirilse bile temas anında silüetler birbirine karışıyor ve küçük ekranda savuruşun okunaklılığı sınırlı. İlk onarım yalnız bu karta odaklanacak. Diğer iki deney kartının eğrileri bu yeni dalda uygulanmayacak. İlk önce gerçek saldırı render'ı, rig poz/ayak verileri ve iki asker yeteneği kareleri ölçülecek. 
