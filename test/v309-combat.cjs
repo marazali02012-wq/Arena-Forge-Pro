@@ -96,7 +96,14 @@ async function main() {
         const image=new Image();image.src=source;await image.decode();
       });
       assert.deepEqual(await splash.boundingBox(),{x:0,y:0,width,height});
-      await page.screenshot({path:path.join(out,`v309-acilis-${width}x${height}.png`),timeout:12000});
+      // The HTTP document is intentionally paused here. Playwright screenshot waits
+      // for document.fonts.ready, which can depend on the unreceived closing HTML.
+      // Capture the decoded, visible splash directly via Chromium instead.
+      const cdp=await page.context().newCDPSession(page);
+      try{
+        const frame=await cdp.send('Page.captureScreenshot',{format:'png',fromSurface:true});
+        writeFileSync(path.join(out,`v309-acilis-${width}x${height}.png`),Buffer.from(frame.data,'base64'));
+      }finally{await cdp.detach();}
       waiting.get(route)();
       await page.waitForFunction(()=>window.afp309BootReady===true,{},{timeout:35000});
       assert.equal(await splash.isVisible(),false);
