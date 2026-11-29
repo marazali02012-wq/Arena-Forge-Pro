@@ -10,6 +10,7 @@ on:
       - 'test/v309-combat.cjs'
       - 'onarim-v310/patch-collision.py'
       - 'test/v310-portal-collision.test.cjs'
+      - 'test/v310-ram-rules.test.cjs'
       - 'onarim-v310/patch-portal-collision.py'
 permissions:
   contents: read
@@ -46,7 +47,7 @@ jobs:
           cat v310-combat-evidence/portal-red.log
           grep -q '# fail 12' v310-combat-evidence/portal-red.log
           python3 onarim-v310/patch-portal-collision.py
-          node --test test/v310-collision.test.cjs test/v310-portal-collision.test.cjs
+          node --test test/v310-collision.test.cjs test/v310-portal-collision.test.cjs test/v310-ram-rules.test.cjs
       - name: Syntax check and prepare browser
         run: |
           node --check test/v310-encounter-diagnostic.cjs
