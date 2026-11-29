@@ -1,0 +1,42 @@
+name: v310 grouped ability audit
+on:
+  workflow_dispatch:
+  push:
+    branches: ['repair/v310']
+    paths:
+      - '.github/workflows/v310-ability-audit.yml'
+      - 'test/v310-ability-batches.cjs'
+permissions:
+  contents: read
+jobs:
+  ability-audit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reconstruct the exact 309 game and collision candidates
+        run: |
+          if ! python3 tools/set-version.py 309 --check; then
+            python3 tools/recovery/restore-html.py
+            python3 onarim-v309/patch-html.py
+            python3 tools/set-version.py 309
+          fi
+          python3 tools/set-version.py 309 --check
+          python3 onarim-v310/patch-collision.py
+          python3 onarim-v310/patch-portal-collision.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare real Chromium
+        run: |
+          node --check test/v310-ability-batches.cjs
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Run grouped ability observations
+        run: node test/v310-ability-batches.cjs v310-ability-evidence
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v310-ability-evidence
+          path: v310-ability-evidence/
+          if-no-files-found: warn
