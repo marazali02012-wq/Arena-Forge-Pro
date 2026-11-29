@@ -7,6 +7,7 @@ on:
       - '.github/workflows/v310-combat-diagnosis.yml'
       - 'test/v310-encounter-diagnostic.cjs'
       - 'test/v310-collision.test.cjs'
+      - 'test/v309-combat.cjs'
       - 'onarim-v310/patch-collision.py'
 permissions:
   contents: read
