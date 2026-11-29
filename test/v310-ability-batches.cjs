@@ -22,7 +22,7 @@ window.af310AbilityAudit=(()=>{
   const originalDamage=af327DealDamage;
   af327DealDamage=function(v,amount,o){const before=v?.hp;const d=originalDamage.apply(this,arguments);if(current&&(o?.source===current.actor||v===current.actor||o?.source?._af285SummonBy===current.actor))current.damage.push({t:elapsed,source:o?.source?.heroType,target:v?.heroType,team:v?.team,kind:o?.kind,before,after:v?.hp,dealt:d});return d;};
   const roster=AF59_SELECTED_IDS.slice();
-  const snapshot=u=>({uid:u.uid,type:u.heroType,team:u.team,lane:u.lane,x:u.x,hp:u.hp,maxHp:u.maxHp,shield:u.absorb||0,phase:u._af285S||0,ready:u._af285R,stun:u.stunUntil||0,slow:u.slowUntil||0,root:u._af264RootUntil||0,buff:u.buffUntil||0,dots:Object.keys(u.dots||{}),flags:Object.fromEntries(Object.entries(u).filter(([k,v])=>/^(?:_af285|_af290|_afp177|_af264|_af267)/.test(k)&&typeof v==='number'&&Number.isFinite(v))),summon:!!u.isSummon});
+  const snapshot=u=>({uid:u.uid,type:u.heroType,team:u.team,lane:u.lane,x:u.x,hp:u.hp,maxHp:u.maxHp,shield:u.absorb||0,phase:u._af285S||0,ready:u._af285R,stun:u.stunUntil||0,slow:u.slowUntil||0,root:u._af264RootUntil||0,buff:u.buffUntil||0,dots:Object.keys(u.dots||{}),flags:Object.fromEntries(Object.entries(u).filter(([k,v])=>/^(?:_af285|_af290|_afp177|_af264|_af267)/.test(k)&&!/^_af285(?:S|A|B|N|R|X|L)$/.test(k)&&typeof v==='number'&&Number.isFinite(v))),summon:!!u.isSummon});
   function make(id,team,x,lane,uid){
     const s=heroStats(id);
     return {uid,team,lane,x,hp:s.hp,maxHp:s.hp,speed:s.speed,mass:s.mass,power:s.power,atk:s.atk,cd:0,attackPeriod:s.period,phase:0,heroType:id,level:s.level,isHero:false,isRoster:true,spawnedAt:elapsed,showLabelUntil:elapsed+1,facingDir:team==='ally'?1:-1,dots:{}};
@@ -100,10 +100,12 @@ window.af310AbilityAudit=(()=>{
     if(c.id==='afn_kapi_ustasi')c.special.portalAfter=af285Portal(u).hp;
     const casts=c.stats.cast||0;
     // The cast counter alone is not effect verification (some effects are delayed).
-    const evidence=c.damage.some(x=>x.dealt>0)||c.stats.effect>0||c.special.portalAfter>c.special.portalBefore||
+    const evidence=c.damage.some(x=>x.source===c.id&&x.dealt>0)||c.stats.effect>0||c.special.portalAfter>c.special.portalBefore||
       after.some(v=>{const before=c.before.find(b=>b.uid===v.uid);return !before?v.summon:JSON.stringify(v.flags)!==JSON.stringify(before.flags)||v.hp!==before.hp||v.shield!==before.shield||v.x!==before.x||v.dots.length!==before.dots.length;});
     if(!casts&&!idIsDeath(c.id))c.issues.push('NO_CAST_IN_FIXTURE');
     if(!evidence)c.issues.push('NO_OBSERVED_EFFECT');
+    // A non-empty effect signal is preliminary, not proof of every effect coefficient or targeting rule.
+    if(!c.fx.length&&!idIsDeath(c.id))c.issues.push('NO_ABILITY_VISUAL_EVENT');
     if(c.phases.some(p=>p.targetLane!=null&&p.targetLane!==c.lane))c.issues.push('CROSS_LANE_TARGET_REVIEW');
     if(idIsDeath(c.id)&&(!c.special.deathIdempotent||!c.damage.some(d=>d.source===c.id&&d.dealt>0)))c.issues.push('DEATH_EFFECT_NOT_PROVEN');
     const output={id:c.id,ability:c.ability,description:c.description,groupSize:c.groupSize,side:c.side,lane:c.lane,cd:c.cd,first:c.first,plans:c.plans,stats:c.stats,fx:c.fx,damage:c.damage,phases:c.phases,before:c.before,after,special:c.special,issues:c.issues};
@@ -147,7 +149,7 @@ async function main(){
      let captured=false;
      for(let block=0;block<80;block++){
       const signal=await page.evaluate(()=>{
-       let x;for(let i=0;i<5;i++){x=window.af310AbilityAudit.step();if(x.phase===2||x.death)break;}return x;
+       let x;for(let i=0;i<5;i++){x=window.af310AbilityAudit.step();if(x.phase===2&&x.old!==2||x.death&&x.time<10.8)break;}return x;
       });
       if(!captured&&(signal.phase===2||signal.death)){
        await page.evaluate(()=>window.af310AbilityAudit.render());
