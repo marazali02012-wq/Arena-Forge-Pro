@@ -36,7 +36,31 @@ jobs:
           npm install --no-save --package-lock=false playwright@1.51.1
           npx playwright install --with-deps chromium
       - name: Measure existing M01 lifecycle
-        run: node test/v310-m01-lifecycle.cjs m01-lifecycle-evidence
+        run: |
+          node test/v310-m01-lifecycle.cjs m01-lifecycle-evidence/baseline
+          node -e "const r=require('./m01-lifecycle-evidence/baseline/m01-lifecycle.json');require('node:assert/strict').ok(r.filter(c=>c.stat.label.startsWith('800')).every(c=>c.stat.maxSlip>2),'baseline slide was not reproduced')"
+      - name: Apply M01 locomotion candidate and repeat
+        run: |
+          python3 onarim-v310/patch-m01-locomotion.py
+          node test/v310-m01-lifecycle.cjs m01-lifecycle-evidence/candidate
+      - name: Compare actual movement and attack results
+        run: |
+          node - <<'JS'
+          const assert=require('node:assert/strict'),fs=require('node:fs');
+          const a=require('./m01-lifecycle-evidence/baseline/m01-lifecycle.json'),b=require('./m01-lifecycle-evidence/candidate/m01-lifecycle.json');
+          const report=a.map((x,i)=>({label:x.stat.label,before:x.stat.maxSlip,after:b[i].stat.maxSlip,beforeMean:x.stat.meanSlip,afterMean:b[i].stat.meanSlip}));
+          fs.writeFileSync('m01-lifecycle-evidence/compare.json',JSON.stringify(report,null,2));
+          console.log('M01 slip comparison '+JSON.stringify(report));
+          assert.equal(a.length,b.length);
+          for(let i=0;i<a.length;i++){
+            const x=a[i],y=b[i];
+            assert.equal(x.stat.label,y.stat.label);
+            assert.ok(y.stat.maxSlip<=2,'planted-foot slide exceeds two CSS pixels: '+y.stat.label+' '+y.stat.maxSlip);
+            assert.ok(y.stat.meanSlip<=.20,'mean slip exceeds acceptance limit');
+            const gameplay=v=>Object.fromEntries(Object.entries(v.trace).map(([key,rows])=>[key,rows.map(({t,x,hp,visible,attacks,damage,fall,errors})=>({t,x,hp,visible,attacks,damage,fall,errors}))]));
+            assert.deepEqual(gameplay(x),gameplay(y),'visual patch changed gameplay');
+          }
+          JS
       - uses: actions/upload-artifact@v4
         if: always()
         with:
