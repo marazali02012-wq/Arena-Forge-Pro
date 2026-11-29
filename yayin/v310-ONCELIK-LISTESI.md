@@ -8,8 +8,8 @@ Mevcut yayın ve oyuncu verileri değiştirilmeyecek. Sürüm ancak test kanıt�
 - [ ] 310-03 59 minyonun animasyonları ve özel yetenekleri; saldırı efektleri ve gerçek hasar eşleşmesi.
 - [ ] 310-04 Kolosus 2v2 boss görünürlüğü, senkronizasyonu ve hasar.
 ## P1 — Online ve ilerleme
-- [ ] 310-05 Kupa, ödül, sıralama: sunucu otoritesi, tek ödül, iki cihaz, hile koruması korunacak.
-- [ ] 310-06 Sancak/Bayrak savaşı ve sohbet: maç sonucu, dünya/özel sohbetin mevcut işlevleri.
+- [ ] 310-05 Kupa, ödül, sıralama: canlı sunucuda iki cihazla gerçek maç testi, sunucu otoritesi, tek ödül, hile koruması korunacak.
+- [ ] 310-06 Sancak/Bayrak savaşı ve sohbet: maç sonucu, dünya/özel sohbetin mevcut işlevleri canlı sunucuda iki cihazla test edilecek.
 - [ ] 310-07 Sandıklardan yalnızca açılmış minyon parçaları.
 - [ ] 310-08 Sezon bileti: yalnızca dört özel Mitik minyon; diğer minyonlar Kupa Yolu'na taşınacak. Mevcut kazanımlar korunacak.
 - [ ] 310-09 Etkinlik ödülleri.
@@ -17,7 +17,7 @@ Mevcut yayın ve oyuncu verileri değiştirilmeyecek. Sürüm ancak test kanıt�
 - [ ] 310-11 Google OAuth Android dönüşü ve iki cihazda hesap verisi koruma; Supabase ayarları kullanıcı tarafından yapıldı, cihaz testi bekliyor.
 ## P2 — Yayın
 - [ ] 310-12 Play Console uyarısı androidx.fragment:fragment:1.0.0; Gradle dependencyInsight ile kök bağımlılığı bul, uyumlu güncel kararlı sürüm, derleme/regresyon.
-- [ ] 310-13 Dokuz mod, 800x360, 740x360 ve diğer mevcut ekran boyutları, gerçek görsel denetim. Test raporu ve ekran görüntüleri.
+- [ ] 310-13 Dokuz oyun modunun başlangıçtan maç sonucuna ve ödül ekranına kadar tam maç testi; 800x360, 740x360 ve diğer mevcut ekran boyutları, gerçek görsel denetim. Test raporu ve ekran görüntüleri.
 - [ ] 310-14 Sürüm kodu 310, imza kimliği korunmuş Play AAB ve test APK; bundletool validate/apksigner; kullanıcı onayı olmadan yayın yok.
 ## Başlangıç incelemesi
 - v309 test/v309-combat.cjs 59 minyon için sabit koordinatlarda speed:0 ile attack(a,b) çağırıyor. Bu test doğrudan hasar/menzil kontrolü yapıyor ancak hareket sırasında karşılaşma ve hedef edinme hatasını kapsamıyor.
