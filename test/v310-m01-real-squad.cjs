@@ -142,7 +142,7 @@ window.af310AbilityAudit=(()=>{
   return {roster:()=>roster.map(id=>({id,name:HERO_INFO[id].name,ability:AF285_DEFS[id]?.name,group:AF285_DEFS[id]?.group,description:AF285_DEFS[id]?.desc})),
     begin(){window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;try{startGame('arena');}finally{window.__afVsPass=false;}if(af316Raf)cancelAnimationFrame(af316Raf);},
     groupSetup(team,lane){
-      this.begin();af285ResetBattleEffects();elapsed=10;enemyClock=0;eventClock=0;
+      window.__afSeed=0x310001;this.begin();af285ResetBattleEffects();elapsed=10;enemyClock=0;eventClock=0;af330State=0x310001;
       const type='af37_kilicli_asker',foe=team==='ally'?'enemy':'ally';
       units=[];
       const xs=af214SquadPlacement(type,lane,team==='ally'?.22:.78,team);
@@ -211,7 +211,7 @@ async function main(){
     for(let i=0;i<320;i++){
       const v=await page.evaluate(()=>window.af310AbilityAudit.groupAdvance());
       trace.push(v);
-      if(i===0||i%20===0||v.fx!==prev)await page.screenshot({path:path.join(out,label+'-'+String(i).padStart(3,'0')+'.png'),timeout:15000});
+      if(i===0||i%40===0||v.fx!==prev)await page.screenshot({path:path.join(out,label+'-'+String(i).padStart(3,'0')+'.png'),timeout:15000});
       prev=v.fx;
       if(v.fx>=2&&++after>=12)break;
     }
@@ -220,7 +220,9 @@ async function main(){
     const valid=trace.filter(v=>v.units.every(u=>u.vis&&u.rig));
     const minGap=valid.length?Math.min(...valid.map(v=>Math.abs(v.units[0].vis.x-v.units[1].vis.x))):null;
     const minYGap=valid.length?Math.min(...valid.map(v=>Math.abs(v.units[0].vis.y-v.units[1].vis.y))):null;
-    const stat={label,spawnCount:init.initial.length,initialX:init.xs,initialHP:init.initial.map(v=>v.hp),baseHP:init.initialStats.hp,baseAtk:init.initialStats.atk,actualAtk:final.units.map(v=>v.atk),minGap,minYGap,damage:10000-result.targetHP,fx:result.fx,rigFrames:valid.length,errors:result.errors};
+    const strikeFrames=trace.filter((v,i)=>v.fx>0&&v.fx!==(trace[i-1]?.fx||0));
+    const strikeDepth=strikeFrames.map(v=>({fx:v.fx,gap:Math.abs(v.units[0].vis.y-v.units[1].vis.y),px:v.units[0].vis.px,feet:v.units.map(u=>u.vis)}));
+    const stat={strikeDepth,label,spawnCount:init.initial.length,initialX:init.xs,initialHP:init.initial.map(v=>v.hp),baseHP:init.initialStats.hp,baseAtk:init.initialStats.atk,actualAtk:final.units.map(v=>v.atk),minGap,minYGap,damage:10000-result.targetHP,fx:result.fx,rigFrames:valid.length,errors:result.errors};
     cases.push({stat,result,trace});writeFileSync(path.join(out,'m01-real-squad.json'),JSON.stringify(cases,null,2));
     console.log('M01 real squad '+JSON.stringify(stat));
    }
