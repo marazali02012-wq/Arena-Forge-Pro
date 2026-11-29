@@ -4,7 +4,7 @@ from pathlib import Path
 import sys
 p=Path(sys.argv[1]) if len(sys.argv)>1 else Path(__file__).resolve().parents[1]/'app/src/main/assets/www/index.html'
 s=p.read_bytes()
-if b'/* AF310_M01_CLEAR_LABEL */' in s:
+if b'/* AF310_M01_CLEAR_LABEL:' in s:
     print('M01 label already applied');sys.exit(0)
 a=b'''AF285_VFX.label=function(f,p){
   const def=AF285_DEFS[f.card];if(!def)return;'''
