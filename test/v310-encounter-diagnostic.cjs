@@ -10,6 +10,13 @@ mkdirSync(out,{recursive:true});
 const marker='})();\n\n\n\n</script>\n<script id="v246HeroicHomeLayout">';
 const base=readFileSync(path.resolve(__dirname,'../app/src/main/assets/www/index.html'),'utf8');
 assert.equal(base.split(marker).length,2,'combat scope marker must be unique');
+// Save actual combat source (inspection only; redact embedded art data).
+const scripts = [...base.matchAll(/<script\b[^>]*>[\s\S]*?<\/script\s*>/gi)];
+const selected = scripts.filter(m => /data-bundled="afp_motor\.js"/.test(m[0].slice(0,200)) ||
+  /\bfunction\s+(?:attack|unitAttackRange|startGame|updateUnits|spawnUnit|tick)\s*\(/.test(m[0]) ||
+  (m[0].includes('AF59_SELECTED_IDS')&&m[0].includes('units')));
+writeFileSync(path.join(out,'combat-source-inspection.txt'),selected.map(m=>m[0].replace(/[A-Za-z0-9+/=]{1024,}/g,'REDACTED_ASSET')).join('\n\n'));
+assert.ok(selected.length,'no source selected');
 const probe = `
 window.af310EncounterProbe=(()=>{
   let ids=new WeakMap(),next=1, samples=[],active=false,last=-1;
@@ -27,7 +34,8 @@ window.af310EncounterProbe=(()=>{
   };
   return {
     start(){samples=[];last=-1;ids=new WeakMap();next=1;active=true;
-      window.__AFPQueueFallbackBypass=true;startGame('arena');requestAnimationFrame(capture);},
+      requestAnimationFrame(capture);},
+    state(){return {playing,elapsed,mode:gameMode,units:units.length};},
     stop(){active=false;return samples;}
   };
 })();
@@ -49,7 +57,22 @@ async function main(){
     await page.waitForFunction(()=>window.afp309BootReady===true&&!!window.af310EncounterProbe,{},{timeout:60000});
     const guest=page.getByText('Misafir olarak oyna',{exact:true});
     if(await guest.count()&&await guest.first().isVisible())await guest.first().click();
+    // Complete the visible intro rather than start a hidden match behind it.
+    const claim=page.getByText('AL VE SAVAŞA BAŞLA',{exact:true});
+    const skip=page.getByText(/ATLA\s*[›»]?$/);
+    for(let i=0;i<30;i++){
+      if(await claim.count()&&await claim.first().isVisible()){
+        await claim.first().click();break;
+      }
+      if(await skip.count()&&await skip.first().isVisible())await skip.first().click();
+      const st=await page.evaluate(()=>window.af310EncounterProbe.state());
+      if(st.playing&&st.elapsed>0&&!(await claim.count())&&i>5)break;
+      await page.waitForTimeout(1000);
+    }
+    await page.waitForFunction(()=>window.af310EncounterProbe.state().playing,{},{timeout:30000});
+    assert.equal(await claim.first().isVisible(),false,'tutorial reward still covers combat');
     await page.evaluate(()=>window.af310EncounterProbe.start());
+    await page.screenshot({path:path.join(out,'battle-start.png')});
     const commands=[];
     for(let i=0;i<45;i++){
       const lane=i%3;
@@ -66,23 +89,32 @@ async function main(){
       await page.waitForTimeout(1000);
     }
     const frames=await page.evaluate(()=>window.af310EncounterProbe.stop());
-    const crossings=[];
+    const crossings=[], order=new Map(), contacts=new Set(), seen=new Set();
+    let encounterFrames=0;
     for(let i=1;i<frames.length;i++){
       const a=frames[i-1],b=frames[i],before=new Map(a.units.map(u=>[u.id,u]));
+      let contact=false;
+      for(const u of b.units)seen.add(u.team+':'+u.type);
       for(const u of b.units.filter(u=>u.team==='ally')){
         for(const v of b.units.filter(v=>v.team==='enemy'&&v.lane===u.lane)){
           const p=before.get(u.id),q=before.get(v.id);
           if(!p||!q||p.lane!==u.lane||q.lane!==v.lane)continue;
-          if(p.x<q.x&&u.x>v.x||p.x>q.x&&u.x<v.x)
-            crossings.push({t:b.t,ally:u,enemy:v,previous:{ally:p,enemy:q}});
+          const key=u.id+':'+v.id+':'+u.lane;
+          const old=Math.sign(q.x-p.x),now=Math.sign(v.x-u.x);
+          const prior=old||order.get(key)||0;
+          if(prior&&now&&prior!==now)crossings.push({t:b.t,ally:u,enemy:v,previous:{ally:p,enemy:q}});
+          if(now)order.set(key,now);
+          if(Math.abs(u.x-v.x)<=Math.max(u.range,v.range)){contacts.add(key);contact=true;}
         }
       }
+      if(contact)encounterFrames++;
     }
-    writeFileSync(path.join(out,'trace.json'),JSON.stringify({frames,commands,crossings,errors}));
+    writeFileSync(path.join(out,'trace.json'),JSON.stringify({frames,commands,crossings,errors,coverage:{encounterFrames,contactPairs:contacts.size,types:[...seen]}}));
     assert.ok(frames.length>20,'real combat did not run: no usable evidence');
     assert.ok(commands.some(c=>c.ok),'no card played: encounter test inconclusive');
+    assert.ok(contacts.size>0,'no opposing units met in attack range');
     assert.deepEqual(errors,[]);
-    console.log(JSON.stringify({frames:frames.length,successfulPlays:commands.filter(c=>c.ok).length,crossingCandidates:crossings.length,
+    console.log(JSON.stringify({frames:frames.length,successfulPlays:commands.filter(c=>c.ok).length,crossingCandidates:crossings.length,encounterFrames,contactPairs:contacts.size,types:[...seen],
       note:'Crossings require review for legal dash/jump/pass-through abilities; diagnostic is not a fix.'}));
   }finally{await browser?.close();server.close();}
 }
