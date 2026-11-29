@@ -1,0 +1,51 @@
+name: M01 interrupted ability acceptance
+on:
+  workflow_dispatch:
+  push:
+    branches: ['experiment/v310-m01-kilicli']
+    paths:
+      - '.github/workflows/v310-m01-interrupt.yml'
+      - 'test/v310-m01-interrupt.cjs'
+permissions:
+  contents: read
+jobs:
+  final-motion:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore game and apply all M01 patches
+        run: |
+          if ! python3 tools/set-version.py 309 --check; then
+            python3 tools/recovery/restore-html.py
+            python3 onarim-v309/patch-html.py
+            python3 tools/set-version.py 309
+          fi
+          python3 tools/set-version.py 309 --check
+          python3 onarim-v310/patch-collision.py
+          python3 onarim-v310/patch-portal-collision.py
+          python3 onarim-v310/patch-fireball.py
+          python3 onarim-v310/patch-m01-sword.py
+          python3 onarim-v310/patch-m01-locomotion.py
+          python3 onarim-v310/patch-m01-formation.py
+          python3 onarim-v310/patch-m01-snapshot.py
+          python3 onarim-v310/patch-m01-label.py
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Check test syntax and prepare Chromium
+        run: |
+          node --check test/v310-m01-interrupt.cjs
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Existing M01 unit regression
+        run: node --test test/v310-m01-sword.test.cjs
+      - name: Run real ability interruption cases
+        run: node test/v310-m01-interrupt.cjs m01-interrupt-evidence
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: m01-interrupt-evidence
+          path: |
+            m01-interrupt-evidence/
+          if-no-files-found: warn
