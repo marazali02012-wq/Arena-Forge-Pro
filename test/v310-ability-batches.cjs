@@ -80,8 +80,8 @@ window.af310AbilityAudit=(()=>{
       const first=JSON.stringify(c.damage);af285Death(u);c.special.deathIdempotent=first===JSON.stringify(c.damage);
     }
     if(c.id==='af37_samuray'&&(u._af285CounterUntil||0)>elapsed&&!c.special.counterTriggered){
-      const e=units.find(v=>v.team!==u.team&&!af323IsShooter(v)&&v.hp>0);
-      if(e){af327DealDamage(u,e.atk,{source:e,team:e.team,kind:'hit'});c.special.counterTriggered=true;}
+      const e=units.filter(v=>v.team!==u.team&&!af323IsShooter(v)&&v.hp>0&&af285ValidTarget(u,v,unitAttackRange(v)+.025)).sort((a,b)=>Math.abs(a.x-u.x)-Math.abs(b.x-u.x))[0];
+      if(e){const hp=u.hp,enemyHP=e.hp;af327DealDamage(u,e.atk,{source:e,team:e.team,kind:'hit'});c.special.counterTriggered=true;c.special.counterDamage=enemyHP-e.hp;c.special.incomingDamage=hp-u.hp;c.special.incomingRaw=e.atk;}
     }
     if(c.id==='afn_sedef_pervane'&&(u._af285FanUntil||0)>elapsed&&!c.special.projectileTriggered){
       const e=units.find(v=>v.team!==u.team&&af323IsShooter(v));
@@ -104,6 +104,13 @@ window.af310AbilityAudit=(()=>{
       after.some(v=>{const before=c.before.find(b=>b.uid===v.uid);return !before?v.summon:JSON.stringify(v.flags)!==JSON.stringify(before.flags)||v.hp!==before.hp||v.shield!==before.shield||v.x!==before.x||v.dots.length!==before.dots.length;});
     if(!casts&&!idIsDeath(c.id))c.issues.push('NO_CAST_IN_FIXTURE');
     if(!evidence)c.issues.push('NO_OBSERVED_EFFECT');
+    if(c.id==='af37_samuray'&&(!c.special.counterTriggered||!(c.special.counterDamage>0)||!(c.special.incomingDamage<c.special.incomingRaw)))c.issues.push('COUNTER_EFFECT_NOT_PROVEN');
+    if(c.id==='afn_sedef_pervane'&&(!c.special.projectileTriggered||!(c.stats.deflected>0)))c.issues.push('DEFLECTION_NOT_PROVEN');
+    if(c.id==='afn_kapi_ustasi'&&!(c.special.portalAfter>c.special.portalBefore))c.issues.push('PORTAL_REPAIR_NOT_PROVEN');
+    if(['afn_sicrayan_kocbasi','afn_bulut_dalgici','afn_alize_bicakli','afn_toprak_yarici','af37_golge_suikastci'].includes(c.id)){
+      const before=c.before.find(v=>v.uid===u.uid),actual=after.find(v=>v.uid===u.uid);
+      if(!before||!actual||Math.abs(actual.x-before.x)<.001||!(c.stats.damage>0))c.issues.push('SPECIAL_TRAVEL_OR_DAMAGE_NOT_PROVEN');
+    }
     // A non-empty effect signal is preliminary, not proof of every effect coefficient or targeting rule.
     if(!c.fx.length&&!idIsDeath(c.id))c.issues.push('NO_ABILITY_VISUAL_EVENT');
     if(c.phases.some(p=>p.targetLane!=null&&p.targetLane!==c.lane))c.issues.push('CROSS_LANE_TARGET_REVIEW');
@@ -130,8 +137,12 @@ async function main(){
   await page.route(/https?:\/\/(?!127\.0\.0\.1)/,r=>r.abort());
   await page.goto('http://127.0.0.1:'+server.address().port,{waitUntil:'load',timeout:120000});
   await page.waitForFunction(()=>window.afp309BootReady===true&&!!window.af310AbilityAudit,{},{timeout:60000});
-  const guest=page.getByText('Misafir olarak oyna',{exact:true});if(await guest.count()&&await guest.first().isVisible())await guest.first().click();
+  const guest=page.locator('button[data-act="guest"]');
+  await guest.first().waitFor({state:'visible',timeout:30000});
+  await guest.first().click();
+  await guest.first().waitFor({state:'hidden',timeout:30000});
   await page.evaluate(()=>window.af310AbilityAudit.begin());
+  await page.waitForFunction(()=>!Array.from(document.querySelectorAll('button[data-act="guest"]')).some(e=>e.getBoundingClientRect().width>0&&getComputedStyle(e).visibility!=='hidden'),{},{timeout:30000});
   const roster=await page.evaluate(()=>window.af310AbilityAudit.roster());
   assert.equal(roster.length,59);assert.equal(new Set(roster.map(r=>r.id)).size,59);
   assert.ok(roster.every(r=>r.ability&&r.description));
@@ -153,6 +164,7 @@ async function main(){
       });
       if(!captured&&(signal.phase===2||signal.death)){
        await page.evaluate(()=>window.af310AbilityAudit.render());
+       await guest.first().waitFor({state:'hidden',timeout:10000});
        await page.screenshot({path:path.join(out,entry.id+'-'+size+'v'+size+'-cast.png'),timeout:10000});
        captured=true;
       }
