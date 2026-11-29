@@ -1,0 +1,40 @@
+name: v310 combat diagnosis
+on:
+  workflow_dispatch:
+  push:
+    branches: ['repair/v310']
+    paths:
+      - '.github/workflows/v310-combat-diagnosis.yml'
+      - 'test/v310-encounter-diagnostic.cjs'
+permissions:
+  contents: read
+jobs:
+  encounter:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore verified 309 baseline
+        run: |
+          if ! python3 tools/set-version.py 309 --check; then
+            python3 tools/recovery/restore-html.py
+            python3 onarim-v309/patch-html.py
+            python3 tools/set-version.py 309
+          fi
+          python3 tools/set-version.py 309 --check
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Syntax check and prepare browser
+        run: |
+          node --check test/v310-encounter-diagnostic.cjs
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Capture real combat traces
+        run: node test/v310-encounter-diagnostic.cjs v310-combat-evidence
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v310-combat-evidence
+          path: v310-combat-evidence/
+          if-no-files-found: warn
