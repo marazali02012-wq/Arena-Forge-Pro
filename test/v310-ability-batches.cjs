@@ -210,7 +210,7 @@ async function main(){
     return;
   }
   const results=[];
-  for(let g=g<batches.length;g++){
+  for(let g=0;g<batches.length;g++){
    for(const entry of batches[g])for(const size of [2,3]){
     const options={id:entry.id,size,side:size===2?'ally':'enemy',lane:g%3};
     try{
