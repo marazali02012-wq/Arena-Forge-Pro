@@ -124,3 +124,10 @@ Kılıçlı Asker kartı iki birlik çıkarır; Yan Yana yakındaki dostla aynı
 ### M01 — 02.12.2026 yeniden doğrulama
 - CI 46319741518, job 141524837511: başarı; ham logda iki takım × üç koridor × üç kesinti türü = 18/18 kayıt. Hazırlıkta sersemletme: 0 hasar/efekt; ilk kesik sonrası partner sersemletme veya hedef ölümü: yalnız ilk 15 hasar ve tek efekt, gecikmiş ikinci darbe yok. Artifact 15333232905; görseller bu oturumda yeniden incelenmedi.
 - M01 açık (0/59 kesin kabul): dört birimin temasında silüet örtüşmesi, fiziksel telefon ve canlı online kabulü açık. Bir sonraki adım örtüşmenin gerçek karelerde ölçülmesi ve yalnız görsel/yerleşim kaynaklıysa savaş dengesini bozmadan giderilmesi; ardından aynı regresyonlar. M02 başlamadı. Ana dal, HTML, canlı servisler ve APK/AAB değiştirilmedi.
+
+### M01 — genişletilmiş görsel dizilim ve regresyon (02.12.2026)
+- fd76bb822669a01734919912ec7625ba6ba8ca0c: M01 grup üyesi görsel derinlik sınırları px*.24/g*.16 → px*.30/g*.20 (%25). Savaş koordinatları ve kuralları değişmedi.
+- CI 46753288831, 46753288801, 46753288817, 46753288830 başarıyla tamamlandı. Karşılıklı hareketli savaş artifact 15543259619: 6/6 (800/740×360, üç koridor); 1356 derinlik örneği, minimum 25.16694–26.57952 CSS px; 1770 rakipli hareket, izinsiz geçiş 0, JS hatası 0; iki takım hasarı önceki referansla eşit (100/112), ölüm ve çift kesik mevcut.
+- Önceki ve yeni artifact 15333645642 / 15543259619 gerçek 86/89/107/119 kareleri üç koridorda yakın plan karşılaştırıldı: ayak derinliği daha ayrık, dört birimin teması sırasında silüetler kısmen örtüşüyor. Tam görsel ayrışma iddia edilmez. Normal yakın dövüş temasını bozmak için simülasyon menzili artırılmayacak.
+- Entegre CI atomik uygulama, rollback, dokunmatik, snapshot ve temel saldırı regresyon adımlarını başarıyla tamamladı. Son görsel yama değişimlerinde GL/2D renderer ve kesinti testlerinin de otomatik tetiklenmesi eklendi; yeni CI sonucu henüz doğrulanmadı.
+- Fiziksel Android/gerçek online kabulü yok. M01 açık, M02 başlamadı. Ana dal, APK/AAB ve canlı servisler korunuyor.

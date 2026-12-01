@@ -6,6 +6,8 @@ on:
     paths:
       - '.github/workflows/v310-m01-interrupt.yml'
       - 'test/v310-m01-interrupt.cjs'
+      - 'onarim-v310/patch-m01-*.py'
+      - 'onarim-v310/apply-m01.py'
 permissions:
   contents: read
 jobs:
