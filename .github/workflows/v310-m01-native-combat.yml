@@ -1,4 +1,4 @@
-name: M01 Android WebView combat QA
+name: M01 Android WebView R3 arena combat QA
 on:
   workflow_dispatch:
   push:
@@ -7,6 +7,7 @@ on:
       - '.github/workflows/v310-m01-native-combat.yml'
       - 'test/v310-m01-native-combat.cjs'
       - 'test/webview-cdp-qa.cjs'
+      - 'onarim-v310/patch-arena-safe-trial.py'
 permissions:
   contents: read
 concurrency:
@@ -31,6 +32,8 @@ jobs:
           python3 onarim-v310/patch-portal-collision.py
           python3 onarim-v310/patch-fireball.py
           python3 onarim-v310/apply-m01.py
+          python3 onarim-v310/patch-arena-safe-trial.py app/src/main/assets/www/index.html "$RUNNER_TEMP/arena-r3.html"
+          cp "$RUNNER_TEMP/arena-r3.html" app/src/main/assets/www/index.html
           python3 - <<'PY'
           from pathlib import Path
           p=Path('app/build.gradle')
