@@ -35,9 +35,16 @@ if(process.argv.includes('--prepare')){
 const {chromium}=require('playwright');
 const adb=(...args)=>execFileSync('adb',args,{encoding:'utf8',timeout:30000}).trim();
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+const stage=(name)=>{const line=new Date().toISOString()+' '+name;console.log(line);fs.appendFileSync(path.join(out,'stages.log'),line+'\n');};
+async function bounded(name,operation,ms=30000){
+  let timer;
+  try{return await Promise.race([Promise.resolve().then(operation),new Promise((_,reject)=>{timer=setTimeout(()=>reject(Error('QA deadline: '+name+' ('+ms+'ms)')),ms);})]);}
+  finally{clearTimeout(timer);}
+}
 const snap=(name)=>{fs.writeFileSync(path.join(out,name+'.png'),execFileSync('adb',['exec-out','screencap','-p'],{timeout:30000,maxBuffer:8*1024*1024}));};
 async function main(){
   fs.mkdirSync(out,{recursive:true});
+  stage('install APK');
   adb('install',path.join(root,'app/build/outputs/apk/debug/app-debug.apk'));
   adb('shell','wm','density','160');
   adb('shell','wm','size','360x800');
@@ -48,6 +55,7 @@ async function main(){
   let pid='';
   for(let i=0;i<60;i++){try{pid=adb('shell','pidof',app).split(/\s+/)[0];if(/^\d+$/.test(pid))break;}catch{}await sleep(500);}
   assert.match(pid,/^\d+$/);
+  stage('ADB CDP socket pid='+pid);
   const port=adb('forward','tcp:0','localabstract:webview_devtools_remote_'+pid);
   assert.match(port,/^\d+$/);
   let browser;
@@ -56,36 +64,43 @@ async function main(){
     const endpoint='http://127.0.0.1:'+port;
     for(let i=0;i<60&&!browser;i++){try{browser=await chromium.connectOverCDP(endpoint,{timeout:3000});}catch{await sleep(500);}}
     assert.ok(browser,'WebView CDP not reachable');
+    stage('CDP connected');
     let page;
     for(let i=0;i<60&&!page;i++){page=browser.contexts().flatMap(c=>c.pages()).find(p=>p.url().includes('/assets/www/index.html'));if(!page)await sleep(500);}
     assert.ok(page,'Native game WebView not found');
+    stage('game WebView found');
     page.on('pageerror',e=>errors.push(String(e)));
     page.on('console',m=>{if(/\[AF285\].*(etki|hata)|savaş döngüsü hatası/i.test(m.text()))errors.push(m.text());});
     await page.waitForFunction(()=>window.afp309BootReady===true&&!!window.af310AbilityAudit,{},{timeout:90000});
-    await page.evaluate(()=>localStorage.setItem('afpFtueOffV1','1'));
+    stage('game boot ready');
+    await bounded('tutorial flag',()=>page.evaluate(()=>localStorage.setItem('afpFtueOffV1','1')));
     const guest=page.locator('button[data-act="guest"]').first();
     await guest.waitFor({state:'visible',timeout:45000});
-    await guest.click();
+    stage('guest visible');
+    await guest.click({timeout:30000});
     await guest.waitFor({state:'hidden',timeout:45000});
-    await page.evaluate(()=>window.af310AbilityAudit.begin());
+    stage('guest entered');
+    await bounded('begin fixture',()=>page.evaluate(()=>window.af310AbilityAudit.begin()));
     await page.waitForFunction(()=>window.af310AbilityAudit.sceneReady(),{},{timeout:60000});
     for(const width of [800,740]){
       adb('shell','wm','size','360x'+width);
       await page.waitForFunction(w=>Math.abs(innerWidth-w)<=2&&Math.abs(innerHeight-360)<=2,width,{timeout:30000});
       for(const lane of [0,1,2]){
         const label=width+'-'+lane;
-        const initial=await page.evaluate(l=>window.af310AbilityAudit.duelSetup(l),lane);
+        stage('scenario '+label);
+        const initial=await bounded(label+' setup',()=>page.evaluate(l=>window.af310AbilityAudit.duelSetup(l),lane));
         assert.equal(initial.length,4);
         await page.waitForFunction(()=>window.af310AbilityAudit.sceneReady(),{},{timeout:60000});
         const trace=[];let priorFx=0,priorFallen=0,finishedAt=-1;
         for(let i=0;i<600;i++){
-          const v=await page.evaluate(()=>window.af310AbilityAudit.duelStep());trace.push(v);
+          const v=await bounded(label+' frame '+i,()=>page.evaluate(()=>window.af310AbilityAudit.duelStep()),15000);trace.push(v);
+          if(i%50===0)stage(label+' frame '+i+' fx='+v.fx+' fallen='+v.fallen);
           if(i===0||i===40||v.fx!==priorFx||v.fallen!==priorFallen){await sleep(120);snap(label+'-'+String(i).padStart(3,'0'));}
           priorFx=v.fx;priorFallen=v.fallen;
           if(finishedAt<0&&Object.values(v.rows).some(rows=>rows.every(u=>!u.alive)))finishedAt=i;
           if(finishedAt>=0&&i-finishedAt>=30)break;
         }
-        const result=await page.evaluate(()=>window.af310AbilityAudit.duelResult());
+        const result=await bounded(label+' result',()=>page.evaluate(()=>window.af310AbilityAudit.duelResult()));
         const start=trace[0];
         const moved=Object.fromEntries(['ally','enemy'].map(team=>[team,trace.some(v=>v.rows[team].some((u,i)=>Math.abs(u.x-start.rows[team][i].x)>.05))]));
         const damage=Object.fromEntries(['ally','enemy'].map(team=>[team,Math.max(...trace.map(v=>v.rows[team].reduce((sum,u)=>sum+Math.max(0,56-u.hp),0)))]));
@@ -103,8 +118,8 @@ async function main(){
   }finally{
     fs.writeFileSync(path.join(out,'page-errors.json'),JSON.stringify(errors));
     fs.writeFileSync(path.join(out,'android-runtime.txt'),adb('logcat','-d','-s','AndroidRuntime:F'));
-    try{await browser?.close();}catch{}
+    try{await bounded('disconnect CDP',()=>browser?.close(),5000);}catch{}
     try{adb('forward','--remove','tcp:'+port);}catch{}
   }
 }
-main().catch(e=>{console.error(e);process.exitCode=1;});
+main().catch(e=>{console.error(e);try{stage('FAIL '+String(e));fs.writeFileSync(path.join(out,'failure.txt'),String(e.stack||e));snap('failure');}catch{}process.exit(1);});
