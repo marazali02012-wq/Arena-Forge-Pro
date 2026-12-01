@@ -31,6 +31,7 @@ def compare(before, after):
         assert len(left['trace']) == len(right['trace']) == a['frames']
         gaps = [[], []]
         matches = 0
+        ratios, center_drifts = [], []
         for x, y in zip(left['trace'], right['trace']):
             assert all(x[k] == y[k] for k in ('t', 'fx', 'fallen'))
             for team in ('ally', 'enemy'):
@@ -42,6 +43,14 @@ def compare(before, after):
                     if u['vis']:
                         assert math.isclose(u['vis']['x'], v['vis']['x'], abs_tol=1e-8, rel_tol=0)
                         matches += 1
+                if all(p['alive'] and p['rig'] and p['vis'] for row in rows for p in row):
+                    old, new = [abs(row[0]['vis']['y'] - row[1]['vis']['y']) for row in rows]
+                    ratio = new / old
+                    drift = abs(sum(p['vis']['y'] for p in rows[0])/2 - sum(p['vis']['y'] for p in rows[1])/2)
+                    assert 1.249 <= ratio <= 1.251, ('formation width ratio', a['label'], ratio)
+                    assert drift <= 1e-8, ('formation center drift', a['label'], drift)
+                    ratios.append(ratio)
+                    center_drifts.append(drift)
                 for i, row in enumerate(rows):
                     if all(u['alive'] and u['vis'] and u['rig'] for u in row):
                         gaps[i].append(abs(row[0]['vis']['y'] - row[1]['vis']['y']))
@@ -49,8 +58,10 @@ def compare(before, after):
         assert all(math.isfinite(g) for values in gaps for g in values)
         assert min(gaps[1]) >= 24
         assert min(gaps[1]) >= min(gaps[0])
+        assert len(ratios) == len(gaps[0])
         result.append({'label': a['label'], 'frames': a['frames'], 'visible_x_matches': matches,
-                       'depth_samples': len(gaps[0]), 'before_min': min(gaps[0]), 'after_min': min(gaps[1])})
+                       'depth_samples': len(gaps[0]), 'before_min': min(gaps[0]), 'after_min': min(gaps[1]),
+                       'ratio_min': min(ratios), 'ratio_max': max(ratios), 'center_drift_max': max(center_drifts)})
     return {'gameplay_equal': True, 'cases': result,
             'frames': sum(c['frames'] for c in result),
             'visible_x_matches': sum(c['visible_x_matches'] for c in result),
