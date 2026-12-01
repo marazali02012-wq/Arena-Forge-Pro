@@ -33,9 +33,31 @@ async function main(){
    await page.waitForFunction(()=>window.af310AbilityAudit.sceneReady(),{},{timeout:45000});
    const g=await page.evaluate(k=>window.af310ArenaTrialQA.geometry(k),key);
    const label=variant+'-'+width+'-'+key;
-   // sceneReady checks the cache, not whether Chromium presented the composited frame.
+   // The controlled fixture cancels the game RAF. Loading can finish asynchronously
+   // after the first draw; explicitly paint and check actual pixels, not cache flags.
+   // Preserve initial unready evidence and duration; never accept a blank capture.
+   const paintStart=Date.now();
+   const paint=await page.evaluate(()=>{
+     const c=document.getElementById('game'),p=document.createElement('canvas');
+     p.width=96;p.height=32;const g=p.getContext('2d',{willReadFrequently:true});
+     const measure=()=>{g.drawImage(c,c.width*.15,c.height*.30,c.width*.70,c.height*.27,0,0,96,32);
+       const d=g.getImageData(0,0,96,32).data;let dark=0;const colors=new Set();
+       for(let i=0;i<d.length;i+=4){if(Math.max(d[i],d[i+1],d[i+2])<30||d[i+3]===0)dark++;colors.add((d[i]<<16)|(d[i+1]<<8)|d[i+2]);}
+       return {dark:dark/(96*32),colors:colors.size};};
+     return measure();
+   });
+   if(paint.dark>=.8||paint.colors<=100)await page.screenshot({path:out+'/'+label+'-initial-unready.jpg',type:'jpeg'});
+   await page.waitForFunction(()=>{
+     window.af310AbilityAudit.sceneReady();
+     const c=document.getElementById('game'),p=document.createElement('canvas');p.width=96;p.height=32;
+     const g=p.getContext('2d',{willReadFrequently:true});g.drawImage(c,c.width*.15,c.height*.30,c.width*.70,c.height*.27,0,0,96,32);
+     const d=g.getImageData(0,0,96,32).data;let dark=0;const colors=new Set();
+     for(let i=0;i<d.length;i+=4){if(Math.max(d[i],d[i+1],d[i+2])<30||d[i+3]===0)dark++;colors.add((d[i]<<16)|(d[i+1]<<8)|d[i+2]);}
+     return dark/(96*32)<.8&&colors.size>100;
+   },{},{timeout:15000});
    await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
    await page.screenshot({path:out+'/'+label+'.png'});
+   g.paint={initial:paint,waitMs:Date.now()-paintStart};
    records.push({label,...g,errors:[...errors]});
    if(key==='aftower0'){
      for(let i=0;i<120;i++){const v=await page.evaluate(()=>window.af310AbilityAudit.duelStep());if([40,86,89,107,119].includes(i))await page.screenshot({path:out+'/'+label+'-combat-'+i+'.png'});if(i===119)records.at(-1).combat=v;}
