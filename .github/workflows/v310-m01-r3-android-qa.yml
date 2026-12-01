@@ -104,6 +104,8 @@ jobs:
         with:
           name: M01-R3-QA-APK
           path: artifacts
+      - name: Verify downloaded R3 APK before boot
+        run: test -s artifacts/ArenaForgePro_M01_R3_QA.apk
       - name: Enable KVM when available
         run: |
           if [[ -e /dev/kvm ]]; then
@@ -118,7 +120,7 @@ jobs:
           arch: x86_64
           target: google_apis
           emulator-boot-timeout: 420
-          script: bash test/android-smoke-m01.sh
+          script: bash test/android-smoke-m01-r3.sh
       - uses: actions/upload-artifact@v4
         if: always()
         with:
