@@ -15,6 +15,10 @@ Mevcut yayın ve oyuncu verileri değiştirilmeyecek. Sürüm ancak test kanıt�
 - [ ] 310-09 Etkinlik ödülleri.
 - [ ] 310-10 Ödüllü reklam: sandık süresi 30 dakika azalacak; ödül doğrulaması olmadan süre değişmeyecek.
 - [ ] 310-11 Google OAuth Android dönüşü ve iki cihazda hesap verisi koruma; Supabase ayarları kullanıcı tarafından yapıldı, cihaz testi bekliyor.
+## P1 ek — Google Play ödeme ve özel minyon kostümleri (02.12.2026)
+- [ ] 310-15 Mevcut ödeme altyapısını denetle; güncel uyumlu Google Play Billing entegrasyonu, Play Console ödeme profili ve ürün tanımları, sunucuda satın alma doğrulama ve tekil hak kaydı, iade/iptal ve yeniden kurulumda satın alınan kostümleri geri yükleme. Gerçek satıştan önce lisans testçisiyle test.
+- [ ] 310-16 Mevcut minyonlara özel ücretli kozmetik kostüm sistemi. İlk aday M01; orijinal portre, savaş sprite/rig, animasyon, efekt, yön ve boyut uyumu, mağaza önizleme, kuşan/çıkar ve rakip cihazda doğru kostüm gösterimi. Can/hasar/hız/yetenek dengesini değiştirme. Ürün sayısı, fiyat ve görsel tasarım kesinleşmedi; öneriler kullanıcı onayına tabi. Satın alma doğrulanmadan kilit açma.
+- Sıra kuralı: M01 mevcut savaş kabulü bitmeden yeni iş kalemine geçme; ödeme ve kostüm işleri yayın öncesi kabul listesinde. Ana dal, canlı ödeme, gerçek ürün fiyatları ve mevcut kullanıcı verileri değiştirilmeyecek.
 ## P2 — Yayın
 - [ ] 310-12 Play Console uyarısı androidx.fragment:fragment:1.0.0; Gradle dependencyInsight ile kök bağımlılığı bul, uyumlu güncel kararlı sürüm, derleme/regresyon.
 - [ ] 310-13 Dokuz oyun modunun başlangıçtan maç sonucuna ve ödül ekranına kadar tam maç testi; 800x360, 740x360 ve diğer mevcut ekran boyutları, gerçek görsel denetim. Test raporu ve ekran görüntüleri.
