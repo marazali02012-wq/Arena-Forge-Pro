@@ -68,9 +68,40 @@ def compare(before, after):
             'depth_samples': sum(c['depth_samples'] for c in result)}
 
 
+def negative_tests(before, after):
+    """Ensure the acceptance gate rejects deliberately corrupted copies of real traces."""
+    from copy import deepcopy
+    mutations = {
+        'hp': lambda c: c[0]['trace'][0]['rows']['ally'][0].__setitem__('hp', 1),
+        'x': lambda c: c[0]['trace'][0]['rows']['ally'][0].__setitem__('x', .99),
+        'phase': lambda c: c[0]['trace'][0]['rows']['ally'][0].__setitem__('phase', 999),
+        'alive': lambda c: c[0]['trace'][0]['rows']['ally'][0].__setitem__('alive', False),
+        'depth': lambda c: c[0]['trace'][0]['rows']['ally'][0]['vis'].__setitem__('y', c[0]['trace'][0]['rows']['ally'][1]['vis']['y']),
+        'center': lambda c: [u['vis'].__setitem__('y', u['vis']['y'] + 2) for u in c[0]['trace'][0]['rows']['ally']],
+        'crossing': lambda c: c[0]['stat']['crossings'].append({'test': True}),
+        'frame_count': lambda c: c[0]['trace'].pop(),
+    }
+    rejected = []
+    for name, mutate in mutations.items():
+        candidate = deepcopy(after)
+        mutate(candidate)
+        try:
+            compare(before, candidate)
+        except AssertionError:
+            rejected.append(name)
+        else:
+            raise AssertionError('Undetected corruption: ' + name)
+    return rejected
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('before', type=Path)
     parser.add_argument('after', type=Path)
+    parser.add_argument('--negative-tests', action='store_true')
     args = parser.parse_args()
-    print(json.dumps(compare(load(args.before), load(args.after)), indent=2))
+    before, after = load(args.before), load(args.after)
+    result = compare(before, after)
+    if args.negative_tests:
+        result['mutation_rejections'] = negative_tests(before, after)
+    print(json.dumps(result, indent=2))
