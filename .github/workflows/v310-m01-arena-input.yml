@@ -1,0 +1,46 @@
+name: M01 arena input acceptance
+on:
+  workflow_dispatch:
+  push:
+    branches: ['experiment/v310-m01-kilicli']
+    paths:
+      - '.github/workflows/v310-m01-arena-input.yml'
+      - 'test/v310-m01-spell-input.cjs'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  input:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [baseline, candidate]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Prepare verified source and isolated arena candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 46757655903 -n M01-QA-APK -R "$GITHUB_REPOSITORY" -D arena-trial
+          unzip -p arena-trial/ArenaForgePro_M01_QA.apk assets/www/index.html > arena-trial/baseline.html
+          python3 onarim-v310/patch-arena-safe-trial.py arena-trial/baseline.html arena-trial/candidate.html
+          mkdir -p app/src/main/assets/www
+          cp arena-trial/${{ matrix.variant }}.html app/src/main/assets/www/index.html
+          node --check test/v310-m01-spell-input.cjs
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install --with-deps chromium
+      - name: Actual card touchscreen drag regression
+        run: node test/v310-m01-drag-final.cjs input-evidence/cards
+      - name: Actual spell tap and drag, lane, effect and cooldown
+        if: ${{ !cancelled() }}
+        run: node test/v310-m01-spell-input.cjs input-evidence/spells
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: M01-input-${{ matrix.variant }}
+          path: input-evidence/
