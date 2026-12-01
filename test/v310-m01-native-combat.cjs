@@ -82,12 +82,40 @@ async function main(){
     assert.ok(bootReady,'native cold boot deadline: '+bootLast);
     stage('game boot ready');
     await bounded('tutorial flag',()=>page.evaluate(()=>localStorage.setItem('afpFtueOffV1','1')));
-    const guestVisible=()=>{const e=document.querySelector('button[data-act="guest"]');if(!e)return false;const r=e.getBoundingClientRect();return r.width>0&&r.height>0&&getComputedStyle(e).visibility!=='hidden'&&getComputedStyle(e).display!=='none';};
-    await page.waitForFunction(guestVisible,undefined,{timeout:45000});
-    stage('guest visible');
-    const tap=await page.evaluate(()=>{const r=document.querySelector('button[data-act="guest"]').getBoundingClientRect();return {x:Math.round((r.left+r.width/2)*devicePixelRatio),y:Math.round((r.top+r.height/2)*devicePixelRatio)};});
+    // Locate the actual Android accessibility button; do not rely on a stale DOM
+    // node or assume fixed coordinates. Earlier native boot XML exposes this node.
+    function guestNode(xml){
+      const nodes=xml.match(/<node\b[^>]*>/g)||[];
+      return nodes.find(n=>/text="Misafir olarak oyna[^"]*"/.test(n)&&n.includes('class="android.widget.Button"')&&n.includes('clickable="true"')&&n.includes('enabled="true"'));
+    }
+    const guestDeadline=Date.now()+45000;
+    let tap=null;
+    while(Date.now()<guestDeadline){
+      try{
+        adb('shell','uiautomator','dump','/sdcard/m01-guest.xml');
+        const xml=adb('shell','cat','/sdcard/m01-guest.xml');
+        fs.writeFileSync(path.join(out,'guest-before.xml'),xml);
+        const node=guestNode(xml),bounds=node?.match(/bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/);
+        if(bounds){const [,l,t,r,b]=bounds.map(Number);if(r>l&&b>t){tap={x:Math.round((l+r)/2),y:Math.round((t+b)/2)};break;}}
+      }catch(e){stage('guest accessibility probe '+String(e));}
+      await sleep(500);
+    }
+    assert.ok(tap,'Android accessibility guest button missing');
+    stage('guest accessibility tap '+JSON.stringify(tap));snap('guest-before');
     adb('shell','input','tap',String(tap.x),String(tap.y));
-    await page.waitForFunction(()=>{const e=document.querySelector('button[data-act="guest"]');if(!e)return true;const r=e.getBoundingClientRect();return !r.width||!r.height||getComputedStyle(e).visibility==='hidden'||getComputedStyle(e).display==='none';},undefined,{timeout:45000});
+    let guestGone=false;
+    const exitDeadline=Date.now()+45000;
+    while(Date.now()<exitDeadline){
+      try{
+        adb('shell','uiautomator','dump','/sdcard/m01-guest.xml');
+        const xml=adb('shell','cat','/sdcard/m01-guest.xml');
+        fs.writeFileSync(path.join(out,'guest-after.xml'),xml);
+        if(!guestNode(xml)){guestGone=true;break;}
+      }catch(e){stage('guest exit probe '+String(e));}
+      await sleep(500);
+    }
+    assert.ok(guestGone,'guest login remains visible after actual tap');
+    snap('guest-after');
     stage('guest entered');
     await bounded('begin fixture',()=>page.evaluate(()=>window.af310AbilityAudit.begin()));
     await page.waitForFunction(()=>window.af310AbilityAudit.sceneReady(),{},{timeout:60000});
