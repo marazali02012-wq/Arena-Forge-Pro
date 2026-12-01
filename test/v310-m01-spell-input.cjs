@@ -45,7 +45,7 @@ async function main(){
  const browser=await chromium.launch({args:['--no-sandbox']});const cases=[],errors=[];
  try{
   const page=await browser.newPage({viewport:{width:800,height:360},hasTouch:true});
-  page.on('pageerror',e=>errors.push(String(e)));page.on('console',m=>{if(/yetenek çözümlenemedi|savaş döngüsü hatası/i.test(m.text()))errors.push(m.text());});
+  page.on('pageerror',e=>errors.push(String(e)));page.on('console',m=>{if(/yetenek çözümlenemedi|büyü çözümlenemedi|savaş döngüsü hatası/i.test(m.text()))errors.push(m.text());});
   await page.addInitScript(()=>localStorage.setItem('afpFtueOffV1','1'));
   await page.route(/https?:\/\/(?!127\.0\.0\.1)/,r=>r.abort());
   await page.goto('http://127.0.0.1:'+server.address().port,{waitUntil:'load',timeout:120000});
@@ -87,7 +87,12 @@ async function main(){
     assert.equal(resolved.casts,1,label);assert.equal(resolved.gold,init.gold,label);
     await page.screenshot({path:out+'/'+label+'-resolved.png'});
     // No second cast while the same spell is cooling down.
-    await btn.tap();const blocked=await page.evaluate(()=>window.af310AbilityAudit.spellState());
+    // The actual cooldown button advertises aria-disabled; locator.tap waits
+    // for enabled and never sends a touch. Use physical touchscreen coordinates.
+    assert.equal(await btn.getAttribute('aria-disabled'),'true',label+' cooldown accessibility');
+    const cooling=await btn.boundingBox();assert.ok(cooling);
+    await page.touchscreen.tap(cooling.x+cooling.width/2,cooling.y+cooling.height/2);
+    const blocked=await page.evaluate(()=>window.af310AbilityAudit.spellState());
     assert.equal(blocked.armed,-1,label);assert.equal(blocked.casts,1,label);
     await page.evaluate(()=>window.af310AbilityAudit.spellEnd());
     console.log('spell acceptance '+label);
