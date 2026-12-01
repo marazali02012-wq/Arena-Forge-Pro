@@ -1,0 +1,127 @@
+name: M01 isolated Android R3 QA APK
+on:
+  workflow_dispatch:
+  push:
+    branches: ['experiment/v310-m01-kilicli']
+    paths:
+      - '.github/workflows/v310-m01-r3-android-qa.yml'
+      - 'test/android-smoke-m01-r3.sh'
+permissions:
+  contents: read
+concurrency:
+  group: m01-r3-android-qa
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.repository == 'marazali02012-wq/Arena-Forge-Pro' && github.ref == 'refs/heads/experiment/v310-m01-kilicli'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare verified v309 baseline and tested M01 patches
+        run: |
+          if ! python3 tools/set-version.py 309 --check; then
+            python3 tools/recovery/restore-html.py
+            python3 onarim-v309/patch-html.py
+            python3 tools/set-version.py 309
+          fi
+          python3 tools/set-version.py 309 --check
+          python3 onarim-v310/patch-collision.py
+          python3 onarim-v310/patch-portal-collision.py
+          python3 onarim-v310/patch-fireball.py
+          python3 onarim-v310/apply-m01.py
+          python3 onarim-v310/patch-arena-safe-trial.py app/src/main/assets/www/index.html "$RUNNER_TEMP/arena-r3.html"
+          cp "$RUNNER_TEMP/arena-r3.html" app/src/main/assets/www/index.html
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('app/build.gradle')
+          s=p.read_text()
+          a='applicationIdSuffix ".v${appVersionCode}test"'
+          assert s.count(a)==1
+          s=s.replace(a,'applicationIdSuffix ".m01r3qa"')
+          a="versionNameSuffix '-test'"
+          assert s.count(a)==1
+          p.write_text(s.replace(a,"versionNameSuffix '-M01-R3-QA'"))
+          PY
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Use runner Android SDK without obsolete tools package
+        run: |
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          test -d "$sdk"
+          sdkbin="$(find "$sdk/cmdline-tools" -type f -name sdkmanager | sort -V | tail -n 1)"
+          test -x "$sdkbin"
+          echo "ANDROID_HOME=$sdk" >> "$GITHUB_ENV"
+          echo "ANDROID_SDK_ROOT=$sdk" >> "$GITHUB_ENV"
+          dirname "$sdkbin" >> "$GITHUB_PATH"
+          echo "$sdk/platform-tools" >> "$GITHUB_PATH"
+          "$sdkbin" --version
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build debug APK only
+        run: |
+          sdkmanager "platforms;android-36" "build-tools;36.0.0" "platform-tools"
+          bash gradlew --no-daemon :app:assembleDebug
+      - name: Verify package isolation, signature and embedded HTML
+        run: |
+          mkdir -p artifacts
+          cp app/build/outputs/apk/debug/app-debug.apk artifacts/ArenaForgePro_M01_R3_QA.apk
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose --print-certs artifacts/ArenaForgePro_M01_R3_QA.apk | tee artifacts/apksigner.txt
+          "$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging artifacts/ArenaForgePro_M01_R3_QA.apk > artifacts/package.txt
+          grep -q "package: name='com.arenaforgepro.game.m01r3qa'" artifacts/package.txt
+          "$ANDROID_HOME/build-tools/36.0.0/zipalign" -c -P 16 -v 4 artifacts/ArenaForgePro_M01_R3_QA.apk > artifacts/zipalign.txt
+          grep -q "targetSdkVersion:'36'" artifacts/package.txt
+          python3 - <<'PY'
+          from pathlib import Path
+          import hashlib,zipfile,json,os
+          p=Path('app/src/main/assets/www/index.html')
+          with zipfile.ZipFile('artifacts/ArenaForgePro_M01_R3_QA.apk') as z:
+              assert z.testzip() is None
+              assert not any(n.startswith('lib/') and n.endswith('.so') for n in z.namelist()), 'native library requires ELF alignment audit'
+              actual=z.read('assets/www/index.html')
+              assert b'window.af310AbilityAudit=' not in actual,'test probe leaked'
+          assert actual==p.read_bytes(),'APK embedded HTML does not match candidate'
+          for marker in (b'/* AF310_M01_ANIMATION */',b'function af310M01FormationDY(',b'AF310_SAFE_CENTERS=[.30,.445,.59]',b'AF310_ARENA_SAFE_TRIAL'):
+              assert actual.count(marker)==1,marker
+          report={'commit':os.environ['GITHUB_SHA'],'html_sha256':hashlib.sha256(actual).hexdigest(),'apk_sha256':hashlib.sha256(Path('artifacts/ArenaForgePro_M01_R3_QA.apk').read_bytes()).hexdigest(),'package':'com.arenaforgepro.game.m01r3qa','scope':'debug QA only; not a release'}
+          Path('artifacts/verification.json').write_text(json.dumps(report,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: M01-R3-QA-APK
+          path: artifacts/
+          if-no-files-found: error
+  native-smoke:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify smoke script syntax
+        run: bash -n test/android-smoke-m01-r3.sh
+      - uses: actions/download-artifact@v4
+        with:
+          name: M01-R3-QA-APK
+          path: artifacts
+      - name: Enable KVM when available
+        run: |
+          if [[ -e /dev/kvm ]]; then
+            echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+            sudo udevadm control --reload-rules
+            sudo udevadm trigger --name-match=kvm
+          fi
+          echo "ANDROID_I_WANT_MY_TCG=yes" >> "$GITHUB_ENV"
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          arch: x86_64
+          target: google_apis
+          emulator-boot-timeout: 420
+          script: bash test/android-smoke-m01.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: M01-R3-native-smoke
+          path: native-results/
+          if-no-files-found: warn
