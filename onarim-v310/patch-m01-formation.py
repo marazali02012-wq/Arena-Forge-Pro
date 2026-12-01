@@ -15,7 +15,8 @@ replace(b'function af34034MeleeFlankOffset(u,px){',b'''// M01 paired infantry ha
 function af310M01FormationDY(u,px){
   if(!u||u.heroType!=='af37_kilicli_asker'||!u._af214GroupMember||!u._afSkeletonCloneSide)return null;
   const g=Math.abs(laneY(1,W*.5)-laneY(0,W*.5))||H*.18;
-  return Math.sign(u._afSkeletonCloneSide)*Math.min(px*.24,g*.16);
+  // Widen only the render depth by 25%; feet stay in their own lane.
+  return Math.sign(u._afSkeletonCloneSide)*Math.min(px*.30,g*.20);
 }
 function af34034MeleeFlankOffset(u,px){''')
 replace(b'af304LaneDY((u._afSkeletonCloneSide||0)*px*.15+af34034MeleeFlankOffset(u,px))',b'(af310M01FormationDY(u,px)??af304LaneDY((u._afSkeletonCloneSide||0)*px*.15+af34034MeleeFlankOffset(u,px)))',2)

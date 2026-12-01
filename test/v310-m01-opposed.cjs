@@ -216,8 +216,15 @@ async function main(){
       const final=trace.at(-1),start=trace[0];
       const moved=Object.fromEntries(['ally','enemy'].map(team=>[team,trace.some(v=>v.rows[team].some((u,i)=>Math.abs(u.x-start.rows[team][i].x)>.05))]));
       const damage=Object.fromEntries(['ally','enemy'].map(team=>[team,Math.max(...trace.map(v=>v.rows[team].reduce((sum,u)=>sum+Math.max(0,56-u.hp),0)))]));
-      const stat={label,moved,damage,deathObserved:trace.some(v=>v.fallen>0),elimination:finishedAt>=0,fx:result.fx,frames:trace.length,opposedMoves:Object.values(result.movement).reduce((sum,v)=>sum+v.opposed,0),crossings:Object.values(result.movement).flatMap(v=>v.crossings),errors:result.errors};
+      // Measure actual rendered foot positions for both live members, not simulation x.
+      // Baseline six cases: 20.12–21.25px. Candidate target >=24px at H=360.
+      const depthGaps=trace.flatMap(v=>Object.values(v.rows).filter(rows=>rows.length===2&&rows.every(u=>u.alive&&u.rig&&u.vis&&Number.isFinite(u.vis.y))).map(rows=>Math.abs(rows[0].vis.y-rows[1].vis.y)));
+      assert.ok(depthGaps.length>=100,'insufficient paired render samples: '+label);
+      const minDepthGap=Math.min(...depthGaps);
+      const stat={minDepthGap,depthSamples:depthGaps.length,label,moved,damage,deathObserved:trace.some(v=>v.fallen>0),elimination:finishedAt>=0,fx:result.fx,frames:trace.length,opposedMoves:Object.values(result.movement).reduce((sum,v)=>sum+v.opposed,0),crossings:Object.values(result.movement).flatMap(v=>v.crossings),errors:result.errors};
       cases.push({stat,trace});writeFileSync(path.join(out,'m01-opposed-results.json'),JSON.stringify(cases,null,2));console.log('M01 opposed '+JSON.stringify(stat));
+      assert.ok(minDepthGap>=24,'paired visual depth too narrow: '+label+' '+minDepthGap);
+      assert.deepEqual(damage,{ally:100,enemy:112},'fixed-seed baseline damage changed: '+label);
       assert.ok(moved.ally&&moved.enemy,'both teams must actually move');
       assert.ok(damage.ally>0&&damage.enemy>0,'both teams must take damage');
       assert.ok(stat.fx.some(f=>f.a===0)&&stat.fx.some(f=>f.a===1),'paired strike missing');
