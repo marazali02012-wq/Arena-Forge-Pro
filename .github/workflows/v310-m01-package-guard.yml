@@ -1,0 +1,55 @@
+name: M01 QA package release guard
+on:
+  workflow_dispatch:
+  push:
+    branches: ['experiment/v310-m01-kilicli']
+    paths:
+      - '.github/workflows/v310-m01-package-guard.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  guard:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch previously verified normal QA APK (not instrumented)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh run download 46757655903 -n M01-QA-APK -R "$GITHUB_REPOSITORY" -D qa-package
+      - name: Audit package, target API, signature, 16 KiB ZIP alignment
+        run: |
+          set -euo pipefail
+          mkdir -p package-evidence
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          bt="$sdk/build-tools/36.0.0"
+          test -x "$bt/aapt"
+          apk=qa-package/ArenaForgePro_M01_QA.apk
+          "$bt/aapt" dump badging "$apk" > package-evidence/badging.txt
+          grep -q "package: name='com.arenaforgepro.game.m01qa'" package-evidence/badging.txt
+          grep -q "targetSdkVersion:'36'" package-evidence/badging.txt
+          "$bt/apksigner" verify --verbose --print-certs "$apk" > package-evidence/signature.txt
+          "$bt/zipalign" -c -P 16 -v 4 "$apk" > package-evidence/zipalign.txt
+          python3 - <<'PY'
+          import hashlib, json, pathlib, zipfile
+          root=pathlib.Path('qa-package')
+          apk=root/'ArenaForgePro_M01_QA.apk'
+          meta=json.loads((root/'verification.json').read_text())
+          assert hashlib.sha256(apk.read_bytes()).hexdigest()==meta['apk_sha256']
+          with zipfile.ZipFile(apk) as z:
+              assert z.testzip() is None
+              html=z.read('assets/www/index.html')
+              assert hashlib.sha256(html).hexdigest()==meta['html_sha256']
+              assert b'window.af310AbilityAudit=' not in html, 'instrumented probe leaked'
+              libs=[n for n in z.namelist() if n.startswith('lib/') and n.endswith('.so')]
+          report={'qa_apk_commit':meta['commit'],'target_api':36,'signature_verified':True,'zipalign_16k_verified':True,'native_libraries':libs,'native_elf_alignment_verified':not libs,'instrumented_probe_absent':True,'scope':'normal debug QA APK only, not release AAB or physical 16 KiB device'}
+          pathlib.Path('package-evidence/report.json').write_text(json.dumps(report,indent=2))
+          print(json.dumps(report))
+          assert not libs,'native libraries require separate ELF segment alignment validation'
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: M01-package-guard-evidence
+          path: package-evidence/
