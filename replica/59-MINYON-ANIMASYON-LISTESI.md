@@ -131,3 +131,9 @@ Kılıçlı Asker kartı iki birlik çıkarır; Yan Yana yakındaki dostla aynı
 - Önceki ve yeni artifact 15333645642 / 15543259619 gerçek 86/89/107/119 kareleri üç koridorda yakın plan karşılaştırıldı: ayak derinliği daha ayrık, dört birimin teması sırasında silüetler kısmen örtüşüyor. Tam görsel ayrışma iddia edilmez. Normal yakın dövüş temasını bozmak için simülasyon menzili artırılmayacak.
 - Entegre CI atomik uygulama, rollback, dokunmatik, snapshot ve temel saldırı regresyon adımlarını başarıyla tamamladı. Son görsel yama değişimlerinde GL/2D renderer ve kesinti testlerinin de otomatik tetiklenmesi eklendi; yeni CI sonucu henüz doğrulanmadı.
 - Fiziksel Android/gerçek online kabulü yok. M01 açık, M02 başlamadı. Ana dal, APK/AAB ve canlı servisler korunuyor.
+
+### M01 — Android QA derleme ve emülatör komut onarımı
+- 46755388908 ve 46755388801 başarılı: son derinlik yamasıyla renderer ve kesinti regresyonları tamamlandı.
+- 46755619940 başarısız: setup-android v3 artık mevcut olmayan tools paketini istemiş. 35de3e0d12415e1960704cbc29a860b12188081e ile runner üzerindeki mevcut SDK kullanıldı.
+- 46756410145 build başarılı: debug APK, ayrı com.arenaforgepro.game.m01qa paket adı, imza ve gömülü HTML doğrulandı; artifact 15544538541. Emülatör açıldı ve APK kuruldu. Açılış testi başarısız: emulator-runner çok satırlı shell metnini ayrı komutlara bölüp for döngüsünü bozdu. Bu oyun çökmesi kanıtı değildir.
+- e0e3414a88a9fd6205a5d03933059fa920c855ea: test/android-smoke-m01.sh ayrı Bash dosyası, CI öncesi bash -n kontrolü, iki ekran boyutu. Yeni CI sonucu bekliyor. Fiziksel cihaz ve canlı online kabulü açık; M02 başlamadı. Play sürümü ve ana dal değişmedi.
