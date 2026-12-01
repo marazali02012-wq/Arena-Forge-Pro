@@ -11,10 +11,11 @@ const extra=String.raw`
     spellSetup(lane,slot){
       window.__afSeed=0x310001;this.begin();af285ResetBattleEffects();elapsed=10;enemyClock=0;eventClock=0;af330State=0x310001;
       if(af316Raf)cancelAnimationFrame(af316Raf);
-      if(!af327S?.unit)throw Error('real commander missing');
+      // Current AF332 hero system deliberately has no on-field commander.
+      if(!af327S||af327S.abil?.length!==2)throw Error('real spell side missing');
       const expected=['ru_lava','ru_spirit'];
       if(af327S.abil[slot].sp.id!==expected[slot])throw Error('unexpected default spell '+af327S.abil[slot].sp.id);
-      units=[af327S.unit];
+      units=[];
       af327S.armed=-1;af327S.abil[slot].cd=0;af327S.events=[];af327S.fx=[];
       const targets=[];
       for(let l=0;l<3;l++)for(const team of ['ally','enemy']){
