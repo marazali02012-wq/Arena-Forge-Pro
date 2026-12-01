@@ -68,7 +68,18 @@ async function main(){
     stage('direct WebView page CDP connected');
     page.on('pageerror',e=>errors.push(String(e)));
     page.on('console',m=>{if(/\[AF285\].*(etki|hata)|savaş döngüsü hatası/i.test(m.text()))errors.push(m.text());});
-    await page.waitForFunction(()=>window.afp309BootReady===true&&!!window.af310AbilityAudit,{},{timeout:90000});
+    // Cold boot parses ~69 MB of inline assets/scripts. Retry read-only readiness,
+    // never retry state-changing battle actions on a transport timeout.
+    const bootDeadline=Date.now()+120000;
+    let bootReady=false,bootLast='';
+    while(Date.now()<bootDeadline){
+      try{bootReady=await page.evaluate(()=>window.afp309BootReady===true&&!!window.af310AbilityAudit);
+          if(bootReady)break;bootLast='game not ready';}
+      catch(e){if(!String(e).includes('CDP timeout: Runtime.evaluate'))throw e;bootLast=String(e);}
+      stage('boot probe: '+bootLast);
+      await sleep(500);
+    }
+    assert.ok(bootReady,'native cold boot deadline: '+bootLast);
     stage('game boot ready');
     await bounded('tutorial flag',()=>page.evaluate(()=>localStorage.setItem('afpFtueOffV1','1')));
     const guestVisible=()=>{const e=document.querySelector('button[data-act="guest"]');if(!e)return false;const r=e.getBoundingClientRect();return r.width>0&&r.height>0&&getComputedStyle(e).visibility!=='hidden'&&getComputedStyle(e).display!=='none';};
