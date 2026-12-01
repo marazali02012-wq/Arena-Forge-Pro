@@ -23,6 +23,9 @@ replace(b'const sy=AF349_LANE_SOURCE_CENTERS[artKey]||[0,.315,.5,.685,1],dy=[0,A
   const mapped=gameMode!=='echo'&&Number.isFinite(edge)&&edge>source[3]&&edge<1;
   const sy=mapped?[...source.slice(0,4),edge,1]:source,dy=mapped?[0,...c,.64,1]:[0,...c,1];''')
 replace(b'for(let i=0;i<4;i++){\n    const sy0=Math.round(rec.image.naturalHeight*sy[i]);',b'for(let i=0;i<sy.length-1;i++){\n    const sy0=Math.round(rec.image.naturalHeight*sy[i]);')
+# Preserve the previous >=24 px M01 paired separation despite the reduced lane gap.
+replace(b'return Math.sign(u._afSkeletonCloneSide)*Math.min(px*.30,g*.20);',
+        b"return Math.sign(u._afSkeletonCloneSide)*Math.min(px*.30,g*(gameMode==='echo'?.20:.25));")
 start=b'<style id="AF_BATTLE_SKILL_ACCESS_REPOSITION_V1">'
 def section(v):
     i=v.index(start);return v[i:v.index(b'</style>',i)+8]

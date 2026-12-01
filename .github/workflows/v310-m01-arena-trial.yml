@@ -32,6 +32,31 @@ jobs:
           npm install --no-save --package-lock=false playwright@1.51.1
           npx playwright install --with-deps chromium
           node test/v310-m01-arena-trial.cjs
+      - name: Reject blank or unpresented arena screenshots
+        run: |
+          python3 -m pip install Pillow
+          python3 - <<'PY'
+          import pathlib,json
+          from PIL import Image
+          p=pathlib.Path('arena-trial-evidence')
+          reports=[]
+          for f in sorted(p.glob('*.png')):
+              im=Image.open(f).convert('RGB')
+              w,h=im.size
+              crop=im.crop((int(w*.15),int(h*.30),int(w*.85),int(h*.57))).resize((128,64))
+              pixels=list(crop.getdata())
+              dark=sum(max(x)<30 for x in pixels)/len(pixels)
+              colors=len(set(pixels))
+              reports.append({'file':f.name,'dark_fraction':dark,'unique_colors':colors})
+          (p/'image-integrity.json').write_text(json.dumps(reports,indent=2))
+          assert len(reports)==60
+          assert all(r['dark_fraction']<.8 and r['unique_colors']>100 for r in reports), 'blank or unpresented battle frame'
+          PY
+      - name: Full M01 paired combat regression on candidate (CI only)
+        run: |
+          mkdir -p app/src/main/assets/www
+          cp arena-trial/candidate.html app/src/main/assets/www/index.html
+          node test/v310-m01-opposed.cjs arena-trial-evidence/full-combat
       - uses: actions/upload-artifact@v4
         if: always()
         with:

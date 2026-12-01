@@ -33,6 +33,8 @@ async function main(){
    await page.waitForFunction(()=>window.af310AbilityAudit.sceneReady(),{},{timeout:45000});
    const g=await page.evaluate(k=>window.af310ArenaTrialQA.geometry(k),key);
    const label=variant+'-'+width+'-'+key;
+   // sceneReady checks the cache, not whether Chromium presented the composited frame.
+   await page.evaluate(()=>new Promise(resolve=>requestAnimationFrame(()=>requestAnimationFrame(resolve))));
    await page.screenshot({path:out+'/'+label+'.png'});
    records.push({label,...g,errors:[...errors]});
    if(key==='aftower0'){
