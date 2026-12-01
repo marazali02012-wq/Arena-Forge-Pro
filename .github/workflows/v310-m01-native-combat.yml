@@ -6,6 +6,7 @@ on:
     paths:
       - '.github/workflows/v310-m01-native-combat.yml'
       - 'test/v310-m01-native-combat.cjs'
+      - 'test/webview-cdp-qa.cjs'
 permissions:
   contents: read
 concurrency:
@@ -48,7 +49,7 @@ jobs:
         run: |
           node --check test/v310-m01-native-combat.cjs
           node test/v310-m01-native-combat.cjs --prepare
-          npm install --no-save --package-lock=false playwright@1.51.1
+          node --check test/webview-cdp-qa.cjs
       - uses: actions/setup-java@v4
         with:
           distribution: temurin

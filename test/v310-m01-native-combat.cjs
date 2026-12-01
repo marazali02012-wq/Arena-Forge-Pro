@@ -32,7 +32,7 @@ if(process.argv.includes('--prepare')){
   console.log('Instrumented CI-only WebView fixture prepared');
   process.exit(0);
 }
-const {chromium}=require('playwright');
+const {connectWebView}=require('./webview-cdp-qa.cjs');
 const adb=(...args)=>execFileSync('adb',args,{encoding:'utf8',timeout:30000}).trim();
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
 const stage=(name)=>{const line=new Date().toISOString()+' '+name;console.log(line);fs.appendFileSync(path.join(out,'stages.log'),line+'\n');};
@@ -57,28 +57,26 @@ async function main(){
   assert.match(pid,/^\d+$/);
   stage('ADB CDP socket pid='+pid);
   const port=adb('forward','tcp:0','localabstract:webview_devtools_remote_'+pid);
+  try{fs.writeFileSync(path.join(out,'unix-sockets.txt'),adb('shell','cat','/proc/net/unix'));}catch(e){stage('socket listing unavailable '+e.message);}
   assert.match(port,/^\d+$/);
   let browser;
   const cases=[],errors=[];
   try{
     const endpoint='http://127.0.0.1:'+port;
-    for(let i=0;i<60&&!browser;i++){try{browser=await chromium.connectOverCDP(endpoint,{timeout:3000});}catch{await sleep(500);}}
-    assert.ok(browser,'WebView CDP not reachable');
-    stage('CDP connected');
-    let page;
-    for(let i=0;i<60&&!page;i++){page=browser.contexts().flatMap(c=>c.pages()).find(p=>p.url().includes('/assets/www/index.html'));if(!page)await sleep(500);}
-    assert.ok(page,'Native game WebView not found');
-    stage('game WebView found');
+    browser=await connectWebView(endpoint,{stage,sleep,accept:t=>t.type==='page'&&t.url.includes('appassets.androidplatform.net')&&t.url.includes('/assets/www/index.html')});
+    const page=browser;
+    stage('direct WebView page CDP connected');
     page.on('pageerror',e=>errors.push(String(e)));
     page.on('console',m=>{if(/\[AF285\].*(etki|hata)|savaş döngüsü hatası/i.test(m.text()))errors.push(m.text());});
     await page.waitForFunction(()=>window.afp309BootReady===true&&!!window.af310AbilityAudit,{},{timeout:90000});
     stage('game boot ready');
     await bounded('tutorial flag',()=>page.evaluate(()=>localStorage.setItem('afpFtueOffV1','1')));
-    const guest=page.locator('button[data-act="guest"]').first();
-    await guest.waitFor({state:'visible',timeout:45000});
+    const guestVisible=()=>{const e=document.querySelector('button[data-act="guest"]');if(!e)return false;const r=e.getBoundingClientRect();return r.width>0&&r.height>0&&getComputedStyle(e).visibility!=='hidden'&&getComputedStyle(e).display!=='none';};
+    await page.waitForFunction(guestVisible,undefined,{timeout:45000});
     stage('guest visible');
-    await guest.click({timeout:30000});
-    await guest.waitFor({state:'hidden',timeout:45000});
+    const tap=await page.evaluate(()=>{const r=document.querySelector('button[data-act="guest"]').getBoundingClientRect();return {x:Math.round((r.left+r.width/2)*devicePixelRatio),y:Math.round((r.top+r.height/2)*devicePixelRatio)};});
+    adb('shell','input','tap',String(tap.x),String(tap.y));
+    await page.waitForFunction(()=>{const e=document.querySelector('button[data-act="guest"]');if(!e)return true;const r=e.getBoundingClientRect();return !r.width||!r.height||getComputedStyle(e).visibility==='hidden'||getComputedStyle(e).display==='none';},undefined,{timeout:45000});
     stage('guest entered');
     await bounded('begin fixture',()=>page.evaluate(()=>window.af310AbilityAudit.begin()));
     await page.waitForFunction(()=>window.af310AbilityAudit.sceneReady(),{},{timeout:60000});
