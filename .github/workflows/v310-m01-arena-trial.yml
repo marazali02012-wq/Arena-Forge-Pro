@@ -1,0 +1,39 @@
+name: M01 arena reference layout trial
+on:
+  workflow_dispatch:
+  push:
+    branches: ['experiment/v310-m01-kilicli']
+    paths:
+      - '.github/workflows/v310-m01-arena-trial.yml'
+      - 'onarim-v310/patch-arena-safe-trial.py'
+      - 'test/v310-m01-arena-trial.cjs'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  visual:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Extract unchanged tested QA HTML
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh run download 46757655903 -n M01-QA-APK -R "$GITHUB_REPOSITORY" -D arena-trial
+          unzip -p arena-trial/ArenaForgePro_M01_QA.apk assets/www/index.html > arena-trial/baseline.html
+          python3 onarim-v310/patch-arena-safe-trial.py arena-trial/baseline.html arena-trial/candidate.html
+          node --check test/v310-m01-arena-trial.cjs
+      - name: Run actual arena artwork and battle comparison
+        run: |
+          npm install --no-save --package-lock=false playwright@1.51.1
+          npx playwright install --with-deps chromium
+          node test/v310-m01-arena-trial.cjs
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: M01-arena-trial-evidence
+          path: arena-trial-evidence/
