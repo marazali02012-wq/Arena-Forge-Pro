@@ -49,6 +49,7 @@ jobs:
           # Isolate expiry after both special and normal arrow slow refresh
           python3 -m py_compile onarim-v310/patch-archer-spacing-v3.py
           python3 onarim-v310/patch-archer-spacing-v3.py accepted-m01.html archer-spacing.html
+          echo 'e820b569adcd016a301304c64de70a9fb35d60a157151c1180a1b5fae83ea4e6  archer-spacing.html' | sha256sum -c -
           node --check test/v310-archer-spacing-v3.cjs
       - name: Install isolated browser QA tools
         run: |
