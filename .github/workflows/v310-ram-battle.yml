@@ -71,11 +71,11 @@ jobs:
         if: ${{ always() }}
         with:
           name: ram-motion-ally
-          path: ram-evidence/motion/*/ally/
+          path: ram-evidence/motion/ally/
           if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
         with:
           name: ram-motion-enemy
-          path: ram-evidence/motion/*/enemy/
+          path: ram-evidence/motion/enemy/
           if-no-files-found: warn
