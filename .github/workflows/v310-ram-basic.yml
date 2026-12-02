@@ -1,4 +1,4 @@
-name: M04 ram actual walk and basic attacks
+name: M04 single ram actual walk and basic attacks
 on:
   workflow_dispatch:
   push:
