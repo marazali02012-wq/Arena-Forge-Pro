@@ -1,0 +1,57 @@
+name: M01 sword controlled combat visual comparison
+on:
+  workflow_dispatch:
+  push:
+    branches: ['restart/v310-original-baseline']
+    paths: ['.github/workflows/v310-sword-battle.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  sword-battle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: ArenaForgePro-android
+          run-id: 45939129759
+          github-token: ${{ github.token }}
+          path: original-apk
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct verified original HTML and exact atlas
+        run: |
+          mkdir -p alize-evidence
+          python3 - <<'PY'
+          import hashlib,zipfile
+          from pathlib import Path
+          with zipfile.ZipFile('original-apk/ArenaForgePro_v309_TEST.apk') as z:
+              b=z.read('assets/www/index.html')
+          assert hashlib.sha256(b).hexdigest()=='44660d8b0817349fa932c7ee7b77ffd0e8cecd41eedf1eafd1ab170b86817908'
+          Path('alize-original.html').write_bytes(b)
+          p=Path('assets/vfx/alize')
+          b=b''.join((p/f'atlas.part{i}').read_bytes() for i in range(5))
+          assert len(b)==9702
+          assert hashlib.sha256(b).hexdigest()=='dfd9bf3ab6230c4c401b39264393a041a1a9a5d13c32ed768429acdbff54b7b6'
+          Path('alize-evidence/alize-wind.webp').write_bytes(b)
+          PY
+          python3 onarim-v310/patch-alize-vfx.py alize-original.html alize-evidence/alize-wind.webp alize-candidate.html
+          echo '002e531126df429802973a55219ca53ba7d12a1709b6edd9b8cd038f65668112  alize-candidate.html' | sha256sum -c -
+          python3 onarim-v310/patch-sword-vfx.py alize-candidate.html sword-candidate.html
+          node --check test/v310-sword-battle.cjs
+      - name: Install isolated browser QA tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/alize-qa" playwright@1.52.0 --no-save --no-audit --no-fund
+          "$RUNNER_TEMP/alize-qa/node_modules/.bin/playwright" install --with-deps chromium
+          echo "NODE_PATH=$RUNNER_TEMP/alize-qa/node_modules" >> "$GITHUB_ENV"
+      - name: Run real combat engine and capture comparison frames
+        run: node test/v310-sword-battle.cjs alize-candidate.html sword-candidate.html sword-evidence
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: sword-battle-visual-evidence
+          path: sword-evidence/
+          if-no-files-found: warn
