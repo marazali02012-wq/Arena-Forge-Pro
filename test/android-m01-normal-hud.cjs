@@ -107,11 +107,16 @@ async function main(){
     // An inaccessible/disabled guest button is NOT proof that the entry curtain
     // was removed. Require the actual DOM host to disappear, then use real taps.
     function uiRead(selector){
-      const el=document.querySelector(selector);
+      // The current AF207 home is in an open ShadowRoot. Resolve the real
+      // public control, not the obsolete legacy map selector.
+      const parts=selector.split(' >>> ');
+      let el=document.querySelector(parts[0]);
+      for(const part of parts.slice(1))el=el?.shadowRoot?.querySelector(part);
+
       if(!el)return {selector,exists:false,visible:false,hit:false};
       const r=el.getBoundingClientRect(),anc=[];
       let visible=r.width>0&&r.height>0;
-      for(let p=el;p;p=p.parentElement){
+      for(let p=el;p;p=p.parentElement||p.getRootNode()?.host||null){
         const c=getComputedStyle(p);
         if(c.display==='none'||c.visibility!=='visible'||Number(c.opacity)<=.01)visible=false;
         anc.push({id:p.id||'',tag:p.tagName,classes:String(p.className||'').slice(0,240),
@@ -119,7 +124,13 @@ async function main(){
           z:c.zIndex,pointer:c.pointerEvents});
       }
       const x=r.left+r.width/2,y=r.top+r.height/2;
-      const top=document.elementFromPoint(x,y);
+      let top=document.elementFromPoint(x,y);
+      // Preserve overlay occlusion. Descend only the actually hit shadow host.
+      for(let i=0;i<8&&top?.shadowRoot;i++){
+        const next=top.shadowRoot.elementFromPoint(x,y);
+        if(!next||next===top)break;
+        top=next;
+      }
       const hit=!!top&&(top===el||el.contains(top));
       return {selector,exists:true,visible,hit,disabled:el.disabled===true,
         ariaDisabled:el.getAttribute('aria-disabled'),text:el.textContent.trim().slice(0,100),
@@ -137,11 +148,15 @@ async function main(){
           ready:window.__AFPBattleSceneFrameReady===true,playing:window.__AFP171Bridge.isPlaying()===true,
           htmlClass:document.documentElement.className,bodyClass:document.body.className,
           hudClass:h?.className,stageClass:document.getElementById('stage')?.className,
+          webview:navigator.userAgent,homeReady:document.getElementById('af207Mount')?.dataset.ready,
+          homeRoot:!!document.getElementById('af207Mount')?.shadowRoot,
+          homeApi:!!window.AFPHomeV207,
+          homeButtons:document.getElementById('af207Mount')?.shadowRoot?.querySelectorAll('button').length||0,
           canvas:{w:c?.width,h:c?.height},hand:document.querySelectorAll('#battleRoster .battlePick').length,
           timers:document.getElementById('matchTime')?.textContent};
       });
       const controls={};
-      for(const sel of ['#afqEntry','#afwmWorldScreen','#afxModeScreen','#battlePrepOverlay','#game','#hud','#duelHeader','#homeTowerScore','#enemyTowerScore','#matchTime','#gold','#battleRoster','#skill','#skill2','#battleRoster .battlePick','#afpMOQCancel','#rotatePrompt']){
+      for(const sel of ['#afqEntry','#afwmWorldScreen','#af207Mount','#af207Mount >>> .frame','#af207Mount >>> .dock [data-home-action="mode:arena"]','#afxModeScreen','#battlePrepOverlay','#game','#hud','#duelHeader','#homeTowerScore','#enemyTowerScore','#matchTime','#gold','#battleRoster','#skill','#skill2','#battleRoster .battlePick','#afpMOQCancel','#rotatePrompt']){
         controls[sel]=await target(sel);
       }
       const row={label,state,controls};cases.push(row);
@@ -169,7 +184,7 @@ async function main(){
     }
     await page.waitForFunction(()=>!document.getElementById('afqEntry'),undefined,{timeout:120000});
     await record('guest-dom-removed');
-    await tapVisible('#afwmWorldScreen [data-afwm-mode="arena"]','arena-map');
+    await tapVisible('#af207Mount >>> .dock [data-home-action="mode:arena"]','arena-home');
     await record('arena-map-tapped');
     await tapVisible('#afxModeScreen [data-afx-ms="start"]','arena-start');
     await record('arena-start-tapped');
@@ -201,7 +216,7 @@ async function main(){
     stage('NORMAL_HUD_VISIBLE_DOM_GATE_PASSED');
 
   }finally{
-    if(browser){try{const state=await browser.evaluate(()=>({entry:!!document.getElementById('afqEntry'),body:document.body.className,html:document.documentElement.className,hud:document.getElementById('hud')?.className,playing:window.__AFP171Bridge?.isPlaying?.(),ready:window.__AFPBattleSceneFrameReady,visibleButtons:[...document.querySelectorAll('button')].filter(e=>{const r=e.getBoundingClientRect(),c=getComputedStyle(e);return r.width>0&&r.height>0&&c.visibility==='visible'&&c.display!=='none';}).slice(0,80).map(e=>({id:e.id,text:e.textContent.trim().slice(0,80)}))}));fs.writeFileSync(path.join(out,'last-ui.json'),JSON.stringify(state,null,2));}catch(e){stage('last UI capture '+String(e));}}
+    if(browser){try{const state=await browser.evaluate(()=>({entry:!!document.getElementById('afqEntry'),body:document.body.className,html:document.documentElement.className,hud:document.getElementById('hud')?.className,playing:window.__AFP171Bridge?.isPlaying?.(),ready:window.__AFPBattleSceneFrameReady,homeReady:document.getElementById('af207Mount')?.dataset.ready,homeRoot:!!document.getElementById('af207Mount')?.shadowRoot,homeApi:!!window.AFPHomeV207,homeButtonCount:document.getElementById('af207Mount')?.shadowRoot?.querySelectorAll('button').length||0,webview:navigator.userAgent,visibleButtons:[...document.querySelectorAll('button'),...(document.getElementById('af207Mount')?.shadowRoot?.querySelectorAll('button')||[])].filter(e=>{const r=e.getBoundingClientRect(),c=getComputedStyle(e);return r.width>0&&r.height>0&&c.visibility==='visible'&&c.display!=='none';}).slice(0,80).map(e=>({id:e.id,text:e.textContent.trim().slice(0,80)}))}));fs.writeFileSync(path.join(out,'last-ui.json'),JSON.stringify(state,null,2));}catch(e){stage('last UI capture '+String(e));}}
     fs.writeFileSync(path.join(out,'page-errors.json'),JSON.stringify(errors));
     fs.writeFileSync(path.join(out,'android-runtime.txt'),adb('logcat','-d','-s','AndroidRuntime:F'));
     try{await bounded('disconnect CDP',()=>browser?.close(),5000);}catch{}
