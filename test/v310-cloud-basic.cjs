@@ -2,12 +2,12 @@
 // Controlled real-engine M06 baseline; no production changes.
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const {createServer}=require('node:http'),{chromium}=require('playwright');
-const [html,out='cloud-basic-evidence']=process.argv.slice(2);
+const [html,out='cloud-basic-evidence',card='afn_bulut_dalgici']=process.argv.slice(2);
 fs.mkdirSync(out,{recursive:true});
 const marker='})();\n\n\n\n</script>\n<script id="v246HeroicHomeLayout">';
 const probe=`
 window.af310CloudBasicQA=(()=>{
- const id='afn_bulut_dalgici';let g=null;
+ const id=${JSON.stringify(card)};let g=null;
  const stop=()=>{if(af316Raf)cancelAnimationFrame(af316Raf);};
  const dmg=af323ApplyHit;
  af323ApplyHit=function(u,v,amount,...args){const before=v.hp,ret=dmg.call(this,u,v,amount,...args);
@@ -69,6 +69,7 @@ async function main(){
    await page.setViewportSize({width,height:360});
    for(const team of ['ally','enemy']){
     const label=width+'-'+team+'-'+lane,init=await page.evaluate(({team,lane})=>window.af310CloudBasicQA.setup(team,lane),{team,lane});
+    await page.waitForFunction(()=>window.af310CloudBasicQA.ready(),{},{timeout:60000});
     const trace=[],seen=new Set();
     const motion=width===740&&lane===1,motionDir=path.join(out,'motion',team);
     if(motion)fs.mkdirSync(motionDir,{recursive:true});
@@ -87,12 +88,12 @@ async function main(){
    const last=r.trace.at(-1);
    assert.ok(Math.abs(r.init.speed)>0&&r.trace.some(x=>Math.abs(x.actor.x-r.init.actor.x)>.04),r.label+' no real walk');
    assert.ok(last.hits.length>=2&&last.hits.every(h=>h.before>h.after),r.label+' no basic hit');
-   assert.ok(r.init.kind==='afn_bulut_dalgici'&&r.init.atlas,r.label+' wrong live identity');
+   assert.ok(r.init.kind===card&&r.init.atlas,r.label+' wrong live identity');
    assert.ok(r.trace.some(x=>x.vis&&x.vis.px>0),r.label+' missing renderer');
    assert.ok(r.trace.every(x=>x.errors===0));assert.deepEqual(r.errors,[]);
    console.log('M06_BASIC',r.label,JSON.stringify({init:r.init,hits:last.hits,position:last.actor.x}));
   }
-  console.log('M06_CLOUD_BASIC_PASS; visual review required');
+  console.log(card+' basic scenarios passed; visual review required');
  }finally{await browser?.close();server.close();}
 }
 main().catch(e=>{console.error(e);fs.writeFileSync(path.join(out,'failure.txt'),String(e.stack||e));process.exitCode=1;});

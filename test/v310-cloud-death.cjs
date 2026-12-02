@@ -1,13 +1,13 @@
 'use strict';
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const {createServer}=require('node:http'),{chromium}=require('playwright');
-const [source,out='cloud-death-evidence']=process.argv.slice(2);
+const [source,out='cloud-death-evidence',card='afn_bulut_dalgici']=process.argv.slice(2);
 fs.mkdirSync(out,{recursive:true});
 const marker='})();\n\n\n\n</script>\n<script id="v246HeroicHomeLayout">';
 
 const probe=`
 window.af310CloudDeathQA=(()=>{
- let g=null;const id='afn_bulut_dalgici';
+ let g=null;const id=${JSON.stringify(card)};
  const originalHit=af323ApplyHit;
  af323ApplyHit=function(u,v,...args){
    const before=v.hp,ret=originalHit.call(this,u,v,...args);
@@ -71,6 +71,7 @@ async function main(){
    for(const team of ['ally','enemy']){
     const label=width+'-'+team+'-'+lane,trace=[],dir=path.join(out,label);fs.mkdirSync(dir,{recursive:true});
     const init=await page.evaluate(({team,lane})=>window.af310CloudDeathQA.setup(team,lane),{team,lane});
+    await page.waitForFunction(()=>window.af310CloudDeathQA.ready(),{},{timeout:60000});
     let seen=false,frame=0;
     await page.screenshot({path:path.join(dir,'before.png')});
     for(let i=0;i<200;i++){
@@ -87,11 +88,11 @@ async function main(){
     assert.equal(last.living,0,label+' surviving victims');
     assert.equal(last.fallen.length,0,label+' fallen not expired');
     assert.ok(seen,label+' no actual fallen object');
-    assert.ok(trace.every(r=>r.errors===0&&r.fallen.every(f=>f.heroType==='afn_bulut_dalgici'&&init.victims.some(v=>v.kind===f.kind))),label+' wrong death identity or tick error');
+    assert.ok(trace.every(r=>r.errors===0&&r.fallen.every(f=>f.heroType===card&&init.victims.some(v=>v.kind===f.kind))),label+' wrong death identity or tick error');
     assert.deepEqual(errors,[]);console.log(label,JSON.stringify({hits:last.hits,fallenTicks:trace.filter(r=>r.fallen.length).length,atlas:init.atlas,errors}));
    }
   }
-  assert.equal(results.length,8);await page.evaluate(()=>window.af310CloudDeathQA.end());console.log('M06_CLOUD_DEATH_PASS; visual review required');
+  assert.equal(results.length,8);await page.evaluate(()=>window.af310CloudDeathQA.end());console.log(card+' death scenarios passed; visual review required');
  }finally{await browser?.close();server.close();}
 }
 main().catch(e=>{console.error(e);fs.writeFileSync(path.join(out,'failure.txt'),String(e.stack||e));process.exitCode=1;});
