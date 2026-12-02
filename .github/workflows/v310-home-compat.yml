@@ -1,0 +1,105 @@
+name: Clean v310 home WebView candidate
+
+on:
+  workflow_dispatch:
+  push:
+    branches: ['restart/v310-clean-v309']
+    paths:
+      - '.github/workflows/v310-home-compat.yml'
+      - 'onarim-v310/patch-clean-home-webview.py'
+
+permissions:
+  contents: read
+
+jobs:
+  home-compat:
+    if: github.ref == 'refs/heads/restart/v310-clean-v309'
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    steps:
+      - uses: actions/checkout@v4
+      - name: Reconstruct and verify the exact user-supplied v309
+        run: |
+          set -euo pipefail
+          html=app/src/main/assets/www/index.html
+          if ! python3 tools/set-version.py 309 --check; then
+            python3 tools/recovery/restore-html.py
+            python3 onarim-v309/patch-html.py
+            python3 tools/set-version.py 309
+          fi
+          echo "44660d8b0817349fa932c7ee7b77ffd0e8cecd41eedf1eafd1ab170b86817908  $html" | sha256sum -c -
+          cp "$html" "$RUNNER_TEMP/verified-v309.html"
+          python3 tools/set-version.py 310
+          python3 tools/set-version.py 310 --check
+          echo "55f662ff871679bac50d3610d8572d3c12af74641b53123b4522e9b97df2e80e  $html" | sha256sum -c -
+          python3 - <<'PY'
+          import os
+          from pathlib import Path
+          a=Path(os.environ['RUNNER_TEMP']+'/verified-v309.html').read_bytes()
+          b=Path('app/src/main/assets/www/index.html').read_bytes()
+          expected=a.replace(b'<meta name="afp-build" content="v3.60.309"',b'<meta name="afp-build" content="v3.60.310"',1).replace(b'<title>Arena Forge Pro v3.60.309</title>',b'<title>Arena Forge Pro v3.60.310</title>',1)
+          assert b==expected and len(a)==len(b)
+          assert sum(x!=y for x,y in zip(a,b))==4
+          print('Only four version metadata bytes changed.')
+          PY
+      - name: Apply scoped candidate only after exact baseline verification
+        run: |
+          python3 onarim-v310/patch-clean-home-webview.py app/src/main/assets/www/index.html "$RUNNER_TEMP/home-compat.html"
+          echo "c2096bd2486dc1c5828545d31450e6d898aaf28333857a8d2c131c8ded422a15  $RUNNER_TEMP/home-compat.html" | sha256sum -c -
+          cp "$RUNNER_TEMP/home-compat.html" app/src/main/assets/www/index.html
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build isolated debug APK only
+        run: |
+          set -euo pipefail
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          export ANDROID_HOME="$sdk" ANDROID_SDK_ROOT="$sdk"
+          manager="$(bash test/v310-resolve-sdk.sh)"
+          export PATH="$(dirname "$manager"):$sdk/platform-tools:$sdk/emulator:$PATH"
+          printf '%s\n' "$(dirname "$manager")" "$sdk/platform-tools" "$sdk/emulator" >> "$GITHUB_PATH"
+          printf 'ANDROID_HOME=%s\nANDROID_SDK_ROOT=%s\n' "$sdk" "$sdk" >> "$GITHUB_ENV"
+          "$manager" --version
+          "$manager" "platforms;android-36" "build-tools;36.0.0" "platform-tools"
+          bash gradlew --no-daemon :app:assembleDebug
+          mkdir -p home-evidence
+          cp app/build/outputs/apk/debug/app-debug.apk home-evidence/ArenaForgePro_v310_HOME_QA.apk
+          python3 - <<'PY'
+          import hashlib,zipfile
+          from pathlib import Path
+          with zipfile.ZipFile('home-evidence/ArenaForgePro_v310_HOME_QA.apk') as z:
+              b=z.read('assets/www/index.html')
+          assert b==Path('app/src/main/assets/www/index.html').read_bytes()
+          print(hashlib.sha256(b).hexdigest())
+          Path('home-evidence/html-sha256.txt').write_text(hashlib.sha256(b).hexdigest()+'\n')
+          PY
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose home-evidence/ArenaForgePro_v310_HOME_QA.apk
+      - name: KVM permissions
+        run: |
+          if [[ -e /dev/kvm ]]; then
+            echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+            sudo udevadm control --reload-rules
+            sudo udevadm trigger --name-match=kvm
+          fi
+          echo "ANDROID_I_WANT_MY_TCG=yes" >> "$GITHUB_ENV"
+      - name: Prepare visual QA
+        run: |
+          python3 -m venv "$RUNNER_TEMP/home-qa"
+          "$RUNNER_TEMP/home-qa/bin/python" -m pip install Pillow==12.0.0
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          arch: x86_64
+          target: google_apis
+          emulator-boot-timeout: 420
+          script: '"$RUNNER_TEMP/home-qa/bin/python" test/v310-guest-flow.py home-evidence/ArenaForgePro_v310_HOME_QA.apk guest-evidence'
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: v310-home-compat-evidence
+          path: |
+            home-evidence/
+            guest-evidence/
+          if-no-files-found: warn
