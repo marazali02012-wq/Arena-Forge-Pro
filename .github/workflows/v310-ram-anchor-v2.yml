@@ -1,4 +1,4 @@
-name: M04 V2 pre-impact readable caption
+name: M04 V2 corrected M01-compatible caption
 on:
   workflow_dispatch:
   push:
