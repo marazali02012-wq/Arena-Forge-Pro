@@ -58,6 +58,7 @@ window.af310ArcherQA=(()=>{
         phases:g.squad.map(u=>u._af285S||0),vis:g.squad.map(u=>u._vis?{x:u._vis.x,y:u._vis.y,px:u._vis.px}:null),
         errors:(window.__arenaForgeTickErrors||0)-g.errors};
     },
+    stopNewAttacks(){for(const u of g.squad){u.cd=1e6;u._af285R=Infinity;}},
     end(){stop();g=null;playing=false;}
   };
 })();
@@ -85,7 +86,7 @@ async function main(){
     for(const team of ['ally','enemy']){
      const label=variant+'-'+width+'-'+team+'-'+lane;
      const init=await page.evaluate(({team,lane})=>window.af310ArcherQA.setup(team,lane),{team,lane});
-     const trace=[];let lastHits=0,lastEvents=0,firstWind=false,slowDeadline=0,seenSkill=false,seenBasic=false;
+     const trace=[];let lastHits=0,lastEvents=0,firstWind=false,slowDeadline=0,seenSkill=false,seenBasic=false,draining=false;
      const motion=width===740&&lane===1;
      const motionDir=path.join(out,'motion',variant,team);
      if(motion)fs.mkdirSync(motionDir,{recursive:true});
@@ -100,8 +101,9 @@ async function main(){
       else if(!firstWind&&row.phases.some(x=>x===1)){firstWind=true;name='wind';}
       if(name)await page.screenshot({path:path.join(out,label+'-'+name+'.png'),timeout:20000});
       lastEvents=row.events.length;lastHits=row.hits.length;
-      if(row.slowUntil>row.t&&!slowDeadline)slowDeadline=row.slowUntil;
-      if(lastEvents>=1&&row.hits.some(h=>h.kind==='basic'&&h.after<h.before)&&slowDeadline&&row.t>slowDeadline+.04){await page.screenshot({path:path.join(out,label+'-slow-expired.png')});break;}
+      if(row.slowUntil>row.t)slowDeadline=Math.max(slowDeadline,row.slowUntil);
+      if(!draining&&row.hits.some(h=>h.kind==='skill'&&h.after<h.before)&&row.hits.some(h=>h.kind==='basic'&&h.after<h.before)){await page.evaluate(()=>window.af310ArcherQA.stopNewAttacks());draining=true;}
+      if(draining&&slowDeadline&&row.t>slowDeadline+.04&&row.slowUntil<=row.t){await page.screenshot({path:path.join(out,label+'-slow-expired.png')});break;}
      }
      const rec={label,init,trace,errors:errors.slice()};results[variant].push(rec);
      fs.writeFileSync(path.join(out,'results.json'),JSON.stringify(results,null,2));
@@ -121,7 +123,9 @@ async function main(){
    const slow=b.trace.find(r=>r.slowUntil>r.t);
    assert.ok(slow,b.label+' no slow status');
    assert.ok(Math.abs(slow.slowUntil-skill.time-1.7)<1e-6,b.label+' incorrect slow duration');
-   assert.ok(y.t>slow.slowUntil&&y.slowUntil<=y.t,b.label+' slow did not expire');
+   const basicRefresh=b.trace.find(r=>Math.abs(r.t-basic.time)<1e-6);
+   assert.ok(basicRefresh&&Math.abs(basicRefresh.slowUntil-basic.time-.85)<1e-6,b.label+' normal arrow slow refresh mismatch');
+   assert.ok(y.t>Math.max(...b.trace.map(r=>r.slowUntil))&&y.slowUntil<=y.t,b.label+' slow did not expire after final arrow');
    assert.ok(y.events.length>=1,b.label+' missing scout_arrow event');
    assert.ok(b.trace.some(t=>t.vis.every(v=>v&&v.px>0)),b.label+' no sprite footprint');
    assert.ok(b.trace.some(t=>t.positions.some((x,i)=>Math.abs(x-b.init.squad[i].x)>.01)),b.label+' no movement');

@@ -46,6 +46,7 @@ jobs:
           python3 -m py_compile onarim-v310/patch-sword-caption.py
           python3 onarim-v310/patch-sword-caption.py sword-candidate.html accepted-m01.html
           echo 'e11d23abaac46250a2c6dd62e3be0afdbb873199a3189bd7186dc7f5fe742b37  accepted-m01.html' | sha256sum -c -
+          # Isolate expiry after both special and normal arrow slow refresh
           node --check test/v310-archer-battle.cjs
       - name: Install isolated browser QA tools
         run: |
