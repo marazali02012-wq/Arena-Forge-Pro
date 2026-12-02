@@ -157,6 +157,13 @@ window.af310AbilityAudit=(()=>{
     duelSetup(lane){
       // Isolate platform parity: keep the real hero passives, but select identical opponents.
       // af327StartBattle consumes af332PendingEnemy via the game's existing VS path.
+      // The artwork warm-up calls begin() before the first fixture. startGame()
+      // deliberately returns when playing is already true. Stop only that offline
+      // QA battle, without recording a result, before entering the real start path.
+      if(groupAudit)throw Error('previous duel fixture not closed');
+      if(af316Raf)cancelAnimationFrame(af316Raf);
+      if(window.__AFPOnlineContext?.active)throw Error('refusing to reset an online battle');
+      playing=false;
       const pendingBefore=af332PendingEnemy;
       const expectedEnemy='noella';
       window.__afSeed=0x310001;
