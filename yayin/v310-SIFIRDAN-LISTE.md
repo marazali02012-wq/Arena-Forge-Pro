@@ -57,5 +57,6 @@ Bu bölüm güncel doğrulanmış V310 kaynak üzerindeki yerel testleri izler. 
 | M29 Kök Titanı | 56 kontrollü test, en yakın 4 hedef, efekt yazıyı örtmüyor | `4650561` | [M29](v310-M29-KANIT-2026-12-03.md) |
 | M30 Ateş Elementali | 56 kontrollü test; Alev Dalgası ve Kül Yağmuru aynı, üst yazı düzeldi | `76569e4` | [M30](v310-M30-KANIT-2026-12-03.md) |
 | M31 Buz Elementali | 80 kontrollü test; iki güçlendirilmiş hedef sınırı, üst yazı düzeldi | `9c33854` | [M31](v310-M31-KANIT-2026-12-03.md) |
+| M32 Keşifçi | 64 kontrollü test; altı ok altı ayrı hedefe isabet ediyor | `39b06ac` | [M32](v310-M32-KANIT-2026-12-03.md) |
 
-Sıradaki açık denetim: **M32 Keşifçi / İz Oku**. Fiziksel Android, online ve tam maç testleri açık. Aktif GitHub dalına kaynak aktarımı ayrı ve henüz doğrulanmadı.
+Sıradaki açık denetim: **M33 Arbaletçi / Çifte Nişan**. Fiziksel Android, online ve tam maç testleri açık. Aktif GitHub dalına kaynak aktarımı ayrı ve henüz doğrulanmadı.
