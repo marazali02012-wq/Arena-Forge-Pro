@@ -30,9 +30,9 @@ def patch(raw, asset):
   // A light vignette adds depth while leaving the live sprites, portals, and tower bars readable."""
     walls = """  if(artKey==='af310KorValley'){
     // Align the stone sills without stretching the shared floor between them.
-    const wallY=[0,.203,.352,.386,.548,.578,.752,.773,1];
+    const wallY=[0,.203,.352,.548,.752,1];
     const [top,middle,bottom]=AF_LANE_CENTERS;
-    const screenY=[0,.219,top,(top+middle)/2,middle,(middle+bottom)/2,bottom,.78,1];
+    const screenY=[0,.219,top,middle,bottom,1];
     const im=rec.image;
     for(const [x0,x1] of [[0,.118],[.882,1]]){
       const left=Math.round(im.naturalWidth*x0),right=Math.round(im.naturalWidth*x1);

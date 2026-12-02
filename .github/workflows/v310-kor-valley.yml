@@ -58,7 +58,7 @@ jobs:
           echo '9fd92b4d85e1c1b0785d4dc1fd7b7622bb40147278dc4ea4480ce3112da9d0c0  resize-candidate.html' | sha256sum -c -
           node --check test/v310-battle-canvas-resize.cjs
           python3 onarim-v310/patch-kor-valley-art.py resize-candidate.html assets/arena/kor-valley.webp kor-valley.html
-          echo '5269d452d34584e84217c52f54490187a06294a9fb20846c5839a7f785c005e2  kor-valley.html' | sha256sum -c -
+          echo '046b76cd01160a8277506e5eeb964613d4058bb61b8fb4ca55061f6f1ee52918  kor-valley.html' | sha256sum -c -
           node --check test/v310-kor-valley-compare.cjs
           node --check test/v310-cloud-battle.cjs
       - name: Install isolated browser QA tools
