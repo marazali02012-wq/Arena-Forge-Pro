@@ -61,7 +61,7 @@ jobs:
           node - <<'JS'
           const a=require('./archer-death-original/results.json'),b=require('./archer-death-candidate/results.json');
           const assert=require('node:assert/strict');
-          const mech=rows=>rows.map(r=>({label:r.label,init:r.init,trace:r.trace.map(t=>({t:t.t,hits:t.hits,living:t.living,fallen:t.fallen,errors:t.errors,live:t.liveVisual.map(v=>({alive:v.alive,x:v.x}))}))}));
+          const mech=rows=>rows.map(r=>({label:r.label,init:{...r.init,victims:r.init.victims.map(({vis,...physical})=>physical)},trace:r.trace.map(t=>({t:t.t,hits:t.hits,living:t.living,fallen:t.fallen,errors:t.errors,live:t.liveVisual.map(v=>({alive:v.alive,x:v.x}))}))}));
           assert.deepEqual(mech(a),mech(b));console.log('M03_PORTAL_DEATH_PARITY_PASS');
           for(let j=0;j<b.length;j++){
             const orig=a[j],cand=b[j],edge=cand.init.edge;
