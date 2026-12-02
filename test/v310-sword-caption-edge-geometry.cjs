@@ -11,14 +11,15 @@ function getX(src,W,half,pos,card,team){
  assert(start>=0&&end>start);
  return vm.runInNewContext('(()=>{'+src.slice(start,end)+';return x})()', {W,half,pos,f:{card,team},Math});
 }
+const [baseSource,oldSource,candidateSource]=[base,old,candidate].map(extract);
 let count=0,improved=0;
 for(const W of [740,800])for(const half of [20,35,60])for(const px of [16,32,64])for(const team of ['ally','enemy'])for(const x of [0,half,half+1,W/2,W-half-1,W-half,W]){
  const pos={x,px},id='af37_kilicli_asker',other='af37_agir_zirhli';
- const original=getX(extract(base),W,half,pos,id,team),v1=getX(extract(old),W,half,pos,id,team),v2=getX(extract(candidate),W,half,pos,id,team);
+ const original=getX(baseSource,W,half,pos,id,team),v1=getX(oldSource,W,half,pos,id,team),v2=getX(candidateSource,W,half,pos,id,team);
  assert(v2>=half&&v2<=W-half);
  assert(Math.abs(v2-original)>=Math.abs(v1-original)-1e-9);
  assert(Math.abs(v2-original)>0);
- assert.equal(getX(extract(candidate),W,half,pos,other,team),getX(extract(base),W,half,pos,other,team));
+ assert.equal(getX(candidateSource,W,half,pos,other,team),getX(baseSource,W,half,pos,other,team));
  if(Math.abs(v2-original)>Math.abs(v1-original)+1e-9)improved++;
  count++;
 }

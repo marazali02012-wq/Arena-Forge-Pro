@@ -48,6 +48,7 @@ jobs:
           python3 onarim-v310/patch-sword-caption.py sword-candidate.html sword-caption.html
           sha256sum sword-caption.html
           python3 onarim-v310/patch-sword-caption-edge.py sword-candidate.html sword-caption-edge.html
+          node --check test/v310-sword-caption-edge-geometry.cjs
           node test/v310-sword-caption-edge-geometry.cjs sword-candidate.html sword-caption.html sword-caption-edge.html
           node --check test/v310-sword-caption.cjs
       - name: Install isolated browser QA tools
