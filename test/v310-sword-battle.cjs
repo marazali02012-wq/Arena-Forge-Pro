@@ -3,6 +3,7 @@ const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('n
 const {createServer}=require('node:http'),{chromium}=require('playwright');
 const [base,candidate,out='sword-evidence']=process.argv.slice(2);
 fs.mkdirSync(out,{recursive:true});
+assert.ok(fs.readFileSync(base).equals(fs.readFileSync(candidate)), 'M01 rollback must preserve accepted baseline byte-for-byte');
 const marker='})();\n\n\n\n</script>\n<script id="v246HeroicHomeLayout">';
 const probe=`
 window.af310SwordQA=(()=>{
@@ -86,8 +87,12 @@ async function main(){
      const label=variant+'-'+width+'-'+team+'-'+lane;
      const init=await page.evaluate(({team,lane})=>window.af310SwordQA.setup(team,lane),{team,lane});
      const trace=[];let lastHits=0,lastEvents=0,firstWind=false;
+     const motion=width===740&&lane===1&&variant==='candidate';
+     const motionDir=path.join(out,'motion',team);
+     if(motion)fs.mkdirSync(motionDir,{recursive:true});
      for(let i=0;i<280;i++){
       const row=await page.evaluate(()=>window.af310SwordQA.step());trace.push(row);
+      if(motion)await page.screenshot({path:path.join(motionDir,String(i).padStart(4,'0')+'.png'),timeout:20000});
       let name=null;
       if(i===0)name='start';
       else if(row.events.length>lastEvents)name='skill-'+row.events.length;
@@ -112,13 +117,13 @@ async function main(){
    assert.ok(y.hits.filter(h=>h.kind==='skill'&&h.after<h.before).length>=2,b.label+' missing skill pair');
    assert.ok(y.events.length>=2,b.label+' missing skill FX');
    assert.equal(x.goldStrokes,0,a.label+' unexpected candidate stroke in baseline');
-   assert.ok(y.goldStrokes>=2,b.label+' new gold blade stroke did not render');
+   assert.equal(y.goldStrokes,0,b.label+' rejected gold blade stroke rendered');
    assert.deepEqual(y.hits,x.hits,b.label+' damage parity');
    assert.deepEqual(b.trace.map(t=>[t.t,t.hp,t.positions,t.phases,t.events]),a.trace.map(t=>[t.t,t.hp,t.positions,t.phases,t.events]),b.label+' mechanics parity');
    assert.ok(b.trace.some(t=>t.vis.every(v=>v&&v.px>0)),b.label+' no sprite footprint');
    assert.ok(b.trace.every(t=>t.errors===0));assert.deepEqual(a.errors,[]);assert.deepEqual(b.errors,[]);
   }
-  console.log('SWORD_CONTROLLED_BATTLE_PASS; human visual review required');
+  console.log('SWORD_ORIGINAL_ROLLBACK_CONTROLLED_BATTLE_PASS; human motion review required');
  }finally{await browser?.close();server.close();}
 }
 main().catch(e=>{console.error(e);fs.writeFileSync(path.join(out,'failure.txt'),String(e.stack||e));process.exitCode=1;});

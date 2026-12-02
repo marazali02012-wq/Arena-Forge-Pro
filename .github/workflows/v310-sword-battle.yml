@@ -1,4 +1,4 @@
-name: M01 sword controlled combat visual comparison
+name: M01 original sword rollback and motion evidence
 on:
   workflow_dispatch:
   push:
@@ -41,7 +41,9 @@ jobs:
           python3 onarim-v310/patch-alize-vfx.py alize-original.html alize-evidence/alize-wind.webp alize-candidate.html
           echo '002e531126df429802973a55219ca53ba7d12a1709b6edd9b8cd038f65668112  alize-candidate.html' | sha256sum -c -
           python3 onarim-v310/patch-sword-vfx.py alize-candidate.html sword-candidate.html
-          echo '97b6a8de338b139e4298f2c9d572335ac66f409e7b895cffe51f9ff3fdfcdb6a  sword-candidate.html' | sha256sum -c -
+          echo '002e531126df429802973a55219ca53ba7d12a1709b6edd9b8cd038f65668112  sword-candidate.html' | sha256sum -c -
+          cmp alize-candidate.html sword-candidate.html
+          python3 -m py_compile onarim-v310/patch-sword-vfx.py
           node --check test/v310-sword-battle.cjs
       - name: Install isolated browser QA tools
         run: |
@@ -50,6 +52,13 @@ jobs:
           echo "NODE_PATH=$RUNNER_TEMP/alize-qa/node_modules" >> "$GITHUB_ENV"
       - name: Run real combat engine and capture comparison frames
         run: node test/v310-sword-battle.cjs alize-candidate.html sword-candidate.html sword-evidence
+      - name: Encode captured simulation ticks for motion review
+        if: ${{ success() }}
+        run: |
+          command -v ffmpeg
+          for team in ally enemy; do
+            ffmpeg -hide_banner -loglevel error -framerate 25 -i "sword-evidence/motion/$team/%04d.png" -c:v libx264 -pix_fmt yuv420p -movflags +faststart "sword-evidence/$team-motion.mp4"
+          done
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
         with:

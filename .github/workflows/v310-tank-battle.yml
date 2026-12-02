@@ -1,9 +1,6 @@
 name: M02 heavy armor controlled baseline
 on:
   workflow_dispatch:
-  push:
-    branches: ['restart/v310-original-baseline']
-    paths: ['.github/workflows/v310-tank-battle.yml']
 permissions:
   contents: read
   actions: read
@@ -41,7 +38,8 @@ jobs:
           python3 onarim-v310/patch-alize-vfx.py alize-original.html alize-evidence/alize-wind.webp alize-candidate.html
           echo '002e531126df429802973a55219ca53ba7d12a1709b6edd9b8cd038f65668112  alize-candidate.html' | sha256sum -c -
           python3 onarim-v310/patch-sword-vfx.py alize-candidate.html sword-candidate.html
-          echo '97b6a8de338b139e4298f2c9d572335ac66f409e7b895cffe51f9ff3fdfcdb6a  sword-candidate.html' | sha256sum -c -
+          echo '002e531126df429802973a55219ca53ba7d12a1709b6edd9b8cd038f65668112  sword-candidate.html' | sha256sum -c -
+          cmp alize-candidate.html sword-candidate.html
           node --check test/v310-tank-battle.cjs
       - name: Install isolated browser QA tools
         run: |
