@@ -54,6 +54,9 @@ jobs:
           echo '92e7cf76c86bd4b25c63436d6dfbc7d8d7ee98b2855fb7c34fc0c86717d8607b  ram-candidate.html' | sha256sum -c -
           python3 onarim-v310/patch-cloud-vfx.py ram-candidate.html assets/vfx/cloud/dive.webp cloud-candidate.html
           echo '6c0d171aee3394e602873a57c3dd498721f2a8db458404eb94a39bceac7ff910  cloud-candidate.html' | sha256sum -c -
+          python3 onarim-v310/patch-battle-canvas-resize.py cloud-candidate.html resize-candidate.html
+          echo '9fd92b4d85e1c1b0785d4dc1fd7b7622bb40147278dc4ea4480ce3112da9d0c0  resize-candidate.html' | sha256sum -c -
+          node --check test/v310-battle-canvas-resize.cjs
           node --check test/v310-cloud-vfx-compare.cjs
           node --check test/v310-cloud-battle.cjs
           node --check test/v310-cloud-basic.cjs
@@ -63,20 +66,26 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/alize-qa" playwright@1.52.0 --no-save --no-audit --no-fund
           "$RUNNER_TEMP/alize-qa/node_modules/.bin/playwright" install --with-deps chromium
           echo "NODE_PATH=$RUNNER_TEMP/alize-qa/node_modules" >> "$GITHUB_ENV"
+      - name: Reproduce and verify the battlefield blackout fix
+        run: |
+          node test/v310-battle-canvas-resize.cjs cloud-candidate.html resize-reference blank
+          node test/v310-battle-canvas-resize.cjs resize-candidate.html resize-fixed visible
       - name: Compare the original M06 and the atlas in real battle
         run: |
           node test/v310-cloud-battle.cjs ram-candidate.html cloud-reference
-          node test/v310-cloud-battle.cjs cloud-candidate.html cloud-special-evidence
+          node test/v310-cloud-battle.cjs resize-candidate.html cloud-special-evidence
           node test/v310-cloud-vfx-compare.cjs cloud-reference/results.json cloud-special-evidence/results.json
       - name: Real basic attacks and death on the candidate
         run: |
-          node test/v310-cloud-basic.cjs cloud-candidate.html cloud-basic-evidence
-          node test/v310-cloud-death.cjs cloud-candidate.html cloud-death-evidence
+          node test/v310-cloud-basic.cjs resize-candidate.html cloud-basic-evidence
+          node test/v310-cloud-death.cjs resize-candidate.html cloud-death-evidence
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
         with:
           name: cloud-m06-vfx-comparison
           path: |
+            resize-reference/
+            resize-fixed/
             cloud-reference/
             cloud-special-evidence/
             cloud-basic-evidence/
