@@ -49,11 +49,14 @@ jobs:
       - name: Build isolated debug APK only
         run: |
           set -euo pipefail
-          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:?Android SDK missing on runner}}"
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
           export ANDROID_HOME="$sdk" ANDROID_SDK_ROOT="$sdk"
-          command -v sdkmanager
-          sdkmanager --version
-          sdkmanager "platforms;android-36" "build-tools;36.0.0" "platform-tools"
+          manager="$(bash test/v310-resolve-sdk.sh)"
+          export PATH="$(dirname "$manager"):$sdk/platform-tools:$sdk/emulator:$PATH"
+          printf '%s\n' "$(dirname "$manager")" "$sdk/platform-tools" "$sdk/emulator" >> "$GITHUB_PATH"
+          printf 'ANDROID_HOME=%s\nANDROID_SDK_ROOT=%s\n' "$sdk" "$sdk" >> "$GITHUB_ENV"
+          "$manager" --version
+          "$manager" "platforms;android-36" "build-tools;36.0.0" "platform-tools"
           bash gradlew --no-daemon :app:assembleDebug
           mkdir -p clean-evidence
           cp app/build/outputs/apk/debug/app-debug.apk clean-evidence/ArenaForgePro_v310_CLEAN_TEST.apk
@@ -86,6 +89,12 @@ jobs:
             adb shell svc data disable
             sed 's/com.arenaforgepro.game.v309test/com.arenaforgepro.game.v310test/g' test/android-smoke-v309.sh > "$RUNNER_TEMP/clean-smoke.sh"
             bash "$RUNNER_TEMP/clean-smoke.sh" clean-evidence/ArenaForgePro_v310_CLEAN_TEST.apk
+      - name: Native startup visual evidence gate
+        if: ${{ always() }}
+        run: |
+          python3 -m venv "$RUNNER_TEMP/visual-qa"
+          "$RUNNER_TEMP/visual-qa/bin/python" -m pip install 'Pillow==12.0.0'
+          "$RUNNER_TEMP/visual-qa/bin/python" test/v310-startup-pixels.py native-results
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
         with:
