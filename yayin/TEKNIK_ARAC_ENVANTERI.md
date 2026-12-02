@@ -45,3 +45,9 @@ Araştırma: 02.12.2026. Sadece Arena Forge Pro. Araçlar, yeni oyun motorları 
 3. İki yetkili hesapla canlı maç. Kupa/ödül/anti-cheat korunur.
 4. M01 kesin kabulden sonra M02; 59 minyon sıra kuralı. Sonraki işlerde 310-17–21 Play kapıları.
 Her yeni kaynak: URL, tarih, kullanım, lisans/ücret, erişim, uygulanan test, kanıt, geri alma yolu. Kaynak araştırması entegrasyon veya başarı anlamına gelmez.
+
+## E. GitHub erişim ve kayıt protokolü — 02.12.2026
+- Yerel ağ/DNS çalışmadığında ilk tercih yetkili GitHub bağlayıcısı: fetch_file ile aktif dalı oku; create_file / update_file ile yalnız hedef dala yaz; güncellemede güncel blob SHA kullan; commit SHA üzerinden dosyayı geri okuyarak doğrula.
+- Kanıt: 6c5ef0ab5e1828c8125bd3f050d45c9582e48ca0, qa/m01/M01_DIAGNOSTIC_DEVAM.md; yazma ve geri okuma başarılı. Yerel DNS onarılmış değildir. Bağlayıcı kullanım sınırı yeniden oluşabilir; kesin erişim garantisi yoktur.
+- Aktif dal experiment/v310-m01-kilicli; main, canlı servis ve Play sürümüne yazma yok. Hata durumunda kör tekrar/force push, gereksiz token değişimi veya ZIP isteme yok; eldeki çalışma korunur. Bağlayıcı yeniden kullanılabilir olduğunda önce dal ve dosya SHA kontrolü yapılır.
+- M01 sırası: aynı commit ve başlangıç durumu ile platform regresyonu; ilk HP ayrışmasının kök nedeni; normal HUD; Yankı İstilası; fiziksel ve iki cihazlı online kabul. M02 başlamaz. R3 normal açılış için run 46770553146 başarılı olarak önceki oturumda raporlandı; fiziksel kabul değildir.
