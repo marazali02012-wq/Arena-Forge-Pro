@@ -27,7 +27,12 @@ window.af310TankLifeQA=(()=>{
     af285ResetBattleEffects();af323Shots=[];af323Resolved=[];shots=[];particles=[];combatTexts=[];fallenUnits=[];units=[];
     const foe=team==='ally'?'enemy':'ally',dir=team==='ally'?1:-1,stats=heroStats(id);
     const walking=mode==='walk', tankTeam=walking?foe:team, swordTeam=walking?team:foe;
-    const tank=af214SpawnSquad(id,tankTeam,lane,[walking?.5+dir*.24:.5-dir*.028],stats,stats.level);
+    // Tank is a single unit, not an AF214_SQUADS member. Use the original
+    // single-unit spawn fields, keeping real stats and normal initialization.
+    if(af214Squad(id)!==null)throw Error('unexpected tank group definition');
+    const u={team:tankTeam,lane,x:walking?.5+dir*.24:.5-dir*.028,hp:stats.hp,maxHp:stats.hp,speed:(tankTeam==='ally'?1:-1)*stats.speed,mass:stats.mass,power:stats.power,atk:stats.atk,cd:.2,attackPeriod:stats.period,phase:Math.random()*7,heroType:id,level:stats.level,isHero:false,isRoster:true,spawnedAt:elapsed,showLabelUntil:elapsed+1.15,facingDir:tankTeam==='ally'?1:-1};
+    units.push(u);af264Start(u);if(tankTeam==='ally')af332OnAllySpawn(u);
+    const tank=[u];
     const ss=heroStats('af37_kilicli_asker');
     const sword=af214SpawnSquad('af37_kilicli_asker',swordTeam,lane,walking?[.5-dir*.12,.5-dir*.16]:[.5+dir*.012,.5+dir*.068],ss,ss.level);
     if(tank.length!==1||sword.length!==2)throw Error('unexpected squad size');
