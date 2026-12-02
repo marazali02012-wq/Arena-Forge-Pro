@@ -64,5 +64,6 @@ Bu bölüm güncel doğrulanmış V310 kaynak üzerindeki yerel testleri izler. 
 | M36 Alev Silahçısı | 48 yerel test; yan koridora hasar/yanma yok, üst yazı açık | `eb424c0` | [M36](v310-M36-KANIT-2026-12-03.md) |
 | M37 El Arabalı Topçu | 49 yerel test; ilk koridora beş hedef, toz yazıyı örtmüyor | `06e6597` | [M37](v310-M37-KANIT-2026-12-03.md) |
 | M38 Donuk Mızrakçı | 56 yerel test; ilk koridorda iki darbe, buz yazıyı örtmüyor | `73c1233` | [M38](v310-M38-KANIT-2026-12-03.md) |
+| M39 Büyücü | 48 yerel test; mühür, hasar ve bağışıklık doğru | Değişiklik yok | [M39](v310-M39-KANIT-2026-12-03.md) |
 
-Sıradaki açık denetim: **M39 Büyücü / Büyü Mührü**. Fiziksel Android, online ve tam maç testleri açık. Aktif GitHub dalına kaynak aktarımı ayrı ve henüz doğrulanmadı.
+Sıradaki açık denetim: **M40 Mavi Büyücü / İkiz Kıvılcım**. Fiziksel Android, online ve tam maç testleri açık. Aktif GitHub dalına kaynak aktarımı ayrı ve henüz doğrulanmadı.
