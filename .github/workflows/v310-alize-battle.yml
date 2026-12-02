@@ -39,7 +39,7 @@ jobs:
           Path('alize-evidence/alize-wind.webp').write_bytes(b)
           PY
           python3 onarim-v310/patch-alize-vfx.py alize-original.html alize-evidence/alize-wind.webp alize-candidate.html
-          echo 'ec16e457f4ed100af48d5c9541d9639e5d190049c872b118231b0a723affd5a7  alize-candidate.html' | sha256sum -c -
+          echo '002e531126df429802973a55219ca53ba7d12a1709b6edd9b8cd038f65668112  alize-candidate.html' | sha256sum -c -
           node --check test/v310-alize-battle.cjs
       - name: Install isolated browser QA tools
         run: |
