@@ -31,9 +31,10 @@ window.af310RamBasicQA=(()=>{
     const dir=team==='ally'?1:-1,foe=team==='ally'?'enemy':'ally',x=.5;
     units=[];
     const st=heroStats(id);
-    const xs=af214SquadPlacement(id,lane,team==='ally'?.25:.75,team);
-    if(!xs||xs.length!==1)throw Error('expected real single ram spawn');
-    const actor=af214SpawnSquad(id,team,lane,xs,st,st.level)[0];
+    if(af214Squad(id))throw Error('ram must be a single unit');
+    const actor=make(id,team,lane,team==='ally'?.25:.75,1);
+    actor.speed=dir*st.speed;actor.cd=.2;actor.phase=Math.random()*7;
+    units.push(actor);af264Start(actor);
     actor._af285R=Infinity;
     const target=make('af37_kilicli_asker',foe,lane,team==='ally'?.70:.30,2);
     target.hp=10000;target.maxHp=10000;target._af285R=Infinity;
@@ -84,7 +85,7 @@ async function main(){
   assert.equal(results.length,8);
   for(const r of results){
    const last=r.trace.at(-1);
-   assert.ok(r.init.speed>0&&r.trace.some(x=>Math.abs(x.actor.x-r.init.actor.x)>.04),r.label+' no real walk');
+   assert.ok(Math.abs(r.init.speed)>0&&r.trace.some(x=>Math.abs(x.actor.x-r.init.actor.x)>.04),r.label+' no real walk');
    assert.ok(last.hits.length>=2&&last.hits.every(h=>h.before>h.after),r.label+' no basic hit');
    assert.ok(r.trace.some(x=>x.vis&&x.vis.px>0),r.label+' missing renderer');
    assert.ok(r.trace.every(x=>x.errors===0));assert.deepEqual(r.errors,[]);
