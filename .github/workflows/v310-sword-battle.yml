@@ -50,6 +50,15 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/alize-qa" playwright@1.52.0 --no-save --no-audit --no-fund
           "$RUNNER_TEMP/alize-qa/node_modules/.bin/playwright" install --with-deps chromium
           echo "NODE_PATH=$RUNNER_TEMP/alize-qa/node_modules" >> "$GITHUB_ENV"
+      - name: Ensure QA-only FFmpeg and H264 encoder exist
+        run: |
+          if ! command -v ffmpeg >/dev/null || ! command -v ffprobe >/dev/null; then
+            sudo apt-get update -qq
+            sudo apt-get install -y --no-install-recommends ffmpeg
+          fi
+          ffmpeg -version
+          ffmpeg -hide_banner -encoders > /tmp/sword-encoders.txt
+          grep -w libx264 /tmp/sword-encoders.txt
       - name: Run real combat engine and capture comparison frames
         run: node test/v310-sword-battle.cjs alize-candidate.html sword-candidate.html sword-evidence
       - name: Encode captured simulation ticks for motion review
@@ -58,6 +67,10 @@ jobs:
           command -v ffmpeg
           for team in ally enemy; do
             ffmpeg -hide_banner -loglevel error -framerate 25 -i "sword-evidence/motion/$team/%04d.png" -c:v libx264 -pix_fmt yuv420p -movflags +faststart "sword-evidence/$team-motion.mp4"
+            frames=$(find "sword-evidence/motion/$team" -maxdepth 1 -name '*.png' | wc -l)
+            encoded=$(ffprobe -v error -select_streams v:0 -show_entries stream=nb_frames -of csv=p=0 "sword-evidence/$team-motion.mp4")
+            test "$frames" -gt 0
+            test "$frames" -eq "$encoded"
           done
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
