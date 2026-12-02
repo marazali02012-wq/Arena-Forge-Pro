@@ -1,4 +1,4 @@
-name: M04 ram actual death baseline
+name: M04 single ram actual death baseline
 on:
   workflow_dispatch:
   push:
