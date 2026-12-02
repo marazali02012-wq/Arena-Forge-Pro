@@ -154,13 +154,19 @@ async function main(){
    console.log('M03_SPACING',b.label,JSON.stringify({baseMin,candidateMin,crowdedFrames:crowded.length}));
    assert.ok(candidateMin>baseMin+10,b.label+' insufficient render-only separation');
   }
-  for(const variant of ['original','candidate'])for(const b of results[variant]){
-   const shots=b.trace.at(-1).launches;
-   assert.ok(shots.length,b.label+' no rendered normal arrow');
-   assert.ok(shots.every(p=>Number.isFinite(p.bodyX)),b.label+' missing drawn body anchor');
-   const max=Math.max(...shots.map(p=>Math.hypot(p.x0-(p.mx??(variant==='candidate'?p.bodyX:p.physicalX))-p.ox,p.y0-(p.my??p.fallbackY)-p.oy)));
-   assert.ok(max<2,b.label+' arrow origin deviates '+max);
-   console.log('M03_ARROW_ORIGIN',b.label,JSON.stringify({shots:shots.length,maxError:max,realMuzzle:shots.filter(p=>p.mx!==null).length,legacy:shots.filter(p=>p.mx===null).length,bodyGap:shots.map(p=>p.x0-p.ox-p.bodyX)}));
+  for(let j=0;j<8;j++){
+   const a=results.original[j],b=results.candidate[j],p=a.trace.at(-1).launches,q=b.trace.at(-1).launches;
+   assert.ok(p.length>0&&p.length===q.length,b.label+' launch count mismatch');
+   for(let i=0;i<p.length;i++){
+    const x=p[i],y=q[i];
+    assert.equal(x.actor,y.actor);assert.equal(x.time,y.time);assert.equal(x.progress,y.progress);
+    assert.ok([x.x0,x.y0,x.bodyX,y.x0,y.y0,y.bodyX].every(Number.isFinite));
+    const bodyShift=y.bodyX-x.bodyX,arrowShift=y.x0-x.x0;
+    const relativeError=Math.hypot(arrowShift-bodyShift,y.y0-x.y0);
+    assert.ok(Math.abs(bodyShift)>10,b.label+' no shifted shooter');
+    assert.ok(relativeError<2,b.label+' original relative launch drift '+relativeError);
+    console.log('M03_PAIRED_ARROW_ORIGIN',b.label,JSON.stringify({actor:x.actor,bodyShift,arrowShift,relativeError,realMuzzle:x.mx!==null&&y.mx!==null}));
+   }
   }
   console.log('ARCHER_V3_MECHANICS_SPACING_AND_LEGACY_ORIGIN_PASS; visual review required');
  }finally{await browser?.close();server.close();}
