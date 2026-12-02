@@ -58,5 +58,6 @@ Bu bölüm güncel doğrulanmış V310 kaynak üzerindeki yerel testleri izler. 
 | M30 Ateş Elementali | 56 kontrollü test; Alev Dalgası ve Kül Yağmuru aynı, üst yazı düzeldi | `76569e4` | [M30](v310-M30-KANIT-2026-12-03.md) |
 | M31 Buz Elementali | 80 kontrollü test; iki güçlendirilmiş hedef sınırı, üst yazı düzeldi | `9c33854` | [M31](v310-M31-KANIT-2026-12-03.md) |
 | M32 Keşifçi | 64 kontrollü test; altı ok altı ayrı hedefe isabet ediyor | `39b06ac` | [M32](v310-M32-KANIT-2026-12-03.md) |
+| M33 Arbaletçi | 48 kontrollü test; yan koridora isabet yok, üst yazı düzeldi | `1fcc84a` | [M33](v310-M33-KANIT-2026-12-03.md) |
 
-Sıradaki açık denetim: **M33 Arbaletçi / Çifte Nişan**. Fiziksel Android, online ve tam maç testleri açık. Aktif GitHub dalına kaynak aktarımı ayrı ve henüz doğrulanmadı.
+Sıradaki açık denetim: **M34 Mühendis Nişancı / Zırh Delen Mermi**. Fiziksel Android, online ve tam maç testleri açık. Aktif GitHub dalına kaynak aktarımı ayrı ve henüz doğrulanmadı.
