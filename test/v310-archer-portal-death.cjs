@@ -28,12 +28,12 @@ window.af310ArcherDeathQA=(()=>{
     af285ResetBattleEffects();af323Shots=[];af323Resolved=[];shots=[];particles=[];combatTexts=[];fallenUnits=[];units=[];
     const foe=team==='ally'?'enemy':'ally',dir=team==='ally'?1:-1,stats=heroStats(id);
     const origin=team==='ally'?0:1;
-    const victims=af214SpawnSquad(id,team,lane,[origin+dir*.009,origin+dir*.005],stats,stats.level);
+    const victims=af214SpawnSquad(id,team,lane,[origin+dir*.015,origin+dir*.011],stats,stats.level);
     const ss=heroStats('af37_kilicli_asker');
     const attackers=af214SpawnSquad('af37_kilicli_asker',foe,lane,[origin+dir*.049,origin+dir*.105],ss,ss.level);
     // Near-death setup only; attacks, removal, fallen renderer and expiry are the real engine.
     for(const u of victims){u.hp=1;u.cd=1e6;u._af285R=Infinity;}
-    victims[0].hp=20; // rear-first stress setup: first victim remains alive until multiple real hits
+    victims[0].hp=20; // preserve the normal target selection; record whichever unit dies first
     for(const u of attackers){u.cd=.10;u._af285R=Infinity;}
     g={victims,attackers,hits:[],errors:window.__arenaForgeTickErrors||0,team,lane};
     last=performance.now();lastPresentedFrame=last;draw(.016);
