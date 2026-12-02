@@ -8,6 +8,12 @@ const probe=`
 window.af310SwordQA=(()=>{
   const id='af37_kilicli_asker';
   let g=null;
+  const stroke=CanvasRenderingContext2D.prototype.stroke;
+  CanvasRenderingContext2D.prototype.stroke=function(...args){
+    const result=stroke.apply(this,args);
+    if(g&&this.strokeStyle==='#ffb23b')g.goldStrokes++;
+    return result;
+  };
   const originalDmg=af285Dmg,originalHit=af323ApplyHit;
   af285Dmg=function(u,v,amount,...args){
     const before=v.hp,ret=originalDmg.call(this,u,v,amount,...args);
@@ -41,14 +47,14 @@ window.af310SwordQA=(()=>{
         heroType:'af37_agir_zirhli',level:t.level,isRoster:true,isHero:false,dots:{},_af285R:Infinity};
       units.push(target);
       squad[0]._af285R=10;squad[1]._af285R=Infinity;
-      g={squad,target,hits:[],events:[],errors:window.__arenaForgeTickErrors||0};
+      g={squad,target,hits:[],events:[],goldStrokes:0,errors:window.__arenaForgeTickErrors||0};
       last=performance.now();lastPresentedFrame=last;
       return {xs,stats:{hp:s.hp,atk:s.atk},squad:squad.map(u=>({hp:u.hp,atk:u.atk,x:u.x})),target:target.x};
     },
     step(){
       stop();enemyClock=0;eventClock=0;tick(last+40);stop();
       for(const f of af285Fx.filter(f=>f.card===id&&f.k==='bone_wall'))if(!g.events.some(e=>e.id===f.id))g.events.push({id:f.id,t:f.t0,life:f.life,x:f.x0});
-      return {t:elapsed,hp:g.target.hp,positions:g.squad.map(u=>u.x),hits:g.hits.slice(),events:g.events.slice(),
+      return {t:elapsed,hp:g.target.hp,positions:g.squad.map(u=>u.x),hits:g.hits.slice(),events:g.events.slice(),goldStrokes:g.goldStrokes,
         phases:g.squad.map(u=>u._af285S||0),vis:g.squad.map(u=>u._vis?{x:u._vis.x,y:u._vis.y,px:u._vis.px}:null),
         errors:(window.__arenaForgeTickErrors||0)-g.errors};
     },
@@ -105,6 +111,8 @@ async function main(){
    assert.ok(y.hits.some(h=>h.kind==='basic'&&h.after<h.before),b.label+' no basic damage');
    assert.ok(y.hits.filter(h=>h.kind==='skill'&&h.after<h.before).length>=2,b.label+' missing skill pair');
    assert.ok(y.events.length>=2,b.label+' missing skill FX');
+   assert.equal(x.goldStrokes,0,a.label+' unexpected candidate stroke in baseline');
+   assert.ok(y.goldStrokes>=2,b.label+' new gold blade stroke did not render');
    assert.deepEqual(y.hits,x.hits,b.label+' damage parity');
    assert.deepEqual(b.trace.map(t=>[t.t,t.hp,t.positions,t.phases,t.events]),a.trace.map(t=>[t.t,t.hp,t.positions,t.phases,t.events]),b.label+' mechanics parity');
    assert.ok(b.trace.some(t=>t.vis.every(v=>v&&v.px>0)),b.label+' no sprite footprint');
