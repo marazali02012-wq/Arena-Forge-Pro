@@ -1,4 +1,4 @@
-name: M03 V3 rear archer first death regression
+name: M03 V3 rear member first legal target geometry
 on:
   workflow_dispatch:
   push:
