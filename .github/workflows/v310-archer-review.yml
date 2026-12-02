@@ -1,0 +1,43 @@
+name: M03 existing evidence visual bridge
+on:
+  workflow_dispatch:
+  push:
+    branches: ['restart/v310-original-baseline']
+    paths: ['.github/workflows/v310-archer-review.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  visual-bridge:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: archer-battle-summary
+          run-id: 46833436564
+          github-token: ${{ github.token }}
+          path: battle
+      - uses: actions/download-artifact@v4
+        with:
+          name: archer-death-summary
+          run-id: 46833151377
+          github-token: ${{ github.token }}
+          path: death
+      - uses: actions/download-artifact@v4
+        with:
+          name: archer-motion-ally
+          run-id: 46833436564
+          github-token: ${{ github.token }}
+          path: motion-ally
+      - uses: actions/download-artifact@v4
+        with:
+          name: archer-motion-enemy
+          run-id: 46833436564
+          github-token: ${{ github.token }}
+          path: motion-enemy
+      - name: Encode existing real frames for visual review
+        run: |
+          python3 -c 'import PIL' || python3 -m pip install --user --break-system-packages Pillow
+          python3 test/v310-archer-review.py
