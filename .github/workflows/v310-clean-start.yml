@@ -46,9 +46,13 @@ jobs:
           distribution: temurin
           java-version: '17'
       - uses: gradle/actions/setup-gradle@v4
-      - uses: android-actions/setup-android@v3
       - name: Build isolated debug APK only
         run: |
+          set -euo pipefail
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:?Android SDK missing on runner}}"
+          export ANDROID_HOME="$sdk" ANDROID_SDK_ROOT="$sdk"
+          command -v sdkmanager
+          sdkmanager --version
           sdkmanager "platforms;android-36" "build-tools;36.0.0" "platform-tools"
           bash gradlew --no-daemon :app:assembleDebug
           mkdir -p clean-evidence
