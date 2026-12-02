@@ -58,7 +58,7 @@ jobs:
           echo '9fd92b4d85e1c1b0785d4dc1fd7b7622bb40147278dc4ea4480ce3112da9d0c0  resize-candidate.html' | sha256sum -c -
           node --check test/v310-battle-canvas-resize.cjs
           python3 onarim-v310/patch-kor-valley-art.py resize-candidate.html assets/arena/kor-valley.webp kor-valley.html
-          echo 'caf2a16825536ff4d1e09dbe357f9d820a3f85229d89b70baeddc76f6ab87614  kor-valley.html' | sha256sum -c -
+          echo '5269d452d34584e84217c52f54490187a06294a9fb20846c5839a7f785c005e2  kor-valley.html' | sha256sum -c -
           node --check test/v310-kor-valley-compare.cjs
           node --check test/v310-cloud-battle.cjs
       - name: Install isolated browser QA tools
@@ -71,8 +71,13 @@ jobs:
           node test/v310-cloud-battle.cjs resize-candidate.html kor-reference aftower0
           node test/v310-cloud-battle.cjs kor-valley.html kor-candidate af310KorValley
           node test/v310-kor-valley-compare.cjs kor-reference/results.json kor-candidate/results.json
+      - name: Compare combat at both portal walls
+        run: |
+          node test/v310-cloud-battle.cjs resize-candidate.html kor-portal-reference aftower0 portal
+          node test/v310-cloud-battle.cjs kor-valley.html kor-portal-candidate af310KorValley portal
+          node test/v310-kor-valley-compare.cjs kor-portal-reference/results.json kor-portal-candidate/results.json
       - name: Keep the arena visible through viewport resizing
-        run: node test/v310-battle-canvas-resize.cjs kor-valley.html kor-resize visible af310KorValley
+        run: node test/v310-battle-canvas-resize.cjs kor-valley.html kor-resize visible af310KorValley aligned
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
         with:
@@ -80,5 +85,7 @@ jobs:
           path: |
             kor-reference/
             kor-candidate/
+            kor-portal-reference/
+            kor-portal-candidate/
             kor-resize/
           if-no-files-found: warn

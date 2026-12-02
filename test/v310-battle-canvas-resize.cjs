@@ -5,7 +5,7 @@ const path = require('node:path');
 const {createServer} = require('node:http');
 const {chromium} = require('playwright');
 
-const [source, out, expected, art = null] = process.argv.slice(2);
+const [source, out, expected, art = null, geometry = null] = process.argv.slice(2);
 const marker = '})();\n\n\n\n</script>\n<script id="v246HeroicHomeLayout">';
 const probe = `
 window.af310CanvasQA=(()=>{
@@ -25,6 +25,25 @@ window.af310CanvasQA=(()=>{
     ready(key){return playing&&window.__AFPBattleSceneFrameReady&&sample().lit&&(!key||AFP295_STATE.activeKey===key);},
     stop(){if(af316Raf)cancelAnimationFrame(af316Raf);},
     sample,
+    portalColumns(){
+      const w=canvas.width,h=canvas.height;
+      function columns(side){
+        const left=Math.floor(w*(side===0?.048:.885)),width=Math.floor(w*.067);
+        return AF_LANE_CENTERS.map(lane=>{
+          const top=Math.floor(h*(lane-.065)),height=Math.floor(h*.062);
+          const rgba=ctx.getImageData(left,top,width,height).data;
+          let weight=0,total=0;
+          for(let i=0;i<rgba.length;i+=4){
+            const separation=side===0?rgba[i+2]-rgba[i]:rgba[i]-rgba[i+2];
+            const saturated=Math.max(0,separation-47);
+            weight+=saturated;
+            total+=saturated*(left+(i/4)%width);
+          }
+          return weight>0?total/weight/w:null;
+        });
+      }
+      return [columns(0),columns(1)];
+    },
     viaResizeEvent(){window.dispatchEvent(new Event('resize'));return sample();},
     repaint(){draw(0);return sample();}
   };
@@ -57,6 +76,7 @@ async function run() {
     await page.evaluate(()=>window.af310CanvasQA.stop());
     const before=await page.evaluate(()=>window.af310CanvasQA.repaint());
     assert.ok(before.lit&&before.visible==='visible','battle canvas must start visible');
+    const columnsBefore=geometry==='aligned'?await page.evaluate(()=>window.af310CanvasQA.portalColumns()):null;
     await page.screenshot({path:path.join(out,'before.png')});
     const sameSize=await page.evaluate(()=>window.af310CanvasQA.viaResizeEvent());
     await page.screenshot({path:path.join(out,'same-size.png')});
@@ -66,9 +86,18 @@ async function run() {
     await page.screenshot({path:path.join(out,'changed-size.png')});
     const recovered=await page.evaluate(()=>window.af310CanvasQA.repaint());
     await page.screenshot({path:path.join(out,'recovered.png')});
-    const results={before,sameSize,changedSize,recovered,errors};
+    const columnsAfter=geometry==='aligned'?await page.evaluate(()=>window.af310CanvasQA.portalColumns()):null;
+    const results={before,sameSize,changedSize,recovered,columnsBefore,columnsAfter,errors};
     fs.writeFileSync(path.join(out,'results.json'),JSON.stringify(results,null,2));
     assert.ok(recovered.lit&&changedSize.width>before.width);
+    if(geometry==='aligned'){
+      for(const columns of [columnsBefore,columnsAfter]){
+        for(const x of columns){
+          assert.ok(x.every(Number.isFinite),'each portal must be visibly colored');
+          assert.ok(Math.max(...x)-Math.min(...x)<=.006,'three portals must share one column');
+        }
+      }
+    }
     assert.equal(sameSize.time,before.time);
     assert.equal(changedSize.time,before.time);
     assert.equal(recovered.errors,before.errors);
