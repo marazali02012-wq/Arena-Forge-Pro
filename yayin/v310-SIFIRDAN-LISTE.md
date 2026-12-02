@@ -60,5 +60,6 @@ Bu bölüm güncel doğrulanmış V310 kaynak üzerindeki yerel testleri izler. 
 | M32 Keşifçi | 64 kontrollü test; altı ok altı ayrı hedefe isabet ediyor | `39b06ac` | [M32](v310-M32-KANIT-2026-12-03.md) |
 | M33 Arbaletçi | 48 kontrollü test; yan koridora isabet yok, üst yazı düzeldi | `1fcc84a` | [M33](v310-M33-KANIT-2026-12-03.md) |
 | M34 Mühendis Nişancı | 48 kontrollü test; zırh önceliği, delme ve bağışıklık doğru | Değişiklik yok | [M34](v310-M34-KANIT-2026-12-03.md) |
+| M35 Savaş Mühendisi | 52 yerel kontrol; alan hasarı ilk koridorda kalıyor, etiket görünür | `99dbaaf` | [M35](v310-M35-KANIT-2026-12-03.md) |
 
-Sıradaki açık denetim: **M35 Savaş Mühendisi / Patlayıcı Mermi**. Fiziksel Android, online ve tam maç testleri açık. Aktif GitHub dalına kaynak aktarımı ayrı ve henüz doğrulanmadı.
+Sıradaki açık denetim: **M36 Alev Silahçısı / Köz Yelpazesi**. Fiziksel Android, online ve tam maç testleri açık. Aktif GitHub dalına kaynak aktarımı ayrı ve henüz doğrulanmadı.
