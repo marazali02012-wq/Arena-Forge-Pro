@@ -47,3 +47,13 @@ Orijinal giriş ve ana üs değiştirilmeyecek. Eski giriş/ana üs/FTUE uyumlul
 ## M01 V3 kabul, M02 Ağır Zırhlı başladı
 - 46819288335/job143248686796 GREEN; artifact 15574632072 CRC temiz, 81 kayıt (80 PNG ve results.json). 8 eşli kontrollü savaş, 106 tick/her senaryo; her adayda 16 gerçek altın Canvas stroke, tabanda 0. Hasar kayıtları ve HP aynı, CI mekanik parity geçti; tick/page hatası 0. İki takım orta koridorunda iki yetenek darbesi, 8 gerçek PNG yan yana gözle incelendi: altın kesik görünür, YAN YANA yazısı hasar rakamından ayrı, HUD/büyüler mevcut. Referans ile rakip kahraman/deste farkı fixture kaynaklı; piksel-birebir bütün ekran iddiası yok. Aday SHA256 97b6a8de338b139e4298f2c9d572335ac66f409e7b895cffe51f9ff3fdfcdb6a. M01 kontrollü mekanik/görsel kabul; Alize görsel kabul korunuyor, fiziksel cihaz/tam maç/regresyon 10'da açık. Genel içinden geçme kullanıcı kararıyla kapalı.
 - M02 Ağır Zırhlı, orijinal kaynak Çelik Siper: üç ön hedef, .55 saldırı katsayısı, .026 itme, .35 saldırı gecikmesi; 4 sn kendisi .40 ve arkadaki dostlar .22 DR, %12/%8 emici kalkan. v2.97 steel_brace/steel_wall/steel_slam eski çizicilerini kapatmış; mevcut sprite/koruma görünürlüğü önce gerçek savaşta incelenecek, eksik olduğu varsayılıp onarım yapılmayacak. 16f4b0ed46031ffa798b9b4ffd8834fcfa1ef0b1 test/v310-tank-battle.cjs: iki takım/üç koridor ve iki çözünürlük, 4 ön hedef + ayrı koridor + arka dost, gerçek tick, üç hedef sınırı, koruma/ömür ve PNG; kontrollü fixture. 691e6fe3a0f0ebdca1965dea632c4da29f15f4ff CI orijinal + kabul edilen Alize ve M01 hash zinciri. Run 46819892735 in_progress. M02 açık, mekanik/görsel sonucu henüz yok; oyun koduna M02 yaması eklenmedi. Giriş/ana üs/büyüler ve main/Play/canlı sunucu korunuyor. 01 ana görev sürüyor.
+
+## Güncel yerel denetim kaydı (03.12.2026)
+Bu bölüm güncel doğrulanmış V310 kaynak üzerindeki yerel testleri izler. Aktif oyun dalı yeniden yazılmadı. Önceki M01 görsel kararı için AGENTS.md ve aktif daldaki güncel liste geçerlidir; bu ek, eski bir görsel kabulü geri getirmez.
+
+| Sıra | Yerel sonuç | Oyun commit'i (yerel) | Kanıt |
+| --- | --- | --- | --- |
+| M28 Lav Golemi | 40 kontrollü test, havuz en yakın 5 hedef, üst yazı düzeldi | `9af6f5e` | [M28](v310-M28-KANIT-2026-12-03.md) |
+| M29 Kök Titanı | 56 kontrollü test, en yakın 4 hedef, efekt yazıyı örtmüyor | `4650561` | [M29](v310-M29-KANIT-2026-12-03.md) |
+
+Sıradaki açık denetim: **M30 Ateş Elementali / Alev Dalgası**. Fiziksel Android, online ve tam maç testleri açık. Aktif GitHub dalına kaynak aktarımı ayrı ve henüz doğrulanmadı.
