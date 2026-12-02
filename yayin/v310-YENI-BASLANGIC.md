@@ -1,0 +1,18 @@
+# Arena Forge Pro 310 — yeni başlangıç, tek yetkili çalışma listesi
+02.12.2026. Dal: restart/v310-clean-v309. Eski v310 deney listeleri yürürlük dışı; eski dallar yalnız arşiv, otomatik cherry-pick/merge yok. Kullanıcının ArenaForgePro_v309_NETLIFY.zip dosyasındaki HTML, başarılı v309 build 45939129759 / artifact 15171558398 ile byte-identical (68.759.392 bayt, SHA256 44660d8b0817349fa932c7ee7b77ffd0e8cecd41eedf1eafd1ab170b86817908). Taban 38839b185f7fa1531539d8d4e2471404b6736867. Android build sırasında mevcut v309 kurtarma/patch ile kaynak hazırlanır ve hash kapısı geçilir; set-version 310 yalnız dört metadata baytını değiştirir. 310 HTML SHA256 55f662ff871679bac50d3610d8572d3c12af74641b53123b4522e9b97df2e80e. Ana/Canlı/Play/diğer projelere değişiklik yok. Test APK ayrı .v310test paketinde; release en son.
+## Yeni öncelik sırası
+- [ ] 01 — temiz derleme; Android açılış, siyah ekran, misafir/Google giriş, gerçek ana üs ve Arena düğmesi, doğal maç başlangıcı, dokunma/HUD 800x360 ve 740x360, gerçek ekran; Android açılış smoke tek başına kabul değil.
+- [ ] 02 — 59 minyonun saldırı, hedef, çarpışma, izinsiz geçiş, koridor, hareket ve yetenekleri. Gerçek savaş olayları ve iki takım. Büyü düğmeleri, yerleri ve mevcut oyun kuralları korunur.
+- [ ] 03 — online gerçek iki cihaz, tek maç sonucu, kupa/ödül/sıralama, kopma ve bot fallback; hile koruması kapatılmaz, canlı veriyle izinsiz test yok.
+- [ ] 04 — mevcut dokuz modda tam maç; Yankı, Kolosus 2v2 boss görünürlüğü, Bayrak ve diğerleri. Sahte ekran veya sonuç yok.
+- [ ] 05 — sandık, minyon parçaları, Pass/Kupa Yolu, etkinlik ödülleri ve reklamla sandık süresi -30 dk; gerçek ödül işlemleri, mevcut kurallar.
+- [ ] 06 — sohbet, arkadaş ve PM işlevlerinin gerçek testleri; yeni özellik ancak kullanıcı talebi kapsamında.
+- [ ] 07 — performans: fiziksel telefon ve emülatör ayrı; ölçülen p95/p99 frame-time, RAM, GC ve 30 dk sıcaklık; düşük cihazda sürdürülebilir 30 FPS hedefi, 60 FPS uygun cihazlarda. Kaliteyi kör düşürme yok.
+- [ ] 08 — ölüm/alt katmanda yanlış eski iskelet görüntüsü: 59 minyon, iki takım, cache/death/summon; doğru kimlik ve gerçek iskelet minyonları korunur.
+- [ ] 09 — Heroic görsel referansı, mevcut kartların özgün görsel kimliği, boyut/güç, ayak, ışık, gölge, derinlik, FBX hareket adayları. Kırık Mühür kaynakları salt okunur; lisans/performans testi sonrası, tek minyon kabul edilmeden diğerine geçme. Heroic varlıklarını kopyalama yok.
+- [ ] 10 — Android SDK eski androidx.fragment kaynağı ve uygun güncelleme; 9 mod regresyon, güvenlik, gerçek cihaz, Play uyumluluk, imzalı APK/AAB en son. Kullanıcı yayınlar.
+## 01 ilerleme
+- 6baec6007c3920a30944474961544500642cd4b0: izole clean-start CI. Run 46806719164 job 143206478773: kaynak hash ve dört metadata baytı kontrolü başarılı; android-actions/setup-android@v3 sdkmanager tools çağrısı 'Failed to find package tools' ile durdu. APK üretimi ve Android açılış henüz yapılmadı.
+- 529363e621528825cc2e49c2511347547b82f6f5: eski setup action kaldırıldı; runner mevcut Android SDK üzerinden açık platform36/build-tools36/platform-tools kurulumu, eksik SDK'da fail. Kaynak doğrulama ve APK byte-eşitlik kapısı değişmedi. Yeni run sonucu kontrol edilecek; aynı anda başka görev yok.
+## Kabul ve çalışma
+Her tur gerçek commit, test run/artifact, RED/GREEN, gerçek görsel denetim, açık engeller ve geri alma yolu. X10, RED TEAM, KÖK NEDEN, FACT CHECK, ALT3 gerektiğinde, TEST. Eski listeler yerine bu dosya geçerli. Yeni sırayı kullanıcı isteğiyle değiştirebiliriz. Tam geçmeyen iş tamamlandı işaretlenmez.
