@@ -35,8 +35,12 @@ def adb(*args):
 
 
 def capture(out, name):
+    # A dump may report a null root during cold boot and still exit zero.
+    # Remove the prior dump so no stale accessibility result can be accepted.
+    adb('shell', 'rm', '-f', '/sdcard/v310-guest.xml')
     adb('shell', 'uiautomator', 'dump', '/sdcard/v310-guest.xml')
     xml = adb('shell', 'cat', '/sdcard/v310-guest.xml')
+    ET.fromstring(xml)
     (out / (name + '.xml')).write_bytes(xml)
     file = out / (name + '.png')
     file.write_bytes(adb('exec-out', 'screencap', '-p'))
@@ -51,8 +55,16 @@ def capture(out, name):
 
 def wait_button(out, name, label, seconds, require_guest_gone=False):
     deadline = time.monotonic() + seconds
+    last_error = None
     while time.monotonic() < deadline:
-        xml, visible = capture(out, name)
+        try:
+            xml, visible = capture(out, name)
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired, ET.ParseError) as exc:
+            # Retry observation only; never replay a tap or bypass game startup.
+            last_error = str(exc)
+            print(name, 'transient accessibility capture:', last_error, flush=True)
+            time.sleep(1)
+            continue
         if require_guest_gone and button(xml, lambda s: s.startswith('Misafir olarak oyna')):
             time.sleep(1)
             continue
@@ -60,7 +72,7 @@ def wait_button(out, name, label, seconds, require_guest_gone=False):
         if visible and p:
             return p
         time.sleep(1)
-    raise RuntimeError(f'{name}: no unique visible actionable button before deadline')
+    raise RuntimeError(f'{name}: no unique visible actionable button before deadline; last capture error={last_error}')
 
 
 def main():
