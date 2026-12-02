@@ -55,5 +55,6 @@ Bu bölüm güncel doğrulanmış V310 kaynak üzerindeki yerel testleri izler. 
 | --- | --- | --- | --- |
 | M28 Lav Golemi | 40 kontrollü test, havuz en yakın 5 hedef, üst yazı düzeldi | `9af6f5e` | [M28](v310-M28-KANIT-2026-12-03.md) |
 | M29 Kök Titanı | 56 kontrollü test, en yakın 4 hedef, efekt yazıyı örtmüyor | `4650561` | [M29](v310-M29-KANIT-2026-12-03.md) |
+| M30 Ateş Elementali | 56 kontrollü test; Alev Dalgası ve Kül Yağmuru aynı, üst yazı düzeldi | `76569e4` | [M30](v310-M30-KANIT-2026-12-03.md) |
 
-Sıradaki açık denetim: **M30 Ateş Elementali / Alev Dalgası**. Fiziksel Android, online ve tam maç testleri açık. Aktif GitHub dalına kaynak aktarımı ayrı ve henüz doğrulanmadı.
+Sıradaki açık denetim: **M31 Buz Elementali / Kırılgan Buz**. Fiziksel Android, online ve tam maç testleri açık. Aktif GitHub dalına kaynak aktarımı ayrı ve henüz doğrulanmadı.
