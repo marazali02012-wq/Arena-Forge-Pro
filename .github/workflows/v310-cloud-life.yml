@@ -1,4 +1,4 @@
-name: M06 Cloud dive and life baseline
+name: M06 Cloud Dive atlas comparison
 on:
   workflow_dispatch:
   push:
@@ -8,7 +8,7 @@ permissions:
   contents: read
   actions: read
 jobs:
-  tank-battle:
+  cloud-battle:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     steps:
@@ -46,13 +46,15 @@ jobs:
           python3 -m py_compile onarim-v310/patch-sword-caption.py
           python3 onarim-v310/patch-sword-caption.py sword-candidate.html accepted-m01.html
           echo 'e11d23abaac46250a2c6dd62e3be0afdbb873199a3189bd7186dc7f5fe742b37  accepted-m01.html' | sha256sum -c -
-          # Isolate expiry after both special and normal arrow slow refresh
           python3 -m py_compile onarim-v310/patch-archer-spacing-v4.py
           python3 onarim-v310/patch-archer-spacing-v4.py accepted-m01.html archer-spacing.html
           echo 'cb4c65d1fbb67e1ef5b0111823914870ca0ed67cbc5bdd9d38fc5e2f2a6900fd  archer-spacing.html' | sha256sum -c -
           python3 -m py_compile onarim-v310/patch-ram-anchor-v4.py
           python3 onarim-v310/patch-ram-anchor-v4.py archer-spacing.html ram-candidate.html
           echo '92e7cf76c86bd4b25c63436d6dfbc7d8d7ee98b2855fb7c34fc0c86717d8607b  ram-candidate.html' | sha256sum -c -
+          python3 onarim-v310/patch-cloud-vfx.py ram-candidate.html assets/vfx/cloud/dive.webp cloud-candidate.html
+          echo '4c933a11d6cf4d616637be6cfa4a35d7df27fd91e3dd1d6e7bf60b8090f95156  cloud-candidate.html' | sha256sum -c -
+          node --check test/v310-cloud-vfx-compare.cjs
           node --check test/v310-cloud-battle.cjs
           node --check test/v310-cloud-basic.cjs
           node --check test/v310-cloud-death.cjs
@@ -61,22 +63,22 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/alize-qa" playwright@1.52.0 --no-save --no-audit --no-fund
           "$RUNNER_TEMP/alize-qa/node_modules/.bin/playwright" install --with-deps chromium
           echo "NODE_PATH=$RUNNER_TEMP/alize-qa/node_modules" >> "$GITHUB_ENV"
-      - name: Actual dive and airborne gate
-        run: node test/v310-cloud-battle.cjs ram-candidate.html cloud-special-evidence
-      - name: Real basic attacks and death on accepted chain
+      - name: Compare the original M06 and the atlas in real battle
         run: |
-          node test/v310-cloud-basic.cjs ram-candidate.html cloud-basic-evidence
-          node test/v310-cloud-death.cjs ram-candidate.html cloud-death-evidence
+          node test/v310-cloud-battle.cjs ram-candidate.html cloud-reference
+          node test/v310-cloud-battle.cjs cloud-candidate.html cloud-special-evidence
+          node test/v310-cloud-vfx-compare.cjs cloud-reference/results.json cloud-special-evidence/results.json
+      - name: Real basic attacks and death on the candidate
+        run: |
+          node test/v310-cloud-basic.cjs cloud-candidate.html cloud-basic-evidence
+          node test/v310-cloud-death.cjs cloud-candidate.html cloud-death-evidence
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
         with:
-          name: cloud-m06-baseline
+          name: cloud-m06-vfx-comparison
           path: |
-            cloud-special-evidence/*.png
-            cloud-special-evidence/*.json
-            cloud-special-evidence/*.txt
-            cloud-basic-evidence/*.png
-            cloud-basic-evidence/*.json
-            cloud-basic-evidence/*.txt
+            cloud-reference/
+            cloud-special-evidence/
+            cloud-basic-evidence/
             cloud-death-evidence/
           if-no-files-found: warn
