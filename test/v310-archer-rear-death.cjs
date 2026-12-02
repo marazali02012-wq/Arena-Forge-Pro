@@ -27,9 +27,9 @@ window.af310ArcherDeathQA=(()=>{
     enemyClock=0;eventClock=0;window.__AFPOnlineContext=null;window.__afSeed=0x310001;af330State=0x310001;
     af285ResetBattleEffects();af323Shots=[];af323Resolved=[];shots=[];particles=[];combatTexts=[];fallenUnits=[];units=[];
     const foe=team==='ally'?'enemy':'ally',dir=team==='ally'?1:-1,stats=heroStats(id);
-    const victims=af214SpawnSquad(id,team,lane,[.5-dir*.028,.5-dir*.032],stats,stats.level);
+    const victims=af214SpawnSquad(id,team,lane,[.5-dir*.075,.5-dir*.028],stats,stats.level);
     const ss=heroStats('af37_kilicli_asker');
-    const attackers=af214SpawnSquad('af37_kilicli_asker',foe,lane,[.5-dir*.072,.5-dir*.128],ss,ss.level);
+    const attackers=af214SpawnSquad('af37_kilicli_asker',foe,lane,[.5+dir*.012,.5+dir*.068],ss,ss.level);
     // Near-death setup only; attacks, removal, fallen renderer and expiry are the real engine.
     for(const u of victims){u.hp=u._afSkeletonCloneSide===1?1:20;u.cd=1e6;u._af285R=Infinity;}
     for(const u of attackers){u.cd=.10;u._af285R=Infinity;}
