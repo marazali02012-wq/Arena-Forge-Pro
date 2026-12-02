@@ -1,0 +1,91 @@
+name: M03 V4 front death easing regression
+on:
+  workflow_dispatch:
+  push:
+    branches: ['restart/v310-original-baseline']
+    paths: ['.github/workflows/v310-archer-front-death-v4.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  tank-battle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: ArenaForgePro-android
+          run-id: 45939129759
+          github-token: ${{ github.token }}
+          path: original-apk
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct verified original HTML and exact atlas
+        run: |
+          mkdir -p alize-evidence
+          python3 - <<'PY'
+          import hashlib,zipfile
+          from pathlib import Path
+          with zipfile.ZipFile('original-apk/ArenaForgePro_v309_TEST.apk') as z:
+              b=z.read('assets/www/index.html')
+          assert hashlib.sha256(b).hexdigest()=='44660d8b0817349fa932c7ee7b77ffd0e8cecd41eedf1eafd1ab170b86817908'
+          Path('alize-original.html').write_bytes(b)
+          p=Path('assets/vfx/alize')
+          b=b''.join((p/f'atlas.part{i}').read_bytes() for i in range(5))
+          assert len(b)==9702
+          assert hashlib.sha256(b).hexdigest()=='dfd9bf3ab6230c4c401b39264393a041a1a9a5d13c32ed768429acdbff54b7b6'
+          Path('alize-evidence/alize-wind.webp').write_bytes(b)
+          PY
+          python3 onarim-v310/patch-alize-vfx.py alize-original.html alize-evidence/alize-wind.webp alize-candidate.html
+          echo '002e531126df429802973a55219ca53ba7d12a1709b6edd9b8cd038f65668112  alize-candidate.html' | sha256sum -c -
+          python3 onarim-v310/patch-sword-vfx.py alize-candidate.html sword-candidate.html
+          echo '002e531126df429802973a55219ca53ba7d12a1709b6edd9b8cd038f65668112  sword-candidate.html' | sha256sum -c -
+          cmp alize-candidate.html sword-candidate.html
+          python3 -m py_compile onarim-v310/patch-sword-caption.py
+          python3 onarim-v310/patch-sword-caption.py sword-candidate.html accepted-m01.html
+          echo 'e11d23abaac46250a2c6dd62e3be0afdbb873199a3189bd7186dc7f5fe742b37  accepted-m01.html' | sha256sum -c -
+          python3 onarim-v310/patch-archer-spacing-v4.py accepted-m01.html archer-spacing.html
+          echo 'cb4c65d1fbb67e1ef5b0111823914870ca0ed67cbc5bdd9d38fc5e2f2a6900fd  archer-spacing.html' | sha256sum -c -
+          node --check test/v310-archer-spacing-death.cjs
+      - name: Install isolated browser QA tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/alize-qa" playwright@1.52.0 --no-save --no-audit --no-fund
+          "$RUNNER_TEMP/alize-qa/node_modules/.bin/playwright" install --with-deps chromium
+          echo "NODE_PATH=$RUNNER_TEMP/alize-qa/node_modules" >> "$GITHUB_ENV"
+      - name: Run real combat engine and capture comparison frames
+        run: |
+          node test/v310-archer-spacing-death.cjs accepted-m01.html archer-death-original
+          node test/v310-archer-spacing-death.cjs archer-spacing.html archer-death-candidate
+          node - <<'JS'
+          const a=require('./archer-death-original/results.json'),b=require('./archer-death-candidate/results.json');
+          const assert=require('node:assert/strict');
+          const mech=rows=>rows.map(r=>({label:r.label,init:r.init,trace:r.trace.map(t=>({t:t.t,hits:t.hits,living:t.living,fallen:t.fallen,errors:t.errors,live:t.liveVisual.map(v=>({alive:v.alive,x:v.x}))}))}));
+          assert.deepEqual(mech(a),mech(b));console.log('M03_DEATH_PARITY_PASS');
+          for(let j=0;j<b.length;j++){
+            const old=a[j].trace,now=b[j].trace;
+            const i=now.findIndex((t,i)=>i>0&&now[i-1].living===2&&t.living===1);
+            assert.ok(i>0);
+            const k=now[i].liveVisual.findIndex(v=>v.alive);
+            const off=t=>now[t].liveVisual[k].vis-old[t].liveVisual[k].vis;
+            const before=Math.abs(off(i-1)),after=Math.abs(off(i));
+            assert.ok(before>10,'no separation before death');
+            assert.ok(after>before*.65,'single tick snap');
+            const end=i+7;assert.ok(now[end].liveVisual[k].alive);
+            assert.ok(Math.abs(off(end))<.01,'offset not cleared');
+            let max=0;for(let n=i;n<=end;n++)max=Math.max(max,Math.abs(off(n)-off(n-1)));
+            assert.ok(max<5,'release jumped '+max);
+            console.log('M03_V2_RELEASE',b[j].label,JSON.stringify({before,after,max,final:off(end)}));
+          }
+          console.log('M03_V2_RELEASE_PASS');
+          JS
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: archer-spacing-v2-death-pair-v4
+          path: |
+            archer-death-*/*.json
+            archer-death-*/*.txt
+            archer-death-*/**/*.png
+          if-no-files-found: warn
