@@ -1,4 +1,4 @@
-name: M07 Earth Splitter baseline
+name: M07 Earth Splitter travel atlas
 on:
   workflow_dispatch:
   push:
@@ -56,6 +56,9 @@ jobs:
           echo '6c0d171aee3394e602873a57c3dd498721f2a8db458404eb94a39bceac7ff910  cloud-candidate.html' | sha256sum -c -
           python3 onarim-v310/patch-battle-canvas-resize.py cloud-candidate.html resize-candidate.html
           echo '9fd92b4d85e1c1b0785d4dc1fd7b7622bb40147278dc4ea4480ce3112da9d0c0  resize-candidate.html' | sha256sum -c -
+          python3 onarim-v310/patch-earth-travel-vfx.py resize-candidate.html assets/vfx/earth/travel.webp earth-candidate.html
+          echo '665b291c5a5e6acd1fde71c2a4dd0d5ce3ac989323eaf62b4e31c38ca294591a  earth-candidate.html' | sha256sum -c -
+          node --check test/v310-earth-vfx-compare.cjs
           node --check test/v310-earth-battle.cjs
           node --check test/v310-cloud-basic.cjs
           node --check test/v310-cloud-death.cjs
@@ -65,16 +68,20 @@ jobs:
           "$RUNNER_TEMP/alize-qa/node_modules/.bin/playwright" install --with-deps chromium
           echo "NODE_PATH=$RUNNER_TEMP/alize-qa/node_modules" >> "$GITHUB_ENV"
       - name: Real underground travel, emergence and area damage
-        run: node test/v310-earth-battle.cjs resize-candidate.html earth-special
+        run: |
+          node test/v310-earth-battle.cjs resize-candidate.html earth-reference
+          node test/v310-earth-battle.cjs earth-candidate.html earth-special
+          node test/v310-earth-vfx-compare.cjs earth-reference/results.json earth-special/results.json
       - name: Real walking, normal attacks and death
         run: |
-          node test/v310-cloud-basic.cjs resize-candidate.html earth-basic afn_toprak_yarici
-          node test/v310-cloud-death.cjs resize-candidate.html earth-death afn_toprak_yarici
+          node test/v310-cloud-basic.cjs earth-candidate.html earth-basic afn_toprak_yarici
+          node test/v310-cloud-death.cjs earth-candidate.html earth-death afn_toprak_yarici
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
         with:
-          name: m07-earth-baseline
+          name: m07-earth-travel-atlas
           path: |
+            earth-reference/
             earth-special/
             earth-basic/
             earth-death/

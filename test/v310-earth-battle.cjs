@@ -8,6 +8,15 @@ const marker='})();\n\n\n\n</script>\n<script id="v246HeroicHomeLayout">';
 const probe=`
 window.af310EarthQA=(()=>{
  const id='afn_toprak_yarici';let g=null;
+ const paint=ctx.drawImage;
+ ctx.drawImage=function(image,sx,sy,...args){
+   const result=paint.call(this,image,sx,sy,...args);
+   if(g&&typeof af310EarthImage!=='undefined'&&image===af310EarthImage&&this.globalAlpha>0){
+     const transform=this.getTransform();
+     g.trail.push({frame:sx/128+sy/128*4,x:transform.e/DPR,y:transform.f/DPR});
+   }
+   return result;
+ };
  const stop=()=>{if(af316Raf)cancelAnimationFrame(af316Raf);};
  const dmg=af285Dmg;
  af285Dmg=function(u,v,amount,...args){const before=v.hp,ret=dmg.call(this,u,v,amount,...args);
@@ -33,17 +42,22 @@ window.af310EarthQA=(()=>{
     const targets=[.21,.24,.27,.30,.44].map((d,i)=>make('af37_kilicli_asker',foe,lane,x+dir*d,i+2));
     for(const v of targets){v.hp=10000;v.maxHp=10000;}
     const other=make('af37_kilicli_asker',foe,(lane+1)%3,x+dir*.24,8);
-    units=[actor,...targets,other];g={actor,targets,other,hits:[],events:[],errors:window.__arenaForgeTickErrors||0};
+    units=[actor,...targets,other];g={actor,targets,other,hits:[],events:[],trail:[],shieldProbe:null,errors:window.__arenaForgeTickErrors||0};
     last=performance.now();lastPresentedFrame=last;draw(.016);
     return {actor:status(actor),atk:actor.atk,kind:af320Resolve(actor).kind,atlas:window.AFNewMinions.has(id),targets:targets.map(status),other:status(other)};
   },
-  step(){stop();enemyClock=0;eventClock=0;tick(last+40);stop();
+  step(){stop();g.trail=[];enemyClock=0;eventClock=0;tick(last+40);stop();
     const u=g.actor,P=af285PoseOf(u),v=u._vis;
     const buried=af264Buried(u),hittable=af285Hittable(u);
+    if(buried&&!g.shieldProbe){
+      const before=u.hp;
+      const actual=af327DealDamage(u,9,{team:g.targets[0].team,source:g.targets[0],kind:'af285Physical',color:'#fff'});
+      g.shieldProbe={before,after:u.hp,actual};
+    }
     for(const f of af285Fx.filter(f=>f.card===id))if(!g.events.some(e=>e.id===f.id))g.events.push({id:f.id,k:f.k,t:f.t0,life:f.life,x:f.x0,a:f.a,b:f.b,lib:f.k==='lib'?AF285_LIBKEYS[Math.floor(f.a)]:null});
     return {t:elapsed,phase:P?.s||0,p:P?.p||0,poseDY:P?.pose.dy||0,travel:u._af285C?.data.travel||null,
       vis:v?{x:v.x,y:v.y,px:v.px,ground:laneY(u.lane,laneX(u.x))}:null,
-      buried,hittable,hits:g.hits.slice(),events:g.events.slice(),actor:status(u),targets:g.targets.map(status),other:status(g.other),errors:(window.__arenaForgeTickErrors||0)-g.errors};
+      buried,hittable,shieldProbe:g.shieldProbe,trail:g.trail.slice(),hits:g.hits.slice(),events:g.events.slice(),actor:status(u),targets:g.targets.map(status),other:status(g.other),errors:(window.__arenaForgeTickErrors||0)-g.errors};
   },
   end(){stop();g=null;playing=false;}
  };
@@ -93,6 +107,8 @@ async function main(){
    assert.ok(Math.abs(travel.end-travel.start-.63)<1e-6);
    assert.ok(air.some(x=>x.buried)&&air.filter(x=>x.buried).every(x=>!x.hittable),r.label+' underground targetability');
    assert.ok(!hit.buried&&hit.hittable,r.label+' missing targetability after emergence');
+   const shield=air.find(row=>row.shieldProbe)?.shieldProbe;
+   assert.ok(shield&&shield.before===shield.after&&shield.actual===0,r.label+' underground damage gate');
    assert.ok(hit.hits.length<=5&&hit.hits.every(h=>h.before>h.after&&Math.abs(h.actorX-h.targetX)<=.094+1e-6&&Math.abs(h.amount-h.atk*.97)<1e-6),r.label+' invalid landing damage');
    assert.equal(last.other.hp,r.init.other.hp);
    assert.equal(last.targets[4].hp,r.init.targets[4].hp);
