@@ -1,0 +1,34 @@
+{
+  "commit": "67aeba73be8899a37c03838d1853910c221a7e43",
+  "hashes": {
+    "app/src/main/assets/www/index.html": "ed0378b9b0df32cf9efe88279fe5b2a4cf792b95552b065367740ed7496e02fa",
+    "test/v310-m01-opposed.cjs": "b971c921a0a7f9b9496c7f0979407f65d0dd118bc43344b6e99efd5f6206321b"
+  },
+  "pass": true,
+  "cases": {
+    "740-0": {
+      "pass": true,
+      "frames": 259
+    },
+    "740-1": {
+      "pass": true,
+      "frames": 259
+    },
+    "740-2": {
+      "pass": true,
+      "frames": 259
+    },
+    "800-0": {
+      "pass": true,
+      "frames": 259
+    },
+    "800-1": {
+      "pass": true,
+      "frames": 259
+    },
+    "800-2": {
+      "pass": true,
+      "frames": 259
+    }
+  }
+}
