@@ -34,6 +34,8 @@ jobs:
           cp "$RUNNER_TEMP/arena-r3.html" app/src/main/assets/www/index.html
           python3 onarim-v310/patch-home-webview.py app/src/main/assets/www/index.html "$RUNNER_TEMP/arena-r3-home-compat.html"
           cp "$RUNNER_TEMP/arena-r3-home-compat.html" app/src/main/assets/www/index.html
+          python3 onarim-v310/patch-arena-webview.py app/src/main/assets/www/index.html "$RUNNER_TEMP/arena-r3-arena-compat.html"
+          cp "$RUNNER_TEMP/arena-r3-arena-compat.html" app/src/main/assets/www/index.html
           mkdir -p native-hud-results
           { git rev-parse HEAD; sha256sum app/src/main/assets/www/index.html test/android-m01-normal-hud.cjs; } > native-hud-results/platform-inputs.txt
           python3 - <<'PY'
