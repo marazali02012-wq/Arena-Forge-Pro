@@ -132,7 +132,7 @@ async function main(){
         for(let i=0;i<600;i++){
           const v=await bounded(label+' frame '+i,()=>page.evaluate(()=>window.af310AbilityAudit.duelStep()),15000);trace.push(v);
           if(i%50===0)stage(label+' frame '+i+' fx='+v.fx+' fallen='+v.fallen);
-          if(i===0||i===40||v.fx!==priorFx||v.fallen!==priorFallen){await sleep(120);snap(label+'-'+String(i).padStart(3,'0'));}
+          if(i===0||i===40||v.fx!==priorFx||v.fallen!==priorFallen||v.diag.hpWrites.some(w=>w.after>w.before)){await sleep(120);snap(label+'-'+String(i).padStart(3,'0'));}
           priorFx=v.fx;priorFallen=v.fallen;
           if(finishedAt<0&&Object.values(v.rows).some(rows=>rows.every(u=>!u.alive)))finishedAt=i;
           if(finishedAt>=0&&i-finishedAt>=30)break;
