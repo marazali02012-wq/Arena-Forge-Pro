@@ -1,0 +1,111 @@
+name: Original v309 visual baseline - no game patches
+on:
+  workflow_dispatch:
+  push:
+    branches: ['restart/v310-original-baseline']
+    paths: ['.github/workflows/v309-original-visual-baseline.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: ArenaForgePro-android
+          run-id: 45939129759
+          github-token: ${{ github.token }}
+          path: original-apk
+      - name: Verify exact original HTML and locate SDK
+        run: |
+          python3 - <<'PY'
+          import hashlib,zipfile
+          with zipfile.ZipFile('original-apk/ArenaForgePro_v309_TEST.apk') as z:
+              b=z.read('assets/www/index.html')
+              assert len(b)==68759392
+              assert hashlib.sha256(b).hexdigest()=='44660d8b0817349fa932c7ee7b77ffd0e8cecd41eedf1eafd1ab170b86817908'
+          PY
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          manager="$sdk/cmdline-tools/latest/bin/sdkmanager"
+          if [[ ! -x "$manager" ]]; then
+            manager="$(find "$sdk/cmdline-tools" -mindepth 3 -maxdepth 3 -type f -name sdkmanager | sort -Vr | head -1)"
+          fi
+          test -x "$manager"
+          printf '%s\n' "$(dirname "$manager")" "$sdk/platform-tools" "$sdk/emulator" >> "$GITHUB_PATH"
+          printf 'ANDROID_HOME=%s\nANDROID_SDK_ROOT=%s\n' "$sdk" "$sdk" >> "$GITHUB_ENV"
+      - name: KVM permissions
+        run: |
+          if [[ -e /dev/kvm ]]; then
+            echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+            sudo udevadm control --reload-rules
+            sudo udevadm trigger --name-match=kvm
+          fi
+          echo "ANDROID_I_WANT_MY_TCG=yes" >> "$GITHUB_ENV"
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 35
+          arch: x86_64
+          target: google_apis
+          emulator-boot-timeout: 420
+          script: |
+            mkdir -p original-evidence
+            adb shell svc wifi disable
+            adb shell svc data disable
+            adb shell dumpsys webviewupdate > original-evidence/webview.txt
+            adb install original-apk/ArenaForgePro_v309_TEST.apk
+            adb shell wm density 160
+            adb shell wm size 360x800
+            adb logcat -c
+            adb shell am start -W -n com.arenaforgepro.game.v309test/com.arenaforgepro.game.GameActivity > original-evidence/start.txt
+            python3 - <<'PY'
+            import re,subprocess,time,xml.etree.ElementTree as ET
+            from pathlib import Path
+            out=Path('original-evidence')
+            def adb(*a):
+                return subprocess.check_output(['adb',*a],timeout=35)
+            def observe(stage,label,prefix=False):
+                deadline=time.monotonic()+120
+                while time.monotonic()<deadline:
+                    try:
+                        adb('shell','rm','-f','/sdcard/original.xml')
+                        adb('shell','uiautomator','dump','/sdcard/original.xml')
+                        xml=adb('shell','cat','/sdcard/original.xml')
+                        nodes=list(ET.fromstring(xml).iter('node'))
+                        (out/(stage+'.xml')).write_bytes(xml)
+                        (out/(stage+'.png')).write_bytes(adb('exec-out','screencap','-p'))
+                        matches=[]
+                        for n in nodes:
+                            a=n.attrib
+                            t=a.get('text','')
+                            if not (t.startswith(label) if prefix else t.strip()==label):continue
+                            if a.get('package')!='com.arenaforgepro.game.v309test' or a.get('class')!='android.widget.Button' or a.get('clickable')!='true' or a.get('enabled')!='true':continue
+                            m=re.fullmatch(r'\[(\d+),(\d+)\]\[(\d+),(\d+)\]',a.get('bounds',''))
+                            if m:
+                                l,t,r,b=map(int,m.groups())
+                                if 0<=l<r<=800 and 0<=t<b<=360 and r-l>=24 and b-t>=24:matches.append(((l+r)//2,(t+b)//2))
+                        if len(matches)==1:return matches[0]
+                    except (subprocess.CalledProcessError,subprocess.TimeoutExpired,ET.ParseError) as e:
+                        print(stage,e,flush=True)
+                    time.sleep(1)
+                raise RuntimeError(stage+' unavailable')
+            try:
+                guest=observe('entry','Misafir olarak oyna',True)
+                adb('shell','input','tap',*map(str,guest))
+                gift=observe('after-guest','AL VE SAVAŞA BAŞLA')
+                adb('shell','input','tap',*map(str,gift))
+                time.sleep(8)
+                (out/'after-tutorial-tap.png').write_bytes(adb('exec-out','screencap','-p'))
+                print('Original user flow tapped; visual/manual acceptance still required.')
+            finally:
+                (out/'last.png').write_bytes(adb('exec-out','screencap','-p'))
+                (out/'runtime.txt').write_bytes(adb('logcat','-d','-s','AndroidRuntime:F'))
+            PY
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: original-v309-visual-evidence
+          path: original-evidence/
+          if-no-files-found: warn
