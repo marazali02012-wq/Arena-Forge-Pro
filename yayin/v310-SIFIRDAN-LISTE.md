@@ -62,5 +62,6 @@ Bu bölüm güncel doğrulanmış V310 kaynak üzerindeki yerel testleri izler. 
 | M34 Mühendis Nişancı | 48 kontrollü test; zırh önceliği, delme ve bağışıklık doğru | Değişiklik yok | [M34](v310-M34-KANIT-2026-12-03.md) |
 | M35 Savaş Mühendisi | 52 yerel kontrol; alan hasarı ilk koridorda kalıyor, etiket görünür | `99dbaaf` | [M35](v310-M35-KANIT-2026-12-03.md) |
 | M36 Alev Silahçısı | 48 yerel test; yan koridora hasar/yanma yok, üst yazı açık | `eb424c0` | [M36](v310-M36-KANIT-2026-12-03.md) |
+| M37 El Arabalı Topçu | 49 yerel test; ilk koridora beş hedef, toz yazıyı örtmüyor | `06e6597` | [M37](v310-M37-KANIT-2026-12-03.md) |
 
-Sıradaki açık denetim: **M37 El Arabalı Topçu / Ağır Top Atışı**. Fiziksel Android, online ve tam maç testleri açık. Aktif GitHub dalına kaynak aktarımı ayrı ve henüz doğrulanmadı.
+Sıradaki açık denetim: **M38 Donuk Mızrakçı / Delen Buz Mızrağı**. Fiziksel Android, online ve tam maç testleri açık. Aktif GitHub dalına kaynak aktarımı ayrı ve henüz doğrulanmadı.
