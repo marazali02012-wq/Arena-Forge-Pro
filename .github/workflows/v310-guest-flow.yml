@@ -5,6 +5,7 @@ on:
     branches: ['restart/v310-clean-v309']
     paths:
       - '.github/workflows/v310-guest-flow.yml'
+      - 'test/v310-guest-flow.py'
 permissions:
   contents: read
   actions: read
