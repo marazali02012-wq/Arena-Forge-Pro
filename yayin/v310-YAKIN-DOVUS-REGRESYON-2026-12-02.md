@@ -1,0 +1,6 @@
+# Yakın dövüş mesafesi: bağımsız tekrar denetimi
+
+- Kullanıcının tekrar onay isteği üzerine yerel 71b1cb1075d2c90b6a9ed60b87ed7c8c7586c4e7, SHA256 5beb798c8307d06d9061972a463c32e149e956b81c919c886d7b14d7d2ef895d tekrar test edildi. Karşılaştırma: hemen önceki 3a51431089a4c0e76001b31ab41e2f9da0d45555.
+- 24 eşli diğer-sistem senaryosu (8 portal, 8 menzilli, 8 Alize), iki takım, üç koridor ve 740/800×360. Gerçek tick dizileri, konum, isabet, hasar, portal canı, yetenek geçişi ve hata kayıtları birebir. Portal 39.819 ortak başlangıç canı; testte aynı 833 HP kaybı. Okçu iki gerçek mermi isabeti; Alize karşı tarafı geçip seçilen iki hedefe 18 ve 11 HP hasar verdi. Her iki kaynakta gerçek savaş ekranları gözle incelendi; rastgele açılış destesi farklılaşabildiği için ekranın tüm pikselleri aynı sayılmadı.
+- Ek tekrar: 24 mesafe senaryosu (18 normal başlangıç, 6 yapay yakın başlangıç), 32 Samuray Karşı Kesik, 1 yakın Ork Omuz Darbesi, 118 dost sıra hareketi ve 14 menzil kontrolü geçti. Yapay yakın başlatma hâlâ geriye ışınlanmaz; önceki kayıttaki bazı doğal savaşlarda son normal vuruş akışı değişebilir. Test edilen diğer sistemlerde yeni bozulma yok, üretim kodu yeniden değiştirilmedi.
+- Bu yerel tarayıcı kabulüdür. Fiziksel Android, tam maç ve çevrimiçi kapsam dışı. Oyun HTML'si uzak aktif dalda doğrulanmadı; bu kayıt yalnız komut dalındadır.
