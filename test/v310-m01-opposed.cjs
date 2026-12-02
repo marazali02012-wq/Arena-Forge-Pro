@@ -155,7 +155,18 @@ window.af310AbilityAudit=(()=>{
   return {roster:()=>roster.map(id=>({id,name:HERO_INFO[id].name,ability:AF285_DEFS[id]?.name,group:AF285_DEFS[id]?.group,description:AF285_DEFS[id]?.desc})),
     begin(){window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;try{startGame('arena');}finally{window.__afVsPass=false;}if(af316Raf)cancelAnimationFrame(af316Raf);},
     duelSetup(lane){
-      const pendingBefore=af332PendingEnemy;window.__afSeed=0x310001;this.begin();af285ResetBattleEffects();elapsed=10;enemyClock=0;eventClock=0;af330State=0x310001;
+      // Isolate platform parity: keep the real hero passives, but select identical opponents.
+      // af327StartBattle consumes af332PendingEnemy via the game's existing VS path.
+      const pendingBefore=af332PendingEnemy;
+      const expectedEnemy='noella';
+      window.__afSeed=0x310001;
+      af332PendingEnemy=expectedEnemy;
+      try{this.begin();}finally{af332PendingEnemy=null;}
+      if(af332B?.ally?.hero!=='ruul'||af332B?.enemy?.hero!==expectedEnemy||
+         af332B?.ally?.lv!==1||af332B?.enemy?.lv!==1){
+        throw Error('platform fixture hero context mismatch: '+JSON.stringify({ally:af332B?.ally?.hero,enemy:af332B?.enemy?.hero,allyLevel:af332B?.ally?.lv,enemyLevel:af332B?.enemy?.lv}));
+      }
+      af285ResetBattleEffects();elapsed=10;enemyClock=0;eventClock=0;af330State=0x310001;
       units=[];fallenUnits=[];const type='af37_kilicli_asker',stats=heroStats(type);
       const squads={};
       for(const team of ['ally','enemy']){
