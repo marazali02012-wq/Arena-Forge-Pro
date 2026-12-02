@@ -1,0 +1,88 @@
+name: V310 M07 V2 full HTML delivery
+on:
+  workflow_dispatch:
+  push:
+    branches: ['restart/v310-original-baseline']
+    paths: ['.github/workflows/v310-html-delivery.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  package:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: ArenaForgePro-android
+          run-id: 45939129759
+          github-token: ${{ github.token }}
+          path: original-apk
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct verified original HTML and exact atlas
+        run: |
+          mkdir -p alize-evidence
+          python3 - <<'PY'
+          import hashlib,zipfile
+          from pathlib import Path
+          with zipfile.ZipFile('original-apk/ArenaForgePro_v309_TEST.apk') as z:
+              b=z.read('assets/www/index.html')
+          assert hashlib.sha256(b).hexdigest()=='44660d8b0817349fa932c7ee7b77ffd0e8cecd41eedf1eafd1ab170b86817908'
+          Path('alize-original.html').write_bytes(b)
+          p=Path('assets/vfx/alize')
+          b=b''.join((p/f'atlas.part{i}').read_bytes() for i in range(5))
+          assert len(b)==9702
+          assert hashlib.sha256(b).hexdigest()=='dfd9bf3ab6230c4c401b39264393a041a1a9a5d13c32ed768429acdbff54b7b6'
+          Path('alize-evidence/alize-wind.webp').write_bytes(b)
+          PY
+          python3 onarim-v310/patch-alize-vfx.py alize-original.html alize-evidence/alize-wind.webp alize-candidate.html
+          echo '002e531126df429802973a55219ca53ba7d12a1709b6edd9b8cd038f65668112  alize-candidate.html' | sha256sum -c -
+          python3 onarim-v310/patch-sword-vfx.py alize-candidate.html sword-candidate.html
+          echo '002e531126df429802973a55219ca53ba7d12a1709b6edd9b8cd038f65668112  sword-candidate.html' | sha256sum -c -
+          cmp alize-candidate.html sword-candidate.html
+          python3 -m py_compile onarim-v310/patch-sword-caption.py
+          python3 onarim-v310/patch-sword-caption.py sword-candidate.html accepted-m01.html
+          echo 'e11d23abaac46250a2c6dd62e3be0afdbb873199a3189bd7186dc7f5fe742b37  accepted-m01.html' | sha256sum -c -
+          python3 -m py_compile onarim-v310/patch-archer-spacing-v4.py
+          python3 onarim-v310/patch-archer-spacing-v4.py accepted-m01.html archer-spacing.html
+          echo 'cb4c65d1fbb67e1ef5b0111823914870ca0ed67cbc5bdd9d38fc5e2f2a6900fd  archer-spacing.html' | sha256sum -c -
+          python3 -m py_compile onarim-v310/patch-ram-anchor-v4.py
+          python3 onarim-v310/patch-ram-anchor-v4.py archer-spacing.html ram-candidate.html
+          echo '92e7cf76c86bd4b25c63436d6dfbc7d8d7ee98b2855fb7c34fc0c86717d8607b  ram-candidate.html' | sha256sum -c -
+          python3 onarim-v310/patch-cloud-vfx.py ram-candidate.html assets/vfx/cloud/dive.webp cloud-candidate.html
+          echo '6c0d171aee3394e602873a57c3dd498721f2a8db458404eb94a39bceac7ff910  cloud-candidate.html' | sha256sum -c -
+          python3 onarim-v310/patch-battle-canvas-resize.py cloud-candidate.html resize-candidate.html
+          echo '9fd92b4d85e1c1b0785d4dc1fd7b7622bb40147278dc4ea4480ce3112da9d0c0  resize-candidate.html' | sha256sum -c -
+          echo '5535b74c0e9aef5ea2db62db00e7f1fba1330e1e5f3df58319189029362e64cc  assets/vfx/earth/travel-v2.webp' | sha256sum -c -
+          python3 -m py_compile onarim-v310/patch-earth-travel-vfx-v2.py
+          python3 onarim-v310/patch-earth-travel-vfx-v2.py resize-candidate.html assets/vfx/earth/travel-v2.webp earth-candidate.html
+          sha256sum earth-candidate.html
+          node --check test/v310-earth-vfx-compare.cjs
+          node --check test/v310-earth-battle.cjs
+          node --check test/v310-cloud-basic.cjs
+          node --check test/v310-cloud-death.cjs
+      - name: Package exact candidate HTML
+        run: |
+          python3 - <<'PY'
+          import hashlib, zipfile
+          from pathlib import Path
+          p=Path('earth-candidate.html')
+          b=p.read_bytes()
+          assert len(b)>68000000 and b'<html' in b[:8192].lower()
+          out=Path('ArenaForgePro_V310_M07_V2_TEST_HTML.zip')
+          with zipfile.ZipFile(out,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as z:
+              z.writestr('index.html',b)
+          with zipfile.ZipFile(out) as z:
+              assert z.namelist()==['index.html'] and z.testzip() is None and z.read('index.html')==b
+          print('HTML_SHA256',hashlib.sha256(b).hexdigest())
+          print('ZIP_SHA256',hashlib.sha256(out.read_bytes()).hexdigest(),'SIZE',out.stat().st_size)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: arena-v310-m07-v2-full-html
+          path: ArenaForgePro_V310_M07_V2_TEST_HTML.zip
+          compression-level: 0
+          if-no-files-found: error
