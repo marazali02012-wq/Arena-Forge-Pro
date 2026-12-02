@@ -1,0 +1,4 @@
+# Mandatory development preflight — Arena Forge Pro
+Before ANY development, test or "devam" request, read the latest authoritative command center at:
+https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/control/v310-command-center/AGENTS.md
+Then read yayin/v310-SIFIRDAN-LISTE.md in this active branch, inspect HEAD and actual CI evidence. Do not rely on an older cached instruction set. If command center cannot be read, disclose the blocker. User's newest explicit decision supersedes earlier acceptance. M01 yellow blade lines rejected; reopen M01, keep original visuals until a demonstrably superior candidate passes visual/mechanical comparison. Do not proceed to M02 yet. Preserve original login, home, spell controls, game rules, main and live releases. No fake tests, no visual approval from CI alone.
