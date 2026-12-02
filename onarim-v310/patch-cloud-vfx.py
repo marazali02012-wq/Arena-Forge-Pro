@@ -69,12 +69,16 @@ def patch(source, atlas):
     start = "const af310RamCaptionRects=[];"
     poses = "    if(!P||!def.vis)continue;"
     dash = "  if(f.card==='afn_alize_bicakli'&&af310AlizeDash(f,p))return;"
-    burst = "AF285_VFX.ability_burst=function(f,p){"
+    render = "    ctx.save();try{fn(f,p);}catch(e){}finally{ctx.restore();}"
     edits = [
         (start, helper + start),
         (poses, "    if(P&&u.heroType===AF310_CLOUD)af310CloudCue(u,P);\n" + poses),
         (dash, dash + "\n  if(af310CloudDash(f,p))return;"),
-        (burst, burst + "\n  if(af310CloudBurst(f,p))return;"),
+        (render, """    ctx.save();
+    try{
+      // The original cleanup suppresses the generic ability_burst renderer.
+      if(f.k!=='ability_burst'||!af310CloudBurst(f,p))fn(f,p);
+    }catch(e){}finally{ctx.restore();}"""),
     ]
     result = source.decode("utf-8")
     for old, new in edits:

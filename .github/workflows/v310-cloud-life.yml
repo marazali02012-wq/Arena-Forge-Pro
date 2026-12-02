@@ -53,7 +53,7 @@ jobs:
           python3 onarim-v310/patch-ram-anchor-v4.py archer-spacing.html ram-candidate.html
           echo '92e7cf76c86bd4b25c63436d6dfbc7d8d7ee98b2855fb7c34fc0c86717d8607b  ram-candidate.html' | sha256sum -c -
           python3 onarim-v310/patch-cloud-vfx.py ram-candidate.html assets/vfx/cloud/dive.webp cloud-candidate.html
-          echo '4c933a11d6cf4d616637be6cfa4a35d7df27fd91e3dd1d6e7bf60b8090f95156  cloud-candidate.html' | sha256sum -c -
+          echo '6c0d171aee3394e602873a57c3dd498721f2a8db458404eb94a39bceac7ff910  cloud-candidate.html' | sha256sum -c -
           node --check test/v310-cloud-vfx-compare.cjs
           node --check test/v310-cloud-battle.cjs
           node --check test/v310-cloud-basic.cjs

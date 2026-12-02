@@ -13,7 +13,7 @@ window.af310CloudQA=(()=>{
  const paint=ctx.drawImage;
  ctx.drawImage=function(image,sx,sy,...args){
    const result=paint.call(this,image,sx,sy,...args);
-   if(g&&typeof af310CloudImage!=='undefined'&&image===af310CloudImage){
+   if(g&&typeof af310CloudImage!=='undefined'&&image===af310CloudImage&&this.globalAlpha>0){
      const matrix=this.getTransform();
      g.atlasFrames.push({frame:sx/128+sy/128*4,x:matrix.e/DPR,y:matrix.f/DPR,flip:matrix.a<0,alpha:this.globalAlpha});
    }
