@@ -1,0 +1,83 @@
+name: M03 V3 rear archer first death regression
+on:
+  workflow_dispatch:
+  push:
+    branches: ['restart/v310-original-baseline']
+    paths: ['.github/workflows/v310-archer-rear-death.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  tank-battle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: ArenaForgePro-android
+          run-id: 45939129759
+          github-token: ${{ github.token }}
+          path: original-apk
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct verified original HTML and exact atlas
+        run: |
+          mkdir -p alize-evidence
+          python3 - <<'PY'
+          import hashlib,zipfile
+          from pathlib import Path
+          with zipfile.ZipFile('original-apk/ArenaForgePro_v309_TEST.apk') as z:
+              b=z.read('assets/www/index.html')
+          assert hashlib.sha256(b).hexdigest()=='44660d8b0817349fa932c7ee7b77ffd0e8cecd41eedf1eafd1ab170b86817908'
+          Path('alize-original.html').write_bytes(b)
+          p=Path('assets/vfx/alize')
+          b=b''.join((p/f'atlas.part{i}').read_bytes() for i in range(5))
+          assert len(b)==9702
+          assert hashlib.sha256(b).hexdigest()=='dfd9bf3ab6230c4c401b39264393a041a1a9a5d13c32ed768429acdbff54b7b6'
+          Path('alize-evidence/alize-wind.webp').write_bytes(b)
+          PY
+          python3 onarim-v310/patch-alize-vfx.py alize-original.html alize-evidence/alize-wind.webp alize-candidate.html
+          echo '002e531126df429802973a55219ca53ba7d12a1709b6edd9b8cd038f65668112  alize-candidate.html' | sha256sum -c -
+          python3 onarim-v310/patch-sword-vfx.py alize-candidate.html sword-candidate.html
+          echo '002e531126df429802973a55219ca53ba7d12a1709b6edd9b8cd038f65668112  sword-candidate.html' | sha256sum -c -
+          cmp alize-candidate.html sword-candidate.html
+          python3 -m py_compile onarim-v310/patch-sword-caption.py
+          python3 onarim-v310/patch-sword-caption.py sword-candidate.html accepted-m01.html
+          echo 'e11d23abaac46250a2c6dd62e3be0afdbb873199a3189bd7186dc7f5fe742b37  accepted-m01.html' | sha256sum -c -
+          python3 onarim-v310/patch-archer-spacing-v3.py accepted-m01.html archer-spacing.html
+          echo 'e820b569adcd016a301304c64de70a9fb35d60a157151c1180a1b5fae83ea4e6  archer-spacing.html' | sha256sum -c -
+          node --check test/v310-archer-rear-death.cjs
+      - name: Install isolated browser QA tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/alize-qa" playwright@1.52.0 --no-save --no-audit --no-fund
+          "$RUNNER_TEMP/alize-qa/node_modules/.bin/playwright" install --with-deps chromium
+          echo "NODE_PATH=$RUNNER_TEMP/alize-qa/node_modules" >> "$GITHUB_ENV"
+      - name: Run real combat engine and capture comparison frames
+        run: |
+          node test/v310-archer-rear-death.cjs accepted-m01.html archer-death-original
+          node test/v310-archer-rear-death.cjs archer-spacing.html archer-death-candidate
+          node - <<'JS'
+          const a=require('./archer-death-original/results.json'),b=require('./archer-death-candidate/results.json');
+          const assert=require('node:assert/strict');
+          const mech=rows=>rows.map(r=>({label:r.label,init:r.init,trace:r.trace.map(t=>({t:t.t,hits:t.hits,living:t.living,fallen:t.fallen,errors:t.errors,live:t.liveVisual.map(v=>({alive:v.alive,x:v.x,side:v.side,hp:v.hp}))}))}));
+          assert.deepEqual(mech(a),mech(b));
+          for(let j=0;j<b.length;j++){
+            const orig=a[j],cand=b[j],first=cand.trace.find(t=>t.living===1);
+            assert.ok(first&&first.liveVisual.some(v=>v.side===-1&&v.alive));
+            const i=cand.init.victims.findIndex(v=>v.side===-1);
+            for(let n=0;n<cand.trace.length;n++)if(cand.trace[n].liveVisual[i].alive)assert.ok(Math.abs(cand.trace[n].liveVisual[i].vis-orig.trace[n].liveVisual[i].vis)<.01,'front visual changed');
+            console.log('M03_REAR_FIRST',cand.label);
+          }
+          console.log('M03_REAR_DEATH_PARITY_PASS');
+          JS
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: archer-rear-death-pair
+          path: |
+            archer-death-*/*.json
+            archer-death-*/*.txt
+            archer-death-*/**/*.png
+          if-no-files-found: warn
