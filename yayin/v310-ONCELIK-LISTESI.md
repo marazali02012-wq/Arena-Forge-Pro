@@ -169,3 +169,11 @@ Her yeni oturumda bu dosyayı ve son commit/test raporlarını oku; açık göre
 
 ## Teknik araç kaynak envanteri
 - [TEKNIK_ARAC_ENVANTERI.md](TEKNIK_ARAC_ENVANTERI.md): web'den bulunan resmi yöntemler, kullanılan araçlar, diğer depo kaynakları, maliyet/erişim ve kanıtlar. M01 sırası korunur; test sonuçlanmadan üretime aktarılmaz.
+
+## 02.12.2026 — 33 dal denetimi ve ek kabul noktaları
+- [Dal denetim raporu](v310-DAL-DENETIMI-2026-12-02.md): 33/33 dal uçları karşılaştırıldı; 13 ata, 19 ayrışmış, 1 aktif. Varsayılan ana dal claude/new-session-jmbwg7. Eski HTML/APK toplu merge yok; dosya listesi büyük karşılaştırmalarda kesilebilir.
+- M01 normal HUD: eski Heroic enerji ve HP-cache deneyleri yalnız kaynak adayları; aktif kart enerji/seviye, orijinal büyü düğmeleri, gerçek tıklama/sürükleme ve taşma kontrolü. M01 platform farkı çözülmeden sonraki göreve geçilmez.
+- 310-04/13: eski 14 boss/84 Chromium koşusundaki zemin, ayak, yön, ölüm atlası ölçütlerini güncel boss görünürlüğü ve gerçek maçlarla karşılaştır. Yankı final boss dahil.
+- 310-07/08: eski nadirlik manifesti ve aktif dalın v301 roster kaydı 59/59 eşleşti; 14/13/16/12/4. Güncel motor, envanter, Pass/kupa yolu ve sandıkta birebir dağılımı test et; eski manifestin uygulanmış olduğunu varsayma.
+- 310-05/06/13/20: bağlantı kopması ve pes, yerel kayıt hilesi, doğal sonuç (HP zorlaması olmayan), mesaj/ayar ekranları, rehber örtüşmesi, görünmeyen birim ve gerçek FPS eski raporda açık; güncel sürümde yeniden doğrula. v290 mod testindeki timeout/flag tie/boss 1 HP/guardian/Echo wave sınır koşullarını ayrı tut.
+- M01 3893bc9: Chromium 46780562974 ve kılıç animasyonu 46780563029 başarılı; Android 46780562928 henüz çalışıyor. Aynı kaynak hash'i ve ham HP olayları karşılaştırılmadan M01 kabul edilmez. Yeni gerçek cihaz veya görsel kabul bu denetimde yapılmadı.
