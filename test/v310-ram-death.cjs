@@ -27,7 +27,9 @@ window.af310RamDeathQA=(()=>{
     enemyClock=0;eventClock=0;window.__AFPOnlineContext=null;window.__afSeed=0x310001;af330State=0x310001;
     af285ResetBattleEffects();af323Shots=[];af323Resolved=[];shots=[];particles=[];combatTexts=[];fallenUnits=[];units=[];
     const foe=team==='ally'?'enemy':'ally',dir=team==='ally'?1:-1,stats=heroStats(id);
-    const victims=af214SpawnSquad(id,team,lane,[.5-dir*.028],stats,stats.level);
+    if(af214Squad(id))throw Error('ram must be single');
+    const actor={team,lane,x:.5-dir*.028,hp:stats.hp,maxHp:stats.hp,speed:dir*stats.speed,mass:stats.mass,power:stats.power,atk:stats.atk,cd:.2,attackPeriod:stats.period,phase:Math.random()*7,heroType:id,level:stats.level,isHero:false,isRoster:true,spawnedAt:elapsed,showLabelUntil:0,facingDir:dir};
+    units.push(actor);af264Start(actor);const victims=[actor];
     const ss=heroStats('af37_kilicli_asker');
     const attackers=af214SpawnSquad('af37_kilicli_asker',foe,lane,[.5+dir*.012,.5+dir*.068],ss,ss.level);
     // Near-death setup only; attacks, removal, fallen renderer and expiry are the real engine.
