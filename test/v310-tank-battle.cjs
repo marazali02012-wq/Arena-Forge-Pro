@@ -66,8 +66,11 @@ async function main(){
    for(const team of ['ally','enemy']){
     const label=width+'-'+team+'-'+lane,init=await page.evaluate(({team,lane})=>window.af310TankQA.setup(team,lane),{team,lane});
     const trace=[],seen=new Set();
+    const motion=width===740&&lane===1,motionDir=path.join(out,'motion',team);
+    if(motion)fs.mkdirSync(motionDir,{recursive:true});
     for(let i=0;i<160;i++){
      const row=await page.evaluate(()=>window.af310TankQA.step());trace.push(row);
+     if(motion)await page.screenshot({path:path.join(motionDir,String(i).padStart(4,'0')+'.jpg'),type:'jpeg',quality:85,timeout:20000});
      const key=i===0?'start':row.event?'impact':row.ward>row.t?(row.ward-row.t<1?'ward-late':'ward'):row.ward&&row.t>row.ward?'expired':row.phase===1&&row.p>.5?'wind':null;
      if(key&&!seen.has(key)){seen.add(key);await page.screenshot({path:path.join(out,label+'-'+key+'.png')});}
      if(key==='expired')break;
@@ -75,6 +78,7 @@ async function main(){
     results.push({label,init,trace,errors:errors.slice()});fs.writeFileSync(path.join(out,'results.json'),JSON.stringify(results,null,2));
    }
   }
+  assert.equal(results.length,8);
   for(const r of results){
    const hit=r.trace.find(x=>x.event&&x.hits.length),last=r.trace.at(-1);
    assert.ok(hit,r.label+' no skill impact');

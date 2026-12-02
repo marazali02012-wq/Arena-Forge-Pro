@@ -1,6 +1,9 @@
 name: M02 heavy armor controlled baseline
 on:
   workflow_dispatch:
+  push:
+    branches: ['restart/v310-original-baseline']
+    paths: ['.github/workflows/v310-tank-battle.yml']
 permissions:
   contents: read
   actions: read
@@ -40,6 +43,9 @@ jobs:
           python3 onarim-v310/patch-sword-vfx.py alize-candidate.html sword-candidate.html
           echo '002e531126df429802973a55219ca53ba7d12a1709b6edd9b8cd038f65668112  sword-candidate.html' | sha256sum -c -
           cmp alize-candidate.html sword-candidate.html
+          python3 -m py_compile onarim-v310/patch-sword-caption.py
+          python3 onarim-v310/patch-sword-caption.py sword-candidate.html accepted-m01.html
+          echo 'e11d23abaac46250a2c6dd62e3be0afdbb873199a3189bd7186dc7f5fe742b37  accepted-m01.html' | sha256sum -c -
           node --check test/v310-tank-battle.cjs
       - name: Install isolated browser QA tools
         run: |
@@ -47,10 +53,25 @@ jobs:
           "$RUNNER_TEMP/alize-qa/node_modules/.bin/playwright" install --with-deps chromium
           echo "NODE_PATH=$RUNNER_TEMP/alize-qa/node_modules" >> "$GITHUB_ENV"
       - name: Run real combat engine and capture comparison frames
-        run: node test/v310-tank-battle.cjs sword-candidate.html tank-evidence
+        run: node test/v310-tank-battle.cjs accepted-m01.html tank-evidence
       - uses: actions/upload-artifact@v4
         if: ${{ always() }}
         with:
           name: tank-battle-visual-evidence
-          path: tank-evidence/
+          path: |
+            tank-evidence/*.png
+            tank-evidence/*.json
+            tank-evidence/*.txt
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: tank-motion-ally
+          path: tank-evidence/motion/ally/
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: tank-motion-enemy
+          path: tank-evidence/motion/enemy/
           if-no-files-found: warn
