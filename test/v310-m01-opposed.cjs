@@ -40,7 +40,7 @@ window.af310AbilityAudit=(()=>{
   const originalEmit=af285Emit;
   af285Emit=function(k,u,o){const result=originalEmit.apply(this,arguments);if(current&&u===current.actor&&current.fx.length<100)current.fx.push({t:elapsed,k,detail:o?.a});return result;};
   const originalDamage=af327DealDamage;
-  af327DealDamage=function(v,amount,o){const before=v?.hp;const d=originalDamage.apply(this,arguments);if(current&&(o?.source?.heroType===current.id||v===current.actor||o?.source?._af285SummonBy===current.actor))current.damage.push({t:elapsed,source:o?.source?.heroType,target:v?.heroType,team:v?.team,kind:o?.kind,before,after:v?.hp,dealt:d});return d;};
+  af327DealDamage=function(v,amount,o){const before=v?.hp;const g=groupAudit;const seq=g?g.diagSeq++:null;const d=originalDamage.apply(this,arguments);if(g)g.diagEvents.push({seq,frame:g.frames,inTick:g.diagInTick,t:elapsed,source:o?.source?.uid??null,target:v?.uid??null,kind:o?.kind??null,amount,before,after:v?.hp,dealt:d});if(current&&(o?.source?.heroType===current.id||v===current.actor||o?.source?._af285SummonBy===current.actor))current.damage.push({t:elapsed,source:o?.source?.heroType,target:v?.heroType,team:v?.team,kind:o?.kind,before,after:v?.hp,dealt:d});return d;};
   const roster=AF59_SELECTED_IDS.slice();
   const snapshot=u=>({uid:u.uid,type:u.heroType,team:u.team,lane:u.lane,x:u.x,hp:u.hp,maxHp:u.maxHp,shield:u.absorb||0,phase:u._af285S||0,ready:u._af285R,stun:u.stunUntil||0,slow:u.slowUntil||0,root:u._af264RootUntil||0,buff:u.buffUntil||0,dots:Object.keys(u.dots||{}),flags:Object.fromEntries(Object.entries(u).filter(([k,v])=>/^(?:_af285|_af290|_afp177|_af264|_af267)/.test(k)&&!/^_af285(?:S|A|B|N|R|X|L)$/.test(k)&&typeof v==='number'&&Number.isFinite(v))),summon:!!u.isSummon});
   function make(id,team,x,lane,uid){
@@ -150,17 +150,24 @@ window.af310AbilityAudit=(()=>{
         if(!xs||xs.length!==2)throw Error('real opposing squad placement rejected');
         squads[team]=af214SpawnSquad(type,team,lane,xs,stats,stats.level);
       }
-      groupAudit={squads,initial:[...units].map(snapshot),stats:{},fx:[],frames:0,errorsBefore:window.__arenaForgeTickErrors||0,movement:Object.fromEntries(['ordinary','portalHold','portalExit'].map(name=>[name,{calls:0,opposed:0,crossings:[]}]))};
+      groupAudit={squads,initial:[...units].map(snapshot),stats:{},fx:[],frames:0,diagEvents:[],diagSeq:0,diagInTick:false,errorsBefore:window.__arenaForgeTickErrors||0,movement:Object.fromEntries(['ordinary','portalHold','portalExit'].map(name=>[name,{calls:0,opposed:0,crossings:[]}]))};
       last=performance.now();lastPresentedFrame=last;
       return groupAudit.initial;
     },
     duelStep(){
       const g=groupAudit;if(af316Raf)cancelAnimationFrame(af316Raf);
-      enemyClock=0;tick(last+40);if(af316Raf)cancelAnimationFrame(af316Raf);
+      // QA only: capture state around the original tick, not a substitute simulation.
+      const qaState=()=>({elapsed,last,seed:window.__afSeed??null,gameSeed:af330State,
+        squads:Object.fromEntries(Object.entries(g.squads).map(([team,squad])=>[team,squad.map(u=>({uid:u.uid,hp:u.hp,x:u.x,cd:u.cd,attackPeriod:u.attackPeriod,abilityReady:u._af285R??null,phase:u._af285S||0}))]))});
+      const qaBefore=qaState();
+      g.diagInTick=true;
+      try{enemyClock=0;tick(last+40);}finally{g.diagInTick=false;}
+      if(af316Raf)cancelAnimationFrame(af316Raf);
+      const qaAfter=qaState();
       g.frames++;
       for(const f of af285Fx.filter(f=>f.card==='af37_kilicli_asker'&&f.k==='af310_m01_cut'))if(!g.fx.some(e=>e.id===f.id))g.fx.push({id:f.id,t:f.t0,a:f.a,team:f.team,lane:f.lane});
       const rows=Object.fromEntries(Object.entries(g.squads).map(([team,squad])=>[team,squad.map(u=>({x:u.x,hp:u.hp,atk:u.atk,alive:units.includes(u)&&u.hp>0,phase:u._af285S||0,rig:!!u._af321?.K,vis:u._vis?{x:u._vis.x,y:u._vis.y}:null}))]));
-      return {t:elapsed,fx:g.fx.length,rows,fallen:fallenUnits.filter(f=>f.heroType==='af37_kilicli_asker').length};
+      return {t:elapsed,fx:g.fx.length,rows,fallen:fallenUnits.filter(f=>f.heroType==='af37_kilicli_asker').length,diag:{before:qaBefore,after:qaAfter,damage:g.diagEvents.splice(0)}};
     },
     duelResult(){
       const g=groupAudit;const result={initial:g.initial,frames:g.frames,fx:g.fx,movement:g.movement,errors:(window.__arenaForgeTickErrors||0)-g.errorsBefore};groupAudit=null;playing=false;return result;

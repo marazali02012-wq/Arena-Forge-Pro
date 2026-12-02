@@ -6,6 +6,7 @@ on:
     paths:
       - '.github/workflows/v310-m01-native-combat.yml'
       - 'test/v310-m01-native-combat.cjs'
+      - 'test/v310-m01-opposed.cjs'
       - 'test/webview-cdp-qa.cjs'
       - 'onarim-v310/patch-arena-safe-trial.py'
 permissions:
@@ -34,6 +35,8 @@ jobs:
           python3 onarim-v310/apply-m01.py
           python3 onarim-v310/patch-arena-safe-trial.py app/src/main/assets/www/index.html "$RUNNER_TEMP/arena-r3.html"
           cp "$RUNNER_TEMP/arena-r3.html" app/src/main/assets/www/index.html
+          mkdir -p native-combat-results
+          { git rev-parse HEAD; sha256sum app/src/main/assets/www/index.html test/v310-m01-opposed.cjs; } > native-combat-results/platform-inputs.txt
           python3 - <<'PY'
           from pathlib import Path
           p=Path('app/build.gradle')
@@ -50,6 +53,7 @@ jobs:
           node-version: '22'
       - name: Prepare CI-only instrumented APK
         run: |
+          node --check test/v310-m01-opposed.cjs
           node --check test/v310-m01-native-combat.cjs
           node test/v310-m01-native-combat.cjs --prepare
           node --check test/webview-cdp-qa.cjs

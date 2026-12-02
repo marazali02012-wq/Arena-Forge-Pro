@@ -6,6 +6,7 @@ on:
     paths:
       - '.github/workflows/v310-m01-opposed.yml'
       - 'test/v310-m01-opposed.cjs'
+      - 'onarim-v310/patch-arena-safe-trial.py'
 permissions:
   contents: read
 jobs:
@@ -25,11 +26,11 @@ jobs:
           python3 onarim-v310/patch-collision.py
           python3 onarim-v310/patch-portal-collision.py
           python3 onarim-v310/patch-fireball.py
-          python3 onarim-v310/patch-m01-sword.py
-          python3 onarim-v310/patch-m01-locomotion.py
-          python3 onarim-v310/patch-m01-formation.py
-          python3 onarim-v310/patch-m01-snapshot.py
-          python3 onarim-v310/patch-m01-label.py
+          python3 onarim-v310/apply-m01.py
+          python3 onarim-v310/patch-arena-safe-trial.py app/src/main/assets/www/index.html "$RUNNER_TEMP/arena-r3.html"
+          cp "$RUNNER_TEMP/arena-r3.html" app/src/main/assets/www/index.html
+          mkdir -p m01-opposed-evidence
+          { git rev-parse HEAD; sha256sum app/src/main/assets/www/index.html test/v310-m01-opposed.cjs; } > m01-opposed-evidence/platform-inputs.txt
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
