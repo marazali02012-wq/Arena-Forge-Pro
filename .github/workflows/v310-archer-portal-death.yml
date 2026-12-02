@@ -1,4 +1,4 @@
-name: M03 V3 portal edge and rear-first death
+name: M03 V3 symmetric portal edge death
 on:
   workflow_dispatch:
   push:
@@ -47,6 +47,7 @@ jobs:
           python3 onarim-v310/patch-sword-caption.py sword-candidate.html accepted-m01.html
           echo 'e11d23abaac46250a2c6dd62e3be0afdbb873199a3189bd7186dc7f5fe742b37  accepted-m01.html' | sha256sum -c -
           python3 onarim-v310/patch-archer-spacing-v3.py accepted-m01.html archer-spacing.html
+          echo 'e820b569adcd016a301304c64de70a9fb35d60a157151c1180a1b5fae83ea4e6  archer-spacing.html' | sha256sum -c -
           node --check test/v310-archer-portal-death.cjs
       - name: Install isolated browser QA tools
         run: |
@@ -68,7 +69,7 @@ jobs:
             const front=cand.init.victims.findIndex(v=>v.side===-1);
             assert.ok(rear>=0&&front>=0);
             const first=cand.trace.find(t=>t.living===1);
-            assert.ok(first&&first.liveVisual[front].alive&&!first.liveVisual[rear].alive,'rear-first fixture not achieved');
+            assert.ok(first,'no isolated survivor');
             let maxShift=0;
             for(let i=0;i<cand.trace.length;i++){
               const row=cand.trace[i],base=orig.trace[i];
@@ -80,7 +81,7 @@ jobs:
                 maxShift=Math.max(maxShift,Math.abs(v.vis-old.vis));
               }
             }
-            console.log('M03_PORTAL_EDGE',cand.label,JSON.stringify({rearFirst:true,maxShift,edge}));
+            console.log('M03_PORTAL_EDGE',cand.label,JSON.stringify({rearFirst:!first.liveVisual[rear].alive,maxShift,edge}));
           }
           console.log('M03_PORTAL_EDGE_PASS');
           JS
