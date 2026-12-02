@@ -2,7 +2,7 @@
 // Controlled real-engine M06 battle and atlas capture.
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const {createServer}=require('node:http'),{chromium}=require('playwright');
-const [html,out='cloud-evidence']=process.argv.slice(2);
+const [html,out='cloud-evidence',arenaArt=null]=process.argv.slice(2);
 fs.mkdirSync(out,{recursive:true});
 const marker='})();\n\n\n\n</script>\n<script id="v246HeroicHomeLayout">';
 const probe=`
@@ -34,7 +34,7 @@ window.af310CloudQA=(()=>{
   begin(){window.__AFPOnlineContext=null;window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;
     try{startGame('arena');}finally{window.__afVsPass=false;window.__AFPQueueFallbackBypass=false;}
     stop();if(!playing)throw Error('no engine');},
-  ready(){draw(.016);return !!battlefieldCacheCanvas&&!!battlefieldCacheKey&&window.__AFPBattleSceneFrameReady===true;},
+  ready(art){draw(.016);return !!battlefieldCacheCanvas&&!!battlefieldCacheKey&&window.__AFPBattleSceneFrameReady===true&&(!art||AFP295_STATE.activeKey===art);},
   setup(team,lane){
     stop();playing=true;battlePaused=false;gameMode='arena';gameSpeed=1;elapsed=10;
     let seed=0x310004;Math.random=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};enemyClock=0;eventClock=0;window.__AFPOnlineContext=null;window.__afSeed=0x310002;af330State=0x310002;
@@ -79,12 +79,12 @@ async function main(){
   await page.goto('http://127.0.0.1:'+server.address().port,{waitUntil:'load',timeout:120000});
   await page.waitForFunction(()=>window.afp309BootReady===true&&!!window.af310CloudQA,{},{timeout:90000});
   const guest=page.locator('button[data-act="guest"]').first();await guest.waitFor({state:'visible'});await guest.click();await guest.waitFor({state:'hidden'});
-  await page.evaluate(()=>window.af310CloudQA.begin());await page.waitForFunction(()=>window.af310CloudQA.ready(),{},{timeout:60000});
+  await page.evaluate(()=>window.af310CloudQA.begin());await page.waitForFunction((art)=>window.af310CloudQA.ready(art),arenaArt,{timeout:60000});
   for(const [width,lane] of [[740,0],[740,1],[740,2],[800,1]]){
    await page.setViewportSize({width,height:360});
    for(const team of ['ally','enemy']){
     const label=width+'-'+team+'-'+lane,init=await page.evaluate(({team,lane})=>window.af310CloudQA.setup(team,lane),{team,lane});
-    await page.waitForFunction(()=>window.af310CloudQA.ready(),{},{timeout:60000});
+    await page.waitForFunction((art)=>window.af310CloudQA.ready(art),arenaArt,{timeout:60000});
     const trace=[],seen=new Set();
     const motion=width===740&&lane===1,motionDir=path.join(out,'motion',team);
     if(motion)fs.mkdirSync(motionDir,{recursive:true});

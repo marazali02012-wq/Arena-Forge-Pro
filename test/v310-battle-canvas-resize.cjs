@@ -5,7 +5,7 @@ const path = require('node:path');
 const {createServer} = require('node:http');
 const {chromium} = require('playwright');
 
-const [source, out, expected] = process.argv.slice(2);
+const [source, out, expected, art = null] = process.argv.slice(2);
 const marker = '})();\n\n\n\n</script>\n<script id="v246HeroicHomeLayout">';
 const probe = `
 window.af310CanvasQA=(()=>{
@@ -22,7 +22,7 @@ window.af310CanvasQA=(()=>{
       try{startGame('arena');}finally{window.__afVsPass=false;window.__AFPQueueFallbackBypass=false;}
       if(!playing)throw Error('arena did not start');
     },
-    ready(){return playing&&window.__AFPBattleSceneFrameReady&&sample().lit;},
+    ready(key){return playing&&window.__AFPBattleSceneFrameReady&&sample().lit&&(!key||AFP295_STATE.activeKey===key);},
     stop(){if(af316Raf)cancelAnimationFrame(af316Raf);},
     sample,
     viaResizeEvent(){window.dispatchEvent(new Event('resize'));return sample();},
@@ -53,7 +53,7 @@ async function run() {
     await guest.click();
     await guest.waitFor({state:'hidden'});
     await page.evaluate(()=>window.af310CanvasQA.begin());
-    await page.waitForFunction(()=>window.af310CanvasQA.ready(),{},{timeout:60000});
+    await page.waitForFunction(key=>window.af310CanvasQA.ready(key),art,{timeout:60000});
     await page.evaluate(()=>window.af310CanvasQA.stop());
     const before=await page.evaluate(()=>window.af310CanvasQA.repaint());
     assert.ok(before.lit&&before.visible==='visible','battle canvas must start visible');
