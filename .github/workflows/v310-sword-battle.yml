@@ -41,6 +41,7 @@ jobs:
           python3 onarim-v310/patch-alize-vfx.py alize-original.html alize-evidence/alize-wind.webp alize-candidate.html
           echo '002e531126df429802973a55219ca53ba7d12a1709b6edd9b8cd038f65668112  alize-candidate.html' | sha256sum -c -
           python3 onarim-v310/patch-sword-vfx.py alize-candidate.html sword-candidate.html
+          echo '6c0136a00cadfc1efd7321d2474a050288ce6ef880839bf5d9f5263da832aacc  sword-candidate.html' | sha256sum -c -
           node --check test/v310-sword-battle.cjs
       - name: Install isolated browser QA tools
         run: |
