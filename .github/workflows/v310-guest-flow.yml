@@ -1,0 +1,57 @@
+name: Clean v310 normal guest flow
+on:
+  workflow_dispatch:
+  push:
+    branches: ['restart/v310-clean-v309']
+    paths:
+      - '.github/workflows/v310-guest-flow.yml'
+permissions:
+  contents: read
+  actions: read
+jobs:
+  guest-flow:
+    if: github.ref == 'refs/heads/restart/v310-clean-v309'
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: v310-clean-start-evidence
+          run-id: 46807566205
+          github-token: ${{ github.token }}
+          path: baseline
+      - name: Verify exact previously built APK and prepare QA
+        run: |
+          python3 - <<'PY'
+          import hashlib,zipfile
+          with zipfile.ZipFile('baseline/clean-evidence/ArenaForgePro_v310_CLEAN_TEST.apk') as z:
+              assert hashlib.sha256(z.read('assets/www/index.html')).hexdigest()=='55f662ff871679bac50d3610d8572d3c12af74641b53123b4522e9b97df2e80e'
+          PY
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-/usr/local/lib/android/sdk}}"
+          manager="$(ANDROID_HOME="$sdk" bash test/v310-resolve-sdk.sh)"
+          printf '%s\n' "$(dirname "$manager")" "$sdk/platform-tools" "$sdk/emulator" >> "$GITHUB_PATH"
+          printf 'ANDROID_HOME=%s\nANDROID_SDK_ROOT=%s\n' "$sdk" "$sdk" >> "$GITHUB_ENV"
+          python3 -m venv "$RUNNER_TEMP/guest-qa"
+          "$RUNNER_TEMP/guest-qa/bin/python" -m pip install Pillow==12.0.0
+      - name: KVM permissions
+        run: |
+          if [[ -e /dev/kvm ]]; then
+            echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+            sudo udevadm control --reload-rules
+            sudo udevadm trigger --name-match=kvm
+          fi
+          echo "ANDROID_I_WANT_MY_TCG=yes" >> "$GITHUB_ENV"
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          arch: x86_64
+          target: google_apis
+          emulator-boot-timeout: 420
+          script: '"$RUNNER_TEMP/guest-qa/bin/python" test/v310-guest-flow.py baseline/clean-evidence/ArenaForgePro_v310_CLEAN_TEST.apk guest-evidence'
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: v310-guest-flow-evidence
+          path: guest-evidence/
+          if-no-files-found: warn
