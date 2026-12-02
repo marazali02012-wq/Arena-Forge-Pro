@@ -1,0 +1,109 @@
+name: M04 V2 pre-impact readable caption
+on:
+  workflow_dispatch:
+  push:
+    branches: ['restart/v310-original-baseline']
+    paths: ['.github/workflows/v310-ram-anchor-v2.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  tank-battle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: ArenaForgePro-android
+          run-id: 45939129759
+          github-token: ${{ github.token }}
+          path: original-apk
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct verified original HTML and exact atlas
+        run: |
+          mkdir -p alize-evidence
+          python3 - <<'PY'
+          import hashlib,zipfile
+          from pathlib import Path
+          with zipfile.ZipFile('original-apk/ArenaForgePro_v309_TEST.apk') as z:
+              b=z.read('assets/www/index.html')
+          assert hashlib.sha256(b).hexdigest()=='44660d8b0817349fa932c7ee7b77ffd0e8cecd41eedf1eafd1ab170b86817908'
+          Path('alize-original.html').write_bytes(b)
+          p=Path('assets/vfx/alize')
+          b=b''.join((p/f'atlas.part{i}').read_bytes() for i in range(5))
+          assert len(b)==9702
+          assert hashlib.sha256(b).hexdigest()=='dfd9bf3ab6230c4c401b39264393a041a1a9a5d13c32ed768429acdbff54b7b6'
+          Path('alize-evidence/alize-wind.webp').write_bytes(b)
+          PY
+          python3 onarim-v310/patch-alize-vfx.py alize-original.html alize-evidence/alize-wind.webp alize-candidate.html
+          echo '002e531126df429802973a55219ca53ba7d12a1709b6edd9b8cd038f65668112  alize-candidate.html' | sha256sum -c -
+          python3 onarim-v310/patch-sword-vfx.py alize-candidate.html sword-candidate.html
+          echo '002e531126df429802973a55219ca53ba7d12a1709b6edd9b8cd038f65668112  sword-candidate.html' | sha256sum -c -
+          cmp alize-candidate.html sword-candidate.html
+          python3 -m py_compile onarim-v310/patch-sword-caption.py
+          python3 onarim-v310/patch-sword-caption.py sword-candidate.html accepted-m01.html
+          echo 'e11d23abaac46250a2c6dd62e3be0afdbb873199a3189bd7186dc7f5fe742b37  accepted-m01.html' | sha256sum -c -
+          # Isolate expiry after both special and normal arrow slow refresh
+          python3 -m py_compile onarim-v310/patch-archer-spacing-v4.py
+          python3 onarim-v310/patch-archer-spacing-v4.py accepted-m01.html archer-spacing.html
+          echo 'cb4c65d1fbb67e1ef5b0111823914870ca0ed67cbc5bdd9d38fc5e2f2a6900fd  archer-spacing.html' | sha256sum -c -
+          python3 -m py_compile onarim-v310/patch-ram-anchor-v2.py
+          python3 onarim-v310/patch-ram-anchor-v2.py archer-spacing.html ram-candidate.html
+          node --check test/v310-ram-anchor.cjs
+      - name: Install isolated browser QA tools
+        run: |
+          npm install --prefix "$RUNNER_TEMP/alize-qa" playwright@1.52.0 --no-save --no-audit --no-fund
+          "$RUNNER_TEMP/alize-qa/node_modules/.bin/playwright" install --with-deps chromium
+          echo "NODE_PATH=$RUNNER_TEMP/alize-qa/node_modules" >> "$GITHUB_ENV"
+      - name: Run real combat engine and capture comparison frames
+        run: |
+          node test/v310-ram-anchor.cjs archer-spacing.html ram-original
+          node test/v310-ram-anchor.cjs ram-candidate.html ram-candidate
+          node - <<'JS'
+          const assert=require('node:assert/strict');
+          const a=require('./ram-original/results.json'),b=require('./ram-candidate/results.json');
+          const mech=r=>({init:r.init,trace:r.trace.map(({label,ground,vis,...rest})=>rest),errors:r.errors});
+          assert.equal(a.length,8);assert.equal(b.length,8);
+          for(let i=0;i<a.length;i++){
+            assert.deepEqual(mech(a[i]),mech(b[i]));
+            const base=a[i].trace.filter(r=>r.label&&r.phase===2);
+            const cand=b[i].trace.filter(r=>r.label&&r.phase===2);
+            const g=b[i].trace.filter(r=>r.ground);
+            assert.ok(base.length>=5&&cand.length>=5&&g.length>=5,'missing actual render samples');
+            const err=t=>Math.max(...t.map(r=>Math.abs(r.label.x-r.label.ownerX)));
+            const groundError=Math.max(...g.map(r=>Math.hypot(r.ground.x-r.ground.expectedX,r.ground.y-r.ground.expectedY)));
+            assert.ok(err(base)>20,'baseline label drift not reproduced');
+            const top=b[i].label.endsWith('-0'),dir=b[i].label.includes('-enemy-')?1:-1;
+            if(top)assert.ok(cand.every(r=>dir*(r.label.x-r.label.ownerX)>40),'top lane label not behind body');
+            else assert.ok(err(cand)<1,'label tracking not improved');
+            const hit=b[i].trace.find(r=>r.hits.length);
+            assert.ok(hit&&!b[i].trace.some(r=>r.t>=hit.t&&r.label),'caption overlaps landing damage');
+            assert.ok(b[i].trace.filter(r=>r.phase===1&&r.label).length>=5,'wind caption missing');
+            assert.ok(groundError<.01,'ground anchor drift');
+            console.log('M04_ANCHOR',b[i].label,JSON.stringify({oldLabelError:err(base),newLabelError:err(cand),groundError,successfulFrames:g.length}));
+          }
+          console.log('M04_ANCHOR_PARITY_PASS');
+          JS
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: ram-anchor-v2-summary
+          path: |
+            ram-original/*.png
+            ram-original/*.json
+            ram-original/*.txt
+            ram-candidate/*.png
+            ram-candidate/*.json
+            ram-candidate/*.txt
+          if-no-files-found: warn
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: ram-anchor-v2-motion
+          path: |
+            ram-original/motion/
+            ram-candidate/motion/
+          if-no-files-found: warn
