@@ -24,9 +24,26 @@ function af310AlizeCue(u,P){
   if(u.heroType!=='afn_alize_bicakli'||!P||u.hp<=0||u._afBattleGhost)return;
   if(P.s!==AF285_WIND&&P.s!==AF285_CAST)return;
   const im=af310AlizeAtlas();if(!im)return;
-  const p=Math.max(0,Math.min(.999999,P.p)),at=af285Pos(u),size=at.px*1.22;
+  const p=Math.max(0,Math.min(.999999,P.p)),at=af285Pos(u),size=at.px*1.38;
   const frame=(P.s===AF285_WIND?0:4)+Math.floor(p*4);
-  af310AlizeFrame(im,frame,at.x,at.y+2,size,size,.8,u.team==='enemy');
+  af310AlizeFrame(im,frame,at.x,at.y+2,size,size,.95,u.team==='enemy');
+}
+function af310AlizeTrail(a,b,px,q){
+  // Tapered wind ribbon with a dark teal silhouette and bright narrow core.
+  // Two fills only; no blur, particles, or extra textures.
+  const lift=px*.42, ax=a.x,ay=a.y-lift,bx=b.x,by=b.y-lift;
+  const mx=(ax+bx)/2,my=(ay+by)/2;
+  ctx.save();try{
+    ctx.globalAlpha*=1-q*.78;
+    function ribbon(up,down,color){
+      ctx.beginPath();ctx.moveTo(ax,ay);
+      ctx.quadraticCurveTo(mx,my-up,bx,by);
+      ctx.quadraticCurveTo(mx,my+down,ax,ay);
+      ctx.closePath();ctx.fillStyle=color;ctx.fill();
+    }
+    ribbon(px*.22,px*.075,'#075064');
+    ribbon(px*.12,px*.015,'#c9fff9');
+  }finally{ctx.restore();}
 }
 function af310AlizeDash(f,p){
   if(f.card!=='afn_alize_bicakli'||!Number.isFinite(f.x1))return false;
@@ -34,10 +51,11 @@ function af310AlizeDash(f,p){
   const a=af285At(f.lane,f.x0),b=af285At(f.lane,f.x1),px=b.px;
   const flip=b.x<a.x||(b.x===a.x&&f.team==='enemy');
   // The original impact already relocated the unit. Only the trail spans the real path.
-  if(p<.45){const q=p/.45;
-    af310AlizeFrame(im,4+Math.min(3,Math.floor(q*4)),(a.x+b.x)/2,(a.y+b.y)/2,Math.min(px*3.2,Math.abs(b.x-a.x)+px*.65),px*.85,.85*(1-q*.65),flip);}
+  if(p<.55){const q=p/.55;
+    af310AlizeTrail(a,b,px,q);
+    af310AlizeFrame(im,4+Math.min(3,Math.floor(q*4)),(a.x+b.x)/2,(a.y+b.y)/2,Math.min(px*3.2,Math.abs(b.x-a.x)+px*.85),px*1.12,1-q*.48,flip);}
   // Impact is not delayed by the visual. Strike is visible immediately and then fades.
-  af310AlizeFrame(im,8+Math.min(3,Math.floor(p*4)),b.x,b.y+2,px*1.4,px*1.4,Math.min(1,(1-p)*2.4),flip);
+  af310AlizeFrame(im,8+Math.min(3,Math.floor(p*4)),b.x,b.y+2,px*1.58,px*1.58,Math.min(1,(1-p)*2.4),flip);
   return true;
 }
 '''
