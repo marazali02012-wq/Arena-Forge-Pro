@@ -439,4 +439,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - 05B: [Sezon Bileti ve Kupa Yolu tek ödeme ile görsel onarım](v310-PASS-KUPA-YOLU-DENETIMI-2026-12-03.md) doğrulandı.
 - 05C: [Doğru minyona parça, tekrar ve yükseltme denetimi](v310-MINYON-PARCA-DENETIMI-2026-12-03.md) doğrulandı.
 - 05D: [Etkinlik ödülü kayıt onarımı ve tekrar ödeme denetimi](v310-ETKINLIK-ODUL-DENETIMI-2026-12-03.md) doğrulandı.
-- 05E açık: [Ödüllü reklam sağlayıcısı ve Android doğrulama engeli](v310-ODULLU-REKLAM-ENGEL-2026-12-03.md). Normal sandık süresi çalışıyor, gerçek reklam entegrasyonu yok.
+- 05E ödüllü reklam: kullanıcı kararıyla iptal. Reklam SDK veya sandık hızlandırması yok.
+- Yeni öncelik: [reklamsız Google Play mağazası](v310-PLAY-MAGAZA-ONIZLEME.md). Üç kozmetik önizleme yerelde 740×360/800×360 doğrulandı ve yama kaydedildi; aktif oyun HTML, gerçek ödeme ve Play Console değişmedi.
