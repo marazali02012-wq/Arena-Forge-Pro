@@ -435,4 +435,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - 04G: [Karanlık Geçit kilidi, doğal Zor maç, kupa ve ganimet](v310-KARANLIK-GECIT-TAM-MAC-2026-12-03.md) doğrulandı.
 - 04H: [Gizli Bölge kilidi, doğal maç ve Gölge Yolu ilerlemesi](v310-GIZLI-BOLGE-TAM-MAC-2026-12-03.md) doğrulandı.
 - **04 yerel kapsamı:** Dokuz modun her biri en az bir doğal tam maçla doğrulandı; tüm aşamalar veya canlı sunucu test edilmedi. Fiziksel Android, canlı WSS ve 2’ye 2 Kolosus ayrı açık.
-- Sıradaki 05: Sandık akışı; ardından diğer ödül sistemleri.
+- 05A: [Basit, Usta ve Delüks sandık akışı ile tek ödeme](v310-SANDIK-ODUL-DENETIMI-2026-12-03.md) doğrulandı.
+- Sıradaki 05B: Pass ve Kupa Yolu. Minyon parçası, etkinlik ve ödüllü reklam ayrıca açık.
