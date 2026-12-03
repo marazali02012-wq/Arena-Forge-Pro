@@ -112,4 +112,6 @@ M01 Kılıçlı Asker mevcut dalda yeniden doğrulandı: [16 yerel test ve görs
 
 04F doğrulandı: [Gökyüzü Adaları tam maç ve ada ilerlemesi](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/ded466c23463af2afb7a4f3d59e6ffe410780e29/yayin/v310-GOKYUZU-ADALARI-TAM-MAC-2026-12-03.md). İkinci ada açıldı; +265 kredi/+2 Gök Kristali, kupa değişmedi.
 
-Sıradaki açık denetim: **04G, Karanlık Geçit**. Sonraki Gizli Bölge. Aktif HTML SHA256 `fe67872f174a1ecb8dbb3404728f77b6e0f0575c0ad418c93663d6ac397b004c` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
+04G doğrulandı: [Karanlık Geçit tam maç, kupa ve ganimet](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/6a654e9751ee38a17d8c1363ec600386eddaba35/yayin/v310-KARANLIK-GECIT-TAM-MAC-2026-12-03.md). Zor bot, +32 kupa/+550 kredi/+2 Karanlık Mühür.
+
+Sıradaki açık denetim: **04H, Gizli Bölge**. Sonraki 05, sandık ve ödül sistemleri. Aktif HTML SHA256 `fe67872f174a1ecb8dbb3404728f77b6e0f0575c0ad418c93663d6ac397b004c` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
