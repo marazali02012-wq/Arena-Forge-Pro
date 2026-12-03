@@ -412,4 +412,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - M50 Buz Zurnacısı tamamlandı: [64 yerel test, görsel denetim ve SHA256](v310-M50-KANIT-2026-12-03.md).
 - M51 Kar Fenercisi tamamlandı: [64 yerel test, görsel denetim ve SHA256](v310-M51-KANIT-2026-12-03.md).
 - M52 Kapı Ustası tamamlandı: [76 yerel test, görsel denetim ve SHA256](v310-M52-KANIT-2026-12-03.md).
-- Sıradaki açık minyon: **M53 Kırağı Dokuyucusu / Kırağı Düğümü**. Tam maç, online ve Android gerçek cihaz testleri açık.
+- M53 Kırağı Dokuyucusu tamamlandı: [80 yerel test, görsel denetim ve SHA256](v310-M53-KANIT-2026-12-03.md).
+- Sıradaki açık minyon: **M54 Kırık Kuklacı / Kırık İp**. Tam maç, online ve Android gerçek cihaz testleri açık.
