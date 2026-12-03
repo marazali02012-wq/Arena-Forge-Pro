@@ -104,4 +104,6 @@ M01 Kılıçlı Asker mevcut dalda yeniden doğrulandı: [16 yerel test ve görs
 
 04B doğrulandı: [Bayrak Savaşı 90 puan onarımı ve tam maç](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/11b78d7b171e56ad46549c9661e1629593fa75ac/yayin/v310-BAYRAK-TAM-MAC-2026-12-03.md). Gerçek yerel iki istemci doğru sonuç gördü; ayrı Arena portal bitişi korundu.
 
-Sıradaki açık denetim: **04C, Yankı İstilası tam maç, dalga ve ödül**. Aktif HTML SHA256 `fe67872f174a1ecb8dbb3404728f77b6e0f0575c0ad418c93663d6ac397b004c` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
+04C doğrulandı: [Yankı İstilası dört dalga, zafer/mağlubiyet ve ödül](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/76d5864b2b83da19a8eacf5864405086449974ed/yayin/v310-YANKI-TAM-MAC-2026-12-03.md). Dalga geçişinde can korundu; zaferde +38 kredi/+2 öz ekranda ve kayıtta.
+
+Sıradaki açık denetim: **04D, Doruk Kulesi**. Sonraki Hikâye Seferi, Gökyüzü Adaları, Karanlık Geçit ve Gizli Bölge. Aktif HTML SHA256 `fe67872f174a1ecb8dbb3404728f77b6e0f0575c0ad418c93663d6ac397b004c` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
