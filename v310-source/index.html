@@ -30799,11 +30799,12 @@ AF285_DEFS.afn_buz_zurnacisi={
   cd:7.8,first:1.2,wind:.42,cast:.29,rec:.25,sfx:['spell','ice'],
   desc:'Yakın dostların saldırılarını hızlandırır. Koridora yolladığı soğuk dalga düşmanları yavaşlatır.',
   plan(u){const t=af285Front(u,.22)[0];return t?{t}:null;},
-  onCast(u,c){af285Bolt(u,c,this.cast,0,.23);},
-  impact(u){
-    for(const v of af285Allies(u,.16).slice(0,4))af327Timed(v,'_af267Tempo','_af267TempoUntil',.78,2.4,true);
-    for(const t of af285Front(u,.20).slice(0,4))af264Slow(t,1.5,2.6,'_af285ArrowSlow');
-    af285Effect(u,'ability_burst',u.x,.50,0,1.24);
+  onCast(u,c){c.data.launchX=u.x;af285Bolt(u,c,this.cast,0,.23);},
+  impact(u,c){
+    const origin=u.lane===c.lane?u:{team:u.team,lane:c.lane,x:c.data.launchX};
+    for(const v of af285Allies(origin,.16).slice(0,4))af327Timed(v,'_af267Tempo','_af267TempoUntil',.78,2.4,true);
+    for(const t of af285Front(origin,.20).slice(0,4))af264Slow(t,1.5,2.6,'_af285ArrowSlow');
+    af285Emit('ability_burst',u,{lane:origin.lane,x0:origin.x,life:.50,a:0,b:1.24});
   }
 };
 
