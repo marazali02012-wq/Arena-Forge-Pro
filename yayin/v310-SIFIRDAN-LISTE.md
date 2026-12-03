@@ -122,4 +122,6 @@ M01 Kılıçlı Asker mevcut dalda yeniden doğrulandı: [16 yerel test ve görs
 
 05C doğrulandı: [Minyon parçası ve yükseltme](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/0bca220b36346506ce385228a52f293c929fa15a/yayin/v310-MINYON-PARCA-DENETIMI-2026-12-03.md).
 
-Sıradaki açık denetim: **05D, etkinlik ödülleri**. Ödüllü reklam, canlı WSS, fiziksel Android ve 2’ye 2 Kolosus ayrı açık. Aktif HTML SHA256 `6a332cbc917ef35b994dc7736591d7fbf1ed7305389d9dbba372b30cdf6746ca` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
+05D doğrulandı: [Etkinlik ödülü kayıt onarımı](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/dfdd910fb22aa2c4c17cce3837d7def95533b452/yayin/v310-ETKINLIK-ODUL-DENETIMI-2026-12-03.md).
+
+Sıradaki açık denetim: **05E, ödüllü reklam**. [Android entegrasyon ve doğrulama engeli](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/b63341922e9814801146d4a63f66ff41d9b86ce5/yayin/v310-ODULLU-REKLAM-ENGEL-2026-12-03.md). Ödüllü reklam, canlı WSS, fiziksel Android ve 2’ye 2 Kolosus ayrı açık. Aktif HTML SHA256 `a7b255b92b5cbe92b54bb7213f8061074b0a5d784581ba4a834dc1ad1e26efbf` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
