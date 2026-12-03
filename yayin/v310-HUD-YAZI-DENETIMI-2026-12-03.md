@@ -1,0 +1,9 @@
+# V310 02A · Üst koridor yetenek yazısı ve mevcut HUD
+
+- Başlangıç aktif dal commit'i: `77b4c43b870db1add6357d6ff3e4ff0385181efa`; eski HTML SHA256 `17894e7eec2c25c2bfdffa9415569a42d741d912ed9fef0bb30d55b3e0434a8b`.
+- Düzeltilmiş HTML SHA256: `a0f242e6f6af062e633763e89f80b7aa1e01a2928c4786ca26b604fff65b5429`.
+- Kök neden: Saha içi Canvas yetenek etiketi, DOM'daki arena başlığı ve olay bildiriminin ekran alanını bilmiyordu. Üst koridorda bazı becerilerde aynı piksel alanına düşüyordu; saldırı veya zamanlayıcı hatası değildi.
+- Onarım: Yalnız üst koridor etiketi görünür bir başlığa değiyorsa yatay yer açıyor. Mevcut başlık/HUD, kart ve büyü kontrolleri taşınmadı. DOM ölçümü gerektiğinde ve çizim başına bir kez yapılıyor. Orta/alt koridor konumu ve savaş olayları değişmedi.
+- **44 eşli yerel Chromium savaş denetimi:** 36 başlık testi (iki taraf, üç koridor, dört çözünürlük, farklı yatay konumlar) ve 8 görünür arena olay bildirimi testi. M01'in gerçek tikleri ve isabetleri; 44 eşli mekanik/HUD izleri aynı. Arena başlığı örtüşmesi 473 → 0 kare; diğer koridorlarda 324 yazı konumu birebir. Olay bildirimi ile etiket 216 kare birlikte görülüyor; bu örnekte örtüşme 0 → 0. 3600 ayrı geometri/ölçüm kontrolü ve 112 klasik HTML içi JS syntax kontrolü geçti.
+- **Önce/sonra görsel denetim:** İki tarafta üst koridor «Yan Yana» etiketi ve arena başlığı ayrılıyor; başlık, 39.819 portal ve saha yerinde. Görsel `ArenaForge_Savas_HUD_once_sonra.jpg`, SHA256 `be85ff41239646f92e36f53b199fa3aef7444ab4d880cf108a8c1be52e52270f` (ChatGPT eki). Fiziksel Android, online, geniş oyuncu yükü ve tam maç kapsam dışı; bu kayıt bütün 02 aşamasının kabulü değildir.
+- Sırada 02B: yoğun savaşta eşzamanlı isabet, yetenek yazısı ve hareket/efekt okunabilirliği. Ana dal, Play Store, canlı sunucu ve APK/AAB değişmedi.

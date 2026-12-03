@@ -28861,6 +28861,40 @@ function af310EarthTravelCue(u,P){
 const af310RamCaptionRects=[],af310BoneCaptionRects=[];
 const af310ShadowCaptions=[],af310ShadowBadges=[];
 let af310ShadowFlush=false;
+// Cache the live DOM pill bounds once per battle paint, and only when an upper-lane caption needs them.
+let af310AbilityPillRects=null;
+function af310AvoidArenaPills(x,y,half,size,team){
+  if(y>H*.31)return x;
+  if(!af310AbilityPillRects){
+    af310AbilityPillRects=[];
+    const c=canvas.getBoundingClientRect();
+    if(c.width>0&&c.height>0){
+      const sx=W/c.width,sy=H/c.height;
+      for(const id of ['battleProMode','battleProEvent']){
+        const el=document.getElementById(id);
+        if(!el)continue;
+        const r=el.getBoundingClientRect(),st=getComputedStyle(el);
+        if(r.width<=0||r.height<=0||st.visibility==='hidden'||st.display==='none')continue;
+        af310AbilityPillRects.push({l:(r.left-c.left)*sx,r:(r.right-c.left)*sx,
+          t:(r.top-c.top)*sy,b:(r.bottom-c.top)*sy});
+      }
+    }
+  }
+  const gap=4,top=y-size-2,bottom=y+2;
+  const sameRow=af310AbilityPillRects.filter(q=>q.t<bottom+gap&&q.b>top-gap);
+  const fits=at=>sameRow.every(q=>at+half+gap<=q.l||at-half-gap>=q.r);
+  if(fits(x))return x;
+  let best=x,dist=Infinity;
+  for(const q of sameRow){
+    for(const at of [q.l-half-gap,q.r+half+gap]){
+      if(at<half||at>W-half||Math.abs(at-x)>W*.19||!fits(at))continue;
+      // Gentle preference to put the caption behind its own actor.
+      const d=Math.abs(at-x)+(team==='ally'?at>x:at<x)*.25;
+      if(d<dist){best=at;dist=d;}
+    }
+  }
+  return best;
+}
 function af310ShadowCaptionPosition(x,y,half,size,team,avoidNumbers,wide=false){
   const pad=3,hi=Math.max(H*.13,y-18),lo=half,right=W-half;
   let best={x,y},score=Infinity;
@@ -28901,6 +28935,7 @@ function af310DrawShadowCaptions(){
   finally{af310ShadowFlush=false;af310ShadowCaptions.length=0;af310ShadowBadges.length=0;}
 }
 function af285Draw(){
+  af310AbilityPillRects=null;
   af310RamCaptionRects.length=0;af310BoneCaptionRects.length=0;
   af310ShadowCaptions.length=0;af310ShadowBadges.length=0;
   if(!af285Fx||!AF285_DEFS)return;
@@ -28973,6 +29008,7 @@ AF285_VFX.label=function(f,p){
   const labelX=f.card==='af37_kilicli_asker'?pos.x-(f.team==='ally'?1:-1)*Math.max(half+12,pos.px*.95):pos.x;
   let x=Math.max(half,Math.min(W-half,labelX+back));
   if(shadow){const q=af310ShadowCaptionPosition(x,y,half,size,f.team,f.card==='af37_dovus_ustasi'||f.card==='af37_dovus_ustasi_ii'||f.card==='af37_elit_kadin_savasci'||f.card==='af37_samuray'||f.card==='af37_ork_savasci'||f.card==='af37_buz_sovalyesi'||f.card==='af37_buz_muhafizi'||f.card==='af37_alev_muhafizi'||f.card==='af37_altin_muhafiz'||f.card==='afn_ayaz_kalkanlisi'||f.card==='afn_kehribar_sovalye'||f.card==='afn_kutup_kiricisi'||f.card==='afn_ocak_dovucusu'||f.card==='af37_tas_devi'||f.card==='af37_lav_golemi'||f.card==='af37_ates_elementali'||f.card==='af37_buz_elementali'||f.card==='af37_arbaletci'||f.card==='af37_mavi_buyucu'||f.card==='af37_golge_buyucusu'||f.card==='af37_nekromanci'||f.card==='af37_zehirci'||f.card==='af37_golge_avcisi'||f.card==='afn_firtina_baglayici'||f.card==='afn_kar_fenercisi'||f.card==='afn_kiragi_dokuyucusu'||f.card==='afn_kirik_kuklaci'||f.card==='afn_kirik_saat_efendisi'||f.card==='afn_mantar_davulcusu'||f.card==='afn_sedef_pervane'||f.card==='afn_gece_yirticisi'||f.card==='afn_zincir_kiran'||f.card==='afn_donuk_mizrakci'||f.card==='afn_el_arabali_topcu'||f.card==='af37_alev_silahcisi'||f.card==='af37_savas_muhendisi',f.card==='afn_kehribar_sovalye');x=q.x;y=q.y;}
+  if(f.lane===0)x=af310AvoidArenaPills(x,y,half,size,f.team);
   if(ram&&f.lane===0){
     const r={team:f.team,left:x-half,right:x+half,top:y-size-2,bottom:y+2};
     if(af310RamCaptionRects.some(q=>q.team===r.team&&q.left<r.right+3&&q.right>r.left-3&&q.top<r.bottom+3&&q.bottom>r.top-3))return;
