@@ -98,4 +98,6 @@ M01 Kılıçlı Asker mevcut dalda yeniden doğrulandı: [16 yerel test ve görs
 
 03A tamamlandı: [yerel iki gerçek istemci, tek sonuç ve kupa](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/fa60020cb378f38699b1f954e0fe144844b57572/yayin/v310-ONLINE-PES-KUPA-DENETIMI-2026-12-03.md). Kupa kaybı aynı maçta yetkili kayıttan bir kez işlendi ve görünür; canlı veritabanı kullanılmadı.
 
-Sıradaki açık denetim: **03B, doğal maç bitişi, ödül ve sıralama yenilemesi**. Canlı sunucuya yazma yok. Aktif HTML SHA256 `ce47a76e0072c4e6e3da95fd60b3636607c74f9e6e5897273af2376a766ebf09` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
+03B doğrulandı: [doğal yerel maç ve ayrı izole PostgreSQL sıralama yenilemesi](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/9a3941fe390761e2a0583caae1cdc79c67700c05/yayin/v310-ONLINE-NORMAL-SIRALAMA-2026-12-03.md). 11 geçerli kart hamlesi, tek sonuç ve tek kupa işlemi; canlı/fiziksel doğrulama açık.
+
+Sıradaki açık denetim: **04, dokuz oyun modunun tam maçları**. İlk Kolosus tek oyunculu, 2’ye 2 desteği ayrı; sonra Bayrak ve Yankı. Aktif HTML SHA256 `ce47a76e0072c4e6e3da95fd60b3636607c74f9e6e5897273af2376a766ebf09` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
