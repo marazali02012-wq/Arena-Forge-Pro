@@ -66,5 +66,6 @@ Bu bölüm güncel doğrulanmış V310 kaynak üzerindeki yerel testleri izler. 
 | M38 Donuk Mızrakçı | 56 yerel test; ilk koridorda iki darbe, buz yazıyı örtmüyor | `73c1233` | [M38](v310-M38-KANIT-2026-12-03.md) |
 | M39 Büyücü | 48 yerel test; mühür, hasar ve bağışıklık doğru | Değişiklik yok | [M39](v310-M39-KANIT-2026-12-03.md) |
 | M40 Mavi Büyücü | Kullanıcı onaylı kurtarma; M35–M40 200 kontrollü test ve kart başına görsel denetim | `1a1fce9` | [Bütünleştirme](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/1a1fce9ba9aa49145a43b9f0aba61dcc07869901/yayin/v310-M40-BUTUNLESTIRME-2026-12-03.md) |
+| M41 Ateş Büyücüsü | 56 yerel kontrol; yanlış koridor 8→0, çember ilk yerde | `4132f13` | [Test ve SHA256](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/4132f13d659fd4756361e0d6159f7afc00dc3845/yayin/v310-M41-KANIT-2026-12-03.md) |
 
-Sıradaki açık denetim: **M41 Ateş Büyücüsü / Kor Çemberi**. Fiziksel Android, online ve tam maç testleri açık. GitHub'dan taze indirilen `1a1fce9` HTML SHA256 `67b9ac59c992631305cd0f58f8b58826ae78ecb62493aa14841a61c01e53b033` eşleşti. Önceki aktif baş `backup/v310-before-m40-20261203-37a1002` dalında korunur.
+Sıradaki açık denetim: **M42 Gece Büyücüsü / Kesilen Soluk**. Aktif HTML SHA256 `b4d1cb739cf7a5458a6af98c409178b1fb8e51257d6c529be2b1fca504148b59` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
