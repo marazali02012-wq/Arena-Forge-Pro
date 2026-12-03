@@ -429,4 +429,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - 04A: [Tek oyunculu Kolosus tam maç ve boss görünürlüğü](v310-KOLOSUS-TAM-MAC-2026-12-03.md) 740/800 pikselde doğrulandı. 2’ye 2 Kolosus ayrı ve doğrulanmadı.
 - 04B: [Bayrak Savaşı tam maç ve 90 puan onarımı](v310-BAYRAK-TAM-MAC-2026-12-03.md) gerçek yerel WSS ve iki istemcide doğrulandı. Portal düşünce Arena sonucu vermiyor; ayrı normal Arena maçında portal sonucu çalışıyor.
 - 04C: [Yankı İstilası tam maç, dört dalga, zafer/mağlubiyet ve mod ödülü](v310-YANKI-TAM-MAC-2026-12-03.md) yerelde doğrulandı.
-- Sıradaki 04D: Doruk Kulesi, ardından Hikâye Seferi, Gökyüzü Adaları, Karanlık Geçit ve Gizli Bölge. 04 bütünü, fiziksel Android ve canlı çevrimiçi modlar açık. Tam maç, online ve Android gerçek cihaz testleri açık.
+- 04D: [Doruk Kulesi doğal maç ve kat ilerlemesi](v310-DORUK-KULESI-TAM-MAC-2026-12-03.md) doğrulandı. Kat 1→2, kupa değişmedi.
+- Sıradaki 04E: Hikâye Seferi, ardından Gökyüzü Adaları, Karanlık Geçit ve Gizli Bölge. Gerçek Android ve canlı çevrimiçi modlar açık. Tam maç, online ve Android gerçek cihaz testleri açık.
