@@ -1,0 +1,97 @@
+const fs=require('node:fs');
+const assert=require('node:assert/strict');
+const {chromium}=require('playwright');
+const [html,out,expectation='fixed']=process.argv.slice(2);
+const me='local-a',other='local-b',next='local-c', stamp='2026-12-03T07:00:00Z';
+const player=(user_id,nickname)=>({user_id,nickname,online:true,level:2,trophies:8,unread:0,last_seen:stamp});
+const initial=[player(other,'Test Boran'),player(next,'Test Cem')];
+const message=(id,body)=>({id,body,mine:false,created_at:stamp});
+(async()=>{
+ fs.mkdirSync(out,{recursive:true});
+ const pageUrl='https://arena-fixture.invalid/index.html';
+ const browser=await chromium.launch({headless:true,args:['--enable-unsafe-swiftshader','--use-angle=swiftshader']});
+ try{
+  const results=[];
+  for(const [width,height] of [[740,360],[800,360]]){
+   const context=await browser.newContext({viewport:{width,height},hasTouch:true});
+   let friends=initial.map(x=>({...x})), missing=false;
+   const calls=[],errors=[],blocked=[];
+   const page=await context.newPage();
+   page.on('pageerror',e=>errors.push(e.message));
+   await page.clock.install({time:new Date(stamp)});
+   await page.addInitScript(()=>localStorage.setItem("afpFtueOffV1","1"));
+   await context.route('**/*', async route=>{
+    const req=route.request();const u=new URL(req.url());
+    if(req.url()===pageUrl) return route.fulfill({contentType:'text/html; charset=utf-8',path:html});
+    if(u.hostname.endsWith('.supabase.co')&&u.pathname.startsWith('/rest/v1/rpc/')){
+     const name=u.pathname.split('/').at(-1);const args=req.postDataJSON()||{};
+     const headers={'access-control-allow-origin':'*'};
+     if(!name.startsWith('afp_'))return route.abort();
+     calls.push({name,args});
+     if(missing&&name==='afp_social_me')return route.fulfill({status:404,headers,json:{code:'PGRST202'}});
+     if(name==='afp_social_me')return route.fulfill({headers,json:{user_id:me,nickname:'Test Alaz',friend_code:'DEMO0001'}});
+     if(name==='afp_social_state')return route.fulfill({headers,json:{friends,incoming:[],outgoing:[],blocked:[],unread:0}});
+     if(name==='afp_dm_fetch')return route.fulfill({headers,json:args.p_after?[]:[message(1,args.p_with===other?'Boran deneme mesajı':'Cem deneme mesajı')]});
+     if(name==='afp_world_fetch')return route.fulfill({headers,json:args.p_after?[]:[{...message(5,args.p_channel==='tr'?'TR örnek mesaj':'EN sample message'),user_id:other,nickname:'Test Boran',level:2}]});
+     if(name==='afp_dm_send')return route.fulfill({headers,json:{id:2}});
+     if(name==='afp_friend_request')return route.fulfill({headers,json:{status:'sent',nickname:'Test Yeni'}});
+    }
+    if(/^https:.*/.test(req.url()))blocked.push(u.hostname);
+    return route.abort();
+   });
+   await page.goto(pageUrl,{waitUntil:'domcontentloaded'});
+   await page.waitForFunction(()=>!!window.AFPSocialV1);
+   const guest=page.locator('button[data-act="guest"]').first();await guest.waitFor({state:"visible"});await guest.click();await guest.waitFor({state:"hidden"});
+   const pin=sel=>page.locator('#afpSocial').locator(sel);
+   const until=async f=>{for(let i=0;i<36;i++){if(await f())return;await page.clock.runFor(80);}throw Error('UI state not reached');};
+   await page.evaluate(()=>AFPSocialV1.open('friends'));
+   await until(()=>pin('#gLogin').isVisible());
+   assert.equal(calls.filter(x=>x.name==='afp_social_me').length,0);
+   await page.evaluate(()=>{localStorage.setItem('afpSupabaseSessionV1',JSON.stringify({access_token:'local-fixture-only',user:{id:'local-a'},expires_at:9999999999}));localStorage.setItem('afpTrophySeed:local-a','1');});
+   missing=true;
+   await page.evaluate(()=>AFPSocialV1.open('friends'));
+   await until(()=>page.evaluate(()=>AFPSocialV1.status().gate==='setup'));
+   await page.screenshot({path:`${out}/${width}-setup.png`});
+   missing=false;
+   await pin('[data-act="retry"]').click();
+   await until(()=>pin('#frList').innerText().then(s=>s.includes('Test Boran')));
+   await pin('#frAdd input').fill('BAD');
+   await pin('#frAdd button').click();
+   assert.equal(calls.filter(x=>x.name==='afp_friend_request').length,0);
+   await pin('#frAdd input').fill('ab12-cd34');
+   await pin('#frAdd button').click();
+   await until(()=>Promise.resolve(calls.some(x=>x.name==='afp_friend_request'&&x.args.p_code==='AB12CD34')));
+   await pin('#frList [data-act="open-dm"][data-uid="local-b"]').click();
+   await until(()=>pin('#dmMsgs').innerText().then(s=>s.includes('Boran deneme mesajı')));
+   await pin('#dmForm input').fill('Boran için taslak');
+   await page.screenshot({path:`${out}/${width}-before.png`});
+   friends=friends.filter(f=>f.user_id!==other);
+   await page.clock.runFor(21000);
+   await until(()=>page.evaluate(()=>AFPSocialV1.status().friends===1));
+   const cleared={thread:(await pin('#dmName').textContent())==='',draft:(await pin('#dmForm input').inputValue())==='',disabled:await pin('#dmForm input').isDisabled()};
+   await page.screenshot({path:`${out}/${width}-after.png`});
+   if(expectation==='fixed')assert.deepEqual(cleared,{thread:true,draft:true,disabled:true});
+   else assert.deepEqual(cleared,{thread:false,draft:false,disabled:false});
+   await pin('#dmList [data-act="open-dm"][data-uid="local-c"]').click();
+   await until(()=>pin('#dmMsgs').innerText().then(s=>s.includes('Cem deneme mesajı')));
+   if(expectation==='fixed')assert.equal(await pin('#dmForm input').inputValue(),'');
+   await pin('#dmForm input').fill('Cem için deneme');
+   await pin('#dmForm button').click();
+   await until(()=>Promise.resolve(calls.some(x=>x.name==='afp_dm_send'&&x.args.p_to===next&&x.args.p_body==='Cem için deneme')));
+   await pin('[data-tab="world"]').click();
+   await pin('[data-ch="tr"]').click();
+   await until(()=>pin('#wMsgs').innerText().then(s=>s.includes('TR örnek mesaj')));
+   await pin('[data-ch="en"]').click();
+   await until(()=>pin('#wMsgs').innerText().then(s=>s.includes('EN sample message')));
+   assert.equal((await pin('#wMsgs').innerText()).includes('TR örnek mesaj'),false);
+   await page.screenshot({path:`${out}/${width}-world.png`});
+   const bounds=await pin('.card').boundingBox();
+   assert(bounds.x>=0&&bounds.y>=0&&bounds.x+bounds.width<=width+1&&bounds.y+bounds.height<=height+1);
+   assert.deepEqual(errors,[]);
+   assert.equal(calls.filter(x=>x.name==='afp_dm_send').length,1);
+   results.push({width,height,cleared,fixtureCalls:calls.length,allExternalRequestsIntercepted:true,blockedHostCount:new Set(blocked).size,pageErrors:errors.length});
+   await context.close();
+  }
+  console.log(JSON.stringify(results,null,2));
+ }finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exit(1)});

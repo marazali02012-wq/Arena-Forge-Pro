@@ -1,0 +1,28 @@
+[
+  {
+    "width": 740,
+    "height": 360,
+    "cleared": {
+      "thread": false,
+      "draft": false,
+      "disabled": false
+    },
+    "fixtureCalls": 19,
+    "allExternalRequestsIntercepted": true,
+    "pageErrors": 0,
+    "blockedHostCount": 1
+  },
+  {
+    "width": 800,
+    "height": 360,
+    "cleared": {
+      "thread": false,
+      "draft": false,
+      "disabled": false
+    },
+    "fixtureCalls": 19,
+    "allExternalRequestsIntercepted": true,
+    "pageErrors": 0,
+    "blockedHostCount": 1
+  }
+]

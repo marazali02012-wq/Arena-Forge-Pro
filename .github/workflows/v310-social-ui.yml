@@ -1,0 +1,43 @@
+name: V310 social UI offline regression
+on:
+  push:
+    branches: [restart/v310-original-baseline]
+    paths:
+      - '.github/workflows/v310-social-ui.yml'
+      - 'test/v310-social-ui.cjs'
+      - 'onarim-v310/patch-social-dm-selection.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  local-contract:
+    if: github.ref == 'refs/heads/restart/v310-original-baseline'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Check source and build the guarded candidate
+        run: |
+          mkdir -p qa-social
+          python3 onarim-v310/patch-social-dm-selection.py v310-source/index.html qa-social/candidate.html | tee qa-social/candidate.sha256
+      - name: Install a pinned browser test runner
+        run: |
+          npm install --no-save --ignore-scripts playwright@1.56.1
+          npx playwright install --with-deps --only-shell chromium
+      - name: Compare exact baseline and locally patched game in two landscape sizes
+        run: |
+          node test/v310-social-ui.cjs v310-source/index.html qa-social/baseline before | tee qa-social/baseline.json
+          node test/v310-social-ui.cjs qa-social/candidate.html qa-social/fixed fixed | tee qa-social/fixed.json
+          rm qa-social/candidate.html
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v310-local-social-ui
+          path: |
+            qa-social/*.json
+            qa-social/*.sha256
+            qa-social/baseline/*.png
+            qa-social/fixed/*.png
+          retention-days: 7
