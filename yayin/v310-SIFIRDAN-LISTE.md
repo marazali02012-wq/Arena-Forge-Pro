@@ -65,5 +65,6 @@ Bu bölüm güncel doğrulanmış V310 kaynak üzerindeki yerel testleri izler. 
 | M37 El Arabalı Topçu | 49 yerel test; ilk koridora beş hedef, toz yazıyı örtmüyor | `06e6597` | [M37](v310-M37-KANIT-2026-12-03.md) |
 | M38 Donuk Mızrakçı | 56 yerel test; ilk koridorda iki darbe, buz yazıyı örtmüyor | `73c1233` | [M38](v310-M38-KANIT-2026-12-03.md) |
 | M39 Büyücü | 48 yerel test; mühür, hasar ve bağışıklık doğru | Değişiklik yok | [M39](v310-M39-KANIT-2026-12-03.md) |
+| M40 Mavi Büyücü | Kullanıcı onaylı kurtarma; M35–M40 200 kontrollü test ve kart başına görsel denetim | `1a1fce9` | [Bütünleştirme](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/1a1fce9ba9aa49145a43b9f0aba61dcc07869901/yayin/v310-M40-BUTUNLESTIRME-2026-12-03.md) |
 
-Sıradaki açık denetim: **M40 Mavi Büyücü / İkiz Kıvılcım**. [Ayrı kopyada 48 ön test geçti](v310-M40-ONT-2026-12-03.md); doğrulanmış M38 zincirinde yeniden sınama bekleniyor. Fiziksel Android, online ve tam maç testleri açık. Orijinal V310 kaynak aktarımı [37a1002](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/37a1002fe5474f1179958750b0b7a095a5ddbe18) commit’i ve uzak SHA256 ile doğrulandı. M40 kurtarma adayı ayrı; oyun dalına eklenmedi.
+Sıradaki açık denetim: **M41 Ateş Büyücüsü / Kor Çemberi**. Fiziksel Android, online ve tam maç testleri açık. GitHub'dan taze indirilen `1a1fce9` HTML SHA256 `67b9ac59c992631305cd0f58f8b58826ae78ecb62493aa14841a61c01e53b033` eşleşti. Önceki aktif baş `backup/v310-before-m40-20261203-37a1002` dalında korunur.
