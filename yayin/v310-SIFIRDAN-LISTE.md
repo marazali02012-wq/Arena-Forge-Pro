@@ -88,4 +88,6 @@ Bu bölüm güncel doğrulanmış V310 kaynak üzerindeki yerel testleri izler. 
 
 M01 Kılıçlı Asker mevcut dalda yeniden doğrulandı: [16 yerel test ve görsel](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/77b4c43b870db1add6357d6ff3e4ff0385181efa/yayin/v310-M01-AKTIF-DAL-DENETIMI-2026-12-03.md). Reddedilen sarı çizgi devre dışı, orijinal efekt ve seçilen V1 yazısı korunuyor.
 
-Sıradaki açık denetim: **02, savaş görünümü ve yazı/HUD ayrımı**. Üst koridor arena başlığı ve yetenek yazısı kontrol edilecek; onaylı HUD/büyü yerleşimi korunacak. Aktif HTML SHA256 `17894e7eec2c25c2bfdffa9415569a42d741d912ed9fef0bb30d55b3e0434a8b` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
+02A tamamlandı: [44 yerel savaş denetimi ve SHA256](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/e98d4dd555cde5d790f8189946457c7e0ccb1722/yayin/v310-HUD-YAZI-DENETIMI-2026-12-03.md). Üst koridor arena başlığı 473 örtüşme karesi → 0; yalnız yetenek yazısı gerektiğinde yer açar.
+
+Sıradaki açık denetim: **02B, kalabalık savaşta hasar rakamları, yetenek yazısı ve efekt okunabilirliği**. HUD/büyü yerleşimi korunacak. Aktif HTML SHA256 `a0f242e6f6af062e633763e89f80b7aa1e01a2928c4786ca26b604fff65b5429` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
