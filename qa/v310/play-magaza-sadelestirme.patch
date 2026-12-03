@@ -1,0 +1,65 @@
+diff --git a/v310-source/index.html b/v310-source/index.html
+index 80b1a26..b596850 100644
+--- a/v310-source/index.html
++++ b/v310-source/index.html
+@@ -9567,7 +9567,7 @@ function afpStock(kind,label,value,fallback){
+ #af171Shop[data-category="play"] .af4-shopSectionBody{min-height:0!important;overflow-y:auto!important}
+ #afp175PlayShelf{display:flex;flex-direction:column;gap:6px;padding:5px;min-height:0;color:#f4e6c6}
+ #afp175PlayShelf .afp175-note{font:600 11px/1.35 system-ui,sans-serif;color:#d6cab6;margin:0}
+-#afp175PlayShelf .afp175-products{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
++#afp175PlayShelf .afp175-products{display:grid;grid-template-columns:minmax(0,315px);gap:7px}
+ #afp175PlayShelf .afp175-product{display:flex;flex-direction:column;gap:5px;min-width:0;padding:8px;border:1px solid #9a7846;border-radius:7px;background:linear-gradient(150deg,#392c24,#191923)}
+ #afp175PlayShelf .afp175-product b{font:800 12px/1.15 system-ui,sans-serif;color:#ffe1aa}
+ #afp175PlayShelf .afp175-product small{font:500 10px/1.3 system-ui,sans-serif;color:#d5c7b7;flex:1}
+@@ -9575,6 +9575,13 @@ function afpStock(kind,label,value,fallback){
+ #afp175PlayShelf button{min-height:30px;border:1px solid #d1ab6e;border-radius:4px;background:linear-gradient(#77582c,#3b2a20);color:#fff1d1;font:800 10px/1.2 system-ui,sans-serif;cursor:pointer;padding:5px}
+ #afp175PlayShelf button:disabled{opacity:.65;cursor:default;filter:saturate(.45)}
+ #afp175PlayShelf .afp175-bottom{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font:600 10px/1.3 system-ui,sans-serif;color:#d7ccbc}
++#afp175PlayShelf .afp175-product{gap:3px;padding:5px;background:linear-gradient(155deg,#252837,#131722)}
++#afp175PlayShelf .afp175-visual{height:clamp(44px,12.8vh,80px);display:grid;place-items:center;overflow:hidden;border-radius:5px;background:radial-gradient(ellipse at 50% 72%,#77472f,#22222c 74%)}
++#afp175PlayShelf .afp175-art{display:block;width:100%;height:100%;max-height:clamp(44px,12.8vh,80px);object-fit:contain}
++#afp175PlayShelf .afp175-product em{font:700 9px/1.2 system-ui;color:#d6b997;font-style:normal}
++#afp175PlayShelf .afp175-product small{min-height:2.6em}
++#afp175PlayShelf .afp175-product>span{color:#c5cfdf}
++#afp175PlayShelf .afp175-bottom[hidden]{display:none}
+ @media (orientation:landscape) and (max-width:620px){#afp175PlayShelf .afp175-products{grid-template-columns:repeat(2,minmax(0,1fr))}#afp175PlayShelf .afp175-product{padding:5px}#afp175PlayShelf .afp175-product b{font-size:10.5px}}
+ </style>
+ <script id="AFP_PLAY_BILLING_V360175">
+@@ -9589,9 +9596,7 @@ function afpStock(kind,label,value,fallback){
+  const PUBLISHABLE='sb_publishable_0KrAa9rX_l82wV2HsaduDw_C9talJ7o';
+  const SESSION='afpSupabaseSessionV1';
+  const CATALOG=Object.freeze([
+-  Object.freeze({id:'afp_hero_skin_ember_v1',label:'Kahraman özel görünümü',description:'Yalnızca kozmetik; güç veya hasar vermez.'}),
+-  Object.freeze({id:'afp_minion_skin_shadow_v1',label:'Minyon özel görünümü',description:'Yalnızca kozmetik; kart özelliklerini değiştirmez.'}),
+-  Object.freeze({id:'afp_portal_theme_gold_v1',label:'Altın portal teması',description:'Yalnızca portalın görünümü değişir.'})
++  Object.freeze({id:'afp_hero_skin_ember_v1',label:'Kor Halesi',kind:'Kahraman görünümü',art:'cosmetic.ember_aura',tone:'ember',description:'Kahraman için kor renkli aura. Canı ve hasarı değiştirmez.'})
+  ]);
+  const IDS=new Set(CATALOG.map(p=>p.id));
+  const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+@@ -9680,10 +9685,15 @@ function afpStock(kind,label,value,fallback){
+    return true;
+   }catch(_){status('Android yanıtı işlenemedi.');return false;}
+  }
++ function productArt(p){
++  const pack=window.AFArt;
++  const src=pack?.get?.(p.art);
++  return src&&!pack?.isPlaceholder?.(src)?'<img class="afp175-art" src="'+esc(src)+'" alt="" decoding="async" draggable="false">':'';
++ }
+  function renderInner(){
+   const a=switchGuard(),on=ready();
+-  const cards=CATALOG.map(p=>'<article class="afp175-product"><b>'+esc(p.label)+'</b><small>'+esc(p.description)+'</small><span>'+esc(prices[p.id]||'Fiyat Play Store üzerinden belirlenecek')+'</span><button type="button" data-afp-play-buy="'+esc(p.id)+'"'+(!on||!a||!prices[p.id]||requestBusy||entitlements.has(p.id)?' disabled':'')+'>'+(entitlements.has(p.id)?'HESABINDA':on?'GOOGLE PLAY İLE AL':'HAZIRLIK AŞAMASINDA')+'</button></article>').join('');
+-  return '<p class="afp175-note">Google Play için hazırlanıyor. Bu test sürümünde gerçek para alınmaz. Mevcut kredi mağazası ve sezon bileti değişmez.</p><div class="afp175-products">'+cards+'</div><div class="afp175-bottom"><button type="button" data-afp-play-restore="1"'+(!on||!a?' disabled':'')+'>Satın alımları geri yükle</button><span role="status" aria-live="polite">'+esc(info||(on?'Google Play bağlantısı hazır.':'Play Console ve Android ödeme bağlantısı tamamlanmadı.'))+'</span></div>';
++  const cards=CATALOG.map(p=>'<article class="afp175-product afp175-'+p.tone+'"><div class="afp175-visual">'+productArt(p)+'</div><em>'+esc(p.kind)+'</em><b>'+esc(p.label)+'</b><small>'+esc(p.description)+'</small>'+(on?'<span>'+esc(prices[p.id]||'Fiyat bekleniyor')+'</span>':'')+'<button type="button" data-afp-play-buy="'+esc(p.id)+'"'+(!on||!a||!prices[p.id]||requestBusy||entitlements.has(p.id)?' disabled':'')+'>'+(entitlements.has(p.id)?'HESABINDA':on?'GOOGLE PLAY İLE AL':'HAZIRLIK AŞAMASINDA')+'</button></article>').join('');
++  return '<p class="afp175-note">Kozmetik koleksiyonu · Önizleme. Satın alma kapalı; güç, kupa ve savaş ödülleri değişmez.</p><div class="afp175-products">'+cards+'</div><div class="afp175-bottom"'+(!on&&!info?' hidden':'')+'>'+(on?'<button type="button" data-afp-play-restore="1"'+(!a?' disabled':'')+'>Satın alımları geri yükle</button>':'')+'<span role="status" aria-live="polite">'+esc(info||(on?'Google Play bağlantısı hazır.':'Play Console ve Android ödeme bağlantısı tamamlanmadı.'))+'</span></div>';
+  }
+  function renderShelf(){
+   if(ready()&&Date.now()-lastQuery>12000){lastQuery=Date.now();queueMicrotask(()=>{try{bridge()?.getProducts();}catch(_){status('Google Play ürün listesi alınamadı.');}refresh();});}
+@@ -26189,7 +26199,7 @@ function scrShop(){
+   const relics=A?('<div class="af4-slots">'+[0,1,2,3].map(i=>{const r=A.RELICS.find(x=>x.id===a.relicEquipped[i]);return '<span class="af4-slot'+(r?' is-on':'')+'">'+(r?esc(r.icon):'')+'<small>'+(r?esc(r.name):'Boş yuva')+'</small></span>';}).join('')+'</div><div class="af4-grid4 af171-products" id="af171Products" role="region" aria-label="Mağaza ürünleri" tabindex="0">'+A.RELICS.slice().sort((a,b)=>a.cost-b.cost).map(r=>relicCard(r,a)).join('')+'</div><p class="af4-note">En fazla 4 yadigâr kuşanılır. Etkiler gerçek savaş istatistiklerine uygulanır (can/saldırı/hız tavanlıdır).</p>'):'<div class="af4-empty af4-emptySm"><b>Yadigâr sistemi yükleniyor…</b></div>';
+   const tabs=[['featured','ÖNE ÇIKAN','star'],['cosmetics','GÖRÜNÜMLER','sparkles'],['relics','YADİGÂRLAR','seal'],['eventshop','ETKİNLİK','calendar'],['play','PLAY','gift']];
+   const active=tabs.some(t=>t[0]===A4.shopTab)?A4.shopTab:'featured';
+-  const title={featured:'ÖNE ÇIKANLAR',cosmetics:'GÖRÜNÜMLER',relics:'YADİGÂRLAR',eventshop:'ETKİNLİK MAĞAZASI',play:'GOOGLE PLAY HAZIRLIĞI'}[active];
++  const title={featured:'ÖNE ÇIKANLAR',cosmetics:'GÖRÜNÜMLER',relics:'YADİGÂRLAR',eventshop:'ETKİNLİK MAĞAZASI',play:'GOOGLE PLAY KOLEKSİYONU'}[active];
+   const body=active==='featured'?featured:active==='cosmetics'?cosmetics:active==='relics'?relics:active==='play'?(window.AFPPlayBillingV175?window.AFPPlayBillingV175.renderShelf():'<p>Google Play hazırlığı yüklenemedi.</p>'):eventShopHtml();
+   const tabbar='<nav class="af4-shopTabs af171-categories" role="tablist" aria-orientation="vertical" aria-label="Mağaza kategorileri">'+tabs.map(([k,label,icon])=>'<button id="af171Tab-'+k+'" type="button" role="tab" aria-controls="af171ShopPanel" aria-selected="'+(active===k?'true':'false')+'" class="af171-category '+(active===k?'is-on':'')+'" style="min-height:36px!important;height:36px!important;padding:5px 6px!important" data-act="shopTab:'+k+'">'+ico(icon)+'<span>'+label+'</span></button>').join('')+'</nav>';
+   const stock=afpStock('coin','Kredi',fmt(profile.credits),ico('coin'))+(active==='cosmetics'?afpStock('palette','Görünüm',fmt(Object.keys(profile.cosmeticsOwned||{}).length),ico('sparkles')):active==='eventshop'?afpStock('seal','Etkinlik mührü',fmt(ensureLiveEvent().tokens),ico('seal')):'');
