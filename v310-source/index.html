@@ -18069,6 +18069,48 @@ const AFX=(function(){
 })();
 
 function burst(x,y,color,n=8){n=Math.max(1,Math.round(n*af328FxScale()));for(let i=0;i<n&&particles.length<MAX_PARTICLES;i++){let a=Math.random()*Math.PI*2,v=20+Math.random()*75,life=.25+Math.random()*.55;particles.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,life,max:life,r:1+Math.random()*3,color})}}
+// Render-only numeric text offset. The original event positions and queue are unchanged.
+const af310NumberOffsets=new WeakMap();
+function af310NumberDisplay(t){
+  const shift=af310NumberOffsets.get(t);
+  return shift&&shift.w===W&&shift.h===H?{x:t.x+shift.dx,y:t.y+shift.dy}:t;
+}
+function af310PlaceNewNumber(t){
+  // Status words keep their established location. Only an already-admitted damage/heal number can move.
+  if(!/^[+\-\u2212]\d{1,5}$/.test(t.text))return;
+  const em=Math.round(Math.max(11,Math.min(14,H*.019))*af328TextScale());
+  ctx.save();
+  try{
+    ctx.font='1000 '+em+'px system-ui';
+    const half=ctx.measureText(t.text).width*.5+3;
+    const near=[];
+    for(const v of combatTexts){
+      if(v.life<=.16||!/^[+\-\u2212]\d{1,5}$/.test(v.text))continue;
+      const q=af310NumberDisplay(v);
+      if(Math.abs(q.x-t.x)>110||Math.abs(q.y-t.y)>42)continue;
+      near.push({x:q.x,y:q.y,r:ctx.measureText(v.text).width*.5+3});
+    }
+    if(!near.length)return;
+    const fits=(x,y)=>near.every(v=>Math.abs(v.x-x)>=v.r+half+2||Math.abs(v.y-y)>=em+4);
+    if(fits(t.x,t.y))return;
+    const left=Math.max(18,half+4),right=W-left;
+    const preferred=Math.sign(t.x-near[0].x)||((combatTexts.length%2)*2-1);
+    let best=null,score=Infinity;
+    for(const dy of [0,em+4,-em-4]){
+      const y=t.y+dy;
+      if(y<Math.min(t.y,H*.18)||y>Math.max(t.y,H*.68))continue;
+      for(const distance of [0,12,20,28,36,44,54,64]){
+        for(const sign of [preferred,-preferred]){
+          const x=Math.max(left,Math.min(right,t.x+distance*sign));
+          if(!fits(x,y))continue;
+          const d=Math.abs(x-t.x)+Math.abs(dy)*1.75+(sign===preferred?0:.25);
+          if(d<score){best={w:W,h:H,dx:x-t.x,dy};score=d;}
+        }
+      }
+    }
+    if(best)af310NumberOffsets.set(t,best);
+  }finally{ctx.restore();}
+}
 function addCombatText(x,y,text,color='#fff0c0'){
   // v2.32: battle recordings showed damage numbers overlapping in tower-front clusters.
   // Use a wider detection area and meaningful lateral spacing before clamping to the screen.
@@ -18079,13 +18121,13 @@ function addCombatText(x,y,text,color='#fff0c0'){
     y-=Math.ceil(overlap/2)*8;
   }
   x=Math.max(18,Math.min(W-18,x));
-  const dense=!!(playing&&units.length>=14);if(combatTexts.length>=(dense?14:34))combatTexts.shift();if(dense&&combatTexts.filter(t=>t.life>.24&&Math.abs(t.x-x)<26&&Math.abs(t.y-y)<24).length>=2)return;combatTexts.push({x,y,text:String(text),color,life:.68,max:.68});
+  const dense=!!(playing&&units.length>=14);if(combatTexts.length>=(dense?14:34))combatTexts.shift();if(dense&&combatTexts.filter(t=>t.life>.24&&Math.abs(t.x-x)<26&&Math.abs(t.y-y)<24).length>=2)return;const item={x,y,text:String(text),color,life:.68,max:.68};af310PlaceNewNumber(item);combatTexts.push(item);
 }
 function drawCombatTexts(dt){try{af263DrawBossDeaths();}catch(_){} /* v3.60.263 AN */
   for(const t of combatTexts){
     t.life-=dt;t.y-=27*dt;const alpha=Math.max(0,t.life/t.max);ctx.save();ctx.globalAlpha=alpha;
-    ctx.font=`1000 ${Math.round(Math.max(11,Math.min(14,H*.019))*af328TextScale())}px system-ui`;ctx.textAlign='center';ctx.lineJoin='round';ctx.lineWidth=4;ctx.strokeStyle='rgba(10,8,15,.95)';ctx.shadowColor='#000';ctx.shadowBlur=LOW_POWER_DEVICE?0:3;ctx.strokeText(t.text,t.x,t.y);
-    ctx.shadowColor=t.color;ctx.shadowBlur=LOW_POWER_DEVICE?0:7;ctx.fillStyle=t.color;ctx.fillText(t.text,t.x,t.y);ctx.restore();
+    ctx.font=`1000 ${Math.round(Math.max(11,Math.min(14,H*.019))*af328TextScale())}px system-ui`;ctx.textAlign='center';ctx.lineJoin='round';ctx.lineWidth=4;ctx.strokeStyle='rgba(10,8,15,.95)';ctx.shadowColor='#000';ctx.shadowBlur=LOW_POWER_DEVICE?0:3;const display=af310NumberDisplay(t);ctx.strokeText(t.text,display.x,display.y);
+    ctx.shadowColor=t.color;ctx.shadowBlur=LOW_POWER_DEVICE?0:7;ctx.fillStyle=t.color;ctx.fillText(t.text,display.x,display.y);ctx.restore();
   }
   combatTexts=combatTexts.filter(t=>t.life>0);
 }
@@ -28874,7 +28916,8 @@ function af310DenseCaptionSlot(x,y,half,size,f){
       ctx.font=weight;
       af310DenseNumberRects=combatTexts.filter(t=>t.life>.12).map(t=>{
         const w=ctx.measureText(t.text).width*.5+3;
-        return {l:t.x-w,r:t.x+w,t:t.y-em-2,b:t.y+3};
+        const q=af310NumberDisplay(t);
+        return {l:q.x-w,r:q.x+w,t:q.y-em-2,b:q.y+3};
       });
     }finally{ctx.restore();}
   }
