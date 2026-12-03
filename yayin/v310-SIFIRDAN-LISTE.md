@@ -120,4 +120,6 @@ M01 Kılıçlı Asker mevcut dalda yeniden doğrulandı: [16 yerel test ve görs
 
 05B doğrulandı: [Sezon Bileti bildirim onarımı ve Kupa Yolu](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/4169b2454359303ddb04b786c2051df84f6093da/yayin/v310-PASS-KUPA-YOLU-DENETIMI-2026-12-03.md). Güncel HTML SHA256 `6a332cbc917ef35b994dc7736591d7fbf1ed7305389d9dbba372b30cdf6746ca`.
 
-Sıradaki açık denetim: **05C, minyon parçaları**. Ödüllü reklam, canlı WSS, fiziksel Android ve 2’ye 2 Kolosus ayrı açık. Aktif HTML SHA256 `6a332cbc917ef35b994dc7736591d7fbf1ed7305389d9dbba372b30cdf6746ca` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
+05C doğrulandı: [Minyon parçası ve yükseltme](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/0bca220b36346506ce385228a52f293c929fa15a/yayin/v310-MINYON-PARCA-DENETIMI-2026-12-03.md).
+
+Sıradaki açık denetim: **05D, etkinlik ödülleri**. Ödüllü reklam, canlı WSS, fiziksel Android ve 2’ye 2 Kolosus ayrı açık. Aktif HTML SHA256 `6a332cbc917ef35b994dc7736591d7fbf1ed7305389d9dbba372b30cdf6746ca` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
