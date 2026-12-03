@@ -421,4 +421,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - M59 Zincir Kıran tamamlandı: [120 yerel test, görsel denetim ve SHA256](v310-M59-KANIT-2026-12-03.md).
 - M01 görsel kabulü güncel kaynak üzerinde yeniden denetlendi: [16 yerel test ve görsel kayıt](v310-M01-AKTIF-DAL-DENETIMI-2026-12-03.md). Reddedilen sarı efekt devre dışı, orijinal kılıç ve seçilen V1 yazı konumu korunuyor.
 - 02A: Üst koridor yetenek yazısı arena ve olay başlığından ayrıldı: [44 yerel savaş denetimi ve görsel kanıt](v310-HUD-YAZI-DENETIMI-2026-12-03.md). Kullanıcı onaylı HUD, büyü yerleşimi ve savaş değerleri değişmedi.
-- Sıradaki 02B: gerçek savaşta yoğun isabet, yazı ve animasyon okunabilirliği. 02 bütünü ve fiziksel cihaz denetimi açık. Tam maç, online ve Android gerçek cihaz testleri açık.
+- 02B: Kalabalık savaşta yetenek yazıları için sabit ve ayrı konumlar: [20 eşli yerel savaş ve hareket denetimi](v310-KALABALIK-SAVAS-DENETIMI-2026-12-03.md). Hasar, isabet izleri, sayıların konumu ve HUD değişmedi.
+- Sıradaki 02C: kalabalık savaşta kendi arasında çakışan hasar rakamlarını ayrı denetle. 02 bütünü ve fiziksel cihaz denetimi açık. Tam maç, online ve Android gerçek cihaz testleri açık.

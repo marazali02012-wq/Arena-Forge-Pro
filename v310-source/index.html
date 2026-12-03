@@ -28861,6 +28861,48 @@ function af310EarthTravelCue(u,P){
 const af310RamCaptionRects=[],af310BoneCaptionRects=[];
 const af310ShadowCaptions=[],af310ShadowBadges=[];
 let af310ShadowFlush=false;
+let af310DenseCaptionMode=false,af310PinnedCaptionMode=false;
+const af310DenseCaptionRects=[];
+const af310DenseCaptionPins=new WeakMap();
+let af310DenseNumberRects=null;
+function af310DenseCaptionSlot(x,y,half,size,f){
+  if(!af310DenseNumberRects){
+    const em=Math.round(Math.max(11,Math.min(14,H*.019))*af328TextScale());
+    const weight='1000 '+em+'px system-ui';
+    ctx.save();
+    try{
+      ctx.font=weight;
+      af310DenseNumberRects=combatTexts.filter(t=>t.life>.12).map(t=>{
+        const w=ctx.measureText(t.text).width*.5+3;
+        return {l:t.x-w,r:t.x+w,t:t.y-em-2,b:t.y+3};
+      });
+    }finally{ctx.restore();}
+  }
+  const clear=(a,b)=>(a.r+3<=b.l||a.l>=b.r+3||a.b+2<=b.t||a.t>=b.b+2);
+  const trySlot=(px,py)=>{
+    if(px<half||px>W-half||py<Math.max(H*.17,size+4)||py>H*.58)return false;
+    if(f.lane===0&&af310AvoidArenaPills(px,py,half,size,f.team)!==px)return false;
+    const r={l:px-half,r:px+half,t:py-size-2,b:py+2};
+    if(!af310DenseCaptionRects.every(v=>clear(v,r)))return false;
+    if(!af310DenseNumberRects.every(v=>clear(v,r)))return false;
+    if(!af310ShadowBadges.every(v=>clear({l:v.x-v.r,r:v.x+v.r,t:v.y-v.r,b:v.y+v.r},r)))return false;
+    af310DenseCaptionRects.push(r);
+    return true;
+  };
+  const pin=af310DenseCaptionPins.get(f);
+  if(pin&&pin.w===W&&pin.h===H)return trySlot(pin.x,pin.y)?[pin.x,pin.y]:null;
+  const dir=f.team==='ally'?-1:1;
+  const steps=[0,dir*20,dir*40,-dir*20,dir*60,-dir*40,dir*80,-dir*60,-dir*80];
+  const vertical=[0,size+6,-size-6];
+  for(const dy of vertical)for(const dx of steps){
+    const px=x+dx,py=y+dy;
+    if(!trySlot(px,py))continue;
+    af310DenseCaptionPins.set(f,{x:px,y:py,w:W,h:H});
+    return [px,py];
+  }
+  // In a packed cluster the hit numbers take precedence over a secondary title.
+  return null;
+}
 // Cache the live DOM pill bounds once per battle paint, and only when an upper-lane caption needs them.
 let af310AbilityPillRects=null;
 function af310AvoidArenaPills(x,y,half,size,team){
@@ -28936,6 +28978,11 @@ function af310DrawShadowCaptions(){
 }
 function af285Draw(){
   af310AbilityPillRects=null;
+  af310DenseCaptionRects.length=0;
+  af310DenseNumberRects=null;
+  const activeCaptions=af285Fx.filter(f=>f.k==='label'&&elapsed>=f.t0&&elapsed<=f.t0+f.life);
+  af310DenseCaptionMode=units.length>=10&&activeCaptions.length>=5;
+  af310PinnedCaptionMode=!af310DenseCaptionMode&&activeCaptions.some(f=>af310DenseCaptionPins.has(f));
   af310RamCaptionRects.length=0;af310BoneCaptionRects.length=0;
   af310ShadowCaptions.length=0;af310ShadowBadges.length=0;
   if(!af285Fx||!AF285_DEFS)return;
@@ -28979,7 +29026,7 @@ function af285Text(x,y,txt,fill,size){
 AF285_VFX.label=function(f,p){
   const def=AF285_DEFS[f.card];if(!def)return;
   const shadow=(f.card==='af37_golge_suikastci'||f.card==='af37_cuce_savasci'||f.card==='af37_kizil_duellocu'||f.card==='af37_dovus_ustasi'||f.card==='af37_dovus_ustasi_ii'||f.card==='af37_elit_kadin_savasci'||f.card==='af37_samuray'||f.card==='af37_ork_savasci'||f.card==='af37_buz_sovalyesi'||f.card==='af37_buz_muhafizi'||f.card==='af37_alev_muhafizi'||f.card==='af37_altin_muhafiz'||f.card==='afn_ayaz_kalkanlisi'||f.card==='afn_kehribar_sovalye'||f.card==='afn_kutup_kiricisi'||f.card==='afn_ocak_dovucusu'||f.card==='af37_tas_devi'||f.card==='af37_lav_golemi'||f.card==='afn_kok_titani'||f.card==='af37_ates_elementali'||f.card==='af37_buz_elementali'||f.card==='af37_arbaletci'||f.card==='af37_mavi_buyucu'||f.card==='af37_golge_buyucusu'||f.card==='af37_nekromanci'||f.card==='af37_zehirci'||f.card==='af37_golge_avcisi'||f.card==='afn_firtina_baglayici'||f.card==='afn_kar_fenercisi'||f.card==='afn_kiragi_dokuyucusu'||f.card==='afn_kirik_kuklaci'||f.card==='afn_kirik_saat_efendisi'||f.card==='afn_mantar_davulcusu'||f.card==='afn_sedef_pervane'||f.card==='afn_gece_yirticisi'||f.card==='afn_zincir_kiran'||f.card==='afn_donuk_mizrakci'||f.card==='afn_el_arabali_topcu'||f.card==='af37_alev_silahcisi'||f.card==='af37_savas_muhendisi')&&f.lane===0;
-  if(shadow&&!af310ShadowFlush){af310ShadowCaptions.push([f,p]);return;}
+  if((shadow||af310DenseCaptionMode||af310DenseCaptionPins.has(f))&&!af310ShadowFlush){af310ShadowCaptions.push([f,p]);return;}
   const owner=af310RamLabelOwners.get(f);
   const u=owner?(owner.hp>0&&units.includes(owner)?owner:null):units.find(v=>v&&v.heroType===f.card&&v.team===f.team&&v.lane===f.lane&&Math.abs(v.x-f.x0)<.03);
   const pos=u?af285Pos(u):af285At(f.lane,f.x0);
@@ -29009,6 +29056,13 @@ AF285_VFX.label=function(f,p){
   let x=Math.max(half,Math.min(W-half,labelX+back));
   if(shadow){const q=af310ShadowCaptionPosition(x,y,half,size,f.team,f.card==='af37_dovus_ustasi'||f.card==='af37_dovus_ustasi_ii'||f.card==='af37_elit_kadin_savasci'||f.card==='af37_samuray'||f.card==='af37_ork_savasci'||f.card==='af37_buz_sovalyesi'||f.card==='af37_buz_muhafizi'||f.card==='af37_alev_muhafizi'||f.card==='af37_altin_muhafiz'||f.card==='afn_ayaz_kalkanlisi'||f.card==='afn_kehribar_sovalye'||f.card==='afn_kutup_kiricisi'||f.card==='afn_ocak_dovucusu'||f.card==='af37_tas_devi'||f.card==='af37_lav_golemi'||f.card==='af37_ates_elementali'||f.card==='af37_buz_elementali'||f.card==='af37_arbaletci'||f.card==='af37_mavi_buyucu'||f.card==='af37_golge_buyucusu'||f.card==='af37_nekromanci'||f.card==='af37_zehirci'||f.card==='af37_golge_avcisi'||f.card==='afn_firtina_baglayici'||f.card==='afn_kar_fenercisi'||f.card==='afn_kiragi_dokuyucusu'||f.card==='afn_kirik_kuklaci'||f.card==='afn_kirik_saat_efendisi'||f.card==='afn_mantar_davulcusu'||f.card==='afn_sedef_pervane'||f.card==='afn_gece_yirticisi'||f.card==='afn_zincir_kiran'||f.card==='afn_donuk_mizrakci'||f.card==='afn_el_arabali_topcu'||f.card==='af37_alev_silahcisi'||f.card==='af37_savas_muhendisi',f.card==='afn_kehribar_sovalye');x=q.x;y=q.y;}
   if(f.lane===0)x=af310AvoidArenaPills(x,y,half,size,f.team);
+  if(af310DenseCaptionMode||af310DenseCaptionPins.has(f)){
+    const slot=af310DenseCaptionSlot(x,y,half,size,f);
+    if(!slot)return;
+    [x,y]=slot;
+  }else if(af310PinnedCaptionMode){
+    af310DenseCaptionRects.push({l:x-half,r:x+half,t:y-size-2,b:y+2});
+  }
   if(ram&&f.lane===0){
     const r={team:f.team,left:x-half,right:x+half,top:y-size-2,bottom:y+2};
     if(af310RamCaptionRects.some(q=>q.team===r.team&&q.left<r.right+3&&q.right>r.left-3&&q.top<r.bottom+3&&q.bottom>r.top-3))return;
