@@ -419,4 +419,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - M57 Sedef Pervane tamamlandı: [80 yerel test, görsel denetim ve SHA256](v310-M57-KANIT-2026-12-03.md).
 - M58 Gece Yırtıcısı tamamlandı: [96 yerel test, görsel denetim ve SHA256](v310-M58-KANIT-2026-12-03.md).
 - M59 Zincir Kıran tamamlandı: [120 yerel test, görsel denetim ve SHA256](v310-M59-KANIT-2026-12-03.md).
-- M59 sonrası: Daha önce onaylanmış minyon iyileştirmelerinin aktif HTML üzerinde korunduğu denetlenecek. Reddedilen M01 sarı efekt geri getirilmeyecek. Ardından listedeki ilk açık geliştirme görevi. Tam maç, online ve Android gerçek cihaz testleri açık.
+- M01 görsel kabulü güncel kaynak üzerinde yeniden denetlendi: [16 yerel test ve görsel kayıt](v310-M01-AKTIF-DAL-DENETIMI-2026-12-03.md). Reddedilen sarı efekt devre dışı, orijinal kılıç ve seçilen V1 yazı konumu korunuyor.
+- Sıradaki çalışma **02: gerçek savaş görünümü ve yazı/HUD ayrımı**. Özellikle üst koridor yetenek yazısının arena başlığıyla çakışması kontrol edilecek; kullanıcı onaylı HUD/büyü yerleşimi değişmeyecek. Tam maç, online ve Android gerçek cihaz testleri açık.
