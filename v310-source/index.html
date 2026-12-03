@@ -29803,7 +29803,7 @@ AF285_DEFS.af37_orman_ruhu={
   },
   onWind(u,c){af285Emit('vine_sprout',u,{x0:c.x,life:this.wind+this.cast});},
   impact(u,c){
-    const t=c.t&&c.t.hp>0&&units.includes(c.t)?c.t:null;if(!t)return;
+    const t=c.t&&c.t.lane===c.lane&&c.t.hp>0&&units.includes(c.t)?c.t:null;if(!t)return;
     af327HealUnit(t,t.maxHp*.04,u);
     af327Timed(t,'hot','hotUntil',t.maxHp*.16/3,3);
     t._af285Vine=elapsed;t._af285VineEnd=elapsed+3;
