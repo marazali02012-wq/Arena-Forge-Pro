@@ -116,4 +116,6 @@ M01 Kılıçlı Asker mevcut dalda yeniden doğrulandı: [16 yerel test ve görs
 
 04H doğrulandı: [Gizli Bölge ve dokuz yerel mod raporu](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/ffcc150e85f242cf0cffea78fefbe1e790d92691/yayin/v310-GIZLI-BOLGE-TAM-MAC-2026-12-03.md). Gölge Yolu 1/3→2/3.
 
-Sıradaki açık denetim: **05A, sandık akışı**. Sonraki ödül sistemleri; canlı WSS, fiziksel Android, 2’ye 2 Kolosus ayrı açık. Aktif HTML SHA256 `fe67872f174a1ecb8dbb3404728f77b6e0f0575c0ad418c93663d6ac397b004c` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
+05A doğrulandı: [Üç sandık tipi ve tek ödeme raporu](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/de96822b1ad3279f2da45eb5d069e929107bb48f/yayin/v310-SANDIK-ODUL-DENETIMI-2026-12-03.md).
+
+Sıradaki açık denetim: **05B, Sezon Bileti ve Kupa Yolu**. Ödüllü reklam, canlı WSS, fiziksel Android ve 2’ye 2 Kolosus ayrı açık. Aktif HTML SHA256 `fe67872f174a1ecb8dbb3404728f77b6e0f0575c0ad418c93663d6ac397b004c` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
