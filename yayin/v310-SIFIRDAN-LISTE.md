@@ -92,4 +92,6 @@ M01 Kılıçlı Asker mevcut dalda yeniden doğrulandı: [16 yerel test ve görs
 
 02B tamamlandı: [20 yerel savaş ve hareket denetimi](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/c9837de9500acb8c8df7fb92ab0c1c540d360570/yayin/v310-KALABALIK-SAVAS-DENETIMI-2026-12-03.md). Yetenek yazısı örtüşmesi 1857 → 0. Sayı çizimi, hasar ve savaş izleri değişmedi.
 
-Sıradaki açık denetim: **02C, hasar rakamlarının kendi arasında çakışması**. HUD/büyü yerleşimi korunacak. Aktif HTML SHA256 `cac7ab1065cdf594a7471be5dee6588c840d965892751fbaa7c573b26ad69d88` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
+02C tamamlandı: [20 yerel savaş ve SHA256](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/a567a6f238b2dd7440de011a152f58194334fa0a/yayin/v310-HASAR-YAZISI-DENETIMI-2026-12-03.md). Hasar/şifa rakamı örtüşmesi 468 → 0; 3288 sayısal çizimde değer ve sıra aynı.
+
+Sıradaki açık denetim: **02D, gerçek vuruş animasyonu ve efekt senkronu**. HUD/büyü yerleşimi korunacak. Aktif HTML SHA256 `fdac3e8573707cb7d2c19569b39c0db19868bd3e5832844eef6718658a9461ef` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
