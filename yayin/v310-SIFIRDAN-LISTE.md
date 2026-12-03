@@ -418,4 +418,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - M56 Mantar Davulcusu tamamlandı: [72 yerel test, görsel denetim ve SHA256](v310-M56-KANIT-2026-12-03.md).
 - M57 Sedef Pervane tamamlandı: [80 yerel test, görsel denetim ve SHA256](v310-M57-KANIT-2026-12-03.md).
 - M58 Gece Yırtıcısı tamamlandı: [96 yerel test, görsel denetim ve SHA256](v310-M58-KANIT-2026-12-03.md).
-- Sıradaki açık minyon: **M59 Zincir Kıran / Zincir Kancası**. Tam maç, online ve Android gerçek cihaz testleri açık.
+- M59 Zincir Kıran tamamlandı: [120 yerel test, görsel denetim ve SHA256](v310-M59-KANIT-2026-12-03.md).
+- M59 sonrası: Daha önce onaylanmış minyon iyileştirmelerinin aktif HTML üzerinde korunduğu denetlenecek. Reddedilen M01 sarı efekt geri getirilmeyecek. Ardından listedeki ilk açık geliştirme görevi. Tam maç, online ve Android gerçek cihaz testleri açık.

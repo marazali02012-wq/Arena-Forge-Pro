@@ -28943,7 +28943,7 @@ function af285Text(x,y,txt,fill,size){
 }
 AF285_VFX.label=function(f,p){
   const def=AF285_DEFS[f.card];if(!def)return;
-  const shadow=(f.card==='af37_golge_suikastci'||f.card==='af37_cuce_savasci'||f.card==='af37_kizil_duellocu'||f.card==='af37_dovus_ustasi'||f.card==='af37_dovus_ustasi_ii'||f.card==='af37_elit_kadin_savasci'||f.card==='af37_samuray'||f.card==='af37_ork_savasci'||f.card==='af37_buz_sovalyesi'||f.card==='af37_buz_muhafizi'||f.card==='af37_alev_muhafizi'||f.card==='af37_altin_muhafiz'||f.card==='afn_ayaz_kalkanlisi'||f.card==='afn_kehribar_sovalye'||f.card==='afn_kutup_kiricisi'||f.card==='afn_ocak_dovucusu'||f.card==='af37_tas_devi'||f.card==='af37_lav_golemi'||f.card==='afn_kok_titani'||f.card==='af37_ates_elementali'||f.card==='af37_buz_elementali'||f.card==='af37_arbaletci'||f.card==='af37_mavi_buyucu'||f.card==='af37_golge_buyucusu'||f.card==='af37_nekromanci'||f.card==='af37_zehirci'||f.card==='af37_golge_avcisi'||f.card==='afn_firtina_baglayici'||f.card==='afn_kar_fenercisi'||f.card==='afn_kiragi_dokuyucusu'||f.card==='afn_kirik_kuklaci'||f.card==='afn_kirik_saat_efendisi'||f.card==='afn_mantar_davulcusu'||f.card==='afn_sedef_pervane'||f.card==='afn_gece_yirticisi'||f.card==='afn_donuk_mizrakci'||f.card==='afn_el_arabali_topcu'||f.card==='af37_alev_silahcisi'||f.card==='af37_savas_muhendisi')&&f.lane===0;
+  const shadow=(f.card==='af37_golge_suikastci'||f.card==='af37_cuce_savasci'||f.card==='af37_kizil_duellocu'||f.card==='af37_dovus_ustasi'||f.card==='af37_dovus_ustasi_ii'||f.card==='af37_elit_kadin_savasci'||f.card==='af37_samuray'||f.card==='af37_ork_savasci'||f.card==='af37_buz_sovalyesi'||f.card==='af37_buz_muhafizi'||f.card==='af37_alev_muhafizi'||f.card==='af37_altin_muhafiz'||f.card==='afn_ayaz_kalkanlisi'||f.card==='afn_kehribar_sovalye'||f.card==='afn_kutup_kiricisi'||f.card==='afn_ocak_dovucusu'||f.card==='af37_tas_devi'||f.card==='af37_lav_golemi'||f.card==='afn_kok_titani'||f.card==='af37_ates_elementali'||f.card==='af37_buz_elementali'||f.card==='af37_arbaletci'||f.card==='af37_mavi_buyucu'||f.card==='af37_golge_buyucusu'||f.card==='af37_nekromanci'||f.card==='af37_zehirci'||f.card==='af37_golge_avcisi'||f.card==='afn_firtina_baglayici'||f.card==='afn_kar_fenercisi'||f.card==='afn_kiragi_dokuyucusu'||f.card==='afn_kirik_kuklaci'||f.card==='afn_kirik_saat_efendisi'||f.card==='afn_mantar_davulcusu'||f.card==='afn_sedef_pervane'||f.card==='afn_gece_yirticisi'||f.card==='afn_zincir_kiran'||f.card==='afn_donuk_mizrakci'||f.card==='afn_el_arabali_topcu'||f.card==='af37_alev_silahcisi'||f.card==='af37_savas_muhendisi')&&f.lane===0;
   if(shadow&&!af310ShadowFlush){af310ShadowCaptions.push([f,p]);return;}
   const owner=af310RamLabelOwners.get(f);
   const u=owner?(owner.hp>0&&units.includes(owner)?owner:null):units.find(v=>v&&v.heroType===f.card&&v.team===f.team&&v.lane===f.lane&&Math.abs(v.x-f.x0)<.03);
@@ -28972,7 +28972,7 @@ AF285_VFX.label=function(f,p){
   }
   const labelX=f.card==='af37_kilicli_asker'?pos.x-(f.team==='ally'?1:-1)*Math.max(half+12,pos.px*.95):pos.x;
   let x=Math.max(half,Math.min(W-half,labelX+back));
-  if(shadow){const q=af310ShadowCaptionPosition(x,y,half,size,f.team,f.card==='af37_dovus_ustasi'||f.card==='af37_dovus_ustasi_ii'||f.card==='af37_elit_kadin_savasci'||f.card==='af37_samuray'||f.card==='af37_ork_savasci'||f.card==='af37_buz_sovalyesi'||f.card==='af37_buz_muhafizi'||f.card==='af37_alev_muhafizi'||f.card==='af37_altin_muhafiz'||f.card==='afn_ayaz_kalkanlisi'||f.card==='afn_kehribar_sovalye'||f.card==='afn_kutup_kiricisi'||f.card==='afn_ocak_dovucusu'||f.card==='af37_tas_devi'||f.card==='af37_lav_golemi'||f.card==='af37_ates_elementali'||f.card==='af37_buz_elementali'||f.card==='af37_arbaletci'||f.card==='af37_mavi_buyucu'||f.card==='af37_golge_buyucusu'||f.card==='af37_nekromanci'||f.card==='af37_zehirci'||f.card==='af37_golge_avcisi'||f.card==='afn_firtina_baglayici'||f.card==='afn_kar_fenercisi'||f.card==='afn_kiragi_dokuyucusu'||f.card==='afn_kirik_kuklaci'||f.card==='afn_kirik_saat_efendisi'||f.card==='afn_mantar_davulcusu'||f.card==='afn_sedef_pervane'||f.card==='afn_gece_yirticisi'||f.card==='afn_donuk_mizrakci'||f.card==='afn_el_arabali_topcu'||f.card==='af37_alev_silahcisi'||f.card==='af37_savas_muhendisi',f.card==='afn_kehribar_sovalye');x=q.x;y=q.y;}
+  if(shadow){const q=af310ShadowCaptionPosition(x,y,half,size,f.team,f.card==='af37_dovus_ustasi'||f.card==='af37_dovus_ustasi_ii'||f.card==='af37_elit_kadin_savasci'||f.card==='af37_samuray'||f.card==='af37_ork_savasci'||f.card==='af37_buz_sovalyesi'||f.card==='af37_buz_muhafizi'||f.card==='af37_alev_muhafizi'||f.card==='af37_altin_muhafiz'||f.card==='afn_ayaz_kalkanlisi'||f.card==='afn_kehribar_sovalye'||f.card==='afn_kutup_kiricisi'||f.card==='afn_ocak_dovucusu'||f.card==='af37_tas_devi'||f.card==='af37_lav_golemi'||f.card==='af37_ates_elementali'||f.card==='af37_buz_elementali'||f.card==='af37_arbaletci'||f.card==='af37_mavi_buyucu'||f.card==='af37_golge_buyucusu'||f.card==='af37_nekromanci'||f.card==='af37_zehirci'||f.card==='af37_golge_avcisi'||f.card==='afn_firtina_baglayici'||f.card==='afn_kar_fenercisi'||f.card==='afn_kiragi_dokuyucusu'||f.card==='afn_kirik_kuklaci'||f.card==='afn_kirik_saat_efendisi'||f.card==='afn_mantar_davulcusu'||f.card==='afn_sedef_pervane'||f.card==='afn_gece_yirticisi'||f.card==='afn_zincir_kiran'||f.card==='afn_donuk_mizrakci'||f.card==='afn_el_arabali_topcu'||f.card==='af37_alev_silahcisi'||f.card==='af37_savas_muhendisi',f.card==='afn_kehribar_sovalye');x=q.x;y=q.y;}
   if(ram&&f.lane===0){
     const r={team:f.team,left:x-half,right:x+half,top:y-size-2,bottom:y+2};
     if(af310RamCaptionRects.some(q=>q.team===r.team&&q.left<r.right+3&&q.right>r.left-3&&q.top<r.bottom+3&&q.bottom>r.top-3))return;
@@ -30758,7 +30758,7 @@ function af285PullStart(u,t,seconds,finish,destination){
 function af285PullStep(){
   for(let i=AF285_PULLS.length-1;i>=0;i--){
     const p=AF285_PULLS[i],{u,t}=p;
-    if(((u.heroType==='afn_kirik_kuklaci'||u.heroType==='afn_gece_yirticisi')&&u.lane!==p.fx.lane)||!units.includes(u)||!af285Free(u)||!af285ValidTarget(u,t,.39)||!af285Pushable(t)){
+    if(((u.heroType==='afn_kirik_kuklaci'||u.heroType==='afn_gece_yirticisi'||u.heroType==='afn_zincir_kiran')&&u.lane!==p.fx.lane)||!units.includes(u)||!af285Free(u)||!af285ValidTarget(u,t,.39)||!af285Pushable(t)){
       t._af285DragEnd=0;
       p.fx.life=Math.max(.01,elapsed-p.fx.t0);
       AF285_PULLS.splice(i,1);
@@ -31221,16 +31221,13 @@ AF285_DEFS.afn_toprak_yarici={
   },
 };
 
-AF285_VFX.hook_throw=function(f,p){
-  const a=af285At(f.lane,f.x0),b=af285At(f.lane,f.x1),q=af285Ease(p),dir=b.x>=a.x?1:-1;
-  const reach=f.b===1?1:q;
-  const x=a.x+(b.x-a.x)*reach,y=a.y+(b.y-a.y)*reach-a.px*.58,r=a.px*.15;
-  ctx.lineWidth=2.7;ctx.strokeStyle='#d6c4a2';ctx.setLineDash([4,2]);
-  ctx.beginPath();ctx.moveTo(a.x,a.y-a.px*.58);ctx.quadraticCurveTo((a.x+x)*.5,y+r*.73,x,y);ctx.stroke();
-  ctx.setLineDash([]);
-  ctx.strokeStyle='#f1dfb7';ctx.lineWidth=3.2;
-  ctx.beginPath();ctx.moveTo(x-dir*r,y);ctx.quadraticCurveTo(x+dir*r,y-r,x+dir*r*.68,y+r*.68);
-  ctx.quadraticCurveTo(x-dir*r*.2,y+r*1.55,x-dir*r*.22,y+r*.26);ctx.stroke();
+// Zincir Kirana ait mevcut saydam atlas; ucus, gercek kanca konumunu izler.
+AF285_VFX.af310_hook_flight=function(f,p){
+  if(f.card!=='afn_zincir_kiran'||p>=1||f.b===1)return;
+  const dir=f.team==='enemy'?-1:1,pos=af285At(f.lane,f.x1),size=pos.px*1.55;
+  const frame=p<.27?2:p<.58?4:6;
+  af285FxFrame('fx_302_hook',frame,pos.x-dir*size*.195,pos.y-pos.px*.56+size*.26,
+    size,.96,dir<0);
 };
 
 function af285HookStrike(u,t){
@@ -31244,6 +31241,11 @@ function af285HookStrike(u,t){
 function af285HookStep(u){
   const c=u._af285C,hook=c?.data.hook;
   if(!hook||c.done||u._af285S!==AF285_CAST)return;
+  if(u.lane!==c.lane||!af285Free(u)){
+    hook.visual.life=Math.min(hook.visual.life,Math.max(.01,elapsed-hook.visual.t0));
+    af285Cancel(u,c.def,'kanca kesildi');
+    return;
+  }
   const p=Math.max(0,Math.min(1,(elapsed-hook.at)/(hook.end-hook.at)));
   const next=hook.from+(hook.to-hook.from)*af285Ease(p);
   let target=null,shortest=Infinity;
@@ -31254,6 +31256,7 @@ function af285HookStep(u){
     if(d<shortest){target=v;shortest=d;}
   }
   hook.x=next;
+  hook.visual.x1=next;
   if(!target)return;
   c.data.contact=target;
   c.t=target;
@@ -31269,10 +31272,11 @@ AF285_DEFS.afn_zincir_kiran={
   desc:'Uzaktaki rakibe fiziksel kanca fırlatır. Kanca çarparsa zincir rakibi yanına çeker, ardından yakın saldırı yapar.',
   plan(u){const t=af285Front(u,.33).find(v=>af285Pushable(v)&&Math.abs(v.x-u.x)>=.095);return t?{t}:null;},
   onCast(u,c){
-    if(!af285ValidTarget(u,c.t,.35))return;
+    if(u.lane!==c.lane||!af285ValidTarget(u,c.t,.35))return;
     const dir=Math.sign(c.x-u.x)||af285Dir(u);
     const to=Math.max(.035,Math.min(.965,c.x+dir*.024)),life=this.cast;
-    const visual=af285Emit('hook_throw',u,{x1:to,life});
+    const visual=af285Emit('af310_hook_flight',u,{x1:u.x,life});
+    af285FxImg('fx_302_hook');
     c.data.hook={from:u.x,to,x:u.x,at:elapsed,end:elapsed+life,visual};
   },
   onTick:af285HookStep,
@@ -31282,8 +31286,9 @@ AF285_DEFS.afn_zincir_kiran={
     if(t.heroType==='af37_agir_zirhli' && t._af285Ward>elapsed){
       af327Text(t,'SİPER','#bdeaff');return;
     }
-    af285LibEmit(u,'fx_302_hook',t.x,t.lane,.65,0,15,1.40);
-    af285PullStart(u,t,.32,af285HookStrike);
+    const hitX=t.x;
+    if(!af285PullStart(u,t,.32,af285HookStrike))return;
+    af285LibEmit(u,'fx_302_hook',hitX,t.lane,.65,0,15,1.40);
   }
 };
 
