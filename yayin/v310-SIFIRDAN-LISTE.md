@@ -408,4 +408,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - M46 Zehirci tamamlandı: [68 yerel test, görsel denetim ve SHA256](v310-M46-KANIT-2026-12-03.md).
 - M47 Orman Ruhu tamamlandı: [56 yerel test, görsel denetim ve SHA256](v310-M47-KANIT-2026-12-03.md).
 - M48 Gölge Avcı tamamlandı: [56 yerel test, görsel denetim ve SHA256](v310-M48-KANIT-2026-12-03.md).
-- Sıradaki açık minyon: **M49 Fırtına Bağlayıcı / Zincir Yıldırım**. Tam maç, online ve Android gerçek cihaz testleri açık.
+- M49 Fırtına Bağlayıcı tamamlandı: [72 yerel test, görsel denetim ve SHA256](v310-M49-KANIT-2026-12-03.md).
+- Sıradaki açık minyon: **M50 Buz Zurnacısı / Ayaz Ezgisi**. Tam maç, online ve Android gerçek cihaz testleri açık.
