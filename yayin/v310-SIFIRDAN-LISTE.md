@@ -423,4 +423,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - 02A: Üst koridor yetenek yazısı arena ve olay başlığından ayrıldı: [44 yerel savaş denetimi ve görsel kanıt](v310-HUD-YAZI-DENETIMI-2026-12-03.md). Kullanıcı onaylı HUD, büyü yerleşimi ve savaş değerleri değişmedi.
 - 02B: Kalabalık savaşta yetenek yazıları için sabit ve ayrı konumlar: [20 eşli yerel savaş ve hareket denetimi](v310-KALABALIK-SAVAS-DENETIMI-2026-12-03.md). Hasar, isabet izleri, sayıların konumu ve HUD değişmedi.
 - 02C: Hasar/şifa rakamlarının çizim konumu ayrıldı: [20 eşli yerel savaş denetimi](v310-HASAR-YAZISI-DENETIMI-2026-12-03.md). 468 görünür sayı çakışması → 0; değerler ve sıraları değişmedi.
-- Sıradaki 02D: gerçek vuruş animasyonu ve efekt senkronunu doğrula. Fiziksel cihazda savaş hissi ve tam maç açık. Tam maç, online ve Android gerçek cihaz testleri açık.
+- 02D: Mermi görüntüsü gerçek hedef koridoruna bağlandı: [52 eşli yerel savaş denetimi](v310-MERMI-GORSEL-DENETIMI-2026-12-03.md). Hasar ve mevcut boss istisnası aynı. Fiziksel cihazda savaş hissi ve tam maç açık.
+- Sıradaki **03: çevrimiçi eşleşme, tek maç sonucu, kupa/ödül/sıralama**. Önce yerel iki bağımsız istemci ve test sunucusu; canlı sunucuya ve hile korumasına müdahale edilmez. Tam maç, online ve Android gerçek cihaz testleri açık.

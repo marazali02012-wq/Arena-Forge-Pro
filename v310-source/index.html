@@ -17329,9 +17329,27 @@ function af321DrawProjectiles(){
   for(const p of af323Shots){
     const u=p.u;let x0=p.x0,y0=p.y0;
     if(x0===undefined){x0=u._vis?.muzzleX??laneX(u.x);y0=u._vis?.muzzleY??(laneY(u.lane,x0)-af320ChestY(u));if(u.heroType==='af37_orman_okcu'&&!Number.isFinite(u._vis?.muzzleX)&&Number.isFinite(u._vis?.x))x0+=u._vis.x-laneX(u.x);x0+=p.ox||0;y0+=p.oy||0;p.x0=x0;p.y0=y0;p.color=p.color||afpShotColor(u,p.kind);}
+    if(p.kind!=='shell'&&u.lane!==p.lane&&Number.isFinite(p.paintFromX)&&!p.paintOriginFixed){
+      // A blink can happen before the first render. Never draw a shot starting from the new lane.
+      const origin=laneX(p.paintFromX);
+      if(p.paintOriginLane===undefined){
+        x0=origin+(p.ox||0);
+        y0=laneY(p.lane,origin)-af320ChestY(u)+(p.oy||0);
+        p.x0=x0;p.y0=y0;
+      }
+      p.paintOriginFixed=true;
+    }
+    p.paintOriginLane=p.paintOriginLane??u.lane;
+    const crossBoss=!p.af263Return&&gameMode==='boss'&&p.team==='ally'&&u.team==='ally'&&
+      p.target?.team==='enemy'&&(p.target.isBoss||p.target.enemyType==='boss');
     let tx,ty;
     if(p.kind==='shell'){x0=laneX(p.fromX);y0=laneY(p.fromLane??p.lane,x0)-af320ChestY(u)*.68;tx=laneX(p.atX);ty=laneY(p.lane,tx)-2;}
-    else if(p.target&&p.target.hp>0&&units.includes(p.target)){[tx,ty]=af321TargetPoint(u,p.target,false);p.lx=tx;p.ly=ty;}
+    else if(p.target&&p.target.hp>0&&units.includes(p.target)&&(p.target.lane===p.lane||crossBoss)){
+      [tx,ty]=af321TargetPoint(u,p.target,false);p.lx=tx;p.ly=ty;
+    }
+    else if(p.target&&p.lx===undefined&&Number.isFinite(p.paintTargetX)){
+      tx=laneX(p.paintTargetX);ty=laneY(p.lane,tx)-af320ChestY(p.target)*.95;p.lx=tx;p.ly=ty;
+    }
     else if(p.tower){tx=p.tower.x>.5?W*.92:W*.08;ty=laneY(p.lane,tx)-8;p.lx=tx;p.ly=ty;}
     else{tx=p.lx!==undefined?p.lx:x0;ty=p.ly!==undefined?p.ly:y0;}
     const s=Math.max(0,Math.min(1,(now-p.t0)/Math.max(.01,p.t1-p.t0)));
@@ -19105,7 +19123,7 @@ function af323Launch(u,target,damage,tower){
   const style=af323Style(u),tx=target?target.x:tower.x;
   const speed=af290Unit(u)?.projectileSpeed||AF323_SPEED[style]||1;
   const flight=Math.max(.045,Math.min(af290Unit(u) ? .8 : .24,Math.abs(tx-u.x)/speed));
-  af323Shots.push({u,target:target||null,tower:tower||null,damage,team:u.team,lane:u.lane,kind:style==='bow'?'arrow':style==='bullet'?'bullet':'bolt',t0:elapsed,t1:elapsed+flight});
+  af323Shots.push({u,target:target||null,tower:tower||null,damage,team:u.team,lane:u.lane,kind:style==='bow'?'arrow':style==='bullet'?'bullet':'bolt',t0:elapsed,t1:elapsed+flight,paintFromX:u.x,paintTargetX:tx});
 }
 /* v263: low-cost, transient per-unit defense cue. No new particle lists or GPU layers. */
 /* v263 REACTIVE MINION VISUAL TEST — per-unit response cues use existing passive properties.
