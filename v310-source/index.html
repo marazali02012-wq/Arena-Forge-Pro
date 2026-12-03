@@ -30595,7 +30595,7 @@ AF285_DEFS.af37_ruh_cagirici={
   },
   check(u){return af285Front(u,.24).length>0&&af331CombatUnitCount()<MAX_UNITS;},
   onWind(u){af285Effect(u,'ability_burst',u.x,this.wind,4,.88);},
-  impact(u){for(let i=0;i<2;i++)af285Spirit(u,8,.49,.49);}
+  impact(u,c){if(u.lane!==c.lane)return;for(let i=0;i<2;i++)af285Spirit(u,8,.49,.49);}
 };
 
 AF285_DEFS.af37_samuray={
