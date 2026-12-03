@@ -106,4 +106,6 @@ M01 Kılıçlı Asker mevcut dalda yeniden doğrulandı: [16 yerel test ve görs
 
 04C doğrulandı: [Yankı İstilası dört dalga, zafer/mağlubiyet ve ödül](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/76d5864b2b83da19a8eacf5864405086449974ed/yayin/v310-YANKI-TAM-MAC-2026-12-03.md). Dalga geçişinde can korundu; zaferde +38 kredi/+2 öz ekranda ve kayıtta.
 
-Sıradaki açık denetim: **04D, Doruk Kulesi**. Sonraki Hikâye Seferi, Gökyüzü Adaları, Karanlık Geçit ve Gizli Bölge. Aktif HTML SHA256 `fe67872f174a1ecb8dbb3404728f77b6e0f0575c0ad418c93663d6ac397b004c` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
+04D doğrulandı: [Doruk Kulesi doğal maç ve kat ilerlemesi](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/224bfe7c75c6df0a00b7742f7816139400a9fa65/yayin/v310-DORUK-KULESI-TAM-MAC-2026-12-03.md). Kat 1→2, kupa aynı.
+
+Sıradaki açık denetim: **04E, Hikâye Seferi**. Sonraki Gökyüzü Adaları, Karanlık Geçit ve Gizli Bölge. Aktif HTML SHA256 `fe67872f174a1ecb8dbb3404728f77b6e0f0575c0ad418c93663d6ac397b004c` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
