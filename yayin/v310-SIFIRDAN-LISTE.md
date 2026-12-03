@@ -407,4 +407,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - M45 Ruh Çağırıcı tamamlandı: [52 yerel test, görsel denetim ve SHA256](v310-M45-KANIT-2026-12-03.md).
 - M46 Zehirci tamamlandı: [68 yerel test, görsel denetim ve SHA256](v310-M46-KANIT-2026-12-03.md).
 - M47 Orman Ruhu tamamlandı: [56 yerel test, görsel denetim ve SHA256](v310-M47-KANIT-2026-12-03.md).
-- Sıradaki açık minyon: **M48 Gölge Avcı / Yaranın Peşinde**. Tam maç, online ve Android gerçek cihaz testleri açık.
+- M48 Gölge Avcı tamamlandı: [56 yerel test, görsel denetim ve SHA256](v310-M48-KANIT-2026-12-03.md).
+- Sıradaki açık minyon: **M49 Fırtına Bağlayıcı / Zincir Yıldırım**. Tam maç, online ve Android gerçek cihaz testleri açık.
