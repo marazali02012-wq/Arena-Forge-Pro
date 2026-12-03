@@ -66,4 +66,4 @@ Bu bölüm güncel doğrulanmış V310 kaynak üzerindeki yerel testleri izler. 
 | M38 Donuk Mızrakçı | 56 yerel test; ilk koridorda iki darbe, buz yazıyı örtmüyor | `73c1233` | [M38](v310-M38-KANIT-2026-12-03.md) |
 | M39 Büyücü | 48 yerel test; mühür, hasar ve bağışıklık doğru | Değişiklik yok | [M39](v310-M39-KANIT-2026-12-03.md) |
 
-Sıradaki açık denetim: **M40 Mavi Büyücü / İkiz Kıvılcım**. [Ayrı kopyada 48 ön test geçti](v310-M40-ONT-2026-12-03.md); doğrulanmış M38 zincirinde yeniden sınama bekleniyor. Fiziksel Android, online ve tam maç testleri açık. Aktif GitHub dalına kaynak aktarımı ayrı ve henüz doğrulanmadı.
+Sıradaki açık denetim: **M40 Mavi Büyücü / İkiz Kıvılcım**. [Ayrı kopyada 48 ön test geçti](v310-M40-ONT-2026-12-03.md); doğrulanmış M38 zincirinde yeniden sınama bekleniyor. Fiziksel Android, online ve tam maç testleri açık. Orijinal V310 kaynak aktarımı [37a1002](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/37a1002fe5474f1179958750b0b7a095a5ddbe18) commit’i ve uzak SHA256 ile doğrulandı. M40 kurtarma adayı ayrı; oyun dalına eklenmedi.
