@@ -405,4 +405,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - M43 Işık Şifacısı tamamlandı: [56 yerel test, görsel denetim ve SHA256](v310-M43-KANIT-2026-12-03.md).
 - M44 Nekromancı tamamlandı: [70 yerel test, görsel denetim ve SHA256](v310-M44-KANIT-2026-12-03.md).
 - M45 Ruh Çağırıcı tamamlandı: [52 yerel test, görsel denetim ve SHA256](v310-M45-KANIT-2026-12-03.md).
-- Sıradaki açık minyon: **M46 Zehirci / Zehir Şişesi**. Tam maç, online ve Android gerçek cihaz testleri açık.
+- M46 Zehirci tamamlandı: [68 yerel test, görsel denetim ve SHA256](v310-M46-KANIT-2026-12-03.md).
+- Sıradaki açık minyon: **M47 Orman Ruhu / Taze Filiz**. Tam maç, online ve Android gerçek cihaz testleri açık.
