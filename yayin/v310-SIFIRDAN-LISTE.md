@@ -427,4 +427,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - 03A: İki yerel istemcide tek maç sonucu ve pes edenin yetkili kupa kaydı doğrulandı: [gerçek yerel WebSocket + izole kupa veritabanı adaptörü ve görsel](v310-ONLINE-PES-KUPA-DENETIMI-2026-12-03.md). Kupa kaydı yalnız sunucu onaylı ve tek sefer; pes edene ödül verilmez.
 - 03B: [Doğal yerel Arena maçı, sonuç/ödül ve sıralama yenilemesi doğrulandı](v310-ONLINE-NORMAL-SIRALAMA-2026-12-03.md). Canlı WSS/Supabase ve fiziksel iki cihaz doğrulaması ayrı açık kalır.
 - 04A: [Tek oyunculu Kolosus tam maç ve boss görünürlüğü](v310-KOLOSUS-TAM-MAC-2026-12-03.md) 740/800 pikselde doğrulandı. 2’ye 2 Kolosus ayrı ve doğrulanmadı.
-- Sıradaki 04B: Bayrak Savaşı tam maç; sonra Yankı İstilası ve diğer modlar. 04 bütünü, gerçek Android ve çevrimiçi modlar açık. Tam maç, online ve Android gerçek cihaz testleri açık.
+- 04B: [Bayrak Savaşı tam maç ve 90 puan onarımı](v310-BAYRAK-TAM-MAC-2026-12-03.md) gerçek yerel WSS ve iki istemcide doğrulandı. Portal düşünce Arena sonucu vermiyor; ayrı normal Arena maçında portal sonucu çalışıyor.
+- Sıradaki 04C: Yankı İstilası tam maç, dalga ve ödül. 04 bütünü, fiziksel Android ve canlı çevrimiçi modlar açık. Tam maç, online ve Android gerçek cihaz testleri açık.

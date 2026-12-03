@@ -20755,7 +20755,9 @@ function tick(ts){
   // v3.60.260 test candidate: shared portal HP is decisive on both sides.
   // Earlier PvE/Arena rounds waited for the separate baseHP even when the 430 HP blue portal
   // was already destroyed; this looked like a frozen battle and contradicted the portal HUD.
-  {const enemyDown=enemySharedHP<=0,portalsDown=allySharedHP<=0,castleDown=baseHP<=0,allyDown=castleDown||portalsDown;
+  // Flag is decided by flag score (or its own timeout), never by the shared Arena portal terminal.
+  if(gameMode!=='flag'||!af36Run.flags){
+    const enemyDown=enemySharedHP<=0,portalsDown=allySharedHP<=0,castleDown=baseHP<=0,allyDown=castleDown||portalsDown;
    if(enemyDown&&allyDown){draw(dt);endGame(null,castleDown?'Üç düşman kulesi yıkılırken ana üs de aynı anda düştü; maç berabere bitti.':'İki ana kalenin canı aynı anda tükendi; maç berabere bitti.',{title:'BERABERLİK'});updateHUD();return}
    if(enemyDown){draw(dt);endGame(true);updateHUD();return}
    if(allyDown){draw(dt);endGame(false,castleDown?'Düşman birlikleri ana kaleni yıktı. Kadronu geliştirip tekrar dene.':(gameMode==='duel'?'Düello portallarının ortak canı tükendi.':'Portalların düştü. Rakip büyücü savunmanı aştı; destene ve kart seviyelerine göz atıp yeniden dene.'),{title:castleDown?'ÜSSÜN DÜŞTÜ':'PORTALLARIN DÜŞTÜ'});updateHUD();return}
