@@ -44831,8 +44831,40 @@ html:not(#_1):not(#_2):not(#_3):not(#_4) #end.af39-res[data-afp-online="unverifi
   c.active=false;window.__AFPUseModeNetworkV1=false;clearMarker();leaveSoon(400);
   return true;
  }
+ function finishConcededReceipt(c,x){
+  if(!c||!c.conceded||!c.concedeConfirmed||c.concedeTrophyApplied||c.suspect||
+     !x||x.ok!==true||x.authoritative!==true||x.duplicate===true||
+     String(x.roomId||x.matchId||'')!==String(c.matchId)||
+     !Number.isInteger(x.after)||x.after<0||x.after>20000||!Number.isInteger(x.delta)||x.delta>0)return false;
+  const profile=window.profile,save=window.saveProfile;
+  if(!profile||typeof save!=='function')return false;
+  const old=profile.trophies,settled=profile.afpSettledOnlineMatchesV1;
+  if(Array.isArray(settled)&&settled.includes(c.matchId))return false;
+  profile.trophies=x.after;
+  profile.afpSettledOnlineMatchesV1=[...(Array.isArray(settled)?settled:[]).slice(-127),c.matchId];
+  let saved=false;
+  try{saved=save()!==false;}catch(_){}
+  if(!saved){
+    profile.trophies=old;
+    if(settled===undefined)delete profile.afpSettledOnlineMatchesV1;else profile.afpSettledOnlineMatchesV1=settled;
+    return false;
+  }
+  c.concedeTrophyApplied=true;
+  if(c.concedeCloseTimer)clearTimeout(c.concedeCloseTimer);
+  for(const el of document.querySelectorAll('#homeTrophies,#homeTrophiesHub'))el.textContent=String(x.after);
+  const panel=document.getElementById('end'),line=document.getElementById('endText');
+  if(panel?.dataset.afpOnline==='conceded'&&line&&x.delta<0)
+    line.textContent+=' Kupa: '+String(x.delta)+' (toplam '+String(x.after)+').';
+  window.dispatchEvent(new Event('afp:trophies-changed'));
+  leaveSoon(100);
+  return true;
+ }
  function acceptTrophy(c,x){
   if(!c||!x||x.authoritative!==true||String(x.roomId||x.matchId||'')!==String(c.matchId))return false;
+  if(c.conceded){
+    if(!c.concedeConfirmed){c.trophyStash=x;return true;}
+    return finishConcededReceipt(c,x);
+  }
   if(!c.confirmedOutcome){c.trophyStash=x;return true;}
   if(c.resultApplied)return false;
   const {out,extra,enabled}=c.confirmedOutcome;
@@ -44891,6 +44923,18 @@ html:not(#_1):not(#_2):not(#_3):not(#_4) #end.af39-res[data-afp-online="unverifi
  function onServerResult(x){
   const c=ctx();if(!c||!x)return;
   const room=String(x.roomId||x.matchId||'');if(!room||room!==String(c.matchId)){note('result-foreign-or-missing',{});return;}
+  if(c.conceded){
+    // Concede already displayed a loss. Only apply this match's confirmed trophy debit; never reopen rewards.
+    if(x.confirmed===true&&x.rewardsEnabled===true&&Number(x.winnerSeat)===other(c.seat)){
+      c.concedeConfirmed=true;
+      finishConcededReceipt(c,x.trophy||c.trophyStash);
+    }
+    if(!c.concedeConfirmed&&x.confirmed===true){
+      if(c.concedeCloseTimer)clearTimeout(c.concedeCloseTimer);
+      leaveSoon(100);
+    }
+    return;
+  }
   if(c.resultApplied){note('result-duplicate',{});return;}
   c.trophyPending=x.trophyPending===true;
   if(x.confirmed===false){finishUnverified('Sunucu iki cihazın sonucunu eşleştiremedi. Sonuç geçersiz; kupa/ödül yok.');return;}
@@ -44937,7 +44981,11 @@ html:not(#_1):not(#_2):not(#_3):not(#_4) #end.af39-res[data-afp-online="unverifi
   c.resultApplied=true;c.conceded=true;stopTimers(c);dismiss();if(options)options.__afpOnlineState='conceded';
   try{if(k)k.sendAction('concede',{_net:{matchId:c.matchId,seat:c.seat,seq:(c.outSeq=(Number(c.outSeq)||0)+1)}});}catch(_){}
   reportResult(c.final);note('concede',{seat:c.seat});
-  setTimeout(()=>{c.active=false;window.__AFPUseModeNetworkV1=false;clearMarker();leaveSoon(250);},0);
+  setTimeout(()=>{
+    c.active=false;window.__AFPUseModeNetworkV1=false;clearMarker();
+    // Keep this socket briefly for the authoritative receipt while showing the defeat immediately.
+    if(!c.concedeTrophyApplied)c.concedeCloseTimer=setTimeout(()=>{try{if(k&&typeof k.leave==='function')k.leave();}catch(_){}},6000);
+  },0);
  }
  /* endGame kapısı: çevrim içi maçta yerel bitiş koşulu sonucu doğrudan yazamaz. */
  function endGate(v,text,options){
