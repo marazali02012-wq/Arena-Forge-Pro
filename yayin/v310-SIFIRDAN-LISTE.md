@@ -425,4 +425,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - 02C: Hasar/şifa rakamlarının çizim konumu ayrıldı: [20 eşli yerel savaş denetimi](v310-HASAR-YAZISI-DENETIMI-2026-12-03.md). 468 görünür sayı çakışması → 0; değerler ve sıraları değişmedi.
 - 02D: Mermi görüntüsü gerçek hedef koridoruna bağlandı: [52 eşli yerel savaş denetimi](v310-MERMI-GORSEL-DENETIMI-2026-12-03.md). Hasar ve mevcut boss istisnası aynı. Fiziksel cihazda savaş hissi ve tam maç açık.
 - 03A: İki yerel istemcide tek maç sonucu ve pes edenin yetkili kupa kaydı doğrulandı: [gerçek yerel WebSocket + izole kupa veritabanı adaptörü ve görsel](v310-ONLINE-PES-KUPA-DENETIMI-2026-12-03.md). Kupa kaydı yalnız sunucu onaylı ve tek sefer; pes edene ödül verilmez.
-- Sıradaki 03B: normal maç bitişi, ödül ve sıralama yenilemesini gerçek yerel akışta denetle. Canlı servis ve fiziksel iki cihaz testleri açık. Tam maç, online ve Android gerçek cihaz testleri açık.
+- 03B: [Doğal yerel Arena maçı, sonuç/ödül ve sıralama yenilemesi doğrulandı](v310-ONLINE-NORMAL-SIRALAMA-2026-12-03.md). Canlı WSS/Supabase ve fiziksel iki cihaz doğrulaması ayrı açık kalır.
+- Sıradaki **04: dokuz oyun modunun gerçek tam maçları**. Önce güncel kaynakta modları doğrula; Kolosus, Bayrak ve Yankı tam maç öncelikli. Tam maç, online ve Android gerçek cihaz testleri açık.
