@@ -11,3 +11,9 @@ Sürüm referansı: `b8349a9490d85850b0f4f5f9aec842dcce129c8d`, exact `v310-sour
 **Kaynak kapsamı:** Tam aday HTML SHA-256 `51b04f628ea10ffdf2281fb852520b3bf1a3d22bd44d8f54159867905dbfe517`. SHA-korumalı aday yaması ve test eklendi; aktif tam oyun HTML'si bu kayıtla değiştirilmedi. Yerel RPC yanıtları test düzeneğidir, gerçek sunucu değildir. Aktif ağaçta arayüzün işaret ettiği `AFP_SOSYAL_KURULUM.sql` bulunamadı. Ayrı kaynak veya izinli izole veritabanı olmadan gerçek arkadaş kabulü, engelleme, PM saklama ve canlı Android onayı açık. Test düzeneği bütün dış ağ isteklerini keser; gerçek hesapla giriş yapılmaz.
 
 Yerel yeniden üretim: `python3 onarim-v310/patch-social-dm-selection.py v310-source/index.html candidate.html`; Playwright 1.56.1 Chromium ile `node test/v310-social-ui.cjs v310-source/index.html baseline before` ve `node test/v310-social-ui.cjs candidate.html fixed fixed`.
+
+## GitHub Actions doğrulaması
+
+[47057800183 numaralı çalışma](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/47057800183), `ad6dadbf4a2e1614b60c45c923192b9dedf463ed` üzerinde başarılı. İş günlüğünün JSON çıktısında 740×360 ve 800×360 boyutlarında eski davranış 2/2 görülüyor, adayda konuşma ve taslak temizleniyor ve giriş devre dışı kalıyor (2/2); sayfa hatası 0. Aday SHA-256 yukarıdaki değerle eşleşti. [Önce/sonra kareleri ve JSON](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/47057800183/artifacts/15695463766) (7 gün süreli). CI yalnız izole tarayıcı kapsamıdır. Aktif oyun HTML'sine entegrasyon, sunucu tarafı ve Android onayı açık.
+
+CI takip notu: Bu koşuda çıktılar iş günlüğünden ayrı doğrulandı. `tee` kullanan adımlarda varsayılan Bash `pipefail` açmadığı için sonraki değişiklikte hata kodunun kaybolmadığı da doğrulanmalı; tek başına yeşil iş durumu yeterli değildir.
