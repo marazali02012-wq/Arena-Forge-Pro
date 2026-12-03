@@ -29557,7 +29557,7 @@ AF285_DEFS.af37_ates_buyucusu={
   onCast(u,c){af285Emit('fireball',u,{x1:c.x,life:this.cast});},
   impact(u,c){
     const def=this;
-    const t=c.t&&c.t.hp>0&&units.includes(c.t)&&af285Hittable(c.t)?c.t:null;
+    const t=c.t&&c.t.lane===c.lane&&c.t.hp>0&&units.includes(c.t)&&af285Hittable(c.t)?c.t:null;
     if(t)af285Dmg(u,t,u.atk*.55,false,'#ffb36b');
     const x=t?t.x:c.x,lane=c.lane;
     af285Emit('ember_ring',u,{x0:x,lane,life:def.ringDelay,a:def.ringR});

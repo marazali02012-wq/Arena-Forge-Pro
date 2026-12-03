@@ -400,4 +400,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 ## Güncel bütünleştirme · 03.12.2026
 - Yukarıdaki ilk aktarım notu tarihîdir. Orijinal V310 kaynak `37a1002` ile GitHub'da doğrulanmıştır.
 - M35–M40 kullanıcı onaylı kurtarma, 200 yerel kontrollü test ve kart başına ayrı görsel denetim: [bütünleştirme ve SHA256 kaydı](v310-M40-BUTUNLESTIRME-2026-12-03.md). Tarihî M38 commit'i değildir; önceki dal `backup/v310-before-m40-20261203-37a1002` olarak korunur.
-- Sıradaki açık minyon: **M41 Ateş Büyücüsü / Kor Çemberi**. Tam maç, online ve Android gerçek cihaz testleri açık.
+- M41 Ateş Büyücüsü tamamlandı: [Kor Çemberi 56 yerel test, görsel denetim ve SHA256](v310-M41-KANIT-2026-12-03.md).
+- Sıradaki açık minyon: **M42 Gece Büyücüsü / Kesilen Soluk**. Tam maç, online ve Android gerçek cihaz testleri açık.
