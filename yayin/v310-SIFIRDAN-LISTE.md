@@ -96,4 +96,6 @@ M01 Kılıçlı Asker mevcut dalda yeniden doğrulandı: [16 yerel test ve görs
 
 02D tamamlandı: [52 yerel savaş ve SHA256](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/5425ff1b109ac1a9f0ef29960191dd3553cf60f1/yayin/v310-MERMI-GORSEL-DENETIMI-2026-12-03.md). Yanlış koridor mermi görüntüsü 44 kare → 0; hasar ve boss istisnası aynı.
 
-Sıradaki açık denetim: **03, çevrimiçi eşleşme; iki istemcide tek sonuç, kupa, ödül ve sıralama**. Yerel/sandbox çalışma; canlı sunucuya yazma yok. Aktif HTML SHA256 `f638668547082f84270dad2b3472f92ff44998442d3a0217bfa9a25060930469` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
+03A tamamlandı: [yerel iki gerçek istemci, tek sonuç ve kupa](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/fa60020cb378f38699b1f954e0fe144844b57572/yayin/v310-ONLINE-PES-KUPA-DENETIMI-2026-12-03.md). Kupa kaybı aynı maçta yetkili kayıttan bir kez işlendi ve görünür; canlı veritabanı kullanılmadı.
+
+Sıradaki açık denetim: **03B, doğal maç bitişi, ödül ve sıralama yenilemesi**. Canlı sunucuya yazma yok. Aktif HTML SHA256 `ce47a76e0072c4e6e3da95fd60b3636607c74f9e6e5897273af2376a766ebf09` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
