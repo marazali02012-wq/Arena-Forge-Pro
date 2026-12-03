@@ -432,4 +432,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - 04D: [Doruk Kulesi doğal maç ve kat ilerlemesi](v310-DORUK-KULESI-TAM-MAC-2026-12-03.md) doğrulandı. Kat 1→2, kupa değişmedi.
 - 04E: [Hikâye Seferi doğal maç, ödül ve ilerleme](v310-HIKAYE-SEFERI-TAM-MAC-2026-12-03.md) doğrulandı. İlk Kor Vadisi aşaması 1→2, kupa değişmedi.
 - 04F: [Gökyüzü Adaları doğal maç, ödül ve ada ilerlemesi](v310-GOKYUZU-ADALARI-TAM-MAC-2026-12-03.md) doğrulandı. Ada 1→2, kupa değişmedi.
-- Sıradaki 04G: Karanlık Geçit, ardından Gizli Bölge. Fiziksel Android, canlı WSS ve 2’ye 2 Kolosus ayrı açık. Tam maç, online ve Android gerçek cihaz testleri açık.
+- 04G: [Karanlık Geçit kilidi, doğal Zor maç, kupa ve ganimet](v310-KARANLIK-GECIT-TAM-MAC-2026-12-03.md) doğrulandı.
+- Sıradaki 04H: Gizli Bölge. Fiziksel Android, canlı WSS ve 2’ye 2 Kolosus ayrı açık. Tam maç, online ve Android gerçek cihaz testleri açık.
