@@ -403,4 +403,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - M41 Ateş Büyücüsü tamamlandı: [Kor Çemberi 56 yerel test, görsel denetim ve SHA256](v310-M41-KANIT-2026-12-03.md).
 - M42 Gece Büyücüsü tamamlandı: [64 yerel test, görsel denetim ve SHA256](v310-M42-KANIT-2026-12-03.md).
 - M43 Işık Şifacısı tamamlandı: [56 yerel test, görsel denetim ve SHA256](v310-M43-KANIT-2026-12-03.md).
-- Sıradaki açık minyon: **M44 Nekromancı / Ruh Payı**. Tam maç, online ve Android gerçek cihaz testleri açık.
+- M44 Nekromancı tamamlandı: [70 yerel test, görsel denetim ve SHA256](v310-M44-KANIT-2026-12-03.md).
+- Sıradaki açık minyon: **M45 Ruh Çağırıcı / Ruh Askerleri**. Tam maç, online ve Android gerçek cihaz testleri açık.
