@@ -1,0 +1,7 @@
+# Altın Geçit: Sahada dene ve yatay Play rafı
+Kullanıcının isteği: kozmetik ürün gerçek sahada kullanılsın, yatay mağaza gereksiz kaydırma istemesin. Varlık kopyalamadan referans: [Clash Royale kule görünümleri](https://support.supercell.com/clash-royale/en/articles/tower-skins-3.html).
+
+- Mağaza > Play > Altın Geçit > **Sahada dene**. Bu gerçek, yerel bot antrenmanıdır. Üç dost girişte yeni Altın Geçit görseli çizilir; rakibe, hedeflere, portal canına, hareket ve hasara dokunulmaz. Normal eğitim teması değişmedi. Kupa, kredi, sandık ve Sezon Bileti vermez; ödeme veya çevrim içi kuyruk yok.
+- 740×360 ve 800×360 Chromium: Play rafının üç kartı tam görünür, ölçülen kaydırma alanı 188/188 piksel. 740'ta savaş görseli, 800'de 8 geçerli kartla tam yerel maç, 32,57 saniye. İki taraf 39.819 ile başladı. Kredi 250→250, kupa aynı, sandık ve bilete değişiklik yok; sayfa ve çizim hatası yok.
+- Kor Halesi ve Gölge Sureti bu aşamada yalnız önizleme. Satın alma, ödeme sonrası kuşanma, canlı sunucu ve APK/AAB **açılmadı**; aktif HTML değiştirilmedi. [Tam yama](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/1c57f890a448921f9f6755d56886084fc9246fe8/qa/v310/play-altin-gecit-saha.patch) önceki Play rafı yamasını da içerir, ikisini üst üste uygulamayın.
+- Taban HTML SHA256: `a7b255b92b5cbe92b54bb7213f8061074b0a5d784581ba4a834dc1ad1e26efbf`; aday `dad28610b148db62e1c4d57f13e02fcd6a10cc9c30eb7659d967d6014aef673b`; yama `639090374c2342c033f00fecee481432d46bd1a813224794ad494cdaf6a13141`.
