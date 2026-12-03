@@ -30215,7 +30215,7 @@ AF285_DEFS.af37_isik_sifacisi={
   },
   onWind(u,c){af285LibEmit(u,'fx_holy_light',c.x,c.lane,this.wind+this.cast,0,3,1.55);},
   impact(u,c){
-    const t=c.t&&c.t.hp>0&&units.includes(c.t)?c.t:null;if(!t)return;
+    const t=c.t&&c.t.lane===c.lane&&c.t.hp>0&&units.includes(c.t)?c.t:null;if(!t)return;
     const dot=Object.keys(t.dots||{}).find(k=>t.dots[k].until>elapsed&&/poison|burn|venom/.test(k));
     if(dot)delete t.dots[dot];
     af327HealUnit(t,t.maxHp*.18,u);

@@ -402,4 +402,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - M35–M40 kullanıcı onaylı kurtarma, 200 yerel kontrollü test ve kart başına ayrı görsel denetim: [bütünleştirme ve SHA256 kaydı](v310-M40-BUTUNLESTIRME-2026-12-03.md). Tarihî M38 commit'i değildir; önceki dal `backup/v310-before-m40-20261203-37a1002` olarak korunur.
 - M41 Ateş Büyücüsü tamamlandı: [Kor Çemberi 56 yerel test, görsel denetim ve SHA256](v310-M41-KANIT-2026-12-03.md).
 - M42 Gece Büyücüsü tamamlandı: [64 yerel test, görsel denetim ve SHA256](v310-M42-KANIT-2026-12-03.md).
-- Sıradaki açık minyon: **M43 Işık Şifacısı / İlk Işık**. Tam maç, online ve Android gerçek cihaz testleri açık.
+- M43 Işık Şifacısı tamamlandı: [56 yerel test, görsel denetim ve SHA256](v310-M43-KANIT-2026-12-03.md).
+- Sıradaki açık minyon: **M44 Nekromancı / Ruh Payı**. Tam maç, online ve Android gerçek cihaz testleri açık.
