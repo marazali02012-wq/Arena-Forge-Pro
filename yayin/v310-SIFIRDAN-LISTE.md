@@ -102,4 +102,6 @@ M01 Kılıçlı Asker mevcut dalda yeniden doğrulandı: [16 yerel test ve görs
 
 04A onaylandı: [Tek oyunculu Kolosus, iki tam maç ve boss görseli](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/aa2c9a4a71a2aa161974022c7ea6983bee5a44b0/yayin/v310-KOLOSUS-TAM-MAC-2026-12-03.md). 2’ye 2 Kolosus bu testte doğrulanmadı.
 
-Sıradaki açık denetim: **04B, Bayrak Savaşı gerçek tam maç**; ardından Yankı ve diğer modlar. Aktif HTML SHA256 `ce47a76e0072c4e6e3da95fd60b3636607c74f9e6e5897273af2376a766ebf09` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
+04B doğrulandı: [Bayrak Savaşı 90 puan onarımı ve tam maç](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/11b78d7b171e56ad46549c9661e1629593fa75ac/yayin/v310-BAYRAK-TAM-MAC-2026-12-03.md). Gerçek yerel iki istemci doğru sonuç gördü; ayrı Arena portal bitişi korundu.
+
+Sıradaki açık denetim: **04C, Yankı İstilası tam maç, dalga ve ödül**. Aktif HTML SHA256 `fe67872f174a1ecb8dbb3404728f77b6e0f0575c0ad418c93663d6ac397b004c` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
