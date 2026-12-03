@@ -12635,7 +12635,9 @@ function renderEventPanel(){
  root.querySelectorAll('[data-event-buy]').forEach(b=>b.addEventListener('click',()=>eventBuyAction(b.dataset.eventBuy)));
 }
 // v3.24: event mission claim and event shop purchase as named functions (same checks; each mission once; tokens spent once per purchase).
-function eventClaimAction(id){const e=ensureLiveEvent();const m=LIVE_EVENT_MISSIONS.find(x=>x.id===id);if(!m||e.claimed.includes(m.id)||(+e.progress[m.key]||0)<m.target)return;e.claimed.push(m.id);e.tokens+=m.tokens;saveProfile();renderEventPanel();hubToast('Etkinlik ödülü alındı: +'+m.tokens+' mühür.');}
+function eventClaimAction(id){const e=ensureLiveEvent();const m=LIVE_EVENT_MISSIONS.find(x=>x.id===id);if(!m||e.claimed.includes(m.id)||(+e.progress[m.key]||0)<m.target)return;const beforeTokens=e.tokens;e.claimed.push(m.id);e.tokens+=m.tokens;
+ if(saveProfile()===false){e.claimed.pop();e.tokens=beforeTokens;renderEventPanel();hubToast('Etkinlik ödülü kaydedilemedi. Tekrar dene.');return;}
+ renderEventPanel();hubToast('Etkinlik ödülü alındı: +'+m.tokens+' mühür.');}
 function eventShopShardTarget(){
  const eligible=PREP_HERO_TYPES.filter(t=>!afp182PassOnly(t)&&!window.__AF37Plat?.[t]);
  return eligible.find(t=>!isUnlocked(t))||eligible.find(t=>isUnlocked(t))||null;

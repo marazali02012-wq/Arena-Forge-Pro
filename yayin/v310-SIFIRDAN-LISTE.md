@@ -438,4 +438,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - 05A: [Basit, Usta ve Delüks sandık akışı ile tek ödeme](v310-SANDIK-ODUL-DENETIMI-2026-12-03.md) doğrulandı.
 - 05B: [Sezon Bileti ve Kupa Yolu tek ödeme ile görsel onarım](v310-PASS-KUPA-YOLU-DENETIMI-2026-12-03.md) doğrulandı.
 - 05C: [Doğru minyona parça, tekrar ve yükseltme denetimi](v310-MINYON-PARCA-DENETIMI-2026-12-03.md) doğrulandı.
-- Sıradaki 05D: Etkinlik ödülleri; ardından ödüllü reklam.
+- 05D: [Etkinlik ödülü kayıt onarımı ve tekrar ödeme denetimi](v310-ETKINLIK-ODUL-DENETIMI-2026-12-03.md) doğrulandı.
+- Sıradaki 05E: Ödüllü reklamın sandık süresinden 30 dakika düşürmesi.
