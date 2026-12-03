@@ -28943,7 +28943,7 @@ function af285Text(x,y,txt,fill,size){
 }
 AF285_VFX.label=function(f,p){
   const def=AF285_DEFS[f.card];if(!def)return;
-  const shadow=(f.card==='af37_golge_suikastci'||f.card==='af37_cuce_savasci'||f.card==='af37_kizil_duellocu'||f.card==='af37_dovus_ustasi'||f.card==='af37_dovus_ustasi_ii'||f.card==='af37_elit_kadin_savasci'||f.card==='af37_samuray'||f.card==='af37_ork_savasci'||f.card==='af37_buz_sovalyesi'||f.card==='af37_buz_muhafizi'||f.card==='af37_alev_muhafizi'||f.card==='af37_altin_muhafiz'||f.card==='afn_ayaz_kalkanlisi'||f.card==='afn_kehribar_sovalye'||f.card==='afn_kutup_kiricisi'||f.card==='afn_ocak_dovucusu'||f.card==='af37_tas_devi'||f.card==='af37_lav_golemi'||f.card==='afn_kok_titani'||f.card==='af37_ates_elementali'||f.card==='af37_buz_elementali'||f.card==='af37_arbaletci'||f.card==='af37_mavi_buyucu'||f.card==='af37_golge_buyucusu'||f.card==='af37_nekromanci'||f.card==='af37_zehirci'||f.card==='af37_golge_avcisi'||f.card==='afn_firtina_baglayici'||f.card==='afn_kar_fenercisi'||f.card==='afn_kiragi_dokuyucusu'||f.card==='afn_kirik_kuklaci'||f.card==='afn_kirik_saat_efendisi'||f.card==='afn_donuk_mizrakci'||f.card==='afn_el_arabali_topcu'||f.card==='af37_alev_silahcisi'||f.card==='af37_savas_muhendisi')&&f.lane===0;
+  const shadow=(f.card==='af37_golge_suikastci'||f.card==='af37_cuce_savasci'||f.card==='af37_kizil_duellocu'||f.card==='af37_dovus_ustasi'||f.card==='af37_dovus_ustasi_ii'||f.card==='af37_elit_kadin_savasci'||f.card==='af37_samuray'||f.card==='af37_ork_savasci'||f.card==='af37_buz_sovalyesi'||f.card==='af37_buz_muhafizi'||f.card==='af37_alev_muhafizi'||f.card==='af37_altin_muhafiz'||f.card==='afn_ayaz_kalkanlisi'||f.card==='afn_kehribar_sovalye'||f.card==='afn_kutup_kiricisi'||f.card==='afn_ocak_dovucusu'||f.card==='af37_tas_devi'||f.card==='af37_lav_golemi'||f.card==='afn_kok_titani'||f.card==='af37_ates_elementali'||f.card==='af37_buz_elementali'||f.card==='af37_arbaletci'||f.card==='af37_mavi_buyucu'||f.card==='af37_golge_buyucusu'||f.card==='af37_nekromanci'||f.card==='af37_zehirci'||f.card==='af37_golge_avcisi'||f.card==='afn_firtina_baglayici'||f.card==='afn_kar_fenercisi'||f.card==='afn_kiragi_dokuyucusu'||f.card==='afn_kirik_kuklaci'||f.card==='afn_kirik_saat_efendisi'||f.card==='afn_mantar_davulcusu'||f.card==='afn_donuk_mizrakci'||f.card==='afn_el_arabali_topcu'||f.card==='af37_alev_silahcisi'||f.card==='af37_savas_muhendisi')&&f.lane===0;
   if(shadow&&!af310ShadowFlush){af310ShadowCaptions.push([f,p]);return;}
   const owner=af310RamLabelOwners.get(f);
   const u=owner?(owner.hp>0&&units.includes(owner)?owner:null):units.find(v=>v&&v.heroType===f.card&&v.team===f.team&&v.lane===f.lane&&Math.abs(v.x-f.x0)<.03);
@@ -28972,7 +28972,7 @@ AF285_VFX.label=function(f,p){
   }
   const labelX=f.card==='af37_kilicli_asker'?pos.x-(f.team==='ally'?1:-1)*Math.max(half+12,pos.px*.95):pos.x;
   let x=Math.max(half,Math.min(W-half,labelX+back));
-  if(shadow){const q=af310ShadowCaptionPosition(x,y,half,size,f.team,f.card==='af37_dovus_ustasi'||f.card==='af37_dovus_ustasi_ii'||f.card==='af37_elit_kadin_savasci'||f.card==='af37_samuray'||f.card==='af37_ork_savasci'||f.card==='af37_buz_sovalyesi'||f.card==='af37_buz_muhafizi'||f.card==='af37_alev_muhafizi'||f.card==='af37_altin_muhafiz'||f.card==='afn_ayaz_kalkanlisi'||f.card==='afn_kehribar_sovalye'||f.card==='afn_kutup_kiricisi'||f.card==='afn_ocak_dovucusu'||f.card==='af37_tas_devi'||f.card==='af37_lav_golemi'||f.card==='af37_ates_elementali'||f.card==='af37_buz_elementali'||f.card==='af37_arbaletci'||f.card==='af37_mavi_buyucu'||f.card==='af37_golge_buyucusu'||f.card==='af37_nekromanci'||f.card==='af37_zehirci'||f.card==='af37_golge_avcisi'||f.card==='afn_firtina_baglayici'||f.card==='afn_kar_fenercisi'||f.card==='afn_kiragi_dokuyucusu'||f.card==='afn_kirik_kuklaci'||f.card==='afn_kirik_saat_efendisi'||f.card==='afn_donuk_mizrakci'||f.card==='afn_el_arabali_topcu'||f.card==='af37_alev_silahcisi'||f.card==='af37_savas_muhendisi',f.card==='afn_kehribar_sovalye');x=q.x;y=q.y;}
+  if(shadow){const q=af310ShadowCaptionPosition(x,y,half,size,f.team,f.card==='af37_dovus_ustasi'||f.card==='af37_dovus_ustasi_ii'||f.card==='af37_elit_kadin_savasci'||f.card==='af37_samuray'||f.card==='af37_ork_savasci'||f.card==='af37_buz_sovalyesi'||f.card==='af37_buz_muhafizi'||f.card==='af37_alev_muhafizi'||f.card==='af37_altin_muhafiz'||f.card==='afn_ayaz_kalkanlisi'||f.card==='afn_kehribar_sovalye'||f.card==='afn_kutup_kiricisi'||f.card==='afn_ocak_dovucusu'||f.card==='af37_tas_devi'||f.card==='af37_lav_golemi'||f.card==='af37_ates_elementali'||f.card==='af37_buz_elementali'||f.card==='af37_arbaletci'||f.card==='af37_mavi_buyucu'||f.card==='af37_golge_buyucusu'||f.card==='af37_nekromanci'||f.card==='af37_zehirci'||f.card==='af37_golge_avcisi'||f.card==='afn_firtina_baglayici'||f.card==='afn_kar_fenercisi'||f.card==='afn_kiragi_dokuyucusu'||f.card==='afn_kirik_kuklaci'||f.card==='afn_kirik_saat_efendisi'||f.card==='afn_mantar_davulcusu'||f.card==='afn_donuk_mizrakci'||f.card==='afn_el_arabali_topcu'||f.card==='af37_alev_silahcisi'||f.card==='af37_savas_muhendisi',f.card==='afn_kehribar_sovalye');x=q.x;y=q.y;}
   if(ram&&f.lane===0){
     const r={team:f.team,left:x-half,right:x+half,top:y-size-2,bottom:y+2};
     if(af310RamCaptionRects.some(q=>q.team===r.team&&q.left<r.right+3&&q.right>r.left-3&&q.top<r.bottom+3&&q.bottom>r.top-3))return;
@@ -31092,12 +31092,13 @@ AF285_DEFS.afn_mantar_davulcusu={
   cd:7.1,first:1.05,wind:.39,cast:.24,rec:.25,sfx:['spell','nature'],
   desc:'Davul çalar. En çok dört yakın dost, 2,7 saniye boyunca daha sık saldırır.',
   plan(u){const t=af285Allies(u,.15)[0];return t&&af285Front(u,.23).length?{t}:null;},
-  onWind(u){af285Effect(u,'ability_burst',u.x,this.wind,5,.78);},
-  impact(u){
-    const allies=af285Allies(u,.16).slice(0,4);
+  onWind(u,c){c.data.launchX=u.x;af285Effect(u,'ability_burst',u.x,this.wind,5,.78);},
+  impact(u,c){
+    const origin=u.lane===c.lane?u:{team:u.team,lane:c.lane,x:c.data.launchX};
+    const allies=af285Allies(origin,.16).slice(0,4);
     for(const t of allies){
       af327Timed(t,'_af267Tempo','_af267TempoUntil',.73,2.7,true);
-      af285Effect(u,'ability_burst',t.x,.57,4,.65);
+      af285Emit('ability_burst',u,{lane:origin.lane,x0:t.x,life:.57,a:4,b:.65});
     }
   }
 };
@@ -31532,7 +31533,7 @@ const AFP298_MAP = Object.freeze({
   mage:                  [{s:29, an:'ground', at:'tgt',  when:'impact', w:1.8, life:1.0}],
   afn_kok_titani:        [{s:30, an:'ground', at:'tgt',  when:'impact', w:1.7, life:1.1}],
   afn_sedef_pervane:     [{s:31, an:'center', at:'self', when:'cast', w:1.4, life:.9, dir:1}],
-  afn_mantar_davulcusu:  [{s:34, an:'ground', at:'self', when:'impact', w:1.9, life:1.2}]
+  afn_mantar_davulcusu:  [{s:34, an:'ground', at:'beat', when:'impact', w:1.9, life:1.2}]
 });
 const AFP298_IMG = [];
 function afp298Img(i) {
@@ -31547,13 +31548,14 @@ function afp298Emit(u, c, when) {
     const e = L[i]; if (e.when !== when) continue;
     afp298Img(e.s);
     const dir = u.team === 'ally' ? 1 : -1;
-    let x = u.x;
+    const beat = e.at === 'beat' && c && u.lane !== c.lane && Number.isFinite(c.data?.launchX);
+    let x = beat ? c.data.launchX : u.x;
     if (e.at === 'tgt') x = c && c.t && c.t.hp > 0 && c.t.lane === u.lane ? c.t.x : (c && Number.isFinite(c.x) ? c.x : u.x);
     else if (e.at === 'land') x = c && c.data && Number.isFinite(c.data.land) ? c.data.land : (c && Number.isFinite(c.x) ? c.x : u.x);
     else if (e.at === 'front') x = u.x + dir * .06;
     const tx = c && c.t && c.t.hp > 0 ? c.t.x : (c && Number.isFinite(c.x) ? c.x : u.x + dir * .2);
     /* a = şerit sırası (MAP içindeki giriş), b = giriş indeksi: çevrim içi eşte de aynı görünüm */
-    af285Emit('sheetfx', u, {x0: e.an === 'line' ? u.x : x, x1: tx, life: e.life, a: e.s, b: i});
+    af285Emit('sheetfx', u, {lane: beat ? c.lane : u.lane, x0: e.an === 'line' ? u.x : x, x1: tx, life: e.life, a: e.s, b: i});
   }
 }
 AF285_VFX.sheetfx = function (f, p) {
