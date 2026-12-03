@@ -108,4 +108,6 @@ M01 Kılıçlı Asker mevcut dalda yeniden doğrulandı: [16 yerel test ve görs
 
 04D doğrulandı: [Doruk Kulesi doğal maç ve kat ilerlemesi](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/224bfe7c75c6df0a00b7742f7816139400a9fa65/yayin/v310-DORUK-KULESI-TAM-MAC-2026-12-03.md). Kat 1→2, kupa aynı.
 
-Sıradaki açık denetim: **04E, Hikâye Seferi**. Sonraki Gökyüzü Adaları, Karanlık Geçit ve Gizli Bölge. Aktif HTML SHA256 `fe67872f174a1ecb8dbb3404728f77b6e0f0575c0ad418c93663d6ac397b004c` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
+04E doğrulandı: [Hikâye Seferi doğal maç, ödül ve aşama](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/66601d906d2e5d40a151df79499d9d6d29c976ad/yayin/v310-HIKAYE-SEFERI-TAM-MAC-2026-12-03.md).
+
+Sıradaki açık denetim: **04F, Gökyüzü Adaları**. Sonraki Karanlık Geçit ve Gizli Bölge. Aktif HTML SHA256 `fe67872f174a1ecb8dbb3404728f77b6e0f0575c0ad418c93663d6ac397b004c` taze GitHub okumasında eşleşti. M40 öncesi yedek dalı `backup/v310-before-m40-20261203-37a1002` korunur. Fiziksel Android, online ve tam maç testleri açık.
