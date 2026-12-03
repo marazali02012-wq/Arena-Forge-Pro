@@ -30901,17 +30901,19 @@ AF285_DEFS.afn_kapi_ustasi={
     const t=af285Allies(u,.14).find(v=>!(v.absorb>0&&v.absorbUntil>elapsed));
     return t?{t}:null;
   },
-  onCast(u,c){af285Bolt(u,c,this.cast,3,.5);},
+  onCast(u,c){c.data.launchX=u.x;af285Bolt(u,c,this.cast,3,.5);},
   impact(u,c){
     if(c.data.portal&&af285PortalRepair(u,12)){
-      af291Effect(u,{isPortal:true,lane:u.lane,x:c.x},1);
-      af285Effect(u,'ability_burst',c.x,.7,3,1.25);
+      af291Effect(u,{isPortal:true,lane:c.lane,x:c.x},1);
+      af285Emit('ability_burst',u,{lane:c.lane,x0:c.x,life:.7,a:3,b:1.25});
       return;
     }
+    const origin=u.lane===c.lane?u:{team:u.team,lane:c.lane,x:c.data.launchX};
     const t=c.t;
-    if(!t||!af285Allies(u,.17).includes(t))return;
+    if(!t||!af285Allies(origin,.17).includes(t))return;
     af285BoneWall(t,Math.ceil(t.maxHp*.17),3);
-    af285Effect(u,'ability_burst',t.x,.59,3,1);
+    af285Emit('ability_burst',u,{lane:c.lane,x0:t.x,life:.59,a:3,b:1});
+    if(u.lane!==c.lane)af291Effect(u,t,2);
   }
 };
 
