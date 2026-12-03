@@ -11816,7 +11816,7 @@ let af274Settings={sound:true,music:true,vibration:false,lowGraphics:false};
 let af277MusicNodes=null;
 function af277MusicStart(){try{if(window.AFPAudioV1&&window.AFPAudioV1.supported)return; /* v3.60.220: müziği AFP_AUDIO_V1 yönetir */if(!af274Settings.music||!af274Settings.sound)return;const ctx=af274Audio();if(!ctx||af277MusicNodes)return;const master=ctx.createGain();master.gain.value=.012*af328Vol('music');master.connect(ctx.destination);const a=ctx.createOscillator(),b=ctx.createOscillator();const ga=ctx.createGain(),gb=ctx.createGain();a.type="sine";b.type="triangle";a.frequency.value=110;b.frequency.value=164.81;ga.gain.value=.55;gb.gain.value=.22;a.connect(ga);b.connect(gb);ga.connect(master);gb.connect(master);a.start();b.start();af277MusicNodes={a,b,master};}catch(e){console.warn("[v2.77] Müzik başlatılamadı",e)}}
 function af277MusicStop(){try{if(!af277MusicNodes)return;for(const n of [af277MusicNodes.a,af277MusicNodes.b]){try{n.stop()}catch(e){}}try{af277MusicNodes.master.disconnect()}catch(e){}af277MusicNodes=null}catch(e){console.warn("[v2.77] Müzik durdurulamadı",e)}}
-function af274Toast(message){
+function af274Toast(message,noticeKind){
  if(/Gelen kutunda\s+\d+\s+yeni bildirim/i.test(String(message||'')))return;
  // Keep ordinary notifications outside the battlefield. During a live match,
  // reuse the unobtrusive battle status pill without covering minions or portals.
@@ -11825,7 +11825,7 @@ function af274Toast(message){
    showNotice(String(message||''));return;
  }
  let n=$('af274Toast');if(!n){n=document.createElement('div');n.id='af274Toast';n.className='af274-banner';document.body.appendChild(n)}
- n.textContent=message;n.setAttribute('role','status');n.setAttribute('aria-live','polite');n.setAttribute('aria-atomic','true');n.classList.remove('af274-hidden');clearTimeout(n._hideTimer);n._hideTimer=setTimeout(()=>n.classList.add('af274-hidden'),2600)
+ n.dataset.noticeKind=noticeKind||'';n.textContent=message;n.setAttribute('role','status');n.setAttribute('aria-live','polite');n.setAttribute('aria-atomic','true');n.classList.remove('af274-hidden');clearTimeout(n._hideTimer);n._hideTimer=setTimeout(()=>n.classList.add('af274-hidden'),2600)
 }
 function af274Audio(){if(!af274Settings.sound)return null;try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;if(!audioCtx)audioCtx=new C();if(audioCtx.state==='suspended')audioCtx.resume().catch(()=>{});return audioCtx}catch(e){console.warn('Ses başlatılamadı',e);return null}}
 function af274Beep(kind='hit',variant){
@@ -22226,7 +22226,7 @@ function af363Reminders(){try{if(!af328S('reminders')||playing)return;const mode
  try{const d=ensureDailyMissions();const n=DAILY_MISSION_LIST.filter(q=>!d.claimed.includes(q.id)&&(+d.progress[q.key]||0)>=q.target).length;if(n)parts.push(n+(en?' daily quest'+(n>1?'s':''):' günlük görev'));}catch(_){}
  try{const p=af328P();const n=AF328_WEEKLY.filter(q=>!p.weekly.claimed.includes(q.id)&&(+p.weekly.progress[q.k]||0)>=q.goal).length;if(n)parts.push(n+(en?' weekly quest'+(n>1?'s':''):' haftalık görev'));}catch(_){}
  try{const p=af328P();const n=AF328_ACH.filter(a=>!p.ach.claimed.includes(a.id)&&af328AchVal(a)>=a.goal).length;if(n)parts.push(n+(en?' achievement'+(n>1?'s':''):' başarım'));}catch(_){}
- if(parts.length)af274Toast(en?('Reminder: rewards waiting — '+parts.join(', ')+'.'):('Hatırlatma: alınmayı bekleyen '+parts.join(', ')+' var.'));window.__af363Reminder=parts;}catch(e){}}
+ if(parts.length)af274Toast(en?('Reminder: rewards waiting — '+parts.join(', ')+'.'):('Hatırlatma: alınmayı bekleyen '+parts.join(', ')+' var.'),'reward-reminder');window.__af363Reminder=parts;}catch(e){}}
 setTimeout(af363Reminders,3500);
 function af328Overlay(id,html){let o=document.getElementById(id);if(!o){o=document.createElement('div');o.id=id;o.className='af274-overlay af328-ov';o.setAttribute('role','dialog');o.setAttribute('aria-modal','true');document.body.appendChild(o);
   o.addEventListener('click',e=>{if(e.target===o)af328Close(id);});}
@@ -40583,6 +40583,8 @@ html.afx369:not(#_1):not(#_2):not(#_3).afx-hub.afx-goal-on #af324Shell .af4-top 
    pencerelerin üstünde, arka planlı kapsül; dokunmayı engellemez, canlı savaşta gizli (önceden de savaşta görünmüyordu) ---------------- */
 html.afx369:not(#_1):not(#_2):not(#_3).afx-hub body>#hubToast{position:fixed!important;left:50%!important;right:auto!important;top:calc(var(--afx-top) + 10px)!important;bottom:auto!important;transform:translateX(-50%)!important;z-index:2147483000!important;width:max-content!important;max-width:min(560px,calc(100vw - 32px))!important;margin:0!important;padding:9px 18px!important;border-radius:12px!important;border:1px solid rgba(233,187,95,.75)!important;background:linear-gradient(180deg,rgba(30,36,54,.97),rgba(11,14,23,.97))!important;color:#fff1d2!important;font:800 12px/1.35 var(--afx-font)!important;letter-spacing:.02em!important;text-align:center!important;white-space:normal!important;box-shadow:0 10px 26px rgba(0,0,0,.65),inset 0 1px 0 rgba(255,255,255,.08)!important;pointer-events:none!important;}
 html.afx369:not(#_1):not(#_2):not(#_3).afx-hub body>#hubToast[hidden]{display:none!important;}
+/* A passive reminder must not sit behind the Season Pass action confirmation. */
+body:has(.afx-pass-modal:not([hidden])):has(>#hubToast:not([hidden]))>#af274Toast[data-notice-kind="reward-reminder"]{visibility:hidden!important;}
 html.afx369:not(#_1):not(#_2):not(#_3).afx-hub body:has(#hud.battle-live)>#hubToast{display:none!important;}
 @media (max-height:430px){
  html.afx369:not(#_1):not(#_2):not(#_3).afx-hub body>#hubToast{top:calc(var(--afx-top) + 6px)!important;padding:7px 14px!important;font-size:11px!important;}
