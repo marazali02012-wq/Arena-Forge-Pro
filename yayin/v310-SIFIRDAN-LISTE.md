@@ -416,4 +416,5 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 - M54 Kırık Kuklacı tamamlandı: [88 yerel test, görsel denetim ve SHA256](v310-M54-KANIT-2026-12-03.md).
 - M55 Kırık Saat Efendisi tamamlandı: [88 yerel test, görsel denetim ve SHA256](v310-M55-KANIT-2026-12-03.md).
 - M56 Mantar Davulcusu tamamlandı: [72 yerel test, görsel denetim ve SHA256](v310-M56-KANIT-2026-12-03.md).
-- Sıradaki açık minyon: **M57 Sedef Pervane / Sedef Saptırması**. Tam maç, online ve Android gerçek cihaz testleri açık.
+- M57 Sedef Pervane tamamlandı: [80 yerel test, görsel denetim ve SHA256](v310-M57-KANIT-2026-12-03.md).
+- Sıradaki açık minyon: **M58 Gece Yırtıcısı / Gölge Çenesi**. Tam maç, online ve Android gerçek cihaz testleri açık.
