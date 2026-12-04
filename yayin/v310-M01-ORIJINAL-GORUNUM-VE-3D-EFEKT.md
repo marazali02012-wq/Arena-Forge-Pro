@@ -1,0 +1,9 @@
+# Arena Forge Pro V310 — M01 orijinal minyon ve ayrı 3D temas
+
+**Kullanıcı kararı:** M01'in önceki farklı 3D gövdesi görsel açıdan kabul edilmedi. Orijinal Kılıçlı Asker'in yüz, saç, zırh, kalkan ve çizimi aynen kalsın. Yeni gövde modeli/poz çizim paketi aktif oyuna alınmayacak. Mevcut hareket ve orijinal vuruş korunur. Varsayılan görsel yön: sabit Arena kamerası ve gerektiğinde yalnız ayrı, kısa 3D üretimli efekt denemesi. Eski reddedilmiş altın iz geri gelmez.
+
+- Aktif kaynak `restart/v310-original-baseline` `e19bc23033c7a80d22f2b4ec084283a6674b4b91`; HTML SHA256 `a7b255b92b5cbe92b54bb7213f8061074b0a5d784581ba4a834dc1ad1e26efbf`. Bu kayıt yalnız kanıt/karardır, aktif kaynak ve savaş kuralları değişmedi.
+- Aynı kaynak HTML'sinden 740×360 yerel Chromium, orta koridor, iki takım, iki Kılıçlı Asker ve gerçek Arena motoru. Yürüme, vuruş ve Yan Yana çift hasarı gerçek motordan: iki takımda özel hasar 6/4; hiçbir yeni geometri veya görsel karakter motora takılmadı. Hedef sabit, test maçı; canlı çok oyunculu/fiziksel cihaz değil.
+- Blender'da ayrı 3D temas: hacimli ince kavis ve üç boyutlu parçacıklar. Şeffaf 8 kare atlas. Efekt, motor kaydında gerçek özel isabet olaylarına bağlanarak sonradan görüntü katmanı olarak bindirildi. Bu motora bağlanmış bir değişiklik değildir. Efekt dışındaki bütün pikseller aynı, vuruşsuz kareler piksel olarak aynen kaldı. Önizleme 25 fps ve gerçek oyun karesi; 2D yürüyüş değişmedi veya yeniden animasyon yapılmadı. Orijinal büyü düğmesi/HUD/saha/hasar korunur.
+- Her iki takımda yerel hareket ve iki hasar işlendi; açılma/sönme görseli ve PNG alfa sınırı kontrol edildi. ZIP'te ölçümler, orijinal görsel, 3D Blender/GLB efekt varlığı ve şeffaf atlas mevcut; önceki 3D gövde bu pakete konmadı.
+- Sonraki adım kullanıcı görsel kararı; onay olmadan oyun entegrasyonu veya diğer M01–M59 yeniden çizimi yok. 06 sosyal, fiziksel Android, tüm modlar ve canlı doğrulamalar ayrı.
