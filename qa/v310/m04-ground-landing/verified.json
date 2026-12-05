@@ -1,0 +1,168 @@
+{
+  "cases": [
+    {
+      "case": [
+        "ally",
+        740,
+        1,
+        "normal"
+      ],
+      "steps": 61,
+      "oldFrames": 18,
+      "newFrames": 13,
+      "hits": [
+        34,
+        34,
+        34,
+        34
+      ],
+      "sameMechanics": true,
+      "t0": 11.039999999999978,
+      "eventLife": 0.72,
+      "lastVisible": 0.48,
+      "maxHeight": 35.3808
+    },
+    {
+      "case": [
+        "enemy",
+        800,
+        1,
+        "normal"
+      ],
+      "steps": 61,
+      "oldFrames": 19,
+      "newFrames": 13,
+      "hits": [
+        34,
+        34,
+        34,
+        34
+      ],
+      "sameMechanics": true,
+      "t0": 11.039999999999978,
+      "eventLife": 0.72,
+      "lastVisible": 0.48,
+      "maxHeight": 35.3808
+    },
+    {
+      "case": [
+        "ally",
+        740,
+        0,
+        "normal"
+      ],
+      "steps": 61,
+      "oldFrames": 19,
+      "newFrames": 13,
+      "hits": [
+        34,
+        34,
+        34,
+        34
+      ],
+      "sameMechanics": true,
+      "t0": 11.039999999999978,
+      "eventLife": 0.72,
+      "lastVisible": 0.48,
+      "maxHeight": 33.965568
+    },
+    {
+      "case": [
+        "enemy",
+        800,
+        2,
+        "normal"
+      ],
+      "steps": 61,
+      "oldFrames": 19,
+      "newFrames": 13,
+      "hits": [
+        34,
+        34,
+        34,
+        34
+      ],
+      "sameMechanics": true,
+      "t0": 11.039999999999978,
+      "eventLife": 0.72,
+      "lastVisible": 0.48,
+      "maxHeight": 36.796032000000004
+    },
+    {
+      "case": [
+        "ally",
+        740,
+        1,
+        "shield"
+      ],
+      "steps": 61,
+      "oldFrames": 19,
+      "newFrames": 13,
+      "hits": [
+        0,
+        34,
+        34,
+        34
+      ],
+      "sameMechanics": true,
+      "t0": 11.039999999999978,
+      "eventLife": 0.72,
+      "lastVisible": 0.48,
+      "maxHeight": 35.3808
+    },
+    {
+      "case": [
+        "enemy",
+        740,
+        1,
+        "kill"
+      ],
+      "steps": 61,
+      "oldFrames": 19,
+      "newFrames": 13,
+      "hits": [
+        1,
+        34,
+        34,
+        34
+      ],
+      "sameMechanics": true,
+      "t0": 11.039999999999978,
+      "eventLife": 0.72,
+      "lastVisible": 0.48,
+      "maxHeight": 35.3808
+    },
+    {
+      "case": [
+        "ally",
+        740,
+        1,
+        "cancel"
+      ],
+      "steps": 61,
+      "oldFrames": 0,
+      "newFrames": 0,
+      "hits": [],
+      "sameMechanics": true
+    },
+    {
+      "case": [
+        "ally",
+        740,
+        1,
+        "other"
+      ],
+      "steps": 61,
+      "oldFrames": 0,
+      "newFrames": 0,
+      "hits": [
+        30,
+        30,
+        30,
+        30
+      ],
+      "sameMechanics": true
+    }
+  ],
+  "fallbackExact": true
+}
