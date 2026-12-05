@@ -1,0 +1,143 @@
+{
+  "cases": [
+    {
+      "case": [
+        "ally",
+        740,
+        1,
+        "normal"
+      ],
+      "steps": 64,
+      "oldFrames": 16,
+      "newFrames": 12,
+      "basicDamage": [
+        26,
+        26
+      ],
+      "sameMechanics": true,
+      "ultimateFrames": 0,
+      "fallenPeak": 0
+    },
+    {
+      "case": [
+        "enemy",
+        800,
+        1,
+        "normal"
+      ],
+      "steps": 64,
+      "oldFrames": 16,
+      "newFrames": 12,
+      "basicDamage": [
+        26,
+        26
+      ],
+      "sameMechanics": true,
+      "ultimateFrames": 0,
+      "fallenPeak": 0
+    },
+    {
+      "case": [
+        "ally",
+        740,
+        0,
+        "normal"
+      ],
+      "steps": 64,
+      "oldFrames": 16,
+      "newFrames": 12,
+      "basicDamage": [
+        26,
+        26
+      ],
+      "sameMechanics": true,
+      "ultimateFrames": 0,
+      "fallenPeak": 0
+    },
+    {
+      "case": [
+        "enemy",
+        800,
+        2,
+        "normal"
+      ],
+      "steps": 64,
+      "oldFrames": 16,
+      "newFrames": 12,
+      "basicDamage": [
+        26,
+        26
+      ],
+      "sameMechanics": true,
+      "ultimateFrames": 0,
+      "fallenPeak": 0
+    },
+    {
+      "case": [
+        "ally",
+        740,
+        1,
+        "shield"
+      ],
+      "steps": 64,
+      "oldFrames": 0,
+      "newFrames": 0,
+      "basicDamage": [],
+      "sameMechanics": true,
+      "ultimateFrames": 0,
+      "fallenPeak": 0
+    },
+    {
+      "case": [
+        "enemy",
+        740,
+        1,
+        "kill"
+      ],
+      "steps": 64,
+      "oldFrames": 16,
+      "newFrames": 12,
+      "basicDamage": [
+        1,
+        26
+      ],
+      "sameMechanics": true,
+      "ultimateFrames": 0,
+      "fallenPeak": 1
+    },
+    {
+      "case": [
+        "ally",
+        740,
+        1,
+        "other"
+      ],
+      "steps": 64,
+      "oldFrames": 16,
+      "newFrames": 0,
+      "basicDamage": [
+        24,
+        24
+      ],
+      "sameMechanics": true,
+      "ultimateFrames": 0,
+      "fallenPeak": 0
+    },
+    {
+      "case": [
+        "ally",
+        740,
+        1,
+        "ability"
+      ],
+      "steps": 64,
+      "oldFrames": 0,
+      "newFrames": 0,
+      "basicDamage": [],
+      "sameMechanics": true,
+      "ultimateFrames": 10,
+      "fallenPeak": 0
+    }
+  ],
+  "fallbackExact": true
+}
