@@ -1,0 +1,74 @@
+[
+  {
+    "team": "ally",
+    "mode": "normal",
+    "ticks": 46,
+    "oldAnchorXY": [
+      6.40886,
+      3.76664
+    ],
+    "newAnchorXY": [
+      0,
+      0.0
+    ]
+  },
+  {
+    "team": "ally",
+    "mode": "walk",
+    "ticks": 100,
+    "oldAnchorXY": [
+      0.0,
+      0.0
+    ],
+    "newAnchorXY": [
+      0.0,
+      0.0
+    ],
+    "oldSupportSlip": [
+      5.73001,
+      0.00536,
+      5.73001
+    ],
+    "newSupportSlip": [
+      0.01192,
+      0.00537,
+      0.01192
+    ]
+  },
+  {
+    "team": "enemy",
+    "mode": "normal",
+    "ticks": 46,
+    "oldAnchorXY": [
+      6.40886,
+      3.7732
+    ],
+    "newAnchorXY": [
+      0,
+      0.0
+    ]
+  },
+  {
+    "team": "enemy",
+    "mode": "walk",
+    "ticks": 100,
+    "oldAnchorXY": [
+      0.0,
+      0.0
+    ],
+    "newAnchorXY": [
+      0.0,
+      0.0
+    ],
+    "oldSupportSlip": [
+      5.73001,
+      0.00536,
+      5.73001
+    ],
+    "newSupportSlip": [
+      0.01192,
+      0.00537,
+      0.01192
+    ]
+  }
+]
