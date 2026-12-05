@@ -1,0 +1,6 @@
+Kay Lousberg, KayKit Character Animations 1.1, CC0 (Creative Commons Zero).
+https://kaylousberg.com/game-assets/character-animations
+https://creativecommons.org/publicdomain/zero/1.0/
+Original archive SHA-256 65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f.
+FBX Animations/fbx/Rig_Medium/Rig_Medium_CombatMelee.fbx SHA-256 018ba1c4f2ad30e9d4b051f12c46eb3fa3da01c1d4cba3603f673dca3bf899ca.
+Blender 4.3.2 reads Melee_Dualwield_Attack_Stab, Slice and Chop; Stab and Slice used. No original third-party meshes or textures are shipped. The retained Arena Forge Pro 2D artwork is deformed with original bone projection at render-authoring time.

@@ -1,0 +1,299 @@
+{
+  "normal": {
+    "pairs": 9,
+    "steps": 576,
+    "fallback_steps": 64,
+    "fallback_pixel_equal": 26,
+    "fallback_capture_count": 26,
+    "uniform_viewport_y_shift": 0,
+    "cases": [
+      {
+        "side": "ally",
+        "lane": 1,
+        "mode": "normal",
+        "steps": 64,
+        "pose_draws": 43,
+        "damage": [
+          19,
+          19,
+          19,
+          19
+        ],
+        "first": 0.5,
+        "last": 0.5
+      },
+      {
+        "side": "enemy",
+        "lane": 1,
+        "mode": "normal",
+        "steps": 64,
+        "pose_draws": 43,
+        "damage": [
+          19,
+          19,
+          19,
+          19
+        ],
+        "first": 0.5,
+        "last": 0.5
+      },
+      {
+        "side": "ally",
+        "lane": 0,
+        "mode": "normal",
+        "steps": 64,
+        "pose_draws": 43,
+        "damage": [
+          19,
+          19,
+          19,
+          19
+        ],
+        "first": 0.5,
+        "last": 0.5
+      },
+      {
+        "side": "enemy",
+        "lane": 2,
+        "mode": "normal",
+        "steps": 64,
+        "pose_draws": 43,
+        "damage": [
+          19,
+          19,
+          19,
+          19
+        ],
+        "first": 0.5,
+        "last": 0.5
+      },
+      {
+        "side": "ally",
+        "lane": 1,
+        "mode": "shield",
+        "steps": 64,
+        "pose_draws": 43,
+        "damage": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "first": 0.5,
+        "last": 0.5
+      },
+      {
+        "side": "enemy",
+        "lane": 1,
+        "mode": "kill",
+        "steps": 64,
+        "pose_draws": 43,
+        "damage": [
+          1,
+          19,
+          19,
+          19
+        ],
+        "first": 0.5,
+        "last": 0.5
+      },
+      {
+        "side": "ally",
+        "lane": 1,
+        "mode": "other",
+        "steps": 64,
+        "pose_draws": 0,
+        "damage": [
+          24,
+          24,
+          24
+        ],
+        "first": 0.5,
+        "last": 0.5
+      },
+      {
+        "side": "ally",
+        "lane": 1,
+        "mode": "ability",
+        "steps": 64,
+        "pose_draws": 21,
+        "damage": [],
+        "first": 0.5,
+        "last": 0.6335
+      },
+      {
+        "side": "ally",
+        "lane": 1,
+        "mode": "tank",
+        "steps": 64,
+        "pose_draws": 0,
+        "damage": [
+          26,
+          26
+        ],
+        "first": 0.5,
+        "last": 0.5
+      }
+    ]
+  },
+  "special": {
+    "pairs": 9,
+    "steps": 549,
+    "fallback_steps": 61,
+    "fallback_pixel_equal": 31,
+    "fallback_capture_count": 31,
+    "uniform_viewport_y_shift": 3.0,
+    "cases": [
+      {
+        "side": "ally",
+        "lane": 1,
+        "mode": "normal",
+        "steps": 61,
+        "pose_draws": 21,
+        "damage": [
+          18,
+          11
+        ],
+        "first": 0.395,
+        "last": 0.5285
+      },
+      {
+        "side": "enemy",
+        "lane": 1,
+        "mode": "normal",
+        "steps": 61,
+        "pose_draws": 21,
+        "damage": [
+          18,
+          11
+        ],
+        "first": 0.355,
+        "last": 0.4715
+      },
+      {
+        "side": "ally",
+        "lane": 0,
+        "mode": "normal",
+        "steps": 61,
+        "pose_draws": 21,
+        "damage": [
+          18,
+          11
+        ],
+        "first": 0.395,
+        "last": 0.5285
+      },
+      {
+        "side": "enemy",
+        "lane": 2,
+        "mode": "normal",
+        "steps": 61,
+        "pose_draws": 21,
+        "damage": [
+          18,
+          11
+        ],
+        "first": 0.355,
+        "last": 0.4715
+      },
+      {
+        "side": "ally",
+        "lane": 1,
+        "mode": "shield",
+        "steps": 61,
+        "pose_draws": 21,
+        "damage": [
+          0,
+          11
+        ],
+        "first": 0.395,
+        "last": 0.5285
+      },
+      {
+        "side": "enemy",
+        "lane": 1,
+        "mode": "kill",
+        "steps": 61,
+        "pose_draws": 21,
+        "damage": [
+          1,
+          11
+        ],
+        "first": 0.355,
+        "last": 0.4715
+      },
+      {
+        "side": "ally",
+        "lane": 1,
+        "mode": "cancel",
+        "steps": 61,
+        "pose_draws": 1,
+        "damage": [],
+        "first": 0.395,
+        "last": 0.395
+      },
+      {
+        "side": "ally",
+        "lane": 1,
+        "mode": "other",
+        "steps": 61,
+        "pose_draws": 0,
+        "damage": [
+          30
+        ],
+        "first": 0.395,
+        "last": 0.46212
+      },
+      {
+        "side": "ally",
+        "lane": 1,
+        "mode": "escape",
+        "steps": 61,
+        "pose_draws": 8,
+        "damage": [],
+        "first": 0.395,
+        "last": 0.395
+      }
+    ]
+  },
+  "clean_preview": {
+    "pairs": 2,
+    "steps": 128
+  },
+  "entry_grave": {
+    "pairs": 6,
+    "steps": 180,
+    "uniform_y_shift": [
+      {
+        "summon_circle": -3.0,
+        "grave": 0
+      },
+      {
+        "summon_circle_red": 0.0,
+        "grave": 0
+      },
+      {
+        "summon_circle": 0.0,
+        "grave": 0
+      },
+      {
+        "summon_circle_red": 0.0,
+        "grave": 0
+      },
+      {
+        "swordEntry": 0.0,
+        "grave": 0
+      },
+      {
+        "summon_circle_red": 0.0,
+        "grave": 0
+      }
+    ]
+  },
+  "sha256": {
+    "m04-fbx.html": "83e190128d30cb3eee553049d200a90fbfcd3acdaa0561bd9f01cbede3d0ab15",
+    "m05-v1.html": "821154109d810a78b64f46c1d33a9f8e137523ef838a8de8f2b2b629396f44fe",
+    "m05-v2.html": "71d164aebe4e727c4a43a0207fa5cb523eb697da42fbf1525798cb19e0066d4b",
+    "m05-onizleme.mp4": "aac3d27758ed02f3a24e7c0cc03689a6b9e0d11262d3f85285c56af520b07bc9"
+  }
+}
