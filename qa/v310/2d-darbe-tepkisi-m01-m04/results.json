@@ -1,0 +1,190 @@
+{
+  "candidate_sha256": "73ffd7bd44a72ee3ae0060b693ae302e039ef4c1d8f4469c0afdc0404f988954",
+  "cases": [
+    {
+      "case": "1-ally-normal",
+      "victim": "af37_agir_zirhli",
+      "real_hits": [
+        {
+          "time": 10.599999999999987,
+          "amount": 11,
+          "card": "af37_kilicli_asker",
+          "kind": "af285Physical"
+        },
+        {
+          "time": 10.719999999999985,
+          "amount": 8,
+          "card": "af37_kilicli_asker",
+          "kind": "af285Physical"
+        }
+      ],
+      "hp_delta": 19,
+      "profile": "slash",
+      "rig_draws": 9,
+      "atlas_draws": 0,
+      "reaction_ticks": 9,
+      "max_lean_degrees": 13.0
+    },
+    {
+      "case": "1-enemy-normal",
+      "victim": "afn_sicrayan_kocbasi",
+      "real_hits": [
+        {
+          "time": 10.599999999999987,
+          "amount": 13,
+          "card": "af37_kilicli_asker",
+          "kind": "af285Physical"
+        },
+        {
+          "time": 10.719999999999985,
+          "amount": 10,
+          "card": "af37_kilicli_asker",
+          "kind": "af285Physical"
+        }
+      ],
+      "hp_delta": 23,
+      "profile": "slash",
+      "rig_draws": 0,
+      "atlas_draws": 9,
+      "reaction_ticks": 9,
+      "max_lean_degrees": 13.0
+    },
+    {
+      "case": "2-ally-normal",
+      "victim": "af37_agir_zirhli",
+      "real_hits": [
+        {
+          "time": 10.799999999999983,
+          "amount": 10,
+          "card": "af37_agir_zirhli",
+          "kind": "af285Physical"
+        }
+      ],
+      "hp_delta": 10,
+      "profile": "shield",
+      "rig_draws": 8,
+      "atlas_draws": 0,
+      "reaction_ticks": 8,
+      "max_lean_degrees": 9.67
+    },
+    {
+      "case": "2-enemy-normal",
+      "victim": "afn_sicrayan_kocbasi",
+      "real_hits": [
+        {
+          "time": 10.799999999999983,
+          "amount": 13,
+          "card": "af37_agir_zirhli",
+          "kind": "af285Physical"
+        }
+      ],
+      "hp_delta": 13,
+      "profile": "shield",
+      "rig_draws": 0,
+      "atlas_draws": 7,
+      "reaction_ticks": 8,
+      "max_lean_degrees": 9.67
+    },
+    {
+      "case": "3-ally-normal",
+      "victim": "af37_agir_zirhli",
+      "real_hits": [
+        {
+          "time": 10.759999999999984,
+          "amount": 12,
+          "card": "af37_orman_okcu",
+          "kind": "af285Physical"
+        }
+      ],
+      "hp_delta": 12,
+      "profile": "frost",
+      "rig_draws": 9,
+      "atlas_draws": 0,
+      "reaction_ticks": 9,
+      "max_lean_degrees": 8.8
+    },
+    {
+      "case": "3-enemy-normal",
+      "victim": "afn_sicrayan_kocbasi",
+      "real_hits": [
+        {
+          "time": 10.759999999999984,
+          "amount": 14,
+          "card": "af37_orman_okcu",
+          "kind": "af285Physical"
+        }
+      ],
+      "hp_delta": 14,
+      "profile": "frost",
+      "rig_draws": 0,
+      "atlas_draws": 9,
+      "reaction_ticks": 9,
+      "max_lean_degrees": 8.8
+    },
+    {
+      "case": "4-ally-normal",
+      "victim": "af37_agir_zirhli",
+      "real_hits": [
+        {
+          "time": 11.039999999999978,
+          "amount": 24,
+          "card": "afn_sicrayan_kocbasi",
+          "kind": "af285Physical"
+        }
+      ],
+      "hp_delta": 24,
+      "profile": "slam",
+      "rig_draws": 10,
+      "atlas_draws": 0,
+      "reaction_ticks": 10,
+      "max_lean_degrees": 15.93
+    },
+    {
+      "case": "4-enemy-normal",
+      "victim": "afn_sicrayan_kocbasi",
+      "real_hits": [
+        {
+          "time": 11.039999999999978,
+          "amount": 30,
+          "card": "afn_sicrayan_kocbasi",
+          "kind": "af285Physical"
+        }
+      ],
+      "hp_delta": 30,
+      "profile": "slam",
+      "rig_draws": 0,
+      "atlas_draws": 9,
+      "reaction_ticks": 10,
+      "max_lean_degrees": 15.93
+    },
+    {
+      "case": "2-ally-blocked",
+      "victim": "af37_agir_zirhli",
+      "real_hits": [],
+      "hp_delta": 0,
+      "profile": null,
+      "rig_draws": 0,
+      "atlas_draws": 0,
+      "reaction_ticks": 0,
+      "max_lean_degrees": 0
+    },
+    {
+      "case": "3-ally-death",
+      "victim": "af37_agir_zirhli",
+      "real_hits": [
+        {
+          "time": 10.759999999999984,
+          "amount": 1,
+          "card": "af37_orman_okcu",
+          "kind": "af285Physical"
+        }
+      ],
+      "hp_delta": 1,
+      "profile": null,
+      "rig_draws": 0,
+      "atlas_draws": 0,
+      "reaction_ticks": 0,
+      "max_lean_degrees": 0
+    }
+  ]
+}

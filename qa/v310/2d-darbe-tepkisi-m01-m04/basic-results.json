@@ -1,0 +1,48 @@
+[
+  {
+    "case": "1-ally-basic",
+    "hits": [
+      {
+        "time": 10.199999999999996,
+        "amount": 17,
+        "card": "af37_kilicli_asker",
+        "kind": "hit"
+      },
+      {
+        "time": 11.199999999999974,
+        "amount": 17,
+        "card": "af37_kilicli_asker",
+        "kind": "hit"
+      }
+    ],
+    "profile": "slash",
+    "recoil_render": [
+      12,
+      0
+    ],
+    "errors": []
+  },
+  {
+    "case": "3-enemy-basic",
+    "hits": [
+      {
+        "time": 10.359999999999992,
+        "amount": 21,
+        "card": "af37_orman_okcu",
+        "kind": "hit"
+      },
+      {
+        "time": 11.39999999999997,
+        "amount": 21,
+        "card": "af37_orman_okcu",
+        "kind": "hit"
+      }
+    ],
+    "profile": "arrow",
+    "recoil_render": [
+      0,
+      10
+    ],
+    "errors": []
+  }
+]
