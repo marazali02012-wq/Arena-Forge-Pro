@@ -1,0 +1,585 @@
+{
+  "baseline_commit": "e19bc23033c7a80d22f2b4ec084283a6674b4b91",
+  "base_sha256": "a7b255b92b5cbe92b54bb7213f8061074b0a5d784581ba4a834dc1ad1e26efbf",
+  "candidate_sha256": "7720dfb78929ae6d4182e35bce3c0aef8bf07c04e4f180097e68de8697c65f6a",
+  "battles": [
+    {
+      "match": "740-ally-0",
+      "steps": 106,
+      "skill": [
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9982,
+          "after": 9976,
+          "targetClip": "chest",
+          "targetTorsoRadians": -0.27072194108205216,
+          "targetHeadRadians": -0.48887797127595284,
+          "actualGrip": {
+            "weight": 1,
+            "gap": 1.2365480352981723e-05,
+            "theta": 0.11326837779592804,
+            "x": 150.57650184631348,
+            "y": 129.05159854888916,
+            "lean": 0.1800272216847111
+          }
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9976,
+          "after": 9972,
+          "targetClip": "head",
+          "targetTorsoRadians": 0.013298196122419762,
+          "targetHeadRadians": -0.4668171190924879,
+          "actualGrip": {
+            "weight": 1,
+            "gap": 1.824894072016684e-05,
+            "theta": -0.05954190743178637,
+            "x": 152.32449340820312,
+            "y": 126.27461910247803,
+            "lean": 0.2617993877991494
+          }
+        }
+      ],
+      "pageErrors": [],
+      "tickErrors": 0,
+      "maxGripGapPx": 3.579530006317446,
+      "sameMechanics": true,
+      "negativeNewGoldStrokes": 0
+    },
+    {
+      "match": "740-enemy-0",
+      "steps": 106,
+      "skill": [
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9983,
+          "after": 9977,
+          "targetClip": "chest",
+          "targetTorsoRadians": -0.26916570540564727,
+          "targetHeadRadians": -0.4899674586470747,
+          "actualGrip": {
+            "weight": 1,
+            "gap": 1.2365480352981723e-05,
+            "theta": 0.11326837779592804,
+            "x": 150.57650184631348,
+            "y": 129.05159854888916,
+            "lean": 0.1800272216847111
+          }
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9977,
+          "after": 9973,
+          "targetClip": "head",
+          "targetTorsoRadians": 0.014860393955784507,
+          "targetHeadRadians": -0.46791071041619176,
+          "actualGrip": {
+            "weight": 1,
+            "gap": 1.824894072016684e-05,
+            "theta": -0.05954190743178637,
+            "x": 152.32449340820312,
+            "y": 126.27461910247803,
+            "lean": 0.2617993877991494
+          }
+        }
+      ],
+      "pageErrors": [],
+      "tickErrors": 0,
+      "maxGripGapPx": 3.579434019605587,
+      "sameMechanics": true,
+      "negativeNewGoldStrokes": 0
+    },
+    {
+      "match": "740-ally-1",
+      "steps": 106,
+      "skill": [
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9982,
+          "after": 9976,
+          "targetClip": "chest",
+          "targetTorsoRadians": -0.2772713487446858,
+          "targetHeadRadians": -0.48429338591210935,
+          "actualGrip": {
+            "weight": 1,
+            "gap": 1.2365480352981723e-05,
+            "theta": 0.11326837779592804,
+            "x": 150.57650184631348,
+            "y": 129.05159854888916,
+            "lean": 0.1800272216847111
+          }
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9976,
+          "after": 9972,
+          "targetClip": "head",
+          "targetTorsoRadians": 0.0098784062285875,
+          "targetHeadRadians": -0.4644232661668053,
+          "actualGrip": {
+            "weight": 1,
+            "gap": 1.824894072016684e-05,
+            "theta": -0.05954190743178637,
+            "x": 152.32449340820312,
+            "y": 126.27461910247803,
+            "lean": 0.2617993877991494
+          }
+        }
+      ],
+      "pageErrors": [],
+      "tickErrors": 0,
+      "maxGripGapPx": 3.5794653787271864,
+      "sameMechanics": true,
+      "negativeNewGoldStrokes": 0
+    },
+    {
+      "match": "740-enemy-1",
+      "steps": 106,
+      "skill": [
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9983,
+          "after": 9977,
+          "targetClip": "chest",
+          "targetTorsoRadians": -0.2789458525649667,
+          "targetHeadRadians": -0.4831213556355511,
+          "actualGrip": {
+            "weight": 1,
+            "gap": 1.2365480352981723e-05,
+            "theta": 0.11326837779592804,
+            "x": 150.57650184631348,
+            "y": 129.05159854888916,
+            "lean": 0.1800272216847111
+          }
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9977,
+          "after": 9973,
+          "targetClip": "head",
+          "targetTorsoRadians": 0.0077373525443703225,
+          "targetHeadRadians": -0.4629245814282018,
+          "actualGrip": {
+            "weight": 1,
+            "gap": 1.824894072016684e-05,
+            "theta": -0.05954190743178637,
+            "x": 152.32449340820312,
+            "y": 126.27461910247803,
+            "lean": 0.2617993877991494
+          }
+        }
+      ],
+      "pageErrors": [],
+      "tickErrors": 0,
+      "maxGripGapPx": 3.579451107622661,
+      "sameMechanics": true,
+      "negativeNewGoldStrokes": 0
+    },
+    {
+      "match": "740-ally-2",
+      "steps": 106,
+      "skill": [
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9982,
+          "after": 9976,
+          "targetClip": "chest",
+          "targetTorsoRadians": -0.27314782541097904,
+          "targetHeadRadians": -0.48717985224570404,
+          "actualGrip": {
+            "weight": 1,
+            "gap": 1.2365480352981723e-05,
+            "theta": 0.11326837779592804,
+            "x": 150.57650184631348,
+            "y": 129.05159854888916,
+            "lean": 0.1800272216847111
+          }
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9976,
+          "after": 9972,
+          "targetClip": "head",
+          "targetTorsoRadians": 0.010976833552551385,
+          "targetHeadRadians": -0.46519216529358,
+          "actualGrip": {
+            "weight": 1,
+            "gap": 1.824894072016684e-05,
+            "theta": -0.05954190743178637,
+            "x": 152.32449340820312,
+            "y": 126.27461910247803,
+            "lean": 0.2617993877991494
+          }
+        }
+      ],
+      "pageErrors": [],
+      "tickErrors": 0,
+      "maxGripGapPx": 3.5796379466890595,
+      "sameMechanics": true,
+      "negativeNewGoldStrokes": 0
+    },
+    {
+      "match": "740-enemy-2",
+      "steps": 106,
+      "skill": [
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9983,
+          "after": 9977,
+          "targetClip": "chest",
+          "targetTorsoRadians": -0.2784515223685462,
+          "targetHeadRadians": -0.4834673867730454,
+          "actualGrip": {
+            "weight": 1,
+            "gap": 1.2365480352981723e-05,
+            "theta": 0.11326837779592804,
+            "x": 150.57650184631348,
+            "y": 129.05159854888916,
+            "lean": 0.1800272216847111
+          }
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9977,
+          "after": 9973,
+          "targetClip": "head",
+          "targetTorsoRadians": 0.00841206627831651,
+          "targetHeadRadians": -0.46339688104196414,
+          "actualGrip": {
+            "weight": 1,
+            "gap": 1.824894072016684e-05,
+            "theta": -0.05954190743178637,
+            "x": 152.32449340820312,
+            "y": 126.27461910247803,
+            "lean": 0.2617993877991494
+          }
+        }
+      ],
+      "pageErrors": [],
+      "tickErrors": 0,
+      "maxGripGapPx": 3.5794982839603433,
+      "sameMechanics": true,
+      "negativeNewGoldStrokes": 0
+    },
+    {
+      "match": "800-ally-1",
+      "steps": 106,
+      "skill": [
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9982,
+          "after": 9976,
+          "targetClip": "chest",
+          "targetTorsoRadians": -0.2753464187031497,
+          "targetHeadRadians": -0.4856408369411846,
+          "actualGrip": {
+            "weight": 1,
+            "gap": 1.2365480352981723e-05,
+            "theta": 0.11326837779592804,
+            "x": 150.57650184631348,
+            "y": 129.05159854888916,
+            "lean": 0.1800272216847111
+          }
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9976,
+          "after": 9972,
+          "targetClip": "head",
+          "targetTorsoRadians": 0.01206826200396875,
+          "targetHeadRadians": -0.46595616520957217,
+          "actualGrip": {
+            "weight": 1,
+            "gap": 1.824894072016684e-05,
+            "theta": -0.05954190743178637,
+            "x": 152.32449340820312,
+            "y": 126.27461910247803,
+            "lean": 0.2617993877991494
+          }
+        }
+      ],
+      "pageErrors": [],
+      "tickErrors": 0,
+      "maxGripGapPx": 3.5795046353422095,
+      "sameMechanics": true,
+      "negativeNewGoldStrokes": 0
+    },
+    {
+      "match": "800-enemy-1",
+      "steps": 106,
+      "skill": [
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9983,
+          "after": 9977,
+          "targetClip": "chest",
+          "targetTorsoRadians": -0.2652642874805528,
+          "targetHeadRadians": -0.4926984511946408,
+          "actualGrip": {
+            "weight": 1,
+            "gap": 1.2365480352981723e-05,
+            "theta": 0.11326837779592804,
+            "x": 150.57650184631348,
+            "y": 129.05159854888916,
+            "lean": 0.1800272216847111
+          }
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9977,
+          "after": 9973,
+          "targetClip": "head",
+          "targetTorsoRadians": 0.021744479421962917,
+          "targetHeadRadians": -0.47272957024251666,
+          "actualGrip": {
+            "weight": 1,
+            "gap": 1.824894072016684e-05,
+            "theta": -0.05954190743178637,
+            "x": 152.32449340820312,
+            "y": 126.27461910247803,
+            "lean": 0.2617993877991494
+          }
+        }
+      ],
+      "pageErrors": [],
+      "tickErrors": 0,
+      "maxGripGapPx": 3.579557782189596,
+      "sameMechanics": true,
+      "negativeNewGoldStrokes": 0
+    }
+  ],
+  "negatives": [
+    {
+      "mode": "kill",
+      "steps": 120,
+      "lastHp": 0,
+      "skill": [
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 1,
+          "after": 0
+        }
+      ],
+      "recordedReactions": [],
+      "newDeath": true,
+      "errors": []
+    },
+    {
+      "mode": "shield",
+      "steps": 120,
+      "lastHp": 9991,
+      "skill": [
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9991,
+          "after": 9991
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9991,
+          "after": 9991
+        }
+      ],
+      "recordedReactions": [],
+      "newDeath": false,
+      "errors": []
+    },
+    {
+      "mode": "cancel",
+      "steps": 120,
+      "lastHp": 9972,
+      "skill": [],
+      "recordedReactions": [],
+      "newDeath": false,
+      "errors": []
+    }
+  ],
+  "repeats": {
+    "base": [
+      {
+        "starts": [
+          13.239999999999931,
+          18.03999999999983,
+          22.839999999999726
+        ],
+        "phases": [
+          1,
+          2,
+          3,
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          2,
+          3,
+          0
+        ],
+        "hits": [
+          {
+            "kind": "skill",
+            "actor": 0,
+            "time": 13.71999999999992,
+            "before": 9982,
+            "after": 9976
+          },
+          {
+            "kind": "skill",
+            "actor": 1,
+            "time": 13.839999999999918,
+            "before": 9976,
+            "after": 9972
+          },
+          {
+            "kind": "skill",
+            "actor": 0,
+            "time": 18.51999999999982,
+            "before": 9897,
+            "after": 9891
+          },
+          {
+            "kind": "skill",
+            "actor": 1,
+            "time": 18.639999999999816,
+            "before": 9883,
+            "after": 9879
+          },
+          {
+            "kind": "skill",
+            "actor": 0,
+            "time": 23.319999999999716,
+            "before": 9803,
+            "after": 9797
+          },
+          {
+            "kind": "skill",
+            "actor": 1,
+            "time": 23.439999999999714,
+            "before": 9797,
+            "after": 9793
+          }
+        ],
+        "errors": 0
+      },
+      {
+        "starts": [],
+        "phases": [],
+        "hits": [],
+        "errors": 0
+      }
+    ],
+    "candidate": [
+      {
+        "starts": [
+          13.239999999999931,
+          18.03999999999983,
+          22.839999999999726
+        ],
+        "phases": [
+          1,
+          2,
+          3,
+          0,
+          1,
+          2,
+          3,
+          0,
+          1,
+          2,
+          3,
+          0
+        ],
+        "hits": [
+          {
+            "kind": "skill",
+            "actor": 0,
+            "time": 13.71999999999992,
+            "before": 9982,
+            "after": 9976
+          },
+          {
+            "kind": "skill",
+            "actor": 1,
+            "time": 13.839999999999918,
+            "before": 9976,
+            "after": 9972
+          },
+          {
+            "kind": "skill",
+            "actor": 0,
+            "time": 18.51999999999982,
+            "before": 9897,
+            "after": 9891
+          },
+          {
+            "kind": "skill",
+            "actor": 1,
+            "time": 18.639999999999816,
+            "before": 9883,
+            "after": 9879
+          },
+          {
+            "kind": "skill",
+            "actor": 0,
+            "time": 23.319999999999716,
+            "before": 9803,
+            "after": 9797
+          },
+          {
+            "kind": "skill",
+            "actor": 1,
+            "time": 23.439999999999714,
+            "before": 9797,
+            "after": 9793
+          }
+        ],
+        "errors": 0
+      },
+      {
+        "starts": [],
+        "phases": [],
+        "hits": [],
+        "errors": 0
+      }
+    ]
+  }
+}
