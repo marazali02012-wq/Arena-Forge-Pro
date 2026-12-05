@@ -1,0 +1,72 @@
+# Arena Forge · 59 minyonun aynı yöntemle görsel denetimi
+
+Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** Önce M1–M3 yerel adayları, sırada M04 Sıçrayan Koçbaşı. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
+
+1. Önce eski normal ve özel eylemi gerçek oyun ekranında kaydet: hazırlık, yol, temas; destek için alan/koruma bitişi. Ortak giriş efekti iyi okunuyorsa koru.
+2. Tek fark oynanıştan gelsin: ağır vuruş yer hizasında, mermi yönlü ve ince, alan saldırısı gerçek sınırda, destek görünümü hasar patlamasına benzemesin. Görsel özgün olmalı; her minyonun rolü ve mevcut yeteneğine bağlanır.
+3. Adayı iki takımda küçük ekranda eskiyle karşılaştır; gerçek olay aynı anda ve aynı hedefte olsun. Yeni efekt okunmayı iyileştirmiyorsa eski kalır. Gerekirse özgün 3D geometriyi hafif atlas olarak kullan; aynı hareket/efekti toplu kopyalama.
+4. Önceki oynanış, 59 mezar taşı ve güvenli geri dönüş korunur. Yerel oyun, online ve fiziksel Android ayrı statülerdir.
+
+[Heroic savaş animasyonu](https://www.behance.net/gallery/82615421/Heroic-Magic-Duel-UI) ve [Riot VFX okunurluğu](https://www.riotgames.com/en/artedu/visual-effects) referans, varlık kaynağı değil. Sıra eski proje listesiyle, kart kimliği ve gerçekten yüklenen motor rolleri `audit.cjs` çıktısıyla çapraz eşlendi.
+
+| Sıra | Minyon | Normal hareket türü | Özel yetenek | Görsel durum |
+|---|---|---|---|---|
+| M01 | Kılıçlı Asker | slash | Yan Yana | Vuruş/özel/giriş yerel; mezar |
+| M02 | Ağır Zırhlı | bash | Çelik Siper | Vuruş/özel/kalkan yerel; giriş ortak, mezar |
+| M03 | Orman Okçusu | bow | Donduran Ok | Normal ve özel ok yerel; giriş ortak, mezar |
+| M04 | Sıçrayan Koçbaşı | bash | Koçbaşı İnişi | Sırada; gerçek iniş ve normal vuruş kıyası |
+| M05 | Alize Bıçaklı | stab | Rüzgâr Kesiği | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M06 | Bulut Dalgıcı | stab | Bulut Dalışı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M07 | Toprak Yarıcı | smash | Toprak Çıkışı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M08 | Gölge Suikastçı | stab | Gölge Kesiği | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M09 | Cüce Savaşçı | smash | Kısa Çekiç | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M10 | Kızıl Düellocu | slash | Düello İmzası | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M11 | Dövüş Ustası | slash | Asa Karşılığı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M12 | Mızrak Ustası | thrust | İkinci Basış | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M13 | Elit Kadın Savaşçı | slash | Orak Geçidi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M14 | Samuray | slash | Karşı Kesik | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M15 | Ork Savaşçı | smash | Omuz Darbesi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M16 | İskelet Savaşçı | slash | Son Kemik | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M17 | İskelet Kalkanlı | bash | Kemik Duvarı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M18 | Buz Şövalyesi | slash | Kar Hattı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M19 | Buz Muhafızı | slash | Buz Siperi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M20 | Alev Bekçisi | punch | Köz Zırhı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M21 | Altın Muhafız | slash | Altın Nöbet | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M22 | Ayaz Kalkanlısı | slash | Ayaz Kabuğu | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M23 | Kehribar Şövalye | slash | Kehribar Muhafaza | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M24 | Kutup Kırıcısı | smash | Kutup Çatlağı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M25 | Ocak Dövücüsü | smash | Ocak Kıvılcımı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M26 | Taş Devi | smash | Yer Sarsıntısı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M27 | Kristal Golem | smash | Kristal Kabuk | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M28 | Lav Golemi | smash | Lav Havuzu | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M29 | Kök Titanı | smash | Kök Kuşatması | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M30 | Ateş Elementali | punch | Alev Dalgası | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M31 | Buz Elementali | punch | Kırılgan Buz | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M32 | Keşifçi | bow | İz Oku | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M33 | Arbaletçi | bow | Çifte Nişan | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M34 | Mühendis Nişancı | bullet | Zırh Delen Mermi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M35 | Savaş Mühendisi | shell | Patlayıcı Mermi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M36 | Alev Silahçısı | cast | Köz Yelpazesi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M37 | El Arabalı Topçu | shell | Ağır Top Atışı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M38 | Donuk Mızrakçı | thrust | Delen Buz Mızrağı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M39 | Büyücü | cast | Büyü Mührü | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M40 | Mavi Büyücü | cast | İkiz Kıvılcım | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M41 | Ateş Büyücüsü | cast | Kor Çemberi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M42 | Gece Büyücüsü | cast | Kesilen Soluk | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M43 | Işık Şifacısı | cast | İlk Işık | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M44 | Nekromancı | cast | Ruh Payı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M45 | Ruh Çağırıcı | cast | Ruh Askerleri | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M46 | Zehirci | cast | Zehir Şişesi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M47 | Orman Ruhu | punch | Taze Filiz | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M48 | Gölge Avcı | stab | Yaranın Peşinde | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M49 | Fırtına Bağlayıcı | cast | Zincir Yıldırım | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M50 | Buz Zurnacısı | cast | Ayaz Ezgisi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M51 | Kar Fenercisi | cast | Kar Feneri | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M52 | Kapı Ustası | slash | Kapı Tamiri | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M53 | Kırağı Dokuyucusu | cast | Kırağı Düğümü | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M54 | Kırık Kuklacı | cast | Kırık İp | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M55 | Kırık Saat Efendisi | cast | Kırık Saat Alanı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M56 | Mantar Davulcusu | punch | Spor Ritmi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M57 | Sedef Pervane | slash | Sedef Saptırması | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M58 | Gece Yırtıcısı | claw | Gölge Çenesi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M59 | Zincir Kıran | thrust | Zincir Kancası | Yalnız tanım eşlendi; gerçek görsel denetim bekler |

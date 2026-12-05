@@ -1,0 +1,1765 @@
+[
+  {
+    "order": "M01",
+    "id": "af37_kilicli_asker",
+    "name": "Kılıçlı Asker",
+    "role": "savaşçı",
+    "delivery": "melee",
+    "normal": "slash",
+    "ability": "Yan Yana",
+    "wind": 0.24,
+    "cast": 0.23,
+    "rec": 0.24,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "bone_wall",
+          "active": false
+        },
+        {
+          "key": "bone_wall",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [],
+    "originalMovementIdea": "Kalkan önde adım, çapraz kılıç savuruşu, iki askerin sırayla vuruşu"
+  },
+  {
+    "order": "M02",
+    "id": "af37_agir_zirhli",
+    "name": "Ağır Zırhlı",
+    "role": "tank",
+    "delivery": "melee",
+    "normal": "bash",
+    "ability": "Çelik Siper",
+    "wind": 0.48,
+    "cast": 0.14,
+    "rec": 0.32,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "steel_slam",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 1,
+        "an": "ground",
+        "at": "tgt",
+        "when": "impact",
+        "w": 1.6,
+        "life": 0.9
+      }
+    ],
+    "originalMovementIdea": "Ağır adım, kalkanla itiş, yere kalkan çakma"
+  },
+  {
+    "order": "M03",
+    "id": "af37_orman_okcu",
+    "name": "Orman Okçusu",
+    "role": "menzilli",
+    "delivery": "bow",
+    "normal": "bow",
+    "ability": "Donduran Ok",
+    "wind": 0.27,
+    "cast": 0.35,
+    "rec": 0.2,
+    "events": {
+      "wind": [],
+      "cast": [
+        {
+          "key": "scout_arrow",
+          "active": false
+        }
+      ],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 20,
+        "an": "center",
+        "at": "tgt",
+        "when": "impact",
+        "w": 1.2,
+        "life": 0.8
+      }
+    ],
+    "originalMovementIdea": "Yayı germe, ok bırakma, buzlu ok ve isabet"
+  },
+  {
+    "order": "M04",
+    "id": "afn_sicrayan_kocbasi",
+    "name": "Sıçrayan Koçbaşı",
+    "role": "alan",
+    "delivery": "melee",
+    "normal": "bash",
+    "ability": "Koçbaşı İnişi",
+    "wind": 0.35,
+    "cast": 0.52,
+    "rec": 0.33,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [],
+    "originalMovementIdea": "Çömelme, sıçrama, inişte koç darbesi ve yer çatlağı"
+  },
+  {
+    "order": "M05",
+    "id": "afn_alize_bicakli",
+    "name": "Alize Bıçaklı",
+    "role": "suikastçı",
+    "delivery": "melee",
+    "normal": "stab",
+    "ability": "Rüzgâr Kesiği",
+    "wind": 0.29,
+    "cast": 0.2,
+    "rec": 0.26,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "shadow_dash",
+          "active": true
+        }
+      ]
+    },
+    "atlas": [],
+    "originalMovementIdea": "Hızlı çapraz kesik ve mevcut geçiş yeteneğinde dönüşlü savuruş"
+  },
+  {
+    "order": "M06",
+    "id": "afn_bulut_dalgici",
+    "name": "Bulut Dalgıcı",
+    "role": "suikastçı",
+    "delivery": "melee",
+    "normal": "stab",
+    "ability": "Bulut Dalışı",
+    "wind": 0.32,
+    "cast": 0.58,
+    "rec": 0.3,
+    "events": {
+      "wind": [],
+      "cast": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 12,
+        "an": "ground",
+        "at": "tgt",
+        "when": "impact",
+        "w": 1.8,
+        "life": 0.8,
+        "dir": 1
+      }
+    ],
+    "originalMovementIdea": "Havaya çıkış, dalış, iniş ve toparlanma"
+  },
+  {
+    "order": "M07",
+    "id": "afn_toprak_yarici",
+    "name": "Toprak Yarıcı",
+    "role": "alan",
+    "delivery": "melee",
+    "normal": "smash",
+    "ability": "Toprak Çıkışı",
+    "wind": 0.36,
+    "cast": 0.63,
+    "rec": 0.29,
+    "events": {
+      "wind": [],
+      "cast": [
+        {
+          "key": "tunnel_dirt",
+          "active": false
+        }
+      ],
+      "impact": []
+    },
+    "atlas": [],
+    "originalMovementIdea": "Toprağa gömülme, yeraltı izi, çıkış ve darbe"
+  },
+  {
+    "order": "M08",
+    "id": "af37_golge_suikastci",
+    "name": "Gölge Suikastçı",
+    "role": "suikastçı",
+    "delivery": "melee",
+    "normal": "stab",
+    "ability": "Gölge Kesiği",
+    "wind": 0.3,
+    "cast": 0.16,
+    "rec": 0.26,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "shadow_dash",
+          "active": true
+        }
+      ]
+    },
+    "atlas": [],
+    "originalMovementIdea": "Çömelme, gölge atlayışı ve X kesik"
+  },
+  {
+    "order": "M09",
+    "id": "af37_cuce_savasci",
+    "name": "Cüce Savaşçı",
+    "role": "tank",
+    "delivery": "melee",
+    "normal": "smash",
+    "ability": "Kısa Çekiç",
+    "wind": 0.42,
+    "cast": 0.12,
+    "rec": 0.32,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "hammer_smash",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 8,
+        "an": "ground",
+        "at": "tgt",
+        "when": "impact",
+        "w": 1.8,
+        "life": 0.85
+      }
+    ],
+    "originalMovementIdea": "Çekici baş üstüne kaldırıp indirme"
+  },
+  {
+    "order": "M10",
+    "id": "af37_kizil_duellocu",
+    "name": "Kızıl Düellocu",
+    "role": "savaşçı",
+    "delivery": "melee",
+    "normal": "slash",
+    "ability": "Düello İmzası",
+    "wind": 0.28,
+    "cast": 0.16,
+    "rec": 0.24,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 7,
+        "an": "center",
+        "at": "tgt",
+        "when": "impact",
+        "w": 1.35,
+        "life": 0.75
+      }
+    ],
+    "originalMovementIdea": "Eskrim duruşu, kısa hamle, geri toparlanma"
+  },
+  {
+    "order": "M11",
+    "id": "af37_dovus_ustasi",
+    "name": "Dövüş Ustası",
+    "role": "hızlı savaşçı",
+    "delivery": "melee",
+    "normal": "slash",
+    "ability": "Asa Karşılığı",
+    "wind": 0.3,
+    "cast": 0.12,
+    "rec": 0.25,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "counter_strike",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [],
+    "originalMovementIdea": "Asa savunması, savuşturma ve karşı vuruş"
+  },
+  {
+    "order": "M12",
+    "id": "af37_dovus_ustasi_ii",
+    "name": "Mızrak Ustası",
+    "role": "savaşçı",
+    "delivery": "melee",
+    "normal": "thrust",
+    "ability": "İkinci Basış",
+    "wind": 0.38,
+    "cast": 0.14,
+    "rec": 0.28,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "spear_pierce",
+          "active": false
+        },
+        {
+          "key": "spear_pierce",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [],
+    "originalMovementIdea": "İki ayrı mızrak saplama ve ikinci vuruş tepkisi"
+  },
+  {
+    "order": "M13",
+    "id": "af37_elit_kadin_savasci",
+    "name": "Elit Kadın Savaşçı",
+    "role": "savaşçı",
+    "delivery": "melee",
+    "normal": "slash",
+    "ability": "Orak Geçidi",
+    "wind": 0.38,
+    "cast": 0.16,
+    "rec": 0.28,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "scythe_arc",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [],
+    "originalMovementIdea": "Gövde dönüşlü geniş balta savuruşu"
+  },
+  {
+    "order": "M14",
+    "id": "af37_samuray",
+    "name": "Samuray",
+    "role": "savaşçı",
+    "delivery": "melee",
+    "normal": "slash",
+    "ability": "Karşı Kesik",
+    "wind": 0.25,
+    "cast": 0.16,
+    "rec": 0.21,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 15,
+        "an": "center",
+        "at": "self",
+        "when": "impact",
+        "w": 1.5,
+        "life": 0.9,
+        "dir": 1
+      }
+    ],
+    "originalMovementIdea": "Bekleme, kılıçla savuşturma, hızlı karşı kesik"
+  },
+  {
+    "order": "M15",
+    "id": "af37_ork_savasci",
+    "name": "Ork Savaşçı",
+    "role": "savaşçı",
+    "delivery": "melee",
+    "normal": "smash",
+    "ability": "Omuz Darbesi",
+    "wind": 0.31,
+    "cast": 0.29,
+    "rec": 0.26,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [],
+    "originalMovementIdea": "Güçlü koşu, omuz hamlesi ve geri itme"
+  },
+  {
+    "order": "M16",
+    "id": "af37_iskelet_savasci",
+    "name": "İskelet Savaşçı",
+    "role": "savaşçı",
+    "delivery": "melee",
+    "normal": "slash",
+    "ability": "Son Kemik",
+    "wind": 0,
+    "cast": 0,
+    "rec": 0,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": []
+    },
+    "atlas": [],
+    "originalMovementIdea": "Kemikli yürüyüş, kılıç darbesi ve son ölüm vuruşu"
+  },
+  {
+    "order": "M17",
+    "id": "af37_iskelet_kalkanli",
+    "name": "İskelet Kalkanlı",
+    "role": "tank",
+    "delivery": "melee",
+    "normal": "bash",
+    "ability": "Kemik Duvarı",
+    "wind": 0.18,
+    "cast": 0.1,
+    "rec": 0.18,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "bone_wall",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 11,
+        "an": "ground",
+        "at": "self",
+        "when": "impact",
+        "w": 1.55,
+        "life": 1.4
+      }
+    ],
+    "originalMovementIdea": "Kalkan kaldırma, blok tepkisi ve kemik dağılması"
+  },
+  {
+    "order": "M18",
+    "id": "af37_buz_sovalyesi",
+    "name": "Buz Şövalyesi",
+    "role": "tank",
+    "delivery": "melee",
+    "normal": "slash",
+    "ability": "Kar Hattı",
+    "wind": 0.48,
+    "cast": 0.34,
+    "rec": 0.3,
+    "events": {
+      "wind": [],
+      "cast": [
+        {
+          "key": "frost_ridge",
+          "active": false
+        }
+      ],
+      "impact": []
+    },
+    "atlas": [
+      {
+        "s": 25,
+        "an": "ground",
+        "at": "front",
+        "when": "impact",
+        "w": 2.4,
+        "life": 1,
+        "dir": 1
+      }
+    ],
+    "originalMovementIdea": "Kılıcı yere sürtme ve öne buz sırtı"
+  },
+  {
+    "order": "M19",
+    "id": "af37_buz_muhafizi",
+    "name": "Buz Muhafızı",
+    "role": "tank",
+    "delivery": "melee",
+    "normal": "slash",
+    "ability": "Buz Siperi",
+    "wind": 0.4,
+    "cast": 0.14,
+    "rec": 0.3,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "ice_spikes",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 22,
+        "an": "ground",
+        "at": "self",
+        "when": "impact",
+        "w": 1.75,
+        "life": 1.5
+      }
+    ],
+    "originalMovementIdea": "Kılıcı yere saplama ve çatlayan buz kubbesi"
+  },
+  {
+    "order": "M20",
+    "id": "af37_alev_muhafizi",
+    "name": "Alev Bekçisi",
+    "role": "tank",
+    "delivery": "melee",
+    "normal": "punch",
+    "ability": "Köz Zırhı",
+    "wind": 0.42,
+    "cast": 0.12,
+    "rec": 0.34,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "ember_nova",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [],
+    "originalMovementIdea": "Zırhta köz toplama ve yakın alan patlaması"
+  },
+  {
+    "order": "M21",
+    "id": "af37_altin_muhafiz",
+    "name": "Altın Muhafız",
+    "role": "destek",
+    "delivery": "melee",
+    "normal": "slash",
+    "ability": "Altın Nöbet",
+    "wind": 0.46,
+    "cast": 0.24,
+    "rec": 0.3,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "gold_burst",
+          "active": true
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 26,
+        "an": "center",
+        "at": "tgt",
+        "when": "impact",
+        "w": 1.45,
+        "life": 1.2
+      }
+    ],
+    "originalMovementIdea": "Koruma duruşu ve dost üzerinde altın kubbe"
+  },
+  {
+    "order": "M22",
+    "id": "afn_ayaz_kalkanlisi",
+    "name": "Ayaz Kalkanlısı",
+    "role": "tank",
+    "delivery": "melee",
+    "normal": "slash",
+    "ability": "Ayaz Kabuğu",
+    "wind": 0.3,
+    "cast": 0.18,
+    "rec": 0.25,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [],
+    "originalMovementIdea": "Buz kalkanı kurma ve kırılma tepkisi"
+  },
+  {
+    "order": "M23",
+    "id": "afn_kehribar_sovalye",
+    "name": "Kehribar Şövalye",
+    "role": "tank",
+    "delivery": "melee",
+    "normal": "slash",
+    "ability": "Kehribar Muhafaza",
+    "wind": 0.34,
+    "cast": 0.25,
+    "rec": 0.23,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 6,
+        "an": "center",
+        "at": "self",
+        "when": "impact",
+        "w": 1.45,
+        "life": 1.2
+      }
+    ],
+    "originalMovementIdea": "Dost önüne geçme, koruma ve karşı darbe"
+  },
+  {
+    "order": "M24",
+    "id": "afn_kutup_kiricisi",
+    "name": "Kutup Kırıcısı",
+    "role": "savaşçı",
+    "delivery": "melee",
+    "normal": "smash",
+    "ability": "Kutup Çatlağı",
+    "wind": 0.39,
+    "cast": 0.22,
+    "rec": 0.29,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": []
+    },
+    "atlas": [],
+    "originalMovementIdea": "Ağır yere vuruş, ilerleyen buz çatlağı"
+  },
+  {
+    "order": "M25",
+    "id": "afn_ocak_dovucusu",
+    "name": "Ocak Dövücüsü",
+    "role": "destek",
+    "delivery": "melee",
+    "normal": "smash",
+    "ability": "Ocak Kıvılcımı",
+    "wind": 0.4,
+    "cast": 0.22,
+    "rec": 0.26,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": []
+    },
+    "atlas": [],
+    "originalMovementIdea": "Ağır çekiç hareketi ve güçlendirme kıvılcımı"
+  },
+  {
+    "order": "M26",
+    "id": "af37_tas_devi",
+    "name": "Taş Devi",
+    "role": "alan",
+    "delivery": "melee",
+    "normal": "smash",
+    "ability": "Yer Sarsıntısı",
+    "wind": 0.46,
+    "cast": 0.22,
+    "rec": 0.34,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": []
+    },
+    "atlas": [],
+    "originalMovementIdea": "Ağır adım, iki kol hazırlığı, yere yumruk"
+  },
+  {
+    "order": "M27",
+    "id": "af37_kristal_golem",
+    "name": "Kristal Golem",
+    "role": "tank",
+    "delivery": "melee",
+    "normal": "smash",
+    "ability": "Kristal Kabuk",
+    "wind": 0.36,
+    "cast": 0.18,
+    "rec": 0.24,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [],
+    "originalMovementIdea": "Ağır eklem hareketi ve kristal kabuk parçalanması"
+  },
+  {
+    "order": "M28",
+    "id": "af37_lav_golemi",
+    "name": "Lav Golemi",
+    "role": "alan",
+    "delivery": "melee",
+    "normal": "smash",
+    "ability": "Lav Havuzu",
+    "wind": 0.46,
+    "cast": 0.29,
+    "rec": 0.35,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "lava_pool",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 24,
+        "an": "ground",
+        "at": "tgt",
+        "when": "impact",
+        "w": 2,
+        "life": 3
+      }
+    ],
+    "originalMovementIdea": "Lavlı ağır yürüyüş ve hedef altında havuz"
+  },
+  {
+    "order": "M29",
+    "id": "afn_kok_titani",
+    "name": "Kök Titanı",
+    "role": "alan",
+    "delivery": "melee",
+    "normal": "smash",
+    "ability": "Kök Kuşatması",
+    "wind": 0.46,
+    "cast": 0.25,
+    "rec": 0.32,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": []
+    },
+    "atlas": [
+      {
+        "s": 30,
+        "an": "ground",
+        "at": "tgt",
+        "when": "impact",
+        "w": 1.7,
+        "life": 1.1
+      }
+    ],
+    "originalMovementIdea": "Kök gibi ayak basma, yerden kök yükseltme"
+  },
+  {
+    "order": "M30",
+    "id": "af37_ates_elementali",
+    "name": "Ateş Elementali",
+    "role": "savaşçı",
+    "delivery": "melee",
+    "normal": "punch",
+    "ability": "Alev Dalgası",
+    "wind": 0.45,
+    "cast": 0.36,
+    "rec": 0.3,
+    "events": {
+      "wind": [],
+      "cast": [
+        {
+          "key": "flame_wall",
+          "active": false
+        }
+      ],
+      "impact": []
+    },
+    "atlas": [
+      {
+        "s": 5,
+        "an": "ground",
+        "at": "front",
+        "when": "impact",
+        "w": 2.3,
+        "life": 1,
+        "dir": 1
+      }
+    ],
+    "originalMovementIdea": "Köz toplama, yere darbe, ilerleyen alev duvarı"
+  },
+  {
+    "order": "M31",
+    "id": "af37_buz_elementali",
+    "name": "Buz Elementali",
+    "role": "kontrol",
+    "delivery": "melee",
+    "normal": "punch",
+    "ability": "Kırılgan Buz",
+    "wind": 0.45,
+    "cast": 0.32,
+    "rec": 0.3,
+    "events": {
+      "wind": [],
+      "cast": [
+        {
+          "key": "frost_wave",
+          "active": false
+        }
+      ],
+      "impact": [
+        {
+          "key": "ice_shatter",
+          "active": false
+        },
+        {
+          "key": "ice_shatter",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 23,
+        "an": "ground",
+        "at": "tgt",
+        "when": "impact",
+        "w": 1.35,
+        "life": 1
+      }
+    ],
+    "originalMovementIdea": "Yumrukta kristal, ileri buz dalgası ve kırılma"
+  },
+  {
+    "order": "M32",
+    "id": "af37_kesifci",
+    "name": "Keşifçi",
+    "role": "menzilli",
+    "delivery": "bow",
+    "normal": "bow",
+    "ability": "İz Oku",
+    "wind": 0.18,
+    "cast": 0.27,
+    "rec": 0.19,
+    "events": {
+      "wind": [],
+      "cast": [
+        {
+          "key": "scout_arrow",
+          "active": false
+        }
+      ],
+      "impact": [
+        {
+          "key": "scout_mark",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [],
+    "originalMovementIdea": "Çevik adım, nişan, işaretli ok; grup yönü"
+  },
+  {
+    "order": "M33",
+    "id": "af37_arbaletci",
+    "name": "Arbaletçi",
+    "role": "okçu",
+    "delivery": "bow",
+    "normal": "bow",
+    "ability": "Çifte Nişan",
+    "wind": 0.56,
+    "cast": 0.17,
+    "rec": 0.26,
+    "events": {
+      "wind": [],
+      "cast": [
+        {
+          "key": "bolt",
+          "active": false
+        },
+        {
+          "key": "bolt",
+          "active": false
+        }
+      ],
+      "impact": [
+        {
+          "key": "bolt_hit",
+          "active": false
+        },
+        {
+          "key": "bolt_hit",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 14,
+        "an": "line",
+        "at": "tgt",
+        "when": "cast",
+        "w": 0,
+        "life": 0.6,
+        "dir": 1
+      }
+    ],
+    "originalMovementIdea": "Diz çökme, nişan çizgisi, iki ayrı ok ve geri tepme"
+  },
+  {
+    "order": "M34",
+    "id": "af37_muhendis_nisanci",
+    "name": "Mühendis Nişancı",
+    "role": "menzilli",
+    "delivery": "bullet",
+    "normal": "bullet",
+    "ability": "Zırh Delen Mermi",
+    "wind": 0.36,
+    "cast": 0.31,
+    "rec": 0.3,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 13,
+        "an": "line",
+        "at": "tgt",
+        "when": "cast",
+        "w": 0,
+        "life": 0.6,
+        "dir": 1
+      }
+    ],
+    "originalMovementIdea": "Omuzlama, nişan, namlu geri tepmesi"
+  },
+  {
+    "order": "M35",
+    "id": "af37_savas_muhendisi",
+    "name": "Savaş Mühendisi",
+    "role": "alan",
+    "delivery": "shell",
+    "normal": "shell",
+    "ability": "Patlayıcı Mermi",
+    "wind": 0.39,
+    "cast": 0.46,
+    "rec": 0.28,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 3,
+        "an": "line",
+        "at": "tgt",
+        "when": "cast",
+        "w": 0,
+        "life": 0.55,
+        "dir": 1
+      },
+      {
+        "s": 33,
+        "an": "ground",
+        "at": "land",
+        "when": "impact",
+        "w": 1.5,
+        "life": 0.8,
+        "dir": 1
+      }
+    ],
+    "originalMovementIdea": "Silah hazırlama, patlayıcı mermi ve alan isabeti"
+  },
+  {
+    "order": "M36",
+    "id": "af37_alev_silahcisi",
+    "name": "Alev Silahçısı",
+    "role": "menzilli",
+    "delivery": "cast",
+    "normal": "cast",
+    "ability": "Köz Yelpazesi",
+    "wind": 0.38,
+    "cast": 0.52,
+    "rec": 0.28,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "scorch",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [],
+    "originalMovementIdea": "Ayak sabitleme, silah ısınması ve alev püskürtme"
+  },
+  {
+    "order": "M37",
+    "id": "afn_el_arabali_topcu",
+    "name": "El Arabalı Topçu",
+    "role": "alan",
+    "delivery": "shell",
+    "normal": "shell",
+    "ability": "Ağır Top Atışı",
+    "wind": 0.43,
+    "cast": 0.55,
+    "rec": 0.33,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 10,
+        "an": "line",
+        "at": "tgt",
+        "when": "cast",
+        "w": 0,
+        "life": 0.7,
+        "dir": 1
+      }
+    ],
+    "originalMovementIdea": "Top arabası teker hareketi, geri tepme ve yay çizerek giden mermi"
+  },
+  {
+    "order": "M38",
+    "id": "afn_donuk_mizrakci",
+    "name": "Donuk Mızrakçı",
+    "role": "menzilli",
+    "delivery": "melee",
+    "normal": "thrust",
+    "ability": "Delen Buz Mızrağı",
+    "wind": 0.36,
+    "cast": 0.38,
+    "rec": 0.24,
+    "events": {
+      "wind": [],
+      "cast": [
+        {
+          "key": "scout_arrow",
+          "active": false
+        }
+      ],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 19,
+        "an": "line",
+        "at": "tgt",
+        "when": "cast",
+        "w": 0,
+        "life": 0.56,
+        "dir": 1
+      },
+      {
+        "s": 32,
+        "an": "ground",
+        "at": "tgt",
+        "when": "impact",
+        "w": 1.4,
+        "life": 0.9
+      }
+    ],
+    "originalMovementIdea": "Mızrak germe, fırlatma ve iki gerçek isabet"
+  },
+  {
+    "order": "M39",
+    "id": "mage",
+    "name": "Büyücü",
+    "role": "menzilli",
+    "delivery": "cast",
+    "normal": "cast",
+    "ability": "Büyü Mührü",
+    "wind": 0.4,
+    "cast": 0.34,
+    "rec": 0.25,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "arcane_seal",
+          "active": false
+        },
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 29,
+        "an": "ground",
+        "at": "tgt",
+        "when": "impact",
+        "w": 1.8,
+        "life": 1
+      }
+    ],
+    "originalMovementIdea": "Asa/el hazırlığı, mühür ve büyü darbesi"
+  },
+  {
+    "order": "M40",
+    "id": "af37_mavi_buyucu",
+    "name": "Mavi Büyücü",
+    "role": "menzilli",
+    "delivery": "cast",
+    "normal": "cast",
+    "ability": "İkiz Kıvılcım",
+    "wind": 0.38,
+    "cast": 0.36,
+    "rec": 0.23,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": []
+    },
+    "atlas": [
+      {
+        "s": 21,
+        "an": "center",
+        "at": "tgt",
+        "when": "impact",
+        "w": 1.25,
+        "life": 0.8
+      }
+    ],
+    "originalMovementIdea": "İki farklı salım hareketi ve iki mermi izi"
+  },
+  {
+    "order": "M41",
+    "id": "af37_ates_buyucusu",
+    "name": "Ateş Büyücüsü",
+    "role": "büyücü",
+    "delivery": "cast",
+    "normal": "cast",
+    "ability": "Kor Çemberi",
+    "wind": 0.42,
+    "cast": 0.38,
+    "rec": 0.26,
+    "events": {
+      "wind": [],
+      "cast": [
+        {
+          "key": "fireball",
+          "active": true
+        }
+      ],
+      "impact": [
+        {
+          "key": "ember_ring",
+          "active": false
+        },
+        {
+          "key": "fire_pillar",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 4,
+        "an": "ground",
+        "at": "tgt",
+        "when": "impact",
+        "w": 2,
+        "life": 1
+      }
+    ],
+    "originalMovementIdea": "Avuçta ateş, fırlatma, çember ve gecikmeli patlama"
+  },
+  {
+    "order": "M42",
+    "id": "af37_golge_buyucusu",
+    "name": "Gece Büyücüsü",
+    "role": "büyücü",
+    "delivery": "cast",
+    "normal": "cast",
+    "ability": "Kesilen Soluk",
+    "wind": 0.45,
+    "cast": 0.36,
+    "rec": 0.26,
+    "events": {
+      "wind": [],
+      "cast": [
+        {
+          "key": "shadow_orb",
+          "active": true
+        }
+      ],
+      "impact": []
+    },
+    "atlas": [],
+    "originalMovementIdea": "Kürede gölge toplama ve hedefe karanlık mermi"
+  },
+  {
+    "order": "M43",
+    "id": "af37_isik_sifacisi",
+    "name": "Işık Şifacısı",
+    "role": "destek",
+    "delivery": "cast",
+    "normal": "cast",
+    "ability": "İlk Işık",
+    "wind": 0.45,
+    "cast": 0.25,
+    "rec": 0.28,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": []
+    },
+    "atlas": [],
+    "originalMovementIdea": "Asa kaldırma, dost üzerinde ışık ve şifa"
+  },
+  {
+    "order": "M44",
+    "id": "af37_nekromanci",
+    "name": "Nekromancı",
+    "role": "destek",
+    "delivery": "cast",
+    "normal": "cast",
+    "ability": "Ruh Payı",
+    "wind": 0.43,
+    "cast": 0.34,
+    "rec": 0.23,
+    "events": {
+      "wind": [],
+      "cast": [
+        {
+          "key": "ability_bolt",
+          "active": false
+        }
+      ],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 0,
+        "an": "ground",
+        "at": "self",
+        "when": "impact",
+        "w": 1.7,
+        "life": 1
+      }
+    ],
+    "originalMovementIdea": "Ruh çekme, şifa veya çağırma animasyonu"
+  },
+  {
+    "order": "M45",
+    "id": "af37_ruh_cagirici",
+    "name": "Ruh Çağırıcı",
+    "role": "destek",
+    "delivery": "cast",
+    "normal": "cast",
+    "ability": "Ruh Askerleri",
+    "wind": 0.5,
+    "cast": 0.28,
+    "rec": 0.3,
+    "events": {
+      "wind": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ],
+      "cast": [],
+      "impact": []
+    },
+    "atlas": [],
+    "originalMovementIdea": "Çağırma hareketi ve ruh askerlerinin belirmesi"
+  },
+  {
+    "order": "M46",
+    "id": "af37_zehirci",
+    "name": "Zehirci",
+    "role": "menzilli",
+    "delivery": "cast",
+    "normal": "cast",
+    "ability": "Zehir Şişesi",
+    "wind": 0.31,
+    "cast": 0.4,
+    "rec": 0.25,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": []
+    },
+    "atlas": [],
+    "originalMovementIdea": "Şişeyi kaldırma, atma, isabet ve zehir etkisi"
+  },
+  {
+    "order": "M47",
+    "id": "af37_orman_ruhu",
+    "name": "Orman Ruhu",
+    "role": "destek",
+    "delivery": "melee",
+    "normal": "punch",
+    "ability": "Taze Filiz",
+    "wind": 0.5,
+    "cast": 0.22,
+    "rec": 0.3,
+    "events": {
+      "wind": [
+        {
+          "key": "vine_sprout",
+          "active": true
+        }
+      ],
+      "cast": [],
+      "impact": []
+    },
+    "atlas": [],
+    "originalMovementIdea": "Kök/filiz hareketi ve dostta şifa sarmaşığı"
+  },
+  {
+    "order": "M48",
+    "id": "af37_golge_avcisi",
+    "name": "Gölge Avcı",
+    "role": "suikastçı",
+    "delivery": "melee",
+    "normal": "stab",
+    "ability": "Yaranın Peşinde",
+    "wind": 0.34,
+    "cast": 0.18,
+    "rec": 0.26,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "shadow_dash",
+          "active": true
+        }
+      ]
+    },
+    "atlas": [],
+    "originalMovementIdea": "Gölgeye çömelme, hedefe atılma ve kesik"
+  },
+  {
+    "order": "M49",
+    "id": "afn_firtina_baglayici",
+    "name": "Fırtına Bağlayıcı",
+    "role": "büyücü",
+    "delivery": "cast",
+    "normal": "cast",
+    "ability": "Zincir Yıldırım",
+    "wind": 0.5,
+    "cast": 0.14,
+    "rec": 0.3,
+    "events": {
+      "wind": [],
+      "cast": [
+        {
+          "key": "chain_hop",
+          "active": true
+        }
+      ],
+      "impact": [
+        {
+          "key": "chain_hop",
+          "active": true
+        }
+      ]
+    },
+    "atlas": [],
+    "originalMovementIdea": "Elde şimşek birikmesi ve hedefler arasında sıçrama"
+  },
+  {
+    "order": "M50",
+    "id": "afn_buz_zurnacisi",
+    "name": "Buz Zurnacısı",
+    "role": "destek",
+    "delivery": "cast",
+    "normal": "cast",
+    "ability": "Ayaz Ezgisi",
+    "wind": 0.42,
+    "cast": 0.29,
+    "rec": 0.25,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 17,
+        "an": "flat",
+        "at": "self",
+        "when": "impact",
+        "w": 2.2,
+        "life": 1.1
+      }
+    ],
+    "originalMovementIdea": "Zurnaya üfleme, dost güçlendirme ve soğuk dalga"
+  },
+  {
+    "order": "M51",
+    "id": "afn_kar_fenercisi",
+    "name": "Kar Fenercisi",
+    "role": "destek",
+    "delivery": "cast",
+    "normal": "cast",
+    "ability": "Kar Feneri",
+    "wind": 0.42,
+    "cast": 0.24,
+    "rec": 0.26,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": []
+    },
+    "atlas": [],
+    "originalMovementIdea": "Fener kaldırma ve yaralı dostlara ışık"
+  },
+  {
+    "order": "M52",
+    "id": "afn_kapi_ustasi",
+    "name": "Kapı Ustası",
+    "role": "destek",
+    "delivery": "melee",
+    "normal": "slash",
+    "ability": "Kapı Tamiri",
+    "wind": 0.47,
+    "cast": 0.22,
+    "rec": 0.28,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        },
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 2,
+        "an": "center",
+        "at": "tgt",
+        "when": "impact",
+        "w": 1.15,
+        "life": 1.1
+      }
+    ],
+    "originalMovementIdea": "Onarım aleti hareketi ve portal/dost koruması"
+  },
+  {
+    "order": "M53",
+    "id": "afn_kiragi_dokuyucusu",
+    "name": "Kırağı Dokuyucusu",
+    "role": "menzilli",
+    "delivery": "cast",
+    "normal": "cast",
+    "ability": "Kırağı Düğümü",
+    "wind": 0.34,
+    "cast": 0.34,
+    "rec": 0.25,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": []
+    },
+    "atlas": [
+      {
+        "s": 27,
+        "an": "center",
+        "at": "tgt",
+        "when": "impact",
+        "w": 1.3,
+        "life": 1
+      }
+    ],
+    "originalMovementIdea": "İplik çekme, buz ipi ve hedef bağlama"
+  },
+  {
+    "order": "M54",
+    "id": "afn_kirik_kuklaci",
+    "name": "Kırık Kuklacı",
+    "role": "kontrol",
+    "delivery": "cast",
+    "normal": "cast",
+    "ability": "Kırık İp",
+    "wind": 0.35,
+    "cast": 0.32,
+    "rec": 0.4,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 28,
+        "an": "over",
+        "at": "tgt",
+        "when": "impact",
+        "w": 1.25,
+        "life": 1
+      }
+    ],
+    "originalMovementIdea": "Kukla kontrol hareketi ve ip çekişi"
+  },
+  {
+    "order": "M55",
+    "id": "afn_kirik_saat_efendisi",
+    "name": "Kırık Saat Efendisi",
+    "role": "kontrol",
+    "delivery": "cast",
+    "normal": "cast",
+    "ability": "Kırık Saat Alanı",
+    "wind": 0.44,
+    "cast": 0.28,
+    "rec": 0.3,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "clock_field",
+          "active": true
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 18,
+        "an": "center",
+        "at": "tgt",
+        "when": "impact",
+        "w": 1.4,
+        "life": 1
+      }
+    ],
+    "originalMovementIdea": "Saat mekanizması hareketi ve zaman alanı"
+  },
+  {
+    "order": "M56",
+    "id": "afn_mantar_davulcusu",
+    "name": "Mantar Davulcusu",
+    "role": "destek",
+    "delivery": "melee",
+    "normal": "punch",
+    "ability": "Spor Ritmi",
+    "wind": 0.39,
+    "cast": 0.24,
+    "rec": 0.25,
+    "events": {
+      "wind": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ],
+      "cast": [],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 34,
+        "an": "ground",
+        "at": "beat",
+        "when": "impact",
+        "w": 1.9,
+        "life": 1.2
+      }
+    ],
+    "originalMovementIdea": "Davul vuruşu ve güçlendirme dalgaları"
+  },
+  {
+    "order": "M57",
+    "id": "afn_sedef_pervane",
+    "name": "Sedef Pervane",
+    "role": "tank",
+    "delivery": "melee",
+    "normal": "slash",
+    "ability": "Sedef Saptırması",
+    "wind": 0.3,
+    "cast": 0.18,
+    "rec": 0.22,
+    "events": {
+      "wind": [],
+      "cast": [],
+      "impact": [
+        {
+          "key": "ability_burst",
+          "active": false
+        }
+      ]
+    },
+    "atlas": [
+      {
+        "s": 31,
+        "an": "center",
+        "at": "body",
+        "when": "cast",
+        "w": 1.4,
+        "life": 0.9,
+        "dir": 1
+      }
+    ],
+    "originalMovementIdea": "Pervane açma, dönerek savunma ve mermi saptırma"
+  },
+  {
+    "order": "M58",
+    "id": "afn_gece_yirticisi",
+    "name": "Gece Yırtıcısı",
+    "role": "suikastçı",
+    "delivery": "melee",
+    "normal": "claw",
+    "ability": "Gölge Çenesi",
+    "wind": 0.39,
+    "cast": 0.33,
+    "rec": 0.5,
+    "events": {
+      "wind": [],
+      "cast": [
+        {
+          "key": "jaw",
+          "active": false
+        }
+      ],
+      "impact": []
+    },
+    "atlas": [
+      {
+        "s": 16,
+        "an": "ground",
+        "at": "jaw",
+        "when": "impact",
+        "w": 1.6,
+        "life": 0.8
+      }
+    ],
+    "originalMovementIdea": "Çene açma, hedef çekme ve ısırık"
+  },
+  {
+    "order": "M59",
+    "id": "afn_zincir_kiran",
+    "name": "Zincir Kıran",
+    "role": "kontrol",
+    "delivery": "melee",
+    "normal": "thrust",
+    "ability": "Zincir Kancası",
+    "wind": 0.24,
+    "cast": 0.43,
+    "rec": 0.48,
+    "events": {
+      "wind": [],
+      "cast": [
+        {
+          "key": "af310_hook_flight",
+          "active": true
+        }
+      ],
+      "impact": []
+    },
+    "atlas": [],
+    "originalMovementIdea": "Kanca savurma, zincir çekme ve yakın darbe"
+  }
+]

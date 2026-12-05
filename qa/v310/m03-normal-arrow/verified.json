@@ -1,0 +1,147 @@
+{
+  "shotCases": [
+    {
+      "scenario": [
+        "ally",
+        740,
+        1,
+        "normal"
+      ],
+      "ticks": 80,
+      "existing": 9,
+      "new": 9,
+      "damage": [
+        17,
+        17,
+        17
+      ],
+      "unchanged": true,
+      "ordinaryProjectileCount": 3
+    },
+    {
+      "scenario": [
+        "enemy",
+        800,
+        1,
+        "normal"
+      ],
+      "ticks": 80,
+      "existing": 9,
+      "new": 9,
+      "damage": [
+        17,
+        17,
+        17
+      ],
+      "unchanged": true,
+      "ordinaryProjectileCount": 3
+    },
+    {
+      "scenario": [
+        "ally",
+        740,
+        0,
+        "normal"
+      ],
+      "ticks": 80,
+      "existing": 9,
+      "new": 9,
+      "damage": [
+        17,
+        17,
+        17
+      ],
+      "unchanged": true,
+      "ordinaryProjectileCount": 3
+    },
+    {
+      "scenario": [
+        "enemy",
+        800,
+        2,
+        "normal"
+      ],
+      "ticks": 80,
+      "existing": 9,
+      "new": 9,
+      "damage": [
+        17,
+        17,
+        17
+      ],
+      "unchanged": true,
+      "ordinaryProjectileCount": 3
+    },
+    {
+      "scenario": [
+        "ally",
+        740,
+        1,
+        "shield"
+      ],
+      "ticks": 80,
+      "existing": 9,
+      "new": 9,
+      "damage": [
+        0,
+        0,
+        0
+      ],
+      "unchanged": true,
+      "ordinaryProjectileCount": 3
+    },
+    {
+      "scenario": [
+        "enemy",
+        740,
+        1,
+        "kill"
+      ],
+      "ticks": 80,
+      "existing": 3,
+      "new": 3,
+      "damage": [
+        1
+      ],
+      "unchanged": true,
+      "ordinaryProjectileCount": 1
+    },
+    {
+      "scenario": [
+        "ally",
+        740,
+        1,
+        "skill"
+      ],
+      "ticks": 80,
+      "existing": 0,
+      "new": 0,
+      "damage": [],
+      "unchanged": true,
+      "ordinaryProjectileCount": 0
+    },
+    {
+      "scenario": [
+        "ally",
+        740,
+        1,
+        "other"
+      ],
+      "ticks": 80,
+      "existing": 9,
+      "new": 0,
+      "damage": [
+        27,
+        27,
+        27
+      ],
+      "unchanged": true,
+      "ordinaryProjectileCount": 3
+    }
+  ],
+  "corruptFallbackExact": true,
+  "retainedEntrance": [
+    "ally",
+    "enemy"
+  ]
+}
