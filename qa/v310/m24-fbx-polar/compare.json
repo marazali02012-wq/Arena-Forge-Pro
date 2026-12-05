@@ -1,0 +1,50 @@
+[
+  {
+    "case": "740-ally-0-full",
+    "exactMechanicalTicks": 54,
+    "drawnFXTicks": 19,
+    "titleOverlaps": 0
+  },
+  {
+    "case": "740-enemy-0-full",
+    "exactMechanicalTicks": 54,
+    "drawnFXTicks": 19,
+    "titleOverlaps": 0
+  },
+  {
+    "case": "740-ally-1-full",
+    "exactMechanicalTicks": 54,
+    "drawnFXTicks": 19,
+    "titleOverlaps": 0
+  },
+  {
+    "case": "740-enemy-1-full",
+    "exactMechanicalTicks": 54,
+    "drawnFXTicks": 19,
+    "titleOverlaps": 0
+  },
+  {
+    "case": "740-ally-2-full",
+    "exactMechanicalTicks": 54,
+    "drawnFXTicks": 19,
+    "titleOverlaps": 0
+  },
+  {
+    "case": "740-enemy-2-full",
+    "exactMechanicalTicks": 54,
+    "drawnFXTicks": 19,
+    "titleOverlaps": 0
+  },
+  {
+    "case": "800-ally-1-full",
+    "exactMechanicalTicks": 54,
+    "drawnFXTicks": 19,
+    "titleOverlaps": 0
+  },
+  {
+    "case": "800-enemy-1-full",
+    "exactMechanicalTicks": 54,
+    "drawnFXTicks": 19,
+    "titleOverlaps": 0
+  }
+]
