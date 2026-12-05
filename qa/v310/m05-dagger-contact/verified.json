@@ -1,0 +1,371 @@
+{
+  "paired_cases": 9,
+  "paired_ticks": 576,
+  "corrupt_atlas_exact_ticks": 64,
+  "entry_exact_ticks": 180,
+  "entry": {
+    "ally 1 fresh": 29,
+    "enemy 1 fresh": 29,
+    "ally 0 fresh": 29,
+    "enemy 2 fresh": 29,
+    "ally 1 other": 21,
+    "enemy 1 late": 29
+  },
+  "cases": [
+    {
+      "mode": "normal",
+      "team": "ally",
+      "width": 740,
+      "lane": 1,
+      "ticks": 64,
+      "dagger_ticks": 20,
+      "normal_damage": [
+        19,
+        19,
+        19,
+        19
+      ],
+      "special_damage": [],
+      "original_shared_paints": 30,
+      "portal_start": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ],
+      "portal_end": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ]
+    },
+    {
+      "mode": "normal",
+      "team": "enemy",
+      "width": 800,
+      "lane": 1,
+      "ticks": 64,
+      "dagger_ticks": 20,
+      "normal_damage": [
+        19,
+        19,
+        19,
+        19
+      ],
+      "special_damage": [],
+      "original_shared_paints": 30,
+      "portal_start": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ],
+      "portal_end": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ]
+    },
+    {
+      "mode": "normal",
+      "team": "ally",
+      "width": 740,
+      "lane": 0,
+      "ticks": 64,
+      "dagger_ticks": 20,
+      "normal_damage": [
+        19,
+        19,
+        19,
+        19
+      ],
+      "special_damage": [],
+      "original_shared_paints": 30,
+      "portal_start": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ],
+      "portal_end": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ]
+    },
+    {
+      "mode": "normal",
+      "team": "enemy",
+      "width": 800,
+      "lane": 2,
+      "ticks": 64,
+      "dagger_ticks": 20,
+      "normal_damage": [
+        19,
+        19,
+        19,
+        19
+      ],
+      "special_damage": [],
+      "original_shared_paints": 30,
+      "portal_start": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ],
+      "portal_end": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ]
+    },
+    {
+      "mode": "shield",
+      "team": "ally",
+      "width": 740,
+      "lane": 1,
+      "ticks": 64,
+      "dagger_ticks": 0,
+      "normal_damage": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "special_damage": [],
+      "original_shared_paints": 0,
+      "portal_start": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ],
+      "portal_end": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ]
+    },
+    {
+      "mode": "kill",
+      "team": "enemy",
+      "width": 740,
+      "lane": 1,
+      "ticks": 64,
+      "dagger_ticks": 20,
+      "normal_damage": [
+        1,
+        19,
+        19,
+        19
+      ],
+      "special_damage": [],
+      "original_shared_paints": 30,
+      "portal_start": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ],
+      "portal_end": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ]
+    },
+    {
+      "mode": "other",
+      "team": "ally",
+      "width": 740,
+      "lane": 1,
+      "ticks": 64,
+      "dagger_ticks": 0,
+      "normal_damage": [
+        24,
+        24,
+        24
+      ],
+      "special_damage": [],
+      "original_shared_paints": 24,
+      "portal_start": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ],
+      "portal_end": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ]
+    },
+    {
+      "mode": "ability",
+      "team": "ally",
+      "width": 740,
+      "lane": 1,
+      "ticks": 64,
+      "dagger_ticks": 0,
+      "normal_damage": [],
+      "special_damage": [
+        18,
+        11
+      ],
+      "original_shared_paints": 0,
+      "portal_start": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ],
+      "portal_end": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ]
+    },
+    {
+      "mode": "tank",
+      "team": "ally",
+      "width": 740,
+      "lane": 1,
+      "ticks": 64,
+      "dagger_ticks": 0,
+      "normal_damage": [
+        26,
+        26
+      ],
+      "special_damage": [],
+      "original_shared_paints": 0,
+      "portal_start": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ],
+      "portal_end": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ]
+    }
+  ]
+}

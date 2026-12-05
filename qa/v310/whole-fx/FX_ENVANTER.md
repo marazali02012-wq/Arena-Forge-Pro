@@ -26,7 +26,7 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 | Minyon | Özel hareket | Atlas girdisi | Yerel kapsam |
 |---|---|---:|---|
 | Büyücü | Büyü Mührü | 1 | Oynanış örneği bekliyor |
-| Alize Bıçaklı | Rüzgâr Kesiği | 0 | Onaylı V2 korundu; yanlış buz yerine 3D kaynaklı rüzgâr teması yerel. Normal/giriş açık |
+| Alize Bıçaklı | Rüzgâr Kesiği | 0 | Onaylı V2 ve giriş korundu; özel rüzgâr ve normal hançer 3D kaynaklı yerel atlas |
 | Ayaz Kalkanlısı | Ayaz Kabuğu | 0 | Oynanış örneği bekliyor |
 | Bulut Dalgıcı | Bulut Dalışı | 1 | Oynanış örneği bekliyor |
 | Buz Zurnacısı | Ayaz Ezgisi | 1 | Oynanış örneği bekliyor |
