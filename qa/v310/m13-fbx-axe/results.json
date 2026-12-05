@@ -1,0 +1,79 @@
+{
+  "matrix": [
+    {
+      "mode": "three-target cleave",
+      "pairs": 16,
+      "ticks": 864,
+      "normal": 0,
+      "special": 48,
+      "titleBefore": 168,
+      "titleAfter": 0,
+      "sweepFrames": 144,
+      "normalFrames": 0,
+      "contactFrames": 96
+    },
+    {
+      "mode": "normal",
+      "pairs": 8,
+      "ticks": 432,
+      "normal": 16,
+      "special": 0,
+      "titleBefore": 0,
+      "titleAfter": 0,
+      "sweepFrames": 0,
+      "normalFrames": 80,
+      "contactFrames": 0
+    },
+    {
+      "mode": "range",
+      "pairs": 6,
+      "ticks": 228,
+      "normal": 0,
+      "special": 0,
+      "titleBefore": 0,
+      "titleAfter": 0,
+      "sweepFrames": 0,
+      "normalFrames": 0,
+      "contactFrames": 0
+    },
+    {
+      "mode": "stun",
+      "pairs": 6,
+      "ticks": 228,
+      "normal": 0,
+      "special": 0,
+      "titleBefore": 0,
+      "titleAfter": 0,
+      "sweepFrames": 0,
+      "normalFrames": 0,
+      "contactFrames": 0
+    },
+    {
+      "mode": "shield",
+      "pairs": 6,
+      "ticks": 228,
+      "normal": 0,
+      "special": 18,
+      "titleBefore": 56,
+      "titleAfter": 0,
+      "sweepFrames": 54,
+      "normalFrames": 0,
+      "contactFrames": 36
+    },
+    {
+      "mode": "lite",
+      "pairs": 6,
+      "ticks": 324,
+      "normal": 0,
+      "special": 18,
+      "titleBefore": 56,
+      "titleAfter": 0,
+      "sweepFrames": 0,
+      "normalFrames": 0,
+      "contactFrames": 0
+    }
+  ],
+  "fbx_pose_ticks": 882,
+  "axe_atlas_pixels": 2044,
+  "max_rigid_error_atlas_px": 5.1034681121109315e-06
+}

@@ -21,7 +21,7 @@ for patch in \
     m01-fx3d/patch.py m01-basic-3d/patch.py m01-life-3d/patch.py grave-markers-59/patch.py \
     m02-shield-solid/patch.py m02-basic-bash/patch.py m03-frost-flight/patch.py \
     m03-normal-arrow/patch.py m04-ground-landing/patch.py m04-horn-contact/patch.py \
-    m05-wind-contact/patch.py m05-dagger-contact/patch.py m06-aircut/patch.py m07-stone-contact/patch.py m07-tunnel-ridge/patch.py m08-shadow-cut/patch.py m08-needle/patch.py m09-hammer/patch.py m09-metal-contact/patch.py m01-fbx-normal/patch.py m01-fbx-special/patch.py m03-fbx-bow/patch.py m04-fbx-ram/patch.py m05-fbx-daggers/patch.py m06-fbx-dive/patch.py m07-fbx-earth/patch.py m08-fbx-shadow/patch.py m09-fbx-hammer/patch.py m01-video-caption/patch.py m01-first-step/patch.py m02-m10-video-caption/patch.py m10-fbx-duel/patch.py m11-fbx-staff/patch.py m10-rigid-audit/patch-rigid.py m12-fbx-spear/patch.py
+    m05-wind-contact/patch.py m05-dagger-contact/patch.py m06-aircut/patch.py m07-stone-contact/patch.py m07-tunnel-ridge/patch.py m08-shadow-cut/patch.py m08-needle/patch.py m09-hammer/patch.py m09-metal-contact/patch.py m01-fbx-normal/patch.py m01-fbx-special/patch.py m03-fbx-bow/patch.py m04-fbx-ram/patch.py m05-fbx-daggers/patch.py m06-fbx-dive/patch.py m07-fbx-earth/patch.py m08-fbx-shadow/patch.py m09-fbx-hammer/patch.py m01-video-caption/patch.py m01-first-step/patch.py m02-m10-video-caption/patch.py m10-fbx-duel/patch.py m11-fbx-staff/patch.py m10-rigid-audit/patch-rigid.py m12-fbx-spear/patch.py m13-fbx-axe/patch.py
 do
     idx=$((idx+1))
     next="$tmp/$idx.html"

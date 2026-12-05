@@ -25,7 +25,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M10 | Kızıl Düellocu | slash | Düello İmzası | [İki gerçek FBX, 3B kılıç izi ve hedef işareti; yerel test](../m10-fbx-duel/REPORT.md) |
 | M11 | Dövüş Ustası | slash | Asa Karşılığı | [Gerçek FBX, 3B asa etkileri ve temiz yazı](../m11-fbx-staff/REPORT.md) |
 | M12 | Mızrak Ustası | thrust | İkinci Basış | [Sabit özgün mızrak, iki FBX kaynağı ve ayrı 3B temaslar; yerel test](../m12-fbx-spear/REPORT.md) |
-| M13 | Elit Kadın Savaşçı | slash | Orak Geçidi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M13 | Elit Kadın Savaşçı | slash | Orak Geçidi | [Normal balta, üç hedefli Orak Geçidi, 3B iz; yerel test](../m13-fbx-axe/REPORT.md) |
 | M14 | Samuray | slash | Karşı Kesik | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M15 | Ork Savaşçı | smash | Omuz Darbesi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M16 | İskelet Savaşçı | slash | Son Kemik | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
