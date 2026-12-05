@@ -1,0 +1,213 @@
+{
+  "m02": {
+    "scenes": [
+      {
+        "label": "740-ally-0",
+        "rows": 124,
+        "title_overlap": {
+          "before": 4,
+          "after": 0
+        }
+      },
+      {
+        "label": "740-enemy-0",
+        "rows": 124,
+        "title_overlap": {
+          "before": 0,
+          "after": 0
+        }
+      },
+      {
+        "label": "740-ally-1",
+        "rows": 124,
+        "title_overlap": {
+          "before": 0,
+          "after": 0
+        }
+      },
+      {
+        "label": "740-enemy-1",
+        "rows": 124,
+        "title_overlap": {
+          "before": 0,
+          "after": 0
+        }
+      },
+      {
+        "label": "740-ally-2",
+        "rows": 124,
+        "title_overlap": {
+          "before": 0,
+          "after": 0
+        }
+      },
+      {
+        "label": "740-enemy-2",
+        "rows": 124,
+        "title_overlap": {
+          "before": 0,
+          "after": 0
+        }
+      },
+      {
+        "label": "800-ally-1",
+        "rows": 124,
+        "title_overlap": {
+          "before": 0,
+          "after": 0
+        }
+      },
+      {
+        "label": "800-enemy-1",
+        "rows": 124,
+        "title_overlap": {
+          "before": 0,
+          "after": 0
+        }
+      }
+    ],
+    "frames": 992,
+    "before_total": 4,
+    "after_total": 0
+  },
+  "m10": {
+    "scenes": [
+      {
+        "label": "740-ally-0-same",
+        "rows": 107,
+        "title_overlap": {
+          "before": 0,
+          "after": 0
+        }
+      },
+      {
+        "label": "740-ally-0-swap",
+        "rows": 106,
+        "title_overlap": {
+          "before": 13,
+          "after": 0
+        }
+      },
+      {
+        "label": "740-enemy-0-same",
+        "rows": 107,
+        "title_overlap": {
+          "before": 9,
+          "after": 0
+        }
+      },
+      {
+        "label": "740-enemy-0-swap",
+        "rows": 106,
+        "title_overlap": {
+          "before": 9,
+          "after": 0
+        }
+      },
+      {
+        "label": "740-ally-1-same",
+        "rows": 107,
+        "title_overlap": {
+          "before": 6,
+          "after": 0
+        }
+      },
+      {
+        "label": "740-ally-1-swap",
+        "rows": 106,
+        "title_overlap": {
+          "before": 6,
+          "after": 0
+        }
+      },
+      {
+        "label": "740-enemy-1-same",
+        "rows": 107,
+        "title_overlap": {
+          "before": 6,
+          "after": 0
+        }
+      },
+      {
+        "label": "740-enemy-1-swap",
+        "rows": 106,
+        "title_overlap": {
+          "before": 6,
+          "after": 0
+        }
+      },
+      {
+        "label": "740-ally-2-same",
+        "rows": 107,
+        "title_overlap": {
+          "before": 4,
+          "after": 0
+        }
+      },
+      {
+        "label": "740-ally-2-swap",
+        "rows": 106,
+        "title_overlap": {
+          "before": 4,
+          "after": 0
+        }
+      },
+      {
+        "label": "740-enemy-2-same",
+        "rows": 107,
+        "title_overlap": {
+          "before": 4,
+          "after": 0
+        }
+      },
+      {
+        "label": "740-enemy-2-swap",
+        "rows": 106,
+        "title_overlap": {
+          "before": 4,
+          "after": 0
+        }
+      },
+      {
+        "label": "800-ally-1-same",
+        "rows": 107,
+        "title_overlap": {
+          "before": 6,
+          "after": 0
+        }
+      },
+      {
+        "label": "800-ally-1-swap",
+        "rows": 106,
+        "title_overlap": {
+          "before": 6,
+          "after": 0
+        }
+      },
+      {
+        "label": "800-enemy-1-same",
+        "rows": 107,
+        "title_overlap": {
+          "before": 6,
+          "after": 0
+        }
+      },
+      {
+        "label": "800-enemy-1-swap",
+        "rows": 106,
+        "title_overlap": {
+          "before": 6,
+          "after": 0
+        }
+      }
+    ],
+    "frames": 1704,
+    "before_total": 95,
+    "after_total": 0
+  },
+  "m02_negative_steps": 150,
+  "sha256": {
+    "m01-fix.html": "c81c64660b41035b162b99680de7275ae4619ee7a5466aca6fef624475df4464",
+    "m02-m10-fix.html": "645140d43feededb2e5397944c3b6f7c5d6cfdb34836cbec96122d8ed8c95d3c"
+  }
+}

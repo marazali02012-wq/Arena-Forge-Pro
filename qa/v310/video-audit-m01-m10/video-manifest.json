@@ -1,0 +1,112 @@
+[
+  {
+    "name": "m01n",
+    "sha256": "2bccc9d4ea73beaeeb704fd98508debdde5d443d42fae1c33e63171df5353b33",
+    "duration": "4.812500",
+    "size": "213064",
+    "width": 720,
+    "height": 300,
+    "r_frame_rate": "32/1",
+    "nb_frames": "154"
+  },
+  {
+    "name": "m01s",
+    "sha256": "2afe7fc6804439102bc16b1e8750a92c049eceb4ccbf1ef536f94181547d2f85",
+    "duration": "2.250000",
+    "size": "178547",
+    "width": 720,
+    "height": 224,
+    "r_frame_rate": "32/1",
+    "nb_frames": "72"
+  },
+  {
+    "name": "m02",
+    "sha256": "3e3b715af3725f2764cdd57d4101a4700a7d3c669c9ab59d6fc962c8c8acf697",
+    "duration": "3.120000",
+    "size": "236050",
+    "width": 800,
+    "height": 392,
+    "r_frame_rate": "25/1",
+    "nb_frames": "78"
+  },
+  {
+    "name": "m03",
+    "sha256": "dda3cf7a31e887cf965681e0863a8e0e60ffc0dd6e2c6bbe9b60e46f770b8309",
+    "duration": "3.833333",
+    "size": "252948",
+    "width": 720,
+    "height": 258,
+    "r_frame_rate": "24/1",
+    "nb_frames": "92"
+  },
+  {
+    "name": "m04",
+    "sha256": "0a315a4744b7c8fbfde02154efbb2c8186dd2e0da2f00d8f1adc398c32d34b62",
+    "duration": "13.000000",
+    "size": "904489",
+    "width": 1024,
+    "height": 420,
+    "r_frame_rate": "12/1",
+    "nb_frames": "156"
+  },
+  {
+    "name": "m05",
+    "sha256": "aac3d27758ed02f3a24e7c0cc03689a6b9e0d11262d3f85285c56af520b07bc9",
+    "duration": "9.960000",
+    "size": "438127",
+    "width": 800,
+    "height": 426,
+    "r_frame_rate": "25/1",
+    "nb_frames": "249"
+  },
+  {
+    "name": "m06",
+    "sha256": "daec2032756505cd9277d01a542935e43287658a64751d9f945e8a6268a03ce5",
+    "duration": "10.360000",
+    "size": "525732",
+    "width": 800,
+    "height": 372,
+    "r_frame_rate": "25/1",
+    "nb_frames": "259"
+  },
+  {
+    "name": "m07",
+    "sha256": "d1fc1ef19b709c05f9977c271f7e43c6aceef90f5a51ade2e85b2af0649c17d4",
+    "duration": "11.320000",
+    "size": "696329",
+    "width": 800,
+    "height": 372,
+    "r_frame_rate": "25/1",
+    "nb_frames": "283"
+  },
+  {
+    "name": "m08",
+    "sha256": "ffa3f22eabcdc4bab50c7401582460c3066eb6bdf5f79fd34b597ab6c14887b5",
+    "duration": "15.440000",
+    "size": "1804546",
+    "width": 800,
+    "height": 416,
+    "r_frame_rate": "25/1",
+    "nb_frames": "386"
+  },
+  {
+    "name": "m09",
+    "sha256": "8b89f09941a404b78f343564d0efb7b372ab12b03b7480a934f557323f8caf9b",
+    "duration": "14.560000",
+    "size": "1433449",
+    "width": 800,
+    "height": 416,
+    "r_frame_rate": "25/1",
+    "nb_frames": "364"
+  },
+  {
+    "name": "m10",
+    "sha256": "cf5d5f77f42e3f899c65d2191b6b5283cd3a2dde73c7683a82a954debd84c6e8",
+    "duration": "5.760000",
+    "size": "319536",
+    "width": 800,
+    "height": 392,
+    "r_frame_rate": "25/1",
+    "nb_frames": "144"
+  }
+]
