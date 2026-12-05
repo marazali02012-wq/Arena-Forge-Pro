@@ -8,7 +8,7 @@ Kaynak: gerçek Chromium kayıtları. 59 aktif kart, 5 kahramanın 25 büyüsü 
 |---|---|
 | Kartlar | Her kartta doğma, normal saldırı/atış, isabet, hasar tepkisi, özel hazırlık/temas/toparlanma ve ölüm. Aşağıdaki 59 satır ayrı kabul ister. |
 | Büyüler | Hazırlık uyarısı, yol/mermi, alan çizimi, temas, kalıcı iz ve yedek çizici; seviye varyantları. 25 ayrı satır aşağıda. |
-| Ortak durumlar | Emici kalkan, bağışıklık, yavaşlatma, güçlendirme, büyüme, zayıflatma, donma, sersemleme, kök, ateş/zehir, şifa, engelleme, yansıtma, diken, kaçınma; her biri ayrı okunmalı. |
+| Ortak durumlar | Emici kalkan, bağışıklık, yavaşlatma, güçlendirme, büyüme, zayıflatma, donma, sersemleme, kök, ateş/zehir, şifa, engelleme, yansıtma, diken, kaçınma; her biri ayrı okunmalı. Sonsuz Ayaz birim donması yerel Chromium testinde doğrulandı; raid/kök ve diğer aşamalar ayrı. |
 | Vuruş ve görsel yığılma | Kritik, element teması, beyaz flaş, hasar sayılarının yüzleri örtmesi; etkinin tarafı ve şiddeti. Yoğun savaş açık. |
 | Bosslar | Kolosus, Örümcek Kraliçe, lonca bossu, sefer/kule bossları: giriş, hedef uyarısı, saldırı alanı, faz ve ölüm. Açık. |
 | Portallar | İki takımda giriş halkası, portal kalkanı, hasar, onarım, yıkılma, normal ve yedek çizim. Birim kalkanından ayrı, açık. |
@@ -106,7 +106,7 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 | Elyvara | Kırağı İğneleri | ice | Oynanış örneği bekliyor |
 | Elyvara | Buz Çatlağı | ice | Lv4 yavaşlatma göstergesi geçti; diğer aşamalar açık |
 | Elyvara | Kış Barikatı | ice | Oynanış örneği bekliyor |
-| Elyvara | Sonsuz Ayaz | ice | Oynanış örneği bekliyor |
+| Elyvara | Sonsuz Ayaz | ice | Lv1/4/7 birim donması iki tarafta geçti; hazırlık/alan/raid ayrı açık |
 | Saelith | Gölge Dikilitaşı | stone | Oynanış örneği bekliyor |
 | Saelith | Gölgeli Kudret | grow | Büyüme ve güçlendirme göstergesi geçti; diğer aşamalar açık |
 | Saelith | Gece Kanadı | wave | Oynanış örneği bekliyor |
@@ -119,4 +119,3 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 - Minyon efekt kayıtları: 24 hazırlık/durum ve 40 çizici anahtarı. Boş bırakılan eski efektler JSON içinde noop olarak işaretli. Bunlar kart sayısı değildir.
 - Çizici aileleri: hit, death, portal, spell, shot, power, draw, clear, stats, travel, resolved, pulse, spear, portalShield, barrier, ready.
 - whole-fx-registry.json gerçek çalıştırılan kaynaktan; inventory.cjs ağsız yerel Chromium denetiminden.
-- Etkin kartlar içinde 32 karta bağlı 34 atlas girişi var. Diğer kartlar ortak veya farklı çizici kullanabilir; atlas sayımı görsel onay değildir.

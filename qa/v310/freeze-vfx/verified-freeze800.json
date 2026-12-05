@@ -1,0 +1,70 @@
+[
+  {
+    "mode": "ally-1-lv1",
+    "steps": 122,
+    "recipients": 1,
+    "freezeSeconds": 2.5,
+    "cooldownSeconds": 24,
+    "damage": {
+      "uid": 2,
+      "hpLoss": 60
+    },
+    "activeFrames": 63,
+    "risePx": [
+      13.15,
+      23.91
+    ],
+    "sameMechanics": true
+  },
+  {
+    "mode": "enemy-0-lv4",
+    "steps": 122,
+    "recipients": 4,
+    "freezeSeconds": 3.2,
+    "cooldownSeconds": 24,
+    "damage": {
+      "uid": 2,
+      "hpLoss": 60
+    },
+    "activeFrames": 81,
+    "risePx": [
+      12.62,
+      22.95
+    ],
+    "sameMechanics": true
+  },
+  {
+    "mode": "ally-2-lv7",
+    "steps": 122,
+    "recipients": 4,
+    "freezeSeconds": 3.2,
+    "cooldownSeconds": 24,
+    "damage": {
+      "uid": 2,
+      "hpLoss": 100
+    },
+    "activeFrames": 81,
+    "risePx": [
+      13.67,
+      24.86
+    ],
+    "sameMechanics": true
+  },
+  {
+    "mode": "enemy-1-lv7",
+    "steps": 122,
+    "recipients": 4,
+    "freezeSeconds": 3.2,
+    "cooldownSeconds": 24,
+    "damage": {
+      "uid": 2,
+      "hpLoss": 100
+    },
+    "activeFrames": 81,
+    "risePx": [
+      13.15,
+      23.91
+    ],
+    "sameMechanics": true
+  }
+]

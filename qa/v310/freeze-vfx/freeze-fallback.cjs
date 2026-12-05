@@ -1,0 +1,16 @@
+'use strict';
+const fs=require('node:fs'), vm=require('node:vm'), assert=require('node:assert/strict');
+const s=fs.readFileSync(process.argv[2],'utf8');
+const start=s.indexOf('function afFreezePaint('),end=s.indexOf('function af332DrawFxExtra(){',start);
+assert.ok(start>0&&end>start);
+const calls=[],engine={gameMode:'arena',afFreezeCrystals:{complete:true,naturalWidth:115,naturalHeight:100},afFreezePresentation:new WeakMap(),ctx:{globalAlpha:.64,drawImage:(...a)=>calls.push(a)}};
+const fn=vm.runInNewContext(s.slice(start,end)+';afFreezePaint',engine);
+const u={frozenUntil:12},v={x:200,y:112,top:52,px:30};
+engine.afFreezeCrystals.complete=false;assert.equal(fn(u,v,10),false);assert.equal(calls.length,0);
+engine.afFreezeCrystals.complete=true;engine.afFreezeCrystals.naturalWidth=0;assert.equal(fn(u,v,10),false);assert.equal(calls.length,0);
+engine.afFreezeCrystals.naturalWidth=115;
+engine.gameMode='boss';u._afprRaidVfxFreeze={at:10};assert.equal(fn(u,v,10),false);assert.equal(calls.length,0);
+engine.gameMode='arena';assert.equal(fn(u,v,10),true);assert.equal(calls.length,1);assert.equal(engine.ctx.globalAlpha,.64);
+engine.ctx.drawImage=()=>{throw Error('fixture');};assert.throws(()=>fn(u,v,10.1),/fixture/);assert.equal(engine.ctx.globalAlpha,.64);
+assert.match(s,/if\(\(u.frozenUntil\|\|0\)>now&&!afFreezePaint\(u,v,now\)\)/);
+console.log('PASS unavailable/broken asset, separate raid, draw scope and context restoration');
