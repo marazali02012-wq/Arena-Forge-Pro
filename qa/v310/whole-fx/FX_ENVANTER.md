@@ -46,7 +46,7 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 | Sıçrayan Koçbaşı | Koçbaşı İnişi | 0 | Oynanış örneği bekliyor |
 | Toprak Yarıcı | Toprak Çıkışı | 0 | Oynanış örneği bekliyor |
 | Zincir Kıran | Zincir Kancası | 0 | Oynanış örneği bekliyor |
-| Kılıçlı Asker | Yan Yana | 0 | Yan Yana adayı test edildi; kalan görsel kontroller açık |
+| Kılıçlı Asker | Yan Yana | 0 | Yan Yana gerçek 3D kaynak ve FBX temas eşlemesi yerel testte geçti; normal vuruş ve diğer yollar açık |
 | Orman Okçusu | Donduran Ok | 1 | Oynanış örneği bekliyor |
 | Gölge Suikastçı | Gölge Kesiği | 0 | Oynanış örneği bekliyor |
 | Mavi Büyücü | İkiz Kıvılcım | 1 | Oynanış örneği bekliyor |

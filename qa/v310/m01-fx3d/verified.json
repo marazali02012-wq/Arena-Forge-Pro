@@ -1,0 +1,258 @@
+{
+  "cases": [
+    {
+      "case": "740-ally-0",
+      "steps": 106,
+      "frames": [
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          7
+        ]
+      ],
+      "skillDamage": [
+        6,
+        4
+      ],
+      "basicDamage": [
+        9,
+        8
+      ],
+      "contactGap": 0.12
+    },
+    {
+      "case": "740-enemy-0",
+      "steps": 106,
+      "frames": [
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          7
+        ]
+      ],
+      "skillDamage": [
+        6,
+        4
+      ],
+      "basicDamage": [
+        9,
+        8
+      ],
+      "contactGap": 0.12
+    },
+    {
+      "case": "740-ally-1",
+      "steps": 106,
+      "frames": [
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          7
+        ]
+      ],
+      "skillDamage": [
+        6,
+        4
+      ],
+      "basicDamage": [
+        9,
+        8
+      ],
+      "contactGap": 0.12
+    },
+    {
+      "case": "740-enemy-1",
+      "steps": 106,
+      "frames": [
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          7
+        ]
+      ],
+      "skillDamage": [
+        6,
+        4
+      ],
+      "basicDamage": [
+        9,
+        8
+      ],
+      "contactGap": 0.12
+    },
+    {
+      "case": "740-ally-2",
+      "steps": 106,
+      "frames": [
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          7
+        ]
+      ],
+      "skillDamage": [
+        6,
+        4
+      ],
+      "basicDamage": [
+        9,
+        8
+      ],
+      "contactGap": 0.12
+    },
+    {
+      "case": "740-enemy-2",
+      "steps": 106,
+      "frames": [
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          7
+        ]
+      ],
+      "skillDamage": [
+        6,
+        4
+      ],
+      "basicDamage": [
+        9,
+        8
+      ],
+      "contactGap": 0.12
+    },
+    {
+      "case": "800-ally-1",
+      "steps": 106,
+      "frames": [
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          7
+        ]
+      ],
+      "skillDamage": [
+        6,
+        4
+      ],
+      "basicDamage": [
+        9,
+        8
+      ],
+      "contactGap": 0.12
+    },
+    {
+      "case": "800-enemy-1",
+      "steps": 106,
+      "frames": [
+        [
+          0,
+          1,
+          3,
+          4,
+          6
+        ],
+        [
+          0,
+          1,
+          3,
+          5,
+          7
+        ]
+      ],
+      "skillDamage": [
+        6,
+        4
+      ],
+      "basicDamage": [
+        9,
+        8
+      ],
+      "contactGap": 0.12
+    }
+  ],
+  "negative": [
+    {
+      "case": "kill",
+      "steps": 120,
+      "rendered": 5,
+      "hp": 0
+    },
+    {
+      "case": "shield",
+      "steps": 120,
+      "rendered": 10,
+      "hp": 9991
+    },
+    {
+      "case": "cancel",
+      "steps": 120,
+      "rendered": 0,
+      "hp": 9972
+    }
+  ],
+  "repeatSoloUnchanged": true,
+  "stepsPerVariant": 2068
+}
