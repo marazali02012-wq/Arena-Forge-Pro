@@ -1,0 +1,462 @@
+{
+  "battles": [
+    {
+      "team": "ally",
+      "ticks": 130,
+      "oldCyanRingsAtImpact": 2,
+      "newCyanRingsAtImpact": 0,
+      "newWardImageCount": 2,
+      "castAt": 10.799999999999983,
+      "expiresAt": 14.799999999999983,
+      "hits": [
+        {
+          "uid": 2,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 3,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 4,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        }
+      ]
+    },
+    {
+      "team": "enemy",
+      "ticks": 130,
+      "oldCyanRingsAtImpact": 2,
+      "newCyanRingsAtImpact": 0,
+      "newWardImageCount": 2,
+      "castAt": 10.799999999999983,
+      "expiresAt": 14.799999999999983,
+      "hits": [
+        {
+          "uid": 2,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 3,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 4,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        }
+      ]
+    }
+  ],
+  "otherStatesByStrokeColor": {
+    "#8fe3ff": 1,
+    "#9fe9ff": 1,
+    "#ffcf62": 2,
+    "#e8fbff": 1,
+    "#a6ff9c": 1
+  },
+  "renderers": {
+    "cue": [
+      {
+        "k": "dome",
+        "empty": false,
+        "shape": false
+      },
+      {
+        "k": "steel_brace",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "steel_wall",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "ember_gather",
+        "empty": false,
+        "shape": true
+      },
+      {
+        "k": "blaster_charge",
+        "empty": false,
+        "shape": true
+      },
+      {
+        "k": "flame_cone",
+        "empty": false,
+        "shape": true
+      },
+      {
+        "k": "gold_pillar",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "gold_link",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "aim_line",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "storm_charge",
+        "empty": false,
+        "shape": true
+      },
+      {
+        "k": "fire_orb",
+        "empty": false,
+        "shape": false
+      },
+      {
+        "k": "core_flare",
+        "empty": false,
+        "shape": false
+      },
+      {
+        "k": "frost_gather",
+        "empty": false,
+        "shape": true
+      },
+      {
+        "k": "frost_blade",
+        "empty": false,
+        "shape": true
+      },
+      {
+        "k": "forest_call",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "vine_heal",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "hammer_raise",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "dizzy",
+        "empty": false,
+        "shape": true
+      },
+      {
+        "k": "parry_stance",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "spear_draw",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "axe_wind",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "shadow_crouch",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "void_gather",
+        "empty": false,
+        "shape": true
+      },
+      {
+        "k": "sun_staff",
+        "empty": false,
+        "shape": true
+      }
+    ],
+    "vfx": [
+      {
+        "k": "label",
+        "empty": false,
+        "shape": false
+      },
+      {
+        "k": "ability_result",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "fizzle",
+        "empty": false,
+        "shape": false
+      },
+      {
+        "k": "lib",
+        "empty": false,
+        "shape": false
+      },
+      {
+        "k": "steel_slam",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "ember_nova",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "scorch",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "gold_burst",
+        "empty": false,
+        "shape": true
+      },
+      {
+        "k": "bolt",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "bolt_hit",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "chain_hop",
+        "empty": false,
+        "shape": false
+      },
+      {
+        "k": "fireball",
+        "empty": false,
+        "shape": false
+      },
+      {
+        "k": "ember_ring",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "fire_pillar",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "flame_wall",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "frost_wave",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "ice_shatter",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "ice_spikes",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "vine_sprout",
+        "empty": false,
+        "shape": false
+      },
+      {
+        "k": "frost_ridge",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "hammer_smash",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "counter_strike",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "spear_pierce",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "scythe_arc",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "shadow_dash",
+        "empty": false,
+        "shape": true
+      },
+      {
+        "k": "shadow_orb",
+        "empty": false,
+        "shape": false
+      },
+      {
+        "k": "bone_wall",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "scout_arrow",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "scout_mark",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "ability_bolt",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "ability_burst",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "lava_pool",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "pull_line",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "jaw",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "jaw_hold",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "clock_field",
+        "empty": false,
+        "shape": true
+      },
+      {
+        "k": "tunnel_dirt",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "af310_hook_flight",
+        "empty": false,
+        "shape": false
+      },
+      {
+        "k": "arcane_seal",
+        "empty": true,
+        "shape": false
+      },
+      {
+        "k": "sheetfx",
+        "empty": false,
+        "shape": false
+      }
+    ],
+    "disabled": {
+      "vfx": [
+        "ability_result",
+        "steel_slam",
+        "ember_nova",
+        "scorch",
+        "bolt",
+        "bolt_hit",
+        "ember_ring",
+        "fire_pillar",
+        "flame_wall",
+        "frost_wave",
+        "ice_shatter",
+        "ice_spikes",
+        "frost_ridge",
+        "hammer_smash",
+        "counter_strike",
+        "spear_pierce",
+        "scythe_arc",
+        "bone_wall",
+        "scout_arrow",
+        "scout_mark",
+        "ability_bolt",
+        "ability_burst",
+        "jaw",
+        "jaw_hold",
+        "tunnel_dirt",
+        "hook_throw",
+        "arcane_seal",
+        "pull_line"
+      ],
+      "cue": [
+        "steel_brace",
+        "steel_wall",
+        "gold_pillar",
+        "gold_link",
+        "aim_line",
+        "parry_stance",
+        "axe_wind",
+        "shadow_crouch",
+        "spear_draw",
+        "forest_call",
+        "vine_heal",
+        "hammer_raise"
+      ],
+      "proc": [
+        "glow",
+        "ring",
+        "burst",
+        "wave",
+        "stars",
+        "poison",
+        "ice",
+        "curse",
+        "spikes",
+        "heal",
+        "pillar",
+        "dodgefx"
+      ]
+    }
+  },
+  "assetSize": 10640
+}
