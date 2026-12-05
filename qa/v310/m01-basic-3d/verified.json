@@ -1,0 +1,72 @@
+[
+  {
+    "case": "740-ally-1-normal",
+    "steps": 104,
+    "hitDamage": [
+      9,
+      8
+    ],
+    "oldSharedDraws": 16,
+    "newSharedDraws": 0,
+    "steelDraws": 12,
+    "previousDualStrikeDraws": 10
+  },
+  {
+    "case": "740-enemy-0-normal",
+    "steps": 104,
+    "hitDamage": [
+      9,
+      8
+    ],
+    "oldSharedDraws": 16,
+    "newSharedDraws": 0,
+    "steelDraws": 12,
+    "previousDualStrikeDraws": 10
+  },
+  {
+    "case": "800-ally-2-normal",
+    "steps": 104,
+    "hitDamage": [
+      9,
+      8
+    ],
+    "oldSharedDraws": 16,
+    "newSharedDraws": 0,
+    "steelDraws": 12,
+    "previousDualStrikeDraws": 10
+  },
+  {
+    "case": "800-enemy-1-normal",
+    "steps": 104,
+    "hitDamage": [
+      9,
+      8
+    ],
+    "oldSharedDraws": 16,
+    "newSharedDraws": 0,
+    "steelDraws": 12,
+    "previousDualStrikeDraws": 10
+  },
+  {
+    "case": "740-ally-1-blocked",
+    "steps": 104,
+    "hitDamage": [],
+    "oldSharedDraws": 0,
+    "newSharedDraws": 0,
+    "steelDraws": 0,
+    "previousDualStrikeDraws": 10
+  },
+  {
+    "case": "740-ally-1-other",
+    "steps": 104,
+    "hitDamage": [
+      9,
+      8,
+      9
+    ],
+    "oldSharedDraws": 22,
+    "newSharedDraws": 22,
+    "steelDraws": 0,
+    "previousDualStrikeDraws": 0
+  }
+]

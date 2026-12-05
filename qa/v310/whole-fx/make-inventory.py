@@ -15,7 +15,7 @@ M=['# Arena Forge Pro · Oyunun tamamı için görsel efekt envanteri','','Kayna
 '| Düşük cihaz | Görsel fallback, düşük güçte yoğun maç ve kare süresi. Fiziksel Android açık. |','',
 'Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kareler, doğru zaman/mesafe, değişmeyen oyun hasarı/ödülü, ters kaynak denetimi ve uzak commit. Başarılı mevcut VFX korunur; kullanılmayan yedek kod aktif sorun sayılmaz.','','## 59 aktif minyon','','| Minyon | Özel hareket | Atlas girdisi | Yerel kapsam |','|---|---|---:|---|']
 for c in d['cards']:
- st={'af37_kilicli_asker':'Yan Yana gerçek 3D kaynak ve FBX temas eşlemesi yerel testte geçti; normal vuruş ve diğer yollar açık','af37_agir_zirhli':'Çelik Siper ve düşük darbe adayı test edildi; kalan görsel kontroller açık'}.get(c['id'],'Oynanış örneği bekliyor')
+ st={'af37_kilicli_asker':'Yan Yana FBX temasları ve normal çelik darbesi iki tarafta geçti; doğma ve ölüm görselleri açık','af37_agir_zirhli':'Çelik Siper ve düşük darbe adayı test edildi; kalan görsel kontroller açık'}.get(c['id'],'Oynanış örneği bekliyor')
  M.append(f"| {c['name']} | {c['ability'] or 'Özel rota incelenecek'} | {len(c['sheets'])} | {st} |")
 M.extend(['','## 25 aktif büyü','','| Kahraman | Büyü | Çizim | Yerel kapsam |','|---|---|---|---|'])
 for h in d['heroes']:
