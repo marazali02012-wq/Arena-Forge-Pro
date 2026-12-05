@@ -127,3 +127,5 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 - M09 Cüce Savaşçı: etkin v2.98 atlasındaki geniş özel temas parlaması, 3D kaynaklı kısa köz ve taş kırılmasına geçildi. Önceki devre dışı çizici değiştirilmedi. [Yerel rapor](../m09-hammer/REPORT.md); normal/giriş/ölüm bir sonraki kayıt; cihaz açık.
 
 - M09 normal temas: ortak heavy_impact yerine kart özel kısa 3D çelik/bakır atlas; iki taraf giriş ve mezar aynı. [Yerel rapor](../m09-metal-contact/REPORT.md). 9/59 yerel; fiziksel Android/tam maç/online açık.
+
+M04 FBX uyarlaması: [ayrı normal kafa / özel iniş](../m04-fbx-ram/REPORT.md). Önceki 3D kaynaklı atlaslar korundu; motor yalnız 2D minyon hücresi seçer.

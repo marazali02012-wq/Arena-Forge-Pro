@@ -1,0 +1,10 @@
+Quaternius — Ultimate Animated Animal Pack, July 2021.
+Creator listing: https://quaternius.com/packs/ultimateanimatedanimals.html
+Source FBX (Bull.fbx): https://drive.google.com/file/d/1g7bLOpgPJhRnKt8LzeO3KbO26lrkpLE0/view
+Source license: https://drive.google.com/file/d/1F2uy8T2fRpdc6gZ4mnS02_C2E63WvKtn/view
+CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+Bull.fbx SHA-256: 9c34d1156fbb376c7624ddc268186affdb064ea26b889fafad6e047df01bfb0a
+Blender 4.3.2 sample rate: 30 FPS. Actual imported actions Attack_Headbutt, Jump_toIdle.
+Armature: AnimalArmature. Original FBX meshes and textures are not shipped.
+Stag.fbx was inspected as an alternative but is not used by the candidate.
+Original Arena Forge Pro ram artwork is retained; derived sprite atlas applies the sampled curves only.

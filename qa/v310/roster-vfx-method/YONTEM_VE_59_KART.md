@@ -16,7 +16,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M01 | Kılıçlı Asker | slash | Yan Yana | Vuruş/özel/giriş yerel; mezar |
 | M02 | Ağır Zırhlı | bash | Çelik Siper | Vuruş/özel/kalkan yerel; giriş ortak, mezar |
 | M03 | Orman Okçusu | bow | Donduran Ok | Normal ve özel gerçek KayKit FBX yay pozu; oklar gerçek yay elinden. Yerel; eski giriş ve mezar aynı |
-| M04 | Sıçrayan Koçbaşı | bash | Koçbaşı İnişi | Özel iniş ve normal kafa darbesi 3D kaynaklı yerel atlas; ortak giriş korundu, mezar |
+| M04 | Sıçrayan Koçbaşı | bash | Koçbaşı İnişi | Normal kafa ve özel sıçrama ayrı gerçek dört ayaklı Bull FBX; eski 3D kaynaklı boynuz/taş, giriş ve mezar korunur |
 | M05 | Alize Bıçaklı | stab | Rüzgâr Kesiği | Onaylı V2 izi, özel rüzgâr teması ve normal hançer yerel; ortak giriş, mezar |
 | M06 | Bulut Dalgıcı | stab | Bulut Dalışı | Onaylı dalış korundu; 3D kaynaklı normal hava izi, ortak giriş ve mezar yerel |
 | M07 | Toprak Yarıcı | smash | Toprak Çıkışı | Normal taş teması ve dost tünel kabarması 3D kaynaklı yerel; çıkış, giriş ve mezar korunuyor |
@@ -75,3 +75,5 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 
 
 [**M03 gerçek yay FBX adayı**](../m03-fbx-bow/REPORT.md): normal ve özel salış yerel; eski efektler ve mekanik korunur. Sonraki M04.
+
+[**M04 dört ayaklı FBX adayı**](../m04-fbx-ram/REPORT.md): normal kafa ve özel iniş ayrı; mekanik ve eski 3D kaynaklı efektler korunur. Sonraki M05.
