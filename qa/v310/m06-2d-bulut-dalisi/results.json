@@ -1,0 +1,286 @@
+{
+  "candidate_sha256": "a04fe532365f6d495686d234b8becb4190d511178e1c58508429674a200fffb0",
+  "cases": [
+    {
+      "case": "740-0-ally-dive",
+      "duration_steps": 45,
+      "damage": [
+        {
+          "id": 91,
+          "t": 11.079999999999977,
+          "amount": 28,
+          "kind": "af285Physical",
+          "sourceX": 0.60492,
+          "targetX": 0.635,
+          "lane": 0
+        }
+      ],
+      "air_tick_count": 15,
+      "max_visual_advance_px": 107.73,
+      "landing_jump_old_px": 108.73,
+      "landing_jump_new_px": 1.0,
+      "impact_frame": [
+        {
+          "face": -1,
+          "frame": 3
+        }
+      ],
+      "reaction": {
+        "t": 0,
+        "kind": "dive",
+        "dir": 1,
+        "lean": 0.07326
+      }
+    },
+    {
+      "case": "740-0-enemy-dive",
+      "duration_steps": 45,
+      "damage": [
+        {
+          "id": 91,
+          "t": 11.079999999999977,
+          "amount": 28,
+          "kind": "af285Physical",
+          "sourceX": 0.39508,
+          "targetX": 0.365,
+          "lane": 0
+        }
+      ],
+      "air_tick_count": 15,
+      "max_visual_advance_px": 0,
+      "landing_jump_old_px": 108.73,
+      "landing_jump_new_px": 108.73,
+      "impact_frame": [
+        {
+          "face": 1,
+          "frame": 3
+        }
+      ],
+      "reaction": {
+        "t": 0,
+        "kind": "dive",
+        "dir": -1,
+        "lean": -0.07326
+      }
+    },
+    {
+      "case": "740-1-ally-dive",
+      "duration_steps": 45,
+      "damage": [
+        {
+          "id": 91,
+          "t": 11.079999999999977,
+          "amount": 28,
+          "kind": "af285Physical",
+          "sourceX": 0.60492,
+          "targetX": 0.635,
+          "lane": 1
+        }
+      ],
+      "air_tick_count": 15,
+      "max_visual_advance_px": 107.73,
+      "landing_jump_old_px": 108.73,
+      "landing_jump_new_px": 1.0,
+      "impact_frame": [
+        {
+          "face": -1,
+          "frame": 3
+        }
+      ],
+      "reaction": {
+        "t": 0,
+        "kind": "dive",
+        "dir": 1,
+        "lean": 0.07326
+      }
+    },
+    {
+      "case": "740-1-enemy-dive",
+      "duration_steps": 45,
+      "damage": [
+        {
+          "id": 91,
+          "t": 11.079999999999977,
+          "amount": 28,
+          "kind": "af285Physical",
+          "sourceX": 0.39508,
+          "targetX": 0.365,
+          "lane": 1
+        }
+      ],
+      "air_tick_count": 15,
+      "max_visual_advance_px": 0,
+      "landing_jump_old_px": 108.73,
+      "landing_jump_new_px": 108.73,
+      "impact_frame": [
+        {
+          "face": 1,
+          "frame": 3
+        }
+      ],
+      "reaction": {
+        "t": 0,
+        "kind": "dive",
+        "dir": -1,
+        "lean": -0.07326
+      }
+    },
+    {
+      "case": "740-2-ally-dive",
+      "duration_steps": 45,
+      "damage": [
+        {
+          "id": 91,
+          "t": 11.079999999999977,
+          "amount": 28,
+          "kind": "af285Physical",
+          "sourceX": 0.60492,
+          "targetX": 0.635,
+          "lane": 2
+        }
+      ],
+      "air_tick_count": 15,
+      "max_visual_advance_px": 107.73,
+      "landing_jump_old_px": 108.73,
+      "landing_jump_new_px": 1.0,
+      "impact_frame": [
+        {
+          "face": -1,
+          "frame": 3
+        }
+      ],
+      "reaction": {
+        "t": 0,
+        "kind": "dive",
+        "dir": 1,
+        "lean": 0.07326
+      }
+    },
+    {
+      "case": "740-2-enemy-dive",
+      "duration_steps": 45,
+      "damage": [
+        {
+          "id": 91,
+          "t": 11.079999999999977,
+          "amount": 28,
+          "kind": "af285Physical",
+          "sourceX": 0.39508,
+          "targetX": 0.365,
+          "lane": 2
+        }
+      ],
+      "air_tick_count": 15,
+      "max_visual_advance_px": 0,
+      "landing_jump_old_px": 108.73,
+      "landing_jump_new_px": 108.73,
+      "impact_frame": [
+        {
+          "face": 1,
+          "frame": 3
+        }
+      ],
+      "reaction": {
+        "t": 0,
+        "kind": "dive",
+        "dir": -1,
+        "lean": -0.07326
+      }
+    },
+    {
+      "case": "800-1-ally-dive",
+      "duration_steps": 45,
+      "damage": [
+        {
+          "id": 91,
+          "t": 11.079999999999977,
+          "amount": 28,
+          "kind": "af285Physical",
+          "sourceX": 0.60492,
+          "targetX": 0.635,
+          "lane": 1
+        }
+      ],
+      "air_tick_count": 15,
+      "max_visual_advance_px": 116.46,
+      "landing_jump_old_px": 117.55,
+      "landing_jump_new_px": 1.08,
+      "impact_frame": [
+        {
+          "face": -1,
+          "frame": 3
+        }
+      ],
+      "reaction": {
+        "t": 0,
+        "kind": "dive",
+        "dir": 1,
+        "lean": 0.07326
+      }
+    },
+    {
+      "case": "800-1-enemy-dive",
+      "duration_steps": 45,
+      "damage": [
+        {
+          "id": 91,
+          "t": 11.079999999999977,
+          "amount": 28,
+          "kind": "af285Physical",
+          "sourceX": 0.39508,
+          "targetX": 0.365,
+          "lane": 1
+        }
+      ],
+      "air_tick_count": 15,
+      "max_visual_advance_px": 0,
+      "landing_jump_old_px": 117.55,
+      "landing_jump_new_px": 117.55,
+      "impact_frame": [
+        {
+          "face": 1,
+          "frame": 3
+        }
+      ],
+      "reaction": {
+        "t": 0,
+        "kind": "dive",
+        "dir": -1,
+        "lean": -0.07326
+      }
+    },
+    {
+      "case": "740-1-ally-lost",
+      "duration_steps": 45,
+      "damage": [],
+      "air_tick_count": 15,
+      "max_visual_advance_px": 0,
+      "landing_jump_old_px": null,
+      "landing_jump_new_px": null,
+      "impact_frame": null,
+      "reaction": null
+    },
+    {
+      "case": "740-1-enemy-absorbed",
+      "duration_steps": 45,
+      "damage": [],
+      "air_tick_count": 15,
+      "max_visual_advance_px": 0,
+      "landing_jump_old_px": null,
+      "landing_jump_new_px": null,
+      "impact_frame": null,
+      "reaction": null
+    },
+    {
+      "case": "740-1-ally-cancelled",
+      "duration_steps": 45,
+      "damage": [],
+      "air_tick_count": 0,
+      "max_visual_advance_px": 0,
+      "landing_jump_old_px": null,
+      "landing_jump_new_px": null,
+      "impact_frame": null,
+      "reaction": null
+    }
+  ]
+}
