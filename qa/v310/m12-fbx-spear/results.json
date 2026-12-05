@@ -1,0 +1,93 @@
+{
+  "scenarios": [
+    {
+      "mode": "two special strikes and target swap",
+      "pairs": 16,
+      "ticks": 864,
+      "normal": 0,
+      "special": 32,
+      "fxTicks": 176,
+      "firstFx": 96,
+      "secondFx": 112,
+      "titleBefore": 102,
+      "titleAfter": 0
+    },
+    {
+      "mode": "range",
+      "pairs": 6,
+      "ticks": 228,
+      "normal": 0,
+      "special": 6,
+      "fxTicks": 36,
+      "firstFx": 36,
+      "secondFx": 0,
+      "titleBefore": 26,
+      "titleAfter": 0
+    },
+    {
+      "mode": "dead",
+      "pairs": 6,
+      "ticks": 228,
+      "normal": 0,
+      "special": 6,
+      "fxTicks": 36,
+      "firstFx": 36,
+      "secondFx": 0,
+      "titleBefore": 26,
+      "titleAfter": 0
+    },
+    {
+      "mode": "stun",
+      "pairs": 6,
+      "ticks": 228,
+      "normal": 0,
+      "special": 6,
+      "fxTicks": 36,
+      "firstFx": 36,
+      "secondFx": 0,
+      "titleBefore": 26,
+      "titleAfter": 0
+    },
+    {
+      "mode": "shield",
+      "pairs": 6,
+      "ticks": 228,
+      "normal": 0,
+      "special": 12,
+      "fxTicks": 66,
+      "firstFx": 36,
+      "secondFx": 42,
+      "titleBefore": 0,
+      "titleAfter": 0
+    },
+    {
+      "mode": "normal",
+      "pairs": 8,
+      "ticks": 432,
+      "normal": 16,
+      "special": 0,
+      "fxTicks": 64,
+      "firstFx": 0,
+      "secondFx": 0,
+      "titleBefore": 0,
+      "titleAfter": 0
+    },
+    {
+      "mode": "lite",
+      "pairs": 6,
+      "ticks": 324,
+      "normal": 0,
+      "special": 12,
+      "fxTicks": 0,
+      "firstFx": 0,
+      "secondFx": 0,
+      "titleBefore": 33,
+      "titleAfter": 0
+    }
+  ],
+  "realFBXPoseTicks": 1192,
+  "originalSpearPixels": [
+    2311
+  ],
+  "worstLengthErrorAtlasPx": 2.004122990229007e-05
+}
