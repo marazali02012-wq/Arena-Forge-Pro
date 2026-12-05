@@ -4,7 +4,7 @@ Son kullanıcı talimatı: gerçek videoları incele, hataları oyunda tekrar ed
 
 | Minyon | İzlenen hareket kanıtı | Bulgu / durum |
 |---|---|---|
-| M01 Kılıçlı Asker | Normal ve iki özel darbe önce/sonra | YAN YANA ile −4 gerçek çakışma: [düzeltildi ve yeniden test edildi](../m01-video-caption/REPORT.md). Yürüyüş geçişleri ayrı. |
+| M01 Kılıçlı Asker | Normal ve iki özel darbe önce/sonra | YAN YANA ile −4 gerçek çakışma: [düzeltildi ve yeniden test edildi](../m01-video-caption/REPORT.md). [İlk basış kayması giderildi](../m01-first-step/REPORT.md). |
 | M02 Ağır Zırhlı | Eski rapor kareleri, yeni uzun kesit üretiliyor | Eksik hareket kanıtını eski sabit kareden onaylama. Kalkan/ayak geçişi ve hasar tepkisinde efekt yoğunluğu aday. |
 | M03 Orman Okçusu | Normal ok + Donduran Ok | Yakın kesitte ok bırakma ve hedef teması okunuyor; genel yay değişikliği için somut hata yok. Fiziksel Android açık. |
 | M04 Sıçrayan Koçbaşı | İki yön, kafa ve sıçrama/iniş | Dar karşılaştırma kırpımında başlık sağdan kesiliyor. Tam kadrajda tekrar bak; kırpım hatasını oyun hatası gibi düzeltme. |

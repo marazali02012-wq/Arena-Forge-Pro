@@ -1,0 +1,72 @@
+{
+  "cold": {
+    "fixtures": 12,
+    "rows": 1620,
+    "m01_cold_plant": [
+      {
+        "team": "ally",
+        "lane": 0,
+        "unchanged_after_tick": 9,
+        "pinned_old_delta_css": 7.863332316439994,
+        "pinned_new_delta_css": 2.4527922448669415e-06
+      },
+      {
+        "team": "ally",
+        "lane": 1,
+        "unchanged_after_tick": 9,
+        "pinned_old_delta_css": 8.047712075961613,
+        "pinned_new_delta_css": 1.8953013807276875e-06
+      },
+      {
+        "team": "ally",
+        "lane": 2,
+        "unchanged_after_tick": 9,
+        "pinned_old_delta_css": 8.510755087858001,
+        "pinned_new_delta_css": 1.2082321916295768e-06
+      },
+      {
+        "team": "enemy",
+        "lane": 0,
+        "unchanged_after_tick": 9,
+        "pinned_old_delta_css": 7.863332316439937,
+        "pinned_new_delta_css": 2.452792273288651e-06
+      },
+      {
+        "team": "enemy",
+        "lane": 1,
+        "unchanged_after_tick": 9,
+        "pinned_old_delta_css": 8.047712174207618,
+        "pinned_new_delta_css": 2.4776219333944027e-06
+      },
+      {
+        "team": "enemy",
+        "lane": 2,
+        "unchanged_after_tick": 9,
+        "pinned_old_delta_css": 8.510756525619968,
+        "pinned_new_delta_css": 2.507689373487665e-06
+      }
+    ]
+  },
+  "warm": {
+    "fixtures": 12,
+    "rows": 1620,
+    "m01_cold_plant": []
+  },
+  "m01_fbx_regression_results.json": {
+    "cases": 8,
+    "steps": 856
+  },
+  "m01_fbx_regression_candidate-negative.json": {
+    "cases": 3,
+    "steps": 360
+  },
+  "m01_fbx_regression_candidate-repeat.json": {
+    "cases": 2,
+    "steps": 0
+  },
+  "sha": {
+    "m01-fix.html": "c81c64660b41035b162b99680de7275ae4619ee7a5466aca6fef624475df4464",
+    "m01-gait.html": "4fa4bd5caef9e82fe3727be0cdb30fe7714174dad512c31ec5c44cfb6025018e",
+    "m01-first-step.mp4": "d6019bcee99a57e0e7f096170b202e1ef724aa6aae7114b07706f57874db48bd"
+  }
+}
