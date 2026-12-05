@@ -1,0 +1,245 @@
+{
+  "cases": 34,
+  "ticks": 3024,
+  "old_ghost": 4,
+  "details": [
+    {
+      "case": "740-0-ally-full",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 76,
+      "old_ghost": false
+    },
+    {
+      "case": "740-0-enemy-full",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 76,
+      "old_ghost": false
+    },
+    {
+      "case": "740-1-ally-full",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 76,
+      "old_ghost": false
+    },
+    {
+      "case": "740-1-enemy-full",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 76,
+      "old_ghost": false
+    },
+    {
+      "case": "740-2-ally-full",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 76,
+      "old_ghost": false
+    },
+    {
+      "case": "740-2-enemy-full",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 76,
+      "old_ghost": false
+    },
+    {
+      "case": "800-1-ally-full",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 76,
+      "old_ghost": false
+    },
+    {
+      "case": "800-1-enemy-full",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 76,
+      "old_ghost": false
+    },
+    {
+      "case": "740-0-ally-normal",
+      "steps": 54,
+      "recorded_hits": 0,
+      "ground_frames": 0,
+      "old_ghost": false
+    },
+    {
+      "case": "740-1-enemy-normal",
+      "steps": 54,
+      "recorded_hits": 0,
+      "ground_frames": 0,
+      "old_ghost": false
+    },
+    {
+      "case": "740-2-ally-normal",
+      "steps": 54,
+      "recorded_hits": 0,
+      "ground_frames": 0,
+      "old_ghost": false
+    },
+    {
+      "case": "800-1-enemy-normal",
+      "steps": 54,
+      "recorded_hits": 0,
+      "ground_frames": 0,
+      "old_ghost": false
+    },
+    {
+      "case": "740-0-ally-lite",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 0,
+      "old_ghost": false
+    },
+    {
+      "case": "740-1-enemy-lite",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 0,
+      "old_ghost": false
+    },
+    {
+      "case": "740-2-ally-lite",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 0,
+      "old_ghost": false
+    },
+    {
+      "case": "800-1-enemy-lite",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 0,
+      "old_ghost": false
+    },
+    {
+      "case": "740-0-ally-move",
+      "steps": 54,
+      "recorded_hits": 0,
+      "ground_frames": 0,
+      "old_ghost": true
+    },
+    {
+      "case": "740-1-enemy-move",
+      "steps": 54,
+      "recorded_hits": 0,
+      "ground_frames": 0,
+      "old_ghost": true
+    },
+    {
+      "case": "740-0-ally-absent",
+      "steps": 54,
+      "recorded_hits": 0,
+      "ground_frames": 0,
+      "old_ghost": false
+    },
+    {
+      "case": "740-1-enemy-absent",
+      "steps": 54,
+      "recorded_hits": 0,
+      "ground_frames": 0,
+      "old_ghost": false
+    },
+    {
+      "case": "740-0-ally-stun",
+      "steps": 54,
+      "recorded_hits": 0,
+      "ground_frames": 0,
+      "old_ghost": false
+    },
+    {
+      "case": "740-1-enemy-stun",
+      "steps": 54,
+      "recorded_hits": 0,
+      "ground_frames": 0,
+      "old_ghost": false
+    },
+    {
+      "case": "740-0-ally-ward",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 76,
+      "old_ghost": false
+    },
+    {
+      "case": "740-1-enemy-ward",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 76,
+      "old_ghost": false
+    },
+    {
+      "case": "740-0-ally-immune",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 76,
+      "old_ghost": false
+    },
+    {
+      "case": "740-1-enemy-immune",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 76,
+      "old_ghost": false
+    },
+    {
+      "case": "740-0-ally-barrier",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 76,
+      "old_ghost": false
+    },
+    {
+      "case": "740-1-enemy-barrier",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 76,
+      "old_ghost": false
+    },
+    {
+      "case": "740-0-ally-cap",
+      "steps": 54,
+      "recorded_hits": 0,
+      "ground_frames": 0,
+      "old_ghost": true
+    },
+    {
+      "case": "740-1-enemy-cap",
+      "steps": 54,
+      "recorded_hits": 0,
+      "ground_frames": 0,
+      "old_ghost": true
+    },
+    {
+      "case": "740-0-ally-exit",
+      "steps": 108,
+      "recorded_hits": 5,
+      "ground_frames": 76,
+      "old_ghost": false
+    },
+    {
+      "case": "740-1-enemy-exit",
+      "steps": 108,
+      "recorded_hits": 5,
+      "ground_frames": 76,
+      "old_ghost": false
+    },
+    {
+      "case": "740-0-ally-enter",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 76,
+      "old_ghost": false
+    },
+    {
+      "case": "740-1-enemy-enter",
+      "steps": 108,
+      "recorded_hits": 30,
+      "ground_frames": 76,
+      "old_ghost": false
+    }
+  ]
+}

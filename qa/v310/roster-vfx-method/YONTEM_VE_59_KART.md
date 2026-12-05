@@ -4,7 +4,7 @@
 
 Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** M01–M09 yerel adayları doğrulandı; sıradaki M10 Kızıl Düellocu. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
 
-**Son kontrol: M27 · 32 yerel senaryo.** Sırada M28 Lav Golemi. Kırağı Dokuyucusu M53 olarak kendi sırasında. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
+**Son kontrol: M28 · 34 yerel senaryo.** Sırada M29 Kök Titanı. Kırağı Dokuyucusu M53 olarak kendi sırasında. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
 
 1. Önce eski normal ve özel eylemi gerçek oyun ekranında kaydet: hazırlık, yol, temas; destek için alan/koruma bitişi. Ortak giriş efekti iyi okunuyorsa koru.
 2. Tek fark oynanıştan gelsin: ağır vuruş yer hizasında, mermi yönlü ve ince, alan saldırısı gerçek sınırda, destek görünümü hasar patlamasına benzemesin. Görsel özgün olmalı; her minyonun rolü ve mevcut yeteneğine bağlanır.
@@ -42,7 +42,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M25 | Ocak Dövücüsü | smash | Ocak Kıvılcımı | [İki yumruk FBX’i, dört dosta bakır kıvılcımlar; 30 yerel senaryo](../m25-fbx-forge/REPORT.md) |
 | M26 | Taş Devi | smash | Yer Sarsıntısı | [Yeti FBX uyarlaması ve 3B granit; 28 yerel senaryo](../m26-fbx-stone/REPORT.md) |
 | M27 | Kristal Golem | smash | Kristal Kabuk | [İki kalkan FBX klibi, hasarla 3B kristal dağılımı, 32 yerel senaryo](../m27-fbx-crystal/REPORT.md) |
-| M28 | Lav Golemi | smash | Lav Havuzu | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M28 | Lav Golemi | smash | Lav Havuzu | [Yer tabakası, ayrı çağırma FBX’i, 34 yerel senaryo](../m28-fbx-lava/REPORT.md) |
 | M29 | Kök Titanı | smash | Kök Kuşatması | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M30 | Ateş Elementali | punch | Alev Dalgası | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M31 | Buz Elementali | punch | Kırılgan Buz | Yalnız tanım eşlendi; gerçek görsel denetim bekler |

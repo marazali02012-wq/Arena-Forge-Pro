@@ -1,0 +1,80 @@
+[Stok gerçek motor]
+740-0-ally-full {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[3,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":0}
+740-0-enemy-full {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[25,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":0}
+740-1-ally-full {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[47,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":0}
+740-1-enemy-full {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[69,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":0}
+740-2-ally-full {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[91,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":0}
+740-2-enemy-full {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[113,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":0}
+800-1-ally-full {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[135,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":0}
+800-1-enemy-full {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[157,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":0}
+740-0-ally-normal {"hits":0,"unique":[],"ticks":[],"normal":2,"sheets":[],"ground":0}
+740-1-enemy-normal {"hits":0,"unique":[],"ticks":[],"normal":2,"sheets":[],"ground":0}
+740-2-ally-normal {"hits":0,"unique":[],"ticks":[],"normal":2,"sheets":[],"ground":0}
+800-1-enemy-normal {"hits":0,"unique":[],"ticks":[],"normal":2,"sheets":[],"ground":0}
+740-0-ally-lite {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[179,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":0}
+740-1-enemy-lite {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[201,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":0}
+740-2-ally-lite {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[223,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":0}
+800-1-enemy-lite {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[245,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":0}
+740-0-ally-move {"hits":0,"unique":[],"ticks":[],"normal":0,"sheets":[0.63],"ground":0}
+740-1-enemy-move {"hits":0,"unique":[],"ticks":[],"normal":0,"sheets":[0.37],"ground":0}
+740-0-ally-absent {"hits":0,"unique":[],"ticks":[],"normal":0,"sheets":[],"ground":0}
+740-1-enemy-absent {"hits":0,"unique":[],"ticks":[],"normal":0,"sheets":[],"ground":0}
+740-0-ally-stun {"hits":0,"unique":[],"ticks":[],"normal":0,"sheets":[],"ground":0}
+740-1-enemy-stun {"hits":0,"unique":[],"ticks":[],"normal":0,"sheets":[],"ground":0}
+740-0-ally-ward {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[277,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":0}
+740-1-enemy-ward {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[293,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":0}
+740-0-ally-immune {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[309,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":0}
+740-1-enemy-immune {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[325,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":0}
+740-0-ally-barrier {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[341,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":0}
+740-1-enemy-barrier {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[363,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":0}
+740-0-ally-cap {"hits":0,"unique":[],"ticks":[],"normal":0,"sheets":[0.375],"ground":0}
+740-1-enemy-cap {"hits":0,"unique":[],"ticks":[],"normal":0,"sheets":[0.625],"ground":0}
+740-0-ally-exit {"hits":5,"unique":[6,4,2,8,5],"ticks":[11.16],"normal":0,"fx":[[391,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":0}
+740-1-enemy-exit {"hits":5,"unique":[6,4,2,8,5],"ticks":[11.16],"normal":0,"fx":[[398,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":0}
+740-0-ally-enter {"hits":30,"unique":[6,4,2,8,5,3],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[405,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":0}
+740-1-enemy-enter {"hits":30,"unique":[6,4,2,8,5,3],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[422,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":0}
+
+[V2 gerçek motor]
+740-0-ally-full {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[3,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":76}
+740-0-enemy-full {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[25,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":76}
+740-1-ally-full {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[47,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":76}
+740-1-enemy-full {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[69,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":76}
+740-2-ally-full {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[91,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":76}
+740-2-enemy-full {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[113,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":76}
+800-1-ally-full {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[135,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":76}
+800-1-enemy-full {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[157,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":76}
+740-0-ally-normal {"hits":0,"unique":[],"ticks":[],"normal":2,"sheets":[],"ground":0}
+740-1-enemy-normal {"hits":0,"unique":[],"ticks":[],"normal":2,"sheets":[],"ground":0}
+740-2-ally-normal {"hits":0,"unique":[],"ticks":[],"normal":2,"sheets":[],"ground":0}
+800-1-enemy-normal {"hits":0,"unique":[],"ticks":[],"normal":2,"sheets":[],"ground":0}
+740-0-ally-lite {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[179,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":0}
+740-1-enemy-lite {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[201,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":0}
+740-2-ally-lite {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[223,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":0}
+800-1-enemy-lite {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[245,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":0}
+740-0-ally-move {"hits":0,"unique":[],"ticks":[],"normal":0,"sheets":[],"ground":0}
+740-1-enemy-move {"hits":0,"unique":[],"ticks":[],"normal":0,"sheets":[],"ground":0}
+740-0-ally-absent {"hits":0,"unique":[],"ticks":[],"normal":0,"sheets":[],"ground":0}
+740-1-enemy-absent {"hits":0,"unique":[],"ticks":[],"normal":0,"sheets":[],"ground":0}
+740-0-ally-stun {"hits":0,"unique":[],"ticks":[],"normal":0,"sheets":[],"ground":0}
+740-1-enemy-stun {"hits":0,"unique":[],"ticks":[],"normal":0,"sheets":[],"ground":0}
+740-0-ally-ward {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[275,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":76}
+740-1-enemy-ward {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[291,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":76}
+740-0-ally-immune {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[307,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":76}
+740-1-enemy-immune {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[323,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":76}
+740-0-ally-barrier {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[339,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":76}
+740-1-enemy-barrier {"hits":30,"unique":[6,4,2,8,5],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[361,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":76}
+740-0-ally-cap {"hits":0,"unique":[],"ticks":[],"normal":0,"sheets":[],"ground":0}
+740-1-enemy-cap {"hits":0,"unique":[],"ticks":[],"normal":0,"sheets":[],"ground":0}
+740-0-ally-exit {"hits":5,"unique":[6,4,2,8,5],"ticks":[11.16],"normal":0,"fx":[[387,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":76}
+740-1-enemy-exit {"hits":5,"unique":[6,4,2,8,5],"ticks":[11.16],"normal":0,"fx":[[394,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":76}
+740-0-ally-enter {"hits":30,"unique":[6,4,2,8,5,3],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[401,0.375,10.91999999999998,3]],"sheets":[0.375],"ground":76}
+740-1-enemy-enter {"hits":30,"unique":[6,4,2,8,5,3],"ticks":[11.16,11.64,12.16,12.64,13.16,13.64],"normal":0,"fx":[[418,0.625,10.91999999999998,3]],"sheets":[0.625],"ground":76}
+
+[Kapsam]
+ const geometry= 23 729d31decbacb6b611e0dd8f39f3107da6f9c34b352a63e51ced509a149dd90e
+ const embedded= 112 309072f03f7019b92e71a456001049f9130a78ff267eba88b0ad3bc3a471f936
+var AF285_DOME_SRC= 307232 8d28d44a3006082492d8d66081b68c83bd0232a544324cf34c778842272f72be
+AFP298_SHEETS 7869389 997283a485279e33c2930d2c404104e0bec2082e9042620c54baf28672f0c66a
+
+[Raw JSON SHA-256]
+[('m28-before', '1b1cf2508240012e5cc8d6bdf24f107dbd5334ab0a4f0990c37558e0600ec14c'), ('m28-v2', 'a9d6ec015fcf40b7186fe7fef551e5c95537cc18a14a62db115d4dc2d73ccb9b')]

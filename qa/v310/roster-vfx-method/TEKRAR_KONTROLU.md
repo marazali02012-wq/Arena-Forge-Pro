@@ -15,3 +15,5 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 - M26 Yeti.fbx: `Punch` normal, `Weapon` ve `Jump_Land` özel; kaynak kütüphane değişti. Yeti modeli/kökü veya alet aktarılmadı. M27’de bu kombinasyonu varsayılan yapma.
 
 - M27 Kristal Golem: UAL2 kaynak paketi eskiden kullanılmıştı, burada `Idle_Shield_Loop` ve `Idle_Shield_Break` ayrı gerçek kliplerdir; M23’te Loop adaydı ama bağlanmadı. M25 ve M26 klipleri tekrar edilmedi. Normal yumruk aynen kalır.
+
+- M28: `Rig_Medium_CombatRanged.fbx` → `Ranged_Magic_Summon` f73–130; M25 yakın dövüşü ve M26–27 klipleri tekrar edilmedi. Normal yumruk yerinde. M29 için ayrı kök hareketi aranır.
