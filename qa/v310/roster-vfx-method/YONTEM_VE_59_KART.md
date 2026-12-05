@@ -83,3 +83,5 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 [**M06 yüzgeçli FBX adayı**](../m06-fbx-dive/REPORT.md): normal basınç darbesi, özel uçuş ve iniş ayrı; havada gizlilik ve 28 hasar aynı. Sonraki M07.
 
 [**M07 pençe/yerden çıkış FBX adayı**](../m07-fbx-earth/REPORT.md): normal ve özel ayrı; tünel gizliliği ve mevcut efektler aynı. Sonraki M08.
+
+Video denetimi: [M01–M10 izleme ve hata durumu](../video-audit-m01-m10/TAKIP.md). M01 Yan Yana ve hasar yazısı gerçek çakışması izole testte 28→0.

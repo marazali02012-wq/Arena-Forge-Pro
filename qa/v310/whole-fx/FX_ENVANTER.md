@@ -139,3 +139,5 @@ M07: [Gerçek KayKit pençe ve yerden çıkış FBX](../m07-fbx-earth/REPORT.md)
 M08: [KayKit FBX normal saplama ve Gölge Kesiği](../m08-fbx-shadow/REPORT.md). Öne iniş, görünmezlik, 3D kaynaklı iz/obsidiyen teması ve X korunur; hazırlıkta atlasın eski ikinci mor yayını oynatmaz.
 
 M09: [Çapraz normal ve iki elle Kısa Çekiç FBX](../m09-fbx-hammer/REPORT.md). Normal çekiç başı kaynaklı 3D pahlı parçalar, düşük efektte eski atlas; özel köz/stun ve giriş/mezar korunur.
+
+M01: [Yan Yana/hasar yazısı çakışması](../m01-video-caption/REPORT.md), yalnız etiket yerleşimi. Eski 2D, FBX, iki 3D temas ve hasar aynı.

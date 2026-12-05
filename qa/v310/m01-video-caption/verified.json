@@ -1,0 +1,164 @@
+{
+  "main": [
+    {
+      "label": "candidate-740-ally-0",
+      "frames": 107,
+      "overlaps": [
+        0,
+        0
+      ],
+      "counts_visible": [
+        26,
+        26
+      ],
+      "y_delta": []
+    },
+    {
+      "label": "candidate-740-enemy-0",
+      "frames": 107,
+      "overlaps": [
+        0,
+        0
+      ],
+      "counts_visible": [
+        26,
+        26
+      ],
+      "y_delta": []
+    },
+    {
+      "label": "candidate-740-ally-1",
+      "frames": 107,
+      "overlaps": [
+        7,
+        0
+      ],
+      "counts_visible": [
+        26,
+        26
+      ],
+      "y_delta": []
+    },
+    {
+      "label": "candidate-740-enemy-1",
+      "frames": 107,
+      "overlaps": [
+        1,
+        0
+      ],
+      "counts_visible": [
+        26,
+        26
+      ],
+      "y_delta": []
+    },
+    {
+      "label": "candidate-740-ally-2",
+      "frames": 107,
+      "overlaps": [
+        12,
+        0
+      ],
+      "counts_visible": [
+        26,
+        26
+      ],
+      "y_delta": []
+    },
+    {
+      "label": "candidate-740-enemy-2",
+      "frames": 107,
+      "overlaps": [
+        1,
+        0
+      ],
+      "counts_visible": [
+        26,
+        26
+      ],
+      "y_delta": []
+    },
+    {
+      "label": "candidate-800-ally-1",
+      "frames": 107,
+      "overlaps": [
+        7,
+        0
+      ],
+      "counts_visible": [
+        26,
+        26
+      ],
+      "y_delta": []
+    },
+    {
+      "label": "candidate-800-enemy-1",
+      "frames": 107,
+      "overlaps": [
+        0,
+        0
+      ],
+      "counts_visible": [
+        26,
+        26
+      ],
+      "y_delta": []
+    }
+  ],
+  "negative": [
+    {
+      "label": "kill",
+      "frames": 120,
+      "overlaps": [
+        1,
+        0
+      ],
+      "counts_visible": [
+        26,
+        26
+      ],
+      "y_delta": []
+    },
+    {
+      "label": "shield",
+      "frames": 120,
+      "overlaps": [
+        0,
+        0
+      ],
+      "counts_visible": [
+        26,
+        26
+      ],
+      "y_delta": []
+    },
+    {
+      "label": "cancel",
+      "frames": 120,
+      "overlaps": [
+        0,
+        0
+      ],
+      "counts_visible": [
+        26,
+        26
+      ],
+      "y_delta": []
+    }
+  ],
+  "repeat": [
+    {
+      "check": 0,
+      "y_delta": []
+    },
+    {
+      "check": 1,
+      "y_delta": []
+    }
+  ],
+  "sha256": {
+    "before.html": "37e6c7c776c2af5ce29c6cd244e39eeed90817745beac535ca414bf2e8c53666",
+    "m01-fix.html": "c81c64660b41035b162b99680de7275ae4619ee7a5466aca6fef624475df4464",
+    "m01-damage-caption.mp4": "b814d377c2bcc05b129f49c93136db2cf86ff4210c9af5a8b0206f244687a4d7"
+  }
+}
