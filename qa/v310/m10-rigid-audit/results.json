@@ -1,0 +1,37 @@
+{
+  "mode": "test branch",
+  "rigid_pixels": 1191,
+  "alpha_and_RGBA_source_exact": true,
+  "verified_candidate_sha": "a9a97a7320f4f08210fadb3f1ac3851a13b4862ad54ea6d705eae7f5205a481d",
+  "base_rebuild_equal": true,
+  "m10": {
+    "cases": 16,
+    "ticks": 1704,
+    "normal_hits": 88,
+    "special_hits": 16,
+    "original_title_clashes": 0,
+    "candidate_title_clashes": 0,
+    "with_mark": 1216,
+    "mark_visible": 1216
+  },
+  "rigid_bone_test": {
+    "mode": "gl",
+    "gl": true,
+    "mask": 1191,
+    "quads": 1,
+    "body": 6204,
+    "all": 6210,
+    "oneWeight": true,
+    "rightHand": true
+  },
+  "m11_regression_case": "740-ally-0-same",
+  "m12_baseline": {
+    "style": "thrust",
+    "two_damage": [
+      18,
+      16
+    ],
+    "separation_seconds": 0.16,
+    "scope": "unmodified baseline only"
+  }
+}
