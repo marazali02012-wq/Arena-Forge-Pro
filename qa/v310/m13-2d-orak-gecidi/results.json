@@ -1,0 +1,660 @@
+{
+  "pairs": 14,
+  "parity": true,
+  "ticksPerSide": 560,
+  "records": [
+    {
+      "scenario": "740-0-ally-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.46399999999999997,
+          "from": 0.43,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 92,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.481,
+          "from": 0.43,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 93,
+          "amount": 17,
+          "kind": "af285Physical",
+          "x": 0.499,
+          "from": 0.43,
+          "t": 10.719999999999985
+        }
+      ],
+      "hp": [
+        481,
+        481,
+        483,
+        500,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "impact": {
+        "oldTau": 0.55,
+        "tau": 0,
+        "root": 0.089,
+        "tipForward": 0.7565744791620516,
+        "lean": 0.39179564529150085
+      },
+      "reactions": [
+        "axeSweep",
+        "axeSweep",
+        "axeSweep"
+      ]
+    },
+    {
+      "scenario": "740-0-enemy-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.5359999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 92,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.5189999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 93,
+          "amount": 17,
+          "kind": "af285Physical",
+          "x": 0.5009999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        }
+      ],
+      "hp": [
+        481,
+        481,
+        483,
+        500,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "impact": {
+        "oldTau": 0.55,
+        "tau": 0,
+        "root": 0.089,
+        "tipForward": 0.757044339372266,
+        "lean": 0.3839401820171151
+      },
+      "reactions": [
+        "axeSweep",
+        "axeSweep",
+        "axeSweep"
+      ]
+    },
+    {
+      "scenario": "740-1-ally-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.46399999999999997,
+          "from": 0.43,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 92,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.481,
+          "from": 0.43,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 93,
+          "amount": 17,
+          "kind": "af285Physical",
+          "x": 0.499,
+          "from": 0.43,
+          "t": 10.719999999999985
+        }
+      ],
+      "hp": [
+        481,
+        481,
+        483,
+        500,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "impact": {
+        "oldTau": 0.55,
+        "tau": 0,
+        "root": 0.089,
+        "tipForward": 0.757386394405878,
+        "lean": 0.37798285159846334
+      },
+      "reactions": [
+        "axeSweep",
+        "axeSweep",
+        "axeSweep"
+      ]
+    },
+    {
+      "scenario": "740-1-enemy-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.5359999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 92,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.5189999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 93,
+          "amount": 17,
+          "kind": "af285Physical",
+          "x": 0.5009999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        }
+      ],
+      "hp": [
+        481,
+        481,
+        483,
+        500,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "impact": {
+        "oldTau": 0.55,
+        "tau": 0,
+        "root": 0.089,
+        "tipForward": 0.7565683264245269,
+        "lean": 0.3918957983939461
+      },
+      "reactions": [
+        "axeSweep",
+        "axeSweep",
+        "axeSweep"
+      ]
+    },
+    {
+      "scenario": "740-2-ally-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.46399999999999997,
+          "from": 0.43,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 92,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.481,
+          "from": 0.43,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 93,
+          "amount": 17,
+          "kind": "af285Physical",
+          "x": 0.499,
+          "from": 0.43,
+          "t": 10.719999999999985
+        }
+      ],
+      "hp": [
+        481,
+        481,
+        483,
+        500,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "impact": {
+        "oldTau": 0.55,
+        "tau": 0,
+        "root": 0.089,
+        "tipForward": 0.757445675711478,
+        "lean": 0.3769253915538713
+      },
+      "reactions": [
+        "axeSweep",
+        "axeSweep",
+        "axeSweep"
+      ]
+    },
+    {
+      "scenario": "740-2-enemy-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.5359999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 92,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.5189999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 93,
+          "amount": 17,
+          "kind": "af285Physical",
+          "x": 0.5009999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        }
+      ],
+      "hp": [
+        481,
+        481,
+        483,
+        500,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "impact": {
+        "oldTau": 0.55,
+        "tau": 0,
+        "root": 0.089,
+        "tipForward": 0.7569694849111704,
+        "lean": 0.3852161693716243
+      },
+      "reactions": [
+        "axeSweep",
+        "axeSweep",
+        "axeSweep"
+      ]
+    },
+    {
+      "scenario": "800-1-ally-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.46399999999999997,
+          "from": 0.43,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 92,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.481,
+          "from": 0.43,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 93,
+          "amount": 17,
+          "kind": "af285Physical",
+          "x": 0.499,
+          "from": 0.43,
+          "t": 10.719999999999985
+        }
+      ],
+      "hp": [
+        481,
+        481,
+        483,
+        500,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "impact": {
+        "oldTau": 0.55,
+        "tau": 0,
+        "root": 0.089,
+        "tipForward": 0.7566190249817353,
+        "lean": 0.3910656816270623
+      },
+      "reactions": [
+        "axeSweep",
+        "axeSweep",
+        "axeSweep"
+      ]
+    },
+    {
+      "scenario": "800-1-enemy-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.5359999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 92,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.5189999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 93,
+          "amount": 17,
+          "kind": "af285Physical",
+          "x": 0.5009999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        }
+      ],
+      "hp": [
+        481,
+        481,
+        483,
+        500,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "impact": {
+        "oldTau": 0.55,
+        "tau": 0,
+        "root": 0.089,
+        "tipForward": 0.7575163773951995,
+        "lean": 0.3756602177183056
+      },
+      "reactions": [
+        "axeSweep",
+        "axeSweep",
+        "axeSweep"
+      ]
+    },
+    {
+      "scenario": "740-1-ally-lethal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 1,
+          "kind": "af285Physical",
+          "x": 0.46399999999999997,
+          "from": 0.43,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 92,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.481,
+          "from": 0.43,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 93,
+          "amount": 17,
+          "kind": "af285Physical",
+          "x": 0.499,
+          "from": 0.43,
+          "t": 10.719999999999985
+        }
+      ],
+      "hp": [
+        0,
+        481,
+        483,
+        500,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "impact": {
+        "oldTau": 0.55,
+        "tau": 0,
+        "root": 0.089,
+        "tipForward": 0.7575365583742822,
+        "lean": 0.3752975014704821
+      },
+      "reactions": [
+        null,
+        "axeSweep",
+        "axeSweep"
+      ]
+    },
+    {
+      "scenario": "740-1-enemy-shield",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 92,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.5189999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        },
+        {
+          "uid": 93,
+          "amount": 17,
+          "kind": "af285Physical",
+          "x": 0.5009999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        }
+      ],
+      "hp": [
+        500,
+        481,
+        483,
+        500,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "impact": {
+        "oldTau": 0.55,
+        "tau": 0,
+        "root": 0.089,
+        "tipForward": 0.7566193531277364,
+        "lean": 0.3910610034630108
+      },
+      "reactions": [
+        "axeSweep",
+        "axeSweep"
+      ]
+    },
+    {
+      "scenario": "740-1-ally-escape",
+      "ticks": 40,
+      "hits": [],
+      "hp": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "impact": {
+        "oldTau": null,
+        "tau": null,
+        "root": null,
+        "tipForward": null,
+        "lean": null
+      },
+      "reactions": []
+    },
+    {
+      "scenario": "740-1-ally-cancel",
+      "ticks": 40,
+      "hits": [],
+      "hp": [
+        500,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 0,
+        "after": 0
+      },
+      "impact": {
+        "oldTau": null,
+        "tau": null,
+        "root": null,
+        "tipForward": null,
+        "lean": null
+      },
+      "reactions": []
+    },
+    {
+      "scenario": "740-1-ally-single",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.492,
+          "from": 0.43,
+          "t": 10.719999999999985
+        }
+      ],
+      "hp": [
+        481,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "impact": {
+        "oldTau": 0.55,
+        "tau": 0,
+        "root": 0.089,
+        "tipForward": 0.7575495650050467,
+        "lean": 0.37506147349567837
+      },
+      "reactions": [
+        "axeSweep"
+      ]
+    },
+    {
+      "scenario": "740-1-enemy-single",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 19,
+          "kind": "af285Physical",
+          "x": 0.508,
+          "from": 0.57,
+          "t": 10.719999999999985
+        }
+      ],
+      "hp": [
+        481,
+        500,
+        500,
+        500,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "impact": {
+        "oldTau": 0.55,
+        "tau": 0,
+        "root": 0.089,
+        "tipForward": 0.756597367345646,
+        "lean": 0.3914204726171969
+      },
+      "reactions": [
+        "axeSweep"
+      ]
+    }
+  ]
+}

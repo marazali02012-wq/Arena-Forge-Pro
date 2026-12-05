@@ -472,3 +472,7 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 
 ## 05.12 — M12 Mızrak Ustası, yalnız 2D deneme dalı
 - [M12 İkinci Basış](../qa/v310/m12-2d-ikinci-basis/REPORT.md): iki gerçek mızrak darbesi, arada geri çekiş ve isabete göre ayrı hedef tepkileri. 15 eşli motor denemesi geçti; yalnız ikinci darbe iter. Üretim/canlı aynı. Fiziksel Android/online açık; sıradaki M13 Elit Kadın Savaşçı.
+
+
+## 05.12 — M13 Elit Kadın Savaşçı, yalnız 2D deneme dalı
+- [M13 Orak Geçidi](../qa/v310/m13-2d-orak-gecidi/REPORT.md): orijinal balta pikselleri, gerçek isabette gövde dönüşlü savuruş ve üç ön hedef sınırı. 14 eşli motor testi; fiziksel Android/online açık. Sıradaki M14 Samuray.
