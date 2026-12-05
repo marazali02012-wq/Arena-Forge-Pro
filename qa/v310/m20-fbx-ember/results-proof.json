@@ -1,0 +1,93 @@
+{
+  "full": {
+    "frames": 824,
+    "pose_frames": 184,
+    "old_title_overlap_frames": 12,
+    "new_title_overlap_frames": 0,
+    "faceted_frames": 248,
+    "max_faces": 88,
+    "old_atlas_max_px": 114.393,
+    "new_atlas_max_px": 32.708,
+    "hit": 32,
+    "normal": 0,
+    "cases": 8
+  },
+  "lite": {
+    "frames": 618,
+    "pose_frames": 0,
+    "old_title_overlap_frames": 12,
+    "new_title_overlap_frames": 0,
+    "faceted_frames": 0,
+    "max_faces": 0,
+    "old_atlas_max_px": 114.393,
+    "new_atlas_max_px": 32.708,
+    "hit": 24,
+    "normal": 0,
+    "cases": 6
+  },
+  "normal": {
+    "frames": 448,
+    "pose_frames": 224,
+    "old_title_overlap_frames": 0,
+    "new_title_overlap_frames": 0,
+    "faceted_frames": 0,
+    "max_faces": 0,
+    "old_atlas_max_px": 0,
+    "new_atlas_max_px": 0,
+    "hit": 0,
+    "normal": 16,
+    "cases": 8
+  },
+  "stun": {
+    "frames": 288,
+    "pose_frames": 18,
+    "old_title_overlap_frames": 0,
+    "new_title_overlap_frames": 0,
+    "faceted_frames": 24,
+    "max_faces": 32,
+    "old_atlas_max_px": 114.393,
+    "new_atlas_max_px": 0,
+    "hit": 0,
+    "normal": 0,
+    "cases": 6
+  },
+  "outside": {
+    "frames": 288,
+    "pose_frames": 0,
+    "old_title_overlap_frames": 0,
+    "new_title_overlap_frames": 0,
+    "faceted_frames": 0,
+    "max_faces": 0,
+    "old_atlas_max_px": 0,
+    "new_atlas_max_px": 0,
+    "hit": 0,
+    "normal": 0,
+    "cases": 6
+  },
+  "boss": {
+    "frames": 618,
+    "pose_frames": 138,
+    "old_title_overlap_frames": 15,
+    "new_title_overlap_frames": 0,
+    "faceted_frames": 186,
+    "max_faces": 88,
+    "old_atlas_max_px": 114.393,
+    "new_atlas_max_px": 32.708,
+    "hit": 24,
+    "normal": 0,
+    "cases": 6
+  },
+  "barrier": {
+    "frames": 618,
+    "pose_frames": 138,
+    "old_title_overlap_frames": 15,
+    "new_title_overlap_frames": 3,
+    "faceted_frames": 186,
+    "max_faces": 88,
+    "old_atlas_max_px": 114.393,
+    "new_atlas_max_px": 32.708,
+    "hit": 24,
+    "normal": 0,
+    "cases": 6
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "ally": {
+    "frames": 69,
+    "entry": 16,
+    "grave": 23,
+    "maxY": 0
+  },
+  "enemy": {
+    "frames": 69,
+    "entry": 16,
+    "grave": 23,
+    "maxY": 0
+  }
+}
