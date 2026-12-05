@@ -1,0 +1,437 @@
+{
+  "pairedScenarios": 12,
+  "ticks": 504,
+  "corruptFallbackTicks": 42,
+  "report": [
+    {
+      "scenario": "ally-1-740-hard-plain",
+      "ticks": 42,
+      "damageRecords": [
+        {
+          "uid": 2,
+          "t": 10.719999999999985,
+          "before": 1500,
+          "after": 1487,
+          "amt": 12.6,
+          "x": 0.5,
+          "targetX": 0.543
+        }
+      ],
+      "normalRecords": [],
+      "target": {
+        "uid": 2,
+        "x": 0.543,
+        "atk": 23,
+        "hp": 1487,
+        "lane": 1,
+        "stun": 11.319999999999984,
+        "gate": 13.819999999999984,
+        "dizzy": 11.319999999999984
+      },
+      "frames": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        7,
+        8,
+        9
+      ],
+      "chargeDraws": 11,
+      "dizzyDraws": 16
+    },
+    {
+      "scenario": "enemy-1-800-hard-night",
+      "ticks": 42,
+      "damageRecords": [
+        {
+          "uid": 2,
+          "t": 10.719999999999985,
+          "before": 1500,
+          "after": 1487,
+          "amt": 12.6,
+          "x": 0.5,
+          "targetX": 0.457
+        }
+      ],
+      "normalRecords": [],
+      "target": {
+        "uid": 2,
+        "x": 0.457,
+        "atk": 23,
+        "hp": 1487,
+        "lane": 1,
+        "stun": 11.319999999999984,
+        "gate": 13.819999999999984,
+        "dizzy": 11.319999999999984
+      },
+      "frames": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        7,
+        8,
+        9
+      ],
+      "chargeDraws": 11,
+      "dizzyDraws": 16
+    },
+    {
+      "scenario": "ally-0-740-fast-night",
+      "ticks": 42,
+      "damageRecords": [
+        {
+          "uid": 3,
+          "t": 10.719999999999985,
+          "before": 2400,
+          "after": 2387,
+          "amt": 12.6,
+          "x": 0.5,
+          "targetX": 0.569
+        }
+      ],
+      "normalRecords": [],
+      "target": {
+        "uid": 3,
+        "x": 0.569,
+        "atk": 23,
+        "hp": 2387,
+        "lane": 0,
+        "stun": 11.319999999999984,
+        "gate": 13.819999999999984,
+        "dizzy": 11.319999999999984
+      },
+      "frames": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        7,
+        8,
+        9
+      ],
+      "chargeDraws": 11,
+      "dizzyDraws": 16
+    },
+    {
+      "scenario": "enemy-2-800-prefer-plain",
+      "ticks": 42,
+      "damageRecords": [
+        {
+          "uid": 2,
+          "t": 10.719999999999985,
+          "before": 1500,
+          "after": 1487,
+          "amt": 12.6,
+          "x": 0.5,
+          "targetX": 0.457
+        }
+      ],
+      "normalRecords": [],
+      "target": {
+        "uid": 2,
+        "x": 0.457,
+        "atk": 23,
+        "hp": 1487,
+        "lane": 2,
+        "stun": 11.319999999999984,
+        "gate": 13.819999999999984,
+        "dizzy": 11.319999999999984
+      },
+      "frames": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        7,
+        8,
+        9
+      ],
+      "chargeDraws": 11,
+      "dizzyDraws": 16
+    },
+    {
+      "scenario": "ally-2-800-gate-plain",
+      "ticks": 42,
+      "damageRecords": [
+        {
+          "uid": 2,
+          "t": 10.719999999999985,
+          "before": 1500,
+          "after": 1487,
+          "amt": 12.6,
+          "x": 0.5,
+          "targetX": 0.543
+        }
+      ],
+      "normalRecords": [],
+      "target": {
+        "uid": 2,
+        "x": 0.543,
+        "atk": 23,
+        "hp": 1487,
+        "lane": 2,
+        "stun": 0,
+        "gate": 25,
+        "dizzy": 0
+      },
+      "frames": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        7,
+        8,
+        9
+      ],
+      "chargeDraws": 11,
+      "dizzyDraws": 0
+    },
+    {
+      "scenario": "enemy-0-740-gate-night",
+      "ticks": 42,
+      "damageRecords": [
+        {
+          "uid": 2,
+          "t": 10.719999999999985,
+          "before": 1500,
+          "after": 1487,
+          "amt": 12.6,
+          "x": 0.5,
+          "targetX": 0.457
+        }
+      ],
+      "normalRecords": [],
+      "target": {
+        "uid": 2,
+        "x": 0.457,
+        "atk": 23,
+        "hp": 1487,
+        "lane": 0,
+        "stun": 0,
+        "gate": 25,
+        "dizzy": 0
+      },
+      "frames": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        7,
+        8,
+        9
+      ],
+      "chargeDraws": 11,
+      "dizzyDraws": 0
+    },
+    {
+      "scenario": "ally-1-740-immune-plain",
+      "ticks": 42,
+      "damageRecords": [
+        {
+          "uid": 2,
+          "t": 10.719999999999985,
+          "before": 1500,
+          "after": 1500,
+          "amt": 12.6,
+          "x": 0.5,
+          "targetX": 0.543
+        }
+      ],
+      "normalRecords": [],
+      "target": {
+        "uid": 2,
+        "x": 0.543,
+        "atk": 23,
+        "hp": 1500,
+        "lane": 1,
+        "stun": 0,
+        "gate": 0,
+        "dizzy": 0
+      },
+      "frames": [
+        0,
+        0,
+        1,
+        2,
+        3,
+        3,
+        4,
+        5,
+        6,
+        7,
+        7,
+        8,
+        9
+      ],
+      "chargeDraws": 11,
+      "dizzyDraws": 0
+    },
+    {
+      "scenario": "enemy-1-800-vanish-night",
+      "ticks": 42,
+      "damageRecords": [],
+      "normalRecords": [],
+      "target": {
+        "uid": 2,
+        "x": 0.457,
+        "atk": 23,
+        "hp": 1500,
+        "lane": 1,
+        "stun": 0,
+        "gate": 0,
+        "dizzy": 0
+      },
+      "frames": [],
+      "chargeDraws": 11,
+      "dizzyDraws": 0
+    },
+    {
+      "scenario": "ally-1-740-cancel-plain",
+      "ticks": 42,
+      "damageRecords": [],
+      "normalRecords": [],
+      "target": {
+        "uid": 2,
+        "x": 0.543,
+        "atk": 23,
+        "hp": 1500,
+        "lane": 1,
+        "stun": 0,
+        "gate": 0,
+        "dizzy": 0
+      },
+      "frames": [],
+      "chargeDraws": 1,
+      "dizzyDraws": 0
+    },
+    {
+      "scenario": "enemy-2-800-cancel-night",
+      "ticks": 42,
+      "damageRecords": [],
+      "normalRecords": [],
+      "target": {
+        "uid": 2,
+        "x": 0.457,
+        "atk": 23,
+        "hp": 1500,
+        "lane": 2,
+        "stun": 0,
+        "gate": 0,
+        "dizzy": 0
+      },
+      "frames": [],
+      "chargeDraws": 1,
+      "dizzyDraws": 0
+    },
+    {
+      "scenario": "ally-0-740-basic-plain",
+      "ticks": 42,
+      "damageRecords": [],
+      "normalRecords": [
+        {
+          "uid": 2,
+          "t": 10.359999999999992,
+          "before": 1500,
+          "after": 1482,
+          "damage": 18,
+          "ambush": false
+        },
+        {
+          "uid": 2,
+          "t": 11.559999999999967,
+          "before": 1480,
+          "after": 1462,
+          "damage": 18,
+          "ambush": false
+        }
+      ],
+      "target": {
+        "uid": 2,
+        "x": 0.532,
+        "atk": 23,
+        "hp": 1462,
+        "lane": 0,
+        "stun": 0,
+        "gate": 0,
+        "dizzy": 0
+      },
+      "frames": [],
+      "chargeDraws": 0,
+      "dizzyDraws": 0
+    },
+    {
+      "scenario": "enemy-2-800-basic-night",
+      "ticks": 42,
+      "damageRecords": [],
+      "normalRecords": [
+        {
+          "uid": 2,
+          "t": 10.359999999999992,
+          "before": 1500,
+          "after": 1482,
+          "damage": 18,
+          "ambush": false
+        },
+        {
+          "uid": 2,
+          "t": 11.559999999999967,
+          "before": 1482,
+          "after": 1464,
+          "damage": 18,
+          "ambush": false
+        }
+      ],
+      "target": {
+        "uid": 2,
+        "x": 0.46799999999999997,
+        "atk": 23,
+        "hp": 1464,
+        "lane": 2,
+        "stun": 0,
+        "gate": 0,
+        "dizzy": 0
+      },
+      "frames": [],
+      "chargeDraws": 0,
+      "dizzyDraws": 0
+    }
+  ]
+}

@@ -19,7 +19,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M06 | Bulut Dalgıcı | stab | Bulut Dalışı | Onaylı dalış korundu; 3D kaynaklı normal hava izi, ortak giriş ve mezar yerel |
 | M07 | Toprak Yarıcı | smash | Toprak Çıkışı | Normal taş teması ve dost tünel kabarması 3D kaynaklı yerel; çıkış, giriş ve mezar korunuyor |
 | M08 | Gölge Suikastçı | stab | Gölge Kesiği | Özel atlama ve sonraki normal temas 3D kaynaklı yerel; X, 38 hasarlık ilk gizli baskın, giriş gizliliği ve mezar korundu |
-| M09 | Cüce Savaşçı | smash | Kısa Çekiç | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M09 | Cüce Savaşçı | smash | Kısa Çekiç | Özel temas yerel; normal görsel ve giriş/ölüm denetimi açık |
 | M10 | Kızıl Düellocu | slash | Düello İmzası | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M11 | Dövüş Ustası | slash | Asa Karşılığı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M12 | Mızrak Ustası | thrust | İkinci Basış | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
