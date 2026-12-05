@@ -13,3 +13,5 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 - M25 Ocak Dövücüsü: normal `Melee_Unarmed_Punch`, özel `Melee_Unarmed_Smash` (Rig_Large); M24’te bu ikinci klip aday olarak incelenmiş, kullanılmamıştı. Aynı FBX dosyası ayrı hareket taşır. Taş Devi için sırf büyük gövde olduğu için aynı ikiliyi yeniden seçme.
 
 - M26 Yeti.fbx: `Punch` normal, `Weapon` ve `Jump_Land` özel; kaynak kütüphane değişti. Yeti modeli/kökü veya alet aktarılmadı. M27’de bu kombinasyonu varsayılan yapma.
+
+- M27 Kristal Golem: UAL2 kaynak paketi eskiden kullanılmıştı, burada `Idle_Shield_Loop` ve `Idle_Shield_Break` ayrı gerçek kliplerdir; M23’te Loop adaydı ama bağlanmadı. M25 ve M26 klipleri tekrar edilmedi. Normal yumruk aynen kalır.

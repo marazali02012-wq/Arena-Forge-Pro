@@ -1,0 +1,163 @@
+{
+  "cases": 32,
+  "paired_steps": 1968,
+  "kinds": {
+    "full": 8,
+    "normal": 4,
+    "lite": 4,
+    "move": 2,
+    "absent": 2,
+    "stun": 2,
+    "ward": 2,
+    "immune": 2,
+    "barrier": 2,
+    "partial": 2,
+    "expiry": 2
+  },
+  "details": {
+    "740-0-ally-full": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "740-0-enemy-full": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "740-1-ally-full": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "740-1-enemy-full": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "740-2-ally-full": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "740-2-enemy-full": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "800-1-ally-full": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "800-1-enemy-full": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "740-0-ally-lite": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "740-1-enemy-lite": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "740-2-ally-lite": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "800-1-enemy-lite": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "740-0-ally-move": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 0
+    },
+    "740-1-enemy-move": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 0
+    },
+    "740-0-ally-ward": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "740-1-enemy-ward": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "740-0-ally-immune": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "740-1-enemy-immune": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "740-0-ally-barrier": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "740-1-enemy-barrier": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 2,
+      "hits": 4
+    },
+    "740-0-ally-partial": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 1,
+      "hits": 0
+    },
+    "740-1-enemy-partial": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 1,
+      "hits": 0
+    },
+    "740-0-ally-expiry": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 1,
+      "hits": 0
+    },
+    "740-1-enemy-expiry": {
+      "hp": 338,
+      "absorb": 82,
+      "effect_n": 1,
+      "hits": 0
+    }
+  }
+}
