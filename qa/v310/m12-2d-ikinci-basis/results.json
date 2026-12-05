@@ -1,0 +1,617 @@
+{
+  "pairs": 15,
+  "parity": true,
+  "ticksPerSide": 600,
+  "records": [
+    {
+      "scenario": "740-0-ally-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 18,
+          "kind": "af285Physical",
+          "x": 0.477,
+          "from": 0.43,
+          "t": 10.679999999999986
+        },
+        {
+          "uid": 91,
+          "amount": 16,
+          "kind": "af285Physical",
+          "x": 0.477,
+          "from": 0.43,
+          "t": 10.839999999999982
+        }
+      ],
+      "hp": [
+        500,
+        466,
+        500,
+        500
+      ],
+      "intervals": 0.1599999999999966,
+      "firstPose": {
+        "before": 0.45,
+        "after": 0,
+        "reach": 1.1071524068466205,
+        "root": 0.072
+      },
+      "secondPose": {
+        "before": 0.7642857142857082,
+        "after": 0,
+        "reach": 1.1401544014063987,
+        "root": 0.104
+      },
+      "reactions": [
+        "spearFirst",
+        "spearSecond"
+      ]
+    },
+    {
+      "scenario": "740-0-enemy-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 18,
+          "kind": "af285Physical",
+          "x": 0.5229999999999999,
+          "from": 0.57,
+          "t": 10.679999999999986
+        },
+        {
+          "uid": 91,
+          "amount": 16,
+          "kind": "af285Physical",
+          "x": 0.5229999999999999,
+          "from": 0.57,
+          "t": 10.839999999999982
+        }
+      ],
+      "hp": [
+        500,
+        466,
+        500,
+        500
+      ],
+      "intervals": 0.1599999999999966,
+      "firstPose": {
+        "before": 0.45,
+        "after": 0,
+        "reach": 1.1071554417438922,
+        "root": 0.072
+      },
+      "secondPose": {
+        "before": 0.7642857142857082,
+        "after": 0,
+        "reach": 1.1401543855996426,
+        "root": 0.104
+      },
+      "reactions": [
+        "spearFirst",
+        "spearSecond"
+      ]
+    },
+    {
+      "scenario": "740-1-ally-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 18,
+          "kind": "af285Physical",
+          "x": 0.477,
+          "from": 0.43,
+          "t": 10.679999999999986
+        },
+        {
+          "uid": 91,
+          "amount": 16,
+          "kind": "af285Physical",
+          "x": 0.477,
+          "from": 0.43,
+          "t": 10.839999999999982
+        }
+      ],
+      "hp": [
+        500,
+        466,
+        500,
+        500
+      ],
+      "intervals": 0.1599999999999966,
+      "firstPose": {
+        "before": 0.45,
+        "after": 0,
+        "reach": 1.107446791882014,
+        "root": 0.072
+      },
+      "secondPose": {
+        "before": 0.7642857142857082,
+        "after": 0,
+        "reach": 1.1401227035904462,
+        "root": 0.104
+      },
+      "reactions": [
+        "spearFirst",
+        "spearSecond"
+      ]
+    },
+    {
+      "scenario": "740-1-enemy-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 18,
+          "kind": "af285Physical",
+          "x": 0.5229999999999999,
+          "from": 0.57,
+          "t": 10.679999999999986
+        },
+        {
+          "uid": 91,
+          "amount": 16,
+          "kind": "af285Physical",
+          "x": 0.5229999999999999,
+          "from": 0.57,
+          "t": 10.839999999999982
+        }
+      ],
+      "hp": [
+        500,
+        466,
+        500,
+        500
+      ],
+      "intervals": 0.1599999999999966,
+      "firstPose": {
+        "before": 0.45,
+        "after": 0,
+        "reach": 1.1071557789547009,
+        "root": 0.072
+      },
+      "secondPose": {
+        "before": 0.7642857142857082,
+        "after": 0,
+        "reach": 1.140154369792886,
+        "root": 0.104
+      },
+      "reactions": [
+        "spearFirst",
+        "spearSecond"
+      ]
+    },
+    {
+      "scenario": "740-2-ally-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 18,
+          "kind": "af285Physical",
+          "x": 0.477,
+          "from": 0.43,
+          "t": 10.679999999999986
+        },
+        {
+          "uid": 91,
+          "amount": 16,
+          "kind": "af285Physical",
+          "x": 0.477,
+          "from": 0.43,
+          "t": 10.839999999999982
+        }
+      ],
+      "hp": [
+        500,
+        466,
+        500,
+        500
+      ],
+      "intervals": 0.1599999999999966,
+      "firstPose": {
+        "before": 0.45,
+        "after": 0,
+        "reach": 1.1074117214640196,
+        "root": 0.072
+      },
+      "secondPose": {
+        "before": 0.7642857142857082,
+        "after": 0,
+        "reach": 1.1401290947890408,
+        "root": 0.104
+      },
+      "reactions": [
+        "spearFirst",
+        "spearSecond"
+      ]
+    },
+    {
+      "scenario": "740-2-enemy-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 18,
+          "kind": "af285Physical",
+          "x": 0.5229999999999999,
+          "from": 0.57,
+          "t": 10.679999999999986
+        },
+        {
+          "uid": 91,
+          "amount": 16,
+          "kind": "af285Physical",
+          "x": 0.5229999999999999,
+          "from": 0.57,
+          "t": 10.839999999999982
+        }
+      ],
+      "hp": [
+        500,
+        466,
+        500,
+        500
+      ],
+      "intervals": 0.1599999999999966,
+      "firstPose": {
+        "before": 0.45,
+        "after": 0,
+        "reach": 1.1075697052215345,
+        "root": 0.072
+      },
+      "secondPose": {
+        "before": 0.7642857142857082,
+        "after": 0,
+        "reach": 1.1401112226162167,
+        "root": 0.104
+      },
+      "reactions": [
+        "spearFirst",
+        "spearSecond"
+      ]
+    },
+    {
+      "scenario": "800-1-ally-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 18,
+          "kind": "af285Physical",
+          "x": 0.477,
+          "from": 0.43,
+          "t": 10.679999999999986
+        },
+        {
+          "uid": 91,
+          "amount": 16,
+          "kind": "af285Physical",
+          "x": 0.477,
+          "from": 0.43,
+          "t": 10.839999999999982
+        }
+      ],
+      "hp": [
+        500,
+        466,
+        500,
+        500
+      ],
+      "intervals": 0.1599999999999966,
+      "firstPose": {
+        "before": 0.45,
+        "after": 0,
+        "reach": 1.1072353607053913,
+        "root": 0.072
+      },
+      "secondPose": {
+        "before": 0.7642857142857082,
+        "after": 0,
+        "reach": 1.1401510134915622,
+        "root": 0.104
+      },
+      "reactions": [
+        "spearFirst",
+        "spearSecond"
+      ]
+    },
+    {
+      "scenario": "800-1-enemy-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 18,
+          "kind": "af285Physical",
+          "x": 0.5229999999999999,
+          "from": 0.57,
+          "t": 10.679999999999986
+        },
+        {
+          "uid": 91,
+          "amount": 16,
+          "kind": "af285Physical",
+          "x": 0.5229999999999999,
+          "from": 0.57,
+          "t": 10.839999999999982
+        }
+      ],
+      "hp": [
+        500,
+        466,
+        500,
+        500
+      ],
+      "intervals": 0.1599999999999966,
+      "firstPose": {
+        "before": 0.45,
+        "after": 0,
+        "reach": 1.107390814393923,
+        "root": 0.072
+      },
+      "secondPose": {
+        "before": 0.7642857142857082,
+        "after": 0,
+        "reach": 1.1401476413834821,
+        "root": 0.104
+      },
+      "reactions": [
+        "spearFirst",
+        "spearSecond"
+      ]
+    },
+    {
+      "scenario": "740-1-ally-lethal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 1,
+          "kind": "af285Physical",
+          "x": 0.477,
+          "from": 0.43,
+          "t": 10.679999999999986
+        }
+      ],
+      "hp": [
+        500,
+        0,
+        500,
+        500
+      ],
+      "intervals": null,
+      "firstPose": {
+        "before": 0.45,
+        "after": 0,
+        "reach": 1.107518449178717,
+        "root": 0.072
+      },
+      "secondPose": {
+        "before": null,
+        "after": null,
+        "reach": null,
+        "root": null
+      },
+      "reactions": [
+        null
+      ]
+    },
+    {
+      "scenario": "740-1-enemy-absorb",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 18,
+          "kind": "af285Physical",
+          "x": 0.5229999999999999,
+          "from": 0.57,
+          "t": 10.679999999999986
+        }
+      ],
+      "hp": [
+        500,
+        482,
+        500,
+        500
+      ],
+      "intervals": null,
+      "firstPose": {
+        "before": 0.45,
+        "after": 0,
+        "reach": 1.1075820129220655,
+        "root": 0.072
+      },
+      "secondPose": {
+        "before": null,
+        "after": null,
+        "reach": null,
+        "root": null
+      },
+      "reactions": [
+        "spearFirst"
+      ]
+    },
+    {
+      "scenario": "740-1-ally-escape",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 18,
+          "kind": "af285Physical",
+          "x": 0.477,
+          "from": 0.43,
+          "t": 10.679999999999986
+        }
+      ],
+      "hp": [
+        500,
+        482,
+        500,
+        500
+      ],
+      "intervals": null,
+      "firstPose": {
+        "before": 0.45,
+        "after": 0,
+        "reach": 1.1072114187380222,
+        "root": 0.072
+      },
+      "secondPose": {
+        "before": null,
+        "after": null,
+        "reach": null,
+        "root": null
+      },
+      "reactions": [
+        "spearFirst"
+      ]
+    },
+    {
+      "scenario": "740-1-ally-cancel",
+      "ticks": 40,
+      "hits": [],
+      "hp": [
+        500,
+        500,
+        500,
+        500
+      ],
+      "intervals": null,
+      "firstPose": {
+        "before": null,
+        "after": null,
+        "reach": null,
+        "root": null
+      },
+      "secondPose": {
+        "before": null,
+        "after": null,
+        "reach": null,
+        "root": null
+      },
+      "reactions": []
+    },
+    {
+      "scenario": "740-1-enemy-retarget",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 18,
+          "kind": "af285Physical",
+          "x": 0.5229999999999999,
+          "from": 0.57,
+          "t": 10.679999999999986
+        },
+        {
+          "uid": 92,
+          "amount": 16,
+          "kind": "af285Physical",
+          "x": 0.5229999999999999,
+          "from": 0.57,
+          "t": 10.839999999999982
+        }
+      ],
+      "hp": [
+        500,
+        482,
+        484,
+        500
+      ],
+      "intervals": 0.1599999999999966,
+      "firstPose": {
+        "before": 0.45,
+        "after": 0,
+        "reach": 1.1071788778950495,
+        "root": 0.072
+      },
+      "secondPose": {
+        "before": 0.7642857142857082,
+        "after": 0,
+        "reach": 1.1401543855996423,
+        "root": 0.104
+      },
+      "reactions": [
+        "spearFirst",
+        "spearSecond"
+      ]
+    },
+    {
+      "scenario": "740-1-ally-stun",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 18,
+          "kind": "af285Physical",
+          "x": 0.477,
+          "from": 0.43,
+          "t": 10.679999999999986
+        }
+      ],
+      "hp": [
+        500,
+        482,
+        500,
+        500
+      ],
+      "intervals": null,
+      "firstPose": {
+        "before": 0.45,
+        "after": 0,
+        "reach": 1.107450838411711,
+        "root": 0.072
+      },
+      "secondPose": {
+        "before": null,
+        "after": null,
+        "reach": null,
+        "root": null
+      },
+      "reactions": [
+        "spearFirst"
+      ]
+    },
+    {
+      "scenario": "740-1-enemy-dead-actor",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 18,
+          "kind": "af285Physical",
+          "x": 0.5229999999999999,
+          "from": 0.57,
+          "t": 10.679999999999986
+        }
+      ],
+      "hp": [
+        0,
+        482,
+        500,
+        500
+      ],
+      "intervals": null,
+      "firstPose": {
+        "before": 0.45,
+        "after": 0,
+        "reach": 1.1075196136097882,
+        "root": 0.072
+      },
+      "secondPose": {
+        "before": null,
+        "after": null,
+        "reach": null,
+        "root": null
+      },
+      "reactions": [
+        "spearFirst"
+      ]
+    }
+  ]
+}

@@ -468,3 +468,7 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 
 ## 05.12 — M11 Dövüş Ustası, yalnız 2D deneme dalı
 - [M11 Asa Karşılığı](../qa/v310/m11-2d-asa-karsiligi/REPORT.md): gerçek savunma ve karşı vuruşa bağlı asa pozu/tepki. 15 eşli motor testi; hasar, itme, saldırı gecikmesi ve savunma değişmedi. Fiziksel Android/online açık; sıradaki M12 Mızrak Ustası.
+
+
+## 05.12 — M12 Mızrak Ustası, yalnız 2D deneme dalı
+- [M12 İkinci Basış](../qa/v310/m12-2d-ikinci-basis/REPORT.md): iki gerçek mızrak darbesi, arada geri çekiş ve isabete göre ayrı hedef tepkileri. 15 eşli motor denemesi geçti; yalnız ikinci darbe iter. Üretim/canlı aynı. Fiziksel Android/online açık; sıradaki M13 Elit Kadın Savaşçı.
