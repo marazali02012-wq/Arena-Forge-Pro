@@ -4,7 +4,7 @@
 
 Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** M01–M09 yerel adayları doğrulandı; sıradaki M10 Kızıl Düellocu. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
 
-**Son kontrol: M22 · 28 yerel senaryo.** Sırada M23 Kehribar Şövalye. [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
+**Son kontrol: M23 · 13 yerel senaryo.** Sırada M24 Kırağı Dokuyucusu. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
 
 1. Önce eski normal ve özel eylemi gerçek oyun ekranında kaydet: hazırlık, yol, temas; destek için alan/koruma bitişi. Ortak giriş efekti iyi okunuyorsa koru.
 2. Tek fark oynanıştan gelsin: ağır vuruş yer hizasında, mermi yönlü ve ince, alan saldırısı gerçek sınırda, destek görünümü hasar patlamasına benzemesin. Görsel özgün olmalı; her minyonun rolü ve mevcut yeteneğine bağlanır.
@@ -37,7 +37,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M20 | Alev Bekçisi | punch | Köz Zırhı | [Ayrı FBX, bilek közleri, 3B zemin teması; yerel test](../m20-fbx-ember/REPORT.md) |
 | M21 | Altın Muhafız | slash | Altın Nöbet | [İki FBX, bilekten hedefe 3B altın, ayrı kubbeler; yerel test](../m21-fbx-gold/REPORT.md) |
 | M22 | Ayaz Kalkanlısı | slash | Ayaz Kabuğu | [Yerel FBX Sword_Block, hasarla kırılan 3B buz, 28 senaryo](../m22-fbx-ayaz/REPORT.md) |
-| M23 | Kehribar Şövalye | slash | Kehribar Muhafaza | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M23 | Kehribar Şövalye | slash | Kehribar Muhafaza | [Üç farklı FBX hareketi, 3B koruma ve 13 yerel senaryo](../m23-fbx-amber/REPORT.md) |
 | M24 | Kutup Kırıcısı | smash | Kutup Çatlağı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M25 | Ocak Dövücüsü | smash | Ocak Kıvılcımı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M26 | Taş Devi | smash | Yer Sarsıntısı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |

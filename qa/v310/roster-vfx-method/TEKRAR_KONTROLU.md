@@ -1,0 +1,11 @@
+# Önceki FBX kullanımı: benzersiz hareket seçimi
+M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; özel hareketin sadece rengi değişemez. Belge tekrarı kaynak klip tekrarından ayrılır; bu tablo yalnız doğrulanmış örnekler, tüm kliplerin sayımı değildir.
+| Gerçek kaynak klip | Önceki kabul kayıtları | Yeni karar |
+| --- | --- | --- |
+| Shield_OneShot | M02, M17 | M22 için tekrarlanmadı; Sword_Block seçildi. |
+| Shield_Dash | M02, M15 | Yeni kalkan hücumu için aynı klibi varsayılan yapma. |
+| Melee_2H_Attack_Chop | M09 özel, M15 normal | Eski kanıtı silme; yeni ağır saldırılarda başka klibi önce dene. |
+| Melee_2H_Attack_Spin | M13 özel, M20 özel | Aynı kaynak alt kesiti; görsel farklı olması yeni FBX anlamına gelmez. |
+| Melee_Block / Melee_Block_Attack | M14 hazırlık/karşı | M23 ilk adaylarından çıkarıldı. M23 Dodge_Forward + Melee_Block_Hit + UAL1 Sword_Attack. |
+| Melee_1H_Attack_Slice_Diagonal | M09 normal, M19 normal | Önceki ilişkiyi kaydet ve bir sonraki kartta rol için başka klip dene. |
+İş kuralı: her FBX seçimini bir önceki adayla değil, tüm önceki kabul raporlarıyla çapraz kontrol et. Normal saldırı / yetenek / darbe tepkisinin ayrı bağını kaydet. Eski tekrarları sonraki turda ancak kendi gerçek video hatası ve regresyon testiyle değiştir.
