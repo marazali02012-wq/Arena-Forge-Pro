@@ -1,0 +1,134 @@
+{
+  "fallbackExact": true,
+  "cases": [
+    {
+      "case": [
+        "ally",
+        740,
+        1,
+        "normal"
+      ],
+      "steps": 130,
+      "oldFrames": 11,
+      "groundFrames": 10,
+      "hits": [
+        14,
+        14,
+        14
+      ],
+      "gravestoneCount": 0,
+      "height": 17.44,
+      "sameMechanics": true
+    },
+    {
+      "case": [
+        "enemy",
+        800,
+        1,
+        "normal"
+      ],
+      "steps": 130,
+      "oldFrames": 11,
+      "groundFrames": 10,
+      "hits": [
+        14,
+        14,
+        14
+      ],
+      "gravestoneCount": 0,
+      "height": 17.44,
+      "sameMechanics": true
+    },
+    {
+      "case": [
+        "ally",
+        740,
+        0,
+        "normal"
+      ],
+      "steps": 130,
+      "oldFrames": 11,
+      "groundFrames": 10,
+      "hits": [
+        14,
+        14,
+        14
+      ],
+      "gravestoneCount": 0,
+      "height": 16.75,
+      "sameMechanics": true
+    },
+    {
+      "case": [
+        "enemy",
+        800,
+        2,
+        "normal"
+      ],
+      "steps": 130,
+      "oldFrames": 11,
+      "groundFrames": 10,
+      "hits": [
+        14,
+        14,
+        14
+      ],
+      "gravestoneCount": 0,
+      "height": 18.14,
+      "sameMechanics": true
+    },
+    {
+      "case": [
+        "ally",
+        740,
+        1,
+        "shield"
+      ],
+      "steps": 130,
+      "oldFrames": 11,
+      "groundFrames": 10,
+      "hits": [
+        0,
+        14,
+        14
+      ],
+      "gravestoneCount": 0,
+      "height": 17.44,
+      "sameMechanics": true
+    },
+    {
+      "case": [
+        "enemy",
+        740,
+        1,
+        "kill"
+      ],
+      "steps": 130,
+      "oldFrames": 11,
+      "groundFrames": 10,
+      "hits": [
+        1,
+        14,
+        14
+      ],
+      "gravestoneCount": 1,
+      "height": 17.44,
+      "sameMechanics": true
+    },
+    {
+      "case": [
+        "ally",
+        740,
+        1,
+        "cancel"
+      ],
+      "steps": 130,
+      "oldFrames": 0,
+      "groundFrames": 0,
+      "hits": [],
+      "gravestoneCount": 0,
+      "height": 0,
+      "sameMechanics": true
+    }
+  ]
+}
