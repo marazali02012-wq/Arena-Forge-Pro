@@ -1,0 +1,95 @@
+{
+  "matrix": [
+    {
+      "variant": "normal shield duration",
+      "pairs": 16,
+      "ticks": 1456,
+      "shieldFrames": 1136,
+      "normalHits": 0,
+      "ribFrames": 176,
+      "steelFrames": 0,
+      "oldLabelOverlap": 172,
+      "newLabelOverlap": 0
+    },
+    {
+      "variant": "normal",
+      "pairs": 8,
+      "ticks": 432,
+      "shieldFrames": 0,
+      "normalHits": 24,
+      "ribFrames": 0,
+      "steelFrames": 112,
+      "oldLabelOverlap": 0,
+      "newLabelOverlap": 0
+    },
+    {
+      "variant": "behind",
+      "pairs": 6,
+      "ticks": 354,
+      "shieldFrames": 0,
+      "normalHits": 0,
+      "ribFrames": 0,
+      "steelFrames": 0,
+      "oldLabelOverlap": 0,
+      "newLabelOverlap": 0
+    },
+    {
+      "variant": "escape",
+      "pairs": 6,
+      "ticks": 354,
+      "shieldFrames": 0,
+      "normalHits": 0,
+      "ribFrames": 0,
+      "steelFrames": 0,
+      "oldLabelOverlap": 0,
+      "newLabelOverlap": 0
+    },
+    {
+      "variant": "break",
+      "pairs": 6,
+      "ticks": 354,
+      "shieldFrames": 6,
+      "normalHits": 0,
+      "ribFrames": 6,
+      "steelFrames": 0,
+      "oldLabelOverlap": 114,
+      "newLabelOverlap": 0
+    },
+    {
+      "variant": "lite",
+      "pairs": 6,
+      "ticks": 546,
+      "shieldFrames": 426,
+      "normalHits": 0,
+      "ribFrames": 0,
+      "steelFrames": 0,
+      "oldLabelOverlap": 0,
+      "newLabelOverlap": 0
+    }
+  ],
+  "totalPairs": 48,
+  "totalTickPairs": 3496,
+  "originalSwordAndShieldRGBA": [
+    405,
+    2100
+  ],
+  "hiddenPixelsReconstructedBehindSword": 249,
+  "otherVisibleSpritePixelsChanged": 0,
+  "maxRigidEndpointDistanceErrorSpritePixels": [
+    5.251285791985083e-06,
+    3.1589873046300454e-06
+  ],
+  "entryIdleGrave": {
+    "pairs": 6,
+    "ticks": 414,
+    "engineStateEqual": true,
+    "gravePaintCallsEqual": 46,
+    "spawnPaintCalls": 480,
+    "maxSpawnAnchorDeltaBackingPixels": 5.117225646972656
+  },
+  "m16DeathRegression": {
+    "pairs": 1,
+    "ticks": 69,
+    "mechanicsEqual": true
+  }
+}
