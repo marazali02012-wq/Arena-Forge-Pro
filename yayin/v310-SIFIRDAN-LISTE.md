@@ -464,3 +464,7 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 
 ## 05.12 — M10 Kızıl Düellocu, yalnız 2D deneme dalı
 - [M10 Düello İmzası](../qa/v310/m10-2d-duello-imzasi/REPORT.md): gerçek isabette eskrim hamlesi ve işaretli hedef tepkisi. 15 eşli motor testi, 3 sn işaret ve normal vuruşun hedefe özgü avantajı korunuyor. Fiziksel Android/online açık; sıradaki M11 Dövüş Ustası.
+
+
+## 05.12 — M11 Dövüş Ustası, yalnız 2D deneme dalı
+- [M11 Asa Karşılığı](../qa/v310/m11-2d-asa-karsiligi/REPORT.md): gerçek savunma ve karşı vuruşa bağlı asa pozu/tepki. 15 eşli motor testi; hasar, itme, saldırı gecikmesi ve savunma değişmedi. Fiziksel Android/online açık; sıradaki M12 Mızrak Ustası.

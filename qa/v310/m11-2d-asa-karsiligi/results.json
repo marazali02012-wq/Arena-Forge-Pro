@@ -1,0 +1,608 @@
+{
+  "pairs": 15,
+  "parity": true,
+  "ticksPerSide": 600,
+  "records": [
+    {
+      "scenario": "740-0-ally-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 11,
+          "source": 91,
+          "amount": 14,
+          "kind": "hit",
+          "x": 0.43,
+          "from": 0.46299999999999997,
+          "t": 10.43999999999999,
+          "protected": 0.4
+        },
+        {
+          "uid": 91,
+          "source": 11,
+          "amount": 16,
+          "kind": "af285Physical",
+          "x": 0.46299999999999997,
+          "from": 0.43,
+          "t": 10.599999999999987,
+          "protected": 0
+        }
+      ],
+      "delay": [
+        [
+          91,
+          0.3,
+          10.599999999999987,
+          484
+        ]
+      ],
+      "hp": [
+        486,
+        484,
+        500
+      ],
+      "guard": 0.4,
+      "earlyStrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "staff": {
+        "baseTip": 0.4988979604612282,
+        "tip": 0.7364365154124326,
+        "root": 0.05710194294791803
+      },
+      "reaction": "staffCounter"
+    },
+    {
+      "scenario": "740-0-enemy-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 11,
+          "source": 91,
+          "amount": 14,
+          "kind": "hit",
+          "x": 0.57,
+          "from": 0.5369999999999999,
+          "t": 10.43999999999999,
+          "protected": 0.4
+        },
+        {
+          "uid": 91,
+          "source": 11,
+          "amount": 16,
+          "kind": "af285Physical",
+          "x": 0.5369999999999999,
+          "from": 0.57,
+          "t": 10.599999999999987,
+          "protected": 0
+        }
+      ],
+      "delay": [
+        [
+          91,
+          0.3,
+          10.599999999999987,
+          484
+        ]
+      ],
+      "hp": [
+        486,
+        484,
+        500
+      ],
+      "guard": 0.4,
+      "earlyStrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "staff": {
+        "baseTip": 0.5029076724313201,
+        "tip": 0.7371834453116068,
+        "root": 0.05710194294791803
+      },
+      "reaction": "staffCounter"
+    },
+    {
+      "scenario": "740-1-ally-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 11,
+          "source": 91,
+          "amount": 14,
+          "kind": "hit",
+          "x": 0.43,
+          "from": 0.46299999999999997,
+          "t": 10.43999999999999,
+          "protected": 0.4
+        },
+        {
+          "uid": 91,
+          "source": 11,
+          "amount": 16,
+          "kind": "af285Physical",
+          "x": 0.46299999999999997,
+          "from": 0.43,
+          "t": 10.599999999999987,
+          "protected": 0
+        }
+      ],
+      "delay": [
+        [
+          91,
+          0.3,
+          10.599999999999987,
+          484
+        ]
+      ],
+      "hp": [
+        486,
+        484,
+        500
+      ],
+      "guard": 0.4,
+      "earlyStrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "staff": {
+        "baseTip": 0.49890290856723024,
+        "tip": 0.7364376314142922,
+        "root": 0.057101942947918045
+      },
+      "reaction": "staffCounter"
+    },
+    {
+      "scenario": "740-1-enemy-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 11,
+          "source": 91,
+          "amount": 14,
+          "kind": "hit",
+          "x": 0.57,
+          "from": 0.5369999999999999,
+          "t": 10.43999999999999,
+          "protected": 0.4
+        },
+        {
+          "uid": 91,
+          "source": 11,
+          "amount": 16,
+          "kind": "af285Physical",
+          "x": 0.5369999999999999,
+          "from": 0.57,
+          "t": 10.599999999999987,
+          "protected": 0
+        }
+      ],
+      "delay": [
+        [
+          91,
+          0.3,
+          10.599999999999987,
+          484
+        ]
+      ],
+      "hp": [
+        486,
+        484,
+        500
+      ],
+      "guard": 0.4,
+      "earlyStrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "staff": {
+        "baseTip": 0.5037572761363487,
+        "tip": 0.7373371086222062,
+        "root": 0.057101942947918045
+      },
+      "reaction": "staffCounter"
+    },
+    {
+      "scenario": "740-2-ally-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 11,
+          "source": 91,
+          "amount": 14,
+          "kind": "hit",
+          "x": 0.43,
+          "from": 0.46299999999999997,
+          "t": 10.43999999999999,
+          "protected": 0.4
+        },
+        {
+          "uid": 91,
+          "source": 11,
+          "amount": 16,
+          "kind": "af285Physical",
+          "x": 0.46299999999999997,
+          "from": 0.43,
+          "t": 10.599999999999987,
+          "protected": 0
+        }
+      ],
+      "delay": [
+        [
+          91,
+          0.3,
+          10.599999999999987,
+          484
+        ]
+      ],
+      "hp": [
+        486,
+        484,
+        500
+      ],
+      "guard": 0.4,
+      "earlyStrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "staff": {
+        "baseTip": 0.49948620321873133,
+        "tip": 0.7365483064600771,
+        "root": 0.057101942947918045
+      },
+      "reaction": "staffCounter"
+    },
+    {
+      "scenario": "740-2-enemy-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 11,
+          "source": 91,
+          "amount": 14,
+          "kind": "hit",
+          "x": 0.57,
+          "from": 0.5369999999999999,
+          "t": 10.43999999999999,
+          "protected": 0.4
+        },
+        {
+          "uid": 91,
+          "source": 11,
+          "amount": 16,
+          "kind": "af285Physical",
+          "x": 0.5369999999999999,
+          "from": 0.57,
+          "t": 10.599999999999987,
+          "protected": 0
+        }
+      ],
+      "delay": [
+        [
+          91,
+          0.3,
+          10.599999999999987,
+          484
+        ]
+      ],
+      "hp": [
+        486,
+        484,
+        500
+      ],
+      "guard": 0.4,
+      "earlyStrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "staff": {
+        "baseTip": 0.5016780128068429,
+        "tip": 0.7369581346816212,
+        "root": 0.057101942947918045
+      },
+      "reaction": "staffCounter"
+    },
+    {
+      "scenario": "800-1-ally-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 11,
+          "source": 91,
+          "amount": 14,
+          "kind": "hit",
+          "x": 0.43,
+          "from": 0.46299999999999997,
+          "t": 10.43999999999999,
+          "protected": 0.4
+        },
+        {
+          "uid": 91,
+          "source": 11,
+          "amount": 16,
+          "kind": "af285Physical",
+          "x": 0.46299999999999997,
+          "from": 0.43,
+          "t": 10.599999999999987,
+          "protected": 0
+        }
+      ],
+      "delay": [
+        [
+          91,
+          0.3,
+          10.599999999999987,
+          484
+        ]
+      ],
+      "hp": [
+        486,
+        484,
+        500
+      ],
+      "guard": 0.4,
+      "earlyStrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "staff": {
+        "baseTip": 0.5025868015066579,
+        "tip": 0.7371249262322772,
+        "root": 0.057101942947918045
+      },
+      "reaction": "staffCounter"
+    },
+    {
+      "scenario": "800-1-enemy-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 11,
+          "source": 91,
+          "amount": 14,
+          "kind": "hit",
+          "x": 0.57,
+          "from": 0.5369999999999999,
+          "t": 10.43999999999999,
+          "protected": 0.4
+        },
+        {
+          "uid": 91,
+          "source": 11,
+          "amount": 16,
+          "kind": "af285Physical",
+          "x": 0.5369999999999999,
+          "from": 0.57,
+          "t": 10.599999999999987,
+          "protected": 0
+        }
+      ],
+      "delay": [
+        [
+          91,
+          0.3,
+          10.599999999999987,
+          484
+        ]
+      ],
+      "hp": [
+        486,
+        484,
+        500
+      ],
+      "guard": 0.4,
+      "earlyStrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "staff": {
+        "baseTip": 0.5032432699536391,
+        "tip": 0.7372443993040855,
+        "root": 0.057101942947918045
+      },
+      "reaction": "staffCounter"
+    },
+    {
+      "scenario": "740-1-ally-no-skill",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 11,
+          "source": 91,
+          "amount": 23,
+          "kind": "hit",
+          "x": 0.43,
+          "from": 0.46299999999999997,
+          "t": 10.43999999999999,
+          "protected": 0
+        }
+      ],
+      "delay": [],
+      "hp": [
+        477,
+        500,
+        500
+      ],
+      "guard": 0,
+      "earlyStrokeTicks": {
+        "before": 0,
+        "after": 0
+      },
+      "staff": {
+        "baseTip": null,
+        "tip": null,
+        "root": null
+      },
+      "reaction": null
+    },
+    {
+      "scenario": "740-1-enemy-no-skill",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 11,
+          "source": 91,
+          "amount": 23,
+          "kind": "hit",
+          "x": 0.57,
+          "from": 0.5369999999999999,
+          "t": 10.43999999999999,
+          "protected": 0
+        }
+      ],
+      "delay": [],
+      "hp": [
+        477,
+        500,
+        500
+      ],
+      "guard": 0,
+      "earlyStrokeTicks": {
+        "before": 0,
+        "after": 0
+      },
+      "staff": {
+        "baseTip": null,
+        "tip": null,
+        "root": null
+      },
+      "reaction": null
+    },
+    {
+      "scenario": "740-1-ally-lethal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "source": 11,
+          "amount": 1,
+          "kind": "af285Physical",
+          "x": 0.46299999999999997,
+          "from": 0.43,
+          "t": 10.599999999999987,
+          "protected": 0
+        }
+      ],
+      "delay": [
+        [
+          91,
+          0.3,
+          10.599999999999987,
+          0
+        ]
+      ],
+      "hp": [
+        500,
+        0,
+        500
+      ],
+      "guard": 0.4,
+      "earlyStrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "staff": {
+        "baseTip": 0.5385163235379029,
+        "tip": 0.7652533675761932,
+        "root": 0.07899999999999999
+      },
+      "reaction": null
+    },
+    {
+      "scenario": "740-1-enemy-absorbed",
+      "ticks": 40,
+      "hits": [],
+      "delay": [
+        [
+          91,
+          0.3,
+          10.599999999999987,
+          500
+        ]
+      ],
+      "hp": [
+        500,
+        500,
+        500
+      ],
+      "guard": 0.4,
+      "earlyStrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "staff": {
+        "baseTip": null,
+        "tip": null,
+        "root": null
+      },
+      "reaction": null
+    },
+    {
+      "scenario": "740-1-ally-lost",
+      "ticks": 40,
+      "hits": [],
+      "delay": [],
+      "hp": [
+        500,
+        0,
+        500
+      ],
+      "guard": 0.4,
+      "earlyStrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "staff": {
+        "baseTip": null,
+        "tip": null,
+        "root": null
+      },
+      "reaction": null
+    },
+    {
+      "scenario": "740-1-ally-cancel",
+      "ticks": 40,
+      "hits": [],
+      "delay": [],
+      "hp": [
+        500,
+        500,
+        500
+      ],
+      "guard": 0.4,
+      "earlyStrokeTicks": {
+        "before": 0,
+        "after": 0
+      },
+      "staff": {
+        "baseTip": null,
+        "tip": null,
+        "root": null
+      },
+      "reaction": null
+    },
+    {
+      "scenario": "740-1-ally-ranged",
+      "ticks": 40,
+      "hits": [],
+      "delay": [],
+      "hp": [
+        500,
+        500,
+        500
+      ],
+      "guard": 0,
+      "earlyStrokeTicks": {
+        "before": 0,
+        "after": 0
+      },
+      "staff": {
+        "baseTip": null,
+        "tip": null,
+        "root": null
+      },
+      "reaction": null
+    }
+  ]
+}
