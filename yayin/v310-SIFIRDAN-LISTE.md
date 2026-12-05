@@ -456,3 +456,7 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 
 ## 05.12 — M08 Gölge Suikastçı, yalnız 2D deneme dalı
 - [M08 Gölge Kesiği](../qa/v310/m08-2d-golge-kesigi/REPORT.md): 16 eşli senaryo ve gerçek oyun kareleri. Erken kılıç çizimi kaldırıldı; gerçek hasar anında animasyon ve hedef tepkisi. Orijinal çizim, gizlilik ve üretim HTML korunuyor. Fiziksel Android/online açık; sıradaki M09 Cüce Savaşçı.
+
+
+## 05.12 — M09 Cüce Savaşçı, yalnız 2D deneme dalı
+- [M09 Kısa Çekiç](../qa/v310/m09-2d-kisa-cekic/REPORT.md): çekiç yukarı kalkar, inişi gerçek isabetle eşleşir ve hedef tepki verir. 15 eşli motor testi; hasar, sersemletme ve tekrar kilidi değişmedi. Fiziksel Android/online açık. Sıradaki M10 Kızıl Düellocu.

@@ -1,0 +1,610 @@
+{
+  "pairs": 15,
+  "parity": true,
+  "ticksPerSide": 585,
+  "records": [
+    {
+      "scenario": "740-0-ally-normal",
+      "ticks": 39,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 11,
+          "kind": "af285Physical",
+          "x": 0.495,
+          "from": 0.43,
+          "t": 10.719999999999985
+        }
+      ],
+      "stuns": [
+        [
+          91,
+          true,
+          10.719999999999985,
+          11.319999999999984,
+          13.819999999999984
+        ]
+      ],
+      "hitReactions": [
+        "hammerDrop",
+        null,
+        null,
+        null
+      ],
+      "hp": [
+        489,
+        500,
+        500,
+        500
+      ],
+      "earlyDownstrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "weaponTip": {
+        "impactBefore": -0.35179084638205693,
+        "impactAfter": -0.17472240345254128,
+        "windBefore": -0.3093380256252395,
+        "windAfter": -1.2547902033473906
+      }
+    },
+    {
+      "scenario": "740-0-enemy-normal",
+      "ticks": 39,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 11,
+          "kind": "af285Physical",
+          "x": 0.5049999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        }
+      ],
+      "stuns": [
+        [
+          91,
+          true,
+          10.719999999999985,
+          11.319999999999984,
+          13.819999999999984
+        ]
+      ],
+      "hitReactions": [
+        "hammerDrop",
+        null,
+        null,
+        null
+      ],
+      "hp": [
+        489,
+        500,
+        500,
+        500
+      ],
+      "earlyDownstrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "weaponTip": {
+        "impactBefore": -0.35267524758755187,
+        "impactAfter": -0.16332892307919034,
+        "windBefore": -0.3103689469026598,
+        "windAfter": -1.2498329212652386
+      }
+    },
+    {
+      "scenario": "740-1-ally-normal",
+      "ticks": 39,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 11,
+          "kind": "af285Physical",
+          "x": 0.495,
+          "from": 0.43,
+          "t": 10.719999999999985
+        }
+      ],
+      "stuns": [
+        [
+          91,
+          true,
+          10.719999999999985,
+          11.319999999999984,
+          13.819999999999984
+        ]
+      ],
+      "hitReactions": [
+        "hammerDrop",
+        null,
+        null,
+        null
+      ],
+      "hp": [
+        489,
+        500,
+        500,
+        500
+      ],
+      "earlyDownstrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "weaponTip": {
+        "impactBefore": -0.35135493423398706,
+        "impactAfter": -0.1604279011323308,
+        "windBefore": -0.3105168671897762,
+        "windAfter": -1.2520952600141917
+      }
+    },
+    {
+      "scenario": "740-1-enemy-normal",
+      "ticks": 39,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 11,
+          "kind": "af285Physical",
+          "x": 0.5049999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        }
+      ],
+      "stuns": [
+        [
+          91,
+          true,
+          10.719999999999985,
+          11.319999999999984,
+          13.819999999999984
+        ]
+      ],
+      "hitReactions": [
+        "hammerDrop",
+        null,
+        null,
+        null
+      ],
+      "hp": [
+        489,
+        500,
+        500,
+        500
+      ],
+      "earlyDownstrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "weaponTip": {
+        "impactBefore": -0.3526417636081001,
+        "impactAfter": -0.17377318762942567,
+        "windBefore": -0.3094670989895394,
+        "windAfter": -1.2566519442184196
+      }
+    },
+    {
+      "scenario": "740-2-ally-normal",
+      "ticks": 39,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 11,
+          "kind": "af285Physical",
+          "x": 0.495,
+          "from": 0.43,
+          "t": 10.719999999999985
+        }
+      ],
+      "stuns": [
+        [
+          91,
+          true,
+          10.719999999999985,
+          11.319999999999984,
+          13.819999999999984
+        ]
+      ],
+      "hitReactions": [
+        "hammerDrop",
+        null,
+        null,
+        null
+      ],
+      "hp": [
+        489,
+        500,
+        500,
+        500
+      ],
+      "earlyDownstrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "weaponTip": {
+        "impactBefore": -0.35304333228432694,
+        "impactAfter": -0.1688913304502794,
+        "windBefore": -0.30970116478303533,
+        "windAfter": -1.2505791147769485
+      }
+    },
+    {
+      "scenario": "740-2-enemy-normal",
+      "ticks": 39,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 11,
+          "kind": "af285Physical",
+          "x": 0.5049999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        }
+      ],
+      "stuns": [
+        [
+          91,
+          true,
+          10.719999999999985,
+          11.319999999999984,
+          13.819999999999984
+        ]
+      ],
+      "hitReactions": [
+        "hammerDrop",
+        null,
+        null,
+        null
+      ],
+      "hp": [
+        489,
+        500,
+        500,
+        500
+      ],
+      "earlyDownstrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "weaponTip": {
+        "impactBefore": -0.3546898068644065,
+        "impactAfter": -0.16419936099105154,
+        "windBefore": -0.3105372289267695,
+        "windAfter": -1.256020056608632
+      }
+    },
+    {
+      "scenario": "800-1-ally-normal",
+      "ticks": 39,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 11,
+          "kind": "af285Physical",
+          "x": 0.495,
+          "from": 0.43,
+          "t": 10.719999999999985
+        }
+      ],
+      "stuns": [
+        [
+          91,
+          true,
+          10.719999999999985,
+          11.319999999999984,
+          13.819999999999984
+        ]
+      ],
+      "hitReactions": [
+        "hammerDrop",
+        null,
+        null,
+        null
+      ],
+      "hp": [
+        489,
+        500,
+        500,
+        500
+      ],
+      "earlyDownstrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "weaponTip": {
+        "impactBefore": -0.35135936934645,
+        "impactAfter": -0.16040993955253896,
+        "windBefore": -0.3105126909129527,
+        "windAfter": -1.2521626093110987
+      }
+    },
+    {
+      "scenario": "800-1-enemy-normal",
+      "ticks": 39,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 11,
+          "kind": "af285Physical",
+          "x": 0.5049999999999999,
+          "from": 0.57,
+          "t": 10.719999999999985
+        }
+      ],
+      "stuns": [
+        [
+          91,
+          true,
+          10.719999999999985,
+          11.319999999999984,
+          13.819999999999984
+        ]
+      ],
+      "hitReactions": [
+        "hammerDrop",
+        null,
+        null,
+        null
+      ],
+      "hp": [
+        489,
+        500,
+        500,
+        500
+      ],
+      "earlyDownstrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "weaponTip": {
+        "impactBefore": -0.35189156571804514,
+        "impactAfter": -0.17479238523304133,
+        "windBefore": -0.3093262061229728,
+        "windAfter": -1.2552955137431951
+      }
+    },
+    {
+      "scenario": "740-1-ally-lethal",
+      "ticks": 39,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 1,
+          "kind": "af285Physical",
+          "x": 0.495,
+          "from": 0.43,
+          "t": 10.719999999999985
+        }
+      ],
+      "stuns": [
+        [
+          91,
+          false,
+          10.719999999999985,
+          0,
+          0
+        ]
+      ],
+      "hitReactions": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "hp": [
+        0,
+        500,
+        500,
+        500
+      ],
+      "earlyDownstrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "weaponTip": {
+        "impactBefore": -0.351682814445285,
+        "impactAfter": -0.16049370400154803,
+        "windBefore": -0.3104718844534941,
+        "windAfter": -1.2533099862093426
+      }
+    },
+    {
+      "scenario": "740-1-enemy-absorbed",
+      "ticks": 39,
+      "hits": [],
+      "stuns": [
+        [
+          91,
+          true,
+          10.719999999999985,
+          11.319999999999984,
+          13.819999999999984
+        ]
+      ],
+      "hitReactions": [],
+      "hp": [
+        500,
+        500,
+        500,
+        500
+      ],
+      "earlyDownstrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "weaponTip": {
+        "impactBefore": null,
+        "impactAfter": null,
+        "windBefore": -0.31017703443600986,
+        "windAfter": -1.2555434934342107
+      }
+    },
+    {
+      "scenario": "740-1-ally-lost",
+      "ticks": 39,
+      "hits": [],
+      "stuns": [],
+      "hitReactions": [],
+      "hp": [
+        0,
+        500,
+        500,
+        500
+      ],
+      "earlyDownstrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "weaponTip": {
+        "impactBefore": null,
+        "impactAfter": null,
+        "windBefore": -0.30940568117805606,
+        "windAfter": -1.256380666685368
+      }
+    },
+    {
+      "scenario": "740-1-ally-cancel",
+      "ticks": 39,
+      "hits": [],
+      "stuns": [],
+      "hitReactions": [],
+      "hp": [
+        500,
+        500,
+        500,
+        500
+      ],
+      "earlyDownstrokeTicks": {
+        "before": 0,
+        "after": 0
+      },
+      "weaponTip": {
+        "impactBefore": null,
+        "impactAfter": null,
+        "windBefore": -0.2956257851084295,
+        "windAfter": -0.29923047108874173
+      }
+    },
+    {
+      "scenario": "740-1-ally-gate",
+      "ticks": 39,
+      "hits": [
+        {
+          "uid": 92,
+          "amount": 9,
+          "kind": "af285Physical",
+          "x": 0.486,
+          "from": 0.43,
+          "t": 10.719999999999985
+        }
+      ],
+      "stuns": [
+        [
+          92,
+          true,
+          10.719999999999985,
+          11.319999999999984,
+          13.819999999999984
+        ]
+      ],
+      "hitReactions": [
+        null,
+        "hammerDrop",
+        null,
+        null
+      ],
+      "hp": [
+        500,
+        491,
+        500,
+        500
+      ],
+      "earlyDownstrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "weaponTip": {
+        "impactBefore": -0.3544416796436628,
+        "impactAfter": -0.169483104792748,
+        "windBefore": -0.31008129356974395,
+        "windAfter": -1.2570184923667276
+      }
+    },
+    {
+      "scenario": "740-1-enemy-immune",
+      "ticks": 39,
+      "hits": [],
+      "stuns": [
+        [
+          91,
+          false,
+          10.719999999999985,
+          0,
+          0
+        ]
+      ],
+      "hitReactions": [],
+      "hp": [
+        500,
+        500,
+        500,
+        500
+      ],
+      "earlyDownstrokeTicks": {
+        "before": 4,
+        "after": 0
+      },
+      "weaponTip": {
+        "impactBefore": null,
+        "impactAfter": null,
+        "windBefore": -0.30961125002381557,
+        "windAfter": -1.249702535281524
+      }
+    },
+    {
+      "scenario": "740-1-ally-basic",
+      "ticks": 39,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 16,
+          "kind": "hit",
+          "x": 0.46799999999999997,
+          "from": 0.43,
+          "t": 10.359999999999992
+        },
+        {
+          "uid": 91,
+          "amount": 16,
+          "kind": "hit",
+          "x": 0.46799999999999997,
+          "from": 0.43,
+          "t": 11.559999999999967
+        }
+      ],
+      "stuns": [],
+      "hitReactions": [
+        "slash",
+        null,
+        null,
+        null
+      ],
+      "hp": [
+        468,
+        500,
+        500,
+        500
+      ],
+      "earlyDownstrokeTicks": {
+        "before": 0,
+        "after": 0
+      },
+      "weaponTip": {
+        "impactBefore": -0.1911290804984163,
+        "impactAfter": 0.017312459194857643,
+        "windBefore": null,
+        "windAfter": null
+      }
+    }
+  ]
+}
