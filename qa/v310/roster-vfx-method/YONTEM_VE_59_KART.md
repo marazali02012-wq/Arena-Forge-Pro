@@ -31,7 +31,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M16 | İskelet Savaşçı | slash | Son Kemik | [Sol elde özgün kılıç, FBX ve gerçek son darbeye bağlı 3B kemik; yerel test](../m16-fbx-bone/REPORT.md) |
 | M17 | İskelet Kalkanlı | bash | Kemik Duvarı | [İki FBX, özgün rijit kılıç ve kalkan, 3B açılış; yerel test](../m17-fbx-ward/REPORT.md) |
 | M18 | Buz Şövalyesi | slash | Kar Hattı | [İki FBX, orijinal rijit kılıç, 3B kristaller ve önce/sonra](../m18-fbx-ice/REPORT.md) |
-| M19 | Buz Muhafızı | slash | Buz Siperi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M19 | Buz Muhafızı | slash | Buz Siperi | [İki ayrı FBX, 3B kök ve tek mavi kubbe; yerel test](../m19-fbx-frost-guard/REPORT.md) |
 | M20 | Alev Bekçisi | punch | Köz Zırhı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M21 | Altın Muhafız | slash | Altın Nöbet | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M22 | Ayaz Kalkanlısı | slash | Ayaz Kabuğu | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
