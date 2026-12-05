@@ -1,5 +1,7 @@
 # Arena Forge · 59 minyonun aynı yöntemle görsel denetimi
 
+**Yeni FBX + eşleşen efekt turu:** M01’den tekrar başladı. Önceki 9/59 efekt denetimi ayrı. [M01 normal FBX adayı](../m01-fbx-normal/REPORT.md) yerelde doğrulandı; M01 diğer FBX/görsel kapsamı açık, M02’ye geçilmedi.
+
 Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** M01–M09 yerel adayları doğrulandı; sıradaki M10 Kızıl Düellocu. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
 
 1. Önce eski normal ve özel eylemi gerçek oyun ekranında kaydet: hazırlık, yol, temas; destek için alan/koruma bitişi. Ortak giriş efekti iyi okunuyorsa koru.

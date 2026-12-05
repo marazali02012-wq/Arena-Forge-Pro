@@ -1,0 +1,174 @@
+{
+  "normal": [
+    {
+      "case": "ally-1-740-basic-plain",
+      "fbxTicks": 30,
+      "damage": [
+        23,
+        23
+      ],
+      "firstFrameTipToEffectPx": [
+        5.913,
+        5.913
+      ],
+      "draws": 172
+    },
+    {
+      "case": "enemy-1-800-basic-night",
+      "fbxTicks": 30,
+      "damage": [
+        23,
+        23
+      ],
+      "firstFrameTipToEffectPx": [
+        6.805,
+        6.805
+      ],
+      "draws": 172
+    },
+    {
+      "case": "ally-0-740-basic-night",
+      "fbxTicks": 30,
+      "damage": [
+        23,
+        23
+      ],
+      "firstFrameTipToEffectPx": [
+        5.328,
+        5.328
+      ],
+      "draws": 172
+    },
+    {
+      "case": "enemy-2-800-basic-plain",
+      "fbxTicks": 30,
+      "damage": [
+        23,
+        23
+      ],
+      "firstFrameTipToEffectPx": [
+        7.293,
+        7.293
+      ],
+      "draws": 172
+    },
+    {
+      "case": "ally-2-800-basic-plain",
+      "fbxTicks": 30,
+      "damage": [
+        23,
+        23
+      ],
+      "firstFrameTipToEffectPx": [
+        5.792,
+        5.792
+      ],
+      "draws": 172
+    },
+    {
+      "case": "enemy-0-740-basic-night",
+      "fbxTicks": 30,
+      "damage": [
+        23,
+        23
+      ],
+      "firstFrameTipToEffectPx": [
+        4.823,
+        4.823
+      ],
+      "draws": 172
+    },
+    {
+      "case": "ally-1-740-absorb-plain",
+      "fbxTicks": 30,
+      "damage": [
+        0,
+        0
+      ],
+      "firstFrameTipToEffectPx": [],
+      "draws": 0
+    },
+    {
+      "case": "enemy-1-800-lethal-night",
+      "fbxTicks": 15,
+      "damage": [
+        1
+      ],
+      "firstFrameTipToEffectPx": [
+        6.805
+      ],
+      "draws": 86
+    },
+    {
+      "case": "ally-1-740-empty-plain",
+      "fbxTicks": 0,
+      "damage": [],
+      "firstFrameTipToEffectPx": [],
+      "draws": 0
+    },
+    {
+      "case": "enemy-1-740-other-night",
+      "fbxTicks": 0,
+      "damage": [
+        42
+      ],
+      "firstFrameTipToEffectPx": [],
+      "draws": 0
+    }
+  ],
+  "normalPairedTicks": 700,
+  "lowFallbackTicks": 70,
+  "squad": [
+    {
+      "case": "740-ally-1-normal",
+      "ticks": 104,
+      "specialFrames": 10,
+      "specialHits": [
+        6,
+        4
+      ]
+    },
+    {
+      "case": "740-enemy-0-normal",
+      "ticks": 104,
+      "specialFrames": 10,
+      "specialHits": [
+        6,
+        4
+      ]
+    },
+    {
+      "case": "800-ally-2-normal",
+      "ticks": 104,
+      "specialFrames": 10,
+      "specialHits": [
+        6,
+        4
+      ]
+    },
+    {
+      "case": "800-enemy-1-normal",
+      "ticks": 104,
+      "specialFrames": 10,
+      "specialHits": [
+        6,
+        4
+      ]
+    },
+    {
+      "case": "740-ally-1-blocked",
+      "ticks": 104,
+      "specialFrames": 10,
+      "specialHits": [
+        0,
+        0
+      ]
+    },
+    {
+      "case": "740-ally-1-other",
+      "ticks": 104,
+      "specialFrames": 0,
+      "specialHits": []
+    }
+  ]
+}
