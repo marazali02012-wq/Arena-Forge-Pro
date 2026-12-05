@@ -452,3 +452,7 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 
 ## 05.12 — M07 Toprak Yarıcı, yalnız 2D deneme dalı
 - [M07 yeni çıkış ve isabet tepkisi](../qa/v310/m07-2d-toprak-cikisi/REPORT.md): 14 eşli gerçek motor denemesi, mekanik eşitlik ve gerçek Canvas karşılaştırması; özgün 2D atlas ve eski yeraltı efekti korundu. Üretim HTML, ana dal, Play ve canlı oyun aynı. Fiziksel Android/online kabulü açık.
+
+
+## 05.12 — M08 Gölge Suikastçı, yalnız 2D deneme dalı
+- [M08 Gölge Kesiği](../qa/v310/m08-2d-golge-kesigi/REPORT.md): 16 eşli senaryo ve gerçek oyun kareleri. Erken kılıç çizimi kaldırıldı; gerçek hasar anında animasyon ve hedef tepkisi. Orijinal çizim, gizlilik ve üretim HTML korunuyor. Fiziksel Android/online açık; sıradaki M09 Cüce Savaşçı.
