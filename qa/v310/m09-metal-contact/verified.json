@@ -1,0 +1,186 @@
+{
+  "pairedScenarios": 12,
+  "pairedTicks": 840,
+  "cases": [
+    {
+      "case": "ally-1-740-basic-plain",
+      "ticks": 70,
+      "damage": [
+        18,
+        18
+      ],
+      "newDraws": 14,
+      "oldHeavyDraws": 22,
+      "special": []
+    },
+    {
+      "case": "enemy-1-800-basic-night",
+      "ticks": 70,
+      "damage": [
+        18,
+        18
+      ],
+      "newDraws": 14,
+      "oldHeavyDraws": 22,
+      "special": []
+    },
+    {
+      "case": "ally-0-740-basic-night",
+      "ticks": 70,
+      "damage": [
+        18,
+        18
+      ],
+      "newDraws": 14,
+      "oldHeavyDraws": 22,
+      "special": []
+    },
+    {
+      "case": "enemy-2-800-basic-plain",
+      "ticks": 70,
+      "damage": [
+        18,
+        18
+      ],
+      "newDraws": 14,
+      "oldHeavyDraws": 22,
+      "special": []
+    },
+    {
+      "case": "ally-2-800-basic-plain",
+      "ticks": 70,
+      "damage": [
+        18,
+        18
+      ],
+      "newDraws": 14,
+      "oldHeavyDraws": 22,
+      "special": []
+    },
+    {
+      "case": "enemy-0-740-basic-night",
+      "ticks": 70,
+      "damage": [
+        18,
+        18
+      ],
+      "newDraws": 14,
+      "oldHeavyDraws": 22,
+      "special": []
+    },
+    {
+      "case": "ally-1-740-absorb-plain",
+      "ticks": 70,
+      "damage": [],
+      "newDraws": 0,
+      "oldHeavyDraws": 0,
+      "special": []
+    },
+    {
+      "case": "enemy-1-800-lethal-night",
+      "ticks": 70,
+      "damage": [
+        1
+      ],
+      "newDraws": 7,
+      "oldHeavyDraws": 12,
+      "special": []
+    },
+    {
+      "case": "ally-1-740-empty-plain",
+      "ticks": 70,
+      "damage": [],
+      "newDraws": 0,
+      "oldHeavyDraws": 0,
+      "special": []
+    },
+    {
+      "case": "enemy-1-740-other-night",
+      "ticks": 70,
+      "damage": [
+        42
+      ],
+      "newDraws": 0,
+      "oldHeavyDraws": 12,
+      "special": []
+    },
+    {
+      "case": "ally-1-740-hard-plain",
+      "ticks": 70,
+      "damage": [],
+      "newDraws": 0,
+      "oldHeavyDraws": 0,
+      "special": [
+        {
+          "uid": 2,
+          "t": 10.719999999999985,
+          "before": 1500,
+          "after": 1487,
+          "amt": 12.6,
+          "x": 0.5,
+          "targetX": 0.543
+        }
+      ]
+    },
+    {
+      "case": "enemy-2-800-cancel-night",
+      "ticks": 70,
+      "damage": [],
+      "newDraws": 0,
+      "oldHeavyDraws": 0,
+      "special": []
+    }
+  ],
+  "badAtlasTicks": 70,
+  "entry": [
+    {
+      "case": "entry",
+      "team": "ally",
+      "lane": 1,
+      "entryDraws": 16,
+      "graveDraws": 0,
+      "ticks": 69
+    },
+    {
+      "case": "entry",
+      "team": "enemy",
+      "lane": 1,
+      "entryDraws": 16,
+      "graveDraws": 0,
+      "ticks": 69
+    },
+    {
+      "case": "idle",
+      "team": "ally",
+      "lane": 0,
+      "entryDraws": 16,
+      "graveDraws": 0,
+      "ticks": 69
+    },
+    {
+      "case": "idle",
+      "team": "enemy",
+      "lane": 2,
+      "entryDraws": 16,
+      "graveDraws": 0,
+      "ticks": 69
+    },
+    {
+      "case": "grave",
+      "team": "ally",
+      "lane": 2,
+      "entryDraws": 16,
+      "graveDraws": 23,
+      "ticks": 69
+    },
+    {
+      "case": "grave",
+      "team": "enemy",
+      "lane": 0,
+      "entryDraws": 16,
+      "graveDraws": 23,
+      "ticks": 69
+    }
+  ],
+  "entrySHA256": "494018d14083a7e5a1218e89dfacd7d1393e59dba0d0decf20f6580ecf47c21f"
+}

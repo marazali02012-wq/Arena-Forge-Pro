@@ -124,4 +124,6 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 
 - M08 Gölge Suikastçı: normaldeki genel hançer damgası yalnız sonraki gerçek normal vuruşta kısa, yönlü 3D kaynaklı parçalara değişti. Özel atlayış/X ve pasif ilk vuruş korundu. [Yerel rapor](../m08-needle/REPORT.md); fiziksel Android, tam maç ve online açık.
 
-- M09 Cüce Savaşçı: etkin v2.98 atlasındaki geniş özel temas parlaması, 3D kaynaklı kısa köz ve taş kırılmasına geçildi. Önceki devre dışı çizici değiştirilmedi. [Yerel rapor](../m09-hammer/REPORT.md); normal/giriş/ölüm ve cihaz açık.
+- M09 Cüce Savaşçı: etkin v2.98 atlasındaki geniş özel temas parlaması, 3D kaynaklı kısa köz ve taş kırılmasına geçildi. Önceki devre dışı çizici değiştirilmedi. [Yerel rapor](../m09-hammer/REPORT.md); normal/giriş/ölüm bir sonraki kayıt; cihaz açık.
+
+- M09 normal temas: ortak heavy_impact yerine kart özel kısa 3D çelik/bakır atlas; iki taraf giriş ve mezar aynı. [Yerel rapor](../m09-metal-contact/REPORT.md). 9/59 yerel; fiziksel Android/tam maç/online açık.
