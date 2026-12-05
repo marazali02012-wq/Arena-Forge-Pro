@@ -1,0 +1,147 @@
+{
+  "pairs": 9,
+  "paired_ticks": 549,
+  "corrupt_exact": 61,
+  "cases": [
+    {
+      "mode": "normal",
+      "team": "ally",
+      "width": 740,
+      "lane": 1,
+      "hits": [
+        [
+          2,
+          18
+        ],
+        [
+          3,
+          11
+        ]
+      ],
+      "legacy_ice_draws": 10,
+      "wind_draws": 8
+    },
+    {
+      "mode": "normal",
+      "team": "enemy",
+      "width": 800,
+      "lane": 1,
+      "hits": [
+        [
+          2,
+          18
+        ],
+        [
+          3,
+          11
+        ]
+      ],
+      "legacy_ice_draws": 11,
+      "wind_draws": 8
+    },
+    {
+      "mode": "normal",
+      "team": "ally",
+      "width": 740,
+      "lane": 0,
+      "hits": [
+        [
+          2,
+          18
+        ],
+        [
+          3,
+          11
+        ]
+      ],
+      "legacy_ice_draws": 11,
+      "wind_draws": 8
+    },
+    {
+      "mode": "normal",
+      "team": "enemy",
+      "width": 800,
+      "lane": 2,
+      "hits": [
+        [
+          2,
+          18
+        ],
+        [
+          3,
+          11
+        ]
+      ],
+      "legacy_ice_draws": 11,
+      "wind_draws": 8
+    },
+    {
+      "mode": "shield",
+      "team": "ally",
+      "width": 740,
+      "lane": 1,
+      "hits": [
+        [
+          2,
+          0
+        ],
+        [
+          3,
+          11
+        ]
+      ],
+      "legacy_ice_draws": 11,
+      "wind_draws": 8
+    },
+    {
+      "mode": "kill",
+      "team": "enemy",
+      "width": 740,
+      "lane": 1,
+      "hits": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          11
+        ]
+      ],
+      "legacy_ice_draws": 11,
+      "wind_draws": 8
+    },
+    {
+      "mode": "cancel",
+      "team": "ally",
+      "width": 740,
+      "lane": 1,
+      "hits": [],
+      "legacy_ice_draws": 0,
+      "wind_draws": 0
+    },
+    {
+      "mode": "other",
+      "team": "ally",
+      "width": 740,
+      "lane": 1,
+      "hits": [
+        [
+          2,
+          30
+        ]
+      ],
+      "legacy_ice_draws": 0,
+      "wind_draws": 0
+    },
+    {
+      "mode": "escape",
+      "team": "ally",
+      "width": 740,
+      "lane": 1,
+      "hits": [],
+      "legacy_ice_draws": 0,
+      "wind_draws": 0
+    }
+  ]
+}
