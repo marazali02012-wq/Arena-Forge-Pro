@@ -26,7 +26,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M11 | Dövüş Ustası | slash | Asa Karşılığı | [Gerçek FBX, 3B asa etkileri ve temiz yazı](../m11-fbx-staff/REPORT.md) |
 | M12 | Mızrak Ustası | thrust | İkinci Basış | [Sabit özgün mızrak, iki FBX kaynağı ve ayrı 3B temaslar; yerel test](../m12-fbx-spear/REPORT.md) |
 | M13 | Elit Kadın Savaşçı | slash | Orak Geçidi | [Normal balta, üç hedefli Orak Geçidi, 3B iz; yerel test](../m13-fbx-axe/REPORT.md) |
-| M14 | Samuray | slash | Karşı Kesik | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M14 | Samuray | slash | Karşı Kesik | [Normal çift tutuş, tek yakın Karşı Kesik ve 3B çelik parıltısı; yerel test](../m14-fbx-samurai/REPORT.md) |
 | M15 | Ork Savaşçı | smash | Omuz Darbesi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M16 | İskelet Savaşçı | slash | Son Kemik | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M17 | İskelet Kalkanlı | bash | Kemik Duvarı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |

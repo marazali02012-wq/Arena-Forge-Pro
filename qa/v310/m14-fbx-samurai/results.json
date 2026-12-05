@@ -1,0 +1,69 @@
+{
+  "matrix": [
+    {
+      "variant": "real counter and normal",
+      "pairs": 16,
+      "ticks": 1104,
+      "rawCounter": 8,
+      "normal": 24,
+      "rawIncoming": 24,
+      "oldClash": 85,
+      "newClash": 0,
+      "specialPaint": 32,
+      "normalPaint": 96
+    },
+    {
+      "variant": "stun",
+      "pairs": 6,
+      "ticks": 414,
+      "rawCounter": 0,
+      "normal": 0,
+      "rawIncoming": 18,
+      "oldClash": 56,
+      "newClash": 0,
+      "specialPaint": 0,
+      "normalPaint": 0
+    },
+    {
+      "variant": "late",
+      "pairs": 6,
+      "ticks": 414,
+      "rawCounter": 0,
+      "normal": 0,
+      "rawIncoming": 6,
+      "oldClash": 0,
+      "newClash": 0,
+      "specialPaint": 0,
+      "normalPaint": 0
+    },
+    {
+      "variant": "ranged",
+      "pairs": 6,
+      "ticks": 414,
+      "rawCounter": 0,
+      "normal": 0,
+      "rawIncoming": 12,
+      "oldClash": 52,
+      "newClash": 0,
+      "specialPaint": 0,
+      "normalPaint": 0
+    },
+    {
+      "variant": "lite",
+      "pairs": 6,
+      "ticks": 414,
+      "rawCounter": 6,
+      "normal": 0,
+      "rawIncoming": 18,
+      "oldClash": 57,
+      "newClash": 0,
+      "specialPaint": 0,
+      "normalPaint": 0
+    }
+  ],
+  "fbxPoseTicks": 1138,
+  "rigidWeaponPixels": [
+    881,
+    394
+  ]
+}
