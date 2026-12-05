@@ -1,0 +1,6 @@
+# Arena Forge v310 · M02 Çelik Siper 2D hareket adayı
+- Başlangıç M01 test HTML'si SHA-256 `42654d2c07fea27d22fb99314971d028c68aefa594c34e71960c2c3c9966ebcb`. Birinci adım `../m01-2d-yan-yana/patch-m01.py`; M02 `patch-m02.py` yalnız ayrı aday HTML üretir, SHA koruması ve bayt-birebir ters dönüş var.
+- M02 mevcut Ağır Zırhlı atlasını aynen kullanır. Ayak/gövde ekseninde 2D hazırlık dönüşü, kılıçla ileri savuruş, kalkanla toparlanma; görünmeyen sırtı gösterecek 360° yok. Siperin eski üç hedef sınırı, hasarı, itişi, 4 sn koruması, kalkan emişi ve bekleme süresi değişmez.
+- RED TEAM: ilk iki önizleme reddedildi. Ayrık olmayan kılıcın piksel uzunluğundaki eksenini mevcut ileri-uzatma kanalında birim vektör gibi kullanmak kılıcı gereksiz uzatıyordu. Son aday yönü normalize ediyor, toparlanma açısını daraltıyor. Kılıç ucuna sayısal erişim sınırı ve gerçek ekran karşılaştırması eklendi.
+- Görsel kayıt: Oyun motoru gerçekten ilerletilmiş Chromium savaş kareleri, iki takım ve 740/800×360. Kaynak dışı varlık yok; animasyon ve FBX alımı yok. [Adobe Mixamo açıklaması](https://helpx.adobe.com/creative-cloud/faq/mixamo-faq.html) ileride insansı hareket referansı için, bu adayda kullanılmadı.
+- Doğrulama: ayrıntı `m02-result.json`; fiziksel Android, online ve tam maç kapsam dışı. Canlı sunucu, ana geliştirme HTML'si, mağaza ve Play Store değişmedi.

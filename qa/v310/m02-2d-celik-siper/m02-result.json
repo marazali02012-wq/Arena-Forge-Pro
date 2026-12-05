@@ -1,0 +1,309 @@
+{
+  "base_sha256": "42654d2c07fea27d22fb99314971d028c68aefa594c34e71960c2c3c9966ebcb",
+  "candidate_sha256": "a1bd2584b2ec7717dd348fb8f388a708b2b64484d1e1b3dd0f5c899a48c172bc",
+  "cases": [
+    {
+      "case": "740-ally-0",
+      "ticks": 121,
+      "attack_events": [
+        {
+          "uid": 2,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 3,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 4,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        }
+      ],
+      "ward_seconds": 4.0,
+      "actor_reduction": 0.4,
+      "ally_reduction": 0.22,
+      "pose_frames": 25,
+      "maximum_tip_reach_ratio": 0.38825375987933275,
+      "minimum_width": 0.73,
+      "blade_angle_span": [
+        -107.72594752186471,
+        31.895366513335567
+      ]
+    },
+    {
+      "case": "740-enemy-0",
+      "ticks": 121,
+      "attack_events": [
+        {
+          "uid": 2,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 3,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 4,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        }
+      ],
+      "ward_seconds": 4.0,
+      "actor_reduction": 0.4,
+      "ally_reduction": 0.22,
+      "pose_frames": 25,
+      "maximum_tip_reach_ratio": 0.38825375987933275,
+      "minimum_width": 0.73,
+      "blade_angle_span": [
+        -107.72594752186471,
+        31.895366513335567
+      ]
+    },
+    {
+      "case": "740-ally-1",
+      "ticks": 121,
+      "attack_events": [
+        {
+          "uid": 2,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 3,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 4,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        }
+      ],
+      "ward_seconds": 4.0,
+      "actor_reduction": 0.4,
+      "ally_reduction": 0.22,
+      "pose_frames": 25,
+      "maximum_tip_reach_ratio": 0.3882537598793324,
+      "minimum_width": 0.73,
+      "blade_angle_span": [
+        -107.72594752186471,
+        31.895366513335567
+      ]
+    },
+    {
+      "case": "740-enemy-1",
+      "ticks": 121,
+      "attack_events": [
+        {
+          "uid": 2,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 3,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 4,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        }
+      ],
+      "ward_seconds": 4.0,
+      "actor_reduction": 0.4,
+      "ally_reduction": 0.22,
+      "pose_frames": 25,
+      "maximum_tip_reach_ratio": 0.3882537598793324,
+      "minimum_width": 0.73,
+      "blade_angle_span": [
+        -107.72594752186471,
+        31.895366513335567
+      ]
+    },
+    {
+      "case": "740-ally-2",
+      "ticks": 121,
+      "attack_events": [
+        {
+          "uid": 2,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 3,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 4,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        }
+      ],
+      "ward_seconds": 4.0,
+      "actor_reduction": 0.4,
+      "ally_reduction": 0.22,
+      "pose_frames": 25,
+      "maximum_tip_reach_ratio": 0.3882537598793327,
+      "minimum_width": 0.73,
+      "blade_angle_span": [
+        -107.72594752186471,
+        31.895366513335567
+      ]
+    },
+    {
+      "case": "740-enemy-2",
+      "ticks": 121,
+      "attack_events": [
+        {
+          "uid": 2,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 3,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 4,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        }
+      ],
+      "ward_seconds": 4.0,
+      "actor_reduction": 0.4,
+      "ally_reduction": 0.22,
+      "pose_frames": 25,
+      "maximum_tip_reach_ratio": 0.3882537598793327,
+      "minimum_width": 0.73,
+      "blade_angle_span": [
+        -107.72594752186471,
+        31.895366513335567
+      ]
+    },
+    {
+      "case": "800-ally-1",
+      "ticks": 121,
+      "attack_events": [
+        {
+          "uid": 2,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 3,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 4,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        }
+      ],
+      "ward_seconds": 4.0,
+      "actor_reduction": 0.4,
+      "ally_reduction": 0.22,
+      "pose_frames": 25,
+      "maximum_tip_reach_ratio": 0.3882537598793324,
+      "minimum_width": 0.73,
+      "blade_angle_span": [
+        -107.72594752186471,
+        31.895366513335567
+      ]
+    },
+    {
+      "case": "800-enemy-1",
+      "ticks": 121,
+      "attack_events": [
+        {
+          "uid": 2,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 3,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        },
+        {
+          "uid": 4,
+          "before": 10000,
+          "after": 9986,
+          "t": 10.799999999999983,
+          "amount": 14.3
+        }
+      ],
+      "ward_seconds": 4.0,
+      "actor_reduction": 0.4,
+      "ally_reduction": 0.22,
+      "pose_frames": 25,
+      "maximum_tip_reach_ratio": 0.3882537598793324,
+      "minimum_width": 0.73,
+      "blade_angle_span": [
+        -107.72594752186471,
+        31.895366513335567
+      ]
+    }
+  ],
+  "repeat": {
+    "starts": [
+      10.119999999999997,
+      21.159999999999762
+    ],
+    "cooldown": 11.039999999999765
+  }
+}
