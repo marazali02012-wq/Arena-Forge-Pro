@@ -9,3 +9,5 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 | Melee_Block / Melee_Block_Attack | M14 hazırlık/karşı | M23 ilk adaylarından çıkarıldı. M23 Dodge_Forward + Melee_Block_Hit + UAL1 Sword_Attack. |
 | Melee_1H_Attack_Slice_Diagonal | M09 normal, M19 normal | Önceki ilişkiyi kaydet ve bir sonraki kartta rol için başka klip dene. |
 İş kuralı: her FBX seçimini bir önceki adayla değil, tüm önceki kabul raporlarıyla çapraz kontrol et. Normal saldırı / yetenek / darbe tepkisinin ayrı bağını kaydet. Eski tekrarları sonraki turda ancak kendi gerçek video hatası ve regresyon testiyle değiştir.
+
+- M25 Ocak Dövücüsü: normal `Melee_Unarmed_Punch`, özel `Melee_Unarmed_Smash` (Rig_Large); M24’te bu ikinci klip aday olarak incelenmiş, kullanılmamıştı. Aynı FBX dosyası ayrı hareket taşır. Taş Devi için sırf büyük gövde olduğu için aynı ikiliyi yeniden seçme.

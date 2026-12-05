@@ -1,0 +1,16 @@
+{
+  "cases": 30,
+  "mechanics_frames": 2232,
+  "by_kind": {
+    "full": 8,
+    "normal": 4,
+    "lite": 4,
+    "move": 2,
+    "absent": 2,
+    "stun": 2,
+    "solo": 2,
+    "ward": 2,
+    "immune": 2,
+    "barrier": 2
+  }
+}
