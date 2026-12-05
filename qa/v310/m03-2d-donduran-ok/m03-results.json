@@ -1,0 +1,94 @@
+{
+  "candidate": "7baa9ce3fd0df9e4dc313ca8a4aa00bd8e803694acf0b2471a4093639363fff4",
+  "cases": [
+    {
+      "case": "original-740-ally-0",
+      "battle_ticks": 129,
+      "projectile_render_ticks": 9,
+      "flight_s": 0.36,
+      "damage": 6,
+      "slow_s": 1.7,
+      "max_anchor_y_difference_px": 0.722,
+      "first_q": 0,
+      "last_q": 0.9142857142856957
+    },
+    {
+      "case": "original-740-enemy-0",
+      "battle_ticks": 129,
+      "projectile_render_ticks": 9,
+      "flight_s": 0.36,
+      "damage": 6,
+      "slow_s": 1.7,
+      "max_anchor_y_difference_px": 0.182,
+      "first_q": 0,
+      "last_q": 0.9142857142856957
+    },
+    {
+      "case": "original-740-ally-1",
+      "battle_ticks": 129,
+      "projectile_render_ticks": 9,
+      "flight_s": 0.36,
+      "damage": 6,
+      "slow_s": 1.7,
+      "max_anchor_y_difference_px": 0.183,
+      "first_q": 0,
+      "last_q": 0.9142857142856957
+    },
+    {
+      "case": "original-740-enemy-1",
+      "battle_ticks": 129,
+      "projectile_render_ticks": 9,
+      "flight_s": 0.36,
+      "damage": 6,
+      "slow_s": 1.7,
+      "max_anchor_y_difference_px": 0.183,
+      "first_q": 0,
+      "last_q": 0.9142857142856957
+    },
+    {
+      "case": "original-740-ally-2",
+      "battle_ticks": 129,
+      "projectile_render_ticks": 9,
+      "flight_s": 0.36,
+      "damage": 6,
+      "slow_s": 1.7,
+      "max_anchor_y_difference_px": 0.065,
+      "first_q": 0,
+      "last_q": 0.9142857142856957
+    },
+    {
+      "case": "original-740-enemy-2",
+      "battle_ticks": 129,
+      "projectile_render_ticks": 9,
+      "flight_s": 0.36,
+      "damage": 6,
+      "slow_s": 1.7,
+      "max_anchor_y_difference_px": 0.065,
+      "first_q": 0,
+      "last_q": 0.9142857142856957
+    },
+    {
+      "case": "original-800-ally-1",
+      "battle_ticks": 129,
+      "projectile_render_ticks": 9,
+      "flight_s": 0.36,
+      "damage": 6,
+      "slow_s": 1.7,
+      "max_anchor_y_difference_px": 0.0,
+      "first_q": 0,
+      "last_q": 0.9142857142856957
+    },
+    {
+      "case": "original-800-enemy-1",
+      "battle_ticks": 129,
+      "projectile_render_ticks": 9,
+      "flight_s": 0.36,
+      "damage": 6,
+      "slow_s": 1.7,
+      "max_anchor_y_difference_px": 0.0,
+      "first_q": 0,
+      "last_q": 0.9142857142856957
+    }
+  ],
+  "visible_arrow_frames": 72
+}
