@@ -1,0 +1,533 @@
+{
+  "pairs": 15,
+  "parity": true,
+  "ticksPerSide": 825,
+  "records": [
+    {
+      "scenario": "740-0-ally-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 14,
+          "kind": "af285Physical",
+          "x": 0.488,
+          "from": 0.43,
+          "t": 10.639999999999986,
+          "marked": true,
+          "period": 0.646
+        }
+      ],
+      "markDuration": 3,
+      "hp": [
+        486,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "lunge": {
+        "baseTip": 0.8085117785109062,
+        "tip": 0.9963226421459309,
+        "root": 0.11199999999999999
+      },
+      "reactions": [
+        "duelPoint"
+      ]
+    },
+    {
+      "scenario": "740-0-enemy-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 14,
+          "kind": "af285Physical",
+          "x": 0.5119999999999999,
+          "from": 0.57,
+          "t": 10.639999999999986,
+          "marked": true,
+          "period": 0.646
+        }
+      ],
+      "markDuration": 3,
+      "hp": [
+        486,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "lunge": {
+        "baseTip": 0.8072489508905933,
+        "tip": 0.9963106722445101,
+        "root": 0.11199999999999999
+      },
+      "reactions": [
+        "duelPoint"
+      ]
+    },
+    {
+      "scenario": "740-1-ally-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 14,
+          "kind": "af285Physical",
+          "x": 0.488,
+          "from": 0.43,
+          "t": 10.639999999999986,
+          "marked": true,
+          "period": 0.646
+        }
+      ],
+      "markDuration": 3,
+      "hp": [
+        486,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "lunge": {
+        "baseTip": 0.8077823773429202,
+        "tip": 0.9963163350079505,
+        "root": 0.11199999999999999
+      },
+      "reactions": [
+        "duelPoint"
+      ]
+    },
+    {
+      "scenario": "740-1-enemy-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 14,
+          "kind": "af285Physical",
+          "x": 0.5119999999999999,
+          "from": 0.57,
+          "t": 10.639999999999986,
+          "marked": true,
+          "period": 0.646
+        }
+      ],
+      "markDuration": 3,
+      "hp": [
+        486,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "lunge": {
+        "baseTip": 0.8044176897487118,
+        "tip": 0.9962664301330979,
+        "root": 0.11199999999999999
+      },
+      "reactions": [
+        "duelPoint"
+      ]
+    },
+    {
+      "scenario": "740-2-ally-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 14,
+          "kind": "af285Physical",
+          "x": 0.488,
+          "from": 0.43,
+          "t": 10.639999999999986,
+          "marked": true,
+          "period": 0.646
+        }
+      ],
+      "markDuration": 3,
+      "hp": [
+        486,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "lunge": {
+        "baseTip": 0.8049486035430764,
+        "tip": 0.9962765822539458,
+        "root": 0.11199999999999999
+      },
+      "reactions": [
+        "duelPoint"
+      ]
+    },
+    {
+      "scenario": "740-2-enemy-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 14,
+          "kind": "af285Physical",
+          "x": 0.5119999999999999,
+          "from": 0.57,
+          "t": 10.639999999999986,
+          "marked": true,
+          "period": 0.646
+        }
+      ],
+      "markDuration": 3,
+      "hp": [
+        486,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "lunge": {
+        "baseTip": 0.8035610641176629,
+        "tip": 0.9962484082660152,
+        "root": 0.11199999999999999
+      },
+      "reactions": [
+        "duelPoint"
+      ]
+    },
+    {
+      "scenario": "800-1-ally-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 14,
+          "kind": "af285Physical",
+          "x": 0.488,
+          "from": 0.43,
+          "t": 10.639999999999986,
+          "marked": true,
+          "period": 0.646
+        }
+      ],
+      "markDuration": 3,
+      "hp": [
+        486,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "lunge": {
+        "baseTip": 0.8030694562841109,
+        "tip": 0.9962371774621906,
+        "root": 0.11199999999999999
+      },
+      "reactions": [
+        "duelPoint"
+      ]
+    },
+    {
+      "scenario": "800-1-enemy-normal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 14,
+          "kind": "af285Physical",
+          "x": 0.5119999999999999,
+          "from": 0.57,
+          "t": 10.639999999999986,
+          "marked": true,
+          "period": 0.646
+        }
+      ],
+      "markDuration": 3,
+      "hp": [
+        486,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "lunge": {
+        "baseTip": 0.8077890229386245,
+        "tip": 0.9963163375854488,
+        "root": 0.11199999999999999
+      },
+      "reactions": [
+        "duelPoint"
+      ]
+    },
+    {
+      "scenario": "740-1-ally-lethal",
+      "ticks": 40,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 1,
+          "kind": "af285Physical",
+          "x": 0.488,
+          "from": 0.43,
+          "t": 10.639999999999986,
+          "marked": true,
+          "period": 0.85
+        }
+      ],
+      "markDuration": 3,
+      "hp": [
+        0,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "lunge": {
+        "baseTip": 0.8055864915654458,
+        "tip": 0.9962876654960007,
+        "root": 0.11199999999999999
+      },
+      "reactions": [
+        null
+      ]
+    },
+    {
+      "scenario": "740-1-enemy-absorbed",
+      "ticks": 40,
+      "hits": [],
+      "markDuration": 0,
+      "hp": [
+        500,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "lunge": {
+        "baseTip": null,
+        "tip": null,
+        "root": null
+      },
+      "reactions": []
+    },
+    {
+      "scenario": "740-1-ally-lost",
+      "ticks": 40,
+      "hits": [],
+      "markDuration": 0,
+      "hp": [
+        500,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "lunge": {
+        "baseTip": null,
+        "tip": null,
+        "root": null
+      },
+      "reactions": []
+    },
+    {
+      "scenario": "740-1-ally-cancel",
+      "ticks": 40,
+      "hits": [],
+      "markDuration": 0,
+      "hp": [
+        500,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 0,
+        "after": 0
+      },
+      "lunge": {
+        "baseTip": null,
+        "tip": null,
+        "root": null
+      },
+      "reactions": []
+    },
+    {
+      "scenario": "740-1-ally-switch",
+      "ticks": 115,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 14,
+          "kind": "af285Physical",
+          "x": 0.488,
+          "from": 0.43,
+          "t": 10.639999999999986,
+          "marked": true,
+          "period": 0.646
+        },
+        {
+          "uid": 91,
+          "amount": 24,
+          "kind": "hit",
+          "x": 0.488,
+          "from": 0.43,
+          "t": 11.079999999999977,
+          "marked": true,
+          "period": 0.646
+        },
+        {
+          "uid": 92,
+          "amount": 20,
+          "kind": "hit",
+          "x": 0.479,
+          "from": 0.43,
+          "t": 11.239999999999974,
+          "marked": false,
+          "period": 0.85
+        }
+      ],
+      "markDuration": 3,
+      "hp": [
+        462,
+        476,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "lunge": {
+        "baseTip": 0.8028691891882865,
+        "tip": 0.9962324065131104,
+        "root": 0.11199999999999999
+      },
+      "reactions": [
+        "duelPoint",
+        "duelPoint",
+        "slash"
+      ]
+    },
+    {
+      "scenario": "740-1-enemy-switch",
+      "ticks": 115,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 14,
+          "kind": "af285Physical",
+          "x": 0.5119999999999999,
+          "from": 0.57,
+          "t": 10.639999999999986,
+          "marked": true,
+          "period": 0.646
+        },
+        {
+          "uid": 91,
+          "amount": 24,
+          "kind": "hit",
+          "x": 0.5119999999999999,
+          "from": 0.57,
+          "t": 11.079999999999977,
+          "marked": true,
+          "period": 0.646
+        },
+        {
+          "uid": 92,
+          "amount": 20,
+          "kind": "hit",
+          "x": 0.5209999999999999,
+          "from": 0.57,
+          "t": 11.239999999999974,
+          "marked": false,
+          "period": 0.85
+        }
+      ],
+      "markDuration": 3,
+      "hp": [
+        462,
+        480,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "lunge": {
+        "baseTip": 0.803145736939198,
+        "tip": 0.9962390306833624,
+        "root": 0.11199999999999999
+      },
+      "reactions": [
+        "duelPoint",
+        "duelPoint",
+        "slash"
+      ]
+    },
+    {
+      "scenario": "740-1-ally-expire",
+      "ticks": 115,
+      "hits": [
+        {
+          "uid": 91,
+          "amount": 14,
+          "kind": "af285Physical",
+          "x": 0.488,
+          "from": 0.43,
+          "t": 10.639999999999986,
+          "marked": true,
+          "period": 0.646
+        },
+        {
+          "uid": 91,
+          "amount": 20,
+          "kind": "hit",
+          "x": 0.488,
+          "from": 0.43,
+          "t": 13.839999999999918,
+          "marked": false,
+          "period": 0.85
+        }
+      ],
+      "markDuration": 3,
+      "hp": [
+        466,
+        500,
+        500
+      ],
+      "earlyStrokeTicks": {
+        "before": 5,
+        "after": 0
+      },
+      "lunge": {
+        "baseTip": 0.8059987764100769,
+        "tip": 0.9962941195513754,
+        "root": 0.11199999999999999
+      },
+      "reactions": [
+        "duelPoint",
+        "slash"
+      ]
+    }
+  ]
+}

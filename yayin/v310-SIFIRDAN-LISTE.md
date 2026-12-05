@@ -460,3 +460,7 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 
 ## 05.12 — M09 Cüce Savaşçı, yalnız 2D deneme dalı
 - [M09 Kısa Çekiç](../qa/v310/m09-2d-kisa-cekic/REPORT.md): çekiç yukarı kalkar, inişi gerçek isabetle eşleşir ve hedef tepki verir. 15 eşli motor testi; hasar, sersemletme ve tekrar kilidi değişmedi. Fiziksel Android/online açık. Sıradaki M10 Kızıl Düellocu.
+
+
+## 05.12 — M10 Kızıl Düellocu, yalnız 2D deneme dalı
+- [M10 Düello İmzası](../qa/v310/m10-2d-duello-imzasi/REPORT.md): gerçek isabette eskrim hamlesi ve işaretli hedef tepkisi. 15 eşli motor testi, 3 sn işaret ve normal vuruşun hedefe özgü avantajı korunuyor. Fiziksel Android/online açık; sıradaki M11 Dövüş Ustası.
