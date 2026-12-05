@@ -33,7 +33,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M18 | Buz Şövalyesi | slash | Kar Hattı | [İki FBX, orijinal rijit kılıç, 3B kristaller ve önce/sonra](../m18-fbx-ice/REPORT.md) |
 | M19 | Buz Muhafızı | slash | Buz Siperi | [İki ayrı FBX, 3B kök ve tek mavi kubbe; yerel test](../m19-fbx-frost-guard/REPORT.md) |
 | M20 | Alev Bekçisi | punch | Köz Zırhı | [Ayrı FBX, bilek közleri, 3B zemin teması; yerel test](../m20-fbx-ember/REPORT.md) |
-| M21 | Altın Muhafız | slash | Altın Nöbet | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M21 | Altın Muhafız | slash | Altın Nöbet | [İki FBX, bilekten hedefe 3B altın, ayrı kubbeler; yerel test](../m21-fbx-gold/REPORT.md) |
 | M22 | Ayaz Kalkanlısı | slash | Ayaz Kabuğu | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M23 | Kehribar Şövalye | slash | Kehribar Muhafaza | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M24 | Kutup Kırıcısı | smash | Kutup Çatlağı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
