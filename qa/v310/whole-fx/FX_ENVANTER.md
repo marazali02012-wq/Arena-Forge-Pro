@@ -55,7 +55,7 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 | Işık Şifacısı | İlk Işık | 0 | Oynanış örneği bekliyor |
 | Cüce Savaşçı | Kısa Çekiç | 1 | Oynanış örneği bekliyor |
 | Ağır Zırhlı | Çelik Siper | 1 | Çelik Siper, normal temas, mavi kalkan ve mezar taşı yerel testte geçti; kullanıcı kararıyla orijinal giriş parlaması |
-| Kızıl Düellocu | Düello İmzası | 1 | Oynanış örneği bekliyor |
+| Kızıl Düellocu | Düello İmzası | 1 | [3B hedef işareti ve özel temas yerel denetimi](../m10-fbx-duel/REPORT.md) |
 | Keşifçi | İz Oku | 0 | Oynanış örneği bekliyor |
 | Ateş Büyücüsü | Kor Çemberi | 1 | Oynanış örneği bekliyor |
 | Nekromancı | Ruh Payı | 1 | Oynanış örneği bekliyor |

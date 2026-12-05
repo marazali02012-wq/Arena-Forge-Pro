@@ -1,0 +1,48 @@
+{
+  "candidate_sha256": "9e7c3259eba0610aba1a92408bee261d36c7fabb344627c33d53c2d7e02c7387",
+  "rebuild_identical": true,
+  "high": {
+    "cases": 16,
+    "ticks": 1704,
+    "normal_hits": 88,
+    "special_hits": 16,
+    "original_title_clashes": 0,
+    "candidate_title_clashes": 0,
+    "with_mark": 1216,
+    "mark_visible": 1216
+  },
+  "reduced": {
+    "cases": 6,
+    "ticks": 642,
+    "normal_hits": 36,
+    "special_hits": 6,
+    "original_title_clashes": 0,
+    "candidate_title_clashes": 0,
+    "with_mark": 456,
+    "mark_visible": 456
+  },
+  "zero_events_cancellation": {
+    "cases": 2,
+    "ticks": 70,
+    "range": 0,
+    "dead": 0
+  },
+  "normal_geometry_vs_sword": {
+    "count": 88,
+    "min_px": 7.276,
+    "max_px": 10.042
+  },
+  "deployment_idle_grave": {
+    "cases": 6,
+    "ticks": 414,
+    "trace_sha256": "85c38d6b3319e8cb1da936b7cc76ea3cd4ccdf5caa8ebd81a8b3c83e1d1053b8",
+    "identical": true
+  },
+  "m09_normal_regression_smoke": {
+    "ticks": 70,
+    "damage": [
+      18,
+      18
+    ]
+  }
+}
