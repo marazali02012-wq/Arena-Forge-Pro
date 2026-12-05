@@ -1,0 +1,324 @@
+{
+  "matched": [
+    {
+      "case": "ally-1-740-basic-plain",
+      "ticks": 50,
+      "normal": [
+        {
+          "uid": 2,
+          "t": 10.159999999999997,
+          "before": 1500,
+          "after": 1462,
+          "damage": 38,
+          "ambush": true
+        },
+        {
+          "uid": 2,
+          "t": 10.999999999999979,
+          "before": 1461,
+          "after": 1435,
+          "damage": 26,
+          "ambush": false
+        },
+        {
+          "uid": 2,
+          "t": 11.83999999999996,
+          "before": 1433,
+          "after": 1407,
+          "damage": 26,
+          "ambush": false
+        }
+      ],
+      "newDraws": 10
+    },
+    {
+      "case": "enemy-1-800-basic-night",
+      "ticks": 50,
+      "normal": [
+        {
+          "uid": 2,
+          "t": 10.159999999999997,
+          "before": 1500,
+          "after": 1462,
+          "damage": 38,
+          "ambush": true
+        },
+        {
+          "uid": 2,
+          "t": 10.999999999999979,
+          "before": 1462,
+          "after": 1436,
+          "damage": 26,
+          "ambush": false
+        },
+        {
+          "uid": 2,
+          "t": 11.83999999999996,
+          "before": 1436,
+          "after": 1410,
+          "damage": 26,
+          "ambush": false
+        }
+      ],
+      "newDraws": 10
+    },
+    {
+      "case": "ally-0-740-basic-night",
+      "ticks": 50,
+      "normal": [
+        {
+          "uid": 2,
+          "t": 10.159999999999997,
+          "before": 1500,
+          "after": 1462,
+          "damage": 38,
+          "ambush": true
+        },
+        {
+          "uid": 2,
+          "t": 10.999999999999979,
+          "before": 1461,
+          "after": 1435,
+          "damage": 26,
+          "ambush": false
+        },
+        {
+          "uid": 2,
+          "t": 11.83999999999996,
+          "before": 1433,
+          "after": 1407,
+          "damage": 26,
+          "ambush": false
+        }
+      ],
+      "newDraws": 10
+    },
+    {
+      "case": "enemy-2-800-basic-plain",
+      "ticks": 50,
+      "normal": [
+        {
+          "uid": 2,
+          "t": 10.159999999999997,
+          "before": 1500,
+          "after": 1462,
+          "damage": 38,
+          "ambush": true
+        },
+        {
+          "uid": 2,
+          "t": 10.999999999999979,
+          "before": 1462,
+          "after": 1436,
+          "damage": 26,
+          "ambush": false
+        },
+        {
+          "uid": 2,
+          "t": 11.83999999999996,
+          "before": 1436,
+          "after": 1410,
+          "damage": 26,
+          "ambush": false
+        }
+      ],
+      "newDraws": 10
+    },
+    {
+      "case": "ally-2-800-basic-plain",
+      "ticks": 50,
+      "normal": [
+        {
+          "uid": 2,
+          "t": 10.159999999999997,
+          "before": 1500,
+          "after": 1462,
+          "damage": 38,
+          "ambush": true
+        },
+        {
+          "uid": 2,
+          "t": 10.999999999999979,
+          "before": 1461,
+          "after": 1435,
+          "damage": 26,
+          "ambush": false
+        },
+        {
+          "uid": 2,
+          "t": 11.83999999999996,
+          "before": 1433,
+          "after": 1407,
+          "damage": 26,
+          "ambush": false
+        }
+      ],
+      "newDraws": 10
+    },
+    {
+      "case": "enemy-0-740-basic-night",
+      "ticks": 50,
+      "normal": [
+        {
+          "uid": 2,
+          "t": 10.159999999999997,
+          "before": 1500,
+          "after": 1462,
+          "damage": 38,
+          "ambush": true
+        },
+        {
+          "uid": 2,
+          "t": 10.999999999999979,
+          "before": 1462,
+          "after": 1436,
+          "damage": 26,
+          "ambush": false
+        },
+        {
+          "uid": 2,
+          "t": 11.83999999999996,
+          "before": 1436,
+          "after": 1410,
+          "damage": 26,
+          "ambush": false
+        }
+      ],
+      "newDraws": 10
+    },
+    {
+      "case": "ally-1-740-shield-plain",
+      "ticks": 50,
+      "normal": [
+        {
+          "uid": 2,
+          "t": 10.159999999999997,
+          "before": 1500,
+          "after": 1500,
+          "damage": 38,
+          "ambush": true
+        },
+        {
+          "uid": 2,
+          "t": 10.999999999999979,
+          "before": 1500,
+          "after": 1500,
+          "damage": 26,
+          "ambush": false
+        },
+        {
+          "uid": 2,
+          "t": 11.83999999999996,
+          "before": 1500,
+          "after": 1500,
+          "damage": 26,
+          "ambush": false
+        }
+      ],
+      "newDraws": 0
+    },
+    {
+      "case": "enemy-1-800-kill-night",
+      "ticks": 50,
+      "normal": [
+        {
+          "uid": 2,
+          "t": 10.159999999999997,
+          "before": 1,
+          "after": 0,
+          "damage": 38,
+          "ambush": true
+        }
+      ],
+      "newDraws": 0
+    },
+    {
+      "case": "ally-1-740-empty-plain",
+      "ticks": 50,
+      "normal": [],
+      "newDraws": 0
+    },
+    {
+      "case": "enemy-1-740-other-night",
+      "ticks": 50,
+      "normal": [
+        {
+          "uid": 2,
+          "t": 10.159999999999997,
+          "before": 1500,
+          "after": 1481,
+          "damage": 19,
+          "ambush": false
+        },
+        {
+          "uid": 2,
+          "t": 10.879999999999981,
+          "before": 1481,
+          "after": 1462,
+          "damage": 19,
+          "ambush": false
+        },
+        {
+          "uid": 2,
+          "t": 11.639999999999965,
+          "before": 1462,
+          "after": 1443,
+          "damage": 19,
+          "ambush": false
+        }
+      ],
+      "newDraws": 0
+    },
+    {
+      "case": "ally-1-740-soft-plain",
+      "ticks": 50,
+      "normal": [],
+      "newDraws": 0
+    },
+    {
+      "case": "enemy-2-800-cancel-night",
+      "ticks": 50,
+      "normal": [],
+      "newDraws": 0
+    }
+  ],
+  "corruptTicks": 50,
+  "realDeploy": [
+    {
+      "team": "ally",
+      "case": "ambush",
+      "newDraws": 12,
+      "ticks": 69
+    },
+    {
+      "team": "enemy",
+      "case": "ambush",
+      "newDraws": 12,
+      "ticks": 69
+    },
+    {
+      "team": "ally",
+      "case": "expiry",
+      "newDraws": 0,
+      "ticks": 69
+    },
+    {
+      "team": "enemy",
+      "case": "expiry",
+      "newDraws": 0,
+      "ticks": 69
+    },
+    {
+      "team": "ally",
+      "case": "grave",
+      "newDraws": 0,
+      "ticks": 69
+    },
+    {
+      "team": "enemy",
+      "case": "grave",
+      "newDraws": 0,
+      "ticks": 69
+    }
+  ]
+}

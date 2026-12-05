@@ -1,6 +1,6 @@
 # Arena Forge · 59 minyonun aynı yöntemle görsel denetimi
 
-Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** M1–M7 yerel adayları doğrulandı. M08 Gölge Kesiği atlama izi yerel; normal temas açık. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
+Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** M01–M08 yerel adayları doğrulandı; sıradaki M09 Cüce Savaşçı. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
 
 1. Önce eski normal ve özel eylemi gerçek oyun ekranında kaydet: hazırlık, yol, temas; destek için alan/koruma bitişi. Ortak giriş efekti iyi okunuyorsa koru.
 2. Tek fark oynanıştan gelsin: ağır vuruş yer hizasında, mermi yönlü ve ince, alan saldırısı gerçek sınırda, destek görünümü hasar patlamasına benzemesin. Görsel özgün olmalı; her minyonun rolü ve mevcut yeteneğine bağlanır.
@@ -18,7 +18,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M05 | Alize Bıçaklı | stab | Rüzgâr Kesiği | Onaylı V2 izi, özel rüzgâr teması ve normal hançer yerel; ortak giriş, mezar |
 | M06 | Bulut Dalgıcı | stab | Bulut Dalışı | Onaylı dalış korundu; 3D kaynaklı normal hava izi, ortak giriş ve mezar yerel |
 | M07 | Toprak Yarıcı | smash | Toprak Çıkışı | Normal taş teması ve dost tünel kabarması 3D kaynaklı yerel; çıkış, giriş ve mezar korunuyor |
-| M08 | Gölge Suikastçı | stab | Gölge Kesiği | Özel atlama 3D kaynaklı yerel; onaylı X, giriş gizliliği ve mezar korundu. Normal temas görseli açık |
+| M08 | Gölge Suikastçı | stab | Gölge Kesiği | Özel atlama ve sonraki normal temas 3D kaynaklı yerel; X, 38 hasarlık ilk gizli baskın, giriş gizliliği ve mezar korundu |
 | M09 | Cüce Savaşçı | smash | Kısa Çekiç | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M10 | Kızıl Düellocu | slash | Düello İmzası | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M11 | Dövüş Ustası | slash | Asa Karşılığı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |

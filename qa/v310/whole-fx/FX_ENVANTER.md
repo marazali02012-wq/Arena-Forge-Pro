@@ -121,3 +121,5 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 - Minyon efekt kayıtları: 24 hazırlık/durum ve 40 çizici anahtarı. Boş bırakılan eski efektler JSON içinde noop olarak işaretli. Bunlar kart sayısı değildir.
 - Çizici aileleri: hit, death, portal, spell, shot, power, draw, clear, stats, travel, resolved, pulse, spear, portalShield, barrier, ready.
 - whole-fx-registry.json gerçek çalıştırılan kaynaktan; inventory.cjs ağsız yerel Chromium denetiminden.
+
+- M08 Gölge Suikastçı: normaldeki genel hançer damgası yalnız sonraki gerçek normal vuruşta kısa, yönlü 3D kaynaklı parçalara değişti. Özel atlayış/X ve pasif ilk vuruş korundu. [Yerel rapor](../m08-needle/REPORT.md); fiziksel Android, tam maç ve online açık.
