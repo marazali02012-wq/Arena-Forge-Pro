@@ -1,0 +1,15 @@
+{
+  "cases": 28,
+  "paired_ticks": 1344,
+  "kinds": {
+    "full": 8,
+    "normal": 4,
+    "lite": 4,
+    "move": 2,
+    "absent": 2,
+    "stun": 2,
+    "ward": 2,
+    "immune": 2,
+    "barrier": 2
+  }
+}

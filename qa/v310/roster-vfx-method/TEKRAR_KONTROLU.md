@@ -11,3 +11,5 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 İş kuralı: her FBX seçimini bir önceki adayla değil, tüm önceki kabul raporlarıyla çapraz kontrol et. Normal saldırı / yetenek / darbe tepkisinin ayrı bağını kaydet. Eski tekrarları sonraki turda ancak kendi gerçek video hatası ve regresyon testiyle değiştir.
 
 - M25 Ocak Dövücüsü: normal `Melee_Unarmed_Punch`, özel `Melee_Unarmed_Smash` (Rig_Large); M24’te bu ikinci klip aday olarak incelenmiş, kullanılmamıştı. Aynı FBX dosyası ayrı hareket taşır. Taş Devi için sırf büyük gövde olduğu için aynı ikiliyi yeniden seçme.
+
+- M26 Yeti.fbx: `Punch` normal, `Weapon` ve `Jump_Land` özel; kaynak kütüphane değişti. Yeti modeli/kökü veya alet aktarılmadı. M27’de bu kombinasyonu varsayılan yapma.
