@@ -1,0 +1,8 @@
+Kay Lousberg / KayKit Character Animations 1.1, CC0 1.0.
+https://kaylousberg.com/game-assets/character-animations
+https://creativecommons.org/publicdomain/zero/1.0/
+Archive SHA-256: 65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f.
+Rig_Medium_CombatMelee.fbx SHA-256 018ba1c4f2ad30e9d4b051f12c46eb3fa3da01c1d4cba3603f673dca3bf899ca.
+Rig_Medium_General.fbx SHA-256 0a3420d6cbbf00694e625d84e55c2afbf0a7284c4280c46642f62f066dbd3950.
+Rig_Medium_Special.fbx SHA-256 cb29702957265c4db3b888f75a504ec07021f37f973d8ed5c683e42b057f50f2.
+Blender 4.3.2 at 30 FPS: Melee_Unarmed_Attack_Punch_A, Spawn_Ground and Skeletons_Spawn_Ground. No source model, mesh, texture, skeleton or item is shipped in the game. The original Arena Forge Pro mole sprite is retained and deformed from the sampled joint curves.

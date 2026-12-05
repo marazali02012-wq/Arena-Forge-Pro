@@ -133,3 +133,5 @@ M04 FBX uyarlaması: [ayrı normal kafa / özel iniş](../m04-fbx-ram/REPORT.md)
 M05 FBX uyarlaması: [çift hançer Stab ve Slice](../m05-fbx-daggers/REPORT.md). 2D çizim, normal gümüş-mor ve özel V2 rüzgâr atlası korunur.
 
 M06: [Gerçek Glub FBX](../m06-fbx-dive/REPORT.md) ile 2D dalgıç çizimi. Normal hava kesişi, onaylı Cloud V2, hedef alınmama ve iniş korunur.
+
+M07: [Gerçek KayKit pençe ve yerden çıkış FBX](../m07-fbx-earth/REPORT.md). Dost tünel izi, gizlilik, normal taş teması ve özel çıkış aynen.

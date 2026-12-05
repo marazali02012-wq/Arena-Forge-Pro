@@ -1,0 +1,416 @@
+{
+  "normal": {
+    "pairs": 11,
+    "steps": 704,
+    "cases": [
+      {
+        "team": "ally",
+        "lane": 1,
+        "case": "normal",
+        "poses": 40,
+        "steps": 64,
+        "damage": [
+          31,
+          31
+        ]
+      },
+      {
+        "team": "enemy",
+        "lane": 1,
+        "case": "normal",
+        "poses": 40,
+        "steps": 64,
+        "damage": [
+          31,
+          31
+        ]
+      },
+      {
+        "team": "ally",
+        "lane": 0,
+        "case": "normal",
+        "poses": 40,
+        "steps": 64,
+        "damage": [
+          31,
+          31
+        ]
+      },
+      {
+        "team": "enemy",
+        "lane": 2,
+        "case": "normal",
+        "poses": 40,
+        "steps": 64,
+        "damage": [
+          31,
+          31
+        ]
+      },
+      {
+        "team": "ally",
+        "lane": 1,
+        "case": "shield",
+        "poses": 40,
+        "steps": 64,
+        "damage": [
+          0,
+          0
+        ]
+      },
+      {
+        "team": "enemy",
+        "lane": 1,
+        "case": "kill",
+        "poses": 40,
+        "steps": 64,
+        "damage": [
+          1,
+          31
+        ]
+      },
+      {
+        "team": "ally",
+        "lane": 1,
+        "case": "other",
+        "poses": 0,
+        "steps": 64,
+        "damage": [
+          39,
+          39
+        ]
+      },
+      {
+        "team": "ally",
+        "lane": 1,
+        "case": "ability",
+        "poses": 18,
+        "steps": 64,
+        "damage": []
+      },
+      {
+        "team": "ally",
+        "lane": 1,
+        "case": "tank",
+        "poses": 0,
+        "steps": 64,
+        "damage": [
+          26,
+          26
+        ]
+      },
+      {
+        "team": "ally",
+        "lane": 1,
+        "case": "cancel",
+        "poses": 1,
+        "steps": 64,
+        "damage": []
+      },
+      {
+        "team": "ally",
+        "lane": 1,
+        "case": "escape",
+        "poses": 10,
+        "steps": 64,
+        "damage": []
+      }
+    ],
+    "offsets": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "fallback_pairs": 1,
+    "fallback_offsets": [
+      []
+    ],
+    "fallback_capture": {
+      "frames": 26,
+      "pixel_equal": 26
+    }
+  },
+  "tunnel": {
+    "pairs": 16,
+    "steps": 800,
+    "cases": [
+      {
+        "case": "plain-740-ally-0",
+        "steps": 50,
+        "poses": 18,
+        "buried": 16,
+        "trail": 16,
+        "damage": [
+          30,
+          30
+        ]
+      },
+      {
+        "case": "plain-740-enemy-0",
+        "steps": 50,
+        "poses": 18,
+        "buried": 16,
+        "trail": 0,
+        "damage": [
+          30,
+          30
+        ]
+      },
+      {
+        "case": "plain-740-ally-1",
+        "steps": 50,
+        "poses": 18,
+        "buried": 16,
+        "trail": 16,
+        "damage": [
+          30,
+          30
+        ]
+      },
+      {
+        "case": "plain-740-enemy-1",
+        "steps": 50,
+        "poses": 18,
+        "buried": 16,
+        "trail": 0,
+        "damage": [
+          30,
+          30
+        ]
+      },
+      {
+        "case": "plain-740-ally-2",
+        "steps": 50,
+        "poses": 18,
+        "buried": 16,
+        "trail": 16,
+        "damage": [
+          30,
+          30
+        ]
+      },
+      {
+        "case": "plain-740-enemy-2",
+        "steps": 50,
+        "poses": 18,
+        "buried": 16,
+        "trail": 0,
+        "damage": [
+          30,
+          30
+        ]
+      },
+      {
+        "case": "plain-800-ally-1",
+        "steps": 50,
+        "poses": 18,
+        "buried": 16,
+        "trail": 16,
+        "damage": [
+          30,
+          30
+        ]
+      },
+      {
+        "case": "plain-800-enemy-1",
+        "steps": 50,
+        "poses": 18,
+        "buried": 16,
+        "trail": 0,
+        "damage": [
+          30,
+          30
+        ]
+      },
+      {
+        "case": "night-740-ally-0",
+        "steps": 50,
+        "poses": 18,
+        "buried": 16,
+        "trail": 16,
+        "damage": [
+          30,
+          30
+        ]
+      },
+      {
+        "case": "night-740-enemy-0",
+        "steps": 50,
+        "poses": 18,
+        "buried": 16,
+        "trail": 0,
+        "damage": [
+          30,
+          30
+        ]
+      },
+      {
+        "case": "night-740-ally-1",
+        "steps": 50,
+        "poses": 18,
+        "buried": 16,
+        "trail": 16,
+        "damage": [
+          30,
+          30
+        ]
+      },
+      {
+        "case": "night-740-enemy-1",
+        "steps": 50,
+        "poses": 18,
+        "buried": 16,
+        "trail": 0,
+        "damage": [
+          30,
+          30
+        ]
+      },
+      {
+        "case": "night-740-ally-2",
+        "steps": 50,
+        "poses": 18,
+        "buried": 16,
+        "trail": 16,
+        "damage": [
+          30,
+          30
+        ]
+      },
+      {
+        "case": "night-740-enemy-2",
+        "steps": 50,
+        "poses": 18,
+        "buried": 16,
+        "trail": 0,
+        "damage": [
+          30,
+          30
+        ]
+      },
+      {
+        "case": "night-800-ally-1",
+        "steps": 50,
+        "poses": 18,
+        "buried": 16,
+        "trail": 16,
+        "damage": [
+          30,
+          30
+        ]
+      },
+      {
+        "case": "night-800-enemy-1",
+        "steps": 50,
+        "poses": 18,
+        "buried": 16,
+        "trail": 0,
+        "damage": [
+          30,
+          30
+        ]
+      }
+    ],
+    "offsets": [
+      [
+        -0.67
+      ],
+      [
+        -0.67
+      ],
+      [
+        -2.0
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ],
+    "fallback_pairs": 16,
+    "fallback_offsets": [
+      [
+        -0.67
+      ],
+      [
+        -0.67
+      ],
+      [
+        -2.0
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "strict_replay": {
+    "pairs": 16,
+    "y": [
+      [
+        -0.67
+      ],
+      [
+        -0.67
+      ],
+      [
+        -2.0
+      ],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "entry": {
+    "pairs": 6,
+    "steps": 180,
+    "y": [
+      [],
+      [],
+      [],
+      [],
+      [],
+      []
+    ]
+  },
+  "sha256": {
+    "m06-fbx.html": "e0805e25a639f07f97e017964e11b03d29903ea61d77c2fbc695c72dfffd286d",
+    "m07-fbx.html": "db3dffca1293259137bfaf40b7aed35cbbcf82147a40703329579dc1ede22c86",
+    "m07-onizleme.mp4": "d1fc1ef19b709c05f9977c271f7e43c6aceef90f5a51ade2e85b2af0649c17d4"
+  }
+}

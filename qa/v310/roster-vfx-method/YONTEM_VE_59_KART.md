@@ -19,7 +19,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M04 | Sıçrayan Koçbaşı | bash | Koçbaşı İnişi | Normal kafa ve özel sıçrama ayrı gerçek dört ayaklı Bull FBX; eski 3D kaynaklı boynuz/taş, giriş ve mezar korunur |
 | M05 | Alize Bıçaklı | stab | Rüzgâr Kesiği | Gerçek çift hançer Stab/Slice FBX, 2D çizim ve V2 bağımsız efektler korunur |
 | M06 | Bulut Dalgıcı | stab | Bulut Dalışı | Gerçek Glub Headbutt ve Fast Flying; mevcut 2D bakır çizim, 12 kare Cloud V2 ve normal 3D kaynaklı hava izi aynı |
-| M07 | Toprak Yarıcı | smash | Toprak Çıkışı | Normal taş teması ve dost tünel kabarması 3D kaynaklı yerel; çıkış, giriş ve mezar korunuyor |
+| M07 | Toprak Yarıcı | smash | Toprak Çıkışı | Gerçek KayKit pençe ve yerden çıkış FBX; 2D gövde, gerçek tünel gizliliği ve mevcut efektler aynı |
 | M08 | Gölge Suikastçı | stab | Gölge Kesiği | Özel atlama ve sonraki normal temas 3D kaynaklı yerel; X, 38 hasarlık ilk gizli baskın, giriş gizliliği ve mezar korundu |
 | M09 | Cüce Savaşçı | smash | Kısa Çekiç | Özel ve normal temas yerel; ortak giriş/özgün mezar korundu |
 | M10 | Kızıl Düellocu | slash | Düello İmzası | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
@@ -81,3 +81,5 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 [**M05 çift hançer FBX adayı**](../m05-fbx-daggers/REPORT.md): normal Stab ve özel Slice, aynı isabet/arkaya geçiş; 18 eşli yerel test. Sonraki M06.
 
 [**M06 yüzgeçli FBX adayı**](../m06-fbx-dive/REPORT.md): normal basınç darbesi, özel uçuş ve iniş ayrı; havada gizlilik ve 28 hasar aynı. Sonraki M07.
+
+[**M07 pençe/yerden çıkış FBX adayı**](../m07-fbx-earth/REPORT.md): normal ve özel ayrı; tünel gizliliği ve mevcut efektler aynı. Sonraki M08.
