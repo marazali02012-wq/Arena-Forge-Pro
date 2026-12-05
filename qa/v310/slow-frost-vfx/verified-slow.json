@@ -1,0 +1,70 @@
+[
+  {
+    "team": "ally",
+    "cast": {
+      "name": "Buz \u00c7atla\u011f\u0131",
+      "t": 10.3,
+      "ops": [
+        {
+          "k": "dmg",
+          "a": 24
+        },
+        {
+          "k": "push",
+          "d": 0.15
+        },
+        {
+          "k": "slow",
+          "dur": 3
+        }
+      ],
+      "cooldown": 18
+    },
+    "firstStatusAt": 10.319999999999993,
+    "lastPaintAt": 13.31999999999993,
+    "targets": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "imageCount": 4,
+    "ringCountBefore": 4,
+    "ticks": 103,
+    "sameGameplay": true
+  },
+  {
+    "team": "enemy",
+    "cast": {
+      "name": "Buz \u00c7atla\u011f\u0131",
+      "t": 10.3,
+      "ops": [
+        {
+          "k": "dmg",
+          "a": 24
+        },
+        {
+          "k": "push",
+          "d": 0.15
+        },
+        {
+          "k": "slow",
+          "dur": 3
+        }
+      ],
+      "cooldown": 18
+    },
+    "firstStatusAt": 10.319999999999993,
+    "lastPaintAt": 13.31999999999993,
+    "targets": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "imageCount": 4,
+    "ringCountBefore": 4,
+    "ticks": 103,
+    "sameGameplay": true
+  }
+]

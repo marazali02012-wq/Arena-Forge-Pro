@@ -1,0 +1,8 @@
+# Arena Forge Pro · Buz Çatlağı ve ortak yavaşlatma göstergesi
+
+Taban `8d4af4e65a8157dcca6bda6eb8c77b86862e8c49`, HTML SHA-256 `5199f391ec4680826ec9448a3ee37291b34a2d3d2672dadae1505aa59551c0c2`. Aday HTML `b784cef46b47e72a2119ff82230613ed7b0bb3e79d6b5e9ac79e4a65f1d3968a`. Yeni şeffaf WebP `b782b09e6ba38bb89f7ac479aa212db419be5e5ee82ab660162e1b24fcd67482`.
+
+- Eski ortak yavaşlatma göstergesi yere çizilen basit açık mavi elipsti; kuvvetlendirme/büyüme de aynı şekli kullanıyor. Yeni orijinal, küçük buz kristali ayak yanına çiziliyor. Aktif yavaşlatmanın bitişiyle sönüyor. Yavaşlatma dışında donmuş/sersemlemiş, güçlendirme, büyüme, kalkan ve özel büyü atlası aynen kalır. Varlık hazır değilse eski gösterge fallback.
+- Gerçek Arena motoru `af327Cast` ile aktif Buz Çatlağı'nın 4. seviye sürümünü iki tarafta kullandı. Test kurulumunda yalnızca gerçek kart/büyü yükü ve eşit seviye çarpanları tanımlandı; üretim kuralları değiştirilmedi. İki takım x 103 adım, 4 etkilenmiş hedef/taraf, çizilen 4 eski halka yerine 4 yeni kristal; süre 3 saniye. Eşit test ayarında büyünün 18 saniye bekleme süresi, hasar, itiş, hedefler, süre, önceki diğer efektler ve oyun durumları birebir. Durum yokken/bitince gösterge çizilmiyor.
+- Bu bir görsel ortak durum çizicisi değişikliğidir; diğer etkin yavaşlatan minyonlar aynı göstergeden yararlanır. Tek tek bütün tetikleyiciler ve fiziksel Android koşulmadı. Aktif/ana dal, Play, canlı yok.
+- Üretim: M02 darbe adayı üzerinde `python3 qa/v310/slow-frost-vfx/patch-slow.py candidate.html slow.html`. Test: `node .../slow-test.cjs candidate.html slow-prev3 base` ve `node .../slow-test.cjs slow.html slow-next3 candidate`; sonra `python3 .../compare-slow.py`. Geri dönüş: son yamayı uygulama.
