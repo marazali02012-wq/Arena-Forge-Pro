@@ -447,3 +447,8 @@ Görsel denetim her aşamada zorunlu. Kalitesiz efekt tespit edilirse özgün ş
 **Son karar:** Mağaza ve ödeme çalışması şimdilik ertelendi. Reklam iptal; önizleme yamaları beklemede ve yayımlanmayacak. Sıradaki açık ana iş: **06 sohbet ve arkadaş sisteminin doğrulanması**.
 
 - 06A: [Açık özel sohbetin arkadaş listesinden çıkarılan alıcı ve eski taslağı tutması](v310-SOSYAL-06A-DENETIMI-2026-12-03.md) iki yatay ölçüde yeniden üretildi. SHA-korumalı adayda 2/2 düzeliyor; görsel ve yerel UI regresyonu kayıtlı. Aday yaması ayrı; aktif HTML ve canlı servis değişmedi. Gerçek sosyal SQL/iki hesap ve fiziksel Android açık; 06 kapanmadı.
+
+
+
+## 05.12 — M07 Toprak Yarıcı, yalnız 2D deneme dalı
+- [M07 yeni çıkış ve isabet tepkisi](../qa/v310/m07-2d-toprak-cikisi/REPORT.md): 14 eşli gerçek motor denemesi, mekanik eşitlik ve gerçek Canvas karşılaştırması; özgün 2D atlas ve eski yeraltı efekti korundu. Üretim HTML, ana dal, Play ve canlı oyun aynı. Fiziksel Android/online kabulü açık.

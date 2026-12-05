@@ -1,0 +1,508 @@
+{
+  "pairs": 14,
+  "parity": true,
+  "ticksPerSide": 560,
+  "data": [
+    {
+      "label": "740-0-ally-normal",
+      "buriedTicks": 16,
+      "damageEvents": [
+        {
+          "uid": 91,
+          "amount": 30,
+          "kind": "af285Physical",
+          "x": 0.65,
+          "from": 0.61412,
+          "t": 11.159999999999975
+        },
+        {
+          "uid": 92,
+          "amount": 27,
+          "kind": "af285Physical",
+          "x": 0.69,
+          "from": 0.61412,
+          "t": 11.159999999999975
+        }
+      ],
+      "reactions": [
+        {
+          "name": "quake",
+          "direction": 1
+        },
+        {
+          "name": "quake",
+          "direction": 1
+        },
+        null,
+        null
+      ],
+      "emergenceFrame": 28,
+      "hp": [
+        470,
+        473,
+        500,
+        500
+      ],
+      "depth": 0.57
+    },
+    {
+      "label": "740-0-enemy-normal",
+      "buriedTicks": 16,
+      "damageEvents": [
+        {
+          "uid": 91,
+          "amount": 30,
+          "kind": "af285Physical",
+          "x": 0.3500000000000001,
+          "from": 0.3858800000000001,
+          "t": 11.159999999999975
+        },
+        {
+          "uid": 92,
+          "amount": 27,
+          "kind": "af285Physical",
+          "x": 0.31000000000000005,
+          "from": 0.3858800000000001,
+          "t": 11.159999999999975
+        }
+      ],
+      "reactions": [
+        {
+          "name": "quake",
+          "direction": -1
+        },
+        {
+          "name": "quake",
+          "direction": -1
+        },
+        null,
+        null
+      ],
+      "emergenceFrame": 28,
+      "hp": [
+        470,
+        473,
+        500,
+        500
+      ],
+      "depth": 0.57
+    },
+    {
+      "label": "740-1-ally-normal",
+      "buriedTicks": 16,
+      "damageEvents": [
+        {
+          "uid": 91,
+          "amount": 30,
+          "kind": "af285Physical",
+          "x": 0.65,
+          "from": 0.61412,
+          "t": 11.159999999999975
+        },
+        {
+          "uid": 92,
+          "amount": 27,
+          "kind": "af285Physical",
+          "x": 0.69,
+          "from": 0.61412,
+          "t": 11.159999999999975
+        }
+      ],
+      "reactions": [
+        {
+          "name": "quake",
+          "direction": 1
+        },
+        {
+          "name": "quake",
+          "direction": 1
+        },
+        null,
+        null
+      ],
+      "emergenceFrame": 28,
+      "hp": [
+        470,
+        473,
+        500,
+        500
+      ],
+      "depth": 0.57
+    },
+    {
+      "label": "740-1-enemy-normal",
+      "buriedTicks": 16,
+      "damageEvents": [
+        {
+          "uid": 91,
+          "amount": 30,
+          "kind": "af285Physical",
+          "x": 0.3500000000000001,
+          "from": 0.3858800000000001,
+          "t": 11.159999999999975
+        },
+        {
+          "uid": 92,
+          "amount": 27,
+          "kind": "af285Physical",
+          "x": 0.31000000000000005,
+          "from": 0.3858800000000001,
+          "t": 11.159999999999975
+        }
+      ],
+      "reactions": [
+        {
+          "name": "quake",
+          "direction": -1
+        },
+        {
+          "name": "quake",
+          "direction": -1
+        },
+        null,
+        null
+      ],
+      "emergenceFrame": 28,
+      "hp": [
+        470,
+        473,
+        500,
+        500
+      ],
+      "depth": 0.57
+    },
+    {
+      "label": "740-2-ally-normal",
+      "buriedTicks": 16,
+      "damageEvents": [
+        {
+          "uid": 91,
+          "amount": 30,
+          "kind": "af285Physical",
+          "x": 0.65,
+          "from": 0.61412,
+          "t": 11.159999999999975
+        },
+        {
+          "uid": 92,
+          "amount": 27,
+          "kind": "af285Physical",
+          "x": 0.69,
+          "from": 0.61412,
+          "t": 11.159999999999975
+        }
+      ],
+      "reactions": [
+        {
+          "name": "quake",
+          "direction": 1
+        },
+        {
+          "name": "quake",
+          "direction": 1
+        },
+        null,
+        null
+      ],
+      "emergenceFrame": 28,
+      "hp": [
+        470,
+        473,
+        500,
+        500
+      ],
+      "depth": 0.57
+    },
+    {
+      "label": "740-2-enemy-normal",
+      "buriedTicks": 16,
+      "damageEvents": [
+        {
+          "uid": 91,
+          "amount": 30,
+          "kind": "af285Physical",
+          "x": 0.3500000000000001,
+          "from": 0.3858800000000001,
+          "t": 11.159999999999975
+        },
+        {
+          "uid": 92,
+          "amount": 27,
+          "kind": "af285Physical",
+          "x": 0.31000000000000005,
+          "from": 0.3858800000000001,
+          "t": 11.159999999999975
+        }
+      ],
+      "reactions": [
+        {
+          "name": "quake",
+          "direction": -1
+        },
+        {
+          "name": "quake",
+          "direction": -1
+        },
+        null,
+        null
+      ],
+      "emergenceFrame": 28,
+      "hp": [
+        470,
+        473,
+        500,
+        500
+      ],
+      "depth": 0.57
+    },
+    {
+      "label": "800-1-ally-normal",
+      "buriedTicks": 16,
+      "damageEvents": [
+        {
+          "uid": 91,
+          "amount": 30,
+          "kind": "af285Physical",
+          "x": 0.65,
+          "from": 0.61412,
+          "t": 11.159999999999975
+        },
+        {
+          "uid": 92,
+          "amount": 27,
+          "kind": "af285Physical",
+          "x": 0.69,
+          "from": 0.61412,
+          "t": 11.159999999999975
+        }
+      ],
+      "reactions": [
+        {
+          "name": "quake",
+          "direction": 1
+        },
+        {
+          "name": "quake",
+          "direction": 1
+        },
+        null,
+        null
+      ],
+      "emergenceFrame": 28,
+      "hp": [
+        470,
+        473,
+        500,
+        500
+      ],
+      "depth": 0.57
+    },
+    {
+      "label": "800-1-enemy-normal",
+      "buriedTicks": 16,
+      "damageEvents": [
+        {
+          "uid": 91,
+          "amount": 30,
+          "kind": "af285Physical",
+          "x": 0.3500000000000001,
+          "from": 0.3858800000000001,
+          "t": 11.159999999999975
+        },
+        {
+          "uid": 92,
+          "amount": 27,
+          "kind": "af285Physical",
+          "x": 0.31000000000000005,
+          "from": 0.3858800000000001,
+          "t": 11.159999999999975
+        }
+      ],
+      "reactions": [
+        {
+          "name": "quake",
+          "direction": -1
+        },
+        {
+          "name": "quake",
+          "direction": -1
+        },
+        null,
+        null
+      ],
+      "emergenceFrame": 28,
+      "hp": [
+        470,
+        473,
+        500,
+        500
+      ],
+      "depth": 0.57
+    },
+    {
+      "label": "740-1-ally-split",
+      "buriedTicks": 16,
+      "damageEvents": [
+        {
+          "uid": 91,
+          "amount": 30,
+          "kind": "af285Physical",
+          "x": 0.65,
+          "from": 0.61412,
+          "t": 11.159999999999975
+        },
+        {
+          "uid": 92,
+          "amount": 27,
+          "kind": "af285Physical",
+          "x": 0.55,
+          "from": 0.61412,
+          "t": 11.159999999999975
+        }
+      ],
+      "reactions": [
+        {
+          "name": "quake",
+          "direction": 1
+        },
+        {
+          "name": "quake",
+          "direction": -1
+        },
+        null,
+        null
+      ],
+      "emergenceFrame": 28,
+      "hp": [
+        470,
+        473,
+        500,
+        500
+      ],
+      "depth": 0.57
+    },
+    {
+      "label": "740-1-enemy-split",
+      "buriedTicks": 16,
+      "damageEvents": [
+        {
+          "uid": 91,
+          "amount": 30,
+          "kind": "af285Physical",
+          "x": 0.3500000000000001,
+          "from": 0.3858800000000001,
+          "t": 11.159999999999975
+        },
+        {
+          "uid": 92,
+          "amount": 27,
+          "kind": "af285Physical",
+          "x": 0.45000000000000007,
+          "from": 0.3858800000000001,
+          "t": 11.159999999999975
+        }
+      ],
+      "reactions": [
+        {
+          "name": "quake",
+          "direction": -1
+        },
+        {
+          "name": "quake",
+          "direction": 1
+        },
+        null,
+        null
+      ],
+      "emergenceFrame": 28,
+      "hp": [
+        470,
+        473,
+        500,
+        500
+      ],
+      "depth": 0.57
+    },
+    {
+      "label": "740-1-ally-lethal",
+      "buriedTicks": 16,
+      "damageEvents": [
+        {
+          "uid": 91,
+          "amount": 1,
+          "kind": "af285Physical",
+          "x": 0.65,
+          "from": 0.61412,
+          "t": 11.159999999999975
+        },
+        {
+          "uid": 92,
+          "amount": 27,
+          "kind": "af285Physical",
+          "x": 0.69,
+          "from": 0.61412,
+          "t": 11.159999999999975
+        }
+      ],
+      "reactions": [
+        null,
+        {
+          "name": "quake",
+          "direction": 1
+        },
+        null,
+        null
+      ],
+      "emergenceFrame": 28,
+      "hp": [
+        0,
+        473,
+        500,
+        500
+      ],
+      "depth": 0.57
+    },
+    {
+      "label": "740-1-enemy-absorbed",
+      "buriedTicks": 16,
+      "damageEvents": [],
+      "reactions": [],
+      "emergenceFrame": 28,
+      "hp": [
+        500,
+        500,
+        500,
+        500
+      ],
+      "depth": 0.57
+    },
+    {
+      "label": "740-1-ally-escape",
+      "buriedTicks": 16,
+      "damageEvents": [],
+      "reactions": [],
+      "emergenceFrame": 28,
+      "hp": [
+        500,
+        500,
+        500,
+        500
+      ],
+      "depth": 0.57
+    },
+    {
+      "label": "740-1-ally-cancel",
+      "buriedTicks": 0,
+      "damageEvents": [],
+      "reactions": [],
+      "emergenceFrame": -1,
+      "hp": [
+        500,
+        500,
+        500,
+        500
+      ],
+      "depth": 0
+    }
+  ]
+}
