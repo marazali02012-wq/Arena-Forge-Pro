@@ -131,3 +131,5 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 M04 FBX uyarlaması: [ayrı normal kafa / özel iniş](../m04-fbx-ram/REPORT.md). Önceki 3D kaynaklı atlaslar korundu; motor yalnız 2D minyon hücresi seçer.
 
 M05 FBX uyarlaması: [çift hançer Stab ve Slice](../m05-fbx-daggers/REPORT.md). 2D çizim, normal gümüş-mor ve özel V2 rüzgâr atlası korunur.
+
+M06: [Gerçek Glub FBX](../m06-fbx-dive/REPORT.md) ile 2D dalgıç çizimi. Normal hava kesişi, onaylı Cloud V2, hedef alınmama ve iniş korunur.

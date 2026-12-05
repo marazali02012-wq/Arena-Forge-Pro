@@ -1,0 +1,212 @@
+{
+  "normal": {
+    "pairs": 11,
+    "steps": 704,
+    "fallback_pairs": 1,
+    "traces": [
+      {
+        "mode": "normal",
+        "team": "ally",
+        "lane": 1,
+        "poses": 36,
+        "steps": 64,
+        "damage": [
+          24,
+          24,
+          24
+        ]
+      },
+      {
+        "mode": "normal",
+        "team": "enemy",
+        "lane": 1,
+        "poses": 36,
+        "steps": 64,
+        "damage": [
+          24,
+          24,
+          24
+        ]
+      },
+      {
+        "mode": "normal",
+        "team": "ally",
+        "lane": 0,
+        "poses": 36,
+        "steps": 64,
+        "damage": [
+          24,
+          24,
+          24
+        ]
+      },
+      {
+        "mode": "normal",
+        "team": "enemy",
+        "lane": 2,
+        "poses": 36,
+        "steps": 64,
+        "damage": [
+          24,
+          24,
+          24
+        ]
+      },
+      {
+        "mode": "shield",
+        "team": "ally",
+        "lane": 1,
+        "poses": 36,
+        "steps": 64,
+        "damage": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "mode": "kill",
+        "team": "enemy",
+        "lane": 1,
+        "poses": 36,
+        "steps": 64,
+        "damage": [
+          1,
+          24,
+          24
+        ]
+      },
+      {
+        "mode": "other",
+        "team": "ally",
+        "lane": 1,
+        "poses": 0,
+        "steps": 64,
+        "damage": [
+          19,
+          19,
+          19,
+          19
+        ]
+      },
+      {
+        "mode": "ability",
+        "team": "ally",
+        "lane": 1,
+        "poses": 32,
+        "steps": 64,
+        "damage": []
+      },
+      {
+        "mode": "tank",
+        "team": "ally",
+        "lane": 1,
+        "poses": 0,
+        "steps": 64,
+        "damage": [
+          26,
+          26
+        ]
+      },
+      {
+        "mode": "cancel",
+        "team": "ally",
+        "lane": 1,
+        "poses": 1,
+        "steps": 64,
+        "damage": []
+      },
+      {
+        "mode": "escape",
+        "team": "ally",
+        "lane": 1,
+        "poses": 9,
+        "steps": 64,
+        "damage": []
+      }
+    ],
+    "viewport_uniform_y": [],
+    "fallback_pixel_equal": 26
+  },
+  "dive": {
+    "pairs": 8,
+    "steps": 384,
+    "fallback_pairs": 8,
+    "traces": [
+      {
+        "label": "740-ally-0",
+        "steps": 48,
+        "air": 15,
+        "pose_draws": 32,
+        "air_poses": 15,
+        "damage": 28
+      },
+      {
+        "label": "740-enemy-0",
+        "steps": 48,
+        "air": 15,
+        "pose_draws": 17,
+        "air_poses": 0,
+        "damage": 28
+      },
+      {
+        "label": "740-ally-1",
+        "steps": 48,
+        "air": 15,
+        "pose_draws": 32,
+        "air_poses": 15,
+        "damage": 28
+      },
+      {
+        "label": "740-enemy-1",
+        "steps": 48,
+        "air": 15,
+        "pose_draws": 17,
+        "air_poses": 0,
+        "damage": 28
+      },
+      {
+        "label": "740-ally-2",
+        "steps": 48,
+        "air": 15,
+        "pose_draws": 32,
+        "air_poses": 15,
+        "damage": 28
+      },
+      {
+        "label": "740-enemy-2",
+        "steps": 48,
+        "air": 15,
+        "pose_draws": 17,
+        "air_poses": 0,
+        "damage": 28
+      },
+      {
+        "label": "800-ally-1",
+        "steps": 48,
+        "air": 15,
+        "pose_draws": 32,
+        "air_poses": 15,
+        "damage": 28
+      },
+      {
+        "label": "800-enemy-1",
+        "steps": 48,
+        "air": 15,
+        "pose_draws": 17,
+        "air_poses": 0,
+        "damage": 28
+      }
+    ],
+    "viewport_uniform_y": []
+  },
+  "entry_grave": {
+    "pairs": 6,
+    "steps": 180
+  },
+  "sha256": {
+    "m05-fbx.html": "71d164aebe4e727c4a43a0207fa5cb523eb697da42fbf1525798cb19e0066d4b",
+    "m06-fbx.html": "e0805e25a639f07f97e017964e11b03d29903ea61d77c2fbc695c72dfffd286d",
+    "m06-onizleme.mp4": "daec2032756505cd9277d01a542935e43287658a64751d9f945e8a6268a03ce5"
+  }
+}

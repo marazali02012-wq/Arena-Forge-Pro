@@ -1,0 +1,7 @@
+Quaternius — Ultimate Monsters, Flying/FBX/Glub.fbx.
+Creator and license: https://quaternius.com/packs/ultimatemonsters.html
+Original FBX: https://drive.google.com/file/d/1u3ktIh715TeA_TUV_v2FPqz19EBDrtkk/view
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+Author-supplied License.txt: https://drive.google.com/file/d/16GqsDGESyEOfRbc4dS7EqAwkIUSIW4_y/view
+FBX SHA-256: d792a61abb4428126fc15a3faa2d204461fb895a57e99ae5a3a0e9806375c254
+Blender 4.3.2 samples Headbutt (1–36), Fast_Flying (1–26) at 30 fps. Flying_Idle and Punch were inspected, not used. Armabee and Squidle had alternative compatible bone paths; no such models and no original third-party meshes/textures are shipped. Original Arena Forge Pro copper diver sprite art is preserved.
