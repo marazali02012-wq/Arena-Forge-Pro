@@ -50,7 +50,7 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 | Zincir Kıran | Zincir Kancası | 0 | Oynanış örneği bekliyor |
 | Kılıçlı Asker | Yan Yana | 0 | Yan Yana FBX, normal çelik, sahaya giriş ve mezar taşı yerel testte geçti; fiziksel cihaz ve çevrim içi açık |
 | Orman Okçusu | Donduran Ok | 1 | Donduran Ok ve sıcak tonlu normal ok yerel doğrulandı; orijinal giriş ve isabet korunur |
-| Gölge Suikastçı | Gölge Kesiği | 0 | Oynanış örneği bekliyor |
+| Gölge Suikastçı | Gölge Kesiği | 0 | Özel atlama 3D kaynaklı yerel; mevcut X, görünmez giriş ve mezar korundu; normal temas açık |
 | Mavi Büyücü | İkiz Kıvılcım | 1 | Oynanış örneği bekliyor |
 | Işık Şifacısı | İlk Işık | 0 | Oynanış örneği bekliyor |
 | Cüce Savaşçı | Kısa Çekiç | 1 | Oynanış örneği bekliyor |

@@ -1,0 +1,192 @@
+{
+  "special_and_basic": [
+    {
+      "case": "ally-1-740-soft-plain",
+      "trace": 50,
+      "targetDamage": 39,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "shadowXDraws": 21
+    },
+    {
+      "case": "enemy-1-740-soft-plain",
+      "trace": 50,
+      "targetDamage": 39,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "shadowXDraws": 22
+    },
+    {
+      "case": "ally-0-740-soft-night",
+      "trace": 50,
+      "targetDamage": 39,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "shadowXDraws": 22
+    },
+    {
+      "case": "enemy-2-800-soft-night",
+      "trace": 50,
+      "targetDamage": 39,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "shadowXDraws": 22
+    },
+    {
+      "case": "ally-2-800-hard-plain",
+      "trace": 50,
+      "targetDamage": 31,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "shadowXDraws": 22
+    },
+    {
+      "case": "enemy-0-740-hard-plain",
+      "trace": 50,
+      "targetDamage": 31,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "shadowXDraws": 22
+    },
+    {
+      "case": "ally-1-740-cancel-plain",
+      "trace": 50,
+      "targetDamage": 0,
+      "frames": [],
+      "shadowXDraws": 8
+    },
+    {
+      "case": "enemy-1-800-cancel-night",
+      "trace": 50,
+      "targetDamage": 0,
+      "frames": [],
+      "shadowXDraws": 8
+    },
+    {
+      "case": "ally-1-740-basic-plain",
+      "trace": 50,
+      "targetDamage": 93,
+      "frames": [],
+      "shadowXDraws": 0
+    },
+    {
+      "case": "enemy-1-740-basic-night",
+      "trace": 50,
+      "targetDamage": 90,
+      "frames": [],
+      "shadowXDraws": 0
+    }
+  ],
+  "pairedTicks": 500,
+  "corruptExactTicks": 50,
+  "entry_exact": [
+    {
+      "case": "ambush",
+      "team": "ally",
+      "hidden": 4,
+      "damages": [
+        38,
+        26,
+        26,
+        1,
+        26
+      ],
+      "ticks": 69,
+      "graveAtMost": 0
+    },
+    {
+      "case": "ambush",
+      "team": "enemy",
+      "hidden": 4,
+      "damages": [
+        38,
+        26,
+        26,
+        26
+      ],
+      "ticks": 69,
+      "graveAtMost": 0
+    },
+    {
+      "case": "expiry",
+      "team": "ally",
+      "hidden": 55,
+      "damages": [],
+      "ticks": 69,
+      "graveAtMost": 0
+    },
+    {
+      "case": "expiry",
+      "team": "enemy",
+      "hidden": 55,
+      "damages": [],
+      "ticks": 69,
+      "graveAtMost": 0
+    },
+    {
+      "case": "grave",
+      "team": "ally",
+      "hidden": 55,
+      "damages": [],
+      "ticks": 69,
+      "graveAtMost": 1
+    },
+    {
+      "case": "grave",
+      "team": "enemy",
+      "hidden": 55,
+      "damages": [],
+      "ticks": 69,
+      "graveAtMost": 1
+    }
+  ],
+  "entry_exact_sha256": "ef138b34c0a42c062f4c09c18ceed4464bd50932eeed49846bf7cdb166b396c0"
+}

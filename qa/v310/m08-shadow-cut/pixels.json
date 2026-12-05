@@ -1,0 +1,22 @@
+{
+  "ally-1-740-soft-plain-wind": {
+    "battlePixelsChanged": 0,
+    "fallbackBattlefieldExact": true
+  },
+  "ally-1-740-soft-plain-hit": {
+    "battlePixelsChanged": 2787,
+    "fallbackBattlefieldExact": true
+  },
+  "ally-1-740-soft-plain-recover": {
+    "battlePixelsChanged": 2758,
+    "fallbackBattlefieldExact": true
+  },
+  "enemy-2-800-soft-night-hit": {
+    "battlePixelsChanged": 3200,
+    "fallbackBattlefieldExact": null
+  },
+  "ally-1-740-cancel-plain-late": {
+    "battlePixelsChanged": 0,
+    "fallbackBattlefieldExact": null
+  }
+}
