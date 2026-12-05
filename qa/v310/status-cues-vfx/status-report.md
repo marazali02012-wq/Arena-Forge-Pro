@@ -1,0 +1,9 @@
+# Arena Forge Pro · bağışıklık, güçlendirme ve büyüme
+
+Taban `da9fe04165e262de3b6a003c060e124a7f266b89`, HTML SHA-256 `b784cef46b47e72a2119ff82230613ed7b0bb3e79d6b5e9ac79e4a65f1d3968a`; aday SHA-256 `6ef746abd4820b6129a7372b1780697c899a4b02a5b6a82ab3288bef4efa640f`.
+
+- Aynı şekilli durum çemberlerine karşı üç yeni orijinal resim: omuz dışında bağışıklık mor kristali, güçlendirme için kor işareti ve ayak yanında büyüme filizi. Yüzün üstüne geniş dolgu gelmez. Süresi bittiğinde kaybolur; yüklenemeyen resim için eski durum göstergesi fallback.
+- Gerçek Arena büyü yolu ile **Kor Yemini** ve **Gölgeli Kudret** oynatıldı; gelen hasara gerçekten bağışıklık veren durum ise kontrollü testte yerleştirildi (bu üçüncü örnekte aktif kart döngüsü iddia edilmez). Her sürümde toplam 541 simülasyon adımı. Sonuç: Kor Yemini iki kor işareti; Gölgeli Kudret iki kor ve iki büyü filizi; bağışıklıkta bir mor kristal ve hasar engelleme 0. Eski çemberlerin yerini aldılar; bitiş ve hasar/HP/kalkan, süre, buff gücü, konum karşılaştırması birebir. Donma ya da sersemleme değil.
+- Gölgeli Kudret gerçek emici kalkan da veriyor. Bu ayrı ortak emici kalkan çemberi bu commit'te korunuyor; **sıradaki iş M02 dışındaki genel emici kalkanı** yeni, sade ama çizilmiş bir kenar göstergesine çevirmek. M02’nin onay bekleyen çelik kalkan görünümünü yanlışlıkla globalleştirme. Ardından engelleme/yansıtma/diken/kaçınma, donma/köklenme ve gerçek büyü yedek çizimleri.
+- Gerçek önce/sonra kareleri gözle incelendi. Android/fiziksel cihaz, bütün minyon ve modlar test edilmedi. Aktif kaynak, ana dal, canlı veya Play değişmedi.
+- Reprodüksiyon: M02 darbe ve yavaşlatma zincirinin üstüne `python3 qa/v310/status-cues-vfx/patch-status.py slow.html status.html`; Playwright ile `node .../status-test.cjs slow.html status-prev base`, `node .../status-test.cjs status.html status-next candidate`, `python3 .../compare-status.py`. Geri dönüş: son yamayı uygulamamak.

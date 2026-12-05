@@ -1,0 +1,52 @@
+[
+  {
+    "mode": "immune",
+    "source": "state fixture",
+    "ticks": 65,
+    "first": 10.04,
+    "last": 11.999999999999957,
+    "classes": {
+      "immune": 1
+    },
+    "oldRingColors": {
+      "#e8fbff": 1
+    },
+    "newRingColors": {},
+    "unchanged": true
+  },
+  {
+    "mode": "buff",
+    "source": "Kor Yemini",
+    "ticks": 238,
+    "first": 10.199999999999996,
+    "last": 18.199999999999825,
+    "classes": {
+      "buff": 2
+    },
+    "oldRingColors": {
+      "#ffb347": 2
+    },
+    "newRingColors": {},
+    "unchanged": true
+  },
+  {
+    "mode": "grow",
+    "source": "Gölgeli Kudret",
+    "ticks": 238,
+    "first": 10.279999999999994,
+    "last": 18.279999999999824,
+    "classes": {
+      "buff": 2,
+      "grow": 2
+    },
+    "oldRingColors": {
+      "#8fe3ff": 2,
+      "#7dff7a": 2,
+      "#a6ff9c": 2
+    },
+    "newRingColors": {
+      "#8fe3ff": 2
+    },
+    "unchanged": true
+  }
+]
