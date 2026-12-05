@@ -137,3 +137,5 @@ M06: [Gerçek Glub FBX](../m06-fbx-dive/REPORT.md) ile 2D dalgıç çizimi. Norm
 M07: [Gerçek KayKit pençe ve yerden çıkış FBX](../m07-fbx-earth/REPORT.md). Dost tünel izi, gizlilik, normal taş teması ve özel çıkış aynen.
 
 M08: [KayKit FBX normal saplama ve Gölge Kesiği](../m08-fbx-shadow/REPORT.md). Öne iniş, görünmezlik, 3D kaynaklı iz/obsidiyen teması ve X korunur; hazırlıkta atlasın eski ikinci mor yayını oynatmaz.
+
+M09: [Çapraz normal ve iki elle Kısa Çekiç FBX](../m09-fbx-hammer/REPORT.md). Normal çekiç başı kaynaklı 3D pahlı parçalar, düşük efektte eski atlas; özel köz/stun ve giriş/mezar korunur.

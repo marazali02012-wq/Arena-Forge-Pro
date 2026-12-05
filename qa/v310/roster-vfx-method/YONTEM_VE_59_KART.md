@@ -1,6 +1,6 @@
 # Arena Forge · 59 minyonun aynı yöntemle görsel denetimi
 
-**Yeni FBX + eşleşen efekt turu:** M01’den tekrar başladı. Önceki 9/59 efekt denetimi ayrı. [M01 normal FBX](../m01-fbx-normal/REPORT.md) ve [Yan Yana çift 3D temas](../m01-fbx-special/REPORT.md) yerelde doğrulandı; yürüyüş/ayak kontrolü açık. Kullanıcı yönüyle M03’e geçildi; M02’nin önceki özel FBX kaydı ayrı. [M08 normal hançer ve Gölge Kesiği](../m08-fbx-shadow/REPORT.md) yerelde doğrulandı; sıradaki yeni FBX M09.
+**Yeni FBX + eşleşen efekt turu:** M01’den tekrar başladı. Önceki 9/59 efekt denetimi ayrı. [M01 normal FBX](../m01-fbx-normal/REPORT.md) ve [Yan Yana çift 3D temas](../m01-fbx-special/REPORT.md) yerelde doğrulandı; yürüyüş/ayak kontrolü açık. Kullanıcı yönüyle M03’e geçildi; M02’nin önceki özel FBX kaydı ayrı. [M08 normal hançer ve Gölge Kesiği](../m08-fbx-shadow/REPORT.md) yerelde doğrulandı. [M09 normal/özel FBX ve 3D temas](../m09-fbx-hammer/REPORT.md) geçti; yeni FBX turunda sırada M10.
 
 Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** M01–M09 yerel adayları doğrulandı; sıradaki M10 Kızıl Düellocu. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
 
@@ -21,7 +21,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M06 | Bulut Dalgıcı | stab | Bulut Dalışı | Gerçek Glub Headbutt ve Fast Flying; mevcut 2D bakır çizim, 12 kare Cloud V2 ve normal 3D kaynaklı hava izi aynı |
 | M07 | Toprak Yarıcı | smash | Toprak Çıkışı | Gerçek KayKit pençe ve yerden çıkış FBX; 2D gövde, gerçek tünel gizliliği ve mevcut efektler aynı |
 | M08 | Gölge Suikastçı | stab | Gölge Kesiği | Gerçek KayKit 1H Stab ve Jump Chop ayrı; 2D görünüm, doğuş gizliliği, öne iniş, X ve mevcut 3D kaynaklı temas/yol korunur |
-| M09 | Cüce Savaşçı | smash | Kısa Çekiç | Özel ve normal temas yerel; ortak giriş/özgün mezar korundu |
+| M09 | Cüce Savaşçı | smash | Kısa Çekiç | Gerçek ayrı 1H Diagonal ve 2H Chop FBX, normal 3D canlı hacim, özel köz atlası ve 2D minyon/giriş/mezar aynı |
 | M10 | Kızıl Düellocu | slash | Düello İmzası | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M11 | Dövüş Ustası | slash | Asa Karşılığı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M12 | Mızrak Ustası | thrust | İkinci Basış | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
