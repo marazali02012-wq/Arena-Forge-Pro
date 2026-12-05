@@ -6,7 +6,7 @@ Kaynak: gerçek Chromium kayıtları. 59 aktif kart, 5 kahramanın 25 büyüsü 
 
 | Aile | Kapsam ve durum |
 |---|---|
-| Kartlar | Her kartta doğma, normal saldırı/atış, isabet, hasar tepkisi, özel hazırlık/temas/toparlanma ve ölüm. Aşağıdaki 59 satır ayrı kabul ister. |
+| Kartlar | Her kartta doğma, normal saldırı/atış, isabet, hasar tepkisi ve özel hazırlık/temas/toparlanma. Ölüm: 59 ayrı mezar taşı, iki taraf yerel doğrulama. Aşağıdaki 59 satır ayrı kabul ister. |
 | Büyüler | Hazırlık uyarısı, yol/mermi, alan çizimi, temas, kalıcı iz ve yedek çizici; seviye varyantları. 25 ayrı satır aşağıda. |
 | Ortak durumlar | Emici kalkan, bağışıklık, yavaşlatma, güçlendirme, büyüme, zayıflatma, donma, sersemleme, kök, ateş/zehir, şifa, engelleme, yansıtma, diken, kaçınma; her biri ayrı okunmalı. Sonsuz Ayaz birim donması yerel Chromium testinde doğrulandı; raid/kök ve diğer aşamalar ayrı. |
 | Vuruş ve görsel yığılma | Kritik, element teması, beyaz flaş, hasar sayılarının yüzleri örtmesi; etkinin tarafı ve şiddeti. Yoğun savaş açık. |
@@ -46,7 +46,7 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 | Sıçrayan Koçbaşı | Koçbaşı İnişi | 0 | Oynanış örneği bekliyor |
 | Toprak Yarıcı | Toprak Çıkışı | 0 | Oynanış örneği bekliyor |
 | Zincir Kıran | Zincir Kancası | 0 | Oynanış örneği bekliyor |
-| Kılıçlı Asker | Yan Yana | 0 | Yan Yana FBX, normal çelik, sahaya giriş ve düşüş yerel testte geçti; fiziksel cihaz ve çevrim içi açık |
+| Kılıçlı Asker | Yan Yana | 0 | Yan Yana FBX, normal çelik, sahaya giriş ve mezar taşı yerel testte geçti; fiziksel cihaz ve çevrim içi açık |
 | Orman Okçusu | Donduran Ok | 1 | Oynanış örneği bekliyor |
 | Gölge Suikastçı | Gölge Kesiği | 0 | Oynanış örneği bekliyor |
 | Mavi Büyücü | İkiz Kıvılcım | 1 | Oynanış örneği bekliyor |

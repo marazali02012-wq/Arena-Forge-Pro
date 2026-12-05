@@ -3,7 +3,7 @@ from pathlib import Path
 d=json.loads(Path('whole-fx-registry.json').read_text())
 assert len(d['cards'])==59 and sum(len(h['spells']) for h in d['heroes'])==25
 M=['# Arena Forge Pro · Oyunun tamamı için görsel efekt envanteri','','Kaynak: gerçek Chromium kayıtları. 59 aktif kart, 5 kahramanın 25 büyüsü ve 10 ana arena görsel anahtarı. Bu sayılar kaynak keşfidir; hepsi maç testinden geçmiş değildir. Test dalı; fiziksel Android, Play ve canlı ayrı.','','## Kapsam','','| Aile | Kapsam ve durum |','|---|---|',
-'| Kartlar | Her kartta doğma, normal saldırı/atış, isabet, hasar tepkisi, özel hazırlık/temas/toparlanma ve ölüm. Aşağıdaki 59 satır ayrı kabul ister. |',
+'| Kartlar | Her kartta doğma, normal saldırı/atış, isabet, hasar tepkisi ve özel hazırlık/temas/toparlanma. Ölüm: 59 ayrı mezar taşı, iki taraf yerel doğrulama. Aşağıdaki 59 satır ayrı kabul ister. |',
 '| Büyüler | Hazırlık uyarısı, yol/mermi, alan çizimi, temas, kalıcı iz ve yedek çizici; seviye varyantları. 25 ayrı satır aşağıda. |',
 '| Ortak durumlar | Emici kalkan, bağışıklık, yavaşlatma, güçlendirme, büyüme, zayıflatma, donma, sersemleme, kök, ateş/zehir, şifa, engelleme, yansıtma, diken, kaçınma; her biri ayrı okunmalı. Sonsuz Ayaz birim donması yerel Chromium testinde doğrulandı; raid/kök ve diğer aşamalar ayrı. |',
 '| Vuruş ve görsel yığılma | Kritik, element teması, beyaz flaş, hasar sayılarının yüzleri örtmesi; etkinin tarafı ve şiddeti. Yoğun savaş açık. |',
@@ -15,7 +15,7 @@ M=['# Arena Forge Pro · Oyunun tamamı için görsel efekt envanteri','','Kayna
 '| Düşük cihaz | Görsel fallback, düşük güçte yoğun maç ve kare süresi. Fiziksel Android açık. |','',
 'Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kareler, doğru zaman/mesafe, değişmeyen oyun hasarı/ödülü, ters kaynak denetimi ve uzak commit. Başarılı mevcut VFX korunur; kullanılmayan yedek kod aktif sorun sayılmaz.','','## 59 aktif minyon','','| Minyon | Özel hareket | Atlas girdisi | Yerel kapsam |','|---|---|---:|---|']
 for c in d['cards']:
- st={'af37_kilicli_asker':'Yan Yana FBX, normal çelik, sahaya giriş ve düşüş yerel testte geçti; fiziksel cihaz ve çevrim içi açık','af37_agir_zirhli':'Çelik Siper ve düşük darbe adayı test edildi; kalan görsel kontroller açık'}.get(c['id'],'Oynanış örneği bekliyor')
+ st={'af37_kilicli_asker':'Yan Yana FBX, normal çelik, sahaya giriş ve mezar taşı yerel testte geçti; fiziksel cihaz ve çevrim içi açık','af37_agir_zirhli':'Çelik Siper ve düşük darbe adayı test edildi; kalan görsel kontroller açık'}.get(c['id'],'Oynanış örneği bekliyor')
  M.append(f"| {c['name']} | {c['ability'] or 'Özel rota incelenecek'} | {len(c['sheets'])} | {st} |")
 M.extend(['','## 25 aktif büyü','','| Kahraman | Büyü | Çizim | Yerel kapsam |','|---|---|---|---|'])
 for h in d['heroes']:

@@ -1,0 +1,514 @@
+{
+  "cards": [
+    {
+      "id": "mage",
+      "tile": 0,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_alize_bicakli",
+      "tile": 1,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_ayaz_kalkanlisi",
+      "tile": 2,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_bulut_dalgici",
+      "tile": 3,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_buz_zurnacisi",
+      "tile": 4,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_donuk_mizrakci",
+      "tile": 5,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_el_arabali_topcu",
+      "tile": 6,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_firtina_baglayici",
+      "tile": 7,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_gece_yirticisi",
+      "tile": 8,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_kapi_ustasi",
+      "tile": 9,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_kar_fenercisi",
+      "tile": 10,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_kehribar_sovalye",
+      "tile": 11,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_kiragi_dokuyucusu",
+      "tile": 12,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_kirik_kuklaci",
+      "tile": 13,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_kirik_saat_efendisi",
+      "tile": 14,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_kok_titani",
+      "tile": 15,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_kutup_kiricisi",
+      "tile": 16,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_mantar_davulcusu",
+      "tile": 17,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_ocak_dovucusu",
+      "tile": 18,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_sedef_pervane",
+      "tile": 19,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_sicrayan_kocbasi",
+      "tile": 20,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_toprak_yarici",
+      "tile": 21,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "afn_zincir_kiran",
+      "tile": 22,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_kilicli_asker",
+      "tile": 23,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_orman_okcu",
+      "tile": 24,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_golge_suikastci",
+      "tile": 25,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_mavi_buyucu",
+      "tile": 26,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_isik_sifacisi",
+      "tile": 27,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_cuce_savasci",
+      "tile": 28,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_agir_zirhli",
+      "tile": 29,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_kizil_duellocu",
+      "tile": 30,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_kesifci",
+      "tile": 31,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_ates_buyucusu",
+      "tile": 32,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_nekromanci",
+      "tile": 33,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_buz_sovalyesi",
+      "tile": 34,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_alev_muhafizi",
+      "tile": 35,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_golge_buyucusu",
+      "tile": 36,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_muhendis_nisanci",
+      "tile": 37,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_dovus_ustasi",
+      "tile": 38,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_iskelet_savasci",
+      "tile": 39,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_iskelet_kalkanli",
+      "tile": 40,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_ork_savasci",
+      "tile": 41,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_kristal_golem",
+      "tile": 42,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_lav_golemi",
+      "tile": 43,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_ates_elementali",
+      "tile": 44,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_buz_elementali",
+      "tile": 45,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_orman_ruhu",
+      "tile": 46,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_tas_devi",
+      "tile": 47,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_ruh_cagirici",
+      "tile": 48,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_zehirci",
+      "tile": 49,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_golge_avcisi",
+      "tile": 50,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_elit_kadin_savasci",
+      "tile": 51,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_buz_muhafizi",
+      "tile": 52,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_altin_muhafiz",
+      "tile": 53,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_samuray",
+      "tile": 54,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_dovus_ustasi_ii",
+      "tile": 55,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_arbaletci",
+      "tile": 56,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_alev_silahcisi",
+      "tile": 57,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    },
+    {
+      "id": "af37_savas_muhendisi",
+      "tile": 58,
+      "bothTeams": true,
+      "maxGroundError": 0.0
+    }
+  ],
+  "sides": 2,
+  "rosterCases": 118,
+  "pilotDamageAndRemovalParity": true,
+  "corruptAtlasStockParity": true,
+  "isolatedSpecialCases": [
+    {
+      "id": "af37_kilicli_asker",
+      "team": "ally",
+      "lane": 1,
+      "kind": "boss",
+      "damage": 1,
+      "afterDamage": 0,
+      "gone": true,
+      "expected": [
+        296.6512,
+        151.3572475
+      ],
+      "corpse": {
+        "team": "ally",
+        "heroType": "af37_kilicli_asker",
+        "life": 1.6,
+        "graveTile": null,
+        "x": 0.382,
+        "lane": 1
+      },
+      "initial": null,
+      "paintCount": 0,
+      "bodyCalls": 0,
+      "expired": false,
+      "last": null,
+      "errors": 0,
+      "portals": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ]
+    },
+    {
+      "id": "af37_kilicli_asker",
+      "team": "ally",
+      "lane": 1,
+      "kind": "barrier",
+      "damage": 1,
+      "afterDamage": 0,
+      "gone": true,
+      "expected": [
+        296.6512,
+        151.3572475
+      ],
+      "corpse": null,
+      "initial": null,
+      "paintCount": 0,
+      "bodyCalls": 0,
+      "expired": true,
+      "last": null,
+      "errors": 0,
+      "portals": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ]
+    },
+    {
+      "id": "af37_kilicli_asker",
+      "team": "enemy",
+      "lane": 1,
+      "kind": "boss",
+      "damage": 1,
+      "afterDamage": 0,
+      "gone": true,
+      "expected": [
+        479.296,
+        151.6121275
+      ],
+      "corpse": {
+        "team": "enemy",
+        "heroType": "af37_kilicli_asker",
+        "life": 1.6,
+        "graveTile": null,
+        "x": 0.618,
+        "lane": 1
+      },
+      "initial": null,
+      "paintCount": 0,
+      "bodyCalls": 0,
+      "expired": false,
+      "last": null,
+      "errors": 0,
+      "portals": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ]
+    },
+    {
+      "id": "af37_kilicli_asker",
+      "team": "enemy",
+      "lane": 1,
+      "kind": "barrier",
+      "damage": 1,
+      "afterDamage": 0,
+      "gone": true,
+      "expected": [
+        479.296,
+        151.6121275
+      ],
+      "corpse": null,
+      "initial": null,
+      "paintCount": 0,
+      "bodyCalls": 0,
+      "expired": true,
+      "last": null,
+      "errors": 0,
+      "portals": [
+        [
+          39819,
+          39819,
+          39819
+        ],
+        [
+          39819,
+          39819,
+          39819
+        ]
+      ]
+    }
+  ],
+  "crowd": {
+    "units": 0,
+    "markers": 36,
+    "drawn": 36,
+    "bodyCalls": 0,
+    "queue": 36,
+    "expired": true
+  }
+}

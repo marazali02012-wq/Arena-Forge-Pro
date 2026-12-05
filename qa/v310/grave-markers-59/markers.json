@@ -1,0 +1,415 @@
+[
+  {
+    "index": 0,
+    "id": "mage",
+    "name": "Büyücü",
+    "profile": "arch violet .96 1.02",
+    "motif": "54 41 34 54 74 61 54; 24 74; 36 64"
+  },
+  {
+    "index": 1,
+    "id": "afn_alize_bicakli",
+    "name": "Alize Bıçaklı",
+    "profile": "wind jade .90 1.11",
+    "motif": "16 46 58 88; 14 43 55 84; 12 32 44 62"
+  },
+  {
+    "index": 2,
+    "id": "afn_ayaz_kalkanlisi",
+    "name": "Ayaz Kalkanlısı",
+    "profile": "targe frost 1.08 1.00",
+    "motif": "22 72 77 49 27 22; 45 51 58; 24 74"
+  },
+  {
+    "index": 3,
+    "id": "afn_bulut_dalgici",
+    "name": "Bulut Dalgıcı",
+    "profile": "spire sky .91 1.23",
+    "motif": "17 43 57 81; 24 47 54 75; 39 44 58"
+  },
+  {
+    "index": 4,
+    "id": "afn_buz_zurnacisi",
+    "name": "Buz Zurnacısı",
+    "profile": "arch frost 1.05 .89",
+    "motif": "17 37 33 64 82 87 64; 36 59 69"
+  },
+  {
+    "index": 5,
+    "id": "afn_donuk_mizrakci",
+    "name": "Donuk Mızrakçı",
+    "profile": "spire frost .82 1.13",
+    "motif": "58 51 34 54 74 51; 28 88"
+  },
+  {
+    "index": 6,
+    "id": "afn_el_arabali_topcu",
+    "name": "El Arabalı Topçu",
+    "profile": "step iron 1.17 .80",
+    "motif": "23 63 67 27 23; 46 81 92 56; 19 39; 59 79"
+  },
+  {
+    "index": 7,
+    "id": "afn_firtina_baglayici",
+    "name": "Fırtına Bağlayıcı",
+    "profile": "split storm .99 1.19",
+    "motif": "62 24 53 45 74 36 55 33"
+  },
+  {
+    "index": 8,
+    "id": "afn_gece_yirticisi",
+    "name": "Gece Yırtıcısı",
+    "profile": "gate ink 1.02 1.09",
+    "motif": "16 34 47 55 76 95; 35 37; 75 77"
+  },
+  {
+    "index": 9,
+    "id": "afn_kapi_ustasi",
+    "name": "Kapı Ustası",
+    "profile": "gate iron 1.11 .95",
+    "motif": "19 11 81 89; 29 24 34 39; 79 74 64 69; 45 55"
+  },
+  {
+    "index": 10,
+    "id": "afn_kar_fenercisi",
+    "name": "Kar Fenercisi",
+    "profile": "cap frost .95 1.10",
+    "motif": "42 62 74 78 28 24 42; 24 74; 34 37; 54 57; 26 76"
+  },
+  {
+    "index": 11,
+    "id": "afn_kehribar_sovalye",
+    "name": "Kehribar Şövalye",
+    "profile": "targe bronze 1.05 1.13",
+    "motif": "22 72 77 49 27 22; 45 63 66 48 35 45"
+  },
+  {
+    "index": 12,
+    "id": "afn_kiragi_dokuyucusu",
+    "name": "Kırağı Dokuyucusu",
+    "profile": "wind frost 1.07 1.00",
+    "motif": "16 83 78 29 16; 13 86; 32 69"
+  },
+  {
+    "index": 13,
+    "id": "afn_kirik_kuklaci",
+    "name": "Kırık Kuklacı",
+    "profile": "split violet .92 1.17",
+    "motif": "13 83; 24 48 76; 64 68; 39 58 79"
+  },
+  {
+    "index": 14,
+    "id": "afn_kirik_saat_efendisi",
+    "name": "Kırık Saat Efendisi",
+    "profile": "step iron 1.06 1.10",
+    "motif": "25 43 73 85 78 48 25; 45 55 54; 31 48 79"
+  },
+  {
+    "index": 15,
+    "id": "afn_kok_titani",
+    "name": "Kök Titanı",
+    "profile": "root moss 1.18 1.12",
+    "motif": "49 46 41; 46 27 19; 46 67 89; 42 23; 43 72"
+  },
+  {
+    "index": 16,
+    "id": "afn_kutup_kiricisi",
+    "name": "Kutup Kırıcısı",
+    "profile": "split frost 1.07 1.01",
+    "motif": "33 52 72 75 65 38 25 33; 67 89; 25 19"
+  },
+  {
+    "index": 17,
+    "id": "afn_mantar_davulcusu",
+    "name": "Mantar Davulcusu",
+    "profile": "cap moss 1.18 .83",
+    "motif": "24 41 61 84 24; 44 47 68 64; 26 86; 28 88"
+  },
+  {
+    "index": 18,
+    "id": "afn_ocak_dovucusu",
+    "name": "Ocak Dövücüsü",
+    "profile": "step bronze 1.11 .87",
+    "motif": "23 63 55 45 43; 45 49; 29 69; 72 82"
+  },
+  {
+    "index": 19,
+    "id": "afn_sedef_pervane",
+    "name": "Sedef Pervane",
+    "profile": "wind pearl 1.02 1.12",
+    "motif": "53 23 15 36 56 66 75 72; 56 57 34; 66 68 85"
+  },
+  {
+    "index": 20,
+    "id": "afn_sicrayan_kocbasi",
+    "name": "Sıçrayan Koçbaşı",
+    "profile": "horn bronze 1.18 .98",
+    "motif": "11 13 35 54 75 93 91; 35 38 54 78 75"
+  },
+  {
+    "index": 21,
+    "id": "afn_toprak_yarici",
+    "name": "Toprak Yarıcı",
+    "profile": "root stone 1.10 1.03",
+    "motif": "12 41 52 25 46 38 69; 52 83 76"
+  },
+  {
+    "index": 22,
+    "id": "afn_zincir_kiran",
+    "name": "Zincir Kıran",
+    "profile": "split iron 1.13 .97",
+    "motif": "14 12 42 44 14; 64 84 88 68 64; 34 64"
+  },
+  {
+    "index": 23,
+    "id": "af37_kilicli_asker",
+    "name": "Kılıçlı Asker",
+    "profile": "targe iron 1.03 1.14",
+    "motif": "22 72 76 49 26 22; 58 52 43 53 63 52; 36 76"
+  },
+  {
+    "index": 24,
+    "id": "af37_orman_okcu",
+    "name": "Orman Okçusu",
+    "profile": "arch jade .92 1.12",
+    "motif": "18 35 23; 35 62 81; 18 81; 61 81 83"
+  },
+  {
+    "index": 25,
+    "id": "af37_golge_suikastci",
+    "name": "Gölge Suikastçı",
+    "profile": "spire ink .88 1.12",
+    "motif": "20 35 68 87 65 20; 55 67 77"
+  },
+  {
+    "index": 26,
+    "id": "af37_mavi_buyucu",
+    "name": "Mavi Büyücü",
+    "profile": "arch sky .89 1.19",
+    "motif": "43 51 63 54 43; 48 56 55; 65 74 85 76 65"
+  },
+  {
+    "index": 27,
+    "id": "af37_isik_sifacisi",
+    "name": "Işık Şifacısı",
+    "profile": "targe pearl 1.00 1.06",
+    "motif": "51 53 35 15 35 57 59 57 75 95 75 53 51"
+  },
+  {
+    "index": 28,
+    "id": "af37_cuce_savasci",
+    "name": "Cüce Savaşçı",
+    "profile": "step stone 1.20 .81",
+    "motif": "22 61 73 44 22; 44 59; 54 69"
+  },
+  {
+    "index": 29,
+    "id": "af37_agir_zirhli",
+    "name": "Ağır Zırhlı",
+    "profile": "gate iron 1.25 1.04",
+    "motif": "11 81 88 49 18 11; 22 72 76 48 26 22; 35 65; 45 47; 55 57"
+  },
+  {
+    "index": 30,
+    "id": "af37_kizil_duellocu",
+    "name": "Kızıl Düellocu",
+    "profile": "spire ember .93 1.16",
+    "motif": "18 81; 61 81 83; 36 57; 27 38 49"
+  },
+  {
+    "index": 31,
+    "id": "af37_kesifci",
+    "name": "Keşifçi",
+    "profile": "wind jade 1.03 .92",
+    "motif": "14 87; 62 87 84; 34 67 45; 11 17"
+  },
+  {
+    "index": 32,
+    "id": "af37_ates_buyucusu",
+    "name": "Ateş Büyücüsü",
+    "profile": "spire ember .94 1.22",
+    "motif": "22 36 47 38 69 85 81 64 63 53 52 71 61 22"
+  },
+  {
+    "index": 33,
+    "id": "af37_nekromanci",
+    "name": "Nekromancı",
+    "profile": "gate ink .96 1.16",
+    "motif": "22 72 85 69 49 25 22; 35 36; 65 66; 48 68"
+  },
+  {
+    "index": 34,
+    "id": "af37_buz_sovalyesi",
+    "name": "Buz Şövalyesi",
+    "profile": "spire frost .91 1.20",
+    "motif": "52 48 25 75 48 52; 35 33 52 73 75"
+  },
+  {
+    "index": 35,
+    "id": "af37_alev_muhafizi",
+    "name": "Alev Bekçisi",
+    "profile": "horn ember 1.11 1.01",
+    "motif": "23 43 31; 63 73 81; 23 25 49 75 73 23; 45 56 65"
+  },
+  {
+    "index": 36,
+    "id": "af37_golge_buyucusu",
+    "name": "Gece Büyücüsü",
+    "profile": "wind violet .95 1.09",
+    "motif": "24 61 73 53 45 67 88 67 49 27 24"
+  },
+  {
+    "index": 37,
+    "id": "af37_muhendis_nisanci",
+    "name": "Mühendis Nişancı",
+    "profile": "step sky 1.15 .90",
+    "motif": "12 74 93 45 23 12; 46 72; 13 53"
+  },
+  {
+    "index": 38,
+    "id": "af37_dovus_ustasi",
+    "name": "Dövüş Ustası",
+    "profile": "arch bronze .94 1.02",
+    "motif": "18 81; 12 87; 24 46 63 76"
+  },
+  {
+    "index": 39,
+    "id": "af37_iskelet_savasci",
+    "name": "İskelet Savaşçı",
+    "profile": "split pearl .94 1.05",
+    "motif": "12 24 77 89 98 85 36 21 12; 81 91"
+  },
+  {
+    "index": 40,
+    "id": "af37_iskelet_kalkanli",
+    "name": "İskelet Kalkanlı",
+    "profile": "gate pearl 1.11 1.02",
+    "motif": "11 81 85 49 15 11; 29 72; 21 79"
+  },
+  {
+    "index": 41,
+    "id": "af37_ork_savasci",
+    "name": "Ork Savaşçı",
+    "profile": "horn moss 1.17 1.04",
+    "motif": "11 13 35 57 75 93 91; 25 45 56 65 85"
+  },
+  {
+    "index": 42,
+    "id": "af37_kristal_golem",
+    "name": "Kristal Golem",
+    "profile": "prism violet 1.10 1.14",
+    "motif": "51 82 94 77 48 23 51; 51 55 48; 23 55 94"
+  },
+  {
+    "index": 43,
+    "id": "af37_lav_golemi",
+    "name": "Lav Golemi",
+    "profile": "split ember 1.18 .92",
+    "motif": "12 43 34 59; 84 65 73 51; 10 16 46 75 99"
+  },
+  {
+    "index": 44,
+    "id": "af37_ates_elementali",
+    "name": "Ateş Elementali",
+    "profile": "spire ember .85 1.23",
+    "motif": "13 35 46 39 69 85 73 61 56 45 41"
+  },
+  {
+    "index": 45,
+    "id": "af37_buz_elementali",
+    "name": "Buz Elementali",
+    "profile": "prism frost 1.02 1.18",
+    "motif": "32 46 55 42 32; 65 73 85 77 65; 34 18 46 59 63"
+  },
+  {
+    "index": 46,
+    "id": "af37_orman_ruhu",
+    "name": "Orman Ruhu",
+    "profile": "root jade 1.05 1.13",
+    "motif": "49 47 52; 47 24 12 42 52; 47 65 83 62 52"
+  },
+  {
+    "index": 47,
+    "id": "af37_tas_devi",
+    "name": "Taş Devi",
+    "profile": "root stone 1.19 .91",
+    "motif": "11 81 92 97 68 49 17 11; 43 44 64 46 48"
+  },
+  {
+    "index": 48,
+    "id": "af37_ruh_cagirici",
+    "name": "Ruh Çağırıcı",
+    "profile": "gate violet .93 1.14",
+    "motif": "13 33 36 43 61 83 84 73 86 65 48 37 17 13"
+  },
+  {
+    "index": 49,
+    "id": "af37_zehirci",
+    "name": "Zehirci",
+    "profile": "cap moss .96 1.05",
+    "motif": "31 71; 42 62 64 87 78 28 17 44 42; 37 57 67 76"
+  },
+  {
+    "index": 50,
+    "id": "af37_golge_avcisi",
+    "name": "Gölge Avcı",
+    "profile": "wind ink 1.04 1.03",
+    "motif": "13 73 53 48 26 13; 63 84 65 46; 44 51"
+  },
+  {
+    "index": 51,
+    "id": "af37_elit_kadin_savasci",
+    "name": "Elit Kadın Savaşçı",
+    "profile": "wind pearl 1.07 1.14",
+    "motif": "62 41 24 25 47 78; 47 19; 73 83"
+  },
+  {
+    "index": 52,
+    "id": "af37_buz_muhafizi",
+    "name": "Buz Muhafızı",
+    "profile": "targe frost 1.13 1.08",
+    "motif": "21 71 86 49 16 21; 32 53 72; 53 57; 27 76"
+  },
+  {
+    "index": 53,
+    "id": "af37_altin_muhafiz",
+    "name": "Altın Muhafız",
+    "profile": "cap bronze 1.08 1.14",
+    "motif": "12 26 47 67 86 92 72 62 52 42 32 12; 48 69"
+  },
+  {
+    "index": 54,
+    "id": "af37_samuray",
+    "name": "Samuray",
+    "profile": "arch ember .96 1.15",
+    "motif": "72 41 23 28 49; 28 57 85; 58 69"
+  },
+  {
+    "index": 55,
+    "id": "af37_dovus_ustasi_ii",
+    "name": "Mızrak Ustası",
+    "profile": "spire iron .89 1.23",
+    "motif": "51 43 53 63 51; 53 59; 35 75; 29 89"
+  },
+  {
+    "index": 56,
+    "id": "af37_arbaletci",
+    "name": "Arbaletçi",
+    "profile": "step iron 1.12 1.01",
+    "motif": "13 42 73 96; 14 65 83; 76 29; 47 49"
+  },
+  {
+    "index": 57,
+    "id": "af37_alev_silahcisi",
+    "name": "Alev Silahçısı",
+    "profile": "horn ember 1.12 .95",
+    "motif": "19 47 28 76 59; 27 74; 34 82; 14 62"
+  },
+  {
+    "index": 58,
+    "id": "af37_savas_muhendisi",
+    "name": "Savaş Mühendisi",
+    "profile": "step bronze 1.15 1.04",
+    "motif": "31 62 74 94 95 75 67 38 18 17 34 31; 46 46 56 56"
+  }
+]
