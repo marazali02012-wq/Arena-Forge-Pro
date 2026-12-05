@@ -1,0 +1,391 @@
+{
+  "cases": [
+    {
+      "team": "ally",
+      "lane": 1,
+      "width": 740,
+      "mode": "normal",
+      "ticks": 100,
+      "normalReleaseCount": 3,
+      "normalReleaseT": [
+        10.91999999999998,
+        11.999999999999957,
+        13.039999999999935
+      ],
+      "sampledWindHandSpacingPx": [
+        22.254,
+        15.806,
+        13.593,
+        15.821,
+        21.394,
+        15.403,
+        13.906,
+        17.318,
+        21.769,
+        15.523,
+        13.775,
+        17.17
+      ],
+      "frostRelease": null,
+      "frostOrigin": null,
+      "normalDamage": [
+        17,
+        17,
+        17
+      ],
+      "frostDamage": []
+    },
+    {
+      "team": "enemy",
+      "lane": 1,
+      "width": 800,
+      "mode": "normal",
+      "ticks": 100,
+      "normalReleaseCount": 3,
+      "normalReleaseT": [
+        10.91999999999998,
+        11.999999999999957,
+        13.039999999999935
+      ],
+      "sampledWindHandSpacingPx": [
+        22.265,
+        15.818,
+        13.593,
+        15.821,
+        21.399,
+        15.406,
+        13.906,
+        17.318,
+        21.755,
+        15.509,
+        13.775,
+        17.17
+      ],
+      "frostRelease": null,
+      "frostOrigin": null,
+      "normalDamage": [
+        17,
+        17,
+        17
+      ],
+      "frostDamage": []
+    },
+    {
+      "team": "ally",
+      "lane": 0,
+      "width": 740,
+      "mode": "normal",
+      "ticks": 100,
+      "normalReleaseCount": 3,
+      "normalReleaseT": [
+        10.91999999999998,
+        11.999999999999957,
+        13.039999999999935
+      ],
+      "sampledWindHandSpacingPx": [
+        21.376,
+        15.185,
+        13.049,
+        15.188,
+        20.522,
+        14.771,
+        13.35,
+        16.625,
+        20.893,
+        14.898,
+        13.224,
+        16.483
+      ],
+      "frostRelease": null,
+      "frostOrigin": null,
+      "normalDamage": [
+        17,
+        17,
+        17
+      ],
+      "frostDamage": []
+    },
+    {
+      "team": "enemy",
+      "lane": 2,
+      "width": 800,
+      "mode": "normal",
+      "ticks": 100,
+      "normalReleaseCount": 3,
+      "normalReleaseT": [
+        10.91999999999998,
+        11.999999999999957,
+        13.039999999999935
+      ],
+      "sampledWindHandSpacingPx": [
+        23.156,
+        16.451,
+        14.136,
+        16.454,
+        22.255,
+        16.023,
+        14.463,
+        18.01,
+        22.625,
+        16.129,
+        14.326,
+        17.857
+      ],
+      "frostRelease": null,
+      "frostOrigin": null,
+      "normalDamage": [
+        17,
+        17,
+        17
+      ],
+      "frostDamage": []
+    },
+    {
+      "team": "ally",
+      "lane": 1,
+      "width": 740,
+      "mode": "skill",
+      "ticks": 100,
+      "normalReleaseCount": 0,
+      "normalReleaseT": [],
+      "sampledWindHandSpacingPx": [
+        24.452,
+        20.597,
+        15.821,
+        13.878,
+        13.906,
+        15.821
+      ],
+      "frostRelease": 10.399999999999991,
+      "frostOrigin": [
+        300.6354682662902,
+        120.96616132948478
+      ],
+      "normalDamage": [],
+      "frostDamage": [
+        12
+      ]
+    },
+    {
+      "team": "enemy",
+      "lane": 1,
+      "width": 800,
+      "mode": "skill",
+      "ticks": 100,
+      "normalReleaseCount": 0,
+      "normalReleaseT": [],
+      "sampledWindHandSpacingPx": [
+        24.446,
+        20.577,
+        15.803,
+        13.873,
+        13.906,
+        15.821
+      ],
+      "frostRelease": 10.399999999999991,
+      "frostOrigin": [
+        476.4205304204449,
+        121.26856363551539
+      ],
+      "normalDamage": [],
+      "frostDamage": [
+        12
+      ]
+    },
+    {
+      "team": "ally",
+      "lane": 2,
+      "width": 800,
+      "mode": "skill",
+      "ticks": 100,
+      "normalReleaseCount": 0,
+      "normalReleaseT": [],
+      "sampledWindHandSpacingPx": [
+        25.423,
+        21.399,
+        16.435,
+        14.428,
+        14.463,
+        16.454
+      ],
+      "frostRelease": 10.399999999999991,
+      "frostOrigin": [
+        324.28584774487746,
+        169.71459456716227
+      ],
+      "normalDamage": [],
+      "frostDamage": [
+        12
+      ]
+    },
+    {
+      "team": "enemy",
+      "lane": 0,
+      "width": 740,
+      "mode": "skill",
+      "ticks": 100,
+      "normalReleaseCount": 0,
+      "normalReleaseT": [],
+      "sampledWindHandSpacingPx": [
+        23.469,
+        19.758,
+        15.175,
+        13.32,
+        13.35,
+        15.188
+      ],
+      "frostRelease": 10.399999999999991,
+      "frostOrigin": [
+        440.070910254239,
+        72.5201314850336
+      ],
+      "normalDamage": [],
+      "frostDamage": [
+        12
+      ]
+    },
+    {
+      "team": "ally",
+      "lane": 1,
+      "width": 740,
+      "mode": "shield",
+      "ticks": 100,
+      "normalReleaseCount": 3,
+      "normalReleaseT": [
+        10.91999999999998,
+        11.999999999999957,
+        13.039999999999935
+      ],
+      "sampledWindHandSpacingPx": [
+        22.272,
+        15.825,
+        13.593,
+        15.821,
+        21.393,
+        15.401,
+        13.906,
+        17.318,
+        21.75,
+        15.505,
+        13.775,
+        17.17
+      ],
+      "frostRelease": null,
+      "frostOrigin": null,
+      "normalDamage": [
+        0,
+        0,
+        0
+      ],
+      "frostDamage": []
+    },
+    {
+      "team": "enemy",
+      "lane": 1,
+      "width": 740,
+      "mode": "kill",
+      "ticks": 100,
+      "normalReleaseCount": 1,
+      "normalReleaseT": [
+        10.91999999999998
+      ],
+      "sampledWindHandSpacingPx": [
+        22.257,
+        15.809,
+        13.593,
+        15.821
+      ],
+      "frostRelease": null,
+      "frostOrigin": null,
+      "normalDamage": [
+        1
+      ],
+      "frostDamage": []
+    },
+    {
+      "team": "ally",
+      "lane": 1,
+      "width": 740,
+      "mode": "skillshield",
+      "ticks": 100,
+      "normalReleaseCount": 0,
+      "normalReleaseT": [],
+      "sampledWindHandSpacingPx": [
+        24.451,
+        20.594,
+        15.818,
+        13.877,
+        13.906,
+        15.821
+      ],
+      "frostRelease": 10.399999999999991,
+      "frostOrigin": [
+        300.6354682193879,
+        120.96616105588791
+      ],
+      "normalDamage": [],
+      "frostDamage": [
+        0
+      ]
+    },
+    {
+      "team": "enemy",
+      "lane": 1,
+      "width": 740,
+      "mode": "skillkill",
+      "ticks": 100,
+      "normalReleaseCount": 0,
+      "normalReleaseT": [],
+      "sampledWindHandSpacingPx": [
+        24.448,
+        20.583,
+        15.809,
+        13.875,
+        13.906,
+        15.821
+      ],
+      "frostRelease": 10.399999999999991,
+      "frostOrigin": [
+        439.3645291071799,
+        121.26856171252035
+      ],
+      "normalDamage": [],
+      "frostDamage": [
+        1
+      ]
+    },
+    {
+      "team": "ally",
+      "lane": 1,
+      "width": 740,
+      "mode": "cancel",
+      "ticks": 100,
+      "normalReleaseCount": 0,
+      "normalReleaseT": [],
+      "sampledWindHandSpacingPx": [],
+      "frostRelease": null,
+      "frostOrigin": null,
+      "normalDamage": [],
+      "frostDamage": []
+    },
+    {
+      "team": "ally",
+      "lane": 1,
+      "width": 740,
+      "mode": "other",
+      "ticks": 100,
+      "normalReleaseCount": 0,
+      "normalReleaseT": [],
+      "sampledWindHandSpacingPx": [],
+      "frostRelease": null,
+      "frostOrigin": null,
+      "normalDamage": [
+        27,
+        27,
+        27
+      ],
+      "frostDamage": []
+    }
+  ],
+  "pairedTicks": 1400
+}

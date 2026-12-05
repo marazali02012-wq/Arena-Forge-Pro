@@ -1,6 +1,6 @@
 # Arena Forge · 59 minyonun aynı yöntemle görsel denetimi
 
-**Yeni FBX + eşleşen efekt turu:** M01’den tekrar başladı. Önceki 9/59 efekt denetimi ayrı. [M01 normal FBX](../m01-fbx-normal/REPORT.md) ve [Yan Yana çift 3D temas](../m01-fbx-special/REPORT.md) yerelde doğrulandı; yürüyüş/ayak kontrolü açık, M02’ye geçilmedi.
+**Yeni FBX + eşleşen efekt turu:** M01’den tekrar başladı. Önceki 9/59 efekt denetimi ayrı. [M01 normal FBX](../m01-fbx-normal/REPORT.md) ve [Yan Yana çift 3D temas](../m01-fbx-special/REPORT.md) yerelde doğrulandı; yürüyüş/ayak kontrolü açık. Kullanıcı yönüyle M03’e geçildi; M02’nin önceki özel FBX kaydı ayrı.
 
 Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** M01–M09 yerel adayları doğrulandı; sıradaki M10 Kızıl Düellocu. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
 
@@ -15,7 +15,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 |---|---|---|---|---|
 | M01 | Kılıçlı Asker | slash | Yan Yana | Vuruş/özel/giriş yerel; mezar |
 | M02 | Ağır Zırhlı | bash | Çelik Siper | Vuruş/özel/kalkan yerel; giriş ortak, mezar |
-| M03 | Orman Okçusu | bow | Donduran Ok | Normal ve özel ok yerel; giriş ortak, mezar |
+| M03 | Orman Okçusu | bow | Donduran Ok | Normal ve özel gerçek KayKit FBX yay pozu; oklar gerçek yay elinden. Yerel; eski giriş ve mezar aynı |
 | M04 | Sıçrayan Koçbaşı | bash | Koçbaşı İnişi | Özel iniş ve normal kafa darbesi 3D kaynaklı yerel atlas; ortak giriş korundu, mezar |
 | M05 | Alize Bıçaklı | stab | Rüzgâr Kesiği | Onaylı V2 izi, özel rüzgâr teması ve normal hançer yerel; ortak giriş, mezar |
 | M06 | Bulut Dalgıcı | stab | Bulut Dalışı | Onaylı dalış korundu; 3D kaynaklı normal hava izi, ortak giriş ve mezar yerel |
@@ -72,3 +72,6 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M57 | Sedef Pervane | slash | Sedef Saptırması | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M58 | Gece Yırtıcısı | claw | Gölge Çenesi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M59 | Zincir Kıran | thrust | Zincir Kancası | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+
+
+[**M03 gerçek yay FBX adayı**](../m03-fbx-bow/REPORT.md): normal ve özel salış yerel; eski efektler ve mekanik korunur. Sonraki M04.
