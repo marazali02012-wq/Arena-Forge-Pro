@@ -1,0 +1,148 @@
+{
+  "matrix": [
+    {
+      "scenario": "three lanes and two teams",
+      "pairs": 16,
+      "ticks": 864,
+      "normal": 0,
+      "special": 16,
+      "depthLayers": [
+        128,
+        128,
+        0
+      ],
+      "oldClash": 0,
+      "newClash": 0
+    },
+    {
+      "scenario": "normal",
+      "pairs": 8,
+      "ticks": 432,
+      "normal": 16,
+      "special": 0,
+      "depthLayers": [
+        0,
+        0,
+        64
+      ],
+      "oldClash": 0,
+      "newClash": 0
+    },
+    {
+      "scenario": "range",
+      "pairs": 6,
+      "ticks": 228,
+      "normal": 0,
+      "special": 0,
+      "depthLayers": [
+        0,
+        0,
+        0
+      ],
+      "oldClash": 0,
+      "newClash": 0
+    },
+    {
+      "scenario": "stun",
+      "pairs": 6,
+      "ticks": 228,
+      "normal": 0,
+      "special": 0,
+      "depthLayers": [
+        0,
+        0,
+        0
+      ],
+      "oldClash": 0,
+      "newClash": 0
+    },
+    {
+      "scenario": "behind",
+      "pairs": 6,
+      "ticks": 228,
+      "normal": 0,
+      "special": 0,
+      "depthLayers": [
+        0,
+        0,
+        0
+      ],
+      "oldClash": 0,
+      "newClash": 0
+    },
+    {
+      "scenario": "immune",
+      "pairs": 6,
+      "ticks": 228,
+      "normal": 0,
+      "special": 6,
+      "depthLayers": [
+        48,
+        48,
+        0
+      ],
+      "oldClash": 0,
+      "newClash": 0
+    },
+    {
+      "scenario": "blocked",
+      "pairs": 6,
+      "ticks": 228,
+      "normal": 0,
+      "special": 6,
+      "depthLayers": [
+        48,
+        48,
+        0
+      ],
+      "oldClash": 0,
+      "newClash": 0
+    },
+    {
+      "scenario": "shield",
+      "pairs": 6,
+      "ticks": 228,
+      "normal": 0,
+      "special": 6,
+      "depthLayers": [
+        48,
+        48,
+        0
+      ],
+      "oldClash": 0,
+      "newClash": 0
+    },
+    {
+      "scenario": "lite",
+      "pairs": 6,
+      "ticks": 324,
+      "normal": 0,
+      "special": 6,
+      "depthLayers": [
+        0,
+        0,
+        0
+      ],
+      "oldClash": 0,
+      "newClash": 0
+    }
+  ],
+  "totalPairs": 66,
+  "totalTickPairs": 2988,
+  "rigidity": {
+    "originalRigidAxePixels": 3164,
+    "otherVisibleSpritePixelsChanged": 0,
+    "measuredTicks": 2988,
+    "maxLengthErrorSpritePixels": 3.0869200386973716e-06
+  },
+  "entryIdleGrave": {
+    "pairedScenarios": 6,
+    "pairedTicks": 414,
+    "paintCallsAndEngineStateByteEqual": true
+  },
+  "m14Smoke": {
+    "pairedCases": 2,
+    "ticks": 138,
+    "pairedMechanicsEqual": true
+  }
+}

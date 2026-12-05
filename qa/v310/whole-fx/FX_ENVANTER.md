@@ -66,7 +66,7 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 | Dövüş Ustası | Asa Karşılığı | 0 | [Gerçek karşı hamle, asa teması ve okunabilirlik](../m11-fbx-staff/REPORT.md) |
 | İskelet Savaşçı | Son Kemik | 0 | Oynanış örneği bekliyor |
 | İskelet Kalkanlı | Kemik Duvarı | 1 | Oynanış örneği bekliyor |
-| Ork Savaşçı | Omuz Darbesi | 0 | Oynanış örneği bekliyor |
+| Ork Savaşçı | Omuz Darbesi | 0 | [FBX omuz hareketi, kısa 3B taş temasları ve balta; kontrollü gerçek motor](../m15-fbx-orc/REPORT.md) |
 | Kristal Golem | Kristal Kabuk | 0 | Oynanış örneği bekliyor |
 | Lav Golemi | Lav Havuzu | 1 | Oynanış örneği bekliyor |
 | Ateş Elementali | Alev Dalgası | 1 | Oynanış örneği bekliyor |
