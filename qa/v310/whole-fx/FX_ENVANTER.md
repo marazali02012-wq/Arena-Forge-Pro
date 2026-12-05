@@ -1,0 +1,122 @@
+# Arena Forge Pro · Oyunun tamamı için görsel efekt envanteri
+
+Kaynak: gerçek Chromium kayıtları. 59 aktif kart, 5 kahramanın 25 büyüsü ve 10 ana arena görsel anahtarı. Bu sayılar kaynak keşfidir; hepsi maç testinden geçmiş değildir. Test dalı; fiziksel Android, Play ve canlı ayrı.
+
+## Kapsam
+
+| Aile | Kapsam ve durum |
+|---|---|
+| Kartlar | Her kartta doğma, normal saldırı/atış, isabet, hasar tepkisi, özel hazırlık/temas/toparlanma ve ölüm. Aşağıdaki 59 satır ayrı kabul ister. |
+| Büyüler | Hazırlık uyarısı, yol/mermi, alan çizimi, temas, kalıcı iz ve yedek çizici; seviye varyantları. 25 ayrı satır aşağıda. |
+| Ortak durumlar | Emici kalkan, bağışıklık, yavaşlatma, güçlendirme, büyüme, zayıflatma, donma, sersemleme, kök, ateş/zehir, şifa, engelleme, yansıtma, diken, kaçınma; her biri ayrı okunmalı. |
+| Vuruş ve görsel yığılma | Kritik, element teması, beyaz flaş, hasar sayılarının yüzleri örtmesi; etkinin tarafı ve şiddeti. Yoğun savaş açık. |
+| Bosslar | Kolosus, Örümcek Kraliçe, lonca bossu, sefer/kule bossları: giriş, hedef uyarısı, saldırı alanı, faz ve ölüm. Açık. |
+| Portallar | İki takımda giriş halkası, portal kalkanı, hasar, onarım, yıkılma, normal ve yedek çizim. Birim kalkanından ayrı, açık. |
+| Saha ve çevre | Her arena, parçacık, ışık, geçit ve arka plan; ekran sınırı ve büyü alanları. 10 görsel anahtar kayıtta; Echo ve mod özel yolları dahil denetim açık. |
+| Oyun modları | Arena, Bayrak, Yankı, Kolosus (solo/2v2), Doruk Kulesi, Hikâye Seferi, Gökyüzü, Son Kahraman Ayakta, Lonca Bossu, etkinlik ve eğitim. Tam maç ve alt mod koşumları açık. |
+| Ekran geri bildirimi | Kart koyma, büyü hedefleme, sayaç/uzatma, zafer/yenilgi, ödül/bildirim ve maç dışı görsel geri bildirim. Giriş ve HUD yerleşimi korunur. |
+| Düşük cihaz | Görsel fallback, düşük güçte yoğun maç ve kare süresi. Fiziksel Android açık. |
+
+Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kareler, doğru zaman/mesafe, değişmeyen oyun hasarı/ödülü, ters kaynak denetimi ve uzak commit. Başarılı mevcut VFX korunur; kullanılmayan yedek kod aktif sorun sayılmaz.
+
+## 59 aktif minyon
+
+| Minyon | Özel hareket | Atlas girdisi | Yerel kapsam |
+|---|---|---:|---|
+| Büyücü | Büyü Mührü | 1 | Oynanış örneği bekliyor |
+| Alize Bıçaklı | Rüzgâr Kesiği | 0 | Oynanış örneği bekliyor |
+| Ayaz Kalkanlısı | Ayaz Kabuğu | 0 | Oynanış örneği bekliyor |
+| Bulut Dalgıcı | Bulut Dalışı | 1 | Oynanış örneği bekliyor |
+| Buz Zurnacısı | Ayaz Ezgisi | 1 | Oynanış örneği bekliyor |
+| Donuk Mızrakçı | Delen Buz Mızrağı | 2 | Oynanış örneği bekliyor |
+| El Arabalı Topçu | Ağır Top Atışı | 1 | Oynanış örneği bekliyor |
+| Fırtına Bağlayıcı | Zincir Yıldırım | 0 | Oynanış örneği bekliyor |
+| Gece Yırtıcısı | Gölge Çenesi | 1 | Oynanış örneği bekliyor |
+| Kapı Ustası | Kapı Tamiri | 1 | Oynanış örneği bekliyor |
+| Kar Fenercisi | Kar Feneri | 0 | Oynanış örneği bekliyor |
+| Kehribar Şövalye | Kehribar Muhafaza | 1 | Oynanış örneği bekliyor |
+| Kırağı Dokuyucusu | Kırağı Düğümü | 1 | Oynanış örneği bekliyor |
+| Kırık Kuklacı | Kırık İp | 1 | Oynanış örneği bekliyor |
+| Kırık Saat Efendisi | Kırık Saat Alanı | 1 | Oynanış örneği bekliyor |
+| Kök Titanı | Kök Kuşatması | 1 | Oynanış örneği bekliyor |
+| Kutup Kırıcısı | Kutup Çatlağı | 0 | Oynanış örneği bekliyor |
+| Mantar Davulcusu | Spor Ritmi | 1 | Oynanış örneği bekliyor |
+| Ocak Dövücüsü | Ocak Kıvılcımı | 0 | Oynanış örneği bekliyor |
+| Sedef Pervane | Sedef Saptırması | 1 | Oynanış örneği bekliyor |
+| Sıçrayan Koçbaşı | Koçbaşı İnişi | 0 | Oynanış örneği bekliyor |
+| Toprak Yarıcı | Toprak Çıkışı | 0 | Oynanış örneği bekliyor |
+| Zincir Kıran | Zincir Kancası | 0 | Oynanış örneği bekliyor |
+| Kılıçlı Asker | Yan Yana | 0 | Yan Yana adayı test edildi; kalan görsel kontroller açık |
+| Orman Okçusu | Donduran Ok | 1 | Oynanış örneği bekliyor |
+| Gölge Suikastçı | Gölge Kesiği | 0 | Oynanış örneği bekliyor |
+| Mavi Büyücü | İkiz Kıvılcım | 1 | Oynanış örneği bekliyor |
+| Işık Şifacısı | İlk Işık | 0 | Oynanış örneği bekliyor |
+| Cüce Savaşçı | Kısa Çekiç | 1 | Oynanış örneği bekliyor |
+| Ağır Zırhlı | Çelik Siper | 1 | Çelik Siper ve düşük darbe adayı test edildi; kalan görsel kontroller açık |
+| Kızıl Düellocu | Düello İmzası | 1 | Oynanış örneği bekliyor |
+| Keşifçi | İz Oku | 0 | Oynanış örneği bekliyor |
+| Ateş Büyücüsü | Kor Çemberi | 1 | Oynanış örneği bekliyor |
+| Nekromancı | Ruh Payı | 1 | Oynanış örneği bekliyor |
+| Buz Şövalyesi | Kar Hattı | 1 | Oynanış örneği bekliyor |
+| Alev Bekçisi | Köz Zırhı | 0 | Oynanış örneği bekliyor |
+| Gece Büyücüsü | Kesilen Soluk | 0 | Oynanış örneği bekliyor |
+| Mühendis Nişancı | Zırh Delen Mermi | 1 | Oynanış örneği bekliyor |
+| Dövüş Ustası | Asa Karşılığı | 0 | Oynanış örneği bekliyor |
+| İskelet Savaşçı | Son Kemik | 0 | Oynanış örneği bekliyor |
+| İskelet Kalkanlı | Kemik Duvarı | 1 | Oynanış örneği bekliyor |
+| Ork Savaşçı | Omuz Darbesi | 0 | Oynanış örneği bekliyor |
+| Kristal Golem | Kristal Kabuk | 0 | Oynanış örneği bekliyor |
+| Lav Golemi | Lav Havuzu | 1 | Oynanış örneği bekliyor |
+| Ateş Elementali | Alev Dalgası | 1 | Oynanış örneği bekliyor |
+| Buz Elementali | Kırılgan Buz | 1 | Oynanış örneği bekliyor |
+| Orman Ruhu | Taze Filiz | 0 | Oynanış örneği bekliyor |
+| Taş Devi | Yer Sarsıntısı | 0 | Oynanış örneği bekliyor |
+| Ruh Çağırıcı | Ruh Askerleri | 0 | Oynanış örneği bekliyor |
+| Zehirci | Zehir Şişesi | 0 | Oynanış örneği bekliyor |
+| Gölge Avcı | Yaranın Peşinde | 0 | Oynanış örneği bekliyor |
+| Elit Kadın Savaşçı | Orak Geçidi | 0 | Oynanış örneği bekliyor |
+| Buz Muhafızı | Buz Siperi | 1 | Oynanış örneği bekliyor |
+| Altın Muhafız | Altın Nöbet | 1 | Oynanış örneği bekliyor |
+| Samuray | Karşı Kesik | 1 | Oynanış örneği bekliyor |
+| Mızrak Ustası | İkinci Basış | 0 | Oynanış örneği bekliyor |
+| Arbaletçi | Çifte Nişan | 1 | Oynanış örneği bekliyor |
+| Alev Silahçısı | Köz Yelpazesi | 0 | Oynanış örneği bekliyor |
+| Savaş Mühendisi | Patlayıcı Mermi | 2 | Oynanış örneği bekliyor |
+
+## 25 aktif büyü
+
+| Kahraman | Büyü | Çizim | Yerel kapsam |
+|---|---|---|---|
+| Korvayn | Kızıl Kuyruk | meteor | Oynanış örneği bekliyor |
+| Korvayn | Kor Yemini | buff | Güçlendirme göstergesi geçti; diğer aşamalar açık |
+| Korvayn | Kül Çemberi | zone | Oynanış örneği bekliyor |
+| Korvayn | Alev Geri Tepmesi | wave | Oynanış örneği bekliyor |
+| Korvayn | Can Külleşmesi | curse | Oynanış örneği bekliyor |
+| Vaelor | Fırtına Tokmağı | bolt | Oynanış örneği bekliyor |
+| Vaelor | Rüzgâr Siperi | shield | Oynanış örneği bekliyor |
+| Vaelor | Gök Yarığı | wave | Oynanış örneği bekliyor |
+| Vaelor | Gök Zırhı | shield | Ortak emici kalkan iki alıcıda yerel testte doğrulandı; portal ayrı |
+| Vaelor | Fırtına Siperi | shield | Oynanış örneği bekliyor |
+| Theryn | Yeşil Şifa | heal | Oynanış örneği bekliyor |
+| Theryn | Dallanan Şimşek | chain | Oynanış örneği bekliyor |
+| Theryn | Kök Bereketi | buff | Oynanış örneği bekliyor |
+| Theryn | Kök Çekimi | vortex | Oynanış örneği bekliyor |
+| Theryn | Kök Sarsıntısı | stone | Oynanış örneği bekliyor |
+| Elyvara | Ayaz Soluğu | ice | Oynanış örneği bekliyor |
+| Elyvara | Kırağı İğneleri | ice | Oynanış örneği bekliyor |
+| Elyvara | Buz Çatlağı | ice | Lv4 yavaşlatma göstergesi geçti; diğer aşamalar açık |
+| Elyvara | Kış Barikatı | ice | Oynanış örneği bekliyor |
+| Elyvara | Sonsuz Ayaz | ice | Oynanış örneği bekliyor |
+| Saelith | Gölge Dikilitaşı | stone | Oynanış örneği bekliyor |
+| Saelith | Gölgeli Kudret | grow | Büyüme ve güçlendirme göstergesi geçti; diğer aşamalar açık |
+| Saelith | Gece Kanadı | wave | Oynanış örneği bekliyor |
+| Saelith | Karanlık Boynuz | stone | Oynanış örneği bekliyor |
+| Saelith | Karanlık Yankı | summon | Oynanış örneği bekliyor |
+
+## Çalışma zamanı kayıtları
+
+- Ana arena anahtarları (10): aftower0, aftower1, aftower2, aftower3, aftower4, afboss0, afboss1, afboss2, afboss3, afboss4.
+- Minyon efekt kayıtları: 24 hazırlık/durum ve 40 çizici anahtarı. Boş bırakılan eski efektler JSON içinde noop olarak işaretli. Bunlar kart sayısı değildir.
+- Çizici aileleri: hit, death, portal, spell, shot, power, draw, clear, stats, travel, resolved, pulse, spear, portalShield, barrier, ready.
+- whole-fx-registry.json gerçek çalıştırılan kaynaktan; inventory.cjs ağsız yerel Chromium denetiminden.
+- Etkin kartlar içinde 32 karta bağlı 34 atlas girişi var. Diğer kartlar ortak veya farklı çizici kullanabilir; atlas sayımı görsel onay değildir.

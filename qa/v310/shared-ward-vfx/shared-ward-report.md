@@ -1,0 +1,8 @@
+# Arena Forge Pro · ortak emici kalkan çemberi
+
+- Taban: test dalında fbdb6a6dcf839de85df6ff6b8c17d1196f8dbe8c / HTML SHA-256 6ef746abd4820b6129a7372b1780697c899a4b02a5b6a82ab3288bef4efa640f. Aday HTML SHA-256 41926fad6c64f0a6ef54f20f8c533fdee3d766c8820bf111b821651f5113e2bc. Orijinal 105×94 şeffaf WebP SHA-256 0bb2ba4a208e217e47d18390f4957cc51b481c36558a3b7211f21639d0a8fa99.
+- Aynı açık mavi oval bütün emici kalkanlı birimleri çevreliyordu. Yeni gösterge küçük kehribar zırh plakası, gövdeyi veya yüzü kapatmıyor. M02'nin daha önceki mavi görünümü öncelikli ve değişmedi. Portal kalkanı başka çizicide; bu yamada değiştirilmedi. Hiç yüklenmeyen resim eski çembere geri düşer.
+- Gerçek Gök Zırhı ve gerçek M02 Çelik Siper, 740×360 ağsız yerel Chromium. İki karşılaştırmalı koşu, her sürümde 446 adım. Gök Zırhı iki hedefte 45 emme, 8 sn süre ve 18 sn bekleme. Bir hedefin kalkanı hasarda sıfırlanınca işaret sadece onda kayboldu, diğerinin sürdü. En fazla iki eski çember yerine iki yeni görüntü çizildi. M02'de mevcut iki mavi plaka çizilmeye devam etti; kehribar işareti hiç çizilmedi. Hasar, HP, emme, konum, süre ve diğer çizici verileri eşit.
+- Oyun dosyaları test adayı olarak türetiliyor; orijinal sprite, diğer büyü gösterimi, aktif/ana dal, canlı ve Play değişmedi. Fiziksel Android ve çevrim içi açık.
+- Sonraki kapsam: FX_ENVANTER.md tüm oyun ana tablosudur. Portal kalkanına ayrıca bak; sonra donma/kök ve savunma. Her kart/büyü/mod için kaynağı bilmekle oyunda test etmeyi ayır.
+- Yeniden üretim: durum adayı HTML üstüne python3 patch-shared-ward.py status.html shared-ward.html; iki HTML için ward-test.cjs ile whole-prev/whole-next, sonra compare-ward.py. Geri dönüş son yamayı atlamak.

@@ -1,0 +1,62 @@
+[
+  {
+    "mode": "generic",
+    "cast": {
+      "name": "G\u00f6k Z\u0131rh\u0131",
+      "t": 10.2,
+      "cool": 18
+    },
+    "ticks": 223,
+    "oldPeakCyan": 2,
+    "newPeakCyan": 0,
+    "newPeakArt": 2,
+    "existingSteelWardPeak": 0,
+    "afterDamageActor": {
+      "uid": 1,
+      "x": 0.5,
+      "hp": 236,
+      "dr": 0,
+      "drUntil": 0,
+      "absorb": 0,
+      "absorbUntil": 18.199999999999996
+    },
+    "afterDamageAlly": {
+      "uid": 6,
+      "x": 0.41000000000000003,
+      "hp": 112,
+      "dr": 0,
+      "drUntil": 0,
+      "absorb": 45,
+      "absorbUntil": 18.199999999999996
+    },
+    "sameMechanics": true
+  },
+  {
+    "mode": "m02",
+    "cast": null,
+    "ticks": 223,
+    "oldPeakCyan": 0,
+    "newPeakCyan": 0,
+    "newPeakArt": 0,
+    "existingSteelWardPeak": 2,
+    "afterDamageActor": {
+      "uid": 1,
+      "x": 0.5,
+      "hp": 258,
+      "dr": 0.4,
+      "drUntil": 14.799999999999983,
+      "absorb": 31,
+      "absorbUntil": 14.799999999999983
+    },
+    "afterDamageAlly": {
+      "uid": 6,
+      "x": 0.41000000000000003,
+      "hp": 112,
+      "dr": 0.22,
+      "drUntil": 14.799999999999983,
+      "absorb": 9,
+      "absorbUntil": 14.799999999999983
+    },
+    "sameMechanics": true
+  }
+]

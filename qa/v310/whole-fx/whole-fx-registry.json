@@ -1,0 +1,1384 @@
+{
+  "cards": [
+    {
+      "id": "mage",
+      "name": "Büyücü",
+      "ability": "Büyü Mührü",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 29,
+          "an": "ground",
+          "at": "tgt",
+          "when": "impact",
+          "w": 1.8,
+          "life": 1
+        }
+      ]
+    },
+    {
+      "id": "afn_alize_bicakli",
+      "name": "Alize Bıçaklı",
+      "ability": "Rüzgâr Kesiği",
+      "visual": null,
+      "sheets": []
+    },
+    {
+      "id": "afn_ayaz_kalkanlisi",
+      "name": "Ayaz Kalkanlısı",
+      "ability": "Ayaz Kabuğu",
+      "visual": null,
+      "sheets": []
+    },
+    {
+      "id": "afn_bulut_dalgici",
+      "name": "Bulut Dalgıcı",
+      "ability": "Bulut Dalışı",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 12,
+          "an": "ground",
+          "at": "tgt",
+          "when": "impact",
+          "w": 1.8,
+          "life": 0.8,
+          "dir": 1
+        }
+      ]
+    },
+    {
+      "id": "afn_buz_zurnacisi",
+      "name": "Buz Zurnacısı",
+      "ability": "Ayaz Ezgisi",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 17,
+          "an": "flat",
+          "at": "self",
+          "when": "impact",
+          "w": 2.2,
+          "life": 1.1
+        }
+      ]
+    },
+    {
+      "id": "afn_donuk_mizrakci",
+      "name": "Donuk Mızrakçı",
+      "ability": "Delen Buz Mızrağı",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 19,
+          "an": "line",
+          "at": "tgt",
+          "when": "cast",
+          "w": 0,
+          "life": 0.56,
+          "dir": 1
+        },
+        {
+          "s": 32,
+          "an": "ground",
+          "at": "tgt",
+          "when": "impact",
+          "w": 1.4,
+          "life": 0.9
+        }
+      ]
+    },
+    {
+      "id": "afn_el_arabali_topcu",
+      "name": "El Arabalı Topçu",
+      "ability": "Ağır Top Atışı",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 10,
+          "an": "line",
+          "at": "tgt",
+          "when": "cast",
+          "w": 0,
+          "life": 0.7,
+          "dir": 1
+        }
+      ]
+    },
+    {
+      "id": "afn_firtina_baglayici",
+      "name": "Fırtına Bağlayıcı",
+      "ability": "Zincir Yıldırım",
+      "visual": {
+        "wind": "storm_charge",
+        "cast": "storm_charge",
+        "rec": null
+      },
+      "sheets": []
+    },
+    {
+      "id": "afn_gece_yirticisi",
+      "name": "Gece Yırtıcısı",
+      "ability": "Gölge Çenesi",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 16,
+          "an": "ground",
+          "at": "jaw",
+          "when": "impact",
+          "w": 1.6,
+          "life": 0.8
+        }
+      ]
+    },
+    {
+      "id": "afn_kapi_ustasi",
+      "name": "Kapı Ustası",
+      "ability": "Kapı Tamiri",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 2,
+          "an": "center",
+          "at": "tgt",
+          "when": "impact",
+          "w": 1.15,
+          "life": 1.1
+        }
+      ]
+    },
+    {
+      "id": "afn_kar_fenercisi",
+      "name": "Kar Fenercisi",
+      "ability": "Kar Feneri",
+      "visual": null,
+      "sheets": []
+    },
+    {
+      "id": "afn_kehribar_sovalye",
+      "name": "Kehribar Şövalye",
+      "ability": "Kehribar Muhafaza",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 6,
+          "an": "center",
+          "at": "self",
+          "when": "impact",
+          "w": 1.45,
+          "life": 1.2
+        }
+      ]
+    },
+    {
+      "id": "afn_kiragi_dokuyucusu",
+      "name": "Kırağı Dokuyucusu",
+      "ability": "Kırağı Düğümü",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 27,
+          "an": "center",
+          "at": "tgt",
+          "when": "impact",
+          "w": 1.3,
+          "life": 1
+        }
+      ]
+    },
+    {
+      "id": "afn_kirik_kuklaci",
+      "name": "Kırık Kuklacı",
+      "ability": "Kırık İp",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 28,
+          "an": "over",
+          "at": "tgt",
+          "when": "impact",
+          "w": 1.25,
+          "life": 1
+        }
+      ]
+    },
+    {
+      "id": "afn_kirik_saat_efendisi",
+      "name": "Kırık Saat Efendisi",
+      "ability": "Kırık Saat Alanı",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 18,
+          "an": "center",
+          "at": "tgt",
+          "when": "impact",
+          "w": 1.4,
+          "life": 1
+        }
+      ]
+    },
+    {
+      "id": "afn_kok_titani",
+      "name": "Kök Titanı",
+      "ability": "Kök Kuşatması",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 30,
+          "an": "ground",
+          "at": "tgt",
+          "when": "impact",
+          "w": 1.7,
+          "life": 1.1
+        }
+      ]
+    },
+    {
+      "id": "afn_kutup_kiricisi",
+      "name": "Kutup Kırıcısı",
+      "ability": "Kutup Çatlağı",
+      "visual": null,
+      "sheets": []
+    },
+    {
+      "id": "afn_mantar_davulcusu",
+      "name": "Mantar Davulcusu",
+      "ability": "Spor Ritmi",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 34,
+          "an": "ground",
+          "at": "beat",
+          "when": "impact",
+          "w": 1.9,
+          "life": 1.2
+        }
+      ]
+    },
+    {
+      "id": "afn_ocak_dovucusu",
+      "name": "Ocak Dövücüsü",
+      "ability": "Ocak Kıvılcımı",
+      "visual": null,
+      "sheets": []
+    },
+    {
+      "id": "afn_sedef_pervane",
+      "name": "Sedef Pervane",
+      "ability": "Sedef Saptırması",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 31,
+          "an": "center",
+          "at": "body",
+          "when": "cast",
+          "w": 1.4,
+          "life": 0.9,
+          "dir": 1
+        }
+      ]
+    },
+    {
+      "id": "afn_sicrayan_kocbasi",
+      "name": "Sıçrayan Koçbaşı",
+      "ability": "Koçbaşı İnişi",
+      "visual": null,
+      "sheets": []
+    },
+    {
+      "id": "afn_toprak_yarici",
+      "name": "Toprak Yarıcı",
+      "ability": "Toprak Çıkışı",
+      "visual": null,
+      "sheets": []
+    },
+    {
+      "id": "afn_zincir_kiran",
+      "name": "Zincir Kıran",
+      "ability": "Zincir Kancası",
+      "visual": null,
+      "sheets": []
+    },
+    {
+      "id": "af37_kilicli_asker",
+      "name": "Kılıçlı Asker",
+      "ability": "Yan Yana",
+      "visual": null,
+      "sheets": []
+    },
+    {
+      "id": "af37_orman_okcu",
+      "name": "Orman Okçusu",
+      "ability": "Donduran Ok",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 20,
+          "an": "center",
+          "at": "tgt",
+          "when": "impact",
+          "w": 1.2,
+          "life": 0.8
+        }
+      ]
+    },
+    {
+      "id": "af37_golge_suikastci",
+      "name": "Gölge Suikastçı",
+      "ability": "Gölge Kesiği",
+      "visual": {
+        "wind": "shadow_crouch",
+        "cast": null,
+        "rec": null
+      },
+      "sheets": []
+    },
+    {
+      "id": "af37_mavi_buyucu",
+      "name": "Mavi Büyücü",
+      "ability": "İkiz Kıvılcım",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 21,
+          "an": "center",
+          "at": "tgt",
+          "when": "impact",
+          "w": 1.25,
+          "life": 0.8
+        }
+      ]
+    },
+    {
+      "id": "af37_isik_sifacisi",
+      "name": "Işık Şifacısı",
+      "ability": "İlk Işık",
+      "visual": {
+        "wind": "sun_staff",
+        "cast": null,
+        "rec": null
+      },
+      "sheets": []
+    },
+    {
+      "id": "af37_cuce_savasci",
+      "name": "Cüce Savaşçı",
+      "ability": "Kısa Çekiç",
+      "visual": {
+        "wind": "hammer_raise",
+        "cast": null,
+        "rec": null
+      },
+      "sheets": [
+        {
+          "s": 8,
+          "an": "ground",
+          "at": "tgt",
+          "when": "impact",
+          "w": 1.8,
+          "life": 0.85
+        }
+      ]
+    },
+    {
+      "id": "af37_agir_zirhli",
+      "name": "Ağır Zırhlı",
+      "ability": "Çelik Siper",
+      "visual": {
+        "wind": "steel_brace",
+        "cast": "steel_brace",
+        "rec": null
+      },
+      "sheets": [
+        {
+          "s": 1,
+          "an": "ground",
+          "at": "tgt",
+          "when": "impact",
+          "w": 1.6,
+          "life": 0.9
+        }
+      ]
+    },
+    {
+      "id": "af37_kizil_duellocu",
+      "name": "Kızıl Düellocu",
+      "ability": "Düello İmzası",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 7,
+          "an": "center",
+          "at": "tgt",
+          "when": "impact",
+          "w": 1.35,
+          "life": 0.75
+        }
+      ]
+    },
+    {
+      "id": "af37_kesifci",
+      "name": "Keşifçi",
+      "ability": "İz Oku",
+      "visual": null,
+      "sheets": []
+    },
+    {
+      "id": "af37_ates_buyucusu",
+      "name": "Ateş Büyücüsü",
+      "ability": "Kor Çemberi",
+      "visual": {
+        "wind": "fire_orb",
+        "cast": null,
+        "rec": null
+      },
+      "sheets": [
+        {
+          "s": 4,
+          "an": "ground",
+          "at": "tgt",
+          "when": "impact",
+          "w": 2,
+          "life": 1
+        }
+      ]
+    },
+    {
+      "id": "af37_nekromanci",
+      "name": "Nekromancı",
+      "ability": "Ruh Payı",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 0,
+          "an": "ground",
+          "at": "self",
+          "when": "impact",
+          "w": 1.7,
+          "life": 1
+        }
+      ]
+    },
+    {
+      "id": "af37_buz_sovalyesi",
+      "name": "Buz Şövalyesi",
+      "ability": "Kar Hattı",
+      "visual": {
+        "wind": "frost_blade",
+        "cast": "frost_blade",
+        "rec": null
+      },
+      "sheets": [
+        {
+          "s": 25,
+          "an": "ground",
+          "at": "front",
+          "when": "impact",
+          "w": 2.4,
+          "life": 1,
+          "dir": 1
+        }
+      ]
+    },
+    {
+      "id": "af37_alev_muhafizi",
+      "name": "Alev Bekçisi",
+      "ability": "Köz Zırhı",
+      "visual": {
+        "wind": "ember_gather",
+        "cast": "ember_gather",
+        "rec": null
+      },
+      "sheets": []
+    },
+    {
+      "id": "af37_golge_buyucusu",
+      "name": "Gece Büyücüsü",
+      "ability": "Kesilen Soluk",
+      "visual": {
+        "wind": "void_gather",
+        "cast": null,
+        "rec": null
+      },
+      "sheets": []
+    },
+    {
+      "id": "af37_muhendis_nisanci",
+      "name": "Mühendis Nişancı",
+      "ability": "Zırh Delen Mermi",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 13,
+          "an": "line",
+          "at": "tgt",
+          "when": "cast",
+          "w": 0,
+          "life": 0.6,
+          "dir": 1
+        }
+      ]
+    },
+    {
+      "id": "af37_dovus_ustasi",
+      "name": "Dövüş Ustası",
+      "ability": "Asa Karşılığı",
+      "visual": {
+        "wind": "parry_stance",
+        "cast": null,
+        "rec": null
+      },
+      "sheets": []
+    },
+    {
+      "id": "af37_iskelet_savasci",
+      "name": "İskelet Savaşçı",
+      "ability": "Son Kemik",
+      "visual": null,
+      "sheets": []
+    },
+    {
+      "id": "af37_iskelet_kalkanli",
+      "name": "İskelet Kalkanlı",
+      "ability": "Kemik Duvarı",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 11,
+          "an": "ground",
+          "at": "self",
+          "when": "impact",
+          "w": 1.55,
+          "life": 1.4
+        }
+      ]
+    },
+    {
+      "id": "af37_ork_savasci",
+      "name": "Ork Savaşçı",
+      "ability": "Omuz Darbesi",
+      "visual": null,
+      "sheets": []
+    },
+    {
+      "id": "af37_kristal_golem",
+      "name": "Kristal Golem",
+      "ability": "Kristal Kabuk",
+      "visual": null,
+      "sheets": []
+    },
+    {
+      "id": "af37_lav_golemi",
+      "name": "Lav Golemi",
+      "ability": "Lav Havuzu",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 24,
+          "an": "ground",
+          "at": "tgt",
+          "when": "impact",
+          "w": 2,
+          "life": 3
+        }
+      ]
+    },
+    {
+      "id": "af37_ates_elementali",
+      "name": "Ateş Elementali",
+      "ability": "Alev Dalgası",
+      "visual": {
+        "wind": "core_flare",
+        "cast": "core_flare",
+        "rec": null
+      },
+      "sheets": [
+        {
+          "s": 5,
+          "an": "ground",
+          "at": "front",
+          "when": "impact",
+          "w": 2.3,
+          "life": 1,
+          "dir": 1
+        }
+      ]
+    },
+    {
+      "id": "af37_buz_elementali",
+      "name": "Buz Elementali",
+      "ability": "Kırılgan Buz",
+      "visual": {
+        "wind": "frost_gather",
+        "cast": null,
+        "rec": null
+      },
+      "sheets": [
+        {
+          "s": 23,
+          "an": "ground",
+          "at": "tgt",
+          "when": "impact",
+          "w": 1.35,
+          "life": 1
+        }
+      ]
+    },
+    {
+      "id": "af37_orman_ruhu",
+      "name": "Orman Ruhu",
+      "ability": "Taze Filiz",
+      "visual": {
+        "wind": "forest_call",
+        "cast": "forest_call",
+        "rec": null
+      },
+      "sheets": []
+    },
+    {
+      "id": "af37_tas_devi",
+      "name": "Taş Devi",
+      "ability": "Yer Sarsıntısı",
+      "visual": null,
+      "sheets": []
+    },
+    {
+      "id": "af37_ruh_cagirici",
+      "name": "Ruh Çağırıcı",
+      "ability": "Ruh Askerleri",
+      "visual": null,
+      "sheets": []
+    },
+    {
+      "id": "af37_zehirci",
+      "name": "Zehirci",
+      "ability": "Zehir Şişesi",
+      "visual": null,
+      "sheets": []
+    },
+    {
+      "id": "af37_golge_avcisi",
+      "name": "Gölge Avcı",
+      "ability": "Yaranın Peşinde",
+      "visual": {
+        "wind": "shadow_crouch",
+        "cast": null,
+        "rec": null
+      },
+      "sheets": []
+    },
+    {
+      "id": "af37_elit_kadin_savasci",
+      "name": "Elit Kadın Savaşçı",
+      "ability": "Orak Geçidi",
+      "visual": {
+        "wind": "axe_wind",
+        "cast": null,
+        "rec": null
+      },
+      "sheets": []
+    },
+    {
+      "id": "af37_buz_muhafizi",
+      "name": "Buz Muhafızı",
+      "ability": "Buz Siperi",
+      "visual": {
+        "wind": "frost_blade",
+        "cast": "frost_blade",
+        "rec": null
+      },
+      "sheets": [
+        {
+          "s": 22,
+          "an": "ground",
+          "at": "self",
+          "when": "impact",
+          "w": 1.75,
+          "life": 1.5
+        }
+      ]
+    },
+    {
+      "id": "af37_altin_muhafiz",
+      "name": "Altın Muhafız",
+      "ability": "Altın Nöbet",
+      "visual": {
+        "wind": "gold_pillar",
+        "cast": "gold_link",
+        "rec": null
+      },
+      "sheets": [
+        {
+          "s": 26,
+          "an": "center",
+          "at": "tgt",
+          "when": "impact",
+          "w": 1.45,
+          "life": 1.2
+        }
+      ]
+    },
+    {
+      "id": "af37_samuray",
+      "name": "Samuray",
+      "ability": "Karşı Kesik",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 15,
+          "an": "center",
+          "at": "self",
+          "when": "impact",
+          "w": 1.5,
+          "life": 0.9,
+          "dir": 1
+        }
+      ]
+    },
+    {
+      "id": "af37_dovus_ustasi_ii",
+      "name": "Mızrak Ustası",
+      "ability": "İkinci Basış",
+      "visual": {
+        "wind": "spear_draw",
+        "cast": null,
+        "rec": null
+      },
+      "sheets": []
+    },
+    {
+      "id": "af37_arbaletci",
+      "name": "Arbaletçi",
+      "ability": "Çifte Nişan",
+      "visual": {
+        "wind": "aim_line",
+        "cast": null,
+        "rec": null
+      },
+      "sheets": [
+        {
+          "s": 14,
+          "an": "line",
+          "at": "tgt",
+          "when": "cast",
+          "w": 0,
+          "life": 0.6,
+          "dir": 1
+        }
+      ]
+    },
+    {
+      "id": "af37_alev_silahcisi",
+      "name": "Alev Silahçısı",
+      "ability": "Köz Yelpazesi",
+      "visual": {
+        "wind": "blaster_charge",
+        "cast": "flame_cone",
+        "rec": null
+      },
+      "sheets": []
+    },
+    {
+      "id": "af37_savas_muhendisi",
+      "name": "Savaş Mühendisi",
+      "ability": "Patlayıcı Mermi",
+      "visual": null,
+      "sheets": [
+        {
+          "s": 3,
+          "an": "line",
+          "at": "tgt",
+          "when": "cast",
+          "w": 0,
+          "life": 0.55,
+          "dir": 1
+        },
+        {
+          "s": 33,
+          "an": "ground",
+          "at": "land",
+          "when": "impact",
+          "w": 1.5,
+          "life": 0.8,
+          "dir": 1
+        }
+      ]
+    }
+  ],
+  "heroes": [
+    {
+      "id": "ruul",
+      "name": "Korvayn",
+      "spells": [
+        {
+          "id": "ru_lava",
+          "name": "Kızıl Kuyruk",
+          "visual": "meteor",
+          "aim": "point",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "ru_spirit",
+          "name": "Kor Yemini",
+          "visual": "buff",
+          "aim": "lane",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "ru_wall",
+          "name": "Kül Çemberi",
+          "visual": "zone",
+          "aim": "point",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "ru_wave",
+          "name": "Alev Geri Tepmesi",
+          "visual": "wave",
+          "aim": "portal",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "ru_ash",
+          "name": "Can Külleşmesi",
+          "visual": "curse",
+          "aim": "lane",
+          "upgrades": [
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "valen",
+      "name": "Vaelor",
+      "spells": [
+        {
+          "id": "va_bolt",
+          "name": "Fırtına Tokmağı",
+          "visual": "bolt",
+          "aim": "lane",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "va_storm",
+          "name": "Rüzgâr Siperi",
+          "visual": "shield",
+          "aim": "portal",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "va_chain",
+          "name": "Gök Yarığı",
+          "visual": "wave",
+          "aim": "lane",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "va_wind",
+          "name": "Gök Zırhı",
+          "visual": "shield",
+          "aim": "point",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "va_cyclone",
+          "name": "Fırtına Siperi",
+          "visual": "shield",
+          "aim": "portal",
+          "upgrades": [
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "terrin",
+      "name": "Theryn",
+      "spells": [
+        {
+          "id": "te_circle",
+          "name": "Yeşil Şifa",
+          "visual": "heal",
+          "aim": "lane",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "te_thorns",
+          "name": "Dallanan Şimşek",
+          "visual": "chain",
+          "aim": "lane",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "te_bond",
+          "name": "Kök Bereketi",
+          "visual": "buff",
+          "aim": "lane",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "te_roots",
+          "name": "Kök Çekimi",
+          "visual": "vortex",
+          "aim": "point",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "te_fury",
+          "name": "Kök Sarsıntısı",
+          "visual": "stone",
+          "aim": "lane",
+          "upgrades": [
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "noella",
+      "name": "Elyvara",
+      "spells": [
+        {
+          "id": "no_slow",
+          "name": "Ayaz Soluğu",
+          "visual": "ice",
+          "aim": "lane",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "no_shield",
+          "name": "Kırağı İğneleri",
+          "visual": "ice",
+          "aim": "lane",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "no_blink",
+          "name": "Buz Çatlağı",
+          "visual": "ice",
+          "aim": "point",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "no_rewind",
+          "name": "Kış Barikatı",
+          "visual": "ice",
+          "aim": "lane",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "no_seal",
+          "name": "Sonsuz Ayaz",
+          "visual": "ice",
+          "aim": "lane",
+          "upgrades": [
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "id": "alayna",
+      "name": "Saelith",
+      "spells": [
+        {
+          "id": "al_clone",
+          "name": "Gölge Dikilitaşı",
+          "visual": "stone",
+          "aim": "point",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "al_dark",
+          "name": "Gölgeli Kudret",
+          "visual": "grow",
+          "aim": "point",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "al_blades",
+          "name": "Gece Kanadı",
+          "visual": "wave",
+          "aim": "lane",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "al_drain",
+          "name": "Karanlık Boynuz",
+          "visual": "stone",
+          "aim": "lane",
+          "upgrades": [
+            4,
+            7
+          ]
+        },
+        {
+          "id": "al_death",
+          "name": "Karanlık Yankı",
+          "visual": "summon",
+          "aim": "lane",
+          "upgrades": [
+            4,
+            7
+          ]
+        }
+      ]
+    }
+  ],
+  "stages": [
+    "aftower0",
+    "aftower1",
+    "aftower2",
+    "aftower3",
+    "aftower4",
+    "afboss0",
+    "afboss1",
+    "afboss2",
+    "afboss3",
+    "afboss4"
+  ],
+  "cue": [
+    {
+      "key": "dome",
+      "noop": false
+    },
+    {
+      "key": "steel_brace",
+      "noop": true
+    },
+    {
+      "key": "steel_wall",
+      "noop": true
+    },
+    {
+      "key": "ember_gather",
+      "noop": false
+    },
+    {
+      "key": "blaster_charge",
+      "noop": false
+    },
+    {
+      "key": "flame_cone",
+      "noop": false
+    },
+    {
+      "key": "gold_pillar",
+      "noop": true
+    },
+    {
+      "key": "gold_link",
+      "noop": true
+    },
+    {
+      "key": "aim_line",
+      "noop": true
+    },
+    {
+      "key": "storm_charge",
+      "noop": false
+    },
+    {
+      "key": "fire_orb",
+      "noop": false
+    },
+    {
+      "key": "core_flare",
+      "noop": false
+    },
+    {
+      "key": "frost_gather",
+      "noop": false
+    },
+    {
+      "key": "frost_blade",
+      "noop": false
+    },
+    {
+      "key": "forest_call",
+      "noop": true
+    },
+    {
+      "key": "vine_heal",
+      "noop": true
+    },
+    {
+      "key": "hammer_raise",
+      "noop": true
+    },
+    {
+      "key": "dizzy",
+      "noop": false
+    },
+    {
+      "key": "parry_stance",
+      "noop": true
+    },
+    {
+      "key": "spear_draw",
+      "noop": true
+    },
+    {
+      "key": "axe_wind",
+      "noop": true
+    },
+    {
+      "key": "shadow_crouch",
+      "noop": true
+    },
+    {
+      "key": "void_gather",
+      "noop": false
+    },
+    {
+      "key": "sun_staff",
+      "noop": false
+    }
+  ],
+  "minionEffects": [
+    {
+      "key": "label",
+      "noop": false
+    },
+    {
+      "key": "ability_result",
+      "noop": true
+    },
+    {
+      "key": "fizzle",
+      "noop": false
+    },
+    {
+      "key": "lib",
+      "noop": false
+    },
+    {
+      "key": "steel_slam",
+      "noop": true
+    },
+    {
+      "key": "ember_nova",
+      "noop": true
+    },
+    {
+      "key": "scorch",
+      "noop": true
+    },
+    {
+      "key": "gold_burst",
+      "noop": false
+    },
+    {
+      "key": "bolt",
+      "noop": true
+    },
+    {
+      "key": "bolt_hit",
+      "noop": true
+    },
+    {
+      "key": "chain_hop",
+      "noop": false
+    },
+    {
+      "key": "fireball",
+      "noop": false
+    },
+    {
+      "key": "ember_ring",
+      "noop": true
+    },
+    {
+      "key": "fire_pillar",
+      "noop": true
+    },
+    {
+      "key": "flame_wall",
+      "noop": true
+    },
+    {
+      "key": "frost_wave",
+      "noop": true
+    },
+    {
+      "key": "ice_shatter",
+      "noop": true
+    },
+    {
+      "key": "ice_spikes",
+      "noop": true
+    },
+    {
+      "key": "vine_sprout",
+      "noop": false
+    },
+    {
+      "key": "frost_ridge",
+      "noop": true
+    },
+    {
+      "key": "hammer_smash",
+      "noop": true
+    },
+    {
+      "key": "counter_strike",
+      "noop": true
+    },
+    {
+      "key": "spear_pierce",
+      "noop": true
+    },
+    {
+      "key": "scythe_arc",
+      "noop": true
+    },
+    {
+      "key": "shadow_dash",
+      "noop": false
+    },
+    {
+      "key": "shadow_orb",
+      "noop": false
+    },
+    {
+      "key": "bone_wall",
+      "noop": true
+    },
+    {
+      "key": "scout_arrow",
+      "noop": true
+    },
+    {
+      "key": "scout_mark",
+      "noop": true
+    },
+    {
+      "key": "ability_bolt",
+      "noop": true
+    },
+    {
+      "key": "ability_burst",
+      "noop": true
+    },
+    {
+      "key": "lava_pool",
+      "noop": true
+    },
+    {
+      "key": "pull_line",
+      "noop": true
+    },
+    {
+      "key": "jaw",
+      "noop": true
+    },
+    {
+      "key": "jaw_hold",
+      "noop": true
+    },
+    {
+      "key": "clock_field",
+      "noop": false
+    },
+    {
+      "key": "tunnel_dirt",
+      "noop": true
+    },
+    {
+      "key": "af310_hook_flight",
+      "noop": false
+    },
+    {
+      "key": "arcane_seal",
+      "noop": true
+    },
+    {
+      "key": "sheetfx",
+      "noop": false
+    }
+  ],
+  "spellRuntime": [
+    "hit",
+    "death",
+    "portal",
+    "spell",
+    "shot",
+    "power",
+    "draw",
+    "clear",
+    "stats",
+    "travel",
+    "resolved",
+    "pulse",
+    "spear",
+    "portalShield",
+    "barrier",
+    "ready"
+  ]
+}
