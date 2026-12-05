@@ -1,0 +1,477 @@
+{
+  "candidate_sha256": "e19be9ce1424c980e6a72096c7853b0455e4b7c753e018e75054c9a1cdae031c",
+  "records": [
+    {
+      "case": "740-0-ally-double",
+      "ticks": 34,
+      "hits": [
+        {
+          "id": 91,
+          "t": 10.679999999999986,
+          "amount": 18,
+          "kind": "af285Physical",
+          "sourceX": 0.5625,
+          "targetX": 0.53,
+          "lane": 0
+        },
+        {
+          "id": 92,
+          "t": 10.679999999999986,
+          "amount": 10,
+          "kind": "af285Physical",
+          "sourceX": 0.5625,
+          "targetX": 0.595,
+          "lane": 0
+        }
+      ],
+      "phase_at_hit": 3,
+      "old_faces": [
+        {
+          "face": 1,
+          "frame": 6
+        }
+      ],
+      "new_faces": [
+        {
+          "face": -1,
+          "frame": 6
+        }
+      ],
+      "reactions": [
+        {
+          "t": 0,
+          "kind": "flank",
+          "dir": -1,
+          "lean": -0.09435
+        },
+        {
+          "t": 0,
+          "kind": "flank",
+          "dir": 1,
+          "lean": 0.09435
+        },
+        null
+      ]
+    },
+    {
+      "case": "740-0-enemy-double",
+      "ticks": 34,
+      "hits": [
+        {
+          "id": 91,
+          "t": 10.679999999999986,
+          "amount": 18,
+          "kind": "af285Physical",
+          "sourceX": 0.43749999999999994,
+          "targetX": 0.47,
+          "lane": 0
+        },
+        {
+          "id": 92,
+          "t": 10.679999999999986,
+          "amount": 10,
+          "kind": "af285Physical",
+          "sourceX": 0.43749999999999994,
+          "targetX": 0.4049999999999999,
+          "lane": 0
+        }
+      ],
+      "phase_at_hit": 3,
+      "old_faces": [
+        {
+          "face": -1,
+          "frame": 6
+        }
+      ],
+      "new_faces": [
+        {
+          "face": 1,
+          "frame": 6
+        }
+      ],
+      "reactions": [
+        {
+          "t": 0,
+          "kind": "flank",
+          "dir": 1,
+          "lean": 0.09435
+        },
+        {
+          "t": 0,
+          "kind": "flank",
+          "dir": -1,
+          "lean": -0.09435
+        },
+        null
+      ]
+    },
+    {
+      "case": "740-1-ally-double",
+      "ticks": 34,
+      "hits": [
+        {
+          "id": 91,
+          "t": 10.679999999999986,
+          "amount": 18,
+          "kind": "af285Physical",
+          "sourceX": 0.5625,
+          "targetX": 0.53,
+          "lane": 1
+        },
+        {
+          "id": 92,
+          "t": 10.679999999999986,
+          "amount": 10,
+          "kind": "af285Physical",
+          "sourceX": 0.5625,
+          "targetX": 0.595,
+          "lane": 1
+        }
+      ],
+      "phase_at_hit": 3,
+      "old_faces": [
+        {
+          "face": 1,
+          "frame": 6
+        }
+      ],
+      "new_faces": [
+        {
+          "face": -1,
+          "frame": 6
+        }
+      ],
+      "reactions": [
+        {
+          "t": 0,
+          "kind": "flank",
+          "dir": -1,
+          "lean": -0.09435
+        },
+        {
+          "t": 0,
+          "kind": "flank",
+          "dir": 1,
+          "lean": 0.09435
+        },
+        null
+      ]
+    },
+    {
+      "case": "740-1-enemy-double",
+      "ticks": 34,
+      "hits": [
+        {
+          "id": 91,
+          "t": 10.679999999999986,
+          "amount": 18,
+          "kind": "af285Physical",
+          "sourceX": 0.43749999999999994,
+          "targetX": 0.47,
+          "lane": 1
+        },
+        {
+          "id": 92,
+          "t": 10.679999999999986,
+          "amount": 10,
+          "kind": "af285Physical",
+          "sourceX": 0.43749999999999994,
+          "targetX": 0.4049999999999999,
+          "lane": 1
+        }
+      ],
+      "phase_at_hit": 3,
+      "old_faces": [
+        {
+          "face": -1,
+          "frame": 6
+        }
+      ],
+      "new_faces": [
+        {
+          "face": 1,
+          "frame": 6
+        }
+      ],
+      "reactions": [
+        {
+          "t": 0,
+          "kind": "flank",
+          "dir": 1,
+          "lean": 0.09435
+        },
+        {
+          "t": 0,
+          "kind": "flank",
+          "dir": -1,
+          "lean": -0.09435
+        },
+        null
+      ]
+    },
+    {
+      "case": "740-2-ally-double",
+      "ticks": 34,
+      "hits": [
+        {
+          "id": 91,
+          "t": 10.679999999999986,
+          "amount": 18,
+          "kind": "af285Physical",
+          "sourceX": 0.5625,
+          "targetX": 0.53,
+          "lane": 2
+        },
+        {
+          "id": 92,
+          "t": 10.679999999999986,
+          "amount": 10,
+          "kind": "af285Physical",
+          "sourceX": 0.5625,
+          "targetX": 0.595,
+          "lane": 2
+        }
+      ],
+      "phase_at_hit": 3,
+      "old_faces": [
+        {
+          "face": 1,
+          "frame": 6
+        }
+      ],
+      "new_faces": [
+        {
+          "face": -1,
+          "frame": 6
+        }
+      ],
+      "reactions": [
+        {
+          "t": 0,
+          "kind": "flank",
+          "dir": -1,
+          "lean": -0.09435
+        },
+        {
+          "t": 0,
+          "kind": "flank",
+          "dir": 1,
+          "lean": 0.09435
+        },
+        null
+      ]
+    },
+    {
+      "case": "740-2-enemy-double",
+      "ticks": 34,
+      "hits": [
+        {
+          "id": 91,
+          "t": 10.679999999999986,
+          "amount": 18,
+          "kind": "af285Physical",
+          "sourceX": 0.43749999999999994,
+          "targetX": 0.47,
+          "lane": 2
+        },
+        {
+          "id": 92,
+          "t": 10.679999999999986,
+          "amount": 10,
+          "kind": "af285Physical",
+          "sourceX": 0.43749999999999994,
+          "targetX": 0.4049999999999999,
+          "lane": 2
+        }
+      ],
+      "phase_at_hit": 3,
+      "old_faces": [
+        {
+          "face": -1,
+          "frame": 6
+        }
+      ],
+      "new_faces": [
+        {
+          "face": 1,
+          "frame": 6
+        }
+      ],
+      "reactions": [
+        {
+          "t": 0,
+          "kind": "flank",
+          "dir": 1,
+          "lean": 0.09435
+        },
+        {
+          "t": 0,
+          "kind": "flank",
+          "dir": -1,
+          "lean": -0.09435
+        },
+        null
+      ]
+    },
+    {
+      "case": "800-1-ally-double",
+      "ticks": 34,
+      "hits": [
+        {
+          "id": 91,
+          "t": 10.679999999999986,
+          "amount": 18,
+          "kind": "af285Physical",
+          "sourceX": 0.5625,
+          "targetX": 0.53,
+          "lane": 1
+        },
+        {
+          "id": 92,
+          "t": 10.679999999999986,
+          "amount": 10,
+          "kind": "af285Physical",
+          "sourceX": 0.5625,
+          "targetX": 0.595,
+          "lane": 1
+        }
+      ],
+      "phase_at_hit": 3,
+      "old_faces": [
+        {
+          "face": 1,
+          "frame": 6
+        }
+      ],
+      "new_faces": [
+        {
+          "face": -1,
+          "frame": 6
+        }
+      ],
+      "reactions": [
+        {
+          "t": 0,
+          "kind": "flank",
+          "dir": -1,
+          "lean": -0.09435
+        },
+        {
+          "t": 0,
+          "kind": "flank",
+          "dir": 1,
+          "lean": 0.09435
+        },
+        null
+      ]
+    },
+    {
+      "case": "800-1-enemy-double",
+      "ticks": 34,
+      "hits": [
+        {
+          "id": 91,
+          "t": 10.679999999999986,
+          "amount": 18,
+          "kind": "af285Physical",
+          "sourceX": 0.43749999999999994,
+          "targetX": 0.47,
+          "lane": 1
+        },
+        {
+          "id": 92,
+          "t": 10.679999999999986,
+          "amount": 10,
+          "kind": "af285Physical",
+          "sourceX": 0.43749999999999994,
+          "targetX": 0.4049999999999999,
+          "lane": 1
+        }
+      ],
+      "phase_at_hit": 3,
+      "old_faces": [
+        {
+          "face": -1,
+          "frame": 6
+        }
+      ],
+      "new_faces": [
+        {
+          "face": 1,
+          "frame": 6
+        }
+      ],
+      "reactions": [
+        {
+          "t": 0,
+          "kind": "flank",
+          "dir": 1,
+          "lean": 0.09435
+        },
+        {
+          "t": 0,
+          "kind": "flank",
+          "dir": -1,
+          "lean": -0.09435
+        },
+        null
+      ]
+    },
+    {
+      "case": "740-1-ally-offlane",
+      "ticks": 34,
+      "hits": [
+        {
+          "id": 91,
+          "t": 10.679999999999986,
+          "amount": 18,
+          "kind": "af285Physical",
+          "sourceX": 0.5720000000000001,
+          "targetX": 0.53,
+          "lane": 1
+        }
+      ],
+      "phase_at_hit": 3,
+      "old_faces": [
+        {
+          "face": 1,
+          "frame": 6
+        }
+      ],
+      "new_faces": [
+        {
+          "face": -1,
+          "frame": 6
+        }
+      ],
+      "reactions": [
+        {
+          "t": 0,
+          "kind": "flank",
+          "dir": -1,
+          "lean": -0.09435
+        },
+        null,
+        null
+      ]
+    },
+    {
+      "case": "740-1-enemy-absorbed",
+      "ticks": 34,
+      "hits": [],
+      "phase_at_hit": null,
+      "old_faces": [],
+      "new_faces": [],
+      "reactions": []
+    },
+    {
+      "case": "740-1-ally-cancelled",
+      "ticks": 34,
+      "hits": [],
+      "phase_at_hit": null,
+      "old_faces": [],
+      "new_faces": [],
+      "reactions": []
+    }
+  ]
+}
