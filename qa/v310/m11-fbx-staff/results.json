@@ -1,0 +1,138 @@
+{
+  "candidate": "55f03a390783f7cdb3d11e6002c305e3039e16f3123126d1dd72c4d11133a1d2",
+  "rebuild_byte_equal": true,
+  "high": {
+    "cases": 16,
+    "ticks": 1104,
+    "normal": 32,
+    "special": 8,
+    "reduced_incoming": 8,
+    "title_before": 144,
+    "title_after": 0,
+    "badge_before": 156,
+    "badge_after": 0,
+    "prism_normal": 32,
+    "prism_special": 8,
+    "normal_tip_css_px": [
+      7.557,
+      9.835
+    ],
+    "late_hp_differences": [
+      {
+        "case": "740-enemy-0-swap",
+        "tick": 68,
+        "original": 19,
+        "candidate": 21
+      },
+      {
+        "case": "740-enemy-1-swap",
+        "tick": 68,
+        "original": 19,
+        "candidate": 21
+      },
+      {
+        "case": "740-enemy-2-swap",
+        "tick": 68,
+        "original": 19,
+        "candidate": 21
+      },
+      {
+        "case": "800-enemy-1-swap",
+        "tick": 68,
+        "original": 19,
+        "candidate": 21
+      }
+    ]
+  },
+  "low": {
+    "cases": 6,
+    "ticks": 414,
+    "normal": 0,
+    "special": 6,
+    "reduced_incoming": 6,
+    "title_before": 96,
+    "title_after": 0,
+    "badge_before": 104,
+    "badge_after": 0,
+    "prism_normal": 0,
+    "prism_special": 0,
+    "normal_tip_css_px": [],
+    "late_hp_differences": []
+  },
+  "clean_ranged_present_not_fired": {
+    "cases": 8,
+    "ticks": 552,
+    "normal": 32,
+    "special": 0,
+    "reduced_incoming": 0,
+    "title_before": 0,
+    "title_after": 0,
+    "badge_before": 0,
+    "badge_after": 0,
+    "prism_normal": 32,
+    "prism_special": 0,
+    "normal_tip_css_px": [
+      7.685,
+      9.835
+    ],
+    "late_hp_differences": []
+  },
+  "dead_target_no_counter": {
+    "cases": 1,
+    "ticks": 35
+  },
+  "entry_grave_identical": {
+    "cases": 6,
+    "ticks": 414,
+    "trace_sha256": "29f05722eb23efdabf36d80f950ba3108ab6fd0c1c124c64d2dc7006c4218b0b"
+  },
+  "ranged_final_hp_recheck": {
+    "case": "740-enemy-0-swap",
+    "original_first": 19,
+    "original_repeat": 21,
+    "candidate_first": 21,
+    "candidate_repeat": 21,
+    "same_dot_timeline_on_recheck": [
+      [
+        10.799999999999983,
+        69,
+        68,
+        1,
+        "dot",
+        "durum",
+        null,
+        null
+      ],
+      [
+        11.319999999999972,
+        68,
+        67,
+        1,
+        "dot",
+        "durum",
+        null,
+        null
+      ],
+      [
+        11.83999999999996,
+        44,
+        43,
+        1,
+        "dot",
+        "durum",
+        null,
+        null
+      ],
+      [
+        12.35999999999995,
+        43,
+        42,
+        1,
+        "dot",
+        "durum",
+        null,
+        null
+      ]
+    ]
+  }
+}

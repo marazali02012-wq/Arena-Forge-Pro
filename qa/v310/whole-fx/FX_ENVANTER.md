@@ -63,7 +63,7 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 | Alev Bekçisi | Köz Zırhı | 0 | Oynanış örneği bekliyor |
 | Gece Büyücüsü | Kesilen Soluk | 0 | Oynanış örneği bekliyor |
 | Mühendis Nişancı | Zırh Delen Mermi | 1 | Oynanış örneği bekliyor |
-| Dövüş Ustası | Asa Karşılığı | 0 | Oynanış örneği bekliyor |
+| Dövüş Ustası | Asa Karşılığı | 0 | [Gerçek karşı hamle, asa teması ve okunabilirlik](../m11-fbx-staff/REPORT.md) |
 | İskelet Savaşçı | Son Kemik | 0 | Oynanış örneği bekliyor |
 | İskelet Kalkanlı | Kemik Duvarı | 1 | Oynanış örneği bekliyor |
 | Ork Savaşçı | Omuz Darbesi | 0 | Oynanış örneği bekliyor |

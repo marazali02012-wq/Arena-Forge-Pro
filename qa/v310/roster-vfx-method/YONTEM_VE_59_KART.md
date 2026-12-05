@@ -23,7 +23,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M08 | Gölge Suikastçı | stab | Gölge Kesiği | Gerçek KayKit 1H Stab ve Jump Chop ayrı; 2D görünüm, doğuş gizliliği, öne iniş, X ve mevcut 3D kaynaklı temas/yol korunur |
 | M09 | Cüce Savaşçı | smash | Kısa Çekiç | Gerçek ayrı 1H Diagonal ve 2H Chop FBX, normal 3D canlı hacim, özel köz atlası ve 2D minyon/giriş/mezar aynı |
 | M10 | Kızıl Düellocu | slash | Düello İmzası | [İki gerçek FBX, 3B kılıç izi ve hedef işareti; yerel test](../m10-fbx-duel/REPORT.md) |
-| M11 | Dövüş Ustası | slash | Asa Karşılığı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M11 | Dövüş Ustası | slash | Asa Karşılığı | [Gerçek FBX, 3B asa etkileri ve temiz yazı](../m11-fbx-staff/REPORT.md) |
 | M12 | Mızrak Ustası | thrust | İkinci Basış | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M13 | Elit Kadın Savaşçı | slash | Orak Geçidi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M14 | Samuray | slash | Karşı Kesik | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
