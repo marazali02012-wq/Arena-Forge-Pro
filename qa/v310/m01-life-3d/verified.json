@@ -1,0 +1,86 @@
+{
+  "cases": [
+    {
+      "case": "740-ally-1-af37_kilicli_asker",
+      "ticks": 52,
+      "unchanged": true,
+      "old": {
+        "summon_circle": 30,
+        "summon_circle_red": 30,
+        "death_dissolve": 38
+      },
+      "new": {
+        "new-entry": 28,
+        "new-death": 14
+      },
+      "hitCount": 2,
+      "fallenTicks": 32
+    },
+    {
+      "case": "740-enemy-0-af37_kilicli_asker",
+      "ticks": 52,
+      "unchanged": true,
+      "old": {
+        "summon_circle": 30,
+        "summon_circle_red": 30,
+        "death_dissolve": 38
+      },
+      "new": {
+        "new-entry": 28,
+        "new-death": 14
+      },
+      "hitCount": 2,
+      "fallenTicks": 33
+    },
+    {
+      "case": "800-ally-2-af37_kilicli_asker",
+      "ticks": 52,
+      "unchanged": true,
+      "old": {
+        "summon_circle": 30,
+        "summon_circle_red": 30,
+        "death_dissolve": 38
+      },
+      "new": {
+        "new-entry": 28,
+        "new-death": 14
+      },
+      "hitCount": 2,
+      "fallenTicks": 32
+    },
+    {
+      "case": "800-enemy-1-af37_kilicli_asker",
+      "ticks": 52,
+      "unchanged": true,
+      "old": {
+        "summon_circle": 30,
+        "summon_circle_red": 30,
+        "death_dissolve": 38
+      },
+      "new": {
+        "new-entry": 28,
+        "new-death": 14
+      },
+      "hitCount": 2,
+      "fallenTicks": 33
+    },
+    {
+      "case": "740-ally-1-af37_iskelet_savasci",
+      "ticks": 105,
+      "unchanged": true,
+      "old": {
+        "summon_circle": 15,
+        "summon_circle_red": 15,
+        "death_dissolve_necro": 19
+      },
+      "new": {
+        "summon_circle": 15,
+        "summon_circle_red": 15,
+        "death_dissolve_necro": 19
+      },
+      "hitCount": 1,
+      "fallenTicks": 23
+    }
+  ],
+  "malformedAtlasesExactStockFallback": true
+}
