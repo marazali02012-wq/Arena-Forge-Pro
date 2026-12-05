@@ -1,0 +1,584 @@
+{
+  "normal": [
+    {
+      "case": "base-740-ally-0",
+      "ticks": 106,
+      "rows": [
+        {
+          "row": 0,
+          "first": 13.71999999999992,
+          "frames": 5,
+          "minFaces": 28,
+          "maxFaces": 28
+        },
+        {
+          "row": 1,
+          "first": 13.839999999999918,
+          "frames": 5,
+          "minFaces": 24,
+          "maxFaces": 24
+        }
+      ],
+      "specialHits": [
+        6,
+        4
+      ],
+      "events": [
+        13.71999999999992,
+        13.839999999999918
+      ]
+    },
+    {
+      "case": "base-740-enemy-0",
+      "ticks": 106,
+      "rows": [
+        {
+          "row": 0,
+          "first": 13.71999999999992,
+          "frames": 5,
+          "minFaces": 28,
+          "maxFaces": 28
+        },
+        {
+          "row": 1,
+          "first": 13.839999999999918,
+          "frames": 5,
+          "minFaces": 24,
+          "maxFaces": 24
+        }
+      ],
+      "specialHits": [
+        6,
+        4
+      ],
+      "events": [
+        13.71999999999992,
+        13.839999999999918
+      ]
+    },
+    {
+      "case": "base-740-ally-1",
+      "ticks": 106,
+      "rows": [
+        {
+          "row": 0,
+          "first": 13.71999999999992,
+          "frames": 5,
+          "minFaces": 28,
+          "maxFaces": 28
+        },
+        {
+          "row": 1,
+          "first": 13.839999999999918,
+          "frames": 5,
+          "minFaces": 24,
+          "maxFaces": 24
+        }
+      ],
+      "specialHits": [
+        6,
+        4
+      ],
+      "events": [
+        13.71999999999992,
+        13.839999999999918
+      ]
+    },
+    {
+      "case": "base-740-enemy-1",
+      "ticks": 106,
+      "rows": [
+        {
+          "row": 0,
+          "first": 13.71999999999992,
+          "frames": 5,
+          "minFaces": 28,
+          "maxFaces": 28
+        },
+        {
+          "row": 1,
+          "first": 13.839999999999918,
+          "frames": 5,
+          "minFaces": 24,
+          "maxFaces": 24
+        }
+      ],
+      "specialHits": [
+        6,
+        4
+      ],
+      "events": [
+        13.71999999999992,
+        13.839999999999918
+      ]
+    },
+    {
+      "case": "base-740-ally-2",
+      "ticks": 106,
+      "rows": [
+        {
+          "row": 0,
+          "first": 13.71999999999992,
+          "frames": 5,
+          "minFaces": 28,
+          "maxFaces": 28
+        },
+        {
+          "row": 1,
+          "first": 13.839999999999918,
+          "frames": 5,
+          "minFaces": 24,
+          "maxFaces": 24
+        }
+      ],
+      "specialHits": [
+        6,
+        4
+      ],
+      "events": [
+        13.71999999999992,
+        13.839999999999918
+      ]
+    },
+    {
+      "case": "base-740-enemy-2",
+      "ticks": 106,
+      "rows": [
+        {
+          "row": 0,
+          "first": 13.71999999999992,
+          "frames": 5,
+          "minFaces": 28,
+          "maxFaces": 28
+        },
+        {
+          "row": 1,
+          "first": 13.839999999999918,
+          "frames": 5,
+          "minFaces": 24,
+          "maxFaces": 24
+        }
+      ],
+      "specialHits": [
+        6,
+        4
+      ],
+      "events": [
+        13.71999999999992,
+        13.839999999999918
+      ]
+    },
+    {
+      "case": "base-800-ally-1",
+      "ticks": 106,
+      "rows": [
+        {
+          "row": 0,
+          "first": 13.71999999999992,
+          "frames": 5,
+          "minFaces": 28,
+          "maxFaces": 28
+        },
+        {
+          "row": 1,
+          "first": 13.839999999999918,
+          "frames": 5,
+          "minFaces": 24,
+          "maxFaces": 24
+        }
+      ],
+      "specialHits": [
+        6,
+        4
+      ],
+      "events": [
+        13.71999999999992,
+        13.839999999999918
+      ]
+    },
+    {
+      "case": "base-800-enemy-1",
+      "ticks": 106,
+      "rows": [
+        {
+          "row": 0,
+          "first": 13.71999999999992,
+          "frames": 5,
+          "minFaces": 28,
+          "maxFaces": 28
+        },
+        {
+          "row": 1,
+          "first": 13.839999999999918,
+          "frames": 5,
+          "minFaces": 24,
+          "maxFaces": 24
+        }
+      ],
+      "specialHits": [
+        6,
+        4
+      ],
+      "events": [
+        13.71999999999992,
+        13.839999999999918
+      ]
+    }
+  ],
+  "negative": [
+    {
+      "case": "kill",
+      "ticks": 120,
+      "rows": [
+        {
+          "row": 0,
+          "first": 13.71999999999992,
+          "frames": 5,
+          "minFaces": 28,
+          "maxFaces": 28
+        }
+      ],
+      "specialHits": [
+        1
+      ],
+      "events": [
+        13.71999999999992
+      ]
+    },
+    {
+      "case": "shield",
+      "ticks": 120,
+      "rows": [
+        {
+          "row": 0,
+          "first": 13.71999999999992,
+          "frames": 5,
+          "minFaces": 28,
+          "maxFaces": 28
+        },
+        {
+          "row": 1,
+          "first": 13.839999999999918,
+          "frames": 5,
+          "minFaces": 24,
+          "maxFaces": 24
+        }
+      ],
+      "specialHits": [
+        0,
+        0
+      ],
+      "events": [
+        13.71999999999992,
+        13.839999999999918
+      ]
+    },
+    {
+      "case": "cancel",
+      "ticks": 120,
+      "rows": [],
+      "specialHits": [],
+      "events": []
+    }
+  ],
+  "reduced": [
+    {
+      "case": "base-740-ally-0",
+      "ticks": 106,
+      "rows": [
+        {
+          "row": 0,
+          "first": null,
+          "frames": 0,
+          "minFaces": 0,
+          "maxFaces": 0
+        },
+        {
+          "row": 1,
+          "first": null,
+          "frames": 0,
+          "minFaces": 0,
+          "maxFaces": 0
+        }
+      ],
+      "specialHits": [
+        6,
+        4
+      ],
+      "events": [
+        13.71999999999992,
+        13.839999999999918
+      ]
+    },
+    {
+      "case": "base-740-enemy-0",
+      "ticks": 106,
+      "rows": [
+        {
+          "row": 0,
+          "first": null,
+          "frames": 0,
+          "minFaces": 0,
+          "maxFaces": 0
+        },
+        {
+          "row": 1,
+          "first": null,
+          "frames": 0,
+          "minFaces": 0,
+          "maxFaces": 0
+        }
+      ],
+      "specialHits": [
+        6,
+        4
+      ],
+      "events": [
+        13.71999999999992,
+        13.839999999999918
+      ]
+    },
+    {
+      "case": "base-740-ally-1",
+      "ticks": 106,
+      "rows": [
+        {
+          "row": 0,
+          "first": null,
+          "frames": 0,
+          "minFaces": 0,
+          "maxFaces": 0
+        },
+        {
+          "row": 1,
+          "first": null,
+          "frames": 0,
+          "minFaces": 0,
+          "maxFaces": 0
+        }
+      ],
+      "specialHits": [
+        6,
+        4
+      ],
+      "events": [
+        13.71999999999992,
+        13.839999999999918
+      ]
+    },
+    {
+      "case": "base-740-enemy-1",
+      "ticks": 106,
+      "rows": [
+        {
+          "row": 0,
+          "first": null,
+          "frames": 0,
+          "minFaces": 0,
+          "maxFaces": 0
+        },
+        {
+          "row": 1,
+          "first": null,
+          "frames": 0,
+          "minFaces": 0,
+          "maxFaces": 0
+        }
+      ],
+      "specialHits": [
+        6,
+        4
+      ],
+      "events": [
+        13.71999999999992,
+        13.839999999999918
+      ]
+    },
+    {
+      "case": "base-740-ally-2",
+      "ticks": 106,
+      "rows": [
+        {
+          "row": 0,
+          "first": null,
+          "frames": 0,
+          "minFaces": 0,
+          "maxFaces": 0
+        },
+        {
+          "row": 1,
+          "first": null,
+          "frames": 0,
+          "minFaces": 0,
+          "maxFaces": 0
+        }
+      ],
+      "specialHits": [
+        6,
+        4
+      ],
+      "events": [
+        13.71999999999992,
+        13.839999999999918
+      ]
+    },
+    {
+      "case": "base-740-enemy-2",
+      "ticks": 106,
+      "rows": [
+        {
+          "row": 0,
+          "first": null,
+          "frames": 0,
+          "minFaces": 0,
+          "maxFaces": 0
+        },
+        {
+          "row": 1,
+          "first": null,
+          "frames": 0,
+          "minFaces": 0,
+          "maxFaces": 0
+        }
+      ],
+      "specialHits": [
+        6,
+        4
+      ],
+      "events": [
+        13.71999999999992,
+        13.839999999999918
+      ]
+    },
+    {
+      "case": "base-800-ally-1",
+      "ticks": 106,
+      "rows": [
+        {
+          "row": 0,
+          "first": null,
+          "frames": 0,
+          "minFaces": 0,
+          "maxFaces": 0
+        },
+        {
+          "row": 1,
+          "first": null,
+          "frames": 0,
+          "minFaces": 0,
+          "maxFaces": 0
+        }
+      ],
+      "specialHits": [
+        6,
+        4
+      ],
+      "events": [
+        13.71999999999992,
+        13.839999999999918
+      ]
+    },
+    {
+      "case": "base-800-enemy-1",
+      "ticks": 106,
+      "rows": [
+        {
+          "row": 0,
+          "first": null,
+          "frames": 0,
+          "minFaces": 0,
+          "maxFaces": 0
+        },
+        {
+          "row": 1,
+          "first": null,
+          "frames": 0,
+          "minFaces": 0,
+          "maxFaces": 0
+        }
+      ],
+      "specialHits": [
+        6,
+        4
+      ],
+      "events": [
+        13.71999999999992,
+        13.839999999999918
+      ]
+    }
+  ],
+  "repeatAndSolo": [
+    {
+      "starts": [
+        13.239999999999931,
+        18.03999999999983,
+        22.839999999999726
+      ],
+      "phases": [
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0,
+        1,
+        2,
+        3,
+        0
+      ],
+      "hits": [
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9982,
+          "after": 9976
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9976,
+          "after": 9972
+        },
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 18.51999999999982,
+          "before": 9897,
+          "after": 9891
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 18.639999999999816,
+          "before": 9883,
+          "after": 9879
+        },
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 23.319999999999716,
+          "before": 9803,
+          "after": 9797
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 23.439999999999714,
+          "before": 9797,
+          "after": 9793
+        }
+      ],
+      "errors": 0
+    },
+    {
+      "starts": [],
+      "phases": [],
+      "hits": [],
+      "errors": 0
+    }
+  ]
+}
