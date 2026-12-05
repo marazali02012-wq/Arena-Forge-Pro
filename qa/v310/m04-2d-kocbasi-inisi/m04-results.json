@@ -1,0 +1,173 @@
+{
+  "candidate_sha256": "1a46a3ebf5d888ab135c2abfdaf952b43d3aa916cc4d70862f05676f8b58e85a",
+  "cases": [
+    {
+      "case": "740-ally-0",
+      "ticks": 45,
+      "original_art_draws_during_tilt": 12,
+      "air_tilt_degrees": [
+        -12.51,
+        14.79
+      ],
+      "jump_motion_seconds": 0.52,
+      "hit_count": 2,
+      "hp_changes": [
+        [
+          2,
+          34
+        ],
+        [
+          3,
+          34
+        ]
+      ]
+    },
+    {
+      "case": "740-enemy-0",
+      "ticks": 45,
+      "original_art_draws_during_tilt": 12,
+      "air_tilt_degrees": [
+        -12.51,
+        14.79
+      ],
+      "jump_motion_seconds": 0.52,
+      "hit_count": 2,
+      "hp_changes": [
+        [
+          2,
+          34
+        ],
+        [
+          3,
+          34
+        ]
+      ]
+    },
+    {
+      "case": "740-ally-1",
+      "ticks": 45,
+      "original_art_draws_during_tilt": 12,
+      "air_tilt_degrees": [
+        -12.51,
+        14.79
+      ],
+      "jump_motion_seconds": 0.52,
+      "hit_count": 2,
+      "hp_changes": [
+        [
+          2,
+          34
+        ],
+        [
+          3,
+          34
+        ]
+      ]
+    },
+    {
+      "case": "740-enemy-1",
+      "ticks": 45,
+      "original_art_draws_during_tilt": 12,
+      "air_tilt_degrees": [
+        -12.51,
+        14.79
+      ],
+      "jump_motion_seconds": 0.52,
+      "hit_count": 2,
+      "hp_changes": [
+        [
+          2,
+          34
+        ],
+        [
+          3,
+          34
+        ]
+      ]
+    },
+    {
+      "case": "740-ally-2",
+      "ticks": 45,
+      "original_art_draws_during_tilt": 12,
+      "air_tilt_degrees": [
+        -12.51,
+        14.79
+      ],
+      "jump_motion_seconds": 0.52,
+      "hit_count": 2,
+      "hp_changes": [
+        [
+          2,
+          34
+        ],
+        [
+          3,
+          34
+        ]
+      ]
+    },
+    {
+      "case": "740-enemy-2",
+      "ticks": 45,
+      "original_art_draws_during_tilt": 12,
+      "air_tilt_degrees": [
+        -12.51,
+        14.79
+      ],
+      "jump_motion_seconds": 0.52,
+      "hit_count": 2,
+      "hp_changes": [
+        [
+          2,
+          34
+        ],
+        [
+          3,
+          34
+        ]
+      ]
+    },
+    {
+      "case": "800-ally-1",
+      "ticks": 45,
+      "original_art_draws_during_tilt": 12,
+      "air_tilt_degrees": [
+        -12.51,
+        14.79
+      ],
+      "jump_motion_seconds": 0.52,
+      "hit_count": 2,
+      "hp_changes": [
+        [
+          2,
+          34
+        ],
+        [
+          3,
+          34
+        ]
+      ]
+    },
+    {
+      "case": "800-enemy-1",
+      "ticks": 45,
+      "original_art_draws_during_tilt": 12,
+      "air_tilt_degrees": [
+        -12.51,
+        14.79
+      ],
+      "jump_motion_seconds": 0.52,
+      "hit_count": 2,
+      "hp_changes": [
+        [
+          2,
+          34
+        ],
+        [
+          3,
+          34
+        ]
+      ]
+    }
+  ]
+}

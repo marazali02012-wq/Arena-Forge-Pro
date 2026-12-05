@@ -1,0 +1,19 @@
+{
+  "close": {
+    "air": false,
+    "travel": {
+      "start": 10.47999999999999,
+      "end": 10.99999999999999,
+      "from": 0.5,
+      "to": 0.5
+    },
+    "hits": 1,
+    "errors": 0
+  },
+  "cancel": {
+    "started": true,
+    "air": false,
+    "hits": 0,
+    "errors": 0
+  }
+}
