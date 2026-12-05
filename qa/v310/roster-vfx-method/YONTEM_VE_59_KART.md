@@ -28,7 +28,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M13 | Elit Kadın Savaşçı | slash | Orak Geçidi | [Normal balta, üç hedefli Orak Geçidi, 3B iz; yerel test](../m13-fbx-axe/REPORT.md) |
 | M14 | Samuray | slash | Karşı Kesik | [Normal çift tutuş, tek yakın Karşı Kesik ve 3B çelik parıltısı; yerel test](../m14-fbx-samurai/REPORT.md) |
 | M15 | Ork Savaşçı | smash | Omuz Darbesi | [Özgün balta, FBX omuz hücumu ve 3B taş parçaları; yerel test](../m15-fbx-orc/REPORT.md) |
-| M16 | İskelet Savaşçı | slash | Son Kemik | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M16 | İskelet Savaşçı | slash | Son Kemik | [Sol elde özgün kılıç, FBX ve gerçek son darbeye bağlı 3B kemik; yerel test](../m16-fbx-bone/REPORT.md) |
 | M17 | İskelet Kalkanlı | bash | Kemik Duvarı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M18 | Buz Şövalyesi | slash | Kar Hattı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M19 | Buz Muhafızı | slash | Buz Siperi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |

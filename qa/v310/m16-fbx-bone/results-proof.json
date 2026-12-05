@@ -1,0 +1,27 @@
+{
+  "death": {
+    "pairs": 10,
+    "ticks": 690,
+    "actual_final_strikes": 4,
+    "expected_misses": 2,
+    "grave_paint_calls": 138,
+    "faceted_death_ticks": 36,
+    "low_power_new_facets": 0
+  },
+  "normal": {
+    "pairs": 8,
+    "ticks": 432,
+    "normal_hits": 16,
+    "normal_facet_ticks": 80,
+    "max_rigid_length_error": 4.48249039664006e-06
+  },
+  "total_paired_cases": 18,
+  "total_paired_ticks": 1122,
+  "same_low_power_mechanics_cases": 10,
+  "original_blade_rgba_pixels": 657,
+  "other_visible_pixels_changed": 0,
+  "m15_smoke": {
+    "mechanics_pairs": 1,
+    "ticks": 54
+  }
+}
