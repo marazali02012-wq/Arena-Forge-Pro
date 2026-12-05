@@ -1,0 +1,334 @@
+{
+  "baseline": "a7b255b92b5cbe92b54bb7213f8061074b0a5d784581ba4a834dc1ad1e26efbf",
+  "candidate": "42654d2c07fea27d22fb99314971d028c68aefa594c34e71960c2c3c9966ebcb",
+  "video_sha256": "d909d576c67e8204f4b89f334b22b0d72e830d2a1b60e1eb60e8e5dc09f67dc2",
+  "scope": "offline Chromium 2D actual game engine; not full match or Android",
+  "repeat_starts": [
+    13.239999999999931,
+    18.03999999999983,
+    22.839999999999726
+  ],
+  "repeat_solo_starts": [],
+  "comparisons": [
+    {
+      "case": "candidate-740-ally-0",
+      "ticks": 106,
+      "hits": [
+        {
+          "kind": "basic",
+          "actor": 0,
+          "time": 12.919999999999938,
+          "before": 10000,
+          "after": 9991
+        },
+        {
+          "kind": "basic",
+          "actor": 1,
+          "time": 13.559999999999924,
+          "before": 9990,
+          "after": 9982
+        },
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9982,
+          "after": 9976
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9976,
+          "after": 9972
+        }
+      ],
+      "grip_samples": [
+        10,
+        5
+      ],
+      "max_grip_error": 3.014,
+      "errors": []
+    },
+    {
+      "case": "candidate-740-enemy-0",
+      "ticks": 106,
+      "hits": [
+        {
+          "kind": "basic",
+          "actor": 0,
+          "time": 12.919999999999938,
+          "before": 10000,
+          "after": 9991
+        },
+        {
+          "kind": "basic",
+          "actor": 1,
+          "time": 13.559999999999924,
+          "before": 9991,
+          "after": 9983
+        },
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9983,
+          "after": 9977
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9977,
+          "after": 9973
+        }
+      ],
+      "grip_samples": [
+        10,
+        5
+      ],
+      "max_grip_error": 3.014,
+      "errors": []
+    },
+    {
+      "case": "candidate-740-ally-1",
+      "ticks": 106,
+      "hits": [
+        {
+          "kind": "basic",
+          "actor": 0,
+          "time": 12.919999999999938,
+          "before": 10000,
+          "after": 9991
+        },
+        {
+          "kind": "basic",
+          "actor": 1,
+          "time": 13.559999999999924,
+          "before": 9990,
+          "after": 9982
+        },
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9982,
+          "after": 9976
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9976,
+          "after": 9972
+        }
+      ],
+      "grip_samples": [
+        10,
+        5
+      ],
+      "max_grip_error": 3.014,
+      "errors": []
+    },
+    {
+      "case": "candidate-740-enemy-1",
+      "ticks": 106,
+      "hits": [
+        {
+          "kind": "basic",
+          "actor": 0,
+          "time": 12.919999999999938,
+          "before": 10000,
+          "after": 9991
+        },
+        {
+          "kind": "basic",
+          "actor": 1,
+          "time": 13.559999999999924,
+          "before": 9991,
+          "after": 9983
+        },
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9983,
+          "after": 9977
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9977,
+          "after": 9973
+        }
+      ],
+      "grip_samples": [
+        10,
+        5
+      ],
+      "max_grip_error": 3.014,
+      "errors": []
+    },
+    {
+      "case": "candidate-740-ally-2",
+      "ticks": 106,
+      "hits": [
+        {
+          "kind": "basic",
+          "actor": 0,
+          "time": 12.919999999999938,
+          "before": 10000,
+          "after": 9991
+        },
+        {
+          "kind": "basic",
+          "actor": 1,
+          "time": 13.559999999999924,
+          "before": 9990,
+          "after": 9982
+        },
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9982,
+          "after": 9976
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9976,
+          "after": 9972
+        }
+      ],
+      "grip_samples": [
+        10,
+        5
+      ],
+      "max_grip_error": 3.014,
+      "errors": []
+    },
+    {
+      "case": "candidate-740-enemy-2",
+      "ticks": 106,
+      "hits": [
+        {
+          "kind": "basic",
+          "actor": 0,
+          "time": 12.919999999999938,
+          "before": 10000,
+          "after": 9991
+        },
+        {
+          "kind": "basic",
+          "actor": 1,
+          "time": 13.559999999999924,
+          "before": 9991,
+          "after": 9983
+        },
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9983,
+          "after": 9977
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9977,
+          "after": 9973
+        }
+      ],
+      "grip_samples": [
+        10,
+        5
+      ],
+      "max_grip_error": 3.014,
+      "errors": []
+    },
+    {
+      "case": "candidate-800-ally-1",
+      "ticks": 106,
+      "hits": [
+        {
+          "kind": "basic",
+          "actor": 0,
+          "time": 12.919999999999938,
+          "before": 10000,
+          "after": 9991
+        },
+        {
+          "kind": "basic",
+          "actor": 1,
+          "time": 13.559999999999924,
+          "before": 9990,
+          "after": 9982
+        },
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9982,
+          "after": 9976
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9976,
+          "after": 9972
+        }
+      ],
+      "grip_samples": [
+        10,
+        5
+      ],
+      "max_grip_error": 3.014,
+      "errors": []
+    },
+    {
+      "case": "candidate-800-enemy-1",
+      "ticks": 106,
+      "hits": [
+        {
+          "kind": "basic",
+          "actor": 0,
+          "time": 12.919999999999938,
+          "before": 10000,
+          "after": 9991
+        },
+        {
+          "kind": "basic",
+          "actor": 1,
+          "time": 13.559999999999924,
+          "before": 9991,
+          "after": 9983
+        },
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9983,
+          "after": 9977
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9977,
+          "after": 9973
+        }
+      ],
+      "grip_samples": [
+        10,
+        5
+      ],
+      "max_grip_error": 3.014,
+      "errors": []
+    }
+  ]
+}
