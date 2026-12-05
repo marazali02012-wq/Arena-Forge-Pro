@@ -1,0 +1,46 @@
+{
+  "full": {
+    "frames": 432,
+    "mesh_frames": 120,
+    "pose_frames": 232,
+    "max_prisms": 12,
+    "old_title_clashes": 0,
+    "new_title_clashes": 0,
+    "hits": 24,
+    "normal_hits": 0,
+    "cases": 8
+  },
+  "lite": {
+    "frames": 324,
+    "mesh_frames": 0,
+    "pose_frames": 0,
+    "max_prisms": 0,
+    "old_title_clashes": 0,
+    "new_title_clashes": 0,
+    "hits": 18,
+    "normal_hits": 0,
+    "cases": 6
+  },
+  "stun": {
+    "frames": 228,
+    "mesh_frames": 0,
+    "pose_frames": 24,
+    "max_prisms": 0,
+    "old_title_clashes": 0,
+    "new_title_clashes": 0,
+    "hits": 0,
+    "normal_hits": 0,
+    "cases": 6
+  },
+  "normal": {
+    "frames": 432,
+    "mesh_frames": 80,
+    "pose_frames": 224,
+    "max_prisms": 2,
+    "old_title_clashes": 0,
+    "new_title_clashes": 0,
+    "hits": 0,
+    "normal_hits": 16,
+    "cases": 8
+  }
+}
