@@ -1,0 +1,119 @@
+{
+  "cases": [
+    {
+      "case": [
+        "ally",
+        740,
+        1,
+        "normal"
+      ],
+      "steps": 100,
+      "visibleFlight": 9,
+      "originalImpactFrames": 21,
+      "sameMechanics": true,
+      "damage": 12,
+      "baselineContactPreserved": true,
+      "releaseToHit": 0.36
+    },
+    {
+      "case": [
+        "enemy",
+        800,
+        1,
+        "normal"
+      ],
+      "steps": 100,
+      "visibleFlight": 9,
+      "originalImpactFrames": 21,
+      "sameMechanics": true,
+      "damage": 12,
+      "baselineContactPreserved": true,
+      "releaseToHit": 0.36
+    },
+    {
+      "case": [
+        "ally",
+        740,
+        0,
+        "normal"
+      ],
+      "steps": 100,
+      "visibleFlight": 9,
+      "originalImpactFrames": 21,
+      "sameMechanics": true,
+      "damage": 12,
+      "baselineContactPreserved": true,
+      "releaseToHit": 0.36
+    },
+    {
+      "case": [
+        "enemy",
+        800,
+        2,
+        "normal"
+      ],
+      "steps": 100,
+      "visibleFlight": 9,
+      "originalImpactFrames": 21,
+      "sameMechanics": true,
+      "damage": 12,
+      "baselineContactPreserved": true,
+      "releaseToHit": 0.36
+    },
+    {
+      "case": [
+        "ally",
+        740,
+        1,
+        "shield"
+      ],
+      "steps": 100,
+      "visibleFlight": 9,
+      "originalImpactFrames": 21,
+      "sameMechanics": true,
+      "damage": 0,
+      "baselineContactPreserved": true,
+      "releaseToHit": 0.36
+    },
+    {
+      "case": [
+        "enemy",
+        740,
+        1,
+        "kill"
+      ],
+      "steps": 100,
+      "visibleFlight": 9,
+      "originalImpactFrames": 21,
+      "sameMechanics": true,
+      "damage": 1,
+      "baselineContactPreserved": true,
+      "releaseToHit": 0.36
+    },
+    {
+      "case": [
+        "ally",
+        740,
+        1,
+        "cancel"
+      ],
+      "steps": 100,
+      "visibleFlight": 0,
+      "originalImpactFrames": 0,
+      "sameMechanics": true
+    },
+    {
+      "case": [
+        "ally",
+        740,
+        1,
+        "other"
+      ],
+      "steps": 100,
+      "visibleFlight": 0,
+      "originalImpactFrames": 0,
+      "sameMechanics": true
+    }
+  ],
+  "fallbackExact": true
+}

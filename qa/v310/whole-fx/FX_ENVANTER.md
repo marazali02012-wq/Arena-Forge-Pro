@@ -47,7 +47,7 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 | Toprak Yarıcı | Toprak Çıkışı | 0 | Oynanış örneği bekliyor |
 | Zincir Kıran | Zincir Kancası | 0 | Oynanış örneği bekliyor |
 | Kılıçlı Asker | Yan Yana | 0 | Yan Yana FBX, normal çelik, sahaya giriş ve mezar taşı yerel testte geçti; fiziksel cihaz ve çevrim içi açık |
-| Orman Okçusu | Donduran Ok | 1 | Oynanış örneği bekliyor |
+| Orman Okçusu | Donduran Ok | 1 | Donduran Ok 3D uçuş yerel testte; stok isabet korundu; normal ok ve giriş açık |
 | Gölge Suikastçı | Gölge Kesiği | 0 | Oynanış örneği bekliyor |
 | Mavi Büyücü | İkiz Kıvılcım | 1 | Oynanış örneği bekliyor |
 | Işık Şifacısı | İlk Işık | 0 | Oynanış örneği bekliyor |
