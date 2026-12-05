@@ -1,0 +1,254 @@
+{
+  "pairs": 16,
+  "paired_ticks": 800,
+  "cases": [
+    {
+      "case": "plain-740-ally-0",
+      "ticks": 50,
+      "buried": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "artDraws": 16,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": "plain-740-enemy-0",
+      "ticks": 50,
+      "buried": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "artDraws": 0,
+      "frames": []
+    },
+    {
+      "case": "plain-740-ally-1",
+      "ticks": 50,
+      "buried": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "artDraws": 16,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": "plain-740-enemy-1",
+      "ticks": 50,
+      "buried": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "artDraws": 0,
+      "frames": []
+    },
+    {
+      "case": "plain-740-ally-2",
+      "ticks": 50,
+      "buried": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "artDraws": 16,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": "plain-740-enemy-2",
+      "ticks": 50,
+      "buried": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "artDraws": 0,
+      "frames": []
+    },
+    {
+      "case": "plain-800-ally-1",
+      "ticks": 50,
+      "buried": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "artDraws": 16,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": "plain-800-enemy-1",
+      "ticks": 50,
+      "buried": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "artDraws": 0,
+      "frames": []
+    },
+    {
+      "case": "night-740-ally-0",
+      "ticks": 50,
+      "buried": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "artDraws": 16,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": "night-740-enemy-0",
+      "ticks": 50,
+      "buried": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "artDraws": 0,
+      "frames": []
+    },
+    {
+      "case": "night-740-ally-1",
+      "ticks": 50,
+      "buried": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "artDraws": 16,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": "night-740-enemy-1",
+      "ticks": 50,
+      "buried": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "artDraws": 0,
+      "frames": []
+    },
+    {
+      "case": "night-740-ally-2",
+      "ticks": 50,
+      "buried": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "artDraws": 16,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": "night-740-enemy-2",
+      "ticks": 50,
+      "buried": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "artDraws": 0,
+      "frames": []
+    },
+    {
+      "case": "night-800-ally-1",
+      "ticks": 50,
+      "buried": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "artDraws": 16,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "case": "night-800-enemy-1",
+      "ticks": 50,
+      "buried": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "artDraws": 0,
+      "frames": []
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Arena Forge Pro V310 TEST · M07 Toprak Yarıcı — dost tünel kabarması
+
+İzole `experiment/v310-simple-fx-cleanup`; temel `55d7f8c5e7ce5b0dac2c0a29ebc9a2f370834601` (HTML `8bbc1dd7dd34af8f4d264dcab561e06551445d1dc047c017b7ac0d410d31b9ab`). Yeni aday HTML `43fe7a6013c0bc2f61eb948274288b8974e09f191921f6cb42a2dad5bcd84226`. Minyon gövdesi 2D, alan ve animasyon hızı değişmedi. Yalnız mevcut dost yeraltı göstergesi `af310EarthTravelCue` değişti; atlas tamamlanmazsa eski görünüm otomatik döner. Ana dal, taban dalı, Play Store, canlı servis, APK/AAB yok.
+
+## Tasarım ve görsel karar
+Önceki 512×256 şeffaf atlasta koyu ve ince taş sırtı açık taş deseniyle karışıyor; karanlıkta da boşluk gibi görünebiliyor. Sadece büyütme eski değerlendirmede yetersiz kaldı. Büyük halka, gerçek olmayan hasar bölgesi izlenimi verir. Burada özgün, yere yakın, yönlü ışık alan sıcak mineral çıkıntısı ve küçük parçacıklar seçildi; sona doğru söner, gerçek çıkış çarpmasıyla karışmaz. [Heroic sanatçı savaş çalışması](https://www.behance.net/gallery/82615421/Heroic-Magic-Duel-UI), [Riot okunurluk](https://www.riotgames.com/en/artedu/visual-effects), [Rek'Sai'nin yeraltı ile çıkış ayrımı](https://www.leagueoflegends.com/en-us/champions/reksai/) yalnız çalışma ilkesi referansı; dış çizim, kod, doku kopyalanmadı. Hareketli 3D kaynak `ridge.py`, örnek orta kare GLB 288 üçgen (Khronos 0 hata/0 uyarı); aynı geometri yönlü ışıkla 8 karelik alfa WebP'ye işlendi, 768×54, 20.652 bayt. Gerçek zamanlı 3D değil.
+
+[Oyun içi önce/sonra](proof.webp), [açık ve karanlık zemin hareket önizlemesi](https://drive.google.com/file/d/1ZgI2c0NAUsVTF4KmVPoZNkF2ahcNkxhr/view?usp=drivesdk) SHA256 `1a51594cfd63f7f8e1198ed344b59580f050e6faa6631464ebbdb875e57eb12f`. Gerçek oyun kareleri yavaş oynatıldı; karşılaştırma kırpımı misafir HUD'unun bağımsız rastgele portre/deste bölümünü dışarıda bırakır. Üç koridorda ve iki zeminde 6 dost tünel karesinde fark sadece iz çevresinde (1044–1225 piksel). 18 düşman tünel/iki takım çıkış karesinde denetlenen orta saha pikseli aynı. Açık ve karanlık zeminde 2D birimi veya can çubuğunu örtmüyor. Düşük donanım FPS'si ölçülmedi.
+
+## Yerel kabul
+- Gerçek Chromium motoru; iki takım, üç koridor, 740/800×360, 2 gerçek zemin. 16 eşli koşu / 800 adım, yalnız çizim izleri ayrıldı. 16 yeraltı adımı, 0,63 sn, 0,17412 yol, hasar almama denemesinde 9 ham→0, çıkışta gerçek iki hedefe 30'ar HP, ilgisiz ve uzak hedef dokunulmadı. 8 dost koşusunda 16 doğru çizim ve 8 kare, 8 rakip koşusunda sıfır iz.
+- Gerçek motor iptali, hayalet, yön aynası, sürenin sonu, bozuk yeni atlas ve eski görsele dönüş doğrulandı. Ayrı normal temas 9 eşli/576 adım, giriş ve mezar 6 eşli/180 adım kayıtları birebir eşit. Normal hasar 31. Onaylı ortak giriş/mezar ve Toprak Çıkışı aynen kaldı. `parity.json`, `pixels.json`, `regression.json`.
+- M07 yerel görsel turu tamam; 7/59. Fiziksel Android, online ve tam maç ayrı açık. M08 Gölge Suikastçı sırada.
+
+Yeniden üretme: mevcut `roster-vfx-method/rebuild.sh`, son adım bu dizinin `patch.py` yaması, tam geri dönüş son yamayı atlamak. Test `B` Chromium, `NODE_PATH` Playwright, adayda `RIDGE=1`; çift sonuç için `compare.py` ve `pixels.py`.

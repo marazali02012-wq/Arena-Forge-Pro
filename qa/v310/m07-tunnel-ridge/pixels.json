@@ -1,0 +1,152 @@
+[
+  {
+    "frame": "plain-740-ally-0-travel.png",
+    "changedBattlefieldPixels": 1044,
+    "bound": [
+      355,
+      86,
+      415,
+      111
+    ]
+  },
+  {
+    "frame": "plain-740-ally-0-impact.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  },
+  {
+    "frame": "plain-740-enemy-0-travel.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  },
+  {
+    "frame": "plain-740-enemy-0-impact.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  },
+  {
+    "frame": "plain-740-ally-1-travel.png",
+    "changedBattlefieldPixels": 1131,
+    "bound": [
+      354,
+      135,
+      416,
+      161
+    ]
+  },
+  {
+    "frame": "plain-740-ally-1-impact.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  },
+  {
+    "frame": "plain-740-enemy-1-travel.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  },
+  {
+    "frame": "plain-740-enemy-1-impact.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  },
+  {
+    "frame": "plain-740-ally-2-travel.png",
+    "changedBattlefieldPixels": 1225,
+    "bound": [
+      352,
+      185,
+      417,
+      212
+    ]
+  },
+  {
+    "frame": "plain-740-ally-2-impact.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  },
+  {
+    "frame": "plain-740-enemy-2-travel.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  },
+  {
+    "frame": "plain-740-enemy-2-impact.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  },
+  {
+    "frame": "night-740-ally-0-travel.png",
+    "changedBattlefieldPixels": 1054,
+    "bound": [
+      355,
+      86,
+      415,
+      111
+    ]
+  },
+  {
+    "frame": "night-740-ally-0-impact.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  },
+  {
+    "frame": "night-740-enemy-0-travel.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  },
+  {
+    "frame": "night-740-enemy-0-impact.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  },
+  {
+    "frame": "night-740-ally-1-travel.png",
+    "changedBattlefieldPixels": 1136,
+    "bound": [
+      354,
+      135,
+      416,
+      162
+    ]
+  },
+  {
+    "frame": "night-740-ally-1-impact.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  },
+  {
+    "frame": "night-740-enemy-1-travel.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  },
+  {
+    "frame": "night-740-enemy-1-impact.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  },
+  {
+    "frame": "night-740-ally-2-travel.png",
+    "changedBattlefieldPixels": 1218,
+    "bound": [
+      352,
+      184,
+      417,
+      212
+    ]
+  },
+  {
+    "frame": "night-740-ally-2-impact.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  },
+  {
+    "frame": "night-740-enemy-2-travel.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  },
+  {
+    "frame": "night-740-enemy-2-impact.png",
+    "changedBattlefieldPixels": 0,
+    "bound": null
+  }
+]
