@@ -1,0 +1,7 @@
+Kay Lousberg / KayKit - Character Animations 1.1, Rig_Medium_CombatMelee.fbx, CC0.
+Author and licence: https://kaylousberg.com/game-assets/character-animations
+Download: https://kaylousberg.itch.io/kaykit-character-animations
+FBX SHA-256 018ba1c4f2ad30e9d4b051f12c46eb3fa3da01c1d4cba3603f673dca3bf899ca.
+Archive SHA-256 65882f31f905ad2e953819648a59287cdeab8f623908d5ef701971d3758be20f.
+Blender 4.3.2 native imported sampled actions, 30 fps: Melee_1H_Attack_Stab, Melee_1H_Attack_Jump_Chop. Melee_1H_Attack_Slice_Diagonal measured as alternative only; not in the runtime atlas.
+No KayKit mesh, material or original model was used in the game. Original Arena Forge Pro hood, twin daggers and cloth pixels remain authored game assets. Existing special X, 3D-baked travel and subsequent 3D-baked contact kept.

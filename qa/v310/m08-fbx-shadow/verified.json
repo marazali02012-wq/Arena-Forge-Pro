@@ -1,0 +1,523 @@
+{
+  "paired": [
+    {
+      "label": "ally-1-740-basic-plain",
+      "steps": 50,
+      "foe_hp": [
+        38,
+        26,
+        26
+      ],
+      "cells": [
+        0,
+        2,
+        5,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15,
+        16,
+        18,
+        19
+      ],
+      "fx": [
+        "dagger_stab",
+        "needle",
+        "summon_circle",
+        "summon_circle_red"
+      ],
+      "delta_y": []
+    },
+    {
+      "label": "enemy-1-800-basic-night",
+      "steps": 50,
+      "foe_hp": [
+        38,
+        26,
+        26
+      ],
+      "cells": [
+        0,
+        2,
+        5,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15,
+        16,
+        18,
+        19
+      ],
+      "fx": [
+        "dagger_stab",
+        "needle",
+        "summon_circle",
+        "summon_circle_red"
+      ],
+      "delta_y": []
+    },
+    {
+      "label": "ally-0-740-basic-night",
+      "steps": 50,
+      "foe_hp": [
+        38,
+        26,
+        26
+      ],
+      "cells": [
+        0,
+        2,
+        5,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15,
+        16,
+        18,
+        19
+      ],
+      "fx": [
+        "dagger_stab",
+        "needle",
+        "summon_circle",
+        "summon_circle_red"
+      ],
+      "delta_y": []
+    },
+    {
+      "label": "enemy-2-800-basic-plain",
+      "steps": 50,
+      "foe_hp": [
+        38,
+        26,
+        26
+      ],
+      "cells": [
+        0,
+        2,
+        5,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15,
+        16,
+        18,
+        19
+      ],
+      "fx": [
+        "dagger_stab",
+        "needle",
+        "summon_circle",
+        "summon_circle_red"
+      ],
+      "delta_y": []
+    },
+    {
+      "label": "ally-2-800-basic-plain",
+      "steps": 50,
+      "foe_hp": [
+        38,
+        26,
+        26
+      ],
+      "cells": [
+        0,
+        2,
+        5,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15,
+        16,
+        18,
+        19
+      ],
+      "fx": [
+        "dagger_stab",
+        "needle",
+        "summon_circle",
+        "summon_circle_red"
+      ],
+      "delta_y": []
+    },
+    {
+      "label": "enemy-0-740-basic-night",
+      "steps": 50,
+      "foe_hp": [
+        38,
+        26,
+        26
+      ],
+      "cells": [
+        0,
+        2,
+        5,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15,
+        16,
+        18,
+        19
+      ],
+      "fx": [
+        "dagger_stab",
+        "needle",
+        "summon_circle",
+        "summon_circle_red"
+      ],
+      "delta_y": []
+    },
+    {
+      "label": "ally-1-740-shield-plain",
+      "steps": 50,
+      "foe_hp": [
+        0,
+        0,
+        0
+      ],
+      "cells": [
+        0,
+        2,
+        5,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15,
+        16,
+        18,
+        19
+      ],
+      "fx": [
+        "summon_circle",
+        "summon_circle_red"
+      ],
+      "delta_y": []
+    },
+    {
+      "label": "enemy-1-800-kill-night",
+      "steps": 50,
+      "foe_hp": [
+        1
+      ],
+      "cells": [
+        0,
+        2,
+        5,
+        8,
+        9,
+        10,
+        12,
+        13,
+        15,
+        16,
+        18,
+        19
+      ],
+      "fx": [
+        "dagger_stab",
+        "summon_circle",
+        "summon_circle_red"
+      ],
+      "delta_y": []
+    },
+    {
+      "label": "ally-1-740-empty-plain",
+      "steps": 50,
+      "foe_hp": [],
+      "cells": [],
+      "fx": [
+        "summon_circle",
+        "summon_circle_red"
+      ],
+      "delta_y": []
+    },
+    {
+      "label": "enemy-1-740-other-night",
+      "steps": 50,
+      "foe_hp": [
+        19,
+        19,
+        19
+      ],
+      "cells": [],
+      "fx": [
+        "summon_circle",
+        "summon_circle_red"
+      ],
+      "delta_y": []
+    },
+    {
+      "label": "ally-1-740-soft-plain",
+      "steps": 50,
+      "foe_hp": [
+        39
+      ],
+      "cells": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        39
+      ],
+      "fx": [
+        "cut3d",
+        "shadow-X",
+        "summon_circle",
+        "summon_circle_red"
+      ],
+      "delta_y": []
+    },
+    {
+      "label": "enemy-2-800-cancel-night",
+      "steps": 50,
+      "foe_hp": [],
+      "cells": [
+        20
+      ],
+      "fx": [
+        "shadow-X",
+        "summon_circle",
+        "summon_circle_red"
+      ],
+      "delta_y": []
+    },
+    {
+      "label": "enemy-1-800-soft-night",
+      "steps": 50,
+      "foe_hp": [
+        39
+      ],
+      "cells": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        39
+      ],
+      "fx": [
+        "cut3d",
+        "shadow-X",
+        "summon_circle",
+        "summon_circle_red"
+      ],
+      "delta_y": []
+    },
+    {
+      "label": "ally-0-740-soft-night",
+      "steps": 50,
+      "foe_hp": [
+        39
+      ],
+      "cells": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        39
+      ],
+      "fx": [
+        "cut3d",
+        "shadow-X",
+        "summon_circle",
+        "summon_circle_red"
+      ],
+      "delta_y": []
+    },
+    {
+      "label": "enemy-0-740-hard-plain",
+      "steps": 50,
+      "foe_hp": [
+        31
+      ],
+      "cells": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        39
+      ],
+      "fx": [
+        "cut3d",
+        "shadow-X",
+        "summon_circle",
+        "summon_circle_red"
+      ],
+      "delta_y": []
+    },
+    {
+      "label": "ally-2-800-hard-plain",
+      "steps": 50,
+      "foe_hp": [
+        31
+      ],
+      "cells": [
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        35,
+        36,
+        37,
+        39
+      ],
+      "fx": [
+        "cut3d",
+        "shadow-X",
+        "summon_circle",
+        "summon_circle_red"
+      ],
+      "delta_y": []
+    },
+    {
+      "label": "ally-1-740-cancel-plain",
+      "steps": 50,
+      "foe_hp": [],
+      "cells": [
+        20
+      ],
+      "fx": [
+        "shadow-X",
+        "summon_circle",
+        "summon_circle_red"
+      ],
+      "delta_y": []
+    }
+  ],
+  "entry": [
+    {
+      "team": "ally",
+      "kind": "ambush",
+      "fbx_draw_ticks": 38,
+      "hidden_ticks": 4,
+      "steps": 69,
+      "delta_y": []
+    },
+    {
+      "team": "enemy",
+      "kind": "ambush",
+      "fbx_draw_ticks": 38,
+      "hidden_ticks": 4,
+      "steps": 69,
+      "delta_y": []
+    },
+    {
+      "team": "ally",
+      "kind": "expiry",
+      "fbx_draw_ticks": 0,
+      "hidden_ticks": 55,
+      "steps": 69,
+      "delta_y": []
+    },
+    {
+      "team": "enemy",
+      "kind": "expiry",
+      "fbx_draw_ticks": 0,
+      "hidden_ticks": 55,
+      "steps": 69,
+      "delta_y": []
+    },
+    {
+      "team": "ally",
+      "kind": "grave",
+      "fbx_draw_ticks": 0,
+      "hidden_ticks": 55,
+      "steps": 69,
+      "delta_y": []
+    },
+    {
+      "team": "enemy",
+      "kind": "grave",
+      "fbx_draw_ticks": 0,
+      "hidden_ticks": 55,
+      "steps": 69,
+      "delta_y": []
+    }
+  ],
+  "corrupt": {
+    "steps": 50,
+    "combat_crop_pixels_equal_frames": 50,
+    "delta_y": []
+  },
+  "sha256": {
+    "before.html": "db3dffca1293259137bfaf40b7aed35cbbcf82147a40703329579dc1ede22c86",
+    "after-v4.html": "ed9f159ffecb3213dfe67a501f0a0e13db77ad91a633194865641c2ac6f418ff",
+    "m08-onizleme.mp4": "ffa3f22eabcdc4bab50c7401582460c3066eb6bdf5f79fd34b597ab6c14887b5"
+  }
+}
