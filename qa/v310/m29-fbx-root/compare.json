@@ -1,0 +1,186 @@
+{
+  "cases": 30,
+  "steps": 1800,
+  "summary": [
+    {
+      "case": "740-0-ally-full",
+      "steps": 60,
+      "rootEvents": 4,
+      "woodFrames": 64
+    },
+    {
+      "case": "740-0-enemy-full",
+      "steps": 60,
+      "rootEvents": 4,
+      "woodFrames": 64
+    },
+    {
+      "case": "740-1-ally-full",
+      "steps": 60,
+      "rootEvents": 4,
+      "woodFrames": 64
+    },
+    {
+      "case": "740-1-enemy-full",
+      "steps": 60,
+      "rootEvents": 4,
+      "woodFrames": 64
+    },
+    {
+      "case": "740-2-ally-full",
+      "steps": 60,
+      "rootEvents": 4,
+      "woodFrames": 64
+    },
+    {
+      "case": "740-2-enemy-full",
+      "steps": 60,
+      "rootEvents": 4,
+      "woodFrames": 64
+    },
+    {
+      "case": "800-1-ally-full",
+      "steps": 60,
+      "rootEvents": 4,
+      "woodFrames": 64
+    },
+    {
+      "case": "800-1-enemy-full",
+      "steps": 60,
+      "rootEvents": 4,
+      "woodFrames": 64
+    },
+    {
+      "case": "740-0-ally-normal",
+      "steps": 60,
+      "rootEvents": 0,
+      "woodFrames": 0
+    },
+    {
+      "case": "740-1-enemy-normal",
+      "steps": 60,
+      "rootEvents": 0,
+      "woodFrames": 0
+    },
+    {
+      "case": "740-2-ally-normal",
+      "steps": 60,
+      "rootEvents": 0,
+      "woodFrames": 0
+    },
+    {
+      "case": "800-1-enemy-normal",
+      "steps": 60,
+      "rootEvents": 0,
+      "woodFrames": 0
+    },
+    {
+      "case": "740-0-ally-lite",
+      "steps": 60,
+      "rootEvents": 4,
+      "woodFrames": 0
+    },
+    {
+      "case": "740-1-enemy-lite",
+      "steps": 60,
+      "rootEvents": 4,
+      "woodFrames": 0
+    },
+    {
+      "case": "740-2-ally-lite",
+      "steps": 60,
+      "rootEvents": 4,
+      "woodFrames": 0
+    },
+    {
+      "case": "800-1-enemy-lite",
+      "steps": 60,
+      "rootEvents": 4,
+      "woodFrames": 0
+    },
+    {
+      "case": "740-0-ally-move",
+      "steps": 60,
+      "rootEvents": 4,
+      "woodFrames": 64
+    },
+    {
+      "case": "740-1-enemy-move",
+      "steps": 60,
+      "rootEvents": 4,
+      "woodFrames": 64
+    },
+    {
+      "case": "740-0-ally-absent",
+      "steps": 60,
+      "rootEvents": 0,
+      "woodFrames": 0
+    },
+    {
+      "case": "740-1-enemy-absent",
+      "steps": 60,
+      "rootEvents": 0,
+      "woodFrames": 0
+    },
+    {
+      "case": "740-0-ally-stun",
+      "steps": 60,
+      "rootEvents": 0,
+      "woodFrames": 0
+    },
+    {
+      "case": "740-1-enemy-stun",
+      "steps": 60,
+      "rootEvents": 0,
+      "woodFrames": 0
+    },
+    {
+      "case": "740-0-ally-ward",
+      "steps": 60,
+      "rootEvents": 4,
+      "woodFrames": 62
+    },
+    {
+      "case": "740-1-enemy-ward",
+      "steps": 60,
+      "rootEvents": 4,
+      "woodFrames": 62
+    },
+    {
+      "case": "740-0-ally-immune",
+      "steps": 60,
+      "rootEvents": 3,
+      "woodFrames": 48
+    },
+    {
+      "case": "740-1-enemy-immune",
+      "steps": 60,
+      "rootEvents": 3,
+      "woodFrames": 48
+    },
+    {
+      "case": "740-0-ally-barrier",
+      "steps": 60,
+      "rootEvents": 3,
+      "woodFrames": 48
+    },
+    {
+      "case": "740-1-enemy-barrier",
+      "steps": 60,
+      "rootEvents": 3,
+      "woodFrames": 48
+    },
+    {
+      "case": "740-0-ally-gate",
+      "steps": 60,
+      "rootEvents": 3,
+      "woodFrames": 48
+    },
+    {
+      "case": "740-1-enemy-gate",
+      "steps": 60,
+      "rootEvents": 3,
+      "woodFrames": 48
+    }
+  ]
+}
