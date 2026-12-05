@@ -4,6 +4,8 @@ Kaynak: gerçek Chromium kayıtları. 59 aktif kart, 5 kahramanın 25 büyüsü 
 
 ## Kapsam
 
+**5 Aralık kapsam kararı:** Minyon çizimleri 2D kalır. Büyüler, portallar, savaş sahası ve çevresi, mod görselleri ve ekran geri bildirimleri 3D görsel denetim kapsamındadır. Her varlık için kaynak türü (gerçek geometri, 3D kaynaktan atlas veya mevcut 2D), kullanımda olan yol ve test durumu ayrı kaydedilir. Önceden işlenmiş atlas, gerçek zamanlı 3D sayılmaz. Sahne ve portal adaylarının ayrı gerçek 3D geometrisi mevcut kamera, 3 koridor, isabet, HUD ve mobil güç sınırlarıyla doğrulanır; görsel denetimi geçmeyen aday mevcut çizimi değiştirmez.
+
 | Aile | Kapsam ve durum |
 |---|---|
 | Kartlar | Her kartta doğma, normal saldırı/atış, isabet, hasar tepkisi ve özel hazırlık/temas/toparlanma. Ölüm: 59 ayrı mezar taşı, iki taraf yerel doğrulama. Aşağıdaki 59 satır ayrı kabul ister. |
@@ -43,7 +45,7 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 | Mantar Davulcusu | Spor Ritmi | 1 | Oynanış örneği bekliyor |
 | Ocak Dövücüsü | Ocak Kıvılcımı | 0 | Oynanış örneği bekliyor |
 | Sedef Pervane | Sedef Saptırması | 1 | Oynanış örneği bekliyor |
-| Sıçrayan Koçbaşı | Koçbaşı İnişi | 0 | Oynanış örneği bekliyor |
+| Sıçrayan Koçbaşı | Koçbaşı İnişi | 0 | Özel iniş ve normal boynuz teması 3D kaynaklı yerel atlas; orijinal giriş; 3D gerçek zamanlı değil |
 | Toprak Yarıcı | Toprak Çıkışı | 0 | Oynanış örneği bekliyor |
 | Zincir Kıran | Zincir Kancası | 0 | Oynanış örneği bekliyor |
 | Kılıçlı Asker | Yan Yana | 0 | Yan Yana FBX, normal çelik, sahaya giriş ve mezar taşı yerel testte geçti; fiziksel cihaz ve çevrim içi açık |

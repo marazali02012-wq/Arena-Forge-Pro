@@ -1,6 +1,6 @@
 # Arena Forge · 59 minyonun aynı yöntemle görsel denetimi
 
-Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** Önce M1–M3 yerel adayları, sırada M04 Sıçrayan Koçbaşı normal darbe ve giriş. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
+Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** M1–M4 yerel adayları, sırada M05 Alize Bıçaklı. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
 
 1. Önce eski normal ve özel eylemi gerçek oyun ekranında kaydet: hazırlık, yol, temas; destek için alan/koruma bitişi. Ortak giriş efekti iyi okunuyorsa koru.
 2. Tek fark oynanıştan gelsin: ağır vuruş yer hizasında, mermi yönlü ve ince, alan saldırısı gerçek sınırda, destek görünümü hasar patlamasına benzemesin. Görsel özgün olmalı; her minyonun rolü ve mevcut yeteneğine bağlanır.
@@ -14,7 +14,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M01 | Kılıçlı Asker | slash | Yan Yana | Vuruş/özel/giriş yerel; mezar |
 | M02 | Ağır Zırhlı | bash | Çelik Siper | Vuruş/özel/kalkan yerel; giriş ortak, mezar |
 | M03 | Orman Okçusu | bow | Donduran Ok | Normal ve özel ok yerel; giriş ortak, mezar |
-| M04 | Sıçrayan Koçbaşı | bash | Koçbaşı İnişi | Özel 3D iniş yerel testte geçti; normal kafa darbesi ve giriş açık |
+| M04 | Sıçrayan Koçbaşı | bash | Koçbaşı İnişi | Özel iniş ve normal kafa darbesi 3D kaynaklı yerel atlas; ortak giriş korundu, mezar |
 | M05 | Alize Bıçaklı | stab | Rüzgâr Kesiği | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M06 | Bulut Dalgıcı | stab | Bulut Dalışı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M07 | Toprak Yarıcı | smash | Toprak Çıkışı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
