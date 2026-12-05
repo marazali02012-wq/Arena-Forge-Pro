@@ -1,0 +1,65 @@
+{
+  "exactSHA": "48b11bd43b2f278c7b6b7c86577c76ec2f42939797c705ae77a6919b1b6a0112",
+  "cases": [
+    {
+      "team": "ally",
+      "lane": 1,
+      "kind": "fresh",
+      "steps": 30,
+      "draws": {
+        "summon_circle": 16,
+        "grave": 13
+      }
+    },
+    {
+      "team": "enemy",
+      "lane": 1,
+      "kind": "fresh",
+      "steps": 30,
+      "draws": {
+        "summon_circle_red": 16,
+        "grave": 13
+      }
+    },
+    {
+      "team": "ally",
+      "lane": 0,
+      "kind": "fresh",
+      "steps": 30,
+      "draws": {
+        "summon_circle": 16,
+        "grave": 13
+      }
+    },
+    {
+      "team": "enemy",
+      "lane": 2,
+      "kind": "fresh",
+      "steps": 30,
+      "draws": {
+        "summon_circle_red": 16,
+        "grave": 13
+      }
+    },
+    {
+      "team": "ally",
+      "lane": 1,
+      "kind": "other",
+      "steps": 30,
+      "draws": {
+        "swordEntry": 8,
+        "grave": 13
+      }
+    },
+    {
+      "team": "enemy",
+      "lane": 1,
+      "kind": "late",
+      "steps": 30,
+      "draws": {
+        "summon_circle_red": 16,
+        "grave": 13
+      }
+    }
+  ]
+}
