@@ -1,0 +1,62 @@
+{
+  "pairs": 8,
+  "paired_ticks": 384,
+  "cases": [
+    {
+      "case": "740-ally-0",
+      "ticks": 48,
+      "air_ticks": 15,
+      "actual_damage": 28,
+      "atlas_frames": 12
+    },
+    {
+      "case": "740-enemy-0",
+      "ticks": 48,
+      "air_ticks": 15,
+      "actual_damage": 28,
+      "atlas_frames": 12
+    },
+    {
+      "case": "740-ally-1",
+      "ticks": 48,
+      "air_ticks": 15,
+      "actual_damage": 28,
+      "atlas_frames": 12
+    },
+    {
+      "case": "740-enemy-1",
+      "ticks": 48,
+      "air_ticks": 15,
+      "actual_damage": 28,
+      "atlas_frames": 12
+    },
+    {
+      "case": "740-ally-2",
+      "ticks": 48,
+      "air_ticks": 15,
+      "actual_damage": 28,
+      "atlas_frames": 12
+    },
+    {
+      "case": "740-enemy-2",
+      "ticks": 48,
+      "air_ticks": 15,
+      "actual_damage": 28,
+      "atlas_frames": 12
+    },
+    {
+      "case": "800-ally-1",
+      "ticks": 48,
+      "air_ticks": 15,
+      "actual_damage": 28,
+      "atlas_frames": 12
+    },
+    {
+      "case": "800-enemy-1",
+      "ticks": 48,
+      "air_ticks": 15,
+      "actual_damage": 28,
+      "atlas_frames": 12
+    }
+  ]
+}

@@ -28,7 +28,7 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 | Büyücü | Büyü Mührü | 1 | Oynanış örneği bekliyor |
 | Alize Bıçaklı | Rüzgâr Kesiği | 0 | Onaylı V2 ve giriş korundu; özel rüzgâr ve normal hançer 3D kaynaklı yerel atlas |
 | Ayaz Kalkanlısı | Ayaz Kabuğu | 0 | Oynanış örneği bekliyor |
-| Bulut Dalgıcı | Bulut Dalışı | 1 | Oynanış örneği bekliyor |
+| Bulut Dalgıcı | Bulut Dalışı | 1 | Onaylı dalış korundu; normal 3D kaynaklı hava izi ve ortak giriş yerel |
 | Buz Zurnacısı | Ayaz Ezgisi | 1 | Oynanış örneği bekliyor |
 | Donuk Mızrakçı | Delen Buz Mızrağı | 2 | Oynanış örneği bekliyor |
 | El Arabalı Topçu | Ağır Top Atışı | 1 | Oynanış örneği bekliyor |

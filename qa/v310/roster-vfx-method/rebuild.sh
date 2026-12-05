@@ -1,0 +1,33 @@
+#!/usr/bin/env bash
+# Rebuild the accepted isolated candidate, not the active game or a release.
+# Usage: bash qa/v310/roster-vfx-method/rebuild.sh ORIGINAL_INDEX OUTPUT_INDEX
+set -euo pipefail
+if [ "$#" -ne 2 ]; then printf '%s\n' "Usage: $0 ORIGINAL_INDEX OUTPUT_INDEX" >&2; exit 2; fi
+src=$(realpath "$1")
+out=$(realpath -m "$2")
+expected=a7b255b92b5cbe92b54bb7213f8061074b0a5d784581ba4a834dc1ad1e26efbf
+root=$(cd "$(dirname "$0")/.." && pwd)
+if [ "$src" = "$out" ] || [ -e "$out" ] || [ "$(sha256sum "$src" | cut -d ' ' -f 1)" != "$expected" ]; then
+    printf '%s\n' "Need the exact active V310 baseline HTML and a separate output path" >&2
+    exit 1
+fi
+tmp=$(mktemp -d)
+trap 'rm -rf -- "$tmp"' EXIT
+idx=0
+for patch in \
+    m01-fbx/patch-m01.py m02-fbx/patch-m02.py m02-footing/patch-m02-footing.py \
+    m02-ward-vfx/patch-ward.py m02-impact-vfx/patch-impact.py slow-frost-vfx/patch-slow.py \
+    status-cues-vfx/patch-status.py shared-ward-vfx/patch-shared-ward.py freeze-vfx/patch-freeze.py \
+    m01-fx3d/patch.py m01-basic-3d/patch.py m01-life-3d/patch.py grave-markers-59/patch.py \
+    m02-shield-solid/patch.py m02-basic-bash/patch.py m03-frost-flight/patch.py \
+    m03-normal-arrow/patch.py m04-ground-landing/patch.py m04-horn-contact/patch.py \
+    m05-wind-contact/patch.py m05-dagger-contact/patch.py m06-aircut/patch.py
+do
+    idx=$((idx+1))
+    next="$tmp/$idx.html"
+    python "$root/$patch" "$src" "$next"
+    if [ "$(dirname "$src")" = "$tmp" ]; then rm -f -- "$src"; fi
+    src="$next"
+done
+mv -- "$src" "$out"
+sha256sum -- "$out"
