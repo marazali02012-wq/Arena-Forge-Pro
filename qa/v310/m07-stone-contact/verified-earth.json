@@ -1,0 +1,86 @@
+{
+  "pairs": 8,
+  "paired_ticks": 400,
+  "cases": [
+    {
+      "case": "740-ally-0",
+      "ticks": 50,
+      "buried_ticks": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "trail_draws": 15
+    },
+    {
+      "case": "740-enemy-0",
+      "ticks": 50,
+      "buried_ticks": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "trail_draws": 0
+    },
+    {
+      "case": "740-ally-1",
+      "ticks": 50,
+      "buried_ticks": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "trail_draws": 16
+    },
+    {
+      "case": "740-enemy-1",
+      "ticks": 50,
+      "buried_ticks": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "trail_draws": 0
+    },
+    {
+      "case": "740-ally-2",
+      "ticks": 50,
+      "buried_ticks": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "trail_draws": 16
+    },
+    {
+      "case": "740-enemy-2",
+      "ticks": 50,
+      "buried_ticks": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "trail_draws": 0
+    },
+    {
+      "case": "800-ally-1",
+      "ticks": 50,
+      "buried_ticks": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "trail_draws": 16
+    },
+    {
+      "case": "800-enemy-1",
+      "ticks": 50,
+      "buried_ticks": 16,
+      "damage": [
+        30,
+        30
+      ],
+      "trail_draws": 0
+    }
+  ]
+}

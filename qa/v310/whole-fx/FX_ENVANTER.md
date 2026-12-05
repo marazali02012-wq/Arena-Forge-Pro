@@ -46,7 +46,7 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 | Ocak Dövücüsü | Ocak Kıvılcımı | 0 | Oynanış örneği bekliyor |
 | Sedef Pervane | Sedef Saptırması | 1 | Oynanış örneği bekliyor |
 | Sıçrayan Koçbaşı | Koçbaşı İnişi | 0 | Özel iniş ve normal boynuz teması 3D kaynaklı yerel atlas; orijinal giriş; 3D gerçek zamanlı değil |
-| Toprak Yarıcı | Toprak Çıkışı | 0 | Oynanış örneği bekliyor |
+| Toprak Yarıcı | Toprak Çıkışı | 0 | Normal 3D kaynaklı taş teması; dost tünel izi görseli açık |
 | Zincir Kıran | Zincir Kancası | 0 | Oynanış örneği bekliyor |
 | Kılıçlı Asker | Yan Yana | 0 | Yan Yana FBX, normal çelik, sahaya giriş ve mezar taşı yerel testte geçti; fiziksel cihaz ve çevrim içi açık |
 | Orman Okçusu | Donduran Ok | 1 | Donduran Ok ve sıcak tonlu normal ok yerel doğrulandı; orijinal giriş ve isabet korunur |
