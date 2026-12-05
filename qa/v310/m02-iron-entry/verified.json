@@ -1,0 +1,83 @@
+{
+  "cases": [
+    {
+      "case": [
+        740,
+        "ally",
+        1,
+        "fresh"
+      ],
+      "steps": 30,
+      "oldRingFrames": 16,
+      "newIronFrames": 9,
+      "sameCombatAndGrave": true,
+      "graveFrames": 13
+    },
+    {
+      "case": [
+        800,
+        "enemy",
+        1,
+        "fresh"
+      ],
+      "steps": 30,
+      "oldRingFrames": 16,
+      "newIronFrames": 9,
+      "sameCombatAndGrave": true,
+      "graveFrames": 13
+    },
+    {
+      "case": [
+        740,
+        "ally",
+        0,
+        "fresh"
+      ],
+      "steps": 30,
+      "oldRingFrames": 16,
+      "newIronFrames": 9,
+      "sameCombatAndGrave": true,
+      "graveFrames": 13
+    },
+    {
+      "case": [
+        800,
+        "enemy",
+        2,
+        "fresh"
+      ],
+      "steps": 30,
+      "oldRingFrames": 16,
+      "newIronFrames": 9,
+      "sameCombatAndGrave": true,
+      "graveFrames": 13
+    },
+    {
+      "case": [
+        740,
+        "ally",
+        1,
+        "other"
+      ],
+      "steps": 30,
+      "oldRingFrames": 0,
+      "newIronFrames": 0,
+      "sameCombatAndGrave": true,
+      "graveFrames": 13
+    },
+    {
+      "case": [
+        740,
+        "enemy",
+        1,
+        "late"
+      ],
+      "steps": 30,
+      "oldRingFrames": 16,
+      "newIronFrames": 0,
+      "sameCombatAndGrave": true,
+      "graveFrames": 13
+    }
+  ],
+  "fallbackExact": true
+}

@@ -52,7 +52,7 @@ Kabul kapısı: iki taraf, 3 koridor ve küçük ekran gerektikçe; gerçek kare
 | Mavi Büyücü | İkiz Kıvılcım | 1 | Oynanış örneği bekliyor |
 | Işık Şifacısı | İlk Işık | 0 | Oynanış örneği bekliyor |
 | Cüce Savaşçı | Kısa Çekiç | 1 | Oynanış örneği bekliyor |
-| Ağır Zırhlı | Çelik Siper | 1 | Çelik Siper ve normal 3D kalkan temasları iki tarafta geçti; sahaya giriş açık |
+| Ağır Zırhlı | Çelik Siper | 1 | Çelik Siper, normal temas, mavi kalkan, 3D giriş ve mezar taşı yerel testte geçti; fiziksel cihaz ve çevrim içi açık |
 | Kızıl Düellocu | Düello İmzası | 1 | Oynanış örneği bekliyor |
 | Keşifçi | İz Oku | 0 | Oynanış örneği bekliyor |
 | Ateş Büyücüsü | Kor Çemberi | 1 | Oynanış örneği bekliyor |
