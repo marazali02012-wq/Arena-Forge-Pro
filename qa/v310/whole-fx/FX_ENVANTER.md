@@ -145,3 +145,5 @@ M01: [Yan Yana/hasar yazısı çakışması](../m01-video-caption/REPORT.md), ya
 M1–M10 video denetimi: [envanter ve bulgular](../video-audit-m01-m10/TAKIP.md). [M02/M10 ikincil başlıkları](../m02-m10-video-caption/REPORT.md) hasardan ayrıldı; gerçek etkiler ve oynanış değişmedi.
 
 Fırtına Siperi: [gerçek portal hasar yansımasının iki taraflı teması](../portal-storm-reflect/REPORT.md). Korumanın mevcut kalkan atlası korunur; başka koridorda ve gerçek HP kaybı yokken yeni yansıma yok.
+
+Zırh açığı: [ortak savunma zayıflığı rozeti](../shared-vulnerability-badge/REPORT.md). Sonsuz Ayaz’ın asıl buz görseli/hasar durumu ve diğer kartların özel efektleri korunur.
