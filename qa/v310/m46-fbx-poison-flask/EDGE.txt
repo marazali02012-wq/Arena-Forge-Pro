@@ -1,0 +1,7 @@
+740-0-ally-immune PASS HP: [] zehir: None görsel: ['vial']
+740-0-ally-escape PASS HP: [] zehir: None görsel: ['vial']
+740-0-ally-origin PASS HP: [11] zehir: [7.82, 13.879999999999981] görsel: ['poison', 'vial']
+740-0-ally-strong PASS HP: [11] zehir: None görsel: ['vial']
+740-0-ally-cleanse PASS HP: [11] zehir: [7.82, 13.879999999999981] görsel: ['poison', 'vial']
+740-0-ally-fragile PASS HP: [1] zehir: None görsel: ['vial']
+6 eşli kontrol {'steps': 684, 'pose': 150, 'vial': 66, 'poison': 77}

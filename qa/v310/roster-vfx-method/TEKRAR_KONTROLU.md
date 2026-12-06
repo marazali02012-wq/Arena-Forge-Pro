@@ -41,3 +41,5 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 - M44: `Rig_Medium_Special.fbx → Skeletons_Awaken_Standing` f1–31. Çekim ve orijinal 2D Nekromancı bilekleri; M42 Transform ve M43 Cheering ayrı klipler. Ölüm/mezar ve normal atış değişmedi.
 
 - M45: `Rig_Medium_Special.fbx → Skeletons_Taunt` f1–32. El açma ve toplama, özgün 2D Ruh Çağırıcı. M44 Awaken Standing ile aynı paket ama farklı klip; M42 Transform da ayrı. Doğuş görseli yalnız gerçek asker sayısı kadar.
+
+- M46: `Rig_Medium_General.fbx → Use_Item` f1–49. M38 aynı paketin Throw klibiydi. M45 Taunt başka dosyada. Özgün 2D bilekler, tek şişe ve yalnız gerçek zehir kaydı.
