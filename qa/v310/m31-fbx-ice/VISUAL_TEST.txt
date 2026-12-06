@@ -1,0 +1,5 @@
+740-0-ally-full [(6, 10), (2, 10), (5, 10)] [] ['None', 'cold'] 28
+740-0-ally-slow [(6, 15), (2, 15), (5, 10)] [2, 6] ['None', 'cold', 'covered', 'lock'] 28
+800-1-enemy-full [(6, 10), (2, 10), (5, 10)] [] ['None', 'cold'] 28
+800-1-enemy-slow [(6, 15), (2, 15), (5, 10)] [2, 6] ['None', 'cold', 'covered', 'lock'] 28
+4 paired cases, 360 exact ticks

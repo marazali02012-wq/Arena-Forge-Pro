@@ -4,7 +4,7 @@
 
 Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** M01–M09 yerel adayları doğrulandı; sıradaki M10 Kızıl Düellocu. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
 
-**Son kontrol: [M29–M27 efekt gücü yeniden denetimi](../m27-m29-power-proof/REPORT.md) · 47 eşli senaryo.** Sırada M31 Buz Elementali. Kırağı Dokuyucusu M53 olarak kendi sırasında. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
+**Son kontrol: [M31 Buz Elementali](../m31-fbx-ice/REPORT.md).** Sırada M32 Keşifçi. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
 
 1. Önce eski normal ve özel eylemi gerçek oyun ekranında kaydet: hazırlık, yol, temas; destek için alan/koruma bitişi. Ortak giriş efekti iyi okunuyorsa koru.
 2. Tek fark oynanıştan gelsin: ağır vuruş yer hizasında, mermi yönlü ve ince, alan saldırısı gerçek sınırda, destek görünümü hasar patlamasına benzemesin. Görsel özgün olmalı; her minyonun rolü ve mevcut yeteneğine bağlanır.
@@ -45,7 +45,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M28 | Lav Golemi | smash | Lav Havuzu | [Yer tabakası, ayrı çağırma FBX’i, 34 yerel senaryo](../m28-fbx-lava/REPORT.md) |
 | M29 | Kök Titanı | smash | Kök Kuşatması | [Kurt FBX, 3B ayak kökleri, 30 yerel senaryo](../m29-fbx-root/REPORT.md) |
 | M30 | Ateş Elementali | punch | Alev Dalgası | [Güçlü Alev Dalgası V5, iki takımın üçlü videosu ve 34 yerel senaryo](../m30-fire-strength/REPORT.md) |
-| M31 | Buz Elementali | punch | Kırılgan Buz | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M31 | Buz Elementali | punch | Kırılgan Buz | [FBX Raise, yavaşlama/köklenme ayrı, iki takımın önce/sonra kanıtı](../m31-fbx-ice/REPORT.md) |
 | M32 | Keşifçi | bow | İz Oku | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M33 | Arbaletçi | bow | Çifte Nişan | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M34 | Mühendis Nişancı | bullet | Zırh Delen Mermi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |

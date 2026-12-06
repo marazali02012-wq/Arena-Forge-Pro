@@ -21,3 +21,4 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 - M29: `Wolf.fbx` → `Attack` ve `Idle_2_HeadLow`. Dört ayaklı özgün model için insansı alet FBX’i reddedildi. FBX ötelemesi aktarılmadı. M28 çağırma ve lav tekrar olmadı.
 
 - M30: `Rig_Medium_CombatRanged.fbx` → `Ranged_Magic_Shoot` f1–29 (özel). M28 aynı FBX dosyasının `Ranged_Magic_Summon` klibini kullanıyor; bu aynı hareket değildir. Normal yumruk korunur.
+- M31: `Rig_Medium_CombatRanged.fbx` → `Ranged_Magic_Raise` f1–64. M28 `Ranged_Magic_Summon` (f73–130) ve M30 `Ranged_Magic_Shoot` (f1–29) aynı dosyanın farklı klipleridir. Normal yumruk korunur.

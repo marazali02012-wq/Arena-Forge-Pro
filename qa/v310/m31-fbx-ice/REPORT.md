@@ -1,0 +1,17 @@
+# M31 Buz Elementali | Kırılgan Buz V3
+Arena Forge Pro V310; deney dalı experiment/v310-simple-fx-cleanup. Aktif oyun dalı, Play ve sunucu değişmedi.
+
+## Kök neden ve karar
+Orijinal frost_wave ile iki ice_shatter olayının çizicisi eski genel VFX temizliğinde boşaltılmış. Önceden yavaşlamış hedefteki gerçek .7 sn kök ile sadece yavaşlatılmış normal hedefi aynı yüksek #23 vuruş atlası gösteriyor. V1 düz renkli yüzleri nedeniyle görsel olarak elendi. V2 ayrı buz biçimlerini gösteriyordu ama normal darbenin eski yüksek parlaklığı kaybolduğundan elendi. V3 normal vuruşun eski atlasını korur; hareketli buz ön cephesi ekler. Gerçek köklenme varsa örtü yerine ayağa oturan ışıklı, derinliği sıralanmış kristaller çıkar. Biri yere sabitleme, diğeri kısa soğuk isabet. Boss'ta kilidin .315 sn bitişinde özel kristal söner. Eski ağ olayları, düşüş, hasar/menzil, hedef sayısı ve normal animasyon korunur. Düşük grafik ve ağ üzerinden gelen eski olayların orijinal atlası korunur; canlı eş istemcisi test edilmedi.
+
+## FBX
+[KayKit Character Animations v1.1, CC0](https://kaylousberg.com/game-assets/character-animations): Rig_Medium_CombatRanged.fbx, SHA256 b70e1d5ef64fafaad5c50ca2225c238f33ec9622876014f38478deeb10ee2ba4. Blender ile 30 FPS örneklenen `Ranged_Magic_Raise` 1–64 kare; sol ve sağ el hareketi yerindeki 2D karakterin mevcut eklemlerine sınırlı IK ile taşındı. Kök konumu aktarılmadı. M28 Summon ve M30 Shoot ile aynı FBX dosyası ama ayrı animasyon. [Riot görsel efekt eğitimindeki](https://www.riotgames.com/en/artedu/visual-effects) vuruş gücü/durum açıklığı ayrımı kullanıldı; harici oyun varlığı kopyalanmadı.
+ 
+## Tekrar üretim
+Orijinal test tabanı e51391c7b10d31d16c4ab11d775fc679db2d7ffe37cf527994d92ed6a4613d91. V3 aday c5e826ca4ff9a78a4c9d9993688d97dfa1a3156b6d032179ee515cb5f32d0443. patch.py geri uygulandığında kaynak baytlarını doğrular; geçerli aday yalnızca bu hash'in üzerine üretilir. Kaynak klip için sample.py ve retarget.py; test matrix.cjs/compare.py/run.sh; görüş kartı video.py. Düşük donanım ölçümü ve fiziksel Android kapsam dışı.
+
+## Doğrulama
+- 40 eşli Chromium mekanik vakası, her biri 60 gerçek oyun adımı; ekran çizimi kapalı. Ayrı 4 eşli tam render video vakası, her biri 90 adım: toplam **44 eşli vaka / 2.760 birebir durum adımı**. Kural durumu, olay kimliği ve eski atlas olayı, HP, normal hasar, kök, yavaşlama, kırılganlık, hedef ve konum eşleşti. 740×360 ve 800×360, iki takım, üç koridor. Ana testlerde normal, düşük grafik, stün, hedef kaçışı/yokluğu, boss, kalkan, bağışıklık, bariyer, ölüm ve takip vuruşu ayrı.
+- Önceden yavaşlamayan hedefler 10+10+10; üç hedef tavanı. Önceden yavaşlatılmış ilk ikide 15+15+10 ve yalnız ikisinde kök. Kök kapısı/bağışıklık/bariyer başarı taklidi yapmadı; boss .315 sn. Yavaşlık harici vurma üzerinden takip vuruşu 116, sonra 100; bonus yalnız bir kere.
+- [İki takımda yakın önce/sonra kareleri](IMPACT.jpg); ayrıca gerçek Canvas videosu H.264 176 kare/8,80 sn, SHA256 `0d5aea9327e2dad4e27c0e5c99388a883ab8cdfb805bb85859c942d2867cc0cf`; dosya baştan sona decode edildi, dört bölüm sıralı olarak ve iki takımın yakın temasları ayrı incelendi. Görsel karar, sade çizginin üzerine parıltı bindirmek değil; normal parlama kısıtlanmadan gerçek sabitlenen ayağın seçilebilmesi.
+- Sonraki madde M32 Keşifçi; fiziksel Android, FPS, tam maç, çevrim içi ve Play kabulü değildir. V3 geri dönüşü için koşu zincirini M31 yamasından önce durdur; önceki M27–M30 kararları korunur.
