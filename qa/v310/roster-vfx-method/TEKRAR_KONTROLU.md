@@ -26,3 +26,4 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 - M33: `Rig_Medium_CombatRanged.fbx` → `Ranged_2H_Shoot` f1–33. M32 aynı dosyanın Bow Draw/Release klipleri; M03 başka yay klibi. Normal animasyon korunur.
 - M34: `Rig_Medium_CombatRanged.fbx` → `Ranged_1H_Shoot` f1–33. M33 aynı dosyada `Ranged_2H_Shoot`, M32 ayrı Bow Draw/Release. Normal animasyon korunur.
 - M35: `Rig_Medium_CombatRanged.fbx` → `Ranged_2H_Aiming` ve `Ranged_2H_Reload` f1–49. M33 2H Shoot ve M34 1H Shoot aynı dosyanın farklı klipleri. Normal animasyon korunur.
+- M36: `Rig_Medium_CombatRanged.fbx` → `Ranged_2H_Shooting` f1–33 (sürekli klip). M33 `Ranged_2H_Shoot` tek klip, M35 Aiming/Reload ayrı. Normal animasyon korunur.
