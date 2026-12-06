@@ -1,0 +1,2 @@
+8 eşli Chromium koşusu / 768 eşli oyun adımı; {'strong': 1, 'equalLong': 1, 'escape': 1, 'oneEscape': 1, 'originWind': 1, 'originCast': 1, 'override': 1, 'midMove': 1}
+Görsel işaretler hariç kaydedilen tüm mekanik zamanlar, isabet ve yerleşik olaylar birebir.

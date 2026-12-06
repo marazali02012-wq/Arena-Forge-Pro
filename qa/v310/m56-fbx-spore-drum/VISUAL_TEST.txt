@@ -1,0 +1,2 @@
+2 eşli Chromium koşusu / 192 eşli oyun adımı; {'full': 2}
+Görsel işaretler hariç kaydedilen tüm mekanik zamanlar, isabet ve yerleşik olaylar birebir.

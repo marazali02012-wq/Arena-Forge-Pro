@@ -53,3 +53,5 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 - M54: KayKit `Rig_Medium_Tools.fbx → Fishing_Tug` f1–58, mor örgünün el tarafı. M53 Fishing_Cast buz ipinden ayrı gerçek FBX; yalnız canlı çekişte bağ.
 
 - M55: KayKit `Rig_Medium_General.fbx → Interact` f1–40, saatin eldeki çekirdeğinin yönü ve yeri. M38 Throw ve M46 Use_Item aynı paketin başka klipleri. Orijinal 2D gövde değiştirilmedi.
+
+- M56: KayKit `Rig_Medium_Tools.fbx → Working_B` f8–22, davul tokmağına tek vuruş eğrisi; M54 Fishing_Tug ve M55 Interact tekrar edilmedi. 2D mantar çizimi ve güçlü mor sporu aynı.

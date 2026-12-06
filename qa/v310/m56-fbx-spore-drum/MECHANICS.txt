@@ -1,0 +1,2 @@
+46 eşli Chromium koşusu / 4416 eşli oyun adımı; {'full': 8, 'normal': 4, 'lite': 4, 'strong': 2, 'equal': 2, 'equalLong': 2, 'noFoe': 2, 'noAlly': 2, 'escape': 2, 'oneEscape': 2, 'originWind': 2, 'originCast': 2, 'stun': 2, 'death': 2, 'cap': 2, 'cadence': 2, 'override': 2, 'midMove': 2}
+Görsel işaretler hariç kaydedilen tüm mekanik zamanlar, isabet ve yerleşik olaylar birebir.
