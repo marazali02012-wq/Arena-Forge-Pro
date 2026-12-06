@@ -1,0 +1,8 @@
+RESERVES []
+page.evaluate: Error: va_wind cast failed: Gök Zırhı · 1 sn bekleme.
+    at Object.setup (http://127.0.0.1:42021/:33680:39)
+    at eval (eval at evaluate (:290:30), <anonymous>:1:20)
+    at UtilityScript.evaluate (<anonymous>:292:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at /tmp/arena-audit/spell-smoke-mutant.cjs:74:22
+exit=1

@@ -1,0 +1,356 @@
+[
+  {
+    "j": "M01",
+    "n": "Kılıçlı Asker",
+    "a": "Yan Yana",
+    "report": "m01-fbx-special"
+  },
+  {
+    "j": "M02",
+    "n": "Ağır Zırhlı",
+    "a": "Çelik Siper",
+    "report": "m02-fbx"
+  },
+  {
+    "j": "M03",
+    "n": "Orman Okçusu",
+    "a": "Donduran Ok",
+    "report": "m03-fbx-bow"
+  },
+  {
+    "j": "M04",
+    "n": "Sıçrayan Koçbaşı",
+    "a": "Koçbaşı İnişi",
+    "report": "m04-fbx-ram"
+  },
+  {
+    "j": "M05",
+    "n": "Alize Bıçaklı",
+    "a": "Rüzgâr Kesiği",
+    "report": "m05-fbx-daggers"
+  },
+  {
+    "j": "M06",
+    "n": "Bulut Dalgıcı",
+    "a": "Bulut Dalışı",
+    "report": "m06-fbx-dive"
+  },
+  {
+    "j": "M07",
+    "n": "Toprak Yarıcı",
+    "a": "Toprak Çıkışı",
+    "report": "m07-fbx-earth"
+  },
+  {
+    "j": "M08",
+    "n": "Gölge Suikastçı",
+    "a": "Gölge Kesiği",
+    "report": "m08-fbx-shadow"
+  },
+  {
+    "j": "M09",
+    "n": "Cüce Savaşçı",
+    "a": "Kısa Çekiç",
+    "report": "m09-fbx-hammer"
+  },
+  {
+    "j": "M10",
+    "n": "Kızıl Düellocu",
+    "a": "Düello İmzası",
+    "report": "m10-fbx-duel"
+  },
+  {
+    "j": "M11",
+    "n": "Dövüş Ustası",
+    "a": "Asa Karşılığı",
+    "report": "m11-fbx-staff"
+  },
+  {
+    "j": "M12",
+    "n": "Mızrak Ustası",
+    "a": "İkinci Basış",
+    "report": "m12-fbx-spear"
+  },
+  {
+    "j": "M13",
+    "n": "Elit Kadın Savaşçı",
+    "a": "Orak Geçidi",
+    "report": "m13-fbx-axe"
+  },
+  {
+    "j": "M14",
+    "n": "Samuray",
+    "a": "Karşı Kesik",
+    "report": "m14-fbx-samurai"
+  },
+  {
+    "j": "M15",
+    "n": "Ork Savaşçı",
+    "a": "Omuz Darbesi",
+    "report": "m15-fbx-orc"
+  },
+  {
+    "j": "M16",
+    "n": "İskelet Savaşçı",
+    "a": "Son Kemik",
+    "report": "m16-fbx-bone"
+  },
+  {
+    "j": "M17",
+    "n": "İskelet Kalkanlı",
+    "a": "Kemik Duvarı",
+    "report": "m17-fbx-ward"
+  },
+  {
+    "j": "M18",
+    "n": "Buz Şövalyesi",
+    "a": "Kar Hattı",
+    "report": "m18-fbx-ice"
+  },
+  {
+    "j": "M19",
+    "n": "Buz Muhafızı",
+    "a": "Buz Siperi",
+    "report": "m19-fbx-frost-guard"
+  },
+  {
+    "j": "M20",
+    "n": "Alev Bekçisi",
+    "a": "Köz Zırhı",
+    "report": "m20-fbx-ember"
+  },
+  {
+    "j": "M21",
+    "n": "Altın Muhafız",
+    "a": "Altın Nöbet",
+    "report": "m21-fbx-gold"
+  },
+  {
+    "j": "M22",
+    "n": "Ayaz Kalkanlısı",
+    "a": "Ayaz Kabuğu",
+    "report": "m22-fbx-ayaz"
+  },
+  {
+    "j": "M23",
+    "n": "Kehribar Şövalye",
+    "a": "Kehribar Muhafaza",
+    "report": "m23-fbx-amber"
+  },
+  {
+    "j": "M24",
+    "n": "Kutup Kırıcısı",
+    "a": "Kutup Çatlağı",
+    "report": "m24-fbx-polar"
+  },
+  {
+    "j": "M25",
+    "n": "Ocak Dövücüsü",
+    "a": "Ocak Kıvılcımı",
+    "report": "m25-fbx-forge"
+  },
+  {
+    "j": "M26",
+    "n": "Taş Devi",
+    "a": "Yer Sarsıntısı",
+    "report": "m26-fbx-stone"
+  },
+  {
+    "j": "M27",
+    "n": "Kristal Golem",
+    "a": "Kristal Kabuk",
+    "report": "m27-fbx-crystal"
+  },
+  {
+    "j": "M28",
+    "n": "Lav Golemi",
+    "a": "Lav Havuzu",
+    "report": "m28-fbx-lava"
+  },
+  {
+    "j": "M29",
+    "n": "Kök Titanı",
+    "a": "Kök Kuşatması",
+    "report": "m29-fbx-root"
+  },
+  {
+    "j": "M30",
+    "n": "Ateş Elementali",
+    "a": "Alev Dalgası",
+    "report": "m30-fire-strength"
+  },
+  {
+    "j": "M31",
+    "n": "Buz Elementali",
+    "a": "Kırılgan Buz",
+    "report": "m31-fbx-ice"
+  },
+  {
+    "j": "M32",
+    "n": "Keşifçi",
+    "a": "İz Oku",
+    "report": "m32-fbx-scout"
+  },
+  {
+    "j": "M33",
+    "n": "Arbaletçi",
+    "a": "Çifte Nişan",
+    "report": "m33-fbx-arbalet"
+  },
+  {
+    "j": "M34",
+    "n": "Mühendis Nişancı",
+    "a": "Zırh Delen Mermi",
+    "report": "m34-fbx-pierce"
+  },
+  {
+    "j": "M35",
+    "n": "Savaş Mühendisi",
+    "a": "Patlayıcı Mermi",
+    "report": "m35-fbx-blast"
+  },
+  {
+    "j": "M36",
+    "n": "Alev Silahçısı",
+    "a": "Köz Yelpazesi",
+    "report": "m36-fbx-ember"
+  },
+  {
+    "j": "M37",
+    "n": "El Arabalı Topçu",
+    "a": "Ağır Top Atışı",
+    "report": "m37-fbx-cart"
+  },
+  {
+    "j": "M38",
+    "n": "Donuk Mızrakçı",
+    "a": "Delen Buz Mızrağı",
+    "report": "m38-fbx-frost-spear"
+  },
+  {
+    "j": "M39",
+    "n": "Büyücü",
+    "a": "Büyü Mührü",
+    "report": "m39-fbx-magic-seal"
+  },
+  {
+    "j": "M40",
+    "n": "Mavi Büyücü",
+    "a": "İkiz Kıvılcım",
+    "report": "m40-fbx-twin-sparks"
+  },
+  {
+    "j": "M41",
+    "n": "Ateş Büyücüsü",
+    "a": "Kor Çemberi",
+    "report": "m41-fbx-kor-cemberi"
+  },
+  {
+    "j": "M42",
+    "n": "Gece Büyücüsü",
+    "a": "Kesilen Soluk",
+    "report": "m42-fbx-night"
+  },
+  {
+    "j": "M43",
+    "n": "Işık Şifacısı",
+    "a": "İlk Işık",
+    "report": "m43-fbx-first-light"
+  },
+  {
+    "j": "M44",
+    "n": "Nekromancı",
+    "a": "Ruh Payı",
+    "report": "m44-fbx-soul-share"
+  },
+  {
+    "j": "M45",
+    "n": "Ruh Çağırıcı",
+    "a": "Ruh Askerleri",
+    "report": "m45-fbx-spirit-host"
+  },
+  {
+    "j": "M46",
+    "n": "Zehirci",
+    "a": "Zehir Şişesi",
+    "report": "m46-fbx-poison-flask"
+  },
+  {
+    "j": "M47",
+    "n": "Orman Ruhu",
+    "a": "Taze Filiz",
+    "report": "m47-fbx-taze-filiz"
+  },
+  {
+    "j": "M48",
+    "n": "Gölge Avcı",
+    "a": "Yaranın Peşinde",
+    "report": "m48-fbx-shadow-hunt"
+  },
+  {
+    "j": "M49",
+    "n": "Fırtına Bağlayıcı",
+    "a": "Zincir Yıldırım",
+    "report": "m49-fbx-chain-confirmation"
+  },
+  {
+    "j": "M50",
+    "n": "Buz Zurnacısı",
+    "a": "Ayaz Ezgisi",
+    "report": "m50-fbx-ayaz-ezgisi"
+  },
+  {
+    "j": "M51",
+    "n": "Kar Fenercisi",
+    "a": "Kar Feneri",
+    "report": "m51-fbx-kar-feneri"
+  },
+  {
+    "j": "M52",
+    "n": "Kapı Ustası",
+    "a": "Kapı Tamiri",
+    "report": "m52-fbx-gate-repair"
+  },
+  {
+    "j": "M53",
+    "n": "Kırağı Dokuyucusu",
+    "a": "Kırağı Düğümü",
+    "report": "m53-fbx-frost-knot"
+  },
+  {
+    "j": "M54",
+    "n": "Kırık Kuklacı",
+    "a": "Kırık İp",
+    "report": "m54-fbx-broken-cord"
+  },
+  {
+    "j": "M55",
+    "n": "Kırık Saat Efendisi",
+    "a": "Kırık Saat Alanı",
+    "report": "m55-fbx-clock-field"
+  },
+  {
+    "j": "M56",
+    "n": "Mantar Davulcusu",
+    "a": "Spor Ritmi",
+    "report": "m56-fbx-spore-drum"
+  },
+  {
+    "j": "M57",
+    "n": "Sedef Pervane",
+    "a": "Sedef Saptırması",
+    "report": "m57-fbx-pearl-fan"
+  },
+  {
+    "j": "M58",
+    "n": "Gece Yırtıcısı",
+    "a": "Gölge Çenesi",
+    "report": "m58-fbx-shadow-jaw"
+  },
+  {
+    "j": "M59",
+    "n": "Zincir Kıran",
+    "a": "Zincir Kancası",
+    "report": "m59-fbx-chain-hook"
+  }
+]

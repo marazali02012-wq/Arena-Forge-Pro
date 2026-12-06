@@ -89,3 +89,6 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 Video denetimi: [M01–M10 izleme ve hata durumu](../video-audit-m01-m10/TAKIP.md). M01 Yan Yana ve hasar yazısı gerçek çakışması izole testte 28→0.
 
 [**M10 kılıç video düzeltmesi**](../m10-rigid-audit/REPORT.md): eski metal esnemesi özgün 2D kılıcı tek el kemiğine alarak kaldırıldı; savaş değerleri aynı. M11 denetlendi, M12 tabanı ayrıca ölçüldü.
+
+
+M59 sonrası: [oyun geneli yeniden denetim ve gerçek büyü/ayak testleri](../shared-fx-pass/REPORT.md). Kart raporu kaydı, 59 kartın bütün hareketlerine otomatik kabul değildir.
