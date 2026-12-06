@@ -1,0 +1,3 @@
+740-0-ally-full PASS HP: [19] status: 10.999999999999979
+800-1-enemy-full PASS HP: [19] status: 10.999999999999979
+2 eşli kontrol {'steps': 216, 'fk': 56, 'marks': 152}

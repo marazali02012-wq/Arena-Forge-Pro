@@ -1,0 +1,7 @@
+740-0-ally-immune PASS HP: [0] status: None
+740-0-ally-stronger PASS HP: [24] status: None
+740-0-ally-slowonly PASS HP: [24] status: None
+740-0-ally-vulnonly PASS HP: [19] status: 10.999999999999979
+740-0-ally-lane PASS HP: [] status: None
+740-0-ally-replace PASS HP: [19] status: 10.999999999999979
+6 eşli kontrol {'steps': 648, 'fk': 168, 'marks': 153}
