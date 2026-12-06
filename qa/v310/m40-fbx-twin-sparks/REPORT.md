@@ -1,0 +1,12 @@
+# M40 Mavi Büyücü · İkiz Kıvılcım
+Arena Forge Pro V310 deney dalı `experiment/v310-simple-fx-cleanup`. M39 taban `f83ec986668e352d44e7e2256a2c6e945446e499` / HTML `6b7d6433cbadb643e7fe5060338fad0921a85c0641a6bb244aed104a60df6a87`. Aday HTML `b8360e2c8ada0d9431ea160f0198d04f5bbb7d38d8c081a23cf668dba23e672d`.
+
+## Neden ve çözüm
+V297'de kapatılan ortak çizici, iki gerçek `ability_bolt` olayını görünmez bırakmıştı. #21 güçlü orijinal mavi girdap korunur. Yalnız bu kartın iki mevcut olayı ayrı yöne ve gerçek sıraya göre çizilir: koyu mavi ilk, buz-açık ikinci. Ek mermi olayı yok. Birinci ve ikinci temas rengi yalnız gerçek HP kaybı veya kalkan emiliminden gelir; ikinci hedeften kaçış, koridor dışına geçme veya bağışıklıkta sahte parlama yok. Tek hedef varsa motorun mevcut aynı hedefe ikinci atış davranışı durur. Yeni ağ alanı yok, canlı eş istemcisi test edilmedi.
+
+## FBX
+[KayKit Character Animations 1.1 CC0](https://kaylousberg.com/game-assets/character-animations), `Rig_Medium_CombatRanged.fbx` SHA256 `b70e1d5ef64fafaad5c50ca2225c238f33ec9622876014f38478deeb10ee2ba4`, Blender 4.3.2, 30 FPS. Gerçek `Ranged_Magic_Spellcasting_Long` f1–77 ile mevcut 2D üst gövde; M39 kısa Spellcasting, M31 Raise ve M28 Summon farklı klipler. Normal saldırı/ayaklar/karakter çizimi korunur. [Riot VFX](https://www.riotgames.com/en/artedu/visual-effects) iki eylemi birbirinden okumak için kaynak; varlık kopyalanmadı.
+
+## Test
+740×360 ve 800×360, iki takım/üç koridor. Gerçek örnek 16 ve 13 HP (gözlenen .16 sn fark; mevcut ikinci gecikme .12 sn, motor adımı .04). Aynı hedef/daha yakındaki ikinci, kaçış/koridor değiştirme, sonradan bağışıklık, kalkan ve kaynak düşmesi; normal atış/düşük grafik/death/stün aynı. [Test izleri](MECHANICS.txt), [dört çekim](VISUAL_TEST.txt), [kenar denetimi](EDGE.txt), [yakın görüntü](IMPACT.jpg). Ana ürün dalı, Play, canlı ve fiziksel Android/FPS yok. Geri dönüş yama zincirini M39 bitiminde durdur.
+- **60 eşli vaka, 3.720 birebir motor adımı**: 44 mekanik, 4 tam video, 12 tam çizimli kenar vaka. İki takımda iki hedefe 16+13 ve yalnız bir hedefe iki vuruş 16+13 aynen. Koridor değiştirme/kaçış/bağışıklıkta ikinci gerçek temasın yeni katmanı yok; kalkan gerçekten emdiğinde temas katmanı var. 184 kare/9,20 sn gerçek oyun videosu hatasız decode edildi ve dört sahne gözle incelendi. SHA256 `2a8c249c10cfabcd1a0b8a3aab8d67d51764702b24720d0cfa06bcd11ab4e2a3`. Sırada M41 Ateş Büyücüsü.

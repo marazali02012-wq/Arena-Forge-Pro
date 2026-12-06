@@ -1,0 +1,13 @@
+740-0-ally-singleLost [(6, 16, 0, 10.799999999999983)] draws [('flight', 0), ('flight', 1), ('hit', 0)]
+740-1-enemy-singleLost [(6, 16, 0, 10.799999999999983)] draws [('flight', 0), ('flight', 1), ('hit', 0)]
+740-0-ally-lost [(6, 16, 0, 10.799999999999983)] draws [('flight', 0), ('flight', 1), ('hit', 0)]
+740-1-enemy-lost [(6, 16, 0, 10.799999999999983)] draws [('flight', 0), ('flight', 1), ('hit', 0)]
+740-0-ally-lateImmune [(6, 16, 0, 10.799999999999983), (2, 0, 0, 10.95999999999998)] draws [('flight', 0), ('flight', 1), ('hit', 0)]
+740-1-enemy-lateImmune [(6, 16, 0, 10.799999999999983), (2, 0, 0, 10.95999999999998)] draws [('flight', 0), ('flight', 1), ('hit', 0)]
+740-0-ally-lateWard [(6, 16, 0, 10.799999999999983), (2, 0, 12.539999999999992, 10.95999999999998)] draws [('flight', 0), ('flight', 1), ('hit', 0), ('hit', 1)]
+740-1-enemy-lateWard [(6, 16, 0, 10.799999999999983), (2, 0, 12.539999999999992, 10.95999999999998)] draws [('flight', 0), ('flight', 1), ('hit', 0), ('hit', 1)]
+740-0-ally-otherLane [(6, 16, 0, 10.799999999999983)] draws [('flight', 0), ('flight', 1), ('hit', 0)]
+740-1-enemy-otherLane [(6, 16, 0, 10.799999999999983)] draws [('flight', 0), ('flight', 1), ('hit', 0)]
+740-0-ally-sourceDead [(6, 16, 0, 10.799999999999983), (2, 13, 0, 10.95999999999998)] draws [('flight', 0), ('flight', 1), ('hit', 0), ('hit', 1)]
+740-1-enemy-sourceDead [(6, 16, 0, 10.799999999999983), (2, 13, 0, 10.95999999999998)] draws [('flight', 0), ('flight', 1), ('hit', 0), ('hit', 1)]
+12 paired cases; 720 identical ticks

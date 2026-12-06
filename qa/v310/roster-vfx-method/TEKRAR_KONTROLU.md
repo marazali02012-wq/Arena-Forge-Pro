@@ -30,3 +30,4 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 - M37: `Rig_Large_General.fbx` → `Hit_A` f1–22 üst atlas bandında geri tepme; 3D model veya kol iskeleti aktarılmadı. M35/M36 menzilli klipleri tekrar edilmedi. Tekerlek ve ayak bandı aynen durur.
 - M38: `Rig_Medium_General.fbx` → `Throw` f1–42; mevcut 2D atlasın üst bandında. M21 Quaternius `OverhandThrow` ve M37 `Hit_A` farklı. Normal ve tek özel mızrak korunur.
 - M39: `Rig_Medium_CombatRanged.fbx` → `Ranged_Magic_Spellcasting` f1–21 (kısa). M31 Raise, M30 Shoot ve M28 Summon kullanılmadı. Normal saldırı yerinde.
+- M40: `Rig_Medium_CombatRanged.fbx` → `Ranged_Magic_Spellcasting_Long` f1–77. M39 kısa Spellcasting, M31 Raise ve M28 Summon ayrı. Normal saldırı korunur.
