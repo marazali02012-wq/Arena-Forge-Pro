@@ -1,0 +1,8 @@
+ally-1-4-740-preview {"hp":[665,665,665,700,700,700,700,617,660,630],"wall":[null,"ally",1,0.35,0,774,"infinite",false,true,false],"phases":[],"draws":0,"atlas":5}
+ally-1-4-740-preview {"hp":[665,665,665,700,700,700,700,617,660,630],"wall":[null,"ally",1,0.35,0,774,"infinite",false,true,false],"phases":[],"draws":0,"atlas":5}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 54, "draws": 0, "rendered": 17, "paints": 0, "oldAtlas": 5, "rollbacks": 0, "oldZig": 0}
+ally-1-4-740-preview {"hp":[665,665,665,700,700,700,700,617,660,630],"wall":[null,"ally",1,0.35,0,774,"infinite",false,true,false],"phases":[],"draws":0,"atlas":10}
+ally-1-4-740-preview {"hp":[665,665,665,700,700,700,700,617,660,630],"wall":[null,"ally",1,0.35,0,774,"infinite",false,true,false],"phases":[0,1],"draws":22,"atlas":10}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 54, "draws": 22, "rendered": 54, "paints": 22, "oldAtlas": 10, "rollbacks": 0, "oldZig": 0}
+ally-1-4-740-preview {"hp":[665,665,665,700,700,700,700,617,660,630],"wall":[null,"ally",1,0.35,0,774,"infinite",false,true,false],"phases":[0],"draws":7,"atlas":10}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 54, "draws": 7, "rendered": 54, "paints": 6, "oldAtlas": 10, "rollbacks": 1, "oldZig": 0}

@@ -1,0 +1,14 @@
+AssertionError [ERR_ASSERTION]: ally-1-4-740-preview
++ actual - expected
+
++ 22.319999999999993
+- 'infinite'
+
+    at /tmp/shadow-obelisk/test.cjs:166:108 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 22.319999999999993,
+  expected: 'infinite',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
