@@ -1,0 +1,7 @@
+ally-1-4-740-preview {"hp":[520.96,700,700,390,301,0],"heal":[195.96000000000004,0],"receipts":3,"mesh":0,"atlas":45}
+ally-1-4-740-preview {"hp":[520.96,700,700,390,301,0],"heal":[195.96000000000004,0],"receipts":3,"mesh":0,"atlas":45}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 42, "draws": 0, "rendered": 42, "paints": 0, "oldAtlas": 45, "rollbacks": 0, "cap": 0}
+ally-1-4-740-preview {"hp":[520.96,700,700,390,301,0],"heal":[195.96000000000004,0],"receipts":3,"mesh":40,"atlas":45}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 42, "draws": 40, "rendered": 42, "paints": 20, "oldAtlas": 45, "rollbacks": 0, "cap": 0}
+ally-1-4-740-preview {"hp":[520.96,700,700,390,301,0],"heal":[195.96000000000004,0],"receipts":3,"mesh":14,"atlas":45}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 42, "draws": 14, "rendered": 42, "paints": 6, "oldAtlas": 45, "rollbacks": 1, "cap": 0}

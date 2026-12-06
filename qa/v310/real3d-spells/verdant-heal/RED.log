@@ -1,0 +1,9 @@
+AssertionError [ERR_ASSERTION]: ally-1-4-740-preview[[1,10.279999999999994,104.16,330,434.15999999999997,104.15999999999997,"ally"],[2,10.279999999999994,104.16,695,700,5,"ally"],[3,10.279999999999994,104.16,700,700,0,"ally"]]
+    at /tmp/verdant/test.cjs:158:12 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

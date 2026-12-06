@@ -14,8 +14,8 @@ Yalnız kahraman büyüleri (AF334). Modlar, karakter/minyon animasyonu, ortak d
 | Gök Yarığı | `va_chain` | [Teknik olarak doğrulanan iki yönlü 3B çekiç](sky-cleave/REPORT.md) |
 | Gök Zırhı | `va_wind` | [Teknik olarak doğrulanan gerçek 3B kristal zırh](sky-armor/REPORT.md) |
 | Fırtına Siperi | `va_cyclone` | [Teknik olarak doğrulanan 3B portal kalkanı](cyclone-ward/REPORT.md) |
-| Yeşil Şifa | `te_circle` | Sırada |
-| Dallanan Şimşek | `te_thorns` | Gerçek 3B denetimi açık |
+| Yeşil Şifa | `te_circle` | [Teknik olarak doğrulanan 3B şifa yaprakları](verdant-heal/REPORT.md) |
+| Dallanan Şimşek | `te_thorns` | Sırada |
 | Kök Bereketi | `te_bond` | Gerçek 3B denetimi açık |
 | Kök Çekimi | `te_roots` | Gerçek 3B denetimi açık |
 | Kök Sarsıntısı | `te_fury` | Gerçek 3B denetimi açık |
