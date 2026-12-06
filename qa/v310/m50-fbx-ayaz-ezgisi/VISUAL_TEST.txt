@@ -1,0 +1,3 @@
+740-0-ally-full PASS tempo= [13, 12, 11, 10] yavaş= [2, 3, 31, 32] çizim= ['slow', 'tempo', 'wind']
+800-1-enemy-full PASS tempo= [14, 10, 11, 12] yavaş= [2, 3, 31, 32] çizim= ['slow', 'tempo', 'wind']
+2 eşli kontrol {'steps': 156, 'wind': 16, 'tempo': 232, 'slow': 232}

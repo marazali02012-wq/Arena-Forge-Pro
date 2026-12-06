@@ -1,0 +1,7 @@
+740-0-ally-immune PASS tempo= [13, 12, 11, 10] yavaş= [3, 31, 32] çizim= ['slow', 'tempo', 'wind']
+740-0-ally-gate PASS tempo= [13, 12, 11, 10] yavaş= [3, 31, 32] çizim= ['slow', 'tempo', 'wind']
+740-0-ally-priorSlow PASS tempo= [13, 12, 11, 10] yavaş= [3, 31, 32] çizim= ['slow', 'tempo', 'wind']
+740-0-ally-priorTempo PASS tempo= [13, 12, 11] yavaş= [2, 3, 31, 32] çizim= ['slow', 'tempo', 'wind']
+740-0-ally-origin PASS tempo= [13, 12, 11, 10] yavaş= [2, 3, 31, 32] çizim= ['slow', 'tempo', 'wind']
+740-0-ally-enemyEscape PASS tempo= [13, 12, 11, 10] yavaş= [3, 31, 32] çizim= ['slow', 'tempo', 'wind']
+6 eşli kontrol {'steps': 324, 'wind': 48, 'tempo': 667, 'slow': 580}
