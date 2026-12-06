@@ -11,8 +11,8 @@ Yalnız kahraman büyüleri (AF334). Modlar, karakter/minyon animasyonu, ortak d
 | Can Külleşmesi | `ru_ash` | [Teknik olarak doğrulanan 3B ruh kabuğu ve kül](soul-ash/REPORT.md) |
 | Fırtına Tokmağı | `va_bolt` | [Teknik olarak doğrulanan 3B metal tokmak](storm-hammer/REPORT.md) |
 | Rüzgâr Siperi | `va_storm` | [Teknik olarak doğrulanan ayrı 3B pilot](wind-guard/REPORT.md) |
-| Gök Yarığı | `va_chain` | Sırada |
-| Gök Zırhı | `va_wind` | Gerçek 3B denetimi açık |
+| Gök Yarığı | `va_chain` | [Teknik olarak doğrulanan iki yönlü 3B çekiç](sky-cleave/REPORT.md) |
+| Gök Zırhı | `va_wind` | Sırada |
 | Fırtına Siperi | `va_cyclone` | Gerçek 3B denetimi açık |
 | Yeşil Şifa | `te_circle` | Gerçek 3B denetimi açık |
 | Dallanan Şimşek | `te_thorns` | Gerçek 3B denetimi açık |
