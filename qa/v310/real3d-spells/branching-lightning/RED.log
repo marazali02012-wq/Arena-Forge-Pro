@@ -1,0 +1,11 @@
+AssertionError [ERR_ASSERTION]: ally-1-4-740-preview
+    at /tmp/thorns/test.cjs:171:11
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
