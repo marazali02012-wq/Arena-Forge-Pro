@@ -1,0 +1,74 @@
+{
+  "paired_cases": 60,
+  "paired_ticks": 2820,
+  "paired_renders": 1892,
+  "legacy_impact_atlas_calls": 840,
+  "new_composites": 958,
+  "main_and_flank_damage": {
+    "normal:ally-1-7-740-preview": {
+      "hp": [
+        641,
+        641,
+        600,
+        700,
+        700,
+        611
+      ],
+      "stunned": [
+        0
+      ]
+    },
+    "normal:enemy-1-7-800-preview": {
+      "hp": [
+        641,
+        641,
+        600,
+        700,
+        700,
+        611
+      ],
+      "stunned": [
+        0
+      ]
+    },
+    "low:ally-1-7-740-preview": {
+      "hp": [
+        641,
+        641,
+        600,
+        700,
+        700,
+        611
+      ],
+      "stunned": [
+        0
+      ]
+    },
+    "low:enemy-1-7-800-preview": {
+      "hp": [
+        641,
+        641,
+        600,
+        700,
+        700,
+        611
+      ],
+      "stunned": [
+        0
+      ]
+    }
+  },
+  "preview_pixels": {
+    "normal:4": 6590,
+    "normal:8": 7291,
+    "normal:12": 3635,
+    "normal:18": 0,
+    "low:4": 5514,
+    "low:8": 6037,
+    "low:12": 1743,
+    "low:18": 19
+  },
+  "no_webgl_legacy_visual_fallback": true,
+  "context_loss_recovered": true,
+  "previous_two_effects_shared_layer_unchanged": true
+}
