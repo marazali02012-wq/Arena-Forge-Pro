@@ -27,7 +27,7 @@ Yalnız kahraman büyüleri (AF334). Modlar, karakter/minyon animasyonu, ortak d
 | Gölge Dikilitaşı | `al_clone` | [Teknik olarak doğrulanan 3B taş yükselmesi ve yıkılma](shadow-obelisk/REPORT.md) |
 | Gölgeli Kudret | `al_dark` | [Teknik olarak doğrulanan 3B gölge parçaları](shadow-might/REPORT.md) |
 | Gece Kanadı | `al_blades` | [Teknik olarak doğrulanan 3B kartal uçuşu ve ilk isabet](night-wing/REPORT.md) |
-| Karanlık Boynuz | `al_drain` | Gerçek 3B denetimi açık |
+| Karanlık Boynuz | `al_drain` | [Teknik olarak doğrulanan 3B gergedan hücumu](dusk-horn/REPORT.md) |
 | Karanlık Yankı | `al_death` | Gerçek 3B denetimi açık |
 
 Ortak çizim güvenliği: [Aynı karede kesinti ve 2B geri dönüş](frame-fallback/REPORT.md) (yeni büyü sayılmaz).
