@@ -1,0 +1,2 @@
+2 eşli Chromium koşusu / 180 eşli oyun adımı; {'full': 2}
+Ek görseller hariç uçuş, gerçek çarpışma, HP/kalkan, çekiş, bekleme ve yerleşik efektler aynı.

@@ -1,0 +1,2 @@
+62 eşli Chromium koşusu / 5580 eşli oyun adımı; {'full': 8, 'normal': 4, 'lite': 4, 'boss': 2, 'immune': 2, 'gate': 2, 'barrier': 2, 'escape': 2, 'range': 2, 'dies': 2, 'origin': 2, 'empty': 2, 'stun': 2, 'death': 2, 'midEscape': 2, 'midStun': 2, 'near': 2, 'heavy': 2, 'both': 2, 'midBoth': 2, 'shield': 2, 'notarget': 2, 'blocker': 2, 'ward': 2, 'immuneStop': 2, 'flightStun': 2}
+Ek görseller hariç uçuş, gerçek çarpışma, HP/kalkan, çekiş, bekleme ve yerleşik efektler aynı.

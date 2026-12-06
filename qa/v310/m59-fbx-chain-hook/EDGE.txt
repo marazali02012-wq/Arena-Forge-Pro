@@ -1,0 +1,2 @@
+11 eşli Chromium koşusu / 990 eşli oyun adımı; {'boss': 1, 'gate': 1, 'escape': 1, 'midEscape': 1, 'both': 1, 'midBoth': 1, 'shield': 1, 'blocker': 1, 'ward': 1, 'immuneStop': 1, 'flightStun': 1}
+Ek görseller hariç uçuş, gerçek çarpışma, HP/kalkan, çekiş, bekleme ve yerleşik efektler aynı.

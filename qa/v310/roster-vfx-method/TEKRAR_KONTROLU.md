@@ -59,3 +59,5 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 - M57: KayKit `Rig_Medium_CombatRanged.fbx → Ranged_1H_Reload` f1–29, sağ bilekten pervanenin açılışı; önceki 2H Reload, 1H Shoot, Working_B ve Interact klipleri ayrı. Yalnız onaylı saptırmanın sedef kırıntıları.
 
 - M58: Quaternius `UAL2.fbx → Melee_Hook` f1–15, gerçek çekiş sırasında çenenin eğimi/açıklığı. M48 Sword_Regular_C, M54 Fishing_Tug ve M57 1H Reload ayrı. Özgün 2D beden ve ısırık atlası aynı.
+
+- M59: KayKit `Rig_Medium_CombatMelee.fbx → Melee_2H_Attack_Stab` f3–35, zincirin el tarafındaki çift kollu savurma eğrisi; M54 Fishing_Tug, M58 Melee_Hook ve M57 Ranged_1H_Reload tekrar değil. Eski kanca başı/atlas ve özgün 2D gövde aynı.
