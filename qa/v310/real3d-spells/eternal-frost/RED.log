@@ -1,0 +1,9 @@
+AssertionError [ERR_ASSERTION]: ally-1-1-740-preview freeze
+    at /tmp/eternal-frost/test.cjs:166:12 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

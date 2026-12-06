@@ -1,0 +1,8 @@
+ally-1-1-740-preview {"hp":[700,700,700,700,700,700,700,617,660,630],"freeze":[0,12.859999999999992,0,0,0,0,0,0,0,0],"draws":0,"atlas":5}
+ally-1-1-740-preview {"hp":[700,700,700,700,700,700,700,617,660,630],"freeze":[0,12.859999999999992,0,0,0,0,0,0,0,0],"draws":0,"atlas":5}
+{"case": "ally-1-1-740-preview", "low": false, "ticks": 109, "draws": 0, "rendered": 37, "paints": 0, "oldAtlas": 5, "rollbacks": 0, "oldZig": 0}
+ally-1-1-740-preview {"hp":[700,700,700,700,700,700,700,617,660,630],"freeze":[0,12.859999999999992,0,0,0,0,0,0,0,0],"draws":0,"atlas":15}
+ally-1-1-740-preview {"hp":[700,700,700,700,700,700,700,617,660,630],"freeze":[0,12.859999999999992,0,0,0,0,0,0,0,0],"draws":70,"atlas":15}
+{"case": "ally-1-1-740-preview", "low": false, "ticks": 109, "draws": 70, "rendered": 109, "paints": 70, "oldAtlas": 15, "rollbacks": 0, "oldZig": 0}
+ally-1-1-740-preview {"hp":[700,700,700,700,700,700,700,617,660,630],"freeze":[0,12.859999999999992,0,0,0,0,0,0,0,0],"draws":6,"atlas":15}
+{"case": "ally-1-1-740-preview", "low": false, "ticks": 109, "draws": 6, "rendered": 109, "paints": 5, "oldAtlas": 15, "rollbacks": 1, "oldZig": 0}

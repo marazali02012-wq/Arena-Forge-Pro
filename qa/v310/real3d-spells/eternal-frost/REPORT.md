@@ -1,0 +1,18 @@
+# Arena Forge Pro V310 / Noëlla: Sonsuz Ayaz (no_seal)
+
+Yalnız kahraman büyüsünün savaş görseli. Önceki 19 büyü `6464c70be6ae5fe1eae48355fc648e0849b0f318`, `experiment/v310-real3d-effects`. Ürün `restart/v310-original-baseline` `e19bc23033c7a80d22f2b4ec084283a6674b4b91`. Hasar, hedefleme, karakter/FBX/HUD, Play ve canlı aynı.
+
+## Tercih ve çalışma
+- Eski donma kabuğu durum bilgisini taşıyor ve korunuyor. ALT3: yeni opak sprite kabuğu (kimlik/HP okunabilirliği riski), bütün donlara aynı efekt (kaynak karışır), yalnız gerçek Sonsuz Ayaz donmasını uzatan hedeflerde açık merkezli 3B kristal çemberi; sadece gerçek çözülüşte kısa dağılma. Üçüncü. [Riot VFX](https://www.riotgames.com/en/artedu/visual-effects) gerçek durum görselleştirmesi için referans, dış varlık yok.
+- Native AF334: Sv1 en yüksek max HP (eşitlikte mevcut HP), 2.5 s ve +%50 gerçek ek hasar. Sv4 koridor kapsamı/3.2 s, Sv7 +%150. Cast doğrudan hasar vermez; kontrol fixture'ında 40 ham takip vuruşu 60/100. Başka koridor ve gerçek hedef yoksa hayalî 3B yok. Bağışıklık/absorbe native kuralları değişmedi.
+- Sadece no_seal native donma bitişi uzamış canlı birim. Küçük V1 çevre kristallerini V2 ayırdı ve yükseltti. V3, başka bir etki donmayı sürdürüyorsa sahte çözülmeyi kaldırdı; eski 2B işaret kaldı. Ölümde 3B kasnak kesilir. 232/176 gerçek xyz üçgen, normal 13/düşük 8 sınır. Karakter ve HP işaretlerini değiştirmez.
+ 
+## Tekrar üretim
+- `python patch.py old.html candidate.html`: `62762507f8fb22d6883dfb6d48cfb00f723ea5b3855e77f73ee5e6b94a2c256e` → `55f99a821d576feffd46d23b4c159e9a6dc89e6defbd71599fdaf4acd59b01b6`, byte eşit geri. Temiz ürün + 41126 B özel delta SHA256 `b866b183c885235dff2595d1ac8d12db716658972632c2d0ddadb038fce02733`. Tam HTML ve özel adres depoda yok.
+- Chromium gerçek misafir düellosu ve AF334. `B` Chromium, `NODE_PATH` Playwright. `MOVIE=1 bash run.sh`, `python compare.py old-0/result.json new-0/result.json` (düşük 1), `bash fallback.sh`, `bash red.sh`, `node mesh-check.cjs` ve `python syntax.py candidate.html`. [Normal](NORMAL.webp) / [Düşük](LOW.webp) gerçek önce/sonra. Fiziksel Android/FPS, canlı/Play ve kullanıcı görsel kabulü ayrı. Sırada Gölge Dikilitaşı (`al_clone`).
+
+## Sonuç
+- [COMPARE.jsonl](COMPARE.jsonl): 68/68 eşli; 7412 gerçek adım, 2568 çizim, 10389 3B mesh, 1846 tek kompozit ve 1370 sahadaki eski atlas çizimi bire bir eşit. Normal 5243 (karede 13), düşük 5146 (karede 8). 740/800, iki takım/üç koridor/Sv1/4/7.
+- Gerçek güçlü hedef, ölü en güçlü yerine sıradaki, yalnız bariyer seçilebilen koridor, aynı seviyede koridor etkisi, başka koridor, boşta ve beklemede hiç cast yok, kalkan/bağışıklık, erken ölüm, çift takım, gerçek Kış Barikatı aynı anda, kalabalık ve daha uzun önceki don. V3 gerçekten uzatılmayan donu etiketlemez; başka bir kaynak donu uzatırsa eski kabuğu sahte çözülme olmadan siler. [RED-mixed-fixture.log](RED-mixed-fixture.log) sonradan doğan gerçek bariyerin ilk gözlem listesinden eksik olduğunu, [RED-cap-fixture.log](RED-cap-fixture.log) kalabalık ID çakışmasını saklar; iki test aracı düzeltildi, oyun kodu değişmedi.
+- [REGRESSION.log](REGRESSION.log) önceki 19 seçili kontrol eşit; beşinde [gerçek koridor referansı](REG-LAYOUT.log) ayrıca ölçüldü. [FALLBACK.log](FALLBACK.log) WebGL yok/gerçek kayıp ve dönüş/aynı kare kopya istisnası 3×109; eski atlas aynı. [RED.log](RED.log) native 2.5→1.5 s don mutasyonunu yakaladı. 111 inline JS, ters yama byte eşit.
+- Oyun video karşılaştırmasında Sv1 tek hedef, Sv7 gerçek donan hat; oluşum ve gerçek çözülüş ayrı zaman aralıklarında; 2B don hali ve HP işaretleri duruyor. Video 720×764, 156 kare/7.80s, 603601 B; SHA256 `77dc2708b1da790fe97e56dc09532ac6ae89acee8f0a97723f9a40a7151be314`, tam decode ve özel yedekte byte eşit.
