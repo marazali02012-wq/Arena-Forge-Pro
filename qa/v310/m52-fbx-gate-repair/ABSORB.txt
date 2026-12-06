@@ -1,0 +1,5 @@
+740-0-ally-consume PASS portal HP += 0 kalkan= [[13, 0, 256]] çizim= ['ward', 'work']
+800-1-enemy-consume PASS portal HP += 0 kalkan= [[14, 0, 256]] çizim= ['ward', 'work']
+740-2-ally-expiry PASS portal HP += 0 kalkan= [[13, 0, 256]] çizim= ['ward', 'work']
+800-1-enemy-expiry PASS portal HP += 0 kalkan= [[14, 0, 256]] çizim= ['ward', 'work']
+4 eşli kontrol {'steps': 432, 'work': 72, 'ward': 164}

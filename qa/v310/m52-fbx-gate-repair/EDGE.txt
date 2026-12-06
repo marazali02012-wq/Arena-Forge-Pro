@@ -1,0 +1,7 @@
+740-0-ally-repair PASS portal HP += 1111 kalkan= [] çizim= ['repair', 'work']
+740-0-ally-cap PASS portal HP += 49 kalkan= [] çizim= ['repair', 'work']
+740-0-ally-filled PASS portal HP += 0 kalkan= [] çizim= ['work']
+740-0-ally-escape PASS portal HP += 0 kalkan= [] çizim= ['work']
+740-0-ally-strong PASS portal HP += 0 kalkan= [[13, 480, 480]] çizim= ['work']
+740-0-ally-origin PASS portal HP += 0 kalkan= [[13, 0, 256]] çizim= ['ward', 'work']
+6 eşli kontrol {'steps': 324, 'work': 108, 'repair': 38, 'ward': 34}
