@@ -25,7 +25,7 @@ Yalnız kahraman büyüleri (AF334). Modlar, karakter/minyon animasyonu, ortak d
 | Kış Barikatı | `no_rewind` | [Teknik olarak doğrulanan 3B doğuş ve kırılma](winter-wall/REPORT.md) |
 | Sonsuz Ayaz | `no_seal` | [Teknik olarak doğrulanan 3B donma kristalleri](eternal-frost/REPORT.md) |
 | Gölge Dikilitaşı | `al_clone` | [Teknik olarak doğrulanan 3B taş yükselmesi ve yıkılma](shadow-obelisk/REPORT.md) |
-| Gölgeli Kudret | `al_dark` | Sırada |
+| Gölgeli Kudret | `al_dark` | [Teknik olarak doğrulanan 3B gölge parçaları](shadow-might/REPORT.md) |
 | Gece Kanadı | `al_blades` | Gerçek 3B denetimi açık |
 | Karanlık Boynuz | `al_drain` | Gerçek 3B denetimi açık |
 | Karanlık Yankı | `al_death` | Gerçek 3B denetimi açık |
