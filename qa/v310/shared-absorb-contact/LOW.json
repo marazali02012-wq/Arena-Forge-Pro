@@ -1,0 +1,383 @@
+{
+  "mechanicsEqual": true,
+  "stock": [
+    {
+      "id": "va_wind",
+      "team": "ally",
+      "lane": 0,
+      "lv": 1,
+      "mode": "absorb",
+      "before": {
+        "hp": 700,
+        "absorb": 45,
+        "forUntil": 18.199999999999996
+      },
+      "beforeStroke": 0,
+      "afterStroke": 1,
+      "beforeFacet": 0,
+      "afterFacet": 0,
+      "low": true,
+      "dealt": 0,
+      "after": {
+        "hp": 700,
+        "absorb": 25,
+        "kind": "absorb",
+        "duration": 0.4499999999999993
+      }
+    },
+    {
+      "id": "va_wind",
+      "team": "ally",
+      "lane": 0,
+      "lv": 1,
+      "mode": "partial",
+      "before": {
+        "hp": 700,
+        "absorb": 45,
+        "forUntil": 18.199999999999996
+      },
+      "beforeStroke": 0,
+      "afterStroke": 1,
+      "beforeFacet": 0,
+      "afterFacet": 0,
+      "low": true,
+      "dealt": 60,
+      "after": {
+        "hp": 640,
+        "absorb": 0,
+        "kind": "absorb",
+        "duration": 0.4499999999999993
+      }
+    },
+    {
+      "id": "va_wind",
+      "team": "ally",
+      "lane": 0,
+      "lv": 1,
+      "mode": "bare",
+      "before": {
+        "hp": 700,
+        "absorb": 0,
+        "forUntil": 18.199999999999996
+      },
+      "beforeStroke": 0,
+      "afterStroke": 0,
+      "beforeFacet": 0,
+      "afterFacet": 0,
+      "low": true,
+      "dealt": 20,
+      "after": {
+        "hp": 680,
+        "absorb": 0,
+        "duration": -10.999999999999979
+      }
+    },
+    {
+      "id": "va_wind",
+      "team": "ally",
+      "lane": 0,
+      "lv": 1,
+      "mode": "immune",
+      "before": {
+        "hp": 700,
+        "absorb": 45,
+        "forUntil": 18.199999999999996
+      },
+      "beforeStroke": 0,
+      "afterStroke": 0,
+      "beforeFacet": 0,
+      "afterFacet": 0,
+      "low": true,
+      "dealt": 0,
+      "after": {
+        "hp": 700,
+        "absorb": 45,
+        "duration": -10.999999999999979
+      }
+    },
+    {
+      "id": "va_wind",
+      "team": "enemy",
+      "lane": 2,
+      "lv": 7,
+      "mode": "absorb",
+      "before": {
+        "hp": 700,
+        "absorb": 66.6,
+        "forUntil": 18.199999999999996
+      },
+      "beforeStroke": 0,
+      "afterStroke": 1,
+      "beforeFacet": 0,
+      "afterFacet": 0,
+      "low": true,
+      "dealt": 0,
+      "after": {
+        "hp": 700,
+        "absorb": 46.599999999999994,
+        "kind": "absorb",
+        "duration": 0.4499999999999993
+      }
+    },
+    {
+      "id": "va_wind",
+      "team": "enemy",
+      "lane": 2,
+      "lv": 7,
+      "mode": "partial",
+      "before": {
+        "hp": 700,
+        "absorb": 66.6,
+        "forUntil": 18.199999999999996
+      },
+      "beforeStroke": 0,
+      "afterStroke": 1,
+      "beforeFacet": 0,
+      "afterFacet": 0,
+      "low": true,
+      "dealt": 38,
+      "after": {
+        "hp": 662,
+        "absorb": 0,
+        "kind": "absorb",
+        "duration": 0.4499999999999993
+      }
+    },
+    {
+      "id": "va_wind",
+      "team": "enemy",
+      "lane": 2,
+      "lv": 7,
+      "mode": "bare",
+      "before": {
+        "hp": 700,
+        "absorb": 0,
+        "forUntil": 18.199999999999996
+      },
+      "beforeStroke": 0,
+      "afterStroke": 0,
+      "beforeFacet": 0,
+      "afterFacet": 0,
+      "low": true,
+      "dealt": 20,
+      "after": {
+        "hp": 680,
+        "absorb": 0,
+        "duration": -10.999999999999979
+      }
+    },
+    {
+      "id": "va_wind",
+      "team": "enemy",
+      "lane": 2,
+      "lv": 7,
+      "mode": "immune",
+      "before": {
+        "hp": 700,
+        "absorb": 66.6,
+        "forUntil": 18.199999999999996
+      },
+      "beforeStroke": 0,
+      "afterStroke": 0,
+      "beforeFacet": 0,
+      "afterFacet": 0,
+      "low": true,
+      "dealt": 0,
+      "after": {
+        "hp": 700,
+        "absorb": 66.6,
+        "duration": -10.999999999999979
+      }
+    }
+  ],
+  "candidate": [
+    {
+      "id": "va_wind",
+      "team": "ally",
+      "lane": 0,
+      "lv": 1,
+      "mode": "absorb",
+      "before": {
+        "hp": 700,
+        "absorb": 45,
+        "forUntil": 18.199999999999996
+      },
+      "beforeStroke": 0,
+      "afterStroke": 0,
+      "beforeFacet": 0,
+      "afterFacet": 8,
+      "low": true,
+      "dealt": 0,
+      "after": {
+        "hp": 700,
+        "absorb": 25,
+        "kind": "absorb",
+        "duration": 0.4499999999999993
+      }
+    },
+    {
+      "id": "va_wind",
+      "team": "ally",
+      "lane": 0,
+      "lv": 1,
+      "mode": "partial",
+      "before": {
+        "hp": 700,
+        "absorb": 45,
+        "forUntil": 18.199999999999996
+      },
+      "beforeStroke": 0,
+      "afterStroke": 0,
+      "beforeFacet": 0,
+      "afterFacet": 8,
+      "low": true,
+      "dealt": 60,
+      "after": {
+        "hp": 640,
+        "absorb": 0,
+        "kind": "absorb",
+        "duration": 0.4499999999999993
+      }
+    },
+    {
+      "id": "va_wind",
+      "team": "ally",
+      "lane": 0,
+      "lv": 1,
+      "mode": "bare",
+      "before": {
+        "hp": 700,
+        "absorb": 0,
+        "forUntil": 18.199999999999996
+      },
+      "beforeStroke": 0,
+      "afterStroke": 0,
+      "beforeFacet": 0,
+      "afterFacet": 0,
+      "low": true,
+      "dealt": 20,
+      "after": {
+        "hp": 680,
+        "absorb": 0,
+        "duration": -10.999999999999979
+      }
+    },
+    {
+      "id": "va_wind",
+      "team": "ally",
+      "lane": 0,
+      "lv": 1,
+      "mode": "immune",
+      "before": {
+        "hp": 700,
+        "absorb": 45,
+        "forUntil": 18.199999999999996
+      },
+      "beforeStroke": 0,
+      "afterStroke": 0,
+      "beforeFacet": 0,
+      "afterFacet": 0,
+      "low": true,
+      "dealt": 0,
+      "after": {
+        "hp": 700,
+        "absorb": 45,
+        "duration": -10.999999999999979
+      }
+    },
+    {
+      "id": "va_wind",
+      "team": "enemy",
+      "lane": 2,
+      "lv": 7,
+      "mode": "absorb",
+      "before": {
+        "hp": 700,
+        "absorb": 66.6,
+        "forUntil": 18.199999999999996
+      },
+      "beforeStroke": 0,
+      "afterStroke": 0,
+      "beforeFacet": 0,
+      "afterFacet": 8,
+      "low": true,
+      "dealt": 0,
+      "after": {
+        "hp": 700,
+        "absorb": 46.599999999999994,
+        "kind": "absorb",
+        "duration": 0.4499999999999993
+      }
+    },
+    {
+      "id": "va_wind",
+      "team": "enemy",
+      "lane": 2,
+      "lv": 7,
+      "mode": "partial",
+      "before": {
+        "hp": 700,
+        "absorb": 66.6,
+        "forUntil": 18.199999999999996
+      },
+      "beforeStroke": 0,
+      "afterStroke": 0,
+      "beforeFacet": 0,
+      "afterFacet": 8,
+      "low": true,
+      "dealt": 38,
+      "after": {
+        "hp": 662,
+        "absorb": 0,
+        "kind": "absorb",
+        "duration": 0.4499999999999993
+      }
+    },
+    {
+      "id": "va_wind",
+      "team": "enemy",
+      "lane": 2,
+      "lv": 7,
+      "mode": "bare",
+      "before": {
+        "hp": 700,
+        "absorb": 0,
+        "forUntil": 18.199999999999996
+      },
+      "beforeStroke": 0,
+      "afterStroke": 0,
+      "beforeFacet": 0,
+      "afterFacet": 0,
+      "low": true,
+      "dealt": 20,
+      "after": {
+        "hp": 680,
+        "absorb": 0,
+        "duration": -10.999999999999979
+      }
+    },
+    {
+      "id": "va_wind",
+      "team": "enemy",
+      "lane": 2,
+      "lv": 7,
+      "mode": "immune",
+      "before": {
+        "hp": 700,
+        "absorb": 66.6,
+        "forUntil": 18.199999999999996
+      },
+      "beforeStroke": 0,
+      "afterStroke": 0,
+      "beforeFacet": 0,
+      "afterFacet": 0,
+      "low": true,
+      "dealt": 0,
+      "after": {
+        "hp": 700,
+        "absorb": 66.6,
+        "duration": -10.999999999999979
+      }
+    }
+  ]
+}
