@@ -1,0 +1,1474 @@
+[
+  {
+    "profile": "normal",
+    "team": "ally",
+    "mode": "reflect",
+    "laneCast": 0,
+    "laneAttacker": 0,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "ally",
+        0,
+        370
+      ],
+      [
+        11.719999999999963,
+        "ally",
+        0,
+        370
+      ]
+    ],
+    "actualReturns": [
+      [
+        10.719999999999985,
+        1.198673999849318,
+        1,
+        0,
+        499
+      ],
+      [
+        11.719999999999963,
+        1.198673999849318,
+        1,
+        0,
+        498
+      ]
+    ],
+    "attackerHP": 498,
+    "shieldHP": [
+      740,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 16,
+    "maxPaintPerFrame": 16
+  },
+  {
+    "profile": "normal",
+    "team": "ally",
+    "mode": "lv1",
+    "laneCast": 1,
+    "laneAttacker": 1,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "ally",
+        1,
+        370
+      ],
+      [
+        11.719999999999963,
+        "ally",
+        1,
+        370
+      ]
+    ],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      740,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "normal",
+    "team": "ally",
+    "mode": "bare",
+    "laneCast": 2,
+    "laneAttacker": 2,
+    "viewport": [
+      800,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.199999999999996,
+        "ally",
+        2,
+        833
+      ],
+      [
+        11.199999999999974,
+        "ally",
+        2,
+        833
+      ],
+      [
+        12.199999999999953,
+        "ally",
+        2,
+        833
+      ]
+    ],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      2499,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "normal",
+    "team": "ally",
+    "mode": "cross",
+    "laneCast": 0,
+    "laneAttacker": 1,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "ally",
+        1,
+        833
+      ],
+      [
+        11.719999999999963,
+        "ally",
+        1,
+        833
+      ]
+    ],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      1666,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "normal",
+    "team": "ally",
+    "mode": "immune",
+    "laneCast": 1,
+    "laneAttacker": 1,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "ally",
+        1,
+        370
+      ],
+      [
+        11.719999999999963,
+        "ally",
+        1,
+        370
+      ]
+    ],
+    "actualReturns": [
+      [
+        10.719999999999985,
+        1.198673999849318,
+        0,
+        1,
+        500
+      ],
+      [
+        11.719999999999963,
+        1.198673999849318,
+        0,
+        1,
+        500
+      ]
+    ],
+    "attackerHP": 500,
+    "shieldHP": [
+      740,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "normal",
+    "team": "ally",
+    "mode": "absorb",
+    "laneCast": 2,
+    "laneAttacker": 2,
+    "viewport": [
+      800,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "ally",
+        2,
+        370
+      ],
+      [
+        11.719999999999963,
+        "ally",
+        2,
+        370
+      ]
+    ],
+    "actualReturns": [
+      [
+        10.719999999999985,
+        1.198673999849318,
+        0,
+        2,
+        500
+      ],
+      [
+        11.719999999999963,
+        1.198673999849318,
+        0,
+        2,
+        500
+      ]
+    ],
+    "attackerHP": 500,
+    "shieldHP": [
+      740,
+      0
+    ],
+    "attackerAbsorb": 97.60265200030136,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "normal",
+    "team": "ally",
+    "mode": "idle",
+    "laneCast": 0,
+    "laneAttacker": 0,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      0,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "normal",
+    "team": "ally",
+    "mode": "all",
+    "laneCast": 1,
+    "laneAttacker": 2,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "ally",
+        2,
+        370
+      ],
+      [
+        11.719999999999963,
+        "ally",
+        2,
+        370
+      ]
+    ],
+    "actualReturns": [
+      [
+        10.719999999999985,
+        1.198673999849318,
+        1,
+        2,
+        499
+      ],
+      [
+        11.719999999999963,
+        1.198673999849318,
+        1,
+        2,
+        498
+      ]
+    ],
+    "attackerHP": 498,
+    "shieldHP": [
+      740,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 16,
+    "maxPaintPerFrame": 16
+  },
+  {
+    "profile": "normal",
+    "team": "ally",
+    "mode": "expire",
+    "laneCast": 2,
+    "laneAttacker": 2,
+    "viewport": [
+      800,
+      360
+    ],
+    "steps": 260,
+    "siege": [
+      [
+        18.83999999999981,
+        "ally",
+        2,
+        833
+      ],
+      [
+        19.83999999999979,
+        "ally",
+        2,
+        833
+      ]
+    ],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      1666,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "normal",
+    "team": "enemy",
+    "mode": "reflect",
+    "laneCast": 1,
+    "laneAttacker": 1,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "enemy",
+        1,
+        370
+      ],
+      [
+        11.719999999999963,
+        "enemy",
+        1,
+        370
+      ]
+    ],
+    "actualReturns": [
+      [
+        10.719999999999985,
+        1.198673999849318,
+        1,
+        1,
+        499
+      ],
+      [
+        11.719999999999963,
+        1.198673999849318,
+        1,
+        1,
+        498
+      ]
+    ],
+    "attackerHP": 498,
+    "shieldHP": [
+      0,
+      740
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 16,
+    "maxPaintPerFrame": 16
+  },
+  {
+    "profile": "normal",
+    "team": "enemy",
+    "mode": "lv1",
+    "laneCast": 2,
+    "laneAttacker": 2,
+    "viewport": [
+      800,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "enemy",
+        2,
+        370
+      ],
+      [
+        11.719999999999963,
+        "enemy",
+        2,
+        370
+      ]
+    ],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      0,
+      740
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "normal",
+    "team": "enemy",
+    "mode": "bare",
+    "laneCast": 0,
+    "laneAttacker": 0,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.199999999999996,
+        "enemy",
+        0,
+        833
+      ],
+      [
+        11.199999999999974,
+        "enemy",
+        0,
+        833
+      ],
+      [
+        12.199999999999953,
+        "enemy",
+        0,
+        833
+      ]
+    ],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      0,
+      2499
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "normal",
+    "team": "enemy",
+    "mode": "cross",
+    "laneCast": 1,
+    "laneAttacker": 2,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "enemy",
+        2,
+        833
+      ],
+      [
+        11.719999999999963,
+        "enemy",
+        2,
+        833
+      ]
+    ],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      0,
+      1666
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "normal",
+    "team": "enemy",
+    "mode": "immune",
+    "laneCast": 2,
+    "laneAttacker": 2,
+    "viewport": [
+      800,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "enemy",
+        2,
+        370
+      ],
+      [
+        11.719999999999963,
+        "enemy",
+        2,
+        370
+      ]
+    ],
+    "actualReturns": [
+      [
+        10.719999999999985,
+        1.198673999849318,
+        0,
+        2,
+        500
+      ],
+      [
+        11.719999999999963,
+        1.198673999849318,
+        0,
+        2,
+        500
+      ]
+    ],
+    "attackerHP": 500,
+    "shieldHP": [
+      0,
+      740
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "normal",
+    "team": "enemy",
+    "mode": "absorb",
+    "laneCast": 0,
+    "laneAttacker": 0,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "enemy",
+        0,
+        370
+      ],
+      [
+        11.719999999999963,
+        "enemy",
+        0,
+        370
+      ]
+    ],
+    "actualReturns": [
+      [
+        10.719999999999985,
+        1.198673999849318,
+        0,
+        0,
+        500
+      ],
+      [
+        11.719999999999963,
+        1.198673999849318,
+        0,
+        0,
+        500
+      ]
+    ],
+    "attackerHP": 500,
+    "shieldHP": [
+      0,
+      740
+    ],
+    "attackerAbsorb": 97.60265200030136,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "normal",
+    "team": "enemy",
+    "mode": "idle",
+    "laneCast": 1,
+    "laneAttacker": 1,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      0,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "normal",
+    "team": "enemy",
+    "mode": "all",
+    "laneCast": 2,
+    "laneAttacker": 0,
+    "viewport": [
+      800,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "enemy",
+        0,
+        370
+      ],
+      [
+        11.719999999999963,
+        "enemy",
+        0,
+        370
+      ]
+    ],
+    "actualReturns": [
+      [
+        10.719999999999985,
+        1.198673999849318,
+        1,
+        0,
+        499
+      ],
+      [
+        11.719999999999963,
+        1.198673999849318,
+        1,
+        0,
+        498
+      ]
+    ],
+    "attackerHP": 498,
+    "shieldHP": [
+      0,
+      740
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 16,
+    "maxPaintPerFrame": 16
+  },
+  {
+    "profile": "normal",
+    "team": "enemy",
+    "mode": "expire",
+    "laneCast": 0,
+    "laneAttacker": 0,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 260,
+    "siege": [
+      [
+        18.83999999999981,
+        "enemy",
+        0,
+        833
+      ],
+      [
+        19.83999999999979,
+        "enemy",
+        0,
+        833
+      ]
+    ],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      0,
+      1666
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "low",
+    "team": "ally",
+    "mode": "reflect",
+    "laneCast": 0,
+    "laneAttacker": 0,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "ally",
+        0,
+        370
+      ],
+      [
+        11.719999999999963,
+        "ally",
+        0,
+        370
+      ]
+    ],
+    "actualReturns": [
+      [
+        10.719999999999985,
+        1.198673999849318,
+        1,
+        0,
+        499
+      ],
+      [
+        11.719999999999963,
+        1.198673999849318,
+        1,
+        0,
+        498
+      ]
+    ],
+    "attackerHP": 498,
+    "shieldHP": [
+      740,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 16,
+    "maxPaintPerFrame": 11
+  },
+  {
+    "profile": "low",
+    "team": "ally",
+    "mode": "lv1",
+    "laneCast": 1,
+    "laneAttacker": 1,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "ally",
+        1,
+        370
+      ],
+      [
+        11.719999999999963,
+        "ally",
+        1,
+        370
+      ]
+    ],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      740,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "low",
+    "team": "ally",
+    "mode": "bare",
+    "laneCast": 2,
+    "laneAttacker": 2,
+    "viewport": [
+      800,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.199999999999996,
+        "ally",
+        2,
+        833
+      ],
+      [
+        11.199999999999974,
+        "ally",
+        2,
+        833
+      ],
+      [
+        12.199999999999953,
+        "ally",
+        2,
+        833
+      ]
+    ],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      2499,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "low",
+    "team": "ally",
+    "mode": "cross",
+    "laneCast": 0,
+    "laneAttacker": 1,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "ally",
+        1,
+        833
+      ],
+      [
+        11.719999999999963,
+        "ally",
+        1,
+        833
+      ]
+    ],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      1666,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "low",
+    "team": "ally",
+    "mode": "immune",
+    "laneCast": 1,
+    "laneAttacker": 1,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "ally",
+        1,
+        370
+      ],
+      [
+        11.719999999999963,
+        "ally",
+        1,
+        370
+      ]
+    ],
+    "actualReturns": [
+      [
+        10.719999999999985,
+        1.198673999849318,
+        0,
+        1,
+        500
+      ],
+      [
+        11.719999999999963,
+        1.198673999849318,
+        0,
+        1,
+        500
+      ]
+    ],
+    "attackerHP": 500,
+    "shieldHP": [
+      740,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "low",
+    "team": "ally",
+    "mode": "absorb",
+    "laneCast": 2,
+    "laneAttacker": 2,
+    "viewport": [
+      800,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "ally",
+        2,
+        370
+      ],
+      [
+        11.719999999999963,
+        "ally",
+        2,
+        370
+      ]
+    ],
+    "actualReturns": [
+      [
+        10.719999999999985,
+        1.198673999849318,
+        0,
+        2,
+        500
+      ],
+      [
+        11.719999999999963,
+        1.198673999849318,
+        0,
+        2,
+        500
+      ]
+    ],
+    "attackerHP": 500,
+    "shieldHP": [
+      740,
+      0
+    ],
+    "attackerAbsorb": 97.60265200030136,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "low",
+    "team": "ally",
+    "mode": "idle",
+    "laneCast": 0,
+    "laneAttacker": 0,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      0,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "low",
+    "team": "ally",
+    "mode": "all",
+    "laneCast": 1,
+    "laneAttacker": 2,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "ally",
+        2,
+        370
+      ],
+      [
+        11.719999999999963,
+        "ally",
+        2,
+        370
+      ]
+    ],
+    "actualReturns": [
+      [
+        10.719999999999985,
+        1.198673999849318,
+        1,
+        2,
+        499
+      ],
+      [
+        11.719999999999963,
+        1.198673999849318,
+        1,
+        2,
+        498
+      ]
+    ],
+    "attackerHP": 498,
+    "shieldHP": [
+      740,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 16,
+    "maxPaintPerFrame": 11
+  },
+  {
+    "profile": "low",
+    "team": "ally",
+    "mode": "expire",
+    "laneCast": 2,
+    "laneAttacker": 2,
+    "viewport": [
+      800,
+      360
+    ],
+    "steps": 260,
+    "siege": [
+      [
+        18.83999999999981,
+        "ally",
+        2,
+        833
+      ],
+      [
+        19.83999999999979,
+        "ally",
+        2,
+        833
+      ]
+    ],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      1666,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "low",
+    "team": "enemy",
+    "mode": "reflect",
+    "laneCast": 1,
+    "laneAttacker": 1,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "enemy",
+        1,
+        370
+      ],
+      [
+        11.719999999999963,
+        "enemy",
+        1,
+        370
+      ]
+    ],
+    "actualReturns": [
+      [
+        10.719999999999985,
+        1.198673999849318,
+        1,
+        1,
+        499
+      ],
+      [
+        11.719999999999963,
+        1.198673999849318,
+        1,
+        1,
+        498
+      ]
+    ],
+    "attackerHP": 498,
+    "shieldHP": [
+      0,
+      740
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 16,
+    "maxPaintPerFrame": 11
+  },
+  {
+    "profile": "low",
+    "team": "enemy",
+    "mode": "lv1",
+    "laneCast": 2,
+    "laneAttacker": 2,
+    "viewport": [
+      800,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "enemy",
+        2,
+        370
+      ],
+      [
+        11.719999999999963,
+        "enemy",
+        2,
+        370
+      ]
+    ],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      0,
+      740
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "low",
+    "team": "enemy",
+    "mode": "bare",
+    "laneCast": 0,
+    "laneAttacker": 0,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.199999999999996,
+        "enemy",
+        0,
+        833
+      ],
+      [
+        11.199999999999974,
+        "enemy",
+        0,
+        833
+      ],
+      [
+        12.199999999999953,
+        "enemy",
+        0,
+        833
+      ]
+    ],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      0,
+      2499
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "low",
+    "team": "enemy",
+    "mode": "cross",
+    "laneCast": 1,
+    "laneAttacker": 2,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "enemy",
+        2,
+        833
+      ],
+      [
+        11.719999999999963,
+        "enemy",
+        2,
+        833
+      ]
+    ],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      0,
+      1666
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "low",
+    "team": "enemy",
+    "mode": "immune",
+    "laneCast": 2,
+    "laneAttacker": 2,
+    "viewport": [
+      800,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "enemy",
+        2,
+        370
+      ],
+      [
+        11.719999999999963,
+        "enemy",
+        2,
+        370
+      ]
+    ],
+    "actualReturns": [
+      [
+        10.719999999999985,
+        1.198673999849318,
+        0,
+        2,
+        500
+      ],
+      [
+        11.719999999999963,
+        1.198673999849318,
+        0,
+        2,
+        500
+      ]
+    ],
+    "attackerHP": 500,
+    "shieldHP": [
+      0,
+      740
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "low",
+    "team": "enemy",
+    "mode": "absorb",
+    "laneCast": 0,
+    "laneAttacker": 0,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "enemy",
+        0,
+        370
+      ],
+      [
+        11.719999999999963,
+        "enemy",
+        0,
+        370
+      ]
+    ],
+    "actualReturns": [
+      [
+        10.719999999999985,
+        1.198673999849318,
+        0,
+        0,
+        500
+      ],
+      [
+        11.719999999999963,
+        1.198673999849318,
+        0,
+        0,
+        500
+      ]
+    ],
+    "attackerHP": 500,
+    "shieldHP": [
+      0,
+      740
+    ],
+    "attackerAbsorb": 97.60265200030136,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "low",
+    "team": "enemy",
+    "mode": "idle",
+    "laneCast": 1,
+    "laneAttacker": 1,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 58,
+    "siege": [],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      0,
+      0
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  },
+  {
+    "profile": "low",
+    "team": "enemy",
+    "mode": "all",
+    "laneCast": 2,
+    "laneAttacker": 0,
+    "viewport": [
+      800,
+      360
+    ],
+    "steps": 58,
+    "siege": [
+      [
+        10.719999999999985,
+        "enemy",
+        0,
+        370
+      ],
+      [
+        11.719999999999963,
+        "enemy",
+        0,
+        370
+      ]
+    ],
+    "actualReturns": [
+      [
+        10.719999999999985,
+        1.198673999849318,
+        1,
+        0,
+        499
+      ],
+      [
+        11.719999999999963,
+        1.198673999849318,
+        1,
+        0,
+        498
+      ]
+    ],
+    "attackerHP": 498,
+    "shieldHP": [
+      0,
+      740
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 16,
+    "maxPaintPerFrame": 11
+  },
+  {
+    "profile": "low",
+    "team": "enemy",
+    "mode": "expire",
+    "laneCast": 0,
+    "laneAttacker": 0,
+    "viewport": [
+      740,
+      360
+    ],
+    "steps": 260,
+    "siege": [
+      [
+        18.83999999999981,
+        "enemy",
+        0,
+        833
+      ],
+      [
+        19.83999999999979,
+        "enemy",
+        0,
+        833
+      ]
+    ],
+    "actualReturns": [],
+    "attackerHP": 500,
+    "shieldHP": [
+      0,
+      1666
+    ],
+    "attackerAbsorb": 0,
+    "activeFrames": 0,
+    "maxPaintPerFrame": 0
+  }
+]

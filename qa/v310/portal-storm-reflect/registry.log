@@ -1,0 +1,20 @@
+{
+  activeDodge: [],
+  activeSpellDodge: [],
+  cards: 59,
+  heroes: 5,
+  spells: 25,
+  stages: 10,
+  cue: 24,
+  minionEffects: 40,
+  uniqueClasses: [
+    'hit',      'death',
+    'portal',   'spell',
+    'shot',     'power',
+    'draw',     'clear',
+    'stats',    'travel',
+    'resolved', 'pulse',
+    'spear',    'portalShield',
+    'barrier',  'ready'
+  ]
+}

@@ -1,0 +1,13 @@
+# Arena Forge V310 · Fırtına Siperi yansıma izi
+Test dalı `experiment/v310-simple-fx-cleanup`. Baz commit `756315a75479fc71f73444fca182c4c0e335b95f`, HTML `a812ecb3f868c36e9f45485808d05625cf23a7c8e49c50a4545a938caf1b7ce1`; yeni aday `f767af866cff18363044fc5f76c29d71f3368149d951b4960046cbe17e7f2fda`. Aktif oyun dalı, Play, canlı ve 2D karakter çizimleri değişmedi.
+
+## Kök neden ve karar
+- Envanter Chromium'da yeniden okundu: 59 seçilebilir kartın etkin `AF327_PASSIVES` tablosunda kaçınma kalmadı; 25 etkin büyünün Sv1/4/7 işlemlerinde de kaçınma yok. Eski kart/kayıt kaynakta görülebilir fakat bunu yeni aktif özellik diye değiştirmedik. Bulut Dalgıcı'nı yerel normal ok akışında ayrıca inceledik; altı gerçek isabet 23'er HP verdi, eski pasif bekleme kaydı açılmadı. Burada yeni kaçınma kurgulanmadı. M57'nin ayrı onaylı mekanizması kapsam dışında.
+- Fırtına Siperi Sv4/7 gerçek kuşatma hasarının bir kısmını saldırana zaten döndürüyor. Orijinal oyun -1 hasarı gösteriyor; dönüş yönü küçük ekranda göze çarpmıyordu. Yol için ilk geniş şerit RED: yeniden çizgi gibi durdu. Büyük portal çemberi de mevcut kalkanı ve metni örter. V2: portal kalkanına dokunmadan, gerçek HP kaybıyla aynı anda başlayan kısa, dönen kehribar kama ve ayrı küçük izler. [Okunurluk referansı: Riot](https://www.riotgames.com/en/artedu/visual-effects). Dış kaynak varlık eklenmedi.
+- `af334Tick` hasar dönüşünden gelen pozitif değer sadece çizime iletilir. Yeni mermi, ikinci hasar veya güç artışı yok. Düşük grafikte daha az iz. Kalkan tarafından emildiğinde önceki emiş geri bildirimi korunur; dönüş izi eklenmez. Hasar sayısı, portal kalkan atlası, kamera ve koridor düzeni aynı.
+
+## Test ve kanıt
+- Normal ve düşük grafik, 2 taraf, 9 koşul: Sv4 gerçek yansıma, Sv1 yalnız koruma, kalkan yok, farklı koridor, bağışıklık, emilmiş karşı darbe, saldırı yok, Sv7 üç koridor ve süre dolduktan sonra saldırı. Gerçek kart kuşatması ve gerçek `af327Cast`/`tick`, kontrollü ağsız Chromium. 740/800×360.
+- **36 eşli karşılaştırma / 2.896 adım**: oyun mekaniği her adımda birebir. Sv4/Sv7 örneğinde portaldan 370'er, geri dönen iki darbe saldırandan 1'er HP; ayrı koridordaki birim 500 HP'de kaldı. Bağışıklık/emişte ve yansımanın olmadığı koşullarda ek çizim yok. [Mekanik matrisi](COMPARE.json), [önce/sonra](PROOF.webp). Zaman dizisi iki tarafta ayrı incelendi; Android cihazı, cihaz FPS'i ve çevrim içi maç testi değil.
+- RED: final adayın özel test kopyasında `dealt>0` → `dealt>=0`; bağışıklık senaryosu sahte dönüşü yakalayıp exit 1 verdi. [RED kaydı](RED.log); test kopyası dağıtılmadı.
+- `bash run.sh exact-base.html out`. Geri almak için zincirin sonundaki bu tek yamayı çıkar. Sonraki: aktif diken/yakın savunma olayını envanterle bul; yedek/etkin olmayan izi canlılaştırma.
