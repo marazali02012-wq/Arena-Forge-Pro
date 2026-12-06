@@ -1,0 +1,124 @@
+name: V310 Android release candidate
+on:
+  push:
+    branches: ['release-candidate/v310-android']
+    paths: ['packaging/v310-android/**', '.github/workflows/v310-android-candidate.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: arena-v310-android-candidate
+  cancel-in-progress: false
+jobs:
+  package:
+    if: github.repository == 'marazali02012-wq/Arena-Forge-Pro' && github.ref == 'refs/heads/release-candidate/v310-android'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Restore exact tested game and change only Android version markers
+        shell: bash
+        run: |
+          sha256sum -c <<'SHA'
+          a7b255b92b5cbe92b54bb7213f8061074b0a5d784581ba4a834dc1ad1e26efbf  v310-source/index.html
+          3a9b338fc0c9b072f88c178220ad826d963d91f48397b6fa21ea0763a5c3f29e  packaging/v310-android/patch.zst
+          SHA
+          command -v zstd >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y zstd)
+          zstd -d --patch-from=v310-source/index.html packaging/v310-android/patch.zst -o candidate.html
+          echo '98790543609267e94e9042f894effc8a4407f9ad64eb30e660453581eed84b9b  candidate.html' | sha256sum -c
+          cp candidate.html app/src/main/assets/www/index.html
+          python3 tools/set-version.py 310
+          python3 tools/set-version.py 310 --check
+          echo '2bbfed09642e5a62271b62f50a27698de9534a6eef1d9696730562fb2a5d5151  app/src/main/assets/www/index.html' | sha256sum -c
+      - name: Build API 36 APK and AAB
+        run: |
+          sdkmanager "platforms;android-36" "build-tools;36.0.0"
+          bash gradlew --no-daemon :app:assembleDebug :app:bundleRelease
+      - name: Validate both outputs and the game payload
+        run: |
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/bundletool.jar" https://github.com/google/bundletool/releases/download/1.18.2/bundletool-all-1.18.2.jar
+          AFP_ROOT="$GITHUB_WORKSPACE" BUNDLETOOL="$RUNNER_TEMP/bundletool.jar" bash packaging/v310-android/verify.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ArenaForgePro-V310-TEST
+          path: |
+            dist/*.apk
+            dist/*_IMZASIZ.aab
+            evidence/
+          if-no-files-found: error
+  android-smoke:
+    needs: package
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: ArenaForgePro-V310-TEST
+          path: candidate
+      - name: Reuse the existing login-screen smoke checks for the separate V310 package
+        run: |
+          grep -q '^app=com.arenaforgepro.game.v309test$' test/android-smoke-v309.sh
+          sed 's/^app=com\.arenaforgepro\.game\.v309test$/app=com.arenaforgepro.game.v310test/' test/android-smoke-v309.sh > /tmp/v310-smoke.sh
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-afp-kvm.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 36
+          arch: x86_64
+          target: google_apis
+          emulator-boot-timeout: 420
+          script: bash /tmp/v310-smoke.sh candidate/dist/ArenaForgePro_V310_TEST.apk
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ArenaForgePro-V310-Android-smoke
+          path: native-results/
+          if-no-files-found: ignore
+  sign-if-configured:
+    needs: [package, android-smoke]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: ArenaForgePro-V310-TEST
+          path: candidate
+      - name: Sign only with the configured and certificate-matched Play upload key
+        env:
+          KEYSTORE_BASE64: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
+          UPLOAD_KEYSTORE_PASSWORD: ${{ secrets.UPLOAD_KEYSTORE_PASSWORD }}
+          UPLOAD_KEY_ALIAS: ${{ secrets.UPLOAD_KEY_ALIAS }}
+          UPLOAD_KEY_PASSWORD: ${{ secrets.UPLOAD_KEY_PASSWORD }}
+          PLAY_UPLOAD_CERT_SHA256: ${{ vars.PLAY_UPLOAD_CERT_SHA256 }}
+        shell: bash
+        run: |
+          if [[ -z "$KEYSTORE_BASE64" || -z "$UPLOAD_KEYSTORE_PASSWORD" || -z "$UPLOAD_KEY_ALIAS" || -z "$PLAY_UPLOAD_CERT_SHA256" ]]; then
+            echo 'Not signed: repository upload key or Play upload certificate fingerprint is not configured.' >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          echo '93ed0dd0cb29b82bd3e42677041f41d9f54491a390fca3d72521986556795e21  tools/sign-aab.sh' | sha256sum -c
+          umask 077
+          export UPLOAD_KEYSTORE_PATH="$RUNNER_TEMP/afp-v310-upload.jks"
+          trap 'rm -f "$UPLOAD_KEYSTORE_PATH"' EXIT
+          printf '%s' "$KEYSTORE_BASE64" | base64 -d > "$UPLOAD_KEYSTORE_PATH"
+          mkdir signed
+          bash tools/sign-aab.sh candidate/dist/ArenaForgePro_V310_IMZASIZ.aab signed/ArenaForgePro_V310_PLAY_IMZALI.aab
+          sha256sum signed/*.aab > signed/SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ArenaForgePro-V310-PLAY-IMZALI
+          path: signed/
+          if-no-files-found: ignore
