@@ -1,0 +1,3 @@
+enemy-2-7-800-preview {"hp":[603,603,603,700,700,700,700,700],"event":["ru_wave","enemy",1,0.38,2,10,10.3,1,132,1,0],"mesh":0,"atlas":15,"pre2d":7}
+enemy-2-7-800-preview {"hp":[603,603,603,700,700,700,700,700],"event":["ru_wave","enemy",1,0.38,2,10,10.3,1,132,1,0],"mesh":20,"atlas":15,"pre2d":0}
+{"cases": 1, "ticks": 121, "draws": 38, "charge": 7, "surge": 13, "stockAtlas": 15, "double": 0, "stockCharge": 7}

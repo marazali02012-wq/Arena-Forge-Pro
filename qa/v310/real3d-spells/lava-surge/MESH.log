@@ -1,0 +1,18 @@
+{
+  low: false,
+  triangles: [ 270, 70, 72 ],
+  finite: true,
+  faceNormals: true,
+  cached: true
+}
+{
+  low: true,
+  triangles: [ 90, 43, 36 ],
+  finite: true,
+  faceNormals: true,
+  cached: true
+}
+{ low: false, d: 1, furthestPixelFromNativeEdge: '-3.01' }
+{ low: false, d: -1, furthestPixelFromNativeEdge: '-3.11' }
+{ low: true, d: 1, furthestPixelFromNativeEdge: '-2.99' }
+{ low: true, d: -1, furthestPixelFromNativeEdge: '-3.26' }

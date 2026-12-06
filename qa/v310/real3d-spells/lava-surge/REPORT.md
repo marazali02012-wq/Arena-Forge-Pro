@@ -1,0 +1,16 @@
+# V310 Ruul — Alev Geri Tepmesi
+
+Sadece kahraman büyüleri, `experiment/v310-real3d-effects`. Önceki doğrulanmış commit `9e87b019c625a9e30cfb7f51a66aa3a2aff9896f`. Ürün `e19bc23033c7a80d22f2b4ec084283a6674b4b91` korunur. Canlı, ana dal, Play/APK, minyonlar ve HUD değişmez.
+
+- **Önce:** Kullanıcının kabul ettiği mevcut parlak portal patlaması korunur. Eski ince hazırlık dikdörtgeni, şeffaf 3B yüzeye gerçekten çizilebildiğinde saklanır. Patlama zamanına ve Atlas çizimine dokunulmaz.
+- **Yeni 3B:** Portaldaki kısa kızışmadan, aynı koridor boyunca yükselip öne kıvrılan erimiş dalga. Rulo yüzey, parlak kıvrımlı tepesi ve kıvılcım parçaları toplam normal 412/düşük 169 üçgen. Mesh profilindeki ilk ince deneme yetersizdi; tepe parlaklaştırıldı ve dalganın gövdesi genişletildi. Fotoğraf, düz şerit veya başka oyun varlığı kullanılmadı.
+- **İsabet:** AF334 yerel portal hedeflemesine bağlı. Etki yalnız aynı koridorda düşman ve kendi portalından 0,28 sınırına kadar; Sv4/Sv7 0,38. 30 taban anlık hasar, 5/s 3 sn yanma; Sv7 9/s 4 sn. Mevcut seviye çarpanları, kalkan, bağışıklık, yıkık portal kilidi, birim ölüm ve bekleme süresi kodu aynı. Görsel iyileştirme yeni isabet yaratmaz.
+- **Geri dönüş ve kapsam:** Tek ortak WebGL birleştirme; kapalıysa veya aynı karede kopya kesilirse eski hazırlığa döner. [Khronos bağlam kaybı deneyi](https://registry.khronos.org/webgl/extensions/WEBGL_lose_context/). Görsel hiyerarşi için [Riot efekt ilkeleri](https://www.riotgames.com/en/artedu/visual-effects) ve [Heroic arena bağlamı](https://nordeus.com/press-releases/heroic-magic-duel-launches-today/); kaynak varlık kopyası yok. Üç alternatif: yeni hareketli atlas gerçek 3B şartını karşılamaz, gerçek geometri ile eski patlamayı da değiştirmek kabul edilmiş anı riske atar, ayrı geometri + eski darbe seçildi.
+- **SHA ve geri alma:** aday `b7148c67c1ceae7e97bdec34d16583cafec0fe37e713ff0b9001f8364b643d2b`; önceki `c926ed8271af9a584c03ac9d4736d53217ba6f19c1cfe86bd049b2b1a4cf18a8`. `python patch.py new.html undone.html --reverse` byte eşit. Fiziksel Android ve kullanıcı görsel onayı ayrı.
+
+## Kontrol ve görsel sonuç
+- 29 normal + 29 düşük eşli senaryo, 7.018 motor adımı / 1.972 çizim: 810 eski kabul edilmiş atlas karesi ve savaş durumu eş. 378 eski hazırlık çizimi yerine 378 gerçek 3B hazırlık, 702 ilerleyen dalga çizimi. İki dalganın aynı anda çizildiği 36 test karesinde ortak tek kopya.
+- Gerçek OpenGL uniformları her 3B çizimde native X/Y ile karşılaştırıldı; iki yön ve üç koridor, 740/800. Etki sınırının hemen içi/dışı, Seviye 4 ek alan, Seviye 7 farklı yanma, boş alan, kalkan, bağışıklık, yok edilmiş iki portal, çift dalga, karışık meteor ve başka Kül Çemberi ayrıldı.
+- [Normal kareler](NORMAL.webp), [düşük kareler](LOW.webp), [matris](COMPARE.jsonl), [geri dönüş](FALLBACK.log), [önceki büyüler](PRIOR.log), [geometri sınırı ve normaller](MESH.log). Önizlemede kısa başlangıç daha görünür olsun diye yavaşlatıldı; üzerindeki süre motordandır.
+- İlk yama üretiminde yerel ters-yama kurucu satırı hatalıydı; düzeltildi, aynı aday HTML için yama ve geri alma tekrar bayt eşleşti. Onaysız üretim yok.
+- Sırada **Can Külleşmesi** (`ru_ash`), yalnız gerçek hedef ve gerçek durum süresine bağlı yeni efekt.

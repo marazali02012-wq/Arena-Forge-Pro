@@ -1,0 +1,7 @@
+ally-1-7-740-preview {"hp":[636,636,636,700,700,700,700,700],"event":["ru_wave","ally",0,0.38,1,10,10.3,1,132,1,0],"mesh":0,"atlas":15,"pre2d":7}
+ally-1-7-740-preview {"hp":[636,636,636,700,700,700,700,700],"event":["ru_wave","ally",0,0.38,1,10,10.3,1,132,1,0],"mesh":18,"atlas":15,"pre2d":2}
+ally-1-7-740-mixed {"hp":[636,636,636,700,700,700,628,700],"event":["ru_wave","ally",0,0.38,1,10,10.3,1,132,1,0],"mesh":0,"atlas":15,"pre2d":7}
+ally-1-7-740-mixed {"hp":[636,636,636,700,700,700,628,700],"event":["ru_wave","ally",0,0.38,1,10,10.3,1,132,1,0],"mesh":4,"atlas":15,"pre2d":4}
+fallback 46 real ticks base@3= 1 meteor@3= 0 newComposite@3= 0
+loss 46 real ticks base@3= 1 meteor@3= 0 newComposite@3= 0
+fault 46 real ticks base@3= 1 meteor@3= 1 newComposite@3= 0

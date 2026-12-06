@@ -1,0 +1,10 @@
+ally-1-7-740-preview {"hp":[661,661,700,700,700,700],"z":["ally",1,0.5,0.12,10.319999999999993,19.319999999999993,25.16,0.04,1.0064,"burn"],"meshes":26,"atlas":15}
+enemy-2-7-800-prior [641,641,600,700,700,611]
+ally-1-7-740-preview [624,624,700,624,700,700,624,700]
+ally-1-7-740-preview {"hp":[661,661,700,700,700,700],"z":["ally",1,0.5,0.12,10.319999999999993,19.319999999999993,25.16,0.04,1.0064,"burn"],"meshes":26,"atlas":15}
+enemy-2-7-800-prior [641,641,600,700,700,611]
+ally-1-7-740-preview [624,624,700,624,700,700,624,700]
+ash ally-1-7-740-preview 48 ticks exact
+prior enemy-2-7-800-prior 47 ticks exact
+red ally-1-7-740-preview 56 ticks exact
+meteor actual pure trace exact 56
