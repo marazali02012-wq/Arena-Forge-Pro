@@ -1,0 +1,783 @@
+{
+  "paired_scenarios": 46,
+  "paired_40ms_motor_ticks": 11776,
+  "paired_canvas_samples": 4174,
+  "preserved_onset_draws": 690,
+  "different_spell_zone_unchanged_strokes": 112,
+  "peak_wall_draws": 2,
+  "opaque_edge_relative_to_radius": [
+    [
+      -0.9758,
+      0.955
+    ],
+    [
+      -0.9758,
+      0.955
+    ],
+    [
+      -0.9758,
+      0.955
+    ],
+    [
+      -0.9758,
+      0.955
+    ],
+    [
+      -0.9758,
+      0.955
+    ],
+    [
+      -0.9758,
+      0.955
+    ],
+    [
+      -0.9758,
+      0.955
+    ],
+    [
+      -0.9758,
+      0.955
+    ]
+  ],
+  "atlas_bytes": 58128,
+  "atlas_sha256": "3ccf4eac5b18385a3b0b1a80e563ceb05754b6bdc406dfaee86a28e4db7ce421",
+  "candidate_sha256": "39e35e66e65a347803243b1c763b546f18872943894933397c9ae77bcce6aa6e",
+  "cases": [
+    {
+      "case": "ally-0-1-740-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        628,
+        700,
+        700,
+        681,
+        700,
+        628,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-1-1-800-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        628,
+        700,
+        700,
+        681,
+        700,
+        628,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-2-1-740-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        628,
+        700,
+        700,
+        681,
+        700,
+        628,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-0-4-800-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        573,
+        700,
+        700,
+        667,
+        700,
+        573,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-1-4-740-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        573,
+        700,
+        700,
+        667,
+        700,
+        573,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-2-4-800-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        573,
+        700,
+        700,
+        667,
+        700,
+        573,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-0-7-740-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 233,
+      "hp": [
+        473,
+        700,
+        700,
+        661,
+        700,
+        473,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-1-7-800-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 233,
+      "hp": [
+        473,
+        700,
+        700,
+        661,
+        700,
+        473,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-2-7-740-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 233,
+      "hp": [
+        473,
+        700,
+        700,
+        661,
+        700,
+        473,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-0-1-800-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        628,
+        700,
+        700,
+        681,
+        700,
+        628,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-1-1-740-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        628,
+        700,
+        700,
+        681,
+        700,
+        628,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-2-1-800-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        628,
+        700,
+        700,
+        681,
+        700,
+        628,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-0-4-740-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        573,
+        700,
+        700,
+        667,
+        700,
+        573,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-1-4-800-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        573,
+        700,
+        700,
+        667,
+        700,
+        573,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-2-4-740-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        573,
+        700,
+        700,
+        667,
+        700,
+        573,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-0-7-800-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 233,
+      "hp": [
+        473,
+        700,
+        700,
+        661,
+        700,
+        473,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-1-7-740-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 233,
+      "hp": [
+        473,
+        700,
+        700,
+        661,
+        700,
+        473,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-2-7-800-plain",
+      "low": false,
+      "activation": 7,
+      "expiration": 233,
+      "hp": [
+        473,
+        700,
+        700,
+        661,
+        700,
+        473,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-1-4-800-dual",
+      "low": false,
+      "activation": 7,
+      "expiration": 209,
+      "hp": [
+        573,
+        700,
+        700,
+        667,
+        700,
+        573,
+        573
+      ],
+      "onset_blits": 30
+    },
+    {
+      "case": "enemy-0-7-740-mixed",
+      "low": false,
+      "activation": 7,
+      "expiration": 233,
+      "hp": [
+        473,
+        700,
+        700,
+        661,
+        700,
+        473,
+        603
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-2-4-740-edge",
+      "low": false,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        573,
+        700,
+        700,
+        667,
+        700,
+        573,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-0-1-800-edge",
+      "low": false,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        628,
+        700,
+        700,
+        681,
+        700,
+        628,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-1-7-740-regression",
+      "low": false,
+      "activation": 11,
+      "expiration": 112,
+      "hp": [
+        603,
+        700,
+        700,
+        682,
+        700,
+        700,
+        700
+      ],
+      "onset_blits": 0
+    },
+    {
+      "case": "ally-0-1-740-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        628,
+        700,
+        700,
+        681,
+        700,
+        628,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-1-1-800-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        628,
+        700,
+        700,
+        681,
+        700,
+        628,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-2-1-740-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        628,
+        700,
+        700,
+        681,
+        700,
+        628,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-0-4-800-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        573,
+        700,
+        700,
+        667,
+        700,
+        573,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-1-4-740-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        573,
+        700,
+        700,
+        667,
+        700,
+        573,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-2-4-800-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        573,
+        700,
+        700,
+        667,
+        700,
+        573,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-0-7-740-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 233,
+      "hp": [
+        473,
+        700,
+        700,
+        661,
+        700,
+        473,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-1-7-800-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 233,
+      "hp": [
+        473,
+        700,
+        700,
+        661,
+        700,
+        473,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-2-7-740-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 233,
+      "hp": [
+        473,
+        700,
+        700,
+        661,
+        700,
+        473,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-0-1-800-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        628,
+        700,
+        700,
+        681,
+        700,
+        628,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-1-1-740-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        628,
+        700,
+        700,
+        681,
+        700,
+        628,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-2-1-800-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        628,
+        700,
+        700,
+        681,
+        700,
+        628,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-0-4-740-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        573,
+        700,
+        700,
+        667,
+        700,
+        573,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-1-4-800-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        573,
+        700,
+        700,
+        667,
+        700,
+        573,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-2-4-740-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        573,
+        700,
+        700,
+        667,
+        700,
+        573,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-0-7-800-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 233,
+      "hp": [
+        473,
+        700,
+        700,
+        661,
+        700,
+        473,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-1-7-740-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 233,
+      "hp": [
+        473,
+        700,
+        700,
+        661,
+        700,
+        473,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-2-7-800-plain",
+      "low": true,
+      "activation": 7,
+      "expiration": 233,
+      "hp": [
+        473,
+        700,
+        700,
+        661,
+        700,
+        473,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-1-4-800-dual",
+      "low": true,
+      "activation": 7,
+      "expiration": 209,
+      "hp": [
+        573,
+        700,
+        700,
+        667,
+        700,
+        573,
+        573
+      ],
+      "onset_blits": 30
+    },
+    {
+      "case": "enemy-0-7-740-mixed",
+      "low": true,
+      "activation": 7,
+      "expiration": 233,
+      "hp": [
+        473,
+        700,
+        700,
+        661,
+        700,
+        473,
+        603
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-2-4-740-edge",
+      "low": true,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        573,
+        700,
+        700,
+        667,
+        700,
+        573,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "enemy-0-1-800-edge",
+      "low": true,
+      "activation": 7,
+      "expiration": 158,
+      "hp": [
+        628,
+        700,
+        700,
+        681,
+        700,
+        628,
+        700
+      ],
+      "onset_blits": 15
+    },
+    {
+      "case": "ally-1-7-740-regression",
+      "low": true,
+      "activation": 11,
+      "expiration": 112,
+      "hp": [
+        603,
+        700,
+        700,
+        682,
+        700,
+        700,
+        700
+      ],
+      "onset_blits": 0
+    }
+  ]
+}

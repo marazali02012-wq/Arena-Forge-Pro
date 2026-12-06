@@ -1,0 +1,14 @@
+AssertionError [ERR_ASSERTION]: {"key":"ally-0-1-740-plain","r":{"now":10.319999999999993,"zs":[[0,0.5,0.12,10.319999999999993,16.319999999999993,12,0.48,0.04,"burn"]],"render":true,"stamps":0,"dashes":1,"onset":1,"geom":[],"hp":[700,700,700,700,700,700,700],"state":[[0.525,0,0],[0.625,0,0],[0.525,0,0],[0.635,0,0],[0.474,0,0],[0.618,0,0],[0.5,0,0]],"portal":[39819,39819],"cd":[19.680000000000007,0],"events":[0,0],"casts":[1,0],"errors":0}}
+
+0 !== 1
+
+    at /tmp/afwall/test.cjs:110:13
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
