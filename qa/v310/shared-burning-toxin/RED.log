@@ -1,0 +1,15 @@
+ally both burn 76 poison 76 both 66 M46 76 hp 379 heal null
+AssertionError [ERR_ASSERTION]: {"mode":"both","f":{"now":10.999999999999979,"units":[[1,"ally",2,0.4,500,0,0,0,0,0,0,false,0,true,false],[2,"enemy",2,0.52,424,13.599999999999987,7.4,3.256000000000001,13.999999999999979,7.82,0,true,0,true,false],[4,"enemy",0,0.54,500,0,0,0,0,0,0,false,0,true,false]],"t":[2,"enemy",2,0.52,424,13.599999999999987,7.4,3.256000000000001,13.999999999999979,7.82,0,true,0,true,false],"decoy":[4,"enemy",0,0.54,500,0,0,0,0,0,0,false,0,true,false],"heal":null,"orange":0,"green":2,"atlas":1,"m46":5,"loc":[[0.5458378219604492,0.5311709933810764,48,0.92]],"pt":[413.44,200.42941249999996,46.03928361290323],"errors":0,"pv":[39819,39819]}}
+
+2 !== 0
+
+    at /tmp/af-dot/test.cjs:123:13
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 2,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
