@@ -1,0 +1,31 @@
+# V310 gerçek 3B büyü takibi
+
+Yalnız kahraman büyüleri (AF334). Modlar, karakter/minyon animasyonu, ortak durumlar ve geçitler kapsam dışı. Teknik doğrulama, kullanıcı görsel kabulü veya fiziksel Android/Play onayı değildir.
+
+| Büyü | Kod | Durum |
+|---|---|---|
+| Kızıl Kuyruk | `ru_lava` | Gerçek 3B denetimi açık |
+| Kor Yemini | `ru_spirit` | [Teknik olarak doğrulanan 3B korlar](ember-oath/REPORT.md) |
+| Kül Çemberi | `ru_wall` | Gerçek 3B denetimi açık |
+| Alev Geri Tepmesi | `ru_wave` | Gerçek 3B denetimi açık |
+| Can Külleşmesi | `ru_ash` | Gerçek 3B denetimi açık |
+| Fırtına Tokmağı | `va_bolt` | Sırada; eski atlas deneyi kabul değil |
+| Rüzgâr Siperi | `va_storm` | [Teknik olarak doğrulanan ayrı 3B pilot](wind-guard/REPORT.md) |
+| Gök Yarığı | `va_chain` | Gerçek 3B denetimi açık |
+| Gök Zırhı | `va_wind` | Gerçek 3B denetimi açık |
+| Fırtına Siperi | `va_cyclone` | Gerçek 3B denetimi açık |
+| Yeşil Şifa | `te_circle` | Gerçek 3B denetimi açık |
+| Dallanan Şimşek | `te_thorns` | Gerçek 3B denetimi açık |
+| Kök Bereketi | `te_bond` | Gerçek 3B denetimi açık |
+| Kök Çekimi | `te_roots` | Gerçek 3B denetimi açık |
+| Kök Sarsıntısı | `te_fury` | Gerçek 3B denetimi açık |
+| Ayaz Soluğu | `no_slow` | Gerçek 3B denetimi açık |
+| Kırağı İğneleri | `no_shield` | Gerçek 3B denetimi açık |
+| Buz Çatlağı | `no_blink` | Gerçek 3B denetimi açık |
+| Kış Barikatı | `no_rewind` | Gerçek 3B denetimi açık |
+| Sonsuz Ayaz | `no_seal` | Gerçek 3B denetimi açık |
+| Gölge Dikilitaşı | `al_clone` | Gerçek 3B denetimi açık |
+| Gölgeli Kudret | `al_dark` | Gerçek 3B denetimi açık |
+| Gece Kanadı | `al_blades` | Gerçek 3B denetimi açık |
+| Karanlık Boynuz | `al_drain` | Gerçek 3B denetimi açık |
+| Karanlık Yankı | `al_death` | Gerçek 3B denetimi açık |

@@ -1,0 +1,12 @@
+{
+  "paired_cases": 50,
+  "paired_ticks": 15300,
+  "paired_frames": 2340,
+  "unchanged_onset_calls": 658,
+  "ember_draws": 3142,
+  "mixed_frames_shared_surface": 14,
+  "wind_frames": 14,
+  "fallback_no_composite": true,
+  "context_lost_restored": true,
+  "wind_only_unchanged": true
+}

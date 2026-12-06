@@ -1,0 +1,5 @@
+FALLBACK-BASE.log: FALLBACK.log: page.goto: Timeout 120000ms exceeded.
+LOSS.log: page.goto: Timeout 120000ms exceeded.
+RED.log: page.goto: Timeout 120000ms exceeded.
+WIND-BASE.log: ally-1-7-740-preview [685,685,700,700,700,685]
+WIND-NEW.log: page.goto: Timeout 120000ms exceeded.
