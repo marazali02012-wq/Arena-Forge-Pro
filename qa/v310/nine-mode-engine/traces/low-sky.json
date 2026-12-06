@@ -1,0 +1,596 @@
+{
+  "tally": [
+    {
+      "result": true,
+      "why": "",
+      "title": null,
+      "snap": {
+        "mode": "sky",
+        "kind": "sky",
+        "playing": true,
+        "paused": false,
+        "time": 24.577,
+        "ally": 39819,
+        "enemy": 0,
+        "units": 11,
+        "bosses": [],
+        "flag": null,
+        "wave": null,
+        "errors": 0
+      },
+      "after": {
+        "profile": {
+          "trophies": 0,
+          "wins": 1,
+          "losses": 0,
+          "credits": 515,
+          "bestFloor": 0,
+          "towerFloor": 1
+        },
+        "campaign": {
+          "level": 0,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "sky": {
+          "level": 2,
+          "highest": 1,
+          "wins": 1,
+          "losses": 0
+        },
+        "flag": {
+          "matches": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "best": 0
+        },
+        "secret": {
+          "stage": 0,
+          "clears": 0,
+          "darkWins": 0
+        },
+        "echoKeys": [],
+        "chests": 0
+      }
+    }
+  ],
+  "moves": [
+    {
+      "at": 0.22,
+      "type": "af37_orman_okcu",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 3.42,
+      "type": "af37_dovus_ustasi",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 6.62,
+      "spell": "ru_lava",
+      "lane": 0
+    },
+    {
+      "at": 6.82,
+      "type": "af37_cuce_savasci",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 8.62,
+      "type": "af37_iskelet_savasci",
+      "lane": 1,
+      "cost": 1
+    },
+    {
+      "at": 13.62,
+      "type": "afn_donuk_mizrakci",
+      "lane": 1,
+      "cost": 3
+    },
+    {
+      "at": 18.82,
+      "type": "mage",
+      "lane": 1,
+      "cost": 3
+    },
+    {
+      "at": 23.02,
+      "type": "af37_kilicli_asker",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 23.42,
+      "spell": "ru_lava",
+      "lane": 0
+    }
+  ],
+  "trans": [],
+  "labels": [
+    {
+      "time": 0.26,
+      "mode": "sky",
+      "alive": 2
+    },
+    {
+      "time": 1.22,
+      "mode": "sky",
+      "alive": 2
+    },
+    {
+      "time": 2.18,
+      "mode": "sky",
+      "alive": 2
+    },
+    {
+      "time": 3.14,
+      "mode": "sky",
+      "alive": 2
+    },
+    {
+      "time": 3.46,
+      "mode": "sky",
+      "alive": 3
+    },
+    {
+      "time": 4.42,
+      "mode": "sky",
+      "alive": 3
+    },
+    {
+      "time": 5.38,
+      "mode": "sky",
+      "alive": 5
+    },
+    {
+      "time": 6.34,
+      "mode": "sky",
+      "alive": 5
+    },
+    {
+      "time": 6.66,
+      "mode": "sky",
+      "alive": 5
+    },
+    {
+      "time": 7.62,
+      "mode": "sky",
+      "alive": 4
+    },
+    {
+      "time": 8.58,
+      "mode": "sky",
+      "alive": 4
+    },
+    {
+      "time": 9.54,
+      "mode": "sky",
+      "alive": 7
+    },
+    {
+      "time": 9.86,
+      "mode": "sky",
+      "alive": 7
+    },
+    {
+      "time": 10.82,
+      "mode": "sky",
+      "alive": 7
+    },
+    {
+      "time": 11.78,
+      "mode": "sky",
+      "alive": 7
+    },
+    {
+      "time": 12.74,
+      "mode": "sky",
+      "alive": 10
+    },
+    {
+      "time": 13.06,
+      "mode": "sky",
+      "alive": 10
+    },
+    {
+      "time": 14.02,
+      "mode": "sky",
+      "alive": 9
+    },
+    {
+      "time": 14.98,
+      "mode": "sky",
+      "alive": 8
+    },
+    {
+      "time": 15.94,
+      "mode": "sky",
+      "alive": 8
+    },
+    {
+      "time": 16.26,
+      "mode": "sky",
+      "alive": 8
+    },
+    {
+      "time": 17.22,
+      "mode": "sky",
+      "alive": 8
+    },
+    {
+      "time": 18.18,
+      "mode": "sky",
+      "alive": 8
+    },
+    {
+      "time": 19.14,
+      "mode": "sky",
+      "alive": 9
+    },
+    {
+      "time": 19.46,
+      "mode": "sky",
+      "alive": 9
+    },
+    {
+      "time": 20.42,
+      "mode": "sky",
+      "alive": 10
+    },
+    {
+      "time": 21.38,
+      "mode": "sky",
+      "alive": 9
+    },
+    {
+      "time": 22.34,
+      "mode": "sky",
+      "alive": 9
+    },
+    {
+      "time": 22.66,
+      "mode": "sky",
+      "alive": 9
+    },
+    {
+      "time": 23.62,
+      "mode": "sky",
+      "alive": 11
+    },
+    {
+      "time": 24.58,
+      "mode": "sky",
+      "alive": 0
+    }
+  ],
+  "summary": {
+    "mode": "sky",
+    "kind": "sky",
+    "playing": false,
+    "paused": false,
+    "time": 24.577,
+    "ally": 39819,
+    "enemy": 0,
+    "units": 0,
+    "bosses": [],
+    "flag": null,
+    "wave": null,
+    "errors": 0
+  },
+  "startRec": {
+    "profile": {
+      "trophies": 0,
+      "wins": 0,
+      "losses": 0,
+      "credits": 250,
+      "bestFloor": 0,
+      "towerFloor": 1
+    },
+    "campaign": {
+      "level": 0,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "colossus": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "sky": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "flag": {
+      "matches": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "best": 0
+    },
+    "secret": {
+      "stage": 0,
+      "clears": 0,
+      "darkWins": 0
+    },
+    "echoKeys": [],
+    "chests": 0
+  },
+  "after": {
+    "profile": {
+      "trophies": 0,
+      "wins": 1,
+      "losses": 0,
+      "credits": 515,
+      "bestFloor": 0,
+      "towerFloor": 1
+    },
+    "campaign": {
+      "level": 0,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "colossus": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "sky": {
+      "level": 2,
+      "highest": 1,
+      "wins": 1,
+      "losses": 0
+    },
+    "flag": {
+      "matches": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "best": 0
+    },
+    "secret": {
+      "stage": 0,
+      "clears": 0,
+      "darkWins": 0
+    },
+    "echoKeys": [],
+    "chests": 1
+  },
+  "setupRec": null,
+  "resultText": [],
+  "initial": {
+    "snap": {
+      "mode": "sky",
+      "kind": "sky",
+      "playing": true,
+      "paused": false,
+      "time": 0.217,
+      "ally": 39819,
+      "enemy": 39819,
+      "units": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    "startRec": {
+      "profile": {
+        "trophies": 0,
+        "wins": 0,
+        "losses": 0,
+        "credits": 250,
+        "bestFloor": 0,
+        "towerFloor": 1
+      },
+      "campaign": {
+        "level": 0,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "colossus": {
+        "level": 1,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "sky": {
+        "level": 1,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "flag": {
+        "matches": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "best": 0
+      },
+      "secret": {
+        "stage": 0,
+        "clears": 0,
+        "darkWins": 0
+      },
+      "echoKeys": [],
+      "chests": 0
+    },
+    "setupRec": null,
+    "ready": true,
+    "deck": [
+      "af37_kilicli_asker",
+      "af37_orman_okcu",
+      "af37_isik_sifacisi",
+      "af37_cuce_savasci",
+      "af37_dovus_ustasi",
+      "af37_zehirci",
+      "af37_iskelet_kalkanli",
+      "af37_iskelet_savasci",
+      "mage",
+      "afn_alize_bicakli",
+      "afn_donuk_mizrakci",
+      "afn_el_arabali_topcu"
+    ],
+    "w": 740,
+    "h": 360,
+    "low": true
+  },
+  "launch": {
+    "result": {
+      "ok": true,
+      "mode": "sky",
+      "level": 1
+    },
+    "deck": [
+      "af37_kilicli_asker",
+      "af37_orman_okcu",
+      "af37_isik_sifacisi",
+      "af37_cuce_savasci",
+      "af37_dovus_ustasi",
+      "af37_zehirci",
+      "af37_iskelet_kalkanli",
+      "af37_iskelet_savasci",
+      "mage",
+      "afn_alize_bicakli",
+      "afn_donuk_mizrakci",
+      "afn_el_arabali_topcu"
+    ],
+    "setupRec": null
+  },
+  "trace": [
+    {
+      "mode": "sky",
+      "kind": "sky",
+      "playing": true,
+      "paused": false,
+      "time": 3.417,
+      "ally": 39819,
+      "enemy": 39819,
+      "units": 2,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "sky",
+      "kind": "sky",
+      "playing": true,
+      "paused": false,
+      "time": 6.617,
+      "ally": 39819,
+      "enemy": 39819,
+      "units": 5,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "sky",
+      "kind": "sky",
+      "playing": true,
+      "paused": false,
+      "time": 9.817,
+      "ally": 39819,
+      "enemy": 35931,
+      "units": 7,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "sky",
+      "kind": "sky",
+      "playing": true,
+      "paused": false,
+      "time": 13.017,
+      "ally": 39819,
+      "enemy": 25377,
+      "units": 10,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "sky",
+      "kind": "sky",
+      "playing": true,
+      "paused": false,
+      "time": 16.217,
+      "ally": 39819,
+      "enemy": 17202,
+      "units": 8,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "sky",
+      "kind": "sky",
+      "playing": true,
+      "paused": false,
+      "time": 19.417,
+      "ally": 39819,
+      "enemy": 8616,
+      "units": 9,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "sky",
+      "kind": "sky",
+      "playing": true,
+      "paused": false,
+      "time": 22.617,
+      "ally": 39819,
+      "enemy": 729,
+      "units": 9,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "sky",
+      "kind": "sky",
+      "playing": false,
+      "paused": false,
+      "time": 24.577,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    }
+  ],
+  "errors": [],
+  "sha": "98790543609267e94e9042f894effc8a4407f9ad64eb30e660453581eed84b9b",
+  "mode": "sky",
+  "width": 740,
+  "low": true,
+  "outgoing": []
+}

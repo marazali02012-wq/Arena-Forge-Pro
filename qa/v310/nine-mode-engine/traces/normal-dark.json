@@ -1,0 +1,892 @@
+{
+  "tally": [
+    {
+      "result": true,
+      "why": "",
+      "title": null,
+      "snap": {
+        "mode": "duel",
+        "kind": "dark",
+        "playing": true,
+        "paused": false,
+        "time": 33.585,
+        "ally": 39819,
+        "enemy": 0,
+        "units": 11,
+        "bosses": [
+          [
+            "boss",
+            151,
+            1
+          ]
+        ],
+        "flag": null,
+        "wave": null,
+        "errors": 0
+      },
+      "after": {
+        "profile": {
+          "trophies": 432,
+          "wins": 6,
+          "losses": 0,
+          "credits": 800,
+          "bestFloor": 5,
+          "towerFloor": 1
+        },
+        "campaign": {
+          "level": 0,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "sky": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "flag": {
+          "matches": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "best": 0
+        },
+        "secret": {
+          "stage": 0,
+          "clears": 0,
+          "darkWins": 1
+        },
+        "echoKeys": [],
+        "chests": 1
+      }
+    }
+  ],
+  "moves": [
+    {
+      "at": 0.27,
+      "type": "af37_kilicli_asker",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 3.47,
+      "type": "af37_orman_okcu",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 6.67,
+      "spell": "ru_lava",
+      "lane": 1
+    },
+    {
+      "at": 7.47,
+      "type": "af37_iskelet_savasci",
+      "lane": 1,
+      "cost": 1
+    },
+    {
+      "at": 11.67,
+      "type": "af37_cuce_savasci",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 15.47,
+      "type": "afn_donuk_mizrakci",
+      "lane": 1,
+      "cost": 3
+    },
+    {
+      "at": 20.47,
+      "type": "af37_isik_sifacisi",
+      "lane": 1,
+      "cost": 3
+    },
+    {
+      "at": 23.47,
+      "spell": "ru_lava",
+      "lane": 1
+    },
+    {
+      "at": 25.67,
+      "type": "afn_alize_bicakli",
+      "lane": 1,
+      "cost": 3
+    },
+    {
+      "at": 29.87,
+      "type": "af37_dovus_ustasi",
+      "lane": 1,
+      "cost": 2
+    }
+  ],
+  "trans": [],
+  "labels": [
+    {
+      "time": 0.31,
+      "mode": "duel",
+      "alive": 2
+    },
+    {
+      "time": 1.27,
+      "mode": "duel",
+      "alive": 2
+    },
+    {
+      "time": 2.23,
+      "mode": "duel",
+      "alive": 2
+    },
+    {
+      "time": 3.19,
+      "mode": "duel",
+      "alive": 2
+    },
+    {
+      "time": 3.51,
+      "mode": "duel",
+      "alive": 4
+    },
+    {
+      "time": 4.47,
+      "mode": "duel",
+      "alive": 4
+    },
+    {
+      "time": 5.43,
+      "mode": "duel",
+      "alive": 7
+    },
+    {
+      "time": 6.39,
+      "mode": "duel",
+      "alive": 6
+    },
+    {
+      "time": 6.71,
+      "mode": "duel",
+      "alive": 6
+    },
+    {
+      "time": 7.67,
+      "mode": "duel",
+      "alive": 7
+    },
+    {
+      "time": 8.63,
+      "mode": "duel",
+      "alive": 7
+    },
+    {
+      "time": 9.59,
+      "mode": "duel",
+      "alive": 7
+    },
+    {
+      "time": 9.91,
+      "mode": "duel",
+      "alive": 7
+    },
+    {
+      "time": 10.87,
+      "mode": "duel",
+      "alive": 7
+    },
+    {
+      "time": 11.83,
+      "mode": "duel",
+      "alive": 8
+    },
+    {
+      "time": 12.79,
+      "mode": "duel",
+      "alive": 8
+    },
+    {
+      "time": 13.11,
+      "mode": "duel",
+      "alive": 8
+    },
+    {
+      "time": 14.07,
+      "mode": "duel",
+      "alive": 8
+    },
+    {
+      "time": 15.03,
+      "mode": "duel",
+      "alive": 8
+    },
+    {
+      "time": 15.99,
+      "mode": "duel",
+      "alive": 9
+    },
+    {
+      "time": 16.31,
+      "mode": "duel",
+      "alive": 9
+    },
+    {
+      "time": 17.27,
+      "mode": "duel",
+      "alive": 10
+    },
+    {
+      "time": 18.23,
+      "mode": "duel",
+      "alive": 10
+    },
+    {
+      "time": 19.19,
+      "mode": "duel",
+      "alive": 10
+    },
+    {
+      "time": 19.51,
+      "mode": "duel",
+      "alive": 10
+    },
+    {
+      "time": 20.47,
+      "mode": "duel",
+      "alive": 8
+    },
+    {
+      "time": 21.43,
+      "mode": "duel",
+      "alive": 9
+    },
+    {
+      "time": 22.39,
+      "mode": "duel",
+      "alive": 9
+    },
+    {
+      "time": 22.71,
+      "mode": "duel",
+      "alive": 10
+    },
+    {
+      "time": 23.67,
+      "mode": "duel",
+      "alive": 10
+    },
+    {
+      "time": 24.63,
+      "mode": "duel",
+      "alive": 9
+    },
+    {
+      "time": 25.59,
+      "mode": "duel",
+      "alive": 8
+    },
+    {
+      "time": 25.91,
+      "mode": "duel",
+      "alive": 9
+    },
+    {
+      "time": 26.87,
+      "mode": "duel",
+      "alive": 9
+    },
+    {
+      "time": 27.83,
+      "mode": "duel",
+      "alive": 9
+    },
+    {
+      "time": 28.79,
+      "mode": "duel",
+      "alive": 10
+    },
+    {
+      "time": 29.11,
+      "mode": "duel",
+      "alive": 10
+    },
+    {
+      "time": 30.07,
+      "mode": "duel",
+      "alive": 10
+    },
+    {
+      "time": 31.03,
+      "mode": "duel",
+      "alive": 10
+    },
+    {
+      "time": 31.99,
+      "mode": "duel",
+      "alive": 10
+    },
+    {
+      "time": 32.31,
+      "mode": "duel",
+      "alive": 10
+    },
+    {
+      "time": 33.27,
+      "mode": "duel",
+      "alive": 11
+    }
+  ],
+  "summary": {
+    "mode": "duel",
+    "kind": "dark",
+    "playing": false,
+    "paused": false,
+    "time": 33.585,
+    "ally": 39819,
+    "enemy": 0,
+    "units": 0,
+    "bosses": [],
+    "flag": null,
+    "wave": null,
+    "errors": 0
+  },
+  "startRec": {
+    "profile": {
+      "trophies": 400,
+      "wins": 5,
+      "losses": 0,
+      "credits": 250,
+      "bestFloor": 5,
+      "towerFloor": 1
+    },
+    "campaign": {
+      "level": 0,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "colossus": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "sky": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "flag": {
+      "matches": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "best": 0
+    },
+    "secret": {
+      "stage": 0,
+      "clears": 0,
+      "darkWins": 0
+    },
+    "echoKeys": [],
+    "chests": 0
+  },
+  "after": {
+    "profile": {
+      "trophies": 432,
+      "wins": 6,
+      "losses": 0,
+      "credits": 800,
+      "bestFloor": 5,
+      "towerFloor": 1
+    },
+    "campaign": {
+      "level": 0,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "colossus": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "sky": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "flag": {
+      "matches": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "best": 0
+    },
+    "secret": {
+      "stage": 0,
+      "clears": 0,
+      "darkWins": 1
+    },
+    "echoKeys": [],
+    "chests": 1
+  },
+  "setupRec": {
+    "lock0": {
+      "unlocked": false,
+      "openedByAccess": false,
+      "ready": false,
+      "reqs": [
+        {
+          "key": "trophies",
+          "label": "Kupa",
+          "cur": 0,
+          "need": 400,
+          "ok": false
+        },
+        {
+          "key": "bestFloor",
+          "label": "Doruk Kulesi en iyi kat",
+          "cur": 0,
+          "need": 5,
+          "ok": false
+        },
+        {
+          "key": "wins",
+          "label": "Toplam zafer",
+          "cur": 0,
+          "need": 5,
+          "ok": false
+        }
+      ],
+      "unlockedAt": null
+    },
+    "d": {
+      "ok": true,
+      "saved": true,
+      "status": {
+        "unlocked": true,
+        "openedByAccess": false,
+        "ready": true,
+        "reqs": [
+          {
+            "key": "trophies",
+            "label": "Kupa",
+            "cur": 400,
+            "need": 400,
+            "ok": true
+          },
+          {
+            "key": "bestFloor",
+            "label": "Doruk Kulesi en iyi kat",
+            "cur": 5,
+            "need": 5,
+            "ok": true
+          },
+          {
+            "key": "wins",
+            "label": "Toplam zafer",
+            "cur": 5,
+            "need": 5,
+            "ok": true
+          }
+        ],
+        "unlockedAt": 1796600485118
+      }
+    }
+  },
+  "resultText": [],
+  "initial": {
+    "snap": {
+      "mode": "duel",
+      "kind": "dark",
+      "playing": true,
+      "paused": false,
+      "time": 0.265,
+      "ally": 39819,
+      "enemy": 39819,
+      "units": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    "startRec": {
+      "profile": {
+        "trophies": 400,
+        "wins": 5,
+        "losses": 0,
+        "credits": 250,
+        "bestFloor": 5,
+        "towerFloor": 1
+      },
+      "campaign": {
+        "level": 0,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "colossus": {
+        "level": 1,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "sky": {
+        "level": 1,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "flag": {
+        "matches": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "best": 0
+      },
+      "secret": {
+        "stage": 0,
+        "clears": 0,
+        "darkWins": 0
+      },
+      "echoKeys": [],
+      "chests": 0
+    },
+    "setupRec": {
+      "lock0": {
+        "unlocked": false,
+        "openedByAccess": false,
+        "ready": false,
+        "reqs": [
+          {
+            "key": "trophies",
+            "label": "Kupa",
+            "cur": 0,
+            "need": 400,
+            "ok": false
+          },
+          {
+            "key": "bestFloor",
+            "label": "Doruk Kulesi en iyi kat",
+            "cur": 0,
+            "need": 5,
+            "ok": false
+          },
+          {
+            "key": "wins",
+            "label": "Toplam zafer",
+            "cur": 0,
+            "need": 5,
+            "ok": false
+          }
+        ],
+        "unlockedAt": null
+      },
+      "d": {
+        "ok": true,
+        "saved": true,
+        "status": {
+          "unlocked": true,
+          "openedByAccess": false,
+          "ready": true,
+          "reqs": [
+            {
+              "key": "trophies",
+              "label": "Kupa",
+              "cur": 400,
+              "need": 400,
+              "ok": true
+            },
+            {
+              "key": "bestFloor",
+              "label": "Doruk Kulesi en iyi kat",
+              "cur": 5,
+              "need": 5,
+              "ok": true
+            },
+            {
+              "key": "wins",
+              "label": "Toplam zafer",
+              "cur": 5,
+              "need": 5,
+              "ok": true
+            }
+          ],
+          "unlockedAt": 1796600485118
+        }
+      }
+    },
+    "ready": true,
+    "deck": [
+      "af37_kilicli_asker",
+      "af37_orman_okcu",
+      "af37_isik_sifacisi",
+      "af37_cuce_savasci",
+      "af37_dovus_ustasi",
+      "af37_zehirci",
+      "af37_iskelet_kalkanli",
+      "af37_iskelet_savasci",
+      "mage",
+      "afn_alize_bicakli",
+      "afn_donuk_mizrakci",
+      "afn_el_arabali_topcu"
+    ],
+    "w": 800,
+    "h": 360,
+    "low": false
+  },
+  "launch": {
+    "result": {
+      "ok": true
+    },
+    "deck": [
+      "af37_kilicli_asker",
+      "af37_orman_okcu",
+      "af37_isik_sifacisi",
+      "af37_cuce_savasci",
+      "af37_dovus_ustasi",
+      "af37_zehirci",
+      "af37_iskelet_kalkanli",
+      "af37_iskelet_savasci",
+      "mage",
+      "afn_alize_bicakli",
+      "afn_donuk_mizrakci",
+      "afn_el_arabali_topcu"
+    ],
+    "setupRec": {
+      "lock0": {
+        "unlocked": false,
+        "openedByAccess": false,
+        "ready": false,
+        "reqs": [
+          {
+            "key": "trophies",
+            "label": "Kupa",
+            "cur": 0,
+            "need": 400,
+            "ok": false
+          },
+          {
+            "key": "bestFloor",
+            "label": "Doruk Kulesi en iyi kat",
+            "cur": 0,
+            "need": 5,
+            "ok": false
+          },
+          {
+            "key": "wins",
+            "label": "Toplam zafer",
+            "cur": 0,
+            "need": 5,
+            "ok": false
+          }
+        ],
+        "unlockedAt": null
+      },
+      "d": {
+        "ok": true,
+        "saved": true,
+        "status": {
+          "unlocked": true,
+          "openedByAccess": false,
+          "ready": true,
+          "reqs": [
+            {
+              "key": "trophies",
+              "label": "Kupa",
+              "cur": 400,
+              "need": 400,
+              "ok": true
+            },
+            {
+              "key": "bestFloor",
+              "label": "Doruk Kulesi en iyi kat",
+              "cur": 5,
+              "need": 5,
+              "ok": true
+            },
+            {
+              "key": "wins",
+              "label": "Toplam zafer",
+              "cur": 5,
+              "need": 5,
+              "ok": true
+            }
+          ],
+          "unlockedAt": 1796600485118
+        }
+      }
+    }
+  },
+  "trace": [
+    {
+      "mode": "duel",
+      "kind": "dark",
+      "playing": true,
+      "paused": false,
+      "time": 3.465,
+      "ally": 39819,
+      "enemy": 39819,
+      "units": 2,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "duel",
+      "kind": "dark",
+      "playing": true,
+      "paused": false,
+      "time": 6.665,
+      "ally": 39819,
+      "enemy": 39819,
+      "units": 6,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "duel",
+      "kind": "dark",
+      "playing": true,
+      "paused": false,
+      "time": 9.865,
+      "ally": 39819,
+      "enemy": 38708,
+      "units": 7,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "duel",
+      "kind": "dark",
+      "playing": true,
+      "paused": false,
+      "time": 13.065,
+      "ally": 39819,
+      "enemy": 36394,
+      "units": 8,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "duel",
+      "kind": "dark",
+      "playing": true,
+      "paused": false,
+      "time": 16.265,
+      "ally": 39819,
+      "enemy": 30473,
+      "units": 9,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "duel",
+      "kind": "dark",
+      "playing": true,
+      "paused": false,
+      "time": 19.465,
+      "ally": 39819,
+      "enemy": 24471,
+      "units": 10,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "duel",
+      "kind": "dark",
+      "playing": true,
+      "paused": false,
+      "time": 22.665,
+      "ally": 39819,
+      "enemy": 17996,
+      "units": 9,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "duel",
+      "kind": "dark",
+      "playing": true,
+      "paused": false,
+      "time": 25.865,
+      "ally": 39819,
+      "enemy": 11899,
+      "units": 9,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "duel",
+      "kind": "dark",
+      "playing": true,
+      "paused": false,
+      "time": 29.065,
+      "ally": 39819,
+      "enemy": 8549,
+      "units": 10,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "duel",
+      "kind": "dark",
+      "playing": true,
+      "paused": false,
+      "time": 32.265,
+      "ally": 39819,
+      "enemy": 67,
+      "units": 10,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "duel",
+      "kind": "dark",
+      "playing": false,
+      "paused": false,
+      "time": 33.585,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    }
+  ],
+  "errors": [],
+  "sha": "98790543609267e94e9042f894effc8a4407f9ad64eb30e660453581eed84b9b",
+  "mode": "dark",
+  "width": 800,
+  "low": false,
+  "outgoing": []
+}

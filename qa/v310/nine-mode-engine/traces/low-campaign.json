@@ -1,0 +1,625 @@
+{
+  "tally": [
+    {
+      "result": true,
+      "why": "",
+      "title": null,
+      "snap": {
+        "mode": "campaign",
+        "kind": "campaign",
+        "playing": true,
+        "paused": false,
+        "time": 28.1,
+        "ally": 33987,
+        "enemy": 0,
+        "units": 13,
+        "bosses": [],
+        "flag": null,
+        "wave": null,
+        "errors": 0
+      },
+      "after": {
+        "profile": {
+          "trophies": 0,
+          "wins": 1,
+          "losses": 0,
+          "credits": 532,
+          "bestFloor": 0,
+          "towerFloor": 1
+        },
+        "campaign": {
+          "level": 2,
+          "highest": 1,
+          "wins": 1,
+          "losses": 0
+        },
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "sky": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "flag": {
+          "matches": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "best": 0
+        },
+        "secret": {
+          "stage": 0,
+          "clears": 0,
+          "darkWins": 0
+        },
+        "echoKeys": [],
+        "chests": 1
+      }
+    }
+  ],
+  "moves": [
+    {
+      "at": 0.46,
+      "type": "af37_kilicli_asker",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 1.86,
+      "type": "af37_iskelet_savasci",
+      "lane": 1,
+      "cost": 1
+    },
+    {
+      "at": 6.06,
+      "spell": "ru_lava",
+      "lane": 2
+    },
+    {
+      "at": 11.26,
+      "type": "af37_zehirci",
+      "lane": 1,
+      "cost": 3
+    },
+    {
+      "at": 15.46,
+      "type": "af37_isik_sifacisi",
+      "lane": 1,
+      "cost": 3
+    },
+    {
+      "at": 19.66,
+      "type": "af37_orman_okcu",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 22.86,
+      "spell": "ru_lava",
+      "lane": 2
+    },
+    {
+      "at": 23.86,
+      "type": "mage",
+      "lane": 1,
+      "cost": 3
+    },
+    {
+      "at": 27.26,
+      "type": "af37_dovus_ustasi",
+      "lane": 1,
+      "cost": 2
+    }
+  ],
+  "trans": [],
+  "labels": [
+    {
+      "time": 0.5,
+      "mode": "campaign",
+      "alive": 2
+    },
+    {
+      "time": 1.46,
+      "mode": "campaign",
+      "alive": 2
+    },
+    {
+      "time": 2.42,
+      "mode": "campaign",
+      "alive": 5
+    },
+    {
+      "time": 3.38,
+      "mode": "campaign",
+      "alive": 5
+    },
+    {
+      "time": 3.7,
+      "mode": "campaign",
+      "alive": 5
+    },
+    {
+      "time": 4.66,
+      "mode": "campaign",
+      "alive": 5
+    },
+    {
+      "time": 5.62,
+      "mode": "campaign",
+      "alive": 6
+    },
+    {
+      "time": 6.58,
+      "mode": "campaign",
+      "alive": 6
+    },
+    {
+      "time": 6.9,
+      "mode": "campaign",
+      "alive": 6
+    },
+    {
+      "time": 7.86,
+      "mode": "campaign",
+      "alive": 6
+    },
+    {
+      "time": 8.82,
+      "mode": "campaign",
+      "alive": 6
+    },
+    {
+      "time": 9.78,
+      "mode": "campaign",
+      "alive": 6
+    },
+    {
+      "time": 10.1,
+      "mode": "campaign",
+      "alive": 6
+    },
+    {
+      "time": 11.06,
+      "mode": "campaign",
+      "alive": 6
+    },
+    {
+      "time": 12.02,
+      "mode": "campaign",
+      "alive": 7
+    },
+    {
+      "time": 12.98,
+      "mode": "campaign",
+      "alive": 8
+    },
+    {
+      "time": 13.3,
+      "mode": "campaign",
+      "alive": 8
+    },
+    {
+      "time": 14.26,
+      "mode": "campaign",
+      "alive": 8
+    },
+    {
+      "time": 15.22,
+      "mode": "campaign",
+      "alive": 7
+    },
+    {
+      "time": 16.18,
+      "mode": "campaign",
+      "alive": 8
+    },
+    {
+      "time": 16.5,
+      "mode": "campaign",
+      "alive": 8
+    },
+    {
+      "time": 17.46,
+      "mode": "campaign",
+      "alive": 8
+    },
+    {
+      "time": 18.42,
+      "mode": "campaign",
+      "alive": 8
+    },
+    {
+      "time": 19.38,
+      "mode": "campaign",
+      "alive": 8
+    },
+    {
+      "time": 19.7,
+      "mode": "campaign",
+      "alive": 10
+    },
+    {
+      "time": 20.66,
+      "mode": "campaign",
+      "alive": 11
+    },
+    {
+      "time": 21.62,
+      "mode": "campaign",
+      "alive": 10
+    },
+    {
+      "time": 22.58,
+      "mode": "campaign",
+      "alive": 10
+    },
+    {
+      "time": 22.9,
+      "mode": "campaign",
+      "alive": 10
+    },
+    {
+      "time": 23.86,
+      "mode": "campaign",
+      "alive": 10
+    },
+    {
+      "time": 24.82,
+      "mode": "campaign",
+      "alive": 11
+    },
+    {
+      "time": 25.78,
+      "mode": "campaign",
+      "alive": 11
+    },
+    {
+      "time": 26.1,
+      "mode": "campaign",
+      "alive": 11
+    },
+    {
+      "time": 27.06,
+      "mode": "campaign",
+      "alive": 11
+    },
+    {
+      "time": 28.02,
+      "mode": "campaign",
+      "alive": 13
+    }
+  ],
+  "summary": {
+    "mode": "campaign",
+    "kind": "campaign",
+    "playing": false,
+    "paused": false,
+    "time": 28.1,
+    "ally": 33987,
+    "enemy": 0,
+    "units": 0,
+    "bosses": [],
+    "flag": null,
+    "wave": null,
+    "errors": 0
+  },
+  "startRec": {
+    "profile": {
+      "trophies": 0,
+      "wins": 0,
+      "losses": 0,
+      "credits": 250,
+      "bestFloor": 0,
+      "towerFloor": 1
+    },
+    "campaign": {
+      "level": 0,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "colossus": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "sky": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "flag": {
+      "matches": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "best": 0
+    },
+    "secret": {
+      "stage": 0,
+      "clears": 0,
+      "darkWins": 0
+    },
+    "echoKeys": [],
+    "chests": 0
+  },
+  "after": {
+    "profile": {
+      "trophies": 0,
+      "wins": 1,
+      "losses": 0,
+      "credits": 532,
+      "bestFloor": 0,
+      "towerFloor": 1
+    },
+    "campaign": {
+      "level": 2,
+      "highest": 1,
+      "wins": 1,
+      "losses": 0
+    },
+    "colossus": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "sky": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "flag": {
+      "matches": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "best": 0
+    },
+    "secret": {
+      "stage": 0,
+      "clears": 0,
+      "darkWins": 0
+    },
+    "echoKeys": [],
+    "chests": 1
+  },
+  "setupRec": null,
+  "resultText": [],
+  "initial": {
+    "snap": {
+      "mode": "campaign",
+      "kind": "campaign",
+      "playing": true,
+      "paused": false,
+      "time": 0.46,
+      "ally": 39819,
+      "enemy": 39819,
+      "units": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    "startRec": {
+      "profile": {
+        "trophies": 0,
+        "wins": 0,
+        "losses": 0,
+        "credits": 250,
+        "bestFloor": 0,
+        "towerFloor": 1
+      },
+      "campaign": {
+        "level": 0,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "colossus": {
+        "level": 1,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "sky": {
+        "level": 1,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "flag": {
+        "matches": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "best": 0
+      },
+      "secret": {
+        "stage": 0,
+        "clears": 0,
+        "darkWins": 0
+      },
+      "echoKeys": [],
+      "chests": 0
+    },
+    "setupRec": null,
+    "ready": true,
+    "deck": [
+      "af37_kilicli_asker",
+      "af37_orman_okcu",
+      "af37_isik_sifacisi",
+      "af37_cuce_savasci",
+      "af37_dovus_ustasi",
+      "af37_zehirci",
+      "af37_iskelet_kalkanli",
+      "af37_iskelet_savasci",
+      "mage",
+      "afn_alize_bicakli",
+      "afn_donuk_mizrakci",
+      "afn_el_arabali_topcu"
+    ],
+    "w": 740,
+    "h": 360,
+    "low": true
+  },
+  "launch": {
+    "deck": [
+      "af37_kilicli_asker",
+      "af37_orman_okcu",
+      "af37_isik_sifacisi",
+      "af37_cuce_savasci",
+      "af37_dovus_ustasi",
+      "af37_zehirci",
+      "af37_iskelet_kalkanli",
+      "af37_iskelet_savasci",
+      "mage",
+      "afn_alize_bicakli",
+      "afn_donuk_mizrakci",
+      "afn_el_arabali_topcu"
+    ],
+    "setupRec": null
+  },
+  "trace": [
+    {
+      "mode": "campaign",
+      "kind": "campaign",
+      "playing": true,
+      "paused": false,
+      "time": 3.66,
+      "ally": 39819,
+      "enemy": 39819,
+      "units": 5,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "campaign",
+      "kind": "campaign",
+      "playing": true,
+      "paused": false,
+      "time": 6.86,
+      "ally": 39819,
+      "enemy": 38708,
+      "units": 6,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "campaign",
+      "kind": "campaign",
+      "playing": true,
+      "paused": false,
+      "time": 10.06,
+      "ally": 39819,
+      "enemy": 33173,
+      "units": 6,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "campaign",
+      "kind": "campaign",
+      "playing": true,
+      "paused": false,
+      "time": 13.26,
+      "ally": 39819,
+      "enemy": 28157,
+      "units": 8,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "campaign",
+      "kind": "campaign",
+      "playing": true,
+      "paused": false,
+      "time": 16.46,
+      "ally": 39819,
+      "enemy": 22789,
+      "units": 8,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "campaign",
+      "kind": "campaign",
+      "playing": true,
+      "paused": false,
+      "time": 19.66,
+      "ally": 38523,
+      "enemy": 16419,
+      "units": 8,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "campaign",
+      "kind": "campaign",
+      "playing": true,
+      "paused": false,
+      "time": 22.86,
+      "ally": 36579,
+      "enemy": 9110,
+      "units": 10,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "campaign",
+      "kind": "campaign",
+      "playing": true,
+      "paused": false,
+      "time": 26.06,
+      "ally": 35283,
+      "enemy": 1360,
+      "units": 11,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "campaign",
+      "kind": "campaign",
+      "playing": false,
+      "paused": false,
+      "time": 28.1,
+      "ally": 33987,
+      "enemy": 0,
+      "units": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    }
+  ],
+  "errors": [],
+  "sha": "98790543609267e94e9042f894effc8a4407f9ad64eb30e660453581eed84b9b",
+  "mode": "campaign",
+  "width": 740,
+  "low": true,
+  "outgoing": []
+}

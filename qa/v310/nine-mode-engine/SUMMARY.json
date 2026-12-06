@@ -1,0 +1,254 @@
+{
+  "arena": {
+    "normal": {
+      "mode": "arena",
+      "name": "Arena",
+      "width": 800,
+      "low": false,
+      "win": true,
+      "time": 23.763,
+      "cards": 6,
+      "spells": 2,
+      "credits": 275,
+      "trophies": 25,
+      "note": "Tek portal sonucu ve kayıt"
+    },
+    "low": {
+      "mode": "arena",
+      "name": "Arena",
+      "width": 740,
+      "low": true,
+      "win": true,
+      "time": 30.578,
+      "cards": 7,
+      "spells": 2,
+      "credits": 275,
+      "trophies": 25,
+      "note": "Tek portal sonucu ve kayıt"
+    }
+  },
+  "flag": {
+    "normal": {
+      "mode": "flag",
+      "name": "Bayrak Savaşı",
+      "width": 800,
+      "low": false,
+      "win": true,
+      "time": 34.378,
+      "cards": 9,
+      "spells": 2,
+      "credits": 260,
+      "trophies": 0,
+      "note": "Portal sıfırda oyun sürdü; 90 puanda tek sonuç"
+    },
+    "low": {
+      "mode": "flag",
+      "name": "Bayrak Savaşı",
+      "width": 740,
+      "low": true,
+      "win": true,
+      "time": 37.16,
+      "cards": 10,
+      "spells": 2,
+      "credits": 260,
+      "trophies": 0,
+      "note": "Portal sıfırda oyun sürdü; 90 puanda tek sonuç"
+    }
+  },
+  "boss": {
+    "normal": {
+      "mode": "boss",
+      "name": "Kolosus (solo)",
+      "width": 800,
+      "low": false,
+      "win": true,
+      "time": 15.237,
+      "cards": 3,
+      "spells": 1,
+      "credits": 200,
+      "trophies": 0,
+      "note": "Boss canı düştü; boss ve portal, kademe 1→2"
+    },
+    "low": {
+      "mode": "boss",
+      "name": "Kolosus (solo)",
+      "width": 740,
+      "low": true,
+      "win": true,
+      "time": 17.583,
+      "cards": 4,
+      "spells": 1,
+      "credits": 200,
+      "trophies": 0,
+      "note": "Boss canı düştü; boss ve portal, kademe 1→2"
+    }
+  },
+  "echo": {
+    "normal": {
+      "mode": "echo",
+      "name": "Yankı İstilası",
+      "width": 800,
+      "low": false,
+      "win": true,
+      "time": 116.059,
+      "cards": 29,
+      "spells": 7,
+      "credits": 38,
+      "trophies": 0,
+      "note": "Dört dalga, aktarılan portal canı ve birlikler, kademe 1→2"
+    },
+    "low": {
+      "mode": "echo",
+      "name": "Yankı İstilası",
+      "width": 740,
+      "low": true,
+      "win": true,
+      "time": 128.888,
+      "cards": 32,
+      "spells": 8,
+      "credits": 38,
+      "trophies": 0,
+      "note": "Dört dalga, aktarılan portal canı ve birlikler, kademe 1→2"
+    }
+  },
+  "tower": {
+    "normal": {
+      "mode": "tower",
+      "name": "Doruk Kulesi",
+      "width": 800,
+      "low": false,
+      "win": true,
+      "time": 28.73,
+      "cards": 7,
+      "spells": 2,
+      "credits": 244,
+      "trophies": 0,
+      "note": "Kat 1→2, kupa değişmedi"
+    },
+    "low": {
+      "mode": "tower",
+      "name": "Doruk Kulesi",
+      "width": 740,
+      "low": true,
+      "win": true,
+      "time": 26.468,
+      "cards": 7,
+      "spells": 2,
+      "credits": 244,
+      "trophies": 0,
+      "note": "Kat 1→2, kupa değişmedi"
+    }
+  },
+  "campaign": {
+    "normal": {
+      "mode": "campaign",
+      "name": "Hikâye Seferi",
+      "width": 800,
+      "low": false,
+      "win": true,
+      "time": 25.356,
+      "cards": 6,
+      "spells": 2,
+      "credits": 282,
+      "trophies": 0,
+      "note": "İlk aşama 1→2, kupa değişmedi"
+    },
+    "low": {
+      "mode": "campaign",
+      "name": "Hikâye Seferi",
+      "width": 740,
+      "low": true,
+      "win": true,
+      "time": 28.1,
+      "cards": 7,
+      "spells": 2,
+      "credits": 282,
+      "trophies": 0,
+      "note": "İlk aşama 1→2, kupa değişmedi"
+    }
+  },
+  "sky": {
+    "normal": {
+      "mode": "sky",
+      "name": "Gökyüzü Adaları",
+      "width": 800,
+      "low": false,
+      "win": true,
+      "time": 24.828,
+      "cards": 6,
+      "spells": 2,
+      "credits": 265,
+      "trophies": 0,
+      "note": "İlk aşama 1→2, kupa değişmedi"
+    },
+    "low": {
+      "mode": "sky",
+      "name": "Gökyüzü Adaları",
+      "width": 740,
+      "low": true,
+      "win": true,
+      "time": 24.577,
+      "cards": 7,
+      "spells": 2,
+      "credits": 265,
+      "trophies": 0,
+      "note": "İlk aşama 1→2, kupa değişmedi"
+    }
+  },
+  "dark": {
+    "normal": {
+      "mode": "dark",
+      "name": "Karanlık Geçit",
+      "width": 800,
+      "low": false,
+      "win": true,
+      "time": 33.585,
+      "cards": 8,
+      "spells": 2,
+      "credits": 550,
+      "trophies": 32,
+      "note": "Kilit ve 1 geçit zaferi"
+    },
+    "low": {
+      "mode": "dark",
+      "name": "Karanlık Geçit",
+      "width": 740,
+      "low": true,
+      "win": true,
+      "time": 32.437,
+      "cards": 8,
+      "spells": 2,
+      "credits": 550,
+      "trophies": 32,
+      "note": "Kilit ve 1 geçit zaferi"
+    }
+  },
+  "secret": {
+    "normal": {
+      "mode": "secret",
+      "name": "Gizli Bölge",
+      "width": 800,
+      "low": false,
+      "win": true,
+      "time": 31.52,
+      "cards": 7,
+      "spells": 2,
+      "credits": 550,
+      "trophies": 32,
+      "note": "Kilit ve Gölge Yolu 1→2"
+    },
+    "low": {
+      "mode": "secret",
+      "name": "Gizli Bölge",
+      "width": 740,
+      "low": true,
+      "win": false,
+      "time": 38.387,
+      "cards": 9,
+      "spells": 2,
+      "credits": 375,
+      "trophies": -10,
+      "note": "Doğal yenilgi; kademe ilerlemedi, sandık yok"
+    }
+  }
+}

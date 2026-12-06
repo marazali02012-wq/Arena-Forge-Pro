@@ -1,0 +1,526 @@
+{
+  "tally": [
+    {
+      "result": true,
+      "why": "TAŞ KOLOSUS DEVRİLDİ · PORTAL YIKILDI.",
+      "title": "ZAFER · TAŞ KOLOSUS DEVRİLDİ!",
+      "snap": {
+        "mode": "boss",
+        "kind": "boss",
+        "playing": true,
+        "paused": false,
+        "time": 17.583,
+        "ally": 39819,
+        "enemy": 0,
+        "units": 4,
+        "bosses": [],
+        "flag": null,
+        "wave": null,
+        "errors": 0
+      },
+      "after": {
+        "profile": {
+          "trophies": 0,
+          "wins": 1,
+          "losses": 0,
+          "credits": 450,
+          "bestFloor": 0,
+          "towerFloor": 1
+        },
+        "campaign": {
+          "level": 0,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "sky": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "flag": {
+          "matches": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "best": 0
+        },
+        "secret": {
+          "stage": 0,
+          "clears": 0,
+          "darkWins": 0
+        },
+        "echoKeys": [],
+        "chests": 1
+      }
+    }
+  ],
+  "moves": [
+    {
+      "at": 0.34,
+      "type": "af37_kilicli_asker",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 1.74,
+      "type": "af37_iskelet_savasci",
+      "lane": 1,
+      "cost": 1
+    },
+    {
+      "at": 5.74,
+      "type": "af37_dovus_ustasi",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 6.74,
+      "spell": "ru_lava",
+      "lane": 1
+    },
+    {
+      "at": 13.74,
+      "type": "mage",
+      "lane": 1,
+      "cost": 3
+    }
+  ],
+  "trans": [],
+  "labels": [
+    {
+      "time": 0.38,
+      "mode": "boss",
+      "alive": 2
+    },
+    {
+      "time": 1.34,
+      "mode": "boss",
+      "alive": 3
+    },
+    {
+      "time": 2.3,
+      "mode": "boss",
+      "alive": 6
+    },
+    {
+      "time": 3.26,
+      "mode": "boss",
+      "alive": 6
+    },
+    {
+      "time": 3.58,
+      "mode": "boss",
+      "alive": 6
+    },
+    {
+      "time": 4.54,
+      "mode": "boss",
+      "alive": 6
+    },
+    {
+      "time": 5.5,
+      "mode": "boss",
+      "alive": 7
+    },
+    {
+      "time": 6.46,
+      "mode": "boss",
+      "alive": 8
+    },
+    {
+      "time": 6.78,
+      "mode": "boss",
+      "alive": 8
+    },
+    {
+      "time": 7.74,
+      "mode": "boss",
+      "alive": 7
+    },
+    {
+      "time": 8.7,
+      "mode": "boss",
+      "alive": 7
+    },
+    {
+      "time": 9.66,
+      "mode": "boss",
+      "alive": 6
+    },
+    {
+      "time": 9.98,
+      "mode": "boss",
+      "alive": 6
+    },
+    {
+      "time": 10.94,
+      "mode": "boss",
+      "alive": 6
+    },
+    {
+      "time": 11.9,
+      "mode": "boss",
+      "alive": 5
+    },
+    {
+      "time": 12.86,
+      "mode": "boss",
+      "alive": 5
+    },
+    {
+      "time": 13.18,
+      "mode": "boss",
+      "alive": 5
+    },
+    {
+      "time": 14.14,
+      "mode": "boss",
+      "alive": 6
+    },
+    {
+      "time": 15.1,
+      "mode": "boss",
+      "alive": 5
+    },
+    {
+      "time": 16.06,
+      "mode": "boss",
+      "alive": 4
+    },
+    {
+      "time": 16.38,
+      "mode": "boss",
+      "alive": 4
+    },
+    {
+      "time": 17.34,
+      "mode": "boss",
+      "alive": 4
+    }
+  ],
+  "summary": {
+    "mode": "boss",
+    "kind": "boss",
+    "playing": false,
+    "paused": false,
+    "time": 17.583,
+    "ally": 39819,
+    "enemy": 0,
+    "units": 0,
+    "bosses": [],
+    "flag": null,
+    "wave": null,
+    "errors": 0
+  },
+  "startRec": {
+    "profile": {
+      "trophies": 0,
+      "wins": 0,
+      "losses": 0,
+      "credits": 250,
+      "bestFloor": 0,
+      "towerFloor": 1
+    },
+    "campaign": {
+      "level": 0,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "colossus": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "sky": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "flag": {
+      "matches": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "best": 0
+    },
+    "secret": {
+      "stage": 0,
+      "clears": 0,
+      "darkWins": 0
+    },
+    "echoKeys": [],
+    "chests": 0
+  },
+  "after": {
+    "profile": {
+      "trophies": 0,
+      "wins": 1,
+      "losses": 0,
+      "credits": 450,
+      "bestFloor": 0,
+      "towerFloor": 1
+    },
+    "campaign": {
+      "level": 0,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "colossus": {
+      "level": 2,
+      "highest": 1,
+      "wins": 1,
+      "losses": 0
+    },
+    "sky": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "flag": {
+      "matches": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "best": 0
+    },
+    "secret": {
+      "stage": 0,
+      "clears": 0,
+      "darkWins": 0
+    },
+    "echoKeys": [],
+    "chests": 1
+  },
+  "setupRec": null,
+  "resultText": [],
+  "initial": {
+    "snap": {
+      "mode": "boss",
+      "kind": "boss",
+      "playing": true,
+      "paused": false,
+      "time": 0.343,
+      "ally": 39819,
+      "enemy": 39819,
+      "units": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    "startRec": {
+      "profile": {
+        "trophies": 0,
+        "wins": 0,
+        "losses": 0,
+        "credits": 250,
+        "bestFloor": 0,
+        "towerFloor": 1
+      },
+      "campaign": {
+        "level": 0,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "colossus": {
+        "level": 1,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "sky": {
+        "level": 1,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "flag": {
+        "matches": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "best": 0
+      },
+      "secret": {
+        "stage": 0,
+        "clears": 0,
+        "darkWins": 0
+      },
+      "echoKeys": [],
+      "chests": 0
+    },
+    "setupRec": null,
+    "ready": true,
+    "deck": [
+      "af37_kilicli_asker",
+      "af37_orman_okcu",
+      "af37_isik_sifacisi",
+      "af37_cuce_savasci",
+      "af37_dovus_ustasi",
+      "af37_zehirci",
+      "af37_iskelet_kalkanli",
+      "af37_iskelet_savasci",
+      "mage",
+      "afn_alize_bicakli",
+      "afn_donuk_mizrakci",
+      "afn_el_arabali_topcu"
+    ],
+    "w": 740,
+    "h": 360,
+    "low": true
+  },
+  "launch": {
+    "result": true,
+    "deck": [
+      "af37_agir_zirhli",
+      "af37_kizil_duellocu",
+      "af37_arbaletci",
+      "af37_kilicli_asker",
+      "af37_dovus_ustasi",
+      "af37_buz_sovalyesi",
+      "af37_buz_muhafizi",
+      "af37_alev_muhafizi",
+      "af37_orman_okcu",
+      "af37_golge_avcisi",
+      "af37_kesifci",
+      "mage"
+    ],
+    "setupRec": null
+  },
+  "trace": [
+    {
+      "mode": "boss",
+      "kind": "boss",
+      "playing": true,
+      "paused": false,
+      "time": 3.543,
+      "ally": 39819,
+      "enemy": 39819,
+      "units": 6,
+      "bosses": [
+        [
+          "boss",
+          336,
+          1
+        ]
+      ],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "boss",
+      "kind": "boss",
+      "playing": true,
+      "paused": false,
+      "time": 6.743,
+      "ally": 39819,
+      "enemy": 30931,
+      "units": 8,
+      "bosses": [
+        [
+          "boss",
+          261,
+          1
+        ]
+      ],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "boss",
+      "kind": "boss",
+      "playing": true,
+      "paused": false,
+      "time": 9.943,
+      "ally": 39819,
+      "enemy": 17658,
+      "units": 6,
+      "bosses": [
+        [
+          "boss",
+          149,
+          1
+        ]
+      ],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "boss",
+      "kind": "boss",
+      "playing": true,
+      "paused": false,
+      "time": 13.143,
+      "ally": 39819,
+      "enemy": 14340,
+      "units": 5,
+      "bosses": [
+        [
+          "boss",
+          121,
+          1
+        ]
+      ],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "boss",
+      "kind": "boss",
+      "playing": true,
+      "paused": false,
+      "time": 16.343,
+      "ally": 39819,
+      "enemy": 3555,
+      "units": 4,
+      "bosses": [
+        [
+          "boss",
+          30,
+          1
+        ]
+      ],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "boss",
+      "kind": "boss",
+      "playing": false,
+      "paused": false,
+      "time": 17.583,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    }
+  ],
+  "errors": [],
+  "sha": "98790543609267e94e9042f894effc8a4407f9ad64eb30e660453581eed84b9b",
+  "mode": "boss",
+  "width": 740,
+  "low": true,
+  "outgoing": []
+}

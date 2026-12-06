@@ -1,0 +1,1045 @@
+{
+  "tally": [
+    {
+      "result": true,
+      "why": "SANCAK HÂKİMİYETİ KAZANILDI · 90 puana önce ulaştın.",
+      "title": "BAYRAK ZAFERİ!",
+      "snap": {
+        "mode": "flag",
+        "kind": "flag",
+        "playing": true,
+        "paused": false,
+        "time": 37.16,
+        "ally": 39819,
+        "enemy": 0,
+        "units": 5,
+        "bosses": [],
+        "flag": {
+          "cap": [
+            -1,
+            1,
+            1
+          ],
+          "owner": [
+            "enemy",
+            "ally",
+            "ally"
+          ],
+          "score": {
+            "ally": 90.07999999999365,
+            "enemy": 2.6399999999999437
+          },
+          "captures": {
+            "ally": 3,
+            "enemy": 1
+          },
+          "done": true
+        },
+        "wave": null,
+        "errors": 0
+      },
+      "after": {
+        "profile": {
+          "trophies": 0,
+          "wins": 1,
+          "losses": 0,
+          "credits": 510,
+          "bestFloor": 0,
+          "towerFloor": 1
+        },
+        "campaign": {
+          "level": 0,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "sky": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "flag": {
+          "matches": 1,
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "best": 90
+        },
+        "secret": {
+          "stage": 0,
+          "clears": 0,
+          "darkWins": 0
+        },
+        "echoKeys": [],
+        "chests": 0
+      }
+    }
+  ],
+  "moves": [
+    {
+      "at": 0.2,
+      "type": "af37_kilicli_asker",
+      "lane": 0,
+      "cost": 2
+    },
+    {
+      "at": 3.4,
+      "type": "af37_cuce_savasci",
+      "lane": 2,
+      "cost": 2
+    },
+    {
+      "at": 6.6,
+      "spell": "ru_lava",
+      "lane": 0
+    },
+    {
+      "at": 6.8,
+      "type": "af37_orman_okcu",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 11,
+      "type": "af37_iskelet_savasci",
+      "lane": 0,
+      "cost": 1
+    },
+    {
+      "at": 13.6,
+      "type": "af37_zehirci",
+      "lane": 2,
+      "cost": 3
+    },
+    {
+      "at": 18.8,
+      "type": "afn_donuk_mizrakci",
+      "lane": 1,
+      "cost": 3
+    },
+    {
+      "at": 23.4,
+      "spell": "ru_lava",
+      "lane": 0
+    },
+    {
+      "at": 23.8,
+      "type": "af37_isik_sifacisi",
+      "lane": 2,
+      "cost": 3
+    },
+    {
+      "at": 28,
+      "type": "af37_dovus_ustasi",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 32.2,
+      "type": "af37_kilicli_asker",
+      "lane": 0,
+      "cost": 2
+    },
+    {
+      "at": 35.8,
+      "type": "mage",
+      "lane": 2,
+      "cost": 3
+    }
+  ],
+  "trans": [],
+  "labels": [
+    {
+      "time": 0.24,
+      "mode": "flag",
+      "alive": 2
+    },
+    {
+      "time": 1.2,
+      "mode": "flag",
+      "alive": 2
+    },
+    {
+      "time": 2.16,
+      "mode": "flag",
+      "alive": 2
+    },
+    {
+      "time": 3.12,
+      "mode": "flag",
+      "alive": 2
+    },
+    {
+      "time": 3.44,
+      "mode": "flag",
+      "alive": 3
+    },
+    {
+      "time": 4.4,
+      "mode": "flag",
+      "alive": 3
+    },
+    {
+      "time": 5.36,
+      "mode": "flag",
+      "alive": 5
+    },
+    {
+      "time": 6.32,
+      "mode": "flag",
+      "alive": 5
+    },
+    {
+      "time": 6.64,
+      "mode": "flag",
+      "alive": 5
+    },
+    {
+      "time": 7.6,
+      "mode": "flag",
+      "alive": 6
+    },
+    {
+      "time": 8.56,
+      "mode": "flag",
+      "alive": 5
+    },
+    {
+      "time": 9.52,
+      "mode": "flag",
+      "alive": 4
+    },
+    {
+      "time": 9.84,
+      "mode": "flag",
+      "alive": 4
+    },
+    {
+      "time": 10.8,
+      "mode": "flag",
+      "alive": 4
+    },
+    {
+      "time": 11.76,
+      "mode": "flag",
+      "alive": 8
+    },
+    {
+      "time": 12.72,
+      "mode": "flag",
+      "alive": 8
+    },
+    {
+      "time": 13.04,
+      "mode": "flag",
+      "alive": 8
+    },
+    {
+      "time": 14,
+      "mode": "flag",
+      "alive": 9
+    },
+    {
+      "time": 14.96,
+      "mode": "flag",
+      "alive": 9
+    },
+    {
+      "time": 15.92,
+      "mode": "flag",
+      "alive": 9
+    },
+    {
+      "time": 16.24,
+      "mode": "flag",
+      "alive": 9
+    },
+    {
+      "time": 17.2,
+      "mode": "flag",
+      "alive": 9
+    },
+    {
+      "time": 18.16,
+      "mode": "flag",
+      "alive": 9
+    },
+    {
+      "time": 19.12,
+      "mode": "flag",
+      "alive": 11
+    },
+    {
+      "time": 19.44,
+      "mode": "flag",
+      "alive": 11
+    },
+    {
+      "time": 20.4,
+      "mode": "flag",
+      "alive": 10
+    },
+    {
+      "time": 21.36,
+      "mode": "flag",
+      "alive": 9
+    },
+    {
+      "time": 22.32,
+      "mode": "flag",
+      "alive": 8
+    },
+    {
+      "time": 22.64,
+      "mode": "flag",
+      "alive": 8
+    },
+    {
+      "time": 23.6,
+      "mode": "flag",
+      "alive": 4
+    },
+    {
+      "time": 24.56,
+      "mode": "flag",
+      "alive": 4
+    },
+    {
+      "time": 25.52,
+      "mode": "flag",
+      "alive": 3
+    },
+    {
+      "time": 25.84,
+      "mode": "flag",
+      "alive": 3
+    },
+    {
+      "time": 26.8,
+      "mode": "flag",
+      "alive": 3
+    },
+    {
+      "time": 27.76,
+      "mode": "flag",
+      "alive": 3
+    },
+    {
+      "time": 28.72,
+      "mode": "flag",
+      "alive": 4
+    },
+    {
+      "time": 29.04,
+      "mode": "flag",
+      "alive": 4
+    },
+    {
+      "time": 30,
+      "mode": "flag",
+      "alive": 4
+    },
+    {
+      "time": 30.96,
+      "mode": "flag",
+      "alive": 4
+    },
+    {
+      "time": 31.92,
+      "mode": "flag",
+      "alive": 5
+    },
+    {
+      "time": 32.24,
+      "mode": "flag",
+      "alive": 7
+    },
+    {
+      "time": 33.2,
+      "mode": "flag",
+      "alive": 6
+    },
+    {
+      "time": 34.16,
+      "mode": "flag",
+      "alive": 6
+    },
+    {
+      "time": 35.12,
+      "mode": "flag",
+      "alive": 5
+    },
+    {
+      "time": 35.44,
+      "mode": "flag",
+      "alive": 5
+    },
+    {
+      "time": 36.4,
+      "mode": "flag",
+      "alive": 6
+    }
+  ],
+  "summary": {
+    "mode": "flag",
+    "kind": "flag",
+    "playing": false,
+    "paused": false,
+    "time": 37.16,
+    "ally": 39819,
+    "enemy": 0,
+    "units": 0,
+    "bosses": [],
+    "flag": {
+      "cap": [
+        -1,
+        1,
+        1
+      ],
+      "owner": [
+        "enemy",
+        "ally",
+        "ally"
+      ],
+      "score": {
+        "ally": 90.07999999999365,
+        "enemy": 2.6399999999999437
+      },
+      "captures": {
+        "ally": 3,
+        "enemy": 1
+      },
+      "done": true
+    },
+    "wave": null,
+    "errors": 0
+  },
+  "startRec": {
+    "profile": {
+      "trophies": 0,
+      "wins": 0,
+      "losses": 0,
+      "credits": 250,
+      "bestFloor": 0,
+      "towerFloor": 1
+    },
+    "campaign": {
+      "level": 0,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "colossus": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "sky": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "flag": {
+      "matches": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "best": 0
+    },
+    "secret": {
+      "stage": 0,
+      "clears": 0,
+      "darkWins": 0
+    },
+    "echoKeys": [],
+    "chests": 0
+  },
+  "after": {
+    "profile": {
+      "trophies": 0,
+      "wins": 1,
+      "losses": 0,
+      "credits": 510,
+      "bestFloor": 0,
+      "towerFloor": 1
+    },
+    "campaign": {
+      "level": 0,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "colossus": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "sky": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "flag": {
+      "matches": 1,
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "best": 90
+    },
+    "secret": {
+      "stage": 0,
+      "clears": 0,
+      "darkWins": 0
+    },
+    "echoKeys": [],
+    "chests": 1
+  },
+  "setupRec": null,
+  "resultText": [],
+  "initial": {
+    "snap": {
+      "mode": "flag",
+      "kind": "flag",
+      "playing": true,
+      "paused": false,
+      "time": 0.2,
+      "ally": 39819,
+      "enemy": 39819,
+      "units": 0,
+      "bosses": [],
+      "flag": {
+        "cap": [
+          0,
+          0,
+          0
+        ],
+        "owner": [
+          null,
+          null,
+          null
+        ],
+        "score": {
+          "ally": 0,
+          "enemy": 0
+        },
+        "captures": {
+          "ally": 0,
+          "enemy": 0
+        },
+        "done": false
+      },
+      "wave": null,
+      "errors": 0
+    },
+    "startRec": {
+      "profile": {
+        "trophies": 0,
+        "wins": 0,
+        "losses": 0,
+        "credits": 250,
+        "bestFloor": 0,
+        "towerFloor": 1
+      },
+      "campaign": {
+        "level": 0,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "colossus": {
+        "level": 1,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "sky": {
+        "level": 1,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "flag": {
+        "matches": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "best": 0
+      },
+      "secret": {
+        "stage": 0,
+        "clears": 0,
+        "darkWins": 0
+      },
+      "echoKeys": [],
+      "chests": 0
+    },
+    "setupRec": null,
+    "ready": true,
+    "deck": [
+      "af37_kilicli_asker",
+      "af37_orman_okcu",
+      "af37_isik_sifacisi",
+      "af37_cuce_savasci",
+      "af37_dovus_ustasi",
+      "af37_zehirci",
+      "af37_iskelet_kalkanli",
+      "af37_iskelet_savasci",
+      "mage",
+      "afn_alize_bicakli",
+      "afn_donuk_mizrakci",
+      "afn_el_arabali_topcu"
+    ],
+    "w": 740,
+    "h": 360,
+    "low": true
+  },
+  "launch": {
+    "result": {
+      "ok": true,
+      "mode": "flag",
+      "level": 0
+    },
+    "deck": [
+      "af37_kilicli_asker",
+      "af37_orman_okcu",
+      "af37_isik_sifacisi",
+      "af37_cuce_savasci",
+      "af37_dovus_ustasi",
+      "af37_zehirci",
+      "af37_iskelet_kalkanli",
+      "af37_iskelet_savasci",
+      "mage",
+      "afn_alize_bicakli",
+      "afn_donuk_mizrakci",
+      "afn_el_arabali_topcu"
+    ],
+    "setupRec": null
+  },
+  "trace": [
+    {
+      "mode": "flag",
+      "kind": "flag",
+      "playing": true,
+      "paused": false,
+      "time": 3.4,
+      "ally": 39819,
+      "enemy": 39819,
+      "units": 2,
+      "bosses": [],
+      "flag": {
+        "cap": [
+          1,
+          0,
+          0
+        ],
+        "owner": [
+          "ally",
+          null,
+          null
+        ],
+        "score": {
+          "ally": 1.5200000000000011,
+          "enemy": 0
+        },
+        "captures": {
+          "ally": 1,
+          "enemy": 0
+        },
+        "done": false
+      },
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "flag",
+      "kind": "flag",
+      "playing": true,
+      "paused": false,
+      "time": 6.6,
+      "ally": 39819,
+      "enemy": 39819,
+      "units": 5,
+      "bosses": [],
+      "flag": {
+        "cap": [
+          1,
+          0,
+          1
+        ],
+        "owner": [
+          "ally",
+          null,
+          "ally"
+        ],
+        "score": {
+          "ally": 6.600000000000006,
+          "enemy": 0
+        },
+        "captures": {
+          "ally": 2,
+          "enemy": 0
+        },
+        "done": false
+      },
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "flag",
+      "kind": "flag",
+      "playing": true,
+      "paused": false,
+      "time": 9.8,
+      "ally": 39819,
+      "enemy": 38708,
+      "units": 4,
+      "bosses": [],
+      "flag": {
+        "cap": [
+          1,
+          1,
+          1
+        ],
+        "owner": [
+          "ally",
+          "ally",
+          "ally"
+        ],
+        "score": {
+          "ally": 15.039999999999857,
+          "enemy": 0
+        },
+        "captures": {
+          "ally": 3,
+          "enemy": 0
+        },
+        "done": false
+      },
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "flag",
+      "kind": "flag",
+      "playing": true,
+      "paused": false,
+      "time": 13,
+      "ally": 39819,
+      "enemy": 31765,
+      "units": 8,
+      "bosses": [],
+      "flag": {
+        "cap": [
+          1,
+          1,
+          1
+        ],
+        "owner": [
+          "ally",
+          "ally",
+          "ally"
+        ],
+        "score": {
+          "ally": 24.639999999999652,
+          "enemy": 0
+        },
+        "captures": {
+          "ally": 3,
+          "enemy": 0
+        },
+        "done": false
+      },
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "flag",
+      "kind": "flag",
+      "playing": true,
+      "paused": false,
+      "time": 16.2,
+      "ally": 39819,
+      "enemy": 19917,
+      "units": 9,
+      "bosses": [],
+      "flag": {
+        "cap": [
+          1,
+          1,
+          1
+        ],
+        "owner": [
+          "ally",
+          "ally",
+          "ally"
+        ],
+        "score": {
+          "ally": 34.23999999999945,
+          "enemy": 0
+        },
+        "captures": {
+          "ally": 3,
+          "enemy": 0
+        },
+        "done": false
+      },
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "flag",
+      "kind": "flag",
+      "playing": true,
+      "paused": false,
+      "time": 19.4,
+      "ally": 39819,
+      "enemy": 7210,
+      "units": 11,
+      "bosses": [],
+      "flag": {
+        "cap": [
+          1,
+          1,
+          1
+        ],
+        "owner": [
+          "ally",
+          "ally",
+          "ally"
+        ],
+        "score": {
+          "ally": 43.83999999999924,
+          "enemy": 0
+        },
+        "captures": {
+          "ally": 3,
+          "enemy": 0
+        },
+        "done": false
+      },
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "flag",
+      "kind": "flag",
+      "playing": true,
+      "paused": false,
+      "time": 22.6,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 8,
+      "bosses": [],
+      "flag": {
+        "cap": [
+          1,
+          1,
+          1
+        ],
+        "owner": [
+          "ally",
+          "ally",
+          "ally"
+        ],
+        "score": {
+          "ally": 53.43999999999904,
+          "enemy": 0
+        },
+        "captures": {
+          "ally": 3,
+          "enemy": 0
+        },
+        "done": false
+      },
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "flag",
+      "kind": "flag",
+      "playing": true,
+      "paused": false,
+      "time": 25.8,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 3,
+      "bosses": [],
+      "flag": {
+        "cap": [
+          1,
+          1,
+          1
+        ],
+        "owner": [
+          "ally",
+          "ally",
+          "ally"
+        ],
+        "score": {
+          "ally": 63.039999999998834,
+          "enemy": 0
+        },
+        "captures": {
+          "ally": 3,
+          "enemy": 0
+        },
+        "done": false
+      },
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "flag",
+      "kind": "flag",
+      "playing": true,
+      "paused": false,
+      "time": 29,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 4,
+      "bosses": [],
+      "flag": {
+        "cap": [
+          0.8500000000000032,
+          1,
+          1
+        ],
+        "owner": [
+          "ally",
+          "ally",
+          "ally"
+        ],
+        "score": {
+          "ally": 72.63999999999712,
+          "enemy": 0
+        },
+        "captures": {
+          "ally": 3,
+          "enemy": 0
+        },
+        "done": false
+      },
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "flag",
+      "kind": "flag",
+      "playing": true,
+      "paused": false,
+      "time": 32.2,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 5,
+      "bosses": [],
+      "flag": {
+        "cap": [
+          -0.9799999999999578,
+          1,
+          1
+        ],
+        "owner": [
+          null,
+          "ally",
+          "ally"
+        ],
+        "score": {
+          "ally": 80.15999999999562,
+          "enemy": 0
+        },
+        "captures": {
+          "ally": 3,
+          "enemy": 0
+        },
+        "done": false
+      },
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "flag",
+      "kind": "flag",
+      "playing": true,
+      "paused": false,
+      "time": 35.4,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 5,
+      "bosses": [],
+      "flag": {
+        "cap": [
+          -1,
+          1,
+          1
+        ],
+        "owner": [
+          "enemy",
+          "ally",
+          "ally"
+        ],
+        "score": {
+          "ally": 86.55999999999435,
+          "enemy": 0.8799999999999812
+        },
+        "captures": {
+          "ally": 3,
+          "enemy": 1
+        },
+        "done": false
+      },
+      "wave": null,
+      "errors": 0
+    },
+    {
+      "mode": "flag",
+      "kind": "flag",
+      "playing": false,
+      "paused": false,
+      "time": 37.16,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 0,
+      "bosses": [],
+      "flag": {
+        "cap": [
+          -1,
+          1,
+          1
+        ],
+        "owner": [
+          "enemy",
+          "ally",
+          "ally"
+        ],
+        "score": {
+          "ally": 90.07999999999365,
+          "enemy": 2.6399999999999437
+        },
+        "captures": {
+          "ally": 3,
+          "enemy": 1
+        },
+        "done": true
+      },
+      "wave": null,
+      "errors": 0
+    }
+  ],
+  "errors": [],
+  "sha": "98790543609267e94e9042f894effc8a4407f9ad64eb30e660453581eed84b9b",
+  "mode": "flag",
+  "width": 740,
+  "low": true,
+  "outgoing": []
+}

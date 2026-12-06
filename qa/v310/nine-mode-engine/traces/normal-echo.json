@@ -1,0 +1,1961 @@
+{
+  "tally": [
+    {
+      "result": true,
+      "why": "Ayna Celladı’nı yendin.",
+      "title": "YANKI İSTİLASI · ZAFER",
+      "snap": {
+        "mode": "echo",
+        "kind": "echo",
+        "playing": true,
+        "paused": false,
+        "time": 116.059,
+        "ally": 39449,
+        "enemy": 0,
+        "units": 2,
+        "bosses": [],
+        "flag": null,
+        "wave": {
+          "n": 4,
+          "waiting": false,
+          "active": true
+        },
+        "errors": 0
+      },
+      "after": {
+        "profile": {
+          "trophies": 0,
+          "wins": 0,
+          "losses": 0,
+          "credits": 288,
+          "bestFloor": 0,
+          "towerFloor": 1
+        },
+        "campaign": {
+          "level": 0,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "sky": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "flag": {
+          "matches": 0,
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "best": 0
+        },
+        "secret": {
+          "stage": 0,
+          "clears": 0,
+          "darkWins": 0
+        },
+        "echoKeys": [
+          [
+            "afpEchoV1",
+            "{\"stage\":2,\"wins\":1,\"losses\":0,\"dust\":2,\"best\":70,\"lastRunId\":\"echo-1796600522458-2730588\"}"
+          ]
+        ],
+        "chests": 0
+      }
+    }
+  ],
+  "moves": [
+    {
+      "at": 0.3,
+      "type": "af37_kilicli_asker",
+      "lane": 0,
+      "cost": 2
+    },
+    {
+      "at": 1.9,
+      "type": "af37_iskelet_savasci",
+      "lane": 1,
+      "cost": 1
+    },
+    {
+      "at": 5.3,
+      "type": "af37_dovus_ustasi",
+      "lane": 2,
+      "cost": 2
+    },
+    {
+      "at": 6.7,
+      "spell": "ru_lava",
+      "lane": 1
+    },
+    {
+      "at": 13.7,
+      "type": "af37_isik_sifacisi",
+      "lane": 0,
+      "cost": 3
+    },
+    {
+      "at": 17.9,
+      "type": "af37_orman_okcu",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 22.3,
+      "type": "mage",
+      "lane": 2,
+      "cost": 3
+    },
+    {
+      "at": 23.5,
+      "spell": "ru_lava",
+      "lane": 2
+    },
+    {
+      "at": 26.5,
+      "type": "af37_cuce_savasci",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 30.7,
+      "type": "af37_zehirci",
+      "lane": 0,
+      "cost": 3
+    },
+    {
+      "at": 34.9,
+      "type": "af37_dovus_ustasi",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 39.3,
+      "type": "afn_alize_bicakli",
+      "lane": 0,
+      "cost": 3
+    },
+    {
+      "at": 40.3,
+      "spell": "ru_lava",
+      "lane": 0
+    },
+    {
+      "at": 44.3,
+      "type": "afn_donuk_mizrakci",
+      "lane": 0,
+      "cost": 3
+    },
+    {
+      "at": 48.5,
+      "type": "af37_orman_okcu",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 52.7,
+      "type": "af37_cuce_savasci",
+      "lane": 2,
+      "cost": 2
+    },
+    {
+      "at": 56.3,
+      "type": "af37_isik_sifacisi",
+      "lane": 0,
+      "cost": 3
+    },
+    {
+      "at": 57.1,
+      "spell": "ru_lava",
+      "lane": 0
+    },
+    {
+      "at": 60.5,
+      "type": "af37_kilicli_asker",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 64.5,
+      "type": "af37_iskelet_savasci",
+      "lane": 0,
+      "cost": 1
+    },
+    {
+      "at": 66.5,
+      "type": "mage",
+      "lane": 2,
+      "cost": 3
+    },
+    {
+      "at": 69.9,
+      "type": "af37_cuce_savasci",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 71.5,
+      "type": "af37_iskelet_savasci",
+      "lane": 0,
+      "cost": 1
+    },
+    {
+      "at": 73.9,
+      "spell": "ru_lava",
+      "lane": 1
+    },
+    {
+      "at": 74.9,
+      "type": "af37_kilicli_asker",
+      "lane": 2,
+      "cost": 2
+    },
+    {
+      "at": 80.1,
+      "type": "af37_zehirci",
+      "lane": 0,
+      "cost": 3
+    },
+    {
+      "at": 84.1,
+      "type": "af37_orman_okcu",
+      "lane": 2,
+      "cost": 2
+    },
+    {
+      "at": 88.5,
+      "type": "af37_isik_sifacisi",
+      "lane": 1,
+      "cost": 3
+    },
+    {
+      "at": 90.7,
+      "spell": "ru_lava",
+      "lane": 0
+    },
+    {
+      "at": 93.7,
+      "type": "afn_donuk_mizrakci",
+      "lane": 0,
+      "cost": 3
+    },
+    {
+      "at": 97.7,
+      "type": "af37_dovus_ustasi",
+      "lane": 2,
+      "cost": 2
+    },
+    {
+      "at": 101.7,
+      "type": "af37_cuce_savasci",
+      "lane": 1,
+      "cost": 2
+    },
+    {
+      "at": 105.5,
+      "type": "mage",
+      "lane": 0,
+      "cost": 3
+    },
+    {
+      "at": 107.5,
+      "spell": "ru_lava",
+      "lane": 1
+    },
+    {
+      "at": 109.5,
+      "type": "af37_kilicli_asker",
+      "lane": 2,
+      "cost": 2
+    },
+    {
+      "at": 114.1,
+      "type": "afn_alize_bicakli",
+      "lane": 1,
+      "cost": 3
+    }
+  ],
+  "trans": [
+    {
+      "before": {
+        "hp": 39449,
+        "wave": 1,
+        "t": 26.498899999999335,
+        "units": 4
+      },
+      "after": {
+        "hp": 39449,
+        "wave": 2,
+        "units": 4
+      }
+    },
+    {
+      "before": {
+        "hp": 39449,
+        "wave": 2,
+        "t": 64.93889999999868,
+        "units": 7
+      },
+      "after": {
+        "hp": 39449,
+        "wave": 3,
+        "units": 7
+      }
+    },
+    {
+      "before": {
+        "hp": 39449,
+        "wave": 3,
+        "t": 87.21890000000217,
+        "units": 6
+      },
+      "after": {
+        "hp": 39449,
+        "wave": 4,
+        "units": 6
+      }
+    }
+  ],
+  "labels": [
+    {
+      "time": 0.34,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 1.3,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 2.26,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 3.22,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 3.54,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 4.5,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 5.46,
+      "mode": "echo",
+      "alive": 7
+    },
+    {
+      "time": 6.42,
+      "mode": "echo",
+      "alive": 7
+    },
+    {
+      "time": 6.74,
+      "mode": "echo",
+      "alive": 7
+    },
+    {
+      "time": 7.7,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 8.66,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 9.62,
+      "mode": "echo",
+      "alive": 1
+    },
+    {
+      "time": 9.94,
+      "mode": "echo",
+      "alive": 1
+    },
+    {
+      "time": 10.9,
+      "mode": "echo",
+      "alive": 3
+    },
+    {
+      "time": 11.86,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 12.82,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 13.14,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 14.1,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 15.06,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 16.02,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 16.34,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 17.3,
+      "mode": "echo",
+      "alive": 8
+    },
+    {
+      "time": 18.26,
+      "mode": "echo",
+      "alive": 12
+    },
+    {
+      "time": 19.22,
+      "mode": "echo",
+      "alive": 15
+    },
+    {
+      "time": 19.54,
+      "mode": "echo",
+      "alive": 14
+    },
+    {
+      "time": 20.5,
+      "mode": "echo",
+      "alive": 12
+    },
+    {
+      "time": 21.46,
+      "mode": "echo",
+      "alive": 11
+    },
+    {
+      "time": 22.42,
+      "mode": "echo",
+      "alive": 10
+    },
+    {
+      "time": 22.74,
+      "mode": "echo",
+      "alive": 10
+    },
+    {
+      "time": 23.7,
+      "mode": "echo",
+      "alive": 8
+    },
+    {
+      "time": 24.66,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 25.62,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 25.94,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 26.9,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 27.86,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 28.82,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 29.14,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 30.1,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 31.06,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 32.02,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 32.34,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 33.3,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 34.26,
+      "mode": "echo",
+      "alive": 3
+    },
+    {
+      "time": 35.22,
+      "mode": "echo",
+      "alive": 3
+    },
+    {
+      "time": 35.54,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 36.5,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 37.46,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 38.42,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 38.74,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 39.7,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 40.66,
+      "mode": "echo",
+      "alive": 1
+    },
+    {
+      "time": 41.62,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 41.94,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 42.9,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 43.86,
+      "mode": "echo",
+      "alive": 1
+    },
+    {
+      "time": 44.82,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 45.14,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 46.1,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 47.06,
+      "mode": "echo",
+      "alive": 3
+    },
+    {
+      "time": 48.02,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 48.34,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 49.3,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 50.26,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 51.22,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 51.54,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 52.5,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 53.46,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 54.42,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 54.74,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 55.7,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 56.66,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 57.62,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 57.94,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 58.9,
+      "mode": "echo",
+      "alive": 7
+    },
+    {
+      "time": 59.86,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 60.82,
+      "mode": "echo",
+      "alive": 8
+    },
+    {
+      "time": 61.14,
+      "mode": "echo",
+      "alive": 7
+    },
+    {
+      "time": 62.1,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 63.06,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 64.02,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 64.34,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 65.3,
+      "mode": "echo",
+      "alive": 7
+    },
+    {
+      "time": 66.26,
+      "mode": "echo",
+      "alive": 7
+    },
+    {
+      "time": 67.22,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 67.54,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 68.5,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 69.46,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 70.42,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 70.74,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 71.7,
+      "mode": "echo",
+      "alive": 7
+    },
+    {
+      "time": 72.66,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 73.62,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 73.94,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 74.9,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 75.86,
+      "mode": "echo",
+      "alive": 8
+    },
+    {
+      "time": 76.82,
+      "mode": "echo",
+      "alive": 9
+    },
+    {
+      "time": 77.14,
+      "mode": "echo",
+      "alive": 9
+    },
+    {
+      "time": 78.1,
+      "mode": "echo",
+      "alive": 10
+    },
+    {
+      "time": 79.06,
+      "mode": "echo",
+      "alive": 14
+    },
+    {
+      "time": 80.02,
+      "mode": "echo",
+      "alive": 19
+    },
+    {
+      "time": 80.34,
+      "mode": "echo",
+      "alive": 24
+    },
+    {
+      "time": 81.3,
+      "mode": "echo",
+      "alive": 23
+    },
+    {
+      "time": 82.26,
+      "mode": "echo",
+      "alive": 20
+    },
+    {
+      "time": 83.22,
+      "mode": "echo",
+      "alive": 15
+    },
+    {
+      "time": 83.54,
+      "mode": "echo",
+      "alive": 14
+    },
+    {
+      "time": 84.5,
+      "mode": "echo",
+      "alive": 13
+    },
+    {
+      "time": 85.46,
+      "mode": "echo",
+      "alive": 10
+    },
+    {
+      "time": 86.42,
+      "mode": "echo",
+      "alive": 7
+    },
+    {
+      "time": 86.74,
+      "mode": "echo",
+      "alive": 7
+    },
+    {
+      "time": 87.7,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 88.66,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 89.62,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 89.94,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 90.9,
+      "mode": "echo",
+      "alive": 3
+    },
+    {
+      "time": 91.86,
+      "mode": "echo",
+      "alive": 1
+    },
+    {
+      "time": 92.82,
+      "mode": "echo",
+      "alive": 1
+    },
+    {
+      "time": 93.14,
+      "mode": "echo",
+      "alive": 1
+    },
+    {
+      "time": 94.1,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 95.06,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 96.02,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 96.34,
+      "mode": "echo",
+      "alive": 1
+    },
+    {
+      "time": 97.3,
+      "mode": "echo",
+      "alive": 2
+    },
+    {
+      "time": 98.26,
+      "mode": "echo",
+      "alive": 3
+    },
+    {
+      "time": 99.22,
+      "mode": "echo",
+      "alive": 3
+    },
+    {
+      "time": 99.54,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 100.5,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 101.46,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 102.42,
+      "mode": "echo",
+      "alive": 7
+    },
+    {
+      "time": 102.74,
+      "mode": "echo",
+      "alive": 7
+    },
+    {
+      "time": 103.7,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 104.66,
+      "mode": "echo",
+      "alive": 9
+    },
+    {
+      "time": 105.62,
+      "mode": "echo",
+      "alive": 9
+    },
+    {
+      "time": 105.94,
+      "mode": "echo",
+      "alive": 9
+    },
+    {
+      "time": 106.9,
+      "mode": "echo",
+      "alive": 8
+    },
+    {
+      "time": 107.86,
+      "mode": "echo",
+      "alive": 7
+    },
+    {
+      "time": 108.82,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 109.14,
+      "mode": "echo",
+      "alive": 4
+    },
+    {
+      "time": 110.1,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 111.06,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 112.02,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 112.34,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 113.3,
+      "mode": "echo",
+      "alive": 5
+    },
+    {
+      "time": 114.26,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 115.22,
+      "mode": "echo",
+      "alive": 6
+    },
+    {
+      "time": 115.54,
+      "mode": "echo",
+      "alive": 4
+    }
+  ],
+  "summary": {
+    "mode": "echo",
+    "kind": "echo",
+    "playing": false,
+    "paused": false,
+    "time": 116.059,
+    "ally": 39449,
+    "enemy": 0,
+    "units": 0,
+    "bosses": [],
+    "flag": null,
+    "wave": {
+      "n": 4,
+      "waiting": false,
+      "active": false
+    },
+    "errors": 0
+  },
+  "startRec": {
+    "profile": {
+      "trophies": 0,
+      "wins": 0,
+      "losses": 0,
+      "credits": 250,
+      "bestFloor": 0,
+      "towerFloor": 1
+    },
+    "campaign": {
+      "level": 0,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "colossus": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "sky": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "flag": {
+      "matches": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "best": 0
+    },
+    "secret": {
+      "stage": 0,
+      "clears": 0,
+      "darkWins": 0
+    },
+    "echoKeys": [],
+    "chests": 0
+  },
+  "after": {
+    "profile": {
+      "trophies": 0,
+      "wins": 0,
+      "losses": 0,
+      "credits": 288,
+      "bestFloor": 0,
+      "towerFloor": 1
+    },
+    "campaign": {
+      "level": 0,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "colossus": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "sky": {
+      "level": 1,
+      "highest": 0,
+      "wins": 0,
+      "losses": 0
+    },
+    "flag": {
+      "matches": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "best": 0
+    },
+    "secret": {
+      "stage": 0,
+      "clears": 0,
+      "darkWins": 0
+    },
+    "echoKeys": [
+      [
+        "afpEchoV1",
+        "{\"stage\":2,\"wins\":1,\"losses\":0,\"dust\":2,\"best\":70,\"lastRunId\":\"echo-1796600522458-2730588\"}"
+      ]
+    ],
+    "chests": 0
+  },
+  "setupRec": null,
+  "resultText": [],
+  "initial": {
+    "snap": {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 0.299,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 1,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    "startRec": {
+      "profile": {
+        "trophies": 0,
+        "wins": 0,
+        "losses": 0,
+        "credits": 250,
+        "bestFloor": 0,
+        "towerFloor": 1
+      },
+      "campaign": {
+        "level": 0,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "colossus": {
+        "level": 1,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "sky": {
+        "level": 1,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "flag": {
+        "matches": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "best": 0
+      },
+      "secret": {
+        "stage": 0,
+        "clears": 0,
+        "darkWins": 0
+      },
+      "echoKeys": [],
+      "chests": 0
+    },
+    "setupRec": null,
+    "ready": true,
+    "deck": [
+      "af37_kilicli_asker",
+      "af37_orman_okcu",
+      "af37_isik_sifacisi",
+      "af37_cuce_savasci",
+      "af37_dovus_ustasi",
+      "af37_zehirci",
+      "af37_iskelet_kalkanli",
+      "af37_iskelet_savasci",
+      "mage",
+      "afn_alize_bicakli",
+      "afn_donuk_mizrakci",
+      "afn_el_arabali_topcu"
+    ],
+    "w": 800,
+    "h": 360,
+    "low": false
+  },
+  "launch": {
+    "result": {
+      "ok": true
+    },
+    "deck": [
+      "af37_kilicli_asker",
+      "af37_orman_okcu",
+      "af37_isik_sifacisi",
+      "af37_cuce_savasci",
+      "af37_dovus_ustasi",
+      "af37_zehirci",
+      "af37_iskelet_kalkanli",
+      "af37_iskelet_savasci",
+      "mage",
+      "afn_alize_bicakli",
+      "afn_donuk_mizrakci",
+      "afn_el_arabali_topcu"
+    ],
+    "setupRec": null
+  },
+  "trace": [
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 3.499,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 6,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 1,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 6.699,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 7,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 1,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 9.899,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 1,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 1,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 13.099,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 2,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 1,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 16.299,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 6,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 1,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 19.499,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 14,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 1,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 22.699,
+      "ally": 39634,
+      "enemy": 0,
+      "units": 10,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 1,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 25.899,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 5,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 1,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 29.099,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 4,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 2,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 32.299,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 5,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 2,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 35.499,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 3,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 2,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 38.699,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 2,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 2,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 41.899,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 2,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 2,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 45.099,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 2,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 2,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 48.299,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 2,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 2,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 51.499,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 5,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 2,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 54.699,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 4,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 2,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 57.899,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 6,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 2,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 61.099,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 7,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 2,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 64.299,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 5,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 2,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 67.499,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 6,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 3,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 70.699,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 6,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 3,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 73.899,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 6,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 3,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 77.099,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 9,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 3,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 80.299,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 19,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 3,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 83.499,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 14,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 3,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 86.699,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 7,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 3,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 89.899,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 4,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 4,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 93.099,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 1,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 4,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 96.299,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 1,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 4,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 99.499,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 5,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 4,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 102.699,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 7,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 4,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 105.899,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 9,
+      "bosses": [
+        [
+          "af37_kizil_sovalye",
+          300,
+          1
+        ]
+      ],
+      "flag": null,
+      "wave": {
+        "n": 4,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 109.099,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 4,
+      "bosses": [
+        [
+          "af37_kizil_sovalye",
+          216,
+          1
+        ]
+      ],
+      "flag": null,
+      "wave": {
+        "n": 4,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 112.299,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 5,
+      "bosses": [
+        [
+          "af37_kizil_sovalye",
+          125,
+          1
+        ]
+      ],
+      "flag": null,
+      "wave": {
+        "n": 4,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": true,
+      "paused": false,
+      "time": 115.499,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 4,
+      "bosses": [
+        [
+          "af37_kizil_sovalye",
+          17,
+          1
+        ]
+      ],
+      "flag": null,
+      "wave": {
+        "n": 4,
+        "waiting": false,
+        "active": true
+      },
+      "errors": 0
+    },
+    {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": false,
+      "paused": false,
+      "time": 116.059,
+      "ally": 39449,
+      "enemy": 0,
+      "units": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 4,
+        "waiting": false,
+        "active": false
+      },
+      "errors": 0
+    }
+  ],
+  "errors": [],
+  "sha": "98790543609267e94e9042f894effc8a4407f9ad64eb30e660453581eed84b9b",
+  "mode": "echo",
+  "width": 800,
+  "low": false,
+  "outgoing": []
+}
