@@ -1,0 +1,14 @@
+AssertionError [ERR_ASSERTION]: {"key":"ally-0-1-740-plain","r":{"now":10.319999999999993,"burns":[[5,13.319999999999993,0.2,0.04,null,"ally"],null,null,[5,13.319999999999993,0.2,0.04,null,"ally"],null,[5,13.319999999999993,0.2,0.04,null,"ally"],null,null],"render":true,"stamps":0,"cinders":3,"onset":1,"geom":[],"hp":[670,700,700,670,700,670,700,700],"state":[[0.15,0,0.12],[0.28400000000000003,0,0],[0.15,2,0],[0.28,0,0.12],[0.267,0,0],[0.11527520000000005,0,0.12],[0.72,0,0],[0.86,1,0]],"portal":[39819,39819],"cd":[15.680000000000007,0],"events":[0,0],"casts":[1,0],"errors":0},"expectation":3}
+
+0 !== 3
+
+    at /tmp/arena-wave/test.cjs:123:13
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: 3,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

@@ -98,4 +98,7 @@ M59 sonrası: [oyun geneli yeniden denetim ve gerçek büyü/ayak testleri](../s
 - [59 kart/25 büyü etki envanteri](../boss-hydra-acid/INVENTORY.json): sonraki açık aday Kül Çemberi gibi gerçek kalıcı alanın sınır ve bitiş okunurluğu; tüm alanların kabulü değil. M03–M59 normal yürüyüş/darbe tepkileri ayrı açık.
 
 ### Kül Çemberi: etkin gerçek zemin
-- [Yerel aday ve görsel kanıt](../spell-ash-ring/REPORT.md): özgün 3B köz yatağı; ilk patlama, hasar ve süre aynı. Gece Kanadı Sv7 ayrı kaldı. Sırada Alev Geri Tepmesi; minyon hareket/FBX ve fiziksel Android ayrı açık.
+- [Yerel aday ve görsel kanıt](../spell-ash-ring/REPORT.md): özgün 3B köz yatağı; ilk patlama, hasar ve süre aynı. Gece Kanadı Sv7 ayrı kaldı. Minyon hareket/FBX ve fiziksel Android ayrı açık.
+
+### Alev Geri Tepmesi: darbe sonrası yanma
+- [Yerel aday ve görsel kanıt](../spell-portal-rebound/REPORT.md): onaylı portal darbesi değişmedi. Yalnız gerçek büyü yanmasına bağlı özgün 3B kor; ortak yanma işareti diğer kaynaklarda korunur. Can Külleşmesi ayrı açık.
