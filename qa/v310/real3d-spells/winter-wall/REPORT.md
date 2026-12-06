@@ -1,0 +1,19 @@
+# Arena Forge Pro V310 / Noëlla: Kış Barikatı (no_rewind)
+
+Yalnız kahraman büyüsünün savaş görseli. Önceki 18 büyü `d16b3aa6561a805fa32299f2a2358c9f83ee0ae6`, `experiment/v310-real3d-effects`. Ürün `restart/v310-original-baseline` `e19bc23033c7a80d22f2b4ec084283a6674b4b91`. Engel mekaniği, karakter/HUD, diğer büyüler, Play ve canlı değişmedi.
+
+## Tercih ve kaynak
+- Eski buz bloğu/atlası işlevsel ve korunuyor. ALT3: mevcut sprite'ın yerine sürekli ağır 3B duvar (HP silüeti/perf riski), bütün buz engellerine ortak efekt (Buz Çatlağı'na sahte patlama), yalnız gerçek Kış Barikatı kimliğiyle çalışan farklı 3B oluşum, gerçek kırılma ve doğal çözülme. Üçüncü. [Riot VFX](https://www.riotgames.com/en/artedu/visual-effects) gerçek eylemi anlaşılır kılmak için referans; harici varlık yok.
+- Doğuşta kapalı, yüzlü buz gövdesi yükselir; native kırılmaya girince çatlayıp dağılan kristaller; süre dolumunda patlama gibi değil sessizce çöken buz. V1'de kırılan duvarın doğuşu birkaç kare görünüyordu. V2 tek gerçek engel kimliğine ait eski fazı o anda kapatıyor. Sv7 aynı x'te iki ayrı gerçek engel varsa birinin kırılması diğerini kapatmıyor. Eski persistent blok, HP ve hasar sayıları duruyor.
+- 336/164 gerçek xyz üçgen, normal/düşük 10/6 efekt tavanı. 14s native süre, Sv4 kırılma sersemletmesi, Sv7 iki engel, hasarla kırılma ve zararsız doğal zaman aşımı değişmedi. Buz Çatlağı'nın ortak guardian tipi kaynak kimliğiyle ayrıldı.
+
+## Tekrar üretim
+- `python patch.py old.html new-v2.html`: `24556aa06f2c5f1efa409bc0c0af134502bb6ed3034fd75c56bd17b09cec5e2a` → `62762507f8fb22d6883dfb6d48cfb00f723ea5b3855e77f73ee5e6b94a2c256e`. `--reverse` byte eşit. Temiz ürün + 40022 B özel delta SHA256 `d09f58a7f8f19e9d8f5e2844f3b2b5c5b3707fd55d47278615854118b4261bf9`, byte eşit restore. Tam HTML ve özel link depoda yok.
+- Chromium yerel misafir düellosu, gerçek AF334 motor/darbe/sona erme ve Canvas/WebGL. `B` Chromium, `NODE_PATH` Playwright. `MOVIE=1 bash run-final.sh` ve `python compare.py old-0/result.json v2-0/result.json` (düşük 1). `bash fallback.sh`, `bash red.sh`, `node mesh-check.cjs`, `python syntax.py new-v2.html`.
+- [Normal](NORMAL.webp) ve [Düşük](LOW.webp) gerçek önce/sonra. Fiziksel Android/FPS, canlı/Play ve kullanıcı görsel kabulü ayrı. Sırada Sonsuz Ayaz (`no_seal`).
+
+## Sonuç
+- [COMPARE.jsonl](COMPARE.jsonl): 60/60 eşli; 4580 motor/1118 çizim adımı, 881 3B mesh/586 ortak kompozit. 1182 eski atlas çizimi adım adım eşit. Normal 436/düşük 445 mesh; karede en fazla 4 gerçek 3B olay görüldü. Oyun konumu, HP, süre, hasar, sersemletme ve portal değişmedi.
+- İki takım, üç koridor, 740/800, Sv1/4/7. Doğal bitiş 14 s sonrasında patlama/hasar yok; normal hasarla kırılınca yakın hedef hasarı, Lv4+ gerçek sersemletme. Ufak hasarda kırılma yok. [PHASES.log](PHASES.log): 7. seviyede iki engel aynı yerdeyken ilk yıkıldı ve diğer 554 HP'de kaldı (fixture, iki takım). V2 doğrulayıcı aynı engel kimliğinde kuruluş ile kırılma/bitme efektini eş zamanlı reddeder. Boş koridor, başka koridor, Buz Çatlağı'nın ayrı guardian engeli, iki taraf aynı anda ve engellenmiş büyü ayrı.
+- [REGRESSION.log](REGRESSION.log): önceki 18 büyü eşit. Dört görsel için ayrıca gerçek koridor referansı [REG-LAYOUT-V2.log](REG-LAYOUT-V2.log). [FALLBACK.log](FALLBACK.log): 3×55 motor, noGL/gerçek kayıp-dönüş/aynı kare kompozit istisnası; eski atlas aynı. [RED-copy-fixture.log](RED-copy-fixture.log): ilk kopya testi 3B kapandıktan sonra da 3B kırılma bekliyordu; fixture düzeltilip native kırılma ve 2B devamı kanıtlandı. [RED.log](RED.log) 14→12 s yerleşik süre mutasyonunu yakaladı. 111 inline JS.
+- İki tarafta gerçek zamansal kadraj: buz oluşumu, ilk darbe, parçalanma, kalıcı ikinci blok. Sağ/sol koridor simetrisi ve HP okunabilir. Video: 720×764, 144 kare/7.20 s, 662383 B; SHA256 `246d981a0a67eb05690b8005a7438603b30d5bbfeea174b348d6146cd71afc11`; tam decode ve özel yedekte byte eşit.

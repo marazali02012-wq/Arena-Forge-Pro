@@ -22,8 +22,8 @@ Yalnız kahraman büyüleri (AF334). Modlar, karakter/minyon animasyonu, ortak d
 | Ayaz Soluğu | `no_slow` | [Teknik olarak doğrulanan 3B kırağı rüzgârı](frost-wind/REPORT.md) |
 | Kırağı İğneleri | `no_shield` | [Teknik olarak doğrulanan 3B mızrak ve buz parçaları](frost-needles/REPORT.md) |
 | Buz Çatlağı | `no_blink` | [Teknik olarak doğrulanan 3B buz tabakaları](ice-fracture/REPORT.md) |
-| Kış Barikatı | `no_rewind` | Sırada |
-| Sonsuz Ayaz | `no_seal` | Gerçek 3B denetimi açık |
+| Kış Barikatı | `no_rewind` | [Teknik olarak doğrulanan 3B doğuş ve kırılma](winter-wall/REPORT.md) |
+| Sonsuz Ayaz | `no_seal` | Sırada |
 | Gölge Dikilitaşı | `al_clone` | Gerçek 3B denetimi açık |
 | Gölgeli Kudret | `al_dark` | Gerçek 3B denetimi açık |
 | Gece Kanadı | `al_blades` | Gerçek 3B denetimi açık |
