@@ -43,3 +43,4 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 - M45: `Rig_Medium_Special.fbx → Skeletons_Taunt` f1–32. El açma ve toplama, özgün 2D Ruh Çağırıcı. M44 Awaken Standing ile aynı paket ama farklı klip; M42 Transform da ayrı. Doğuş görseli yalnız gerçek asker sayısı kadar.
 
 - M46: `Rig_Medium_General.fbx → Use_Item` f1–49. M38 aynı paketin Throw klibiydi. M45 Taunt başka dosyada. Özgün 2D bilekler, tek şişe ve yalnız gerçek zehir kaydı.
+- M47: `UAL2.fbx → Farm_PlantSeed` f1–84 (Quaternius CC0), iki 2D bileğe özgü tohum bırakma. M43 Cheering ve M46 Use_Item tekrarı değil. Yalnız gerçek şifa ve yavaşlatmada iki farklı renkli katlanmış 3D yaprak.

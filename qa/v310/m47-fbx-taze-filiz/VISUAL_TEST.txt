@@ -1,0 +1,3 @@
+740-0-ally-full PASS ilk= [60] hot= 243 slow= 1.0 draw= ['heal', 'slow']
+800-1-enemy-full PASS ilk= [60] hot= 243 slow= 1.0 draw= ['heal', 'slow']
+2 eşli kontrol {'steps': 228, 'fbx': 52, 'slow': 52, 'heal': 164}

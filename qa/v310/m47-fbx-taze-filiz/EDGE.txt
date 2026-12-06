@@ -1,0 +1,9 @@
+740-0-ally-immune PASS ilk= [60] hot= 243 slow= 0 draw= ['heal']
+740-0-ally-escape PASS ilk= [60] hot= 243 slow= 0 draw= ['heal']
+740-0-ally-lost PASS ilk= [] hot= 0 slow= 0 draw= []
+740-0-ally-refill PASS ilk= [] hot= 0 slow= 1.0 draw= ['slow']
+740-0-ally-strong PASS ilk= [60] hot= 524 slow= 1.0 draw= ['heal', 'slow']
+740-0-ally-poison PASS ilk= [42] hot= 170.1 slow= 1.0 draw= ['heal', 'slow']
+740-0-ally-prior PASS ilk= [60] hot= 243 slow= 3.96 draw= ['heal']
+740-0-ally-swap PASS ilk= [60] hot= 363 slow= 1.0 draw= ['heal', 'slow']
+8 eşli kontrol {'steps': 912, 'fbx': 208, 'heal': 342, 'slow': 104}
