@@ -22,3 +22,4 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 
 - M30: `Rig_Medium_CombatRanged.fbx` → `Ranged_Magic_Shoot` f1–29 (özel). M28 aynı FBX dosyasının `Ranged_Magic_Summon` klibini kullanıyor; bu aynı hareket değildir. Normal yumruk korunur.
 - M31: `Rig_Medium_CombatRanged.fbx` → `Ranged_Magic_Raise` f1–64. M28 `Ranged_Magic_Summon` (f73–130) ve M30 `Ranged_Magic_Shoot` (f1–29) aynı dosyanın farklı klipleridir. Normal yumruk korunur.
+- M32: `Rig_Medium_CombatRanged.fbx` → `Ranged_Bow_Draw` ve `Ranged_Bow_Release` f1–41. M03 `Shoot(2h)Bow`, M28/30/31 büyü klipleri ayrı. Normal ok korunur.

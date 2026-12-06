@@ -1,0 +1,3 @@
+740-0-ally-full hit [(6, 23)] mark [(6, 10.599999999999987, 3)] pose 16 follow []
+800-1-enemy-full hit [(6, 23)] mark [(6, 10.599999999999987, 3)] pose 16 follow []
+2 paired cases; 204 identical ticks

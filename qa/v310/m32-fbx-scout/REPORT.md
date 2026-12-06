@@ -1,0 +1,14 @@
+# M32 Keşifçi · İz Oku
+Arena Forge Pro V310, deney dalı `experiment/v310-simple-fx-cleanup`. M31 taban commit'i `a662aee89655c90852f3d1d58385606779ae9deb`, HTML `c5e826ca4ff9a78a4c9d9993688d97dfa1a3156b6d032179ee515cb5f32d0443`. Aday `78c34353245c9381636c411caa75f111e4d0c404eb70c8ec895e39dcf3c1117f`.
+
+## Kök neden ve çözüm
+V297 ortak temizlikte `scout_arrow` ve `scout_mark` çizicileri kapalı. Eski oyunda İz Oku'nun hasar sayısı çıkıyor fakat özel ok görünmüyor ve takımın vuracağı hedef ayrışmıyor. Ortak çiziciyi küresel açmak M03/M33'e yanlış efekt kopyalardı. Sadece Keşifçi'nin kendi gerçek cast'ine katmanlı kısa ok ve başarılı hasarla hayatta kalan gerçek hedefe hareket eden yeşil işaret bağlandı. Uçuş yayın hizasını takip eder, isabet ayrı kısa yaprak kıvılcımı verir. Kalkan bütün hasarı emerse, hedef ölürse veya bağışıklık varsa sahte işaret çıkmaz. Hedefin üzerinde duran işaret geçerliliği bittiğinde yok olur. Normal ok, 2D çizim/ayaklar, ağ olayları, hasar ve hedef kuralları korunur; canlı eş istemcisi test edilmedi.
+
+## FBX ve yöntem
+[KayKit Character Animations v1.1 CC0](https://kaylousberg.com/game-assets/character-animations), `Rig_Medium_CombatRanged.fbx` SHA256 `b70e1d5ef64fafaad5c50ca2225c238f33ec9622876014f38478deeb10ee2ba4`. Blender 4.3.2'de 30 FPS: `Ranged_Bow_Draw` ve `Ranged_Bow_Release`, her biri f1–41. Kaynaktaki sol yay eli, mevcut çizimdeki sağ yay eline rol üzerinden eşlendi; kök ötelemesi yok. M03 başka kaynaktaki `Shoot(2h)Bow` klibini, M30–31 bu dosyanın büyü kliplerini kullanıyor. [Riot VFX](https://www.riotgames.com/en/artedu/visual-effects) okunabilir eylem/durum ayrımı için referans; başka oyundan varlık alınmadı. `sample.py` → `retarget.py` ile anahtarlar, `patch.py` ile ters kapsam doğrulaması, `run.sh` ile tekrar üretim.
+
+## Test
+- Aynı seed ile 40 mekanik eşleşme (çizim kapalı), 2 tam çizimli kamera eşleşmesi, iki takım, üç koridor, 740×360 ve 800×360. Normal/özel saldırı, kalkan, bağışıklık, bariyer, kaçış, stün, ölüm, mevcut işaret, düşük grafik. Belgeler: [mekanik](MECHANICS.txt), [tam çizim](VISUAL_TEST.txt), [önce/sonra](IMPACT.jpg).
+- Örnek gerçek HP düşüşü 23; hedef 3 sn işaretli. Dost saldırganın 100'ü 115, Keşifçi'nin kendi 100'ü 100. Önceden işaretli aday atlandı. Boss için mevcut %6 formülü değiştirilmedi; bu değer ayrı boss vakası değildir. Eski pasif tablosundaki “saldırı gecikir” satırı, yürürlükteki AF285 yeteneğinin yerine geçmez, bu kapsamda değiştirilmedi.
+- Ana/aktif dal, canlı, Play, APK/AAB, fiziksel Android/FPS yok. Sonraki M33 Arbaletçi. Önceki exact HTML veya M32 yamadan önce durdurularak geri dönüş mümkün.
+- Toplam **42 eşli vaka, 2.604 birebir durum adımı**. Tam çizimli iki çekimde 102 adım ve gerçek sürenin sonrasında işaretin yok olduğu doğrulandı. 202 kare / 10,10 sn H.264 önce/sonra videosu iki takımda ve yakın karelerde gözle incelendi; tam decode çıktı SHA256 `9ee3173e4bf4c43146f2ea825f21243ca9c7df92b20cd260fef18affde4a0d07`.
