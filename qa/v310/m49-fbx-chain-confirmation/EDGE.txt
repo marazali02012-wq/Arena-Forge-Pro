@@ -1,0 +1,7 @@
+740-0-ally-one PASS hedef= [2] hasar= [31] kök= [2]
+740-0-ally-immune PASS hedef= [2, 3, 31, 32] hasar= [0, 22, 14, 10] kök= [3]
+740-0-ally-allimmune PASS hedef= [2, 3, 31, 32] hasar= [0, 0, 0, 0] kök= []
+740-0-ally-killfirst PASS hedef= [2, 3, 31, 32] hasar= [1, 22, 14, 10] kök= [3]
+740-0-ally-lateescape PASS hedef= [2] hasar= [31] kök= [2]
+740-0-ally-latekill PASS hedef= [2] hasar= [31] kök= [2]
+6 eşli kontrol {'steps': 324, 'hand': 102, 'travel': 82, 'root': 80, 'confirmed': 105}

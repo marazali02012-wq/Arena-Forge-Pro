@@ -45,3 +45,4 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 - M46: `Rig_Medium_General.fbx → Use_Item` f1–49. M38 aynı paketin Throw klibiydi. M45 Taunt başka dosyada. Özgün 2D bilekler, tek şişe ve yalnız gerçek zehir kaydı.
 - M47: `UAL2.fbx → Farm_PlantSeed` f1–84 (Quaternius CC0), iki 2D bileğe özgü tohum bırakma. M43 Cheering ve M46 Use_Item tekrarı değil. Yalnız gerçek şifa ve yavaşlatmada iki farklı renkli katlanmış 3D yaprak.
 - M48: `UAL2.fbx → Sword_Regular_C` f1–61 (Quaternius CC0), özgün 2D bilek. M17 Sword_Regular_Combo ve M08 FBX tekrarı değil. Gölge izi, gerçek kesik ve gerçek can çalma ayrı.
+- M49: KayKit `Rig_Medium_CombatRanged.fbx → Ranged_Magic_Spellcasting_Long` f1–77, FBX hazırlık kristalinin el izini sürer; orijinal 2D atlas gövdesi değişmez. M41 UAL Spell_Simple ve M48 Sword_Regular_C tekrarı değil.

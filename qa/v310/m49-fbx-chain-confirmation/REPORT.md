@@ -1,0 +1,12 @@
+# Arena Forge Pro V310 · M49 Fırtına Bağlayıcı / Zincir Yıldırım
+
+Yalnız `experiment/v310-simple-fx-cleanup`. Önceki M48 `329dde2bc275543ff622859ebad07a44eaa46950` / HTML `01d9860a6c69a4b4ab23c16e1a3dab69f929518641d9ac2b81188d81f6f3db65`. M49 V2 exact SHA256 `812b8e4e01922aad14fa1a4d739a4aefdf5a986a25cfc8c4822b27b8f25e1f52`. Aktif ürün tabanı `restart/v310-original-baseline` `e19bc23033c7a80d22f2b4ec084283a6674b4b91` korunur. Eski hedefleme/denge işi tekrar edilmedi.
+
+## Ayırt edilen efekt
+Eski güçlü mavi atlas, motor daha hedefe zarar vermeden veya kaçan hedefte yer patlaması gösterebiliyordu. Zincirin hareketi sırasında kısa mavi iz, hasar veya gerçek kök motor tarafından onaylandığında eski güçlü atlas. Hedefte belirgin mavi kristal parçaları yalnız gerçek HP kaybıyla; ayakta kalan uygun ilk hedefin ayağında kısa sıcak renkli kök işareti yalnız gerçek kök süresinde. Bağışıklık, zincir ortasında şerit değiştirme ve düşme olaylarında sahte temas yok. V2'de kök işareti eski atlasın üzerinde okunuyor ve başlık büyücünün yanına kaydırılıyor. Mevcut hasar, sıra, zamanlama, kaynak/konum, ağ verisi ve 2D minyon korunur. Ağdan gelen doğrulanmamış efektte eski çizim güvenli dönüş olarak durur.
+
+## FBX kapsamı
+[KayKit Character Animations, CC0](https://kaylousberg.com/game-assets/character-animations): `Rig_Medium_CombatRanged.fbx → Ranged_Magic_Spellcasting_Long`, SHA256 `b70e1d5ef64fafaad5c50ca2225c238f33ec9622876014f38478deeb10ee2ba4`, Blender 4.3.2, 30 FPS, f1–77. Kalça ve iki el kemiğinden hazırlık çekirdeğinin konumu ve boyutu örneklenir. M49 mevcut atlas yolunda oynandığı için FBX yalnız bu spell efektini sürer; gövdeye yeni iskelet veya model takılmaz. Kristal yüzleri katmanlı Canvas projeksiyonu, WebGL tam 3D iddiası yok. [Riot VFX](https://www.riotgames.com/en/artedu/visual-effects) okunurluk referansı; varlık kopyalanmadı.
+
+## Doğrulama
+**50 eşli vaka / 3.756 eş motor adımı (42 mekanik, 2 video, 6 çizimli kenar vaka)**. İki takım ve üç koridor; 740×360, 800×360. 24 saldırı gücünde tam zincir 31→22→14→10, yalnız uygun ilk birime normal 0,6 sn veya boss 0,27 sn kök. [Mekanik](MECHANICS.txt), [video senaryoları](VISUAL_TEST.txt), [çizimli kenar durumlar](EDGE.txt), [yakın kareler](IMPACT.jpg). Video 100 kare/5 sn, tam decode; SHA256 `bce2ab89311176471947d9ca6ee16b15a3dac0deeb02ec2a270f61f92f248f63`. Fiziksel Android, FPS, tam maç ve canlı test yok. Ana dal, Play ve canlı değişmedi. Geri dönüş: M48 zinciri. Sırada M50.
