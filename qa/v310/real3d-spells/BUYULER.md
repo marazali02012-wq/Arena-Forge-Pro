@@ -20,8 +20,8 @@ Yalnız kahraman büyüleri (AF334). Modlar, karakter/minyon animasyonu, ortak d
 | Kök Çekimi | `te_roots` | [Teknik olarak doğrulanan yönlü 3B kök kancaları](root-pull/REPORT.md) |
 | Kök Sarsıntısı | `te_fury` | [Teknik olarak doğrulanan 3B çatlak ve taş dalgaları](root-quake/REPORT.md) |
 | Ayaz Soluğu | `no_slow` | [Teknik olarak doğrulanan 3B kırağı rüzgârı](frost-wind/REPORT.md) |
-| Kırağı İğneleri | `no_shield` | Sırada |
-| Buz Çatlağı | `no_blink` | Gerçek 3B denetimi açık |
+| Kırağı İğneleri | `no_shield` | [Teknik olarak doğrulanan 3B mızrak ve buz parçaları](frost-needles/REPORT.md) |
+| Buz Çatlağı | `no_blink` | Sırada |
 | Kış Barikatı | `no_rewind` | Gerçek 3B denetimi açık |
 | Sonsuz Ayaz | `no_seal` | Gerçek 3B denetimi açık |
 | Gölge Dikilitaşı | `al_clone` | Gerçek 3B denetimi açık |

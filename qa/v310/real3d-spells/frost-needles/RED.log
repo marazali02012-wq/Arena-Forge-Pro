@@ -1,0 +1,14 @@
+AssertionError [ERR_ASSERTION]: ally-1-4-740-preview
+
+2 !== 3
+
+    at /tmp/frost-needles/test.cjs:148:9
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 2,
+  expected: 3,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

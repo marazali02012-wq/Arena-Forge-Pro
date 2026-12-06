@@ -1,0 +1,10 @@
+ally-1-4-740-preview {"hp":[700,700,700,700,700,700,625,617,660,630],"portal":[39819,39819],"shots":[[7,0,10.319999999999993],[7,0,10.43999999999999],[7,0,10.639999999999986]],"draws":0,"atlas":2}
+ally-1-4-740-preview {"hp":[700,700,700,700,700,700,625,617,660,630],"portal":[39819,39819],"shots":[[7,0,10.319999999999993],[7,0,10.43999999999999],[7,0,10.639999999999986]],"draws":0,"atlas":2}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 48, "draws": 0, "rendered": 16, "paints": 0, "oldAtlas": 2, "rollbacks": 0, "oldZig": 0}
+ally-1-4-740-preview {"hp":[700,700,700,700,700,700,625,617,660,630],"portal":[39819,39819],"shots":[[7,0,10.319999999999993],[7,0,10.43999999999999],[7,0,10.639999999999986]],"draws":0,"atlas":6}
+ally-1-4-740-preview {"hp":[700,700,700,700,700,700,625,617,660,630],"portal":[39819,39819],"shots":[[7,0,10.319999999999993],[7,0,10.43999999999999],[7,0,10.639999999999986]],"draws":24,"atlas":24}
+Traceback (most recent call last):
+  File "/tmp/frost-needles/compare.py", line 13, in <module>
+    assert x['atlas']==y['atlas'],(a['key'],i,'original atlas',x['atlas'],y['atlas'])
+           ^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ('ally-1-4-740-preview', 11, 'original atlas', 0, 2)

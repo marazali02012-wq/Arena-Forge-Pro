@@ -1,0 +1,11 @@
+AssertionError [ERR_ASSERTION]: ally-0-1-740-plain
+    at /tmp/frost-needles/test.cjs:163:44
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
