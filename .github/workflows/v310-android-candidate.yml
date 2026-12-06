@@ -36,13 +36,14 @@ jobs:
           python3 tools/set-version.py 310
           python3 tools/set-version.py 310 --check
           echo '2bbfed09642e5a62271b62f50a27698de9534a6eef1d9696730562fb2a5d5151  app/src/main/assets/www/index.html' | sha256sum -c
+      - name: Install official SDK on the build runner
+        run: bash packaging/v310-android/setup-sdk.sh build
       - name: Build API 36 APK and AAB
-        run: |
-          sdkmanager "platforms;android-36" "build-tools;36.0.0"
-          bash gradlew --no-daemon :app:assembleDebug :app:bundleRelease
+        run: bash gradlew --no-daemon :app:assembleDebug :app:bundleRelease
       - name: Validate both outputs and the game payload
         run: |
           curl -fsSL --retry 3 -o "$RUNNER_TEMP/bundletool.jar" https://github.com/google/bundletool/releases/download/1.18.2/bundletool-all-1.18.2.jar
+          printf '%s  %s\n' 378b5434cd1378bef6b2bc527b8c7f0ff2584b273830335bce54d6d0813c8584 "$RUNNER_TEMP/bundletool.jar" | sha256sum -c
           AFP_ROOT="$GITHUB_WORKSPACE" BUNDLETOOL="$RUNNER_TEMP/bundletool.jar" bash packaging/v310-android/verify.sh
       - uses: actions/upload-artifact@v4
         with:
@@ -64,6 +65,12 @@ jobs:
         with:
           name: ArenaForgePro-V310-TEST
           path: candidate
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Install official command line tools on the emulator runner
+        run: bash packaging/v310-android/setup-sdk.sh emulator
       - name: Reuse the existing login-screen smoke checks for the separate V310 package
         run: |
           grep -q '^app=com.arenaforgepro.game.v309test$' test/android-smoke-v309.sh

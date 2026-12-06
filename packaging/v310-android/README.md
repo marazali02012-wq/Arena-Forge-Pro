@@ -7,3 +7,5 @@ Kaynak: dokuz mod × iki grafik ayarında doğrulanmış oyun, test HEAD `a24d8a
 - Bu dal Actions çıktısı üretir; yayın veya otomatik Play gönderimi yoktur. Play'e geçmeden Console'daki en yüksek sürüm kodunu ve yükleme sertifikasını doğrula. İmzalı dosya yalnız mevcut sertifikayla eşleşen yapılandırılmış anahtarla ve emülatör açılış testi geçince oluşur.
 - [Motor testi sonuçları](../../qa/v310/nine-mode-engine/REPORT.md). Fiziksel Android, gerçek hesap ve 2'ye 2 Kolosus ayrı kabul testleridir.
 - Geri dönüş: bu izole dalı kullanma; ürün ve test dalları değişmez. Eski paket yeniden adlandırılarak kullanılmaz.
+
+İlk CI turunda exact kaynak doğrulandı; runner’da `sdkmanager` olmadığından derleme başlamadı. Ayrı adımda SHA-256 doğrulanan resmi Android SDK komut araçları kuruluyor.
