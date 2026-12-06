@@ -1,0 +1,23 @@
+{
+  "paired_cases": 52,
+  "paired_ticks": 2080,
+  "paired_renders": 1480,
+  "unchanged_original_effect_draws": 750,
+  "webgl_composites": 624,
+  "preview_pixels": {
+    "normal:3": 0,
+    "normal:9": 3798,
+    "normal:12": 5155,
+    "normal:17": 848,
+    "normal:21": 0,
+    "low:3": 0,
+    "low:9": 1258,
+    "low:12": 2067,
+    "low:17": 268,
+    "low:21": 0
+  },
+  "gpu_note": "Headless Chromium SwiftShader; not physical Android or FPS certification.",
+  "webgl_runtime_loss_restore": true,
+  "webgl_unavailable_max_mean_rgb_error_in_5_frames": 0.330692,
+  "webgl_unavailable_composites": 0
+}

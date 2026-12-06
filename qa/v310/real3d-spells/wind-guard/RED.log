@@ -1,0 +1,12 @@
+AssertionError [ERR_ASSERTION]: {"key":"ally-1-7-740-preview","n":1,"now":10.279999999999994,"crest":[]}
+
+0 !== 1
+
+    at /tmp/real3d/test.cjs:128:13 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

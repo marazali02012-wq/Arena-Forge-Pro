@@ -1,0 +1,12 @@
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+740 !== 800
+
+    at test.cjs:101:106 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: 740,
+  expected: 800,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

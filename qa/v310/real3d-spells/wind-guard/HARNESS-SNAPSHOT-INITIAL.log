@@ -1,0 +1,9 @@
+AssertionError [ERR_ASSERTION]: ally-0-1-740-plain push
+    at test.cjs:121:47 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
