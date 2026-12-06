@@ -108,3 +108,6 @@ M59 sonrası: [oyun geneli yeniden denetim ve gerçek büyü/ayak testleri](../s
 
 ### Kızıl Kuyruk: gerçek meteor yanması
 - [Yerel aday ve görsel kanıt](../spell-meteor-cinders/REPORT.md): eski meteor inişi ve çarpması aynı; Sv4+ yerleşik gerçek yanma, etkilenen minyonun yanında özgün 3B meteor kırıntıları. Sabit alan veya yeni hasar yok. Sırada Kor Yemini'nin gerçek güçlendirme görseli.
+
+### Kor Yemini: etkilenen dost birimi okumak
+- [Yerel aday ve görsel kanıt](../spell-kor-yemini/REPORT.md): ilk ateş/çarpma aynı; gerçek güçlendirmede dost birimin ayak yanında özgün, hareketli 3B kor arması. Sv1/4/7 değerleri, diğer destekler ve orijinal karakterler korunur. Sırada Fırtına Tokmağı'nın gerçek hedefi ve sersemletme görseli.
