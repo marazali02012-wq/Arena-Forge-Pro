@@ -1,0 +1,7 @@
+ally-1-4-740-preview {"hp":[685,685,685,700,700,700,700,617,660,630],"actualMoves":2,"draws":0,"atlas":15}
+ally-1-4-740-preview {"hp":[685,685,685,700,700,700,700,617,660,630],"actualMoves":2,"draws":0,"atlas":15}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 34, "draws": 0, "rendered": 34, "paints": 0, "oldAtlas": 15, "rollbacks": 0, "oldZig": 0}
+ally-1-4-740-preview {"hp":[685,685,685,700,700,700,700,617,660,630],"actualMoves":2,"draws":26,"atlas":15}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 34, "draws": 13, "rendered": 34, "paints": 13, "oldAtlas": 15, "rollbacks": 0, "oldZig": 0}
+ally-1-4-740-preview {"hp":[685,685,685,700,700,700,700,617,660,630],"actualMoves":2,"draws":10,"atlas":15}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 34, "draws": 5, "rendered": 34, "paints": 4, "oldAtlas": 15, "rollbacks": 1, "oldZig": 0}

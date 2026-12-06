@@ -1,0 +1,11 @@
+AssertionError [ERR_ASSERTION]: ally-1-4-740-preview{"a":[1,0.36,1,700,0,0],"b":[1,0.423,1,685,13.359999999999992,0]}
+    at /tmp/root-pull/test.cjs:150:19
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

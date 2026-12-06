@@ -1,0 +1,66 @@
+const scenarios=Array.from({length:18},(_,i)=>[i<9?'ally':'enemy',i%3,[1,4,7][Math.floor(i%9/3)],i%2?800:740,'plain']);
+scenarios.push(['ally',1,4,740,'preview'],['enemy',2,7,800,'preview'],['ally',0,7,800,'mixed'],['enemy',1,7,740,'dual'],
+ ['ally',1,4,800,'center'],['enemy',1,7,740,'empty'],['ally',0,7,740,'cap'],['ally',2,1,800,'shield'],
+ ['enemy',2,4,800,'immune'],['enemy',1,4,800,'blocked'],['ally',1,4,740,'buried'],
+ ['enemy',2,7,740,'refresh'],['ally',2,1,800,'kill'],['ally',1,1,740,'shift'],['enemy',2,7,800,'dead'],
+ ['ally',0,4,740,'barrier'],['enemy',1,7,800,'clamp']);
+const rows=[];
+for(const [team,lane,lv,width,mode] of scenarios.sort((a,b)=>a[3]-b[3])){
+ const key=[team,lane,lv,width,mode].join('-');
+ if(process.env.ONLY&&!new RegExp(process.env.ONLY).test(key))continue;
+ await p.setViewportSize({width,height:360});await p.waitForFunction(w=>innerWidth===w&&dotQA.layoutWidth()===w,width);
+ const pre=await p.evaluate(a=>dotQA.setup(...a),[team,lane,lv,mode]);
+ assert.equal(pre.low,low);assert.equal(pre.W,width);assert.equal(pre.cast,mode!=='blocked');assert.equal(pre.real,changed);
+ const shots=record&&mode==='preview'?Array.from({length:32},(_,i)=>i):[];
+ const n=process.env.QUICK?34:mode==='refresh'?65:mode==='plain'?37:50;
+ const LOSS=process.env.LOSS==='1',FAIL=process.env.FAIL==='1';
+ const ind=[...new Set([n-1,...shots.filter(i=>i<n),...(LOSS?[15,17,21]:[]),...(FAIL?[14,15]:[])])].sort((a,b)=>a-b);
+ let tr=[],idx=0;
+ for(const i of ind){
+  tr.push(...await p.evaluate(([n,d,s])=>dotQA.steps(n,d,s),[i+1-idx,LOSS||FAIL||process.env.DENSE==='1',shots.includes(i)]));idx=i+1;
+  if(shots.includes(i))fs.writeFileSync(path.join(out,key+'-'+String(i).padStart(3,'0')+'.png'),Buffer.from(await p.evaluate(()=>dotQA.frame()),'base64'));
+  if(LOSS&&i===15){assert.ok(await p.evaluate(()=>dotQA.lose()));await p.waitForFunction(()=>dotQA.gone());}
+  if(LOSS&&i===17){await p.evaluate(()=>dotQA.restore());await p.waitForFunction(()=>dotQA.restored());}
+  if(FAIL&&i===14)await p.evaluate(()=>dotQA.copyFail());
+ }
+ const last=tr.at(-1),first=last.acts.find(x=>x.team===team);
+ assert.ok(tr.every(r=>!r.errors&&r.layer<=1),key);assert.deepEqual(last.portal,tr[0].portal,key);
+ if(pre.cast){
+  assert.ok(first,key);
+  assert.equal(first.range,lv>=7?.20:.16);
+  assert.equal(first.x,mode==='clamp'?.97:.5);
+  for(const [i,a] of first.before.entries()){
+   const b=first.after[i],id=a[0],friendly=id>=22&&id<=23,inRange=Math.abs(a[1]-first.x)<=first.range;
+   const eligible=!friendly&&a[2]===lane&&a[3]>0&&inRange&&!(mode==='empty'||mode==='center'&&id!==3);
+   const move=eligible&&!(id===1&&mode==='barrier');
+   if(move)assert.ok(Math.abs(b[1]-(first.x+(a[1]-first.x)*.25))<1e-8,key+JSON.stringify({a,b}));
+   else assert.equal(a[1],b[1],key);
+   if(eligible){
+    const canceled=mode==='shield'||mode==='immune'||(id===1&&mode==='buried');
+    assert.equal(b[3],canceled?a[3]:Math.max(0,a[3]-Math.round(pre.amount)),key+JSON.stringify({a,b}));
+    if(lv>=4&&b[3]>0)assert.ok(Math.abs(b[4]-first.now-3)<1e-7,key+' real slow');
+   }else assert.equal(a[3],b[3],key);
+  }
+ }else assert.ok(!first,key);
+ let draws=0;
+ for(const [i,r] of tr.entries())if(r.render){
+  const bad=!!process.env.NOGL||LOSS&&i>15&&i<=17||FAIL&&i>14;
+  for(const [side,count,born,paths,X,Y,dx,dy,phase,N] of r.mesh){
+   const act=r.acts.find(a=>a.team===side&&a.now===born);
+   const want=act.before.flatMap(([id,x,lane],j)=>act.after[j][1]===x?[]:[{lane,from:x,to:act.after[j][1]}]);
+   assert.deepEqual([...paths].sort((a,b)=>a.from-b.from),want.sort((a,b)=>a.from-b.from),key+' genuine movement');
+   const found=paths.some(p=>{
+     const q=(r.now-born-.11)/.67,x0=p.from+(p.to-p.from)*q*q*.88,x1=p.to;
+     return Math.abs(X-(.08+.84*(x0+x1)*.5)*width)<.002&&Math.abs(dx-.84*(x1-x0)*width)<.002;
+   });
+   assert.ok(found&&Number.isFinite(Y)&&N===(low?200:464)&&count<=(low?4:7),key+' anchored toward native landing');
+   draws+=count;
+  }
+  if(!changed||bad&&!(FAIL&&i===15))assert.equal(r.mesh.length,0,key);
+  if(r.mesh.length&&!bad)assert.equal(r.layer,1,key);
+ }
+ if(FAIL){const r=tr[15];assert.ok(r.failCount===1&&r.mesh.length&&r.layer===0,JSON.stringify(r));}
+ if(changed&&first&&first.before.some((p,i)=>p[1]!==first.after[i][1])&&!process.env.NOGL)assert.ok(draws>0,key);
+ rows.push({key,pre,trace:tr});fs.writeFileSync(path.join(out,'result.json'),JSON.stringify({low,rows}));
+ console.log(key,JSON.stringify({hp:last.hp,actualMoves:first?.before.filter((p,i)=>p[1]!==first.after[i][1]).length??0,draws,atlas:tr.reduce((s,x)=>s+x.atlas,0)}));
+}
