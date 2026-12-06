@@ -8,10 +8,10 @@ Yalnız kahraman büyüleri (AF334). Modlar, karakter/minyon animasyonu, ortak d
 | Kor Yemini | `ru_spirit` | [Teknik olarak doğrulanan 3B korlar](ember-oath/REPORT.md) |
 | Kül Çemberi | `ru_wall` | [Teknik olarak doğrulanan 3B bazalt ve alevler](ash-ring/REPORT.md) |
 | Alev Geri Tepmesi | `ru_wave` | [Teknik olarak doğrulanan 3B erimiş dalga](lava-surge/REPORT.md) |
-| Can Külleşmesi | `ru_ash` | Sırada |
+| Can Külleşmesi | `ru_ash` | [Teknik olarak doğrulanan 3B ruh kabuğu ve kül](soul-ash/REPORT.md) |
 | Fırtına Tokmağı | `va_bolt` | [Teknik olarak doğrulanan 3B metal tokmak](storm-hammer/REPORT.md) |
 | Rüzgâr Siperi | `va_storm` | [Teknik olarak doğrulanan ayrı 3B pilot](wind-guard/REPORT.md) |
-| Gök Yarığı | `va_chain` | Gerçek 3B denetimi açık |
+| Gök Yarığı | `va_chain` | Sırada |
 | Gök Zırhı | `va_wind` | Gerçek 3B denetimi açık |
 | Fırtına Siperi | `va_cyclone` | Gerçek 3B denetimi açık |
 | Yeşil Şifa | `te_circle` | Gerçek 3B denetimi açık |

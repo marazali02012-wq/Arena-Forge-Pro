@@ -1,0 +1,36 @@
+nogl
+ally-1-7-740-mixed {"hp":[442,476,351,514,700,700,628,700,700,700,700,700,700],"event":["ru_ash","ally",null,0.1,1,10,10.4,1,0,0,0],"mesh":0,"atlas":144,"pre2d":0}
+ally-1-7-740-mixed {"hp":[442,476,351,514,700,700,628,700,700,700,700,700,700],"event":["ru_ash","ally",null,0.1,1,10,10.4,1,0,0,0],"mesh":0,"atlas":144,"pre2d":0}
+{"case":"ally-1-7-740-mixed","low":false,"ticks":45,"render":45,"mesh":0,"opening":48,"cap":0,"prior":0,"fallback":36,"peak":0,"final":[442,476,351,514,700,700]}
+loss
+ally-1-7-740-mixed {"hp":[442,476,351,514,700,700,628,700,700,700,700,700,700],"event":["ru_ash","ally",null,0.1,1,10,10.4,1,0,0,0],"mesh":0,"atlas":144,"pre2d":0}
+ally-1-7-740-mixed {"hp":[442,476,351,514,700,700,628,700,700,700,700,700,700],"event":["ru_ash","ally",null,0.1,1,10,10.4,1,0,0,0],"mesh":88,"atlas":56,"pre2d":0}
+{"case":"ally-1-7-740-mixed","low":false,"ticks":45,"render":45,"mesh":88,"opening":48,"cap":0,"prior":6,"fallback":14,"peak":4,"final":[442,476,351,514,700,700]}
+fail
+ally-1-7-740-mixed {"hp":[442,476,351,514,700,700,628,700,700,700,700,700,700],"event":["ru_ash","ally",null,0.1,1,10,10.4,1,0,0,0],"mesh":0,"atlas":144,"pre2d":0}
+ally-1-7-740-mixed {"hp":[442,476,351,514,700,700,628,700,700,700,700,700,700],"event":["ru_ash","ally",null,0.1,1,10,10.4,1,0,0,0],"mesh":12,"atlas":136,"pre2d":0}
+{"case":"ally-1-7-740-mixed","low":false,"ticks":45,"render":45,"mesh":12,"opening":48,"cap":0,"prior":3,"fallback":34,"peak":4,"final":[442,476,351,514,700,700]}
+{"case":"base","frame":21,"atlas":4,"mesh":0,"old_meteor":1,"layer":1,"copy_failure":0}
+{"case":"base","frame":22,"atlas":4,"mesh":0,"old_meteor":1,"layer":0,"copy_failure":0}
+{"case":"base","frame":23,"atlas":4,"mesh":0,"old_meteor":1,"layer":0,"copy_failure":0}
+{"case":"base","frame":24,"atlas":4,"mesh":0,"old_meteor":1,"layer":0,"copy_failure":0}
+{"case":"base","frame":25,"atlas":4,"mesh":0,"old_meteor":1,"layer":0,"copy_failure":0}
+{"case":"base","frame":26,"atlas":4,"mesh":0,"old_meteor":1,"layer":0,"copy_failure":0}
+{"case":"fail","frame":21,"atlas":0,"mesh":4,"old_meteor":1,"layer":1,"copy_failure":0}
+{"case":"fail","frame":22,"atlas":0,"mesh":4,"old_meteor":1,"layer":1,"copy_failure":0}
+{"case":"fail","frame":23,"atlas":4,"mesh":4,"old_meteor":1,"layer":0,"copy_failure":1}
+{"case":"fail","frame":24,"atlas":4,"mesh":0,"old_meteor":1,"layer":0,"copy_failure":0}
+{"case":"fail","frame":25,"atlas":4,"mesh":0,"old_meteor":1,"layer":0,"copy_failure":0}
+{"case":"fail","frame":26,"atlas":4,"mesh":0,"old_meteor":1,"layer":0,"copy_failure":0}
+{"case":"loss","frame":21,"atlas":0,"mesh":4,"old_meteor":1,"layer":1,"copy_failure":0}
+{"case":"loss","frame":22,"atlas":0,"mesh":4,"old_meteor":1,"layer":1,"copy_failure":0}
+{"case":"loss","frame":23,"atlas":0,"mesh":4,"old_meteor":1,"layer":1,"copy_failure":0}
+{"case":"loss","frame":24,"atlas":4,"mesh":0,"old_meteor":1,"layer":0,"copy_failure":0}
+{"case":"loss","frame":25,"atlas":4,"mesh":0,"old_meteor":1,"layer":0,"copy_failure":0}
+{"case":"loss","frame":26,"atlas":0,"mesh":4,"old_meteor":1,"layer":1,"copy_failure":0}
+{"case":"nogl","frame":21,"atlas":4,"mesh":0,"old_meteor":1,"layer":0,"copy_failure":0}
+{"case":"nogl","frame":22,"atlas":4,"mesh":0,"old_meteor":1,"layer":0,"copy_failure":0}
+{"case":"nogl","frame":23,"atlas":4,"mesh":0,"old_meteor":1,"layer":0,"copy_failure":0}
+{"case":"nogl","frame":24,"atlas":4,"mesh":0,"old_meteor":1,"layer":0,"copy_failure":0}
+{"case":"nogl","frame":25,"atlas":4,"mesh":0,"old_meteor":1,"layer":0,"copy_failure":0}
+{"case":"nogl","frame":26,"atlas":4,"mesh":0,"old_meteor":1,"layer":0,"copy_failure":0}
