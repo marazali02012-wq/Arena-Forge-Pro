@@ -1,0 +1,21 @@
+# Arena Forge Pro V310 / Terrin: Kök Sarsıntısı (te_fury)
+
+Bu değişiklik yalnız kahraman büyüsünün savaş görseli. Önceki 14 büyü SHA `401e072a40bd8160981dfa4f88dd0d3935923c8a`, deneme dalı `experiment/v310-real3d-effects`. Ürün `restart/v310-original-baseline` `e19bc23033c7a80d22f2b4ec084283a6674b4b91`. Canlı, Play, HUD, karakter/FBX, başka büyüler ve oyun kuralları değişmedi.
+
+## Asıl sorun ve tercih
+- Eski küçük quake atlası her dalgayı veriyor ama düz zeminde sönük kalıyor. ALT3: atlası büyüt (tekrarlı disk-halka), bütün koridora tek zamansız çatlak (native 3/4 dalgayı kaybeder), gerçek her AF334 hasar dalgasında yeniden yükselen çatlak dikişi ve 3B düzensiz taş sırtları. Üçüncü seçildi. [Riot VFX](https://www.riotgames.com/it/artedu/visual-effects) eylem, okuma ve sanat dili için referans; dış grafik varlığı alınmadı.
+- Native koridorda üç darbe, Sv7 dördüncü, arada .5 saniye, ham 18 hasar. Sv4+ 3 sn yavaşlama native ayrıdır. Hedef yoksa bile hasar dalgası yürür, hasar üretmez; kalkan/bağışık birim için yeni hasar eklenmiyor. Efekt her gerçek `AFX.pulse` üzerinden takım/yön/koridor/dalga kaydı alıyor. Fazla görsel tetik yok, stock atlas tutuluyor.
+- V1 WebGL çağrı yapsa da yön/eğim ilk değerleri sıfır kaldığı için geometri görünmedi. V2 sahada yoğun ama aynı halka/tekne gibi okundu. V3 taş sırtları ayrı parçalara bölündü; farklı yana eğimli taşlar, ince ışıklı fay, her dalgada değişen yükseklik, dördüncü belirgin. Normal/düşük 152/96 üçgen grup, 5/3 odak, ekranda 10/6 üst sınır. Gerçek xyz/normal ve ortak WebGL kompozit; sabit 2B resim değil.
+
+## Yeniden üretim
+- `python patch.py old.html new.html`: önceki HTML `03487fec8f2eccf7dba7d20c5d8eaed5638a50147648a2f1d38dcc5310915c2e` → `599065ebe3ea1c3be77f6ad351ca2f721c113ff8567480e0c0961ed014f95e43`; `--reverse` byte eşit. Temiz ürün + 35731 B özel zstd SHA256 `8cd3be0fd8a147abfdb8c6a990c29b7e03523198f48b32aff7036d9bae43f916`, restore byte eşit. Tam HTML, özel adres ve kullanıcı verisi depoda yok.
+- Yerel Chromium misafir düellosu, gerçek AF334 resolver, motor saat ve Canvas/WebGL. `B` Chromium, `NODE_PATH` Playwright. `MOVIE=1 bash run.sh`, `python compare.py old-0/result.json new-0/result.json` (düşük için 1), `bash fallback.sh`, `bash red.sh`, `bash previous.sh <büyü>`, `node mesh-check.cjs`, `python syntax.py new.html`.
+- [Normal](NORMAL.webp) / [Düşük](LOW.webp) gerçek oyun kareleri. `proof.py` gerçek sıra ile yavaş çekim MP4. Canlı ve fiziksel Android/FPS testleri, kullanıcı görsel kabulü açık. Sırada Ayaz Soluğu (`no_slow`).
+
+## Sonuç
+- [COMPARE.jsonl](COMPARE.jsonl): 60/60 eşli senaryo, 3600 gerçek motor adımı/1268 çizim adımı/3053 gerçek mesh ve 920 ortak kompozit. Normal 1920 mesh ve karede 10 üst sınırı; düşük 1133 mesh ve 6 sınırı. 3817 eski atlas çizimi adım adım bire bir eşit. Oyun kuralı, HP, yavaşlama, emilim, CD, pozisyon, portal, isabet sayacı ve dalga sırası eşit.
+- İki taraf, üç koridor, 740/800, Sv1/4/7. Üç dalga 10,40/10,92/11,40; Sv7 11,92'de dördüncü. Boş koridorda gerçek dört dalga, hasar 0. Kalkanlı/bağışık ve sonraki hedefi değişen, ölü, bariyerli, başka koridor, reddedilen komut, iki takım birlikte ve Fırtına Siperi ile aynı kare ayrıldı. İkili örnekte her takım karşı tarafın native dört dalgasını alıyor.
+- [REGRESSION.log](REGRESSION.log): önceki 14 büyü için seçili gerçek motor/çizim kanıtı byte byte aynı. [FALLBACK.log](FALLBACK.log): WebGL yok, gerçek bağlam kaybı/geri dönüş ve aynı kare kopya hatası 3×60 eşli; orijinal atlas sayısı eşit. [RED.log](RED.log): native 3→2 dalga mutasyonu yakalandı. [RED-qa-timeout.log](RED-qa-timeout.log): ağır paralel Chromium açılışı süresi aştı, ardışık temiz çalıştırma geçti. [RED-dual-fixture.log](RED-dual-fixture.log): çift takım fixture'ında müttefikin de rakip büyüden hasar alması ilk beklentiyi çürüttü, native zarar doğrulandı.
+- Görsel denetim: normal ve düşükte gerçek zaman dizisinde farklı yüksek taşlar ve aradaki ince çatlak seçiliyor; taşlar darbeyle yükselip her dalga sonunda çekiliyor, eski toz ve HP etiketleri korunuyor. En yüksek dördüncü dalga düşük ayarda da ayrı görülüyor.
+
+- Video: 720×764, 208 kare, 10.40 s, 1073793 B; SHA256 `8eaf2b388ae574b1848c06d9d7c30ca2addb855464f39040205163fe3d797a48`, tam decode ve özel yedekte byte eşit.

@@ -1,0 +1,14 @@
+AssertionError [ERR_ASSERTION]: ally-1-1-740-preview
+
+2 !== 3
+
+    at /tmp/root-quake/test.cjs:152:9
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 2,
+  expected: 3,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

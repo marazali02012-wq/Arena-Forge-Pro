@@ -1,0 +1,35 @@
+new-0.log
+page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "http://127.0.0.1:41139/", waiting until "domcontentloaded"
+
+    at test.cjs:124:11 {
+  name: 'TimeoutError'
+}
+
+new-1.log
+page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "http://127.0.0.1:40535/", waiting until "domcontentloaded"
+
+    at test.cjs:124:11 {
+  name: 'TimeoutError'
+}
+
+old-0.log
+page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "http://127.0.0.1:42955/", waiting until "domcontentloaded"
+
+    at test.cjs:124:11 {
+  name: 'TimeoutError'
+}
+
+old-1.log
+page.goto: Timeout 120000ms exceeded.
+Call log:
+  - navigating to "http://127.0.0.1:34189/", waiting until "domcontentloaded"
+
+    at test.cjs:124:11 {
+  name: 'TimeoutError'
+}
