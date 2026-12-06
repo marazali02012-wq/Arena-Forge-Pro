@@ -147,3 +147,5 @@ M1–M10 video denetimi: [envanter ve bulgular](../video-audit-m01-m10/TAKIP.md)
 Fırtına Siperi: [gerçek portal hasar yansımasının iki taraflı teması](../portal-storm-reflect/REPORT.md). Korumanın mevcut kalkan atlası korunur; başka koridorda ve gerçek HP kaybı yokken yeni yansıma yok.
 
 Zırh açığı: [ortak savunma zayıflığı rozeti](../shared-vulnerability-badge/REPORT.md). Sonsuz Ayaz’ın asıl buz görseli/hasar durumu ve diğer kartların özel efektleri korunur.
+
+Sersemletme: [ortak işaretin buz ve Cüce Savaşçı yıldızlarından ayrılması](../shared-stun-spark/REPORT.md). Gerçek stun süresi ve özel efektler korunur.

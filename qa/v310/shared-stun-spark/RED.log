@@ -1,0 +1,36 @@
+ally freeze stun 63 prev 0 new 63 M09 0 afterIce -1 hp [
+  [
+    1,   'ally', 1,
+    500, 0.457,  0,
+    0,   0,      0,
+    0
+  ],
+  [
+    2,
+    'enemy',
+    1,
+    500,
+    0.507,
+    12.859999999999992,
+    12.859999999999992,
+    12.859999999999992,
+    0.5,
+    0
+  ],
+  [ 4, 'enemy', 2, 500, 0.53, 0, 0, 0, 0, 0 ]
+]
+AssertionError [ERR_ASSERTION]: {"team":"ally","mode":"freeze","f":{"t":10.359999999999992,"decoy":[4,"enemy",2,500,0.53,0,0,0,0,0],"targets":[[1,"ally",1,500,0.457,0,0,0,0,0],[2,"enemy",1,500,0.507,12.859999999999992,12.859999999999992,12.859999999999992,0.5,0],[4,"enemy",2,500,0.53,0,0,0,0,0]],"active":[2],"iced":[2],"ownstars":[],"plain":0,"faces":9,"freeze":1,"stars":0,"tri":4,"errors":0,"pv":[39819,39819]}}
+
+9 !== 0
+
+    at /tmp/stun/test.cjs:100:14
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 9,
+  expected: 0,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+exit=1
