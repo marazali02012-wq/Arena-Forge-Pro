@@ -111,3 +111,6 @@ M59 sonrası: [oyun geneli yeniden denetim ve gerçek büyü/ayak testleri](../s
 
 ### Kor Yemini: etkilenen dost birimi okumak
 - [Yerel aday ve görsel kanıt](../spell-kor-yemini/REPORT.md): ilk ateş/çarpma aynı; gerçek güçlendirmede dost birimin ayak yanında özgün, hareketli 3B kor arması. Sv1/4/7 değerleri, diğer destekler ve orijinal karakterler korunur. Sırada Fırtına Tokmağı'nın gerçek hedefi ve sersemletme görseli.
+
+### Fırtına Tokmağı: Sv7 yan isabeti
+- [Yerel aday ve görsel kanıt](../spell-storm-hammer-splash/REPORT.md): mevcut ana çekiç/sersemleme orijinal kalır; yalnız gerçek yan hasar konumunda kısa özgün 3B elektrik kıvılcımı. Sonraki ayrı büyü Rüzgâr Siperi.

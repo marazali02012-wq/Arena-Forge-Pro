@@ -1,0 +1,61 @@
+{
+  "paired_cases": 56,
+  "paired_ticks": 3696,
+  "paired_canvas_frames": 1806,
+  "unchanged_hammer_draws": 810,
+  "new_splash_draws": 650,
+  "preview": {
+    "normal/ally-1-7-740-preview": {
+      "hp": [
+        641,
+        641,
+        600,
+        700,
+        700,
+        611
+      ],
+      "stun_indices": [
+        0
+      ]
+    },
+    "normal/enemy-1-7-800-preview": {
+      "hp": [
+        641,
+        641,
+        600,
+        700,
+        700,
+        611
+      ],
+      "stun_indices": [
+        0
+      ]
+    },
+    "low/ally-1-7-740-preview": {
+      "hp": [
+        641,
+        641,
+        600,
+        700,
+        700,
+        611
+      ],
+      "stun_indices": [
+        0
+      ]
+    },
+    "low/enemy-1-7-800-preview": {
+      "hp": [
+        641,
+        641,
+        600,
+        700,
+        700,
+        611
+      ],
+      "stun_indices": [
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+page.evaluate: TypeError: Cannot read properties of undefined (reading 'target')
+    at Object.setup (http://127.0.0.1:PORT/:37106:16)
+    at eval (eval at evaluate (:290:30), <anonymous>:1:10)
+    at UtilityScript.evaluate (<anonymous>:292:16)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+    at /tmp/bolt/test.cjs:100:22

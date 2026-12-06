@@ -1,0 +1,14 @@
+AssertionError [ERR_ASSERTION]: {"key":"ally-1-7-740-preview","n":2,"now":10.319999999999993,"crest":[]}
+
+0 !== 2
+
+    at /tmp/bolt/test.cjs:130:13
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: 2,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
