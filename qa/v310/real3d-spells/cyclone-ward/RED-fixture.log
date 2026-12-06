@@ -1,0 +1,12 @@
+AssertionError [ERR_ASSERTION]: ally-1-4-740-preview
+
+370 !== 463
+
+    at /tmp/cyclone/test.cjs:160:21 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 370,
+  expected: 463,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

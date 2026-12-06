@@ -1,0 +1,21 @@
+AssertionError [ERR_ASSERTION]: ally-1-4-740-preview
++ actual - expected
+
+  {
+    _afxId: 'va_cyclone',
+    _afxStart: 10.199999999999996,
++   pct: 0.4,
+-   pct: 0.5,
+    until: 18.199999999999996
+  }
+
+    at /tmp/cyclone/test.cjs:155:13
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: [Object],
+  expected: [Object],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}

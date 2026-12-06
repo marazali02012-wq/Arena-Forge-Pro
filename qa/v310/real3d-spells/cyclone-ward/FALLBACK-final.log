@@ -1,0 +1,7 @@
+ally-1-4-740-preview {"shell":[[23,1,39819,39449,370,0.1875,370,92.60232558139535],[41,2,39449,38708,741,0.375,741,92.60232558139535]],"reflected":[111,0],"portal":[38708,39819],"mesh":0,"atlas":42}
+ally-1-4-740-preview {"shell":[[23,1,39819,39449,370,0.1875,370,92.60232558139535],[41,2,39449,38708,741,0.375,741,92.60232558139535]],"reflected":[111,0],"portal":[38708,39819],"mesh":0,"atlas":42}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 46, "draws": 0, "rendered": 46, "paints": 0, "oldOpen": 42, "oldRetained": 42, "rollbacks": 0, "sixPortal": 0}
+ally-1-4-740-preview {"shell":[[23,1,39819,39449,370,0.1875,370,92.60232558139535],[41,2,39449,38708,741,0.375,741,92.60232558139535]],"reflected":[111,0],"portal":[38708,39819],"mesh":34,"atlas":8}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 46, "draws": 34, "rendered": 46, "paints": 34, "oldOpen": 8, "oldRetained": 8, "rollbacks": 0, "sixPortal": 0}
+ally-1-4-740-preview {"shell":[[23,1,39819,39449,370,0.1875,370,92.60232558139535],[41,2,39449,38708,741,0.375,741,92.60232558139535]],"reflected":[111,0],"portal":[38708,39819],"mesh":14,"atlas":29}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 46, "draws": 14, "rendered": 46, "paints": 13, "oldOpen": 29, "oldRetained": 29, "rollbacks": 1, "sixPortal": 0}

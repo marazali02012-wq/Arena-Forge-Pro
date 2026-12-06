@@ -1,0 +1,21 @@
+# Arena Forge Pro V310 / Valen: Fırtına Siperi (va_cyclone)
+
+Yalnız bu büyünün savaş görseli. Native `AF334 divine` kayıtları, kontrol, hasar, yansıma, portal paylaşımı, büyü düğmeleri, karakter/HUD ve diğer durumlar değiştirilmedi. Ürün dalı `restart/v310-original-baseline` `e19bc23033c7a80d22f2b4ec084283a6674b4b91` aynı; çalışma yalnız `experiment/v310-real3d-effects` üstünde. Önceki dokuz büyü commit'i `25ebcb7a44188079cc509ba6aa66898e64f58223`. Uygulama sürümü/yayın değişmedi; bu dosyanın Git commit'i denetim kimliğidir.
+
+## Kök neden ve çözüm
+İlk açılış eski portal atlasıyla iyi okunuyordu; sürekli dönen 2B katman portalın çevresinde gerçek 3B derinlik taşımıyordu. ALT3: atlası büyütmek (derinlik yok), opak küre (portal ve minyonları kapatır), açık hacimli kalkan (seçilen). İki ayrı kıvrımlı rüzgâr duvarı ile gövdeyi kapatmayan yaldızlı parçalar, WebGL üçgenleri/yüz normalleri ile canlı dönüş. 622 normal / 364 düşük üçgen; en çok iki takım × üç gerçek portal, bir ortak saydam yüzey kopyası. Mevcut açılış ilk .22 sn ve üstteki yüzde/kalan süre yazısı korunuyor. Yeni efekt sadece gerçek `side.ps[l]` içindeki `_afxId==='va_cyclone'` ve hayatta olan portala çizilir; portal kapanırsa, süresi biterse veya başka kaynakla yer değiştirirse bu görsel de biter. WebGL yok/kayıp/kopya hatası olunca aynı kare eski atlas veya eski 2B elips.
+
+[Riot VFX](https://www.riotgames.com/en/artedu/visual-effects): görünür güç, fakat durum ve hareket okunabilirliği korunmalı. Dış varlık kopyalanmadı, yeni bağımlılık ya da atlas indirmesi yok.
+
+## Tekrar üretim
+- Dokuz büyülü HTML SHA256 `6b38874dc72977878fbeb80d6cafcadb951d527f15785fe953a23c14f187bd5c`. `python patch.py old.html new-v4.html` → `8da2e0615e95922a0a8ba48a191c16e3c46adccc14fef13fc820f222570ef7f2`; `--reverse` sonucu önceki HTML ile byte byte aynı. Tüm oyun dosyası veya özel Drive adresi Git'e eklenmeden temiz HTML+zstd kurtarma farkı: 29335 B, `6aab7beaa83b87575a74c2ee8ca106bada05ed30669e5a2babdd78474969dc61`. Drive geri okuma ve zstd restore aynı.
+- Ağ yalnız localhost, Chromium/Playwright gerçek AF334 cast/tick ve Canvas. Kontrollü hasar `af265ShellPortal` ve karşı büyü `ru_lava`; bu ortak havuzlu arena modunun testidir. `B` Chromium yolu, `NODE_PATH` Playwright dizini; `MOVIE=1 bash run.sh`; `bash compare-final.sh`, `bash fallback.sh`, `bash previous.sh <büyü>`. `node mesh-check.cjs` 3 bağımsız eksen/dejenere yüz/normal kontrolü. `python syntax.py new-v4.html`.
+- Görsel kanıt: [Normal](NORMAL.webp) / [Düşük](LOW.webp). `proof.py` aynı maç karelerinden önce/sonra MP4 üretir; hız etiketi vardır.
+- Açık: fiziksel Android/FPS, tam online maç ve kullanıcı görsel kabulü. Sırada Terrin'in Yeşil Şifası (`te_circle`).
+
+## Doğrulanan sonuç
+- 64/64 eşli senaryo; 8.110 eşli motor adımı; 2.472 çizim adımı; 3.172 3B mesh çizimi, 1.520 tek katman kopyası, altı portal aynı karede 140 örnek, önceki atlasın 690 eşli açılış/kalan çizimi. [COMPARE.jsonl](COMPARE.jsonl).
+- Sv1 tek koridor hasar azaltma / 8 sn. Yerel topçu örneği aynı ortak havuza korunan koridorda 370, komşuda 741. Sv4 gerçek kuşatma kaybı 370 üzerinden 111 yansıma kaydı; yakın iki hedefe dağıtıldı, uzaktaki korunuyor. Sv7 üç portal; iki gerçek korumalı vuruş 370+370 ve 222 yansıma kaydı. Meteor gerçekten ortak havuza vurdu ama kuşatma yansıması tetiklemedi. Hedef seçimi, HP, yansıma, süre, HUD etiket değer/konumu, bekleme ve olay kayıtları eşli adımlarda aynı. Yenileme/başka kalkan, boş saha/cooldown, iki tarafta ve süre/portal bitişleri ayrı.
+- RED: ilk fixture küresel portal çarpanını atladı, ikinci fixture yıkımdan sonra saatin işlemesini yanlış bekledi. Ayrı yeniden koşulan yıkım çiftinde aynı başlangıç arena görünümü kullanıldı (karma matris ile tekil başlangıç bir piksel farklıydı); [ilk hata](RED-fixture.log) ve [terminal hatası](RED-destroy-fixture.log) saklandı. Bilerek .50 yerine .40 veren varyant [reddedildi](RED.log).
+- [FALLBACK-final.log](FALLBACK-final.log): 3 × 46 eşli adım; gerçek WebGL loss/restore, WebGL yok ve kopya hatasında aynı kare eski görsel. [REGRESSION.log](REGRESSION.log): önceki dokuz gerçek 3B örnekte aktif çizim ve mekanik izler byte byte aynı. 111 oyun içi JS bloğu syntax geçti.
+- [Görsel denetim ve video doğrulaması](VISUAL.md): V4'te üç portalın sayaçları komşu efekt örtüşmesinden arındırıldı. Fiziksel Android ve canlı yayın yok.
