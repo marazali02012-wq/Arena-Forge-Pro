@@ -49,3 +49,4 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 - M50: KayKit `Rig_Medium_CombatRanged.fbx → Ranged_2H_Aiming` f1–49; ayrı klipten örneklenen iki el ayaz dalgasına uyarlanır (zurna çalma klibi veya yeni 3D gövde değildir). Gerçek tempo ve gerçek yavaşlama ayrı.
 - M51: KayKit `Rig_Medium_CombatRanged.fbx → Ranged_Magic_Raise` f1–64; gerçek sağ el fener ışığını yükseltir, 2D gövde ve eski güçlü atlas korunur. M49 Spellcasting_Long/M50 2H_Aiming ile farklı. Büyük ve küçük gerçek şifa ayrı.
 - M52: KayKit `Rig_Medium_Tools.fbx → Lockpick` f1–91 atölye çekirdeğinde, eski 2D gövde; onarım bronzu ve emici yeşil destek ayrı. Önceki sihir klipleri tekrarı değil.
+- M53: KayKit `Rig_Medium_Tools.fbx → Fishing_Cast` f1–59, buz ipinin atış izi; M52 Lockpick ve M49 yıldırım tekrarı değil. 2D gövde ve eski güçlü kök atlası aynı.

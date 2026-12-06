@@ -1,0 +1,3 @@
+740-0-ally-full PASS kök= [(2, 1.05)] atış= 1 çizim= ['knot', 'thread']
+800-1-enemy-full PASS kök= [(2, 1.05)] atış= 1 çizim= ['knot', 'thread']
+2 eşli kontrol {'steps': 156, 'thread': 18, 'knot': 54}

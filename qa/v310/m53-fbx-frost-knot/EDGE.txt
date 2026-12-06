@@ -1,0 +1,7 @@
+740-0-ally-boss PASS kök= [(2, 0.4725)] atış= 1 çizim= ['knot', 'thread']
+740-0-ally-immune PASS kök= [] atış= 1 çizim= ['thread']
+740-0-ally-gate PASS kök= [] atış= 1 çizim= ['thread']
+740-0-ally-escape PASS kök= [] atış= 1 çizim= ['thread']
+740-0-ally-range PASS kök= [] atış= 1 çizim= ['thread']
+740-0-ally-origin PASS kök= [(2, 1.05)] atış= 1 çizim= ['knot', 'thread']
+6 eşli kontrol {'steps': 324, 'thread': 54, 'knot': 39}
