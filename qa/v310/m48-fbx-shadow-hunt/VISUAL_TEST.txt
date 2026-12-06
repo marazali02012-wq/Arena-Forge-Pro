@@ -1,0 +1,3 @@
+740-0-ally-full PASS hasar= 39 şifa= 17.55 temas= 1 çizim= 9
+800-1-enemy-full PASS hasar= 39 şifa= 17.55 temas= 1 çizim= 9
+2 eşli kontrol {'steps': 156, 'fbx': 40, 'draw': 18, 'drain': 18}

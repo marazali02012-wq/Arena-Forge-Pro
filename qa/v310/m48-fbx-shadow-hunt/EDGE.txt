@@ -1,0 +1,7 @@
+740-0-ally-threshold PASS hasar= 24 şifa= 0 temas= 1 çizim= 9
+740-0-ally-fullhp PASS hasar= 39 şifa= 0 temas= 1 çizim= 9
+740-0-ally-ward PASS hasar= 0 şifa= 0 temas= 1 çizim= 9
+740-0-ally-immune PASS hasar= 0 şifa= 0 temas= 1 çizim= 9
+740-0-ally-escape PASS hasar= 0 şifa= 0 temas= 0 çizim= 0
+740-0-ally-origin PASS hasar= 0 şifa= 0 temas= 0 çizim= 0
+6 eşli kontrol {'steps': 324, 'fbx': 120, 'draw': 36}

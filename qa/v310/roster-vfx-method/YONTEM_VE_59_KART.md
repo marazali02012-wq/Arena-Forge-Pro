@@ -4,7 +4,7 @@
 
 Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** M01–M09 yerel adayları doğrulandı; sıradaki M10 Kızıl Düellocu. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
 
-**Son kontrol: [M47 Orman Ruhu](../m47-fbx-taze-filiz/REPORT.md).** Sırada M48 Gölge Avcı. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
+**Son kontrol: [M48 Gölge Avcı](../m48-fbx-shadow-hunt/REPORT.md).** Sırada M49 Fırtına Bağlayıcı. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
 
 1. Önce eski normal ve özel eylemi gerçek oyun ekranında kaydet: hazırlık, yol, temas; destek için alan/koruma bitişi. Ortak giriş efekti iyi okunuyorsa koru.
 2. Tek fark oynanıştan gelsin: ağır vuruş yer hizasında, mermi yönlü ve ince, alan saldırısı gerçek sınırda, destek görünümü hasar patlamasına benzemesin. Görsel özgün olmalı; her minyonun rolü ve mevcut yeteneğine bağlanır.
@@ -62,7 +62,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M45 | Ruh Çağırıcı | cast | Ruh Askerleri | [Taunt FBX, gerçek 0/1/2 doğuş, 40 eşli kontrol](../m45-fbx-spirit-host/REPORT.md) |
 | M46 | Zehirci | cast | Zehir Şişesi | [Use_Item FBX, tek şişe ve gerçek zehir; 50 eşli kontrol](../m46-fbx-poison-flask/REPORT.md) |
 | M47 | Orman Ruhu | punch | Taze Filiz | [Farm_PlantSeed FBX, gerçek şifa ve yavaşlatma; 56 eşli kontrol](../m47-fbx-taze-filiz/REPORT.md) |
-| M48 | Gölge Avcı | stab | Yaranın Peşinde | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M48 | Gölge Avcı | stab | Yaranın Peşinde | [Sword_Regular_C FBX, gerçek kesik ve can çalma; 48 eşli kontrol](../m48-fbx-shadow-hunt/REPORT.md) |
 | M49 | Fırtına Bağlayıcı | cast | Zincir Yıldırım | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M50 | Buz Zurnacısı | cast | Ayaz Ezgisi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M51 | Kar Fenercisi | cast | Kar Feneri | Yalnız tanım eşlendi; gerçek görsel denetim bekler |

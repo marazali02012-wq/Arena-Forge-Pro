@@ -1,0 +1,14 @@
+# Arena Forge Pro V310 · M48 Gölge Avcı / Yaranın Peşinde
+
+Yalnız `experiment/v310-simple-fx-cleanup`. Önceki M47 commit `63b907bc82e19bd7d814d5c2ba145c1ec639a55d` / HTML SHA256 `cdd432f8f82e819c52cf7a22aa84887f5ca5b4f7ce6125257a9b7ea9e85b2f44`; son M48 V2 SHA256 `01d9860a6c69a4b4ab23c16e1a3dab69f929518641d9ac2b81188d81f6f3db65`. Üretim tabanı `restart/v310-original-baseline` `e19bc23033c7a80d22f2b4ec084283a6674b4b91` korunur. Önceki koridor denetimi zaten var, yeniden değiştirilmedi.
+
+## Görsel ve neden
+Stok aynı hedef çevresinde ortak mor elips ve üç düz çizgi kullanıyordu. Yeni aday mevcut atılma olayı üzerinden ince katlı gölge izi, yalnız gerçek hasarda hedefte kısa kesik ve sadece **gerçek HP artışında** saldırgana dönen yakut kıvılcımı çiziyor. Hasarsız bağışık/kalkanlı gerçek hareket, yanıltıcı kesik veya şifa olmadan kalır. Yetenek adı, 2D minyon, kılıç silüeti, normal saldırı, ayak konumu, sahaya giriş, ölüm ve ağ verisi değiştirilmedi. Ağdan gelen olayda yerel hasar/şifa kanıtı yoksa orijinal çizim güvenli dönüş olarak kalır. V1'deki katmanlı desen fazla katıydı, V2 daha ince, başı sönümlü ve yumuşak ton geçişli; mevcut yazı yerleşimi geri alındı. Gölge kıvrımının merkezi derinlikli iki yüzü Canvas'a yansıtılır; tam karakter/oyun 3D değildir. [Riot VFX](https://www.riotgames.com/en/artedu/visual-effects) okunurluk referansı, varlık kopyalanmadı.
+
+## FBX
+[Quaternius Universal Animation Library 2, CC0](https://quaternius.com/packs/universalanimationlibrary2.html). Kaynak `UAL2.fbx`: `d26d0e9f4a202d473194c056045143095a605a53ba1d823ef24055be4b86851d`. Blender 4.3.2 ile `Sword_Regular_C` f1–61, 30 FPS. El ve pelvis örnekleri eski 2D bilek dinlenme konumlarına (64,145 / 198,150) uyarlandı. Kök hareketi oyuna yazılmadı. M17'nin Sword_Regular_Combo, M47'nin tohum hareketi tekrarlanmadı.
+
+## Test ve geri dönüş
+**48 eşli vaka / 3.600 eş motor adımı (40 mekanik, 2 video, 6 çizimli uç vaka)**. İki takım, üç koridor, 740×360 ve 800×360. 22 saldırı gücünde düşük canlı hedefe 39 hasar ve 17,55 gerçek şifa; tam %40'ta 24 hasar, şifa yok. Tam canlı avcıya kıvılcım yok, bağışıklık ve emilmede sahte kesik yok. [Mekanik](MECHANICS.txt), [video sahneleri](VISUAL_TEST.txt), [çizimli uç durum](EDGE.txt), [oyun karesi](IMPACT.jpg). Video SHA256 `d28ef2462f070951e197af4e6aeb224fd2099830a8c61e93b401399e86af4ebf`. Fiziksel Android, FPS, canlı, tam maç yok. Ana dal ve Play değişmedi. Geri dönüş: M47 zinciri. Sırada M49 Fırtına Bağlayıcı.
+
+Kayıt: Önceki motor, hazırlık kilitlendikten sonra aynı koridorda mesafe açan hedefi ve kalkan emilimi olmayan bariyer-fixture birimini vurabiliyor. İkisi de tabanla birebir; bu görsel işte hedefleme değiştirilmedi. Karşılaştırıcı, test varsayımı yerine ölçülen tabanı esas alır. 100 kare / 5,00 sn H264, tam decode ve kronolojik görsel kontrol.
