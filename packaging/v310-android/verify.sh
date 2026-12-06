@@ -33,7 +33,8 @@ for f,path in ((apk,'assets/www/index.html'),(aab,'base/assets/www/index.html'))
  zout.append({'file':f.name,'bytes':f.stat().st_size,'sha256':H(f.read_bytes())})
 a=Path('evidence/apk-manifest.txt').read_text()
 assert "package: name='com.arenaforgepro.game.v310test' versionCode='310' versionName='3.60.310-test'" in a,a[:250]
-assert "sdkVersion:'24'" in a and "targetSdkVersion:'36'" in a
+assert "minSdkVersion:'24'" in a and "targetSdkVersion:'36'" in a
+assert "application-label:'Arena Forge Pro V310 Test'" in a
 assert "launchable-activity: name='com.arenaforgepro.game.GameActivity'" in a
 ns='{http://schemas.android.com/apk/res/android}'
 m=E.parse('evidence/aab-manifest.xml').getroot()
