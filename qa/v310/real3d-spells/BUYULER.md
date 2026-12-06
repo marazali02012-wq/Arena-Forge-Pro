@@ -28,6 +28,8 @@ Yalnız kahraman büyüleri (AF334). Modlar, karakter/minyon animasyonu, ortak d
 | Gölgeli Kudret | `al_dark` | [Teknik olarak doğrulanan 3B gölge parçaları](shadow-might/REPORT.md) |
 | Gece Kanadı | `al_blades` | [Teknik olarak doğrulanan 3B kartal uçuşu ve ilk isabet](night-wing/REPORT.md) |
 | Karanlık Boynuz | `al_drain` | [Teknik olarak doğrulanan 3B gergedan hücumu](dusk-horn/REPORT.md) |
-| Karanlık Yankı | `al_death` | Gerçek 3B denetimi açık |
+| Karanlık Yankı | `al_death` | [Teknik olarak doğrulanan 3B yankı mührü ve doğuş kapısı](dark-echo/REPORT.md) |
 
 Ortak çizim güvenliği: [Aynı karede kesinti ve 2B geri dönüş](frame-fallback/REPORT.md) (yeni büyü sayılmaz).
+
+**Test dalı özeti:** Beş kahramanın 25/25 büyü efekti teknik olarak doğrulandı. Bu kayıt ürün dalı birleşimi, fiziksel Android testi veya Google Play yayını değildir.

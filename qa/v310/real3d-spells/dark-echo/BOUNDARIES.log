@@ -1,0 +1,26 @@
+enemy-1-7-740-dual native units 2 lanes [0, 2]
+enemy-1-7-740-unused no birth without consumed token
+ally-0-7-740-one-slot native units 1 lanes [1]
+ally-1-7-740-cross native units 2 lanes [0, 1]
+enemy-0-7-740-duplicate native units 2 lanes [1, 2]
+ally-0-7-800-shared-hit native units 2 lanes [1, 2]
+ally-1-7-800-no-portal native units 2 lanes [0, 2]
+ally-2-7-800-cap native units 0 lanes []
+enemy-1-4-800-blocked no birth without consumed token
+ally-0-1-800-foreign no birth without consumed token
+enemy-0-7-800-early native units 2 lanes [1, 2]
+ally-2-7-800-natural native units 2 lanes [0, 1]
+ally-2-4-800-refresh native units 1 lanes [0]
+enemy-1-7-740-dual native units 2 lanes [0, 2]
+enemy-1-7-740-unused no birth without consumed token
+ally-0-7-740-one-slot native units 1 lanes [1]
+ally-1-7-740-cross native units 2 lanes [0, 1]
+enemy-0-7-740-duplicate native units 2 lanes [1, 2]
+ally-0-7-800-shared-hit native units 2 lanes [1, 2]
+ally-1-7-800-no-portal native units 2 lanes [0, 2]
+ally-2-7-800-cap native units 0 lanes []
+enemy-1-4-800-blocked no birth without consumed token
+ally-0-1-800-foreign no birth without consumed token
+enemy-0-7-800-early native units 2 lanes [1, 2]
+ally-2-7-800-natural native units 2 lanes [0, 1]
+ally-2-4-800-refresh native units 1 lanes [0]
