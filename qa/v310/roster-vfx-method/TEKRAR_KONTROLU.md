@@ -35,3 +35,5 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 - M41: Quaternius `UAL1_Standard.fbx` → `Spell_Simple_Enter` f1–17, `Spell_Simple_Shoot` f1–16 ve `Spell_Simple_Exit` f1–14. Üç gerçek klipten bilekler, eski 2D gövde ve asa korunarak eşlendi. KayKit M39 kısa ve M40 uzun klipleri kullanılmadı; normal saldırı korunur.
 
 - M42: `Rig_Medium_Special.fbx → EXPERIMENTAL_Medium_Transform` f1–31. Gölge küresinde bilek eğrileri, mevcut 2D görüntü/asa; M39 kısa ve M40 uzun büyü klipleri ve M41 UAL1 hareketleri ayrı.
+
+- M43: `Rig_Medium_Simulation.fbx → Cheering` f1–51. Asayı ve serbest kolu kaldırma, orijinal 2D üst gövde; M41 Üç UAL1 Spell ve M42 Transform kullanılmadı.

@@ -4,7 +4,7 @@
 
 Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** M01–M09 yerel adayları doğrulandı; sıradaki M10 Kızıl Düellocu. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
 
-**Son kontrol: [M42 Gece Büyücüsü](../m42-fbx-night/REPORT.md).** Sırada M43 Işık Şifacısı. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
+**Son kontrol: [M43 Işık Şifacısı](../m43-fbx-first-light/REPORT.md).** Sırada M44 Nekromancı. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
 
 1. Önce eski normal ve özel eylemi gerçek oyun ekranında kaydet: hazırlık, yol, temas; destek için alan/koruma bitişi. Ortak giriş efekti iyi okunuyorsa koru.
 2. Tek fark oynanıştan gelsin: ağır vuruş yer hizasında, mermi yönlü ve ince, alan saldırısı gerçek sınırda, destek görünümü hasar patlamasına benzemesin. Görsel özgün olmalı; her minyonun rolü ve mevcut yeteneğine bağlanır.
@@ -57,7 +57,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M40 | Mavi Büyücü | cast | İkiz Kıvılcım | [Spellcasting Long FBX, iki ayrı kıvılcım ve 60 eşli test](../m40-fbx-twin-sparks/REPORT.md) |
 | M41 | Ateş Büyücüsü | cast | Kor Çemberi | [UAL1 Enter/Shoot/Exit, gerçek sınır uyarısı, kuvvetli mevcut #4, yerel iki takım videosu](../m41-fbx-kor-cemberi/REPORT.md) |
 | M42 | Gece Büyücüsü | cast | Kesilen Soluk | [Transform FBX, ayrı yavaşlama/kırılganlık; 52 eşli kontrol](../m42-fbx-night/REPORT.md) |
-| M43 | Işık Şifacısı | cast | İlk Işık | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M43 | Işık Şifacısı | cast | İlk Işık | [Cheering FBX, gerçek iyileştirme ve arındırma; 50 eşli kontrol](../m43-fbx-first-light/REPORT.md) |
 | M44 | Nekromancı | cast | Ruh Payı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M45 | Ruh Çağırıcı | cast | Ruh Askerleri | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M46 | Zehirci | cast | Zehir Şişesi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |

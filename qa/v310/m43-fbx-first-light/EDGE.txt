@@ -1,0 +1,7 @@
+740-0-ally-stun PASS {} görsel: []
+740-0-ally-nopoison PASS {10: 270, 11: 90} görsel: [(10, 'heal', 270), (11, 'splash', 90)]
+740-0-ally-burnonly PASS {10: 270, 11: 90} görsel: [(10, 'clean', 'burn'), (10, 'heal', 270), (11, 'splash', 90)]
+740-0-ally-splashcap PASS {10: 270, 11: 6} görsel: [(10, 'clean', 'poison'), (10, 'heal', 270), (11, 'splash', 6)]
+740-0-ally-escape PASS {} görsel: []
+740-0-ally-fullbefore PASS {11: 90} görsel: [(10, 'clean', 'poison'), (11, 'splash', 90)]
+6 eşli kontrol {'steps': 360, 'pose': 125, 'splash': 64, 'heal': 48, 'clean': 39}
