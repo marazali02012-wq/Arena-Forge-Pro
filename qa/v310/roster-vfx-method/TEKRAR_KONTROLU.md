@@ -37,3 +37,5 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 - M42: `Rig_Medium_Special.fbx → EXPERIMENTAL_Medium_Transform` f1–31. Gölge küresinde bilek eğrileri, mevcut 2D görüntü/asa; M39 kısa ve M40 uzun büyü klipleri ve M41 UAL1 hareketleri ayrı.
 
 - M43: `Rig_Medium_Simulation.fbx → Cheering` f1–51. Asayı ve serbest kolu kaldırma, orijinal 2D üst gövde; M41 Üç UAL1 Spell ve M42 Transform kullanılmadı.
+
+- M44: `Rig_Medium_Special.fbx → Skeletons_Awaken_Standing` f1–31. Çekim ve orijinal 2D Nekromancı bilekleri; M42 Transform ve M43 Cheering ayrı klipler. Ölüm/mezar ve normal atış değişmedi.

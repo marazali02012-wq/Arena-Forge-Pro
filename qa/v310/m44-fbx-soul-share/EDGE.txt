@@ -1,0 +1,7 @@
+740-0-ally-stun PASS {} çağırma: False işaret: []
+740-0-ally-expire PASS {} çağırma: False işaret: ['flight']
+740-0-ally-claimed PASS {} çağırma: False işaret: ['flight']
+740-0-ally-outofrange PASS {} çağırma: False işaret: ['flight']
+740-0-ally-bossdead PASS {} çağırma: False işaret: []
+740-0-ally-summoncap PASS {} çağırma: True işaret: ['flight']
+6 eşli kontrol {'steps': 432, 'pose': 100, 'flight': 12}
