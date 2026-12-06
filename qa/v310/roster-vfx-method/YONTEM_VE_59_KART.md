@@ -4,7 +4,7 @@
 
 Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** M01–M09 yerel adayları doğrulandı; sıradaki M10 Kızıl Düellocu. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
 
-**Son kontrol: [M34 Mühendis Nişancı](../m34-fbx-pierce/REPORT.md).** Sırada M35 Savaş Mühendisi. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
+**Son kontrol: [M35 Savaş Mühendisi](../m35-fbx-blast/REPORT.md).** Sırada M36 Alev Silahçısı. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
 
 1. Önce eski normal ve özel eylemi gerçek oyun ekranında kaydet: hazırlık, yol, temas; destek için alan/koruma bitişi. Ortak giriş efekti iyi okunuyorsa koru.
 2. Tek fark oynanıştan gelsin: ağır vuruş yer hizasında, mermi yönlü ve ince, alan saldırısı gerçek sınırda, destek görünümü hasar patlamasına benzemesin. Görsel özgün olmalı; her minyonun rolü ve mevcut yeteneğine bağlanır.
@@ -49,7 +49,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M32 | Keşifçi | bow | İz Oku | [FBX Bow Draw/Release, yalnız gerçek isabette işaret, iki takımın kanıtı](../m32-fbx-scout/REPORT.md) |
 | M33 | Arbaletçi | bow | Çifte Nişan | [FBX 2H Shoot, iki ayrı temas ve gerçek itme, 42 eşli test](../m33-fbx-arbalet/REPORT.md) |
 | M34 | Mühendis Nişancı | bullet | Zırh Delen Mermi | [FBX 1H Shoot, zırh/bağışıklık görsel ayrımı, 40 eşli test](../m34-fbx-pierce/REPORT.md) |
-| M35 | Savaş Mühendisi | shell | Patlayıcı Mermi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M35 | Savaş Mühendisi | shell | Patlayıcı Mermi | [Aiming ve Reload FBX, gerçek iniş alanı, 38 eşli test](../m35-fbx-blast/REPORT.md) |
 | M36 | Alev Silahçısı | cast | Köz Yelpazesi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M37 | El Arabalı Topçu | shell | Ağır Top Atışı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M38 | Donuk Mızrakçı | thrust | Delen Buz Mızrağı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
