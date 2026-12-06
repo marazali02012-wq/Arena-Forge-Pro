@@ -104,4 +104,7 @@ M59 sonrası: [oyun geneli yeniden denetim ve gerçek büyü/ayak testleri](../s
 - [Yerel aday ve görsel kanıt](../spell-portal-rebound/REPORT.md): onaylı portal darbesi değişmedi. Yalnız gerçek büyü yanmasına bağlı özgün 3B kor; ortak yanma işareti diğer kaynaklarda korunur. Can Külleşmesi ayrı denetlendi.
 
 ### Can Külleşmesi: minyon silüetini koruyan sürme efekti
-- [Yerel aday ve görsel kanıt](../spell-soul-ash/REPORT.md): ilk mor mühür aynı; süreli aşamada minyonun yanına yerleşen özgün 3B kül parçaları. Özgün can eşiği ve süre korundu. Sırada Kızıl Kuyruk meteorunun kalıcı durum okuması.
+- [Yerel aday ve görsel kanıt](../spell-soul-ash/REPORT.md): ilk mor mühür aynı; süreli aşamada minyonun yanına yerleşen özgün 3B kül parçaları. Özgün can eşiği ve süre korundu. Kızıl Kuyruk meteorunun kalıcı durum okuması ayrı denetlendi.
+
+### Kızıl Kuyruk: gerçek meteor yanması
+- [Yerel aday ve görsel kanıt](../spell-meteor-cinders/REPORT.md): eski meteor inişi ve çarpması aynı; Sv4+ yerleşik gerçek yanma, etkilenen minyonun yanında özgün 3B meteor kırıntıları. Sabit alan veya yeni hasar yok. Sırada Kor Yemini'nin gerçek güçlendirme görseli.
