@@ -1,0 +1,13 @@
+# M38 Donuk Mızrakçı · Delen Buz Mızrağı
+Arena Forge Pro V310 deney dalı `experiment/v310-simple-fx-cleanup`. M37 tabanı `ebd798b7bdd46bea51430d9284866a6e5d3157fd` / HTML `7474d7a14db80c9194f91f65aa641f8357c30103d88cb5c38dc3fe74cabb7d10`. V2 exact SHA256 `4a0bea9bc629b41015d2479c98770365f33c04fcd12c1bcda14eec4b4eec289a`.
+
+## Neden ve çözüm
+Orijinal #19 tek güçlü mızrak ve #32 birinci hedefte güçlü mavi buz. İkinci hedefin hasar sayısı vardır ama ayrı temas silüeti yoktur. Birinciyi veya uçuşu yeniden çizmek yerine gerçek gecikmeli ikinci temas anında dar, yeşil buz kırıntısı ve kısa parıltı eklendi. Gerçek HP kaybı veya gerçekten emilen kalkan yoksa yeni çizim yok. İkinci kare başka koridora giderse/menzilden çıkar veya geri kaçarsa sahte efekt yok. Atıcının sonradan düşmesi mevcut motorun gerçek isabetini iptal etmiyorsa görsel kalır; yeni savaşta eski görsel temizlenir. Yeni mızrak veya hasar olayı oluşturulmadı; olaylar ve ilk efekt birebir. Canlı ağ eşi test edilmedi.
+
+## FBX ve 2D sınırı
+[KayKit Character Animations 1.1, CC0](https://kaylousberg.com/game-assets/character-animations), `Rig_Medium_General.fbx` SHA256 `0a3420d6cbbf00694e625d84e55c2afbf0a7284c4280c46642f62f066dbd3950`. Blender 4.3.2, 30 FPS; gerçek `Throw` f1–42, M21'in Quaternius OverhandThrow'u veya M37'nin Hit_A klibi kullanılmadı. Alt piksel bandı ve ayak hareketi eski 8 kareli 2D atlastan, üst gövdenin eğrisi klibin göğüs/kalça/sağ bilek örneklerinden. Hazırlık, fırlatma, toparlanmaya dağıtıldı; 3D karakter veya el rig'i eklenmedi. [Riot VFX](https://www.riotgames.com/en/artedu/visual-effects) okunabilir ikinci temas için kaynak; varlık kopyası yok.
+
+## Test
+- 740×360 ve 800×360 Chromium, iki takım ve üç koridor. 23, sonra 15 HP; gözlenen gecikme .12 saniye (motor gecikmesi .10, 40 ms adım), tek mızrak. Kaybolan hedef, hat dışına çıkma, arkaya geçme, bağışıklık, gerçekten emilen kalkan ve kaynak düşmesi. [Mekanik](MECHANICS.txt), [tam çizim](VISUAL_TEST.txt), [gecikmeli temas sınırları](EDGE.txt) ve [yakın çekim](IMPACT.jpg).
+- Ana/aktif ürün dalı, canlı ve Play değişmedi. Android/FPS kabulü yok. Geri dönüş için M37'de bitir. Sırada M39 Büyücü.
+- **56 eşli vaka, 3.420 birebir motor adımı.** 42 mekanik, 2 tam video ve 12 tam çizimli kenar vaka. Çizimli ve çizimsiz ilk çapraz deneme, aynı birimlerin çizim sırasını değiştirdiği için elendi; iki tarafı da tam çizimli tekrar koşuda tüm iz birebir. Kaynak düşerken 15 gerçek hasar oluştuğunda ikinci temas kaldı. İki takımın 130 kare/6,50 sn gerçek Canvas videosu baştan sona decode edildi ve yakın sahneler incelendi; SHA256 `7f36a92eaf30c06bd93c5578d5ecdd992fc0a7140c6b77e8016eef9d7fa1121a`.

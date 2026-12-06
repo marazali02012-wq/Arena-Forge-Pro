@@ -1,0 +1,13 @@
+740-0-ally-lost [(6, 23, 0, 10.839999999999982)] contact_frames 0
+740-1-enemy-lost [(6, 23, 0, 10.839999999999982)] contact_frames 0
+740-0-ally-outside [(6, 23, 0, 10.839999999999982)] contact_frames 0
+740-1-enemy-outside [(6, 23, 0, 10.839999999999982)] contact_frames 0
+740-0-ally-behind [(6, 23, 0, 10.839999999999982)] contact_frames 0
+740-1-enemy-behind [(6, 23, 0, 10.839999999999982)] contact_frames 0
+740-0-ally-immune2 [(6, 23, 0, 10.839999999999982), (5, 0, 0, 10.95999999999998)] contact_frames 0
+740-1-enemy-immune2 [(6, 23, 0, 10.839999999999982), (5, 0, 0, 10.95999999999998)] contact_frames 0
+740-0-ally-shield2 [(6, 23, 0, 10.839999999999982), (5, 0, 15.120000000000005, 10.95999999999998)] contact_frames 8
+740-1-enemy-shield2 [(6, 23, 0, 10.839999999999982), (5, 0, 15.120000000000005, 10.95999999999998)] contact_frames 8
+740-0-ally-sourceDead [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 8
+740-1-enemy-sourceDead [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 8
+12 paired cases; 720 identical ticks

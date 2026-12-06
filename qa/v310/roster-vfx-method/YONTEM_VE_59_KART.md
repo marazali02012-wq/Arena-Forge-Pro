@@ -4,7 +4,7 @@
 
 Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** M01–M09 yerel adayları doğrulandı; sıradaki M10 Kızıl Düellocu. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
 
-**Son kontrol: [M37 El Arabalı Topçu](../m37-fbx-cart/REPORT.md).** Sırada M38 Donuk Mızrakçı. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
+**Son kontrol: [M38 Donuk Mızrakçı](../m38-fbx-frost-spear/REPORT.md).** Sırada M39 Büyücü. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
 
 1. Önce eski normal ve özel eylemi gerçek oyun ekranında kaydet: hazırlık, yol, temas; destek için alan/koruma bitişi. Ortak giriş efekti iyi okunuyorsa koru.
 2. Tek fark oynanıştan gelsin: ağır vuruş yer hizasında, mermi yönlü ve ince, alan saldırısı gerçek sınırda, destek görünümü hasar patlamasına benzemesin. Görsel özgün olmalı; her minyonun rolü ve mevcut yeteneğine bağlanır.
@@ -52,7 +52,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M35 | Savaş Mühendisi | shell | Patlayıcı Mermi | [Aiming ve Reload FBX, gerçek iniş alanı, 38 eşli test](../m35-fbx-blast/REPORT.md) |
 | M36 | Alev Silahçısı | cast | Köz Yelpazesi | [Sürekli atış FBX, gerçek yanma ile köz, 48 eşli test](../m36-fbx-ember/REPORT.md) |
 | M37 | El Arabalı Topçu | shell | Ağır Top Atışı | [2D atlas üst gövdeye Hit_A FBX eğrisi, tek mermi, 38 eşli test](../m37-fbx-cart/REPORT.md) |
-| M38 | Donuk Mızrakçı | thrust | Delen Buz Mızrağı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M38 | Donuk Mızrakçı | thrust | Delen Buz Mızrağı | [2D atlas + Throw FBX eğrisi, ikinci isabet, 56 eşli test](../m38-fbx-frost-spear/REPORT.md) |
 | M39 | Büyücü | cast | Büyü Mührü | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M40 | Mavi Büyücü | cast | İkiz Kıvılcım | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M41 | Ateş Büyücüsü | cast | Kor Çemberi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |

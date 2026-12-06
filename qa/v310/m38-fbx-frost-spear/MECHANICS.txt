@@ -1,0 +1,43 @@
+740-0-ally-full [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+740-0-enemy-full [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+740-1-ally-full [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+740-1-enemy-full [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+740-2-ally-full [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+740-2-enemy-full [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+800-1-ally-full [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+800-1-enemy-full [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+740-0-ally-normal [] contact_frames 0
+740-1-enemy-normal [] contact_frames 0
+740-2-ally-normal [] contact_frames 0
+800-1-enemy-normal [] contact_frames 0
+740-0-ally-lite [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+740-1-enemy-lite [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+740-2-ally-lite [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+800-1-enemy-lite [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+740-0-ally-move [] contact_frames 0
+740-1-enemy-move [] contact_frames 0
+740-0-ally-absent [] contact_frames 0
+740-1-enemy-absent [] contact_frames 0
+740-0-ally-stun [] contact_frames 0
+740-1-enemy-stun [] contact_frames 0
+740-0-ally-ward [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+740-1-enemy-ward [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+740-0-ally-immune [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+740-1-enemy-immune [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+740-0-ally-barrier [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+740-1-enemy-barrier [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+740-0-ally-death [] contact_frames 0
+740-1-enemy-death [] contact_frames 0
+740-0-ally-lost [(6, 23, 0, 10.839999999999982)] contact_frames 0
+740-1-enemy-lost [(6, 23, 0, 10.839999999999982)] contact_frames 0
+740-0-ally-outside [(6, 23, 0, 10.839999999999982)] contact_frames 0
+740-1-enemy-outside [(6, 23, 0, 10.839999999999982)] contact_frames 0
+740-0-ally-behind [(6, 23, 0, 10.839999999999982)] contact_frames 0
+740-1-enemy-behind [(6, 23, 0, 10.839999999999982)] contact_frames 0
+740-0-ally-immune2 [(6, 23, 0, 10.839999999999982), (5, 0, 0, 10.95999999999998)] contact_frames 0
+740-1-enemy-immune2 [(6, 23, 0, 10.839999999999982), (5, 0, 0, 10.95999999999998)] contact_frames 0
+740-0-ally-shield2 [(6, 23, 0, 10.839999999999982), (5, 0, 15.120000000000005, 10.95999999999998)] contact_frames 0
+740-1-enemy-shield2 [(6, 23, 0, 10.839999999999982), (5, 0, 15.120000000000005, 10.95999999999998)] contact_frames 0
+740-0-ally-sourceDead [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+740-1-enemy-sourceDead [(6, 23, 0, 10.839999999999982), (5, 15, 0, 10.95999999999998)] contact_frames 0
+42 paired cases; 2520 identical ticks

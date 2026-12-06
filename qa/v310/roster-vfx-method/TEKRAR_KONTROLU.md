@@ -28,3 +28,4 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 - M35: `Rig_Medium_CombatRanged.fbx` → `Ranged_2H_Aiming` ve `Ranged_2H_Reload` f1–49. M33 2H Shoot ve M34 1H Shoot aynı dosyanın farklı klipleri. Normal animasyon korunur.
 - M36: `Rig_Medium_CombatRanged.fbx` → `Ranged_2H_Shooting` f1–33 (sürekli klip). M33 `Ranged_2H_Shoot` tek klip, M35 Aiming/Reload ayrı. Normal animasyon korunur.
 - M37: `Rig_Large_General.fbx` → `Hit_A` f1–22 üst atlas bandında geri tepme; 3D model veya kol iskeleti aktarılmadı. M35/M36 menzilli klipleri tekrar edilmedi. Tekerlek ve ayak bandı aynen durur.
+- M38: `Rig_Medium_General.fbx` → `Throw` f1–42; mevcut 2D atlasın üst bandında. M21 Quaternius `OverhandThrow` ve M37 `Hit_A` farklı. Normal ve tek özel mızrak korunur.
