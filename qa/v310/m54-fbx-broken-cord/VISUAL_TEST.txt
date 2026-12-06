@@ -1,0 +1,3 @@
+740-0-ally-full PASS çekiş= [(2, 0.063)] gecikme= [0.32] çizim= ['cast', 'pull']
+800-1-enemy-full PASS çekiş= [(2, 0.063)] gecikme= [0.32] çizim= ['cast', 'pull']
+2 eşli kontrol {'steps': 156, 'cast': 18, 'pull': 16}

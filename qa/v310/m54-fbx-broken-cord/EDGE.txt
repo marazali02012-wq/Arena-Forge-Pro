@@ -1,0 +1,7 @@
+740-0-ally-boss PASS çekiş= [(3, 0.063)] gecikme= [0.32] çizim= ['cast', 'pull']
+740-0-ally-gate PASS çekiş= [] gecikme= [] çizim= ['cast']
+740-0-ally-escape PASS çekiş= [] gecikme= [] çizim= ['cast']
+740-0-ally-origin PASS çekiş= [] gecikme= [] çizim= ['cast']
+740-0-ally-midEscape PASS çekiş= [(2, 0.063)] gecikme= [] çizim= ['cast', 'pull']
+740-0-ally-midStun PASS çekiş= [(2, 0.063)] gecikme= [] çizim= ['cast', 'pull']
+6 eşli kontrol {'steps': 324, 'cast': 54, 'pull': 14}
