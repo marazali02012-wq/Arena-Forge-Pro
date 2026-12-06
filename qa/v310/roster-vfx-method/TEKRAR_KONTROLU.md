@@ -55,3 +55,5 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 - M55: KayKit `Rig_Medium_General.fbx → Interact` f1–40, saatin eldeki çekirdeğinin yönü ve yeri. M38 Throw ve M46 Use_Item aynı paketin başka klipleri. Orijinal 2D gövde değiştirilmedi.
 
 - M56: KayKit `Rig_Medium_Tools.fbx → Working_B` f8–22, davul tokmağına tek vuruş eğrisi; M54 Fishing_Tug ve M55 Interact tekrar edilmedi. 2D mantar çizimi ve güçlü mor sporu aynı.
+
+- M57: KayKit `Rig_Medium_CombatRanged.fbx → Ranged_1H_Reload` f1–29, sağ bilekten pervanenin açılışı; önceki 2H Reload, 1H Shoot, Working_B ve Interact klipleri ayrı. Yalnız onaylı saptırmanın sedef kırıntıları.

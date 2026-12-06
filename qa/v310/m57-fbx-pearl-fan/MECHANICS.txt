@@ -1,0 +1,2 @@
+38 eşli Chromium koşusu / 4560 eşli oyun adımı; {'full': 8, 'normal': 4, 'lite': 4, 'magic': 2, 'pre': 2, 'move': 2, 'melee': 2, 'stun': 2, 'leave': 2, 'gateAtOpen': 2, 'noShooter': 2, 'range': 2, 'windStun': 2, 'death': 2}
+Ek görseller çıkarılınca kayıtlı mermiler, gerçek isabetler, can, beklemeler ve yerleşik efekt olayları birebir.
