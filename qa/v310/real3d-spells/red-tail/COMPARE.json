@@ -1,0 +1,32 @@
+{
+  "paired_cases": 60,
+  "paired_ticks": 7200,
+  "paired_renders": 2966,
+  "same_legacy_explosion_draws": 820,
+  "new_composites": 1294,
+  "original_flight_removals": 886,
+  "aim_equal_renders": 886,
+  "aim_unequal_renders": 0,
+  "preview_pixels": {
+    "normal:5": 8210,
+    "normal:11": 12123,
+    "normal:14": 11869,
+    "normal:20": 781,
+    "normal:32": 0,
+    "normal:72": 0,
+    "low:5": 7631,
+    "low:11": 10824,
+    "low:14": 9695,
+    "low:20": 242,
+    "low:32": 0,
+    "low:72": 0
+  },
+  "captured_fallback_trace_lengths": [
+    95,
+    95,
+    56
+  ],
+  "no_webgl_legacy_visual_fallback": true,
+  "context_loss_recovered": true,
+  "unchanged_previous_three_spells": true
+}

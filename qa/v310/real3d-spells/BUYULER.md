@@ -4,9 +4,9 @@ Yalnız kahraman büyüleri (AF334). Modlar, karakter/minyon animasyonu, ortak d
 
 | Büyü | Kod | Durum |
 |---|---|---|
-| Kızıl Kuyruk | `ru_lava` | Sırada; eski atlas deneyi kabul değil |
+| Kızıl Kuyruk | `ru_lava` | [Teknik olarak doğrulanan 3B meteor ve alev kuyruğu](red-tail/REPORT.md) |
 | Kor Yemini | `ru_spirit` | [Teknik olarak doğrulanan 3B korlar](ember-oath/REPORT.md) |
-| Kül Çemberi | `ru_wall` | Gerçek 3B denetimi açık |
+| Kül Çemberi | `ru_wall` | Sırada; eski atlas deneyi kabul değil |
 | Alev Geri Tepmesi | `ru_wave` | Gerçek 3B denetimi açık |
 | Can Külleşmesi | `ru_ash` | Gerçek 3B denetimi açık |
 | Fırtına Tokmağı | `va_bolt` | [Teknik olarak doğrulanan 3B metal tokmak](storm-hammer/REPORT.md) |

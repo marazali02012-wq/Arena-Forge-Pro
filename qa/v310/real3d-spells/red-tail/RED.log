@@ -1,0 +1,12 @@
+AssertionError [ERR_ASSERTION]: {"key":"ally-1-7-740-preview","i":0,"n":1,"crest":[],"now":10.04}
+
+0 !== 1
+
+    at test.cjs:162:63 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: 1,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
