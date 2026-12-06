@@ -1,0 +1,2 @@
+2 eşli Chromium koşusu / 192 eşli oyun adımı; {'full': 2}
+Dünya/HUD etkileri hariç tüm kaydedilen motor durumu ve yerleşik olaylar birebir.

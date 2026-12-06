@@ -1,0 +1,2 @@
+48 eşli Chromium koşusu / 4608 eşli oyun adımı; {'full': 8, 'normal': 4, 'lite': 4, 'boss': 2, 'immune': 2, 'gate': 2, 'barrier': 2, 'escape': 2, 'range': 2, 'dies': 2, 'origin': 2, 'empty': 2, 'stun': 2, 'death': 2, 'enter': 2, 'reenter': 2, 'midDeath': 2, 'cap': 2, 'capacity': 2}
+Dünya/HUD etkileri hariç tüm kaydedilen motor durumu ve yerleşik olaylar birebir.

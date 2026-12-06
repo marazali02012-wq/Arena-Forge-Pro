@@ -1,0 +1,2 @@
+8 eşli Chromium koşusu / 768 eşli oyun adımı; {'boss': 1, 'immune': 1, 'gate': 1, 'escape': 1, 'enter': 1, 'reenter': 1, 'cap': 1, 'capacity': 1}
+Dünya/HUD etkileri hariç tüm kaydedilen motor durumu ve yerleşik olaylar birebir.

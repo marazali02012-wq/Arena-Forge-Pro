@@ -4,7 +4,7 @@
 
 Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** M01–M09 yerel adayları doğrulandı; sıradaki M10 Kızıl Düellocu. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
 
-**Son kontrol: [M54 Kırık Kuklacı](../m54-fbx-broken-cord/REPORT.md).** Sırada M55 Kırık Saat Efendisi. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
+**Son kontrol: [M55 Kırık Saat Efendisi](../m55-fbx-clock-field/REPORT.md).** Sırada M56 Mantar Davulcusu. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
 
 1. Önce eski normal ve özel eylemi gerçek oyun ekranında kaydet: hazırlık, yol, temas; destek için alan/koruma bitişi. Ortak giriş efekti iyi okunuyorsa koru.
 2. Tek fark oynanıştan gelsin: ağır vuruş yer hizasında, mermi yönlü ve ince, alan saldırısı gerçek sınırda, destek görünümü hasar patlamasına benzemesin. Görsel özgün olmalı; her minyonun rolü ve mevcut yeteneğine bağlanır.
@@ -69,7 +69,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M52 | Kapı Ustası | slash | Kapı Tamiri | [Lockpick FBX, gerçek portal onarımı ve kalkan; 48 eşli kontrol](../m52-fbx-gate-repair/REPORT.md) |
 | M53 | Kırağı Dokuyucusu | cast | Kırağı Düğümü | [Fishing_Cast FBX, gerçek buz ipi ve kök; 46 eşli kontrol](../m53-fbx-frost-knot/REPORT.md) |
 | M54 | Kırık Kuklacı | cast | Kırık İp | [Fishing_Tug FBX, gerçek gerilen ip; 52 eşli kontrol](../m54-fbx-broken-cord/REPORT.md) |
-| M55 | Kırık Saat Efendisi | cast | Kırık Saat Alanı | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M55 | Kırık Saat Efendisi | cast | Kırık Saat Alanı | [FBX saat çekirdeği, 3B kadran ve gerçek durum işaretleri; yerel denetim](../m55-fbx-clock-field/REPORT.md) |
 | M56 | Mantar Davulcusu | punch | Spor Ritmi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M57 | Sedef Pervane | slash | Sedef Saptırması | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M58 | Gece Yırtıcısı | claw | Gölge Çenesi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |

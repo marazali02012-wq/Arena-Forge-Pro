@@ -51,3 +51,5 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 - M52: KayKit `Rig_Medium_Tools.fbx → Lockpick` f1–91 atölye çekirdeğinde, eski 2D gövde; onarım bronzu ve emici yeşil destek ayrı. Önceki sihir klipleri tekrarı değil.
 - M53: KayKit `Rig_Medium_Tools.fbx → Fishing_Cast` f1–59, buz ipinin atış izi; M52 Lockpick ve M49 yıldırım tekrarı değil. 2D gövde ve eski güçlü kök atlası aynı.
 - M54: KayKit `Rig_Medium_Tools.fbx → Fishing_Tug` f1–58, mor örgünün el tarafı. M53 Fishing_Cast buz ipinden ayrı gerçek FBX; yalnız canlı çekişte bağ.
+
+- M55: KayKit `Rig_Medium_General.fbx → Interact` f1–40, saatin eldeki çekirdeğinin yönü ve yeri. M38 Throw ve M46 Use_Item aynı paketin başka klipleri. Orijinal 2D gövde değiştirilmedi.
