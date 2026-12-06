@@ -1,0 +1,8 @@
+ally-1-4-740-preview {"hp":[700,670,670,700,700,700,700,617,660,630],"barriers":[],"draws":0,"atlas":5}
+ally-1-4-740-preview {"hp":[700,670,670,700,700,700,700,617,660,630],"barriers":[],"draws":0,"atlas":5}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 44, "draws": 0, "rendered": 15, "paints": 0, "oldAtlas": 5, "rollbacks": 0, "oldZig": 0}
+ally-1-4-740-preview {"hp":[700,670,670,700,700,700,700,617,660,630],"barriers":[],"draws":0,"atlas":15}
+ally-1-4-740-preview {"hp":[700,670,670,700,700,700,700,617,660,630],"barriers":[],"draws":16,"atlas":15}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 44, "draws": 16, "rendered": 44, "paints": 16, "oldAtlas": 15, "rollbacks": 0, "oldZig": 0}
+ally-1-4-740-preview {"hp":[700,670,670,700,700,700,700,617,660,630],"barriers":[],"draws":5,"atlas":15}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 44, "draws": 5, "rendered": 44, "paints": 4, "oldAtlas": 15, "rollbacks": 1, "oldZig": 0}

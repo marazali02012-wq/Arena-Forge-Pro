@@ -1,0 +1,11 @@
+AssertionError [ERR_ASSERTION]: ally-1-4-740-preview native push {"u":[2,0.63,1,700,0,0,false],"v":[2,0.71,1,670,13.319999999999993,0,false],"want":0.78,"post":[0.71,1,0,0,13.319999999999993]}
+    at /tmp/ice-fracture/test.cjs:158:12
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
