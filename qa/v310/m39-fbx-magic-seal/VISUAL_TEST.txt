@@ -1,0 +1,3 @@
+740-0-ally-full [(6, 23, 0, 10.999999999999979)] seal 10.839999999999982 drawn ['hit', 'seal']
+800-1-enemy-full [(6, 23, 0, 10.999999999999979)] seal 10.839999999999982 drawn ['hit', 'seal']
+2 paired cases; 204 identical ticks

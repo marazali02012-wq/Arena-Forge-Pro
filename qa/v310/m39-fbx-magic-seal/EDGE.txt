@@ -1,0 +1,11 @@
+740-0-ally-ward [(6, 0, 22.5852, 10.999999999999979)] seal 10.839999999999982 drawn ['hit', 'seal']
+740-1-enemy-ward [(6, 0, 22.5852, 10.999999999999979)] seal 10.839999999999982 drawn ['hit', 'seal']
+740-0-ally-prior [(6, 25, 0, 10.999999999999979)] seal 10.839999999999982 drawn ['hit']
+740-1-enemy-prior [(6, 25, 0, 10.999999999999979)] seal 10.839999999999982 drawn ['hit']
+740-0-ally-escape [] seal 10.839999999999982 drawn ['seal']
+740-1-enemy-escape [] seal 10.839999999999982 drawn ['seal']
+740-0-ally-lateguard [(6, 0, 0, 10.999999999999979)] seal 10.839999999999982 drawn ['seal']
+740-1-enemy-lateguard [(6, 0, 0, 10.999999999999979)] seal 10.839999999999982 drawn ['seal']
+740-0-ally-replace [(6, 25, 0, 10.999999999999979)] seal 10.839999999999982 drawn ['hit']
+740-1-enemy-replace [(6, 25, 0, 10.999999999999979)] seal 10.839999999999982 drawn ['hit']
+10 paired cases; 600 identical ticks
