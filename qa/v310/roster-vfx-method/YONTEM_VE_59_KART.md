@@ -101,4 +101,7 @@ M59 sonrası: [oyun geneli yeniden denetim ve gerçek büyü/ayak testleri](../s
 - [Yerel aday ve görsel kanıt](../spell-ash-ring/REPORT.md): özgün 3B köz yatağı; ilk patlama, hasar ve süre aynı. Gece Kanadı Sv7 ayrı kaldı. Minyon hareket/FBX ve fiziksel Android ayrı açık.
 
 ### Alev Geri Tepmesi: darbe sonrası yanma
-- [Yerel aday ve görsel kanıt](../spell-portal-rebound/REPORT.md): onaylı portal darbesi değişmedi. Yalnız gerçek büyü yanmasına bağlı özgün 3B kor; ortak yanma işareti diğer kaynaklarda korunur. Can Külleşmesi ayrı açık.
+- [Yerel aday ve görsel kanıt](../spell-portal-rebound/REPORT.md): onaylı portal darbesi değişmedi. Yalnız gerçek büyü yanmasına bağlı özgün 3B kor; ortak yanma işareti diğer kaynaklarda korunur. Can Külleşmesi ayrı denetlendi.
+
+### Can Külleşmesi: minyon silüetini koruyan sürme efekti
+- [Yerel aday ve görsel kanıt](../spell-soul-ash/REPORT.md): ilk mor mühür aynı; süreli aşamada minyonun yanına yerleşen özgün 3B kül parçaları. Özgün can eşiği ve süre korundu. Sırada Kızıl Kuyruk meteorunun kalıcı durum okuması.

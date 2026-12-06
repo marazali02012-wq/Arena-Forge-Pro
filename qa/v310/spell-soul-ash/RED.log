@@ -1,0 +1,14 @@
+AssertionError [ERR_ASSERTION]: {"key":"ally-1-4-740-plain","r":{"now":10.879999999999981,"marks":[[1200,180,10.399999999999991,5,15.399999999999991,"ally"],[700,105,10.399999999999991,5,15.399999999999991,"ally"],null,[700,105,10.399999999999991,5,15.399999999999991,"ally"],null,null],"render":true,"stamps":0,"cinders":0,"wave":0,"onset":3,"geom":[],"original":[[576,-28.906416000000004,-28.906416000000004,57.81283200000001,57.81283200000001,0.74],[576,-28.906416000000004,-28.906416000000004,57.81283200000001,57.81283200000001,0.74],[576,-28.906416000000004,-28.906416000000004,57.81283200000001,57.81283200000001,0.74]],"hp":[1103,643,700,643,700,700],"absorb":[0,0,0,0,0,0],"state":[[0.19,1,0.08],[0.39,1,0.08],[0.41,0,0],[0.68,1,0.08],[0.51,1,0],[0.78,2,0]],"portal":[39819,39819],"cd":[23.12000000000002,0],"events":[0,0],"casts":[1,0],"errors":0},"late":3}
+
+0 !== 3
+
+    at /tmp/arena-soul/test.cjs:123:14
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 0,
+  expected: 3,
+  operator: 'strictEqual',
+  diff: 'simple'
+}
