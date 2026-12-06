@@ -1,0 +1,12 @@
+AssertionError [ERR_ASSERTION]: ally-1-4-740-preview native energy cap
+
+8 !== 9
+
+    at /tmp/bond/test.cjs:170:11 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 8,
+  expected: 9,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

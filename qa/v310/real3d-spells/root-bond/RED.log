@@ -1,0 +1,19 @@
+AssertionError [ERR_ASSERTION]: ally-1-4-740-preview
++ actual - expected
+
+  [
+-   2,
+    3,
++   3
+  ]
+
+    at /tmp/bond/test.cjs:164:10
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: [Array],
+  expected: [Array],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}

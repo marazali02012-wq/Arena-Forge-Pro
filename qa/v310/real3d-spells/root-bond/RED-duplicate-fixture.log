@@ -1,0 +1,13 @@
+ally-0-1-740-plain {"state":[0,0,5,8,1,8.400000000000034],"ops":[[8,true,3,[3]],[20,true,3,[9]]],"mesh":0,"atlas":15}
+AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:
+
+false !== true
+
+    at /tmp/bond/test.cjs:148:61 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: 'strictEqual',
+  diff: 'simple'
+}

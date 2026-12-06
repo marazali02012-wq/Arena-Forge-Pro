@@ -1,0 +1,9 @@
+AssertionError [ERR_ASSERTION]: ally-1-4-740-preview[[1,1,0.143,148.08880615234375,148.09912109375,585.1428571428571]]
+    at /tmp/bond/test.cjs:196:11 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
