@@ -1,0 +1,5 @@
+740-0-ally-immune [(2, 0, 0, True, 0.65)] ['ability_bolt']
+740-1-enemy-immune [(2, 0, 0, True, 0.65)] ['ability_bolt']
+740-0-ally-light [(6, 41, 0, False, 0.65)] ['ability_bolt', 'ability_burst']
+740-1-enemy-light [(6, 41, 0, False, 0.65)] ['ability_bolt', 'ability_burst']
+4 paired cases; 240 identical ticks
