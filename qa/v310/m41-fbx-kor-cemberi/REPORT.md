@@ -1,0 +1,13 @@
+# M41 Ateş Büyücüsü · Kor Çemberi
+Arena Forge Pro V310 ayrı deney dalı `experiment/v310-simple-fx-cleanup`. Taban M40 `963a91b17831a494ed3936be2280e67080932df5`, HTML SHA256 `b8360e2c8ada0d9431ea160f0198d04f5bbb7d38d8c081a23cf668dba23e672d`. Aday V2 HTML SHA256 `61772e5cc5a2aac44a5a2e048c5fc2ed064b8ba0b1d7ef19a67bd1aabdbba246`. Üretim dalı `restart/v310-original-baseline` `e19bc23033c7a80d22f2b4ec084283a6674b4b91` değiştirilmez. Tarihî M41 koridor düzeltmesi tekrarlanmadı.
+
+## Kök neden ve düzeltme
+V297 ortak çizici `ember_ring` ve `fire_pillar` çizimini kapatmış; #4 ateş atlası yine görünüyordu ama tehlikenin gerçek sınırı ayrı okunmuyordu. Bu karta özel yer işareti doğrudan mevcut `ember_ring` kaydının merkez/O.A. ±.065 ve .65 sn süresini kullanır. Çevre yüksele yüksele ısınır, gerçek `fire_pillar` anında yere bağlı derinlikli korlar yükselir. Bu, hedefe özel ikinci hasar işareti değildir; hedef yoksa daha sığ yer patlaması. Tek yerel ateş topu, güçlü #4, alev ve var olan yanma işlevi korunur. Yeni ağ alanı veya olay yok. Görsel V1'de mavi takımda yazı can çubuğunu örttü; V2 mevcut yerleşim/çakışma denetimini yalnız M41 için kullanır ve başlığı arkasına taşır.
+
+## FBX ve kaynak
+[Quaternius CC0 UAL1](https://quaternius.com/packs/universalanimationlibrary.html), Unity `UAL1_Standard.fbx` SHA256 `21b32d912da3cb93426d974fb945e86f5b2e86970acd2ce89905e0fbf9f1dcc2`. Blender 4.3.2 / 30 FPS: farklı klipler Spell_Simple_Enter 1–17, Shoot 1–16, Exit 1–14. Bilekler gövdeye göre örneklendi, orijinal 2D karakter, asa, ayak, normal atış ve ölüm çizimleri değişmedi. FBX gövdesi taşınmadı. KayKit M39/M40 klipleri tekrar edilmedi. [Riot görsel okunurluk](https://www.riotgames.com/en/artedu/visual-effects) tasarım referansı; varlık aktarılmadı.
+
+## Test / görsel
+[38 çift mekanik kontrol](MECHANICS.txt) 2.280 eş adım; [iki tam çizimli çekim](VISUAL_TEST.txt) 180 eş adım, toplam **40 eşli kontrol / 2.460 gerçek motor adımı**. İki takım, üç koridor, 740×360/800×360. Saldırı 31: 17 doğrudan HP, 14×en çok 3, 2,48 DPS / 2 sn. Motor .65 sn gecikmesinin 40 ms örnekte .68 sn, kaçışta alan hasarı yok, .064 ile içeride/.066 ile dışarıda, bağışıklıkta HP ve yanma yok, hazırlıkta kesilme ve eski ölüm, atıcı inişten sonra düşerse mevcut planlı patlama sürer, kalkan ve bariyer değişmedi. Mevcut görsel olay ve HP izleri eşit. [Önce/sonra yakın kareler](IMPACT.jpg), iki takım gerçek 114 kare / 5.70 sn video tam decode ve kronolojik kare dizisi gözle kontrol edildi. Video SHA256 `81913fd6f69897fe4523fc1f50542002c1d6d3cb37c742d0068368550f37f505`.
+
+M41 yalnız deney dalında. Fiziksel Android/FPS, tam maç ve canlı online yapılmadı. Geri dönüş: zinciri M40 bitiminde durdur. Sonraki M42 Gece Büyücüsü.

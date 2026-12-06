@@ -1,0 +1,39 @@
+740-0-ally-full PASS 60 adım HP: [17, 14, 14, 14] yanma: [2, 6, 5] alan hedefleri: 3
+740-0-enemy-full PASS 60 adım HP: [17, 14, 14, 14] yanma: [2, 6, 5] alan hedefleri: 3
+740-1-ally-full PASS 60 adım HP: [17, 14, 14, 14] yanma: [2, 6, 5] alan hedefleri: 3
+740-1-enemy-full PASS 60 adım HP: [17, 14, 14, 14] yanma: [2, 6, 5] alan hedefleri: 3
+740-2-ally-full PASS 60 adım HP: [17, 14, 14, 14] yanma: [2, 6, 5] alan hedefleri: 3
+740-2-enemy-full PASS 60 adım HP: [17, 14, 14, 14] yanma: [2, 6, 5] alan hedefleri: 3
+800-1-ally-full PASS 60 adım HP: [17, 14, 14, 14] yanma: [2, 6, 5] alan hedefleri: 3
+800-1-enemy-full PASS 60 adım HP: [17, 14, 14, 14] yanma: [2, 6, 5] alan hedefleri: 3
+740-0-ally-normal PASS 60 adım HP: [] yanma: [] alan hedefleri: -
+740-1-enemy-normal PASS 60 adım HP: [] yanma: [] alan hedefleri: -
+740-2-ally-normal PASS 60 adım HP: [] yanma: [] alan hedefleri: -
+800-1-enemy-normal PASS 60 adım HP: [] yanma: [] alan hedefleri: -
+740-0-ally-lite PASS 60 adım HP: [17, 14, 14, 14] yanma: [2, 6, 5] alan hedefleri: 3
+740-1-enemy-lite PASS 60 adım HP: [17, 14, 14, 14] yanma: [2, 6, 5] alan hedefleri: 3
+740-2-ally-lite PASS 60 adım HP: [17, 14, 14, 14] yanma: [2, 6, 5] alan hedefleri: 3
+800-1-enemy-lite PASS 60 adım HP: [17, 14, 14, 14] yanma: [2, 6, 5] alan hedefleri: 3
+740-0-ally-move PASS 60 adım HP: [17, 14, 14, 14] yanma: [6, 2, 5] alan hedefleri: 3
+740-1-enemy-move PASS 60 adım HP: [17, 14, 14, 14] yanma: [3, 4, 5] alan hedefleri: 3
+740-0-ally-absent PASS 60 adım HP: [] yanma: [] alan hedefleri: -
+740-1-enemy-absent PASS 60 adım HP: [] yanma: [] alan hedefleri: -
+740-0-ally-stun PASS 60 adım HP: [] yanma: [] alan hedefleri: -
+740-1-enemy-stun PASS 60 adım HP: [] yanma: [] alan hedefleri: -
+740-0-ally-ward PASS 60 adım HP: [0, 0, 14, 14] yanma: [2, 6, 5] alan hedefleri: 3
+740-1-enemy-ward PASS 60 adım HP: [0, 0, 14, 14] yanma: [2, 6, 5] alan hedefleri: 3
+740-0-ally-immune PASS 60 adım HP: [0, 0, 14, 14] yanma: [6, 5] alan hedefleri: 3
+740-1-enemy-immune PASS 60 adım HP: [0, 0, 14, 14] yanma: [6, 5] alan hedefleri: 3
+740-0-ally-barrier PASS 60 adım HP: [17, 14, 14, 14] yanma: [6, 5] alan hedefleri: 3
+740-1-enemy-barrier PASS 60 adım HP: [17, 14, 14, 14] yanma: [6, 5] alan hedefleri: 3
+740-0-ally-death PASS 60 adım HP: [] yanma: [] alan hedefleri: -
+740-1-enemy-death PASS 60 adım HP: [] yanma: [] alan hedefleri: -
+740-0-ally-leave PASS 60 adım HP: [17] yanma: [] alan hedefleri: 0
+740-1-enemy-leave PASS 60 adım HP: [17] yanma: [] alan hedefleri: 0
+740-0-ally-boundary PASS 60 adım HP: [17, 14] yanma: [2] alan hedefleri: 1
+740-1-enemy-boundary PASS 60 adım HP: [17, 14] yanma: [2] alan hedefleri: 1
+740-0-ally-casterdead PASS 60 adım HP: [17, 14, 14, 14] yanma: [2, 6, 5] alan hedefleri: 3
+740-1-enemy-casterdead PASS 60 adım HP: [17, 14, 14, 14] yanma: [2, 6, 5] alan hedefleri: 3
+740-0-ally-allimmune PASS 60 adım HP: [0, 0, 0, 0] yanma: [] alan hedefleri: 3
+740-1-enemy-allimmune PASS 60 adım HP: [0, 0, 0, 0] yanma: [] alan hedefleri: 3
+38 eşli motor senaryosu {'steps': 2280} {'full': 8, 'normal': 4, 'lite': 4, 'move': 2, 'absent': 2, 'stun': 2, 'ward': 2, 'immune': 2, 'barrier': 2, 'death': 2, 'leave': 2, 'boundary': 2, 'casterdead': 2, 'allimmune': 2}
