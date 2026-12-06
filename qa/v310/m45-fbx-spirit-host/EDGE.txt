@@ -1,0 +1,7 @@
+740-0-ally-absent PASS ruh: 0 hasar: [] görsel: []
+740-0-ally-stun PASS ruh: 0 hasar: [] görsel: []
+740-0-ally-single PASS ruh: 1 hasar: [7, 7] görsel: [0]
+740-0-ally-cap PASS ruh: 0 hasar: [] görsel: []
+740-0-ally-ownpre PASS ruh: 0 hasar: [] görsel: []
+740-0-ally-lane PASS ruh: 0 hasar: [] görsel: []
+6 eşli kontrol {'steps': 432, 'pose': 84, 'birth': 14}
