@@ -1,0 +1,31 @@
+JavaScript syntax: 111 scripts PASS
+{"kind":"throw","low":false,"flight":1,"layer":0,"aim":2,"shots2":1,"syntheticLost":false}
+{"kind":"throw","low":false,"flight":2,"layer":0,"aim":2,"shots2":1,"syntheticLost":false}
+{"kind":"normal","low":false,"flight":0,"layer":1,"aim":2,"shots2":0,"syntheticLost":false}
+{"kind":"normal","low":false,"flight":0,"layer":1,"aim":2,"shots2":0,"syntheticLost":false}
+{"kind":"context","low":false,"flight":0,"layer":0,"aim":2,"shots2":1,"syntheticLost":true}
+{"kind":"context","low":false,"flight":2,"layer":0,"aim":2,"shots2":1,"syntheticLost":true}
+{"kind":"copy","low":false,"flight":0,"layer":0,"aim":2,"shots2":1,"syntheticLost":false}
+{"kind":"copy","low":false,"flight":2,"layer":0,"aim":2,"shots2":1,"syntheticLost":false}
+{"kind":"normal","low":true,"flight":0,"layer":1,"aim":2,"shots2":0,"syntheticLost":false}
+{"kind":"normal","low":true,"flight":0,"layer":1,"aim":2,"shots2":0,"syntheticLost":false}
+{"kind":"throw","low":true,"flight":1,"layer":0,"aim":2,"shots2":1,"syntheticLost":false}
+{"kind":"throw","low":true,"flight":2,"layer":0,"aim":2,"shots2":1,"syntheticLost":false}
+{"kind":"throw","low":false,"mode":"ember","orb":0,"ember":0,"flight":1,"layer":0,"aim":1,"shots2":1,"syntheticLost":false}
+{"kind":"throw","low":false,"mode":"ember","orb":0,"ember":1,"flight":1,"layer":0,"aim":1,"shots2":1,"syntheticLost":false}
+{"kind":"copy","low":false,"mode":"hammer","orb":0,"ember":0,"flight":0,"layer":0,"aim":1,"shots2":1,"syntheticLost":false}
+{"kind":"copy","low":false,"mode":"hammer","orb":1,"ember":0,"flight":1,"layer":0,"aim":1,"shots2":1,"syntheticLost":false}
+EXACT gameplay/other impacts: normal-new frames 119
+EXACT gameplay/other impacts: qa-old frames 119
+EXACT gameplay/other impacts: qa-new frames 119
+EXACT gameplay/other impacts: context-old frames 119
+EXACT gameplay/other impacts: context-new frames 119
+EXACT gameplay/other impacts: copy-old frames 119
+EXACT gameplay/other impacts: copy-new frames 119
+EXACT gameplay/other impacts: low-normal-new frames 119
+EXACT gameplay/other impacts: low-throw-old frames 119
+EXACT gameplay/other impacts: low-throw-new frames 119
+EXACT gameplay/other impacts: ember-new frames 119
+EXACT gameplay/other impacts: hammer-new frames 119
+Reverse patch -> predecessor: byte identical.
+Fixture notes: early mixed HP assertion selected the wrong target; native damage and full parity retained. The Hammer legacy glow probe initially used pre-AF334 color, corrected to #ffe08a. Initial normal screenshot difference was outside the spell region. Cross-process Y drift was also present before fault injection and is not included in combat parity.

@@ -29,3 +29,5 @@ Yalnız kahraman büyüleri (AF334). Modlar, karakter/minyon animasyonu, ortak d
 | Gece Kanadı | `al_blades` | Gerçek 3B denetimi açık |
 | Karanlık Boynuz | `al_drain` | Gerçek 3B denetimi açık |
 | Karanlık Yankı | `al_death` | Gerçek 3B denetimi açık |
+
+Ortak çizim güvenliği: [Aynı karede kesinti ve 2B geri dönüş](frame-fallback/REPORT.md) (yeni büyü sayılmaz).
