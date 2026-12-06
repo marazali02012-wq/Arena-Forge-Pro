@@ -4,7 +4,7 @@
 
 Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** M01–M09 yerel adayları doğrulandı; sıradaki M10 Kızıl Düellocu. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
 
-**Son kontrol: M30 · 34 eşli yerel senaryo.** Sırada M31 Buz Elementali. Kırağı Dokuyucusu M53 olarak kendi sırasında. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
+**Son kontrol: M30 güçlü V5 · 34 eşli yerel senaryo.** Sırada M31 Buz Elementali. Kırağı Dokuyucusu M53 olarak kendi sırasında. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
 
 1. Önce eski normal ve özel eylemi gerçek oyun ekranında kaydet: hazırlık, yol, temas; destek için alan/koruma bitişi. Ortak giriş efekti iyi okunuyorsa koru.
 2. Tek fark oynanıştan gelsin: ağır vuruş yer hizasında, mermi yönlü ve ince, alan saldırısı gerçek sınırda, destek görünümü hasar patlamasına benzemesin. Görsel özgün olmalı; her minyonun rolü ve mevcut yeteneğine bağlanır.
@@ -44,7 +44,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M27 | Kristal Golem | smash | Kristal Kabuk | [İki kalkan FBX klibi, hasarla 3B kristal dağılımı, 32 yerel senaryo](../m27-fbx-crystal/REPORT.md) |
 | M28 | Lav Golemi | smash | Lav Havuzu | [Yer tabakası, ayrı çağırma FBX’i, 34 yerel senaryo](../m28-fbx-lava/REPORT.md) |
 | M29 | Kök Titanı | smash | Kök Kuşatması | [Kurt FBX, 3B ayak kökleri, 30 yerel senaryo](../m29-fbx-root/REPORT.md) |
-| M30 | Ateş Elementali | punch | Alev Dalgası | [Ayrı KayKit atış FBX'i, zemine yakın dokulu cephe ve 34 yerel senaryo](../m30-fbx-fire/REPORT.md) |
+| M30 | Ateş Elementali | punch | Alev Dalgası | [Güçlü Alev Dalgası V5, iki takımın üçlü videosu ve 34 yerel senaryo](../m30-fire-strength/REPORT.md) |
 | M31 | Buz Elementali | punch | Kırılgan Buz | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M32 | Keşifçi | bow | İz Oku | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 | M33 | Arbaletçi | bow | Çifte Nişan | Yalnız tanım eşlendi; gerçek görsel denetim bekler |

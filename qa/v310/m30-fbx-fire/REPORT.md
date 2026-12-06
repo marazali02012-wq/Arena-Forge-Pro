@@ -1,3 +1,5 @@
+**Görsel karar düzeltmesi:** V3 alevi sönük bulundu ve görsel kabulden çıkarıldı. [Güçlü V5 adayı ve üçlü karşılaştırma](../m30-fire-strength/REPORT.md) güncel kanıttır.
+
 # Arena Forge Pro V310 QA · M30 Ateş Elementali
 
 - Kimlik: `af37_ates_elementali`, Alev Dalgası. Yalnız `experiment/v310-simple-fx-cleanup`. M29 tabanı `147b565bf7dcd7470982302e2b0a513a90c20bdef850621a6bf4921a17fd0d5a`; V3 aday SHA-256 `1a65a88217bd2460e07d42574000869f90cd686ee4bcb28a372ae6da0af4d4d4`.
