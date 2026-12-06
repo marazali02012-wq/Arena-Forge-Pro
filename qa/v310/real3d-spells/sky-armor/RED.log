@@ -1,0 +1,18 @@
+AssertionError [ERR_ASSERTION]: ally-1-1-740-preview
++ actual - expected
+
+  [
++   46,
+-   45,
+    18.199999999999996,
+    0
+  ]
+
+    at /tmp/sky-armor/test.cjs:162:11 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: [Array],
+  expected: [Array],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}

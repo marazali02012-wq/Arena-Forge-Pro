@@ -1,0 +1,7 @@
+ally-1-1-740-preview {"shield":[[45,18.199999999999996,0],[45,18.199999999999996,0],[0,0,0],[0,0,0],[65,30,0],[0,0,0],[0,0,0]],"mesh":0,"atlas":30}
+ally-1-1-740-preview {"shield":[[45,18.199999999999996,0],[45,18.199999999999996,0],[0,0,0],[0,0,0],[65,30,0],[0,0,0],[0,0,0]],"mesh":0,"atlas":30}
+{"case": "ally-1-1-740-preview", "low": false, "ticks": 45, "rendered": 45, "draws": 0, "rollbacks": 0, "retained_atlas": 30, "protected_with_2d": 126, "paints": 0, "shared_with_chain": 0}
+ally-1-1-740-preview {"shield":[[45,18.199999999999996,0],[45,18.199999999999996,0],[0,0,0],[0,0,0],[65,30,0],[0,0,0],[0,0,0]],"mesh":77,"atlas":30}
+{"case": "ally-1-1-740-preview", "low": false, "ticks": 45, "rendered": 45, "draws": 77, "rollbacks": 0, "retained_atlas": 30, "protected_with_2d": 49, "paints": 39, "shared_with_chain": 0}
+ally-1-1-740-preview {"shield":[[45,18.199999999999996,0],[45,18.199999999999996,0],[0,0,0],[0,0,0],[65,30,0],[0,0,0],[0,0,0]],"mesh":40,"atlas":30}
+{"case": "ally-1-1-740-preview", "low": false, "ticks": 45, "rendered": 45, "draws": 40, "rollbacks": 1, "retained_atlas": 30, "protected_with_2d": 88, "paints": 19, "shared_with_chain": 0}

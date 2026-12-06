@@ -1,0 +1,21 @@
+ally-0-1-740-plain {"shield":[[45,18.199999999999996,0],[45,18.199999999999996,0],[0,0,0],[0,0,0],[65,30,0],[0,0,0],[0,0,0]],"mesh":76,"atlas":30}
+ally-2-1-740-plain {"shield":[[45,18.199999999999996,0],[45,18.199999999999996,0],[0,0,0],[0,0,0],[65,30,0],[0,0,0],[0,0,0]],"mesh":76,"atlas":30}
+AssertionError [ERR_ASSERTION]: ally-1-4-740-plain actual recipients
++ actual - expected
+
+  [
++   4,
+    1,
+    2,
+    3,
+-   4
+  ]
+
+    at /tmp/sky-armor/test.cjs:158:10 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: [Array],
+  expected: [Array],
+  operator: 'deepStrictEqual',
+  diff: 'simple'
+}
