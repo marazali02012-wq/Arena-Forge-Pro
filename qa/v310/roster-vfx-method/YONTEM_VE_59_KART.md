@@ -4,7 +4,7 @@
 
 Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yolu eşlendi; görsel kabul 59/59 değildir.** M01–M09 yerel adayları doğrulandı; sıradaki M10 Kızıl Düellocu. Mezar taşı tüm 59 için ayrı doğrulandı. Diğer minyonların yeni normal/özel efektleri bu yeni turda henüz doğrulanmadı.
 
-**Son kontrol: [M57 Sedef Pervane](../m57-fbx-pearl-fan/REPORT.md).** Sırada M58 Gece Yırtıcısı. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
+**Son kontrol: [M58 Gece Yırtıcısı](../m58-fbx-shadow-jaw/REPORT.md).** Sırada M59 Zincir Kıran. [Klip tekrar kontrolü](TEKRAR_KONTROLU.md). [Kaynak FBX envanteri](FBX_ENVANTERI.md) oyun kabulünden ayrıdır.
 
 1. Önce eski normal ve özel eylemi gerçek oyun ekranında kaydet: hazırlık, yol, temas; destek için alan/koruma bitişi. Ortak giriş efekti iyi okunuyorsa koru.
 2. Tek fark oynanıştan gelsin: ağır vuruş yer hizasında, mermi yönlü ve ince, alan saldırısı gerçek sınırda, destek görünümü hasar patlamasına benzemesin. Görsel özgün olmalı; her minyonun rolü ve mevcut yeteneğine bağlanır.
@@ -72,7 +72,7 @@ Bu bir kapsam ve sıra kaydıdır. **59/59 çalışma zamanı kimliği/efekt yol
 | M55 | Kırık Saat Efendisi | cast | Kırık Saat Alanı | [FBX saat çekirdeği, 3B kadran ve gerçek durum işaretleri; yerel denetim](../m55-fbx-clock-field/REPORT.md) |
 | M56 | Mantar Davulcusu | punch | Spor Ritmi | [FBX tokmak, özgün 3B spor işareti, gerçek saldırı temposu; yerel](../m56-fbx-spore-drum/REPORT.md) |
 | M57 | Sedef Pervane | slash | Sedef Saptırması | [FBX pervane açılışı ve yalnız gerçek saptırmada 3B sedef; yerel](../m57-fbx-pearl-fan/REPORT.md) |
-| M58 | Gece Yırtıcısı | claw | Gölge Çenesi | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
+| M58 | Gece Yırtıcısı | claw | Gölge Çenesi | [FBX çene, 3B gerçek çekiş/ısırık/tutma; yerel](../m58-fbx-shadow-jaw/REPORT.md) |
 | M59 | Zincir Kıran | thrust | Zincir Kancası | Yalnız tanım eşlendi; gerçek görsel denetim bekler |
 
 

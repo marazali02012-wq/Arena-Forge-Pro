@@ -1,0 +1,2 @@
+2 eşli Chromium koşusu / 180 eşli oyun adımı; {'full': 2}
+Görsel ekler çıkarılınca çekiş, can, kalkan, yakalama ve mevcut efekt kaydı birebir.

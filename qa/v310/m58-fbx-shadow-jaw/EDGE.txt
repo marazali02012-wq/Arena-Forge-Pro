@@ -1,0 +1,2 @@
+9 eşli Chromium koşusu / 810 eşli oyun adımı; {'boss': 1, 'gate': 1, 'escape': 1, 'midEscape': 1, 'near': 1, 'heavy': 1, 'both': 1, 'midBoth': 1, 'shield': 1}
+Görsel ekler çıkarılınca çekiş, can, kalkan, yakalama ve mevcut efekt kaydı birebir.
