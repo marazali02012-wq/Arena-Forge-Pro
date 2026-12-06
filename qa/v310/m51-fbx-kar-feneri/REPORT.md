@@ -1,0 +1,12 @@
+# Arena Forge Pro V310 · M51 Kar Fenercisi / Kar Feneri
+
+Yalnız `experiment/v310-simple-fx-cleanup`. Önceki M50 `31286103b36f782a443cd4bbea8068f4b88b6bd7`, HTML `8466935a2d45f20fdcec560928d5131e233fad49c0e4009a1017193d55ac8ce2`. M51 kesin HTML `3fa89d331fed83d00866bdca7dd4c9bfdb6579be89e2359f45ffe124c8dd3cc2`. Aktif ürün tabanı `restart/v310-original-baseline` `e19bc23033c7a80d22f2b4ec084283a6674b4b91` aynen. Eski koridor değişimi düzeltmesi tekrar edilmedi.
+
+## Görsel
+Orijinal güçlü buz-altın şifa atlası ve eski fener görünümü korunur. Sağ elden örneklenen küçük fener ışığı hazırlıkta yükselir; hasar/şifa anlamına gelmez. Motorun gerçekten can eklediği ana hedefte sıcak renkli iri, yan hedefte daha küçük soğuk kristaller. Güçlü eski parlamanın arkasından kısa süre sürer. Tam can, uygun dost yokluğu, başka koridor ve kesilme sahte şifa işareti oluşturmaz. Yaşayan ve gerçekten iyileşen dostla sınırlıdır; ertelenen kare kuyruğunda da sonuçtan sonra not alınır, eski efekt kararıyla ağ verisi aynı. Başlık 2D karakterin yüzünden yana taşındı. Normal vuruş/yürüyüş/ölüm değişmez.
+
+## FBX
+[KayKit Character Animations, CC0](https://kaylousberg.com/game-assets/character-animations), `Rig_Medium_CombatRanged.fbx → Ranged_Magic_Raise`, f1–64, 30 FPS, SHA256 `b70e1d5ef64fafaad5c50ca2225c238f33ec9622876014f38478deeb10ee2ba4`. Blender 4.3.2. Sağ elin kalçaya göre gerçek izi ışık çekirdeğine alınır; kartın 2D gövdesine kemik veya yeni model takılmaz. M49 Spellcasting_Long ve M50 Ranged_2H_Aiming tekrarı değil. Kristal tacı 12 üçgenin katlı projeksiyonu. [Riot VFX](https://www.riotgames.com/en/artedu/visual-effects) referansı, korumalı varlık kopyası yok.
+
+## Doğrulama
+**42 eşli vaka / 3.132 eş motor adımı**: [34 mekanik](MECHANICS.txt), [2 gerçek video vakası](VISUAL_TEST.txt), [6 çizimli uç vaka](EDGE.txt), [oyun yakın kareleri](IMPACT.jpg). 740×360 ve 800×360, iki takım ve üç koridor. 1.500 azami canlı örnekte ana +210, yanlar +105/+105; zehirli yanda gerçek +73,5. Tam dolan ilk hedef şifa almaz; başka koridora geçen ilk hedef yerine ikincisi ana şifa +210 alır. İlk kaçış testi yanlışlıkla rakibi taşıyordu, fixture düzeltildi ve ilgili iki mekanik ve bir çizimli eşli vaka yeniden çalıştırıldı. Video 100 kare, 5 sn, tam decode ve kronolojik gözle kontrol, SHA256 `e8311c8d4add200a216c9c20e195729c3dc3e65c1b8b0246fa840441abb2fb5a`. Fiziksel Android/FPS, tam maç ve canlı yok. Ana dal/Play değişmedi. Geri dönüş: M50 zincirinde dur. Sırada M52 Kapı Ustası.

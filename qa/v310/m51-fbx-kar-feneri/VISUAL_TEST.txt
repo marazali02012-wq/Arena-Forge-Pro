@@ -1,0 +1,3 @@
+740-0-ally-full PASS gerçek şifa= {10: 210, 11: 105, 12: 105} çizim= ['heal', 'lantern']
+800-1-enemy-full PASS gerçek şifa= {10: 210, 11: 105, 12: 105} çizim= ['heal', 'lantern']
+2 eşli kontrol {'steps': 156, 'lantern': 36, 'heal': 90}

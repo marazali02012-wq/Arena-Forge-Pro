@@ -47,3 +47,4 @@ M01–M22'nin GitHub kabul raporları tarandı. Kaynak paket aynı olabilir; öz
 - M48: `UAL2.fbx → Sword_Regular_C` f1–61 (Quaternius CC0), özgün 2D bilek. M17 Sword_Regular_Combo ve M08 FBX tekrarı değil. Gölge izi, gerçek kesik ve gerçek can çalma ayrı.
 - M49: KayKit `Rig_Medium_CombatRanged.fbx → Ranged_Magic_Spellcasting_Long` f1–77, FBX hazırlık kristalinin el izini sürer; orijinal 2D atlas gövdesi değişmez. M41 UAL Spell_Simple ve M48 Sword_Regular_C tekrarı değil.
 - M50: KayKit `Rig_Medium_CombatRanged.fbx → Ranged_2H_Aiming` f1–49; ayrı klipten örneklenen iki el ayaz dalgasına uyarlanır (zurna çalma klibi veya yeni 3D gövde değildir). Gerçek tempo ve gerçek yavaşlama ayrı.
+- M51: KayKit `Rig_Medium_CombatRanged.fbx → Ranged_Magic_Raise` f1–64; gerçek sağ el fener ışığını yükseltir, 2D gövde ve eski güçlü atlas korunur. M49 Spellcasting_Long/M50 2H_Aiming ile farklı. Büyük ve küçük gerçek şifa ayrı.

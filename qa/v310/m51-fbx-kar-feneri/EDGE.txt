@@ -1,0 +1,7 @@
+740-0-ally-one PASS gerçek şifa= {10: 210} çizim= ['heal', 'lantern']
+740-0-ally-poison PASS gerçek şifa= {10: 210, 11: 73.5, 12: 105} çizim= ['heal', 'lantern']
+740-0-ally-refill PASS gerçek şifa= {11: 105, 12: 105} çizim= ['heal', 'lantern']
+740-0-ally-escape PASS gerçek şifa= {11: 210, 12: 105} çizim= ['heal', 'lantern']
+740-0-ally-allEscape PASS gerçek şifa= {} çizim= ['lantern']
+740-0-ally-origin PASS gerçek şifa= {10: 210, 11: 105, 12: 105} çizim= ['heal', 'lantern']
+6 eşli kontrol {'steps': 324, 'lantern': 108, 'heal': 165}
