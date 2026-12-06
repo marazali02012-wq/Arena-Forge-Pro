@@ -1,0 +1,9 @@
+AssertionError [ERR_ASSERTION]: ally-1-4-740-preview stun
+    at /tmp/frost-wind/test.cjs:153:12 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

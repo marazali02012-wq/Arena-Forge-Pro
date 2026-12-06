@@ -1,0 +1,8 @@
+ally-1-4-740-preview {"hp":[682,682,682,682,682,682,682,617,660,630],"stun":11.419999999999993,"dot":13.319999999999993,"draws":0,"atlas":3}
+ally-1-4-740-preview {"hp":[682,682,682,682,682,682,682,617,660,630],"stun":11.419999999999993,"dot":13.319999999999993,"draws":0,"atlas":3}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 110, "draws": 0, "rendered": 19, "paints": 0, "oldAtlas": 3, "rollbacks": 0, "oldZig": 0}
+ally-1-4-740-preview {"hp":[682,682,682,682,682,682,682,617,660,630],"stun":11.419999999999993,"dot":13.319999999999993,"draws":0,"atlas":7}
+ally-1-4-740-preview {"hp":[682,682,682,682,682,682,682,617,660,630],"stun":11.419999999999993,"dot":13.319999999999993,"draws":19,"atlas":7}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 110, "draws": 19, "rendered": 110, "paints": 19, "oldAtlas": 7, "rollbacks": 0, "oldZig": 0}
+ally-1-4-740-preview {"hp":[682,682,682,682,682,682,682,617,660,630],"stun":11.419999999999993,"dot":13.319999999999993,"draws":7,"atlas":7}
+{"case": "ally-1-4-740-preview", "low": false, "ticks": 110, "draws": 7, "rendered": 110, "paints": 6, "oldAtlas": 7, "rollbacks": 1, "oldZig": 0}
