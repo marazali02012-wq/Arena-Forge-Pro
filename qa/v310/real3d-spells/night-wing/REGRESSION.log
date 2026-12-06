@@ -1,0 +1,46 @@
+EXACT ash-ring ally-1-7-740-meteor
+EXACT branching-lightning ally-1-4-740-preview
+EXACT cyclone-ward ally-1-4-740-preview
+EXACT ember-oath ally-1-4-740-dual
+EXACT eternal-frost ally-1-1-740-preview (native-lane-relative)
+EXACT frost-needles ally-1-4-740-preview (native-lane-relative)
+EXACT frost-wind ally-1-4-740-preview (native-lane-relative)
+EXACT ice-fracture ally-1-4-740-preview (native-lane-relative)
+EXACT lava-surge ally-1-7-740-mixed
+EXACT red-tail ally-1-7-740-preview
+EXACT root-bond ally-1-4-740-preview
+EXACT root-pull ally-1-4-740-preview
+EXACT root-quake ally-1-1-740-preview (native-lane-relative)
+EXACT shadow-might ally-1-4-740-preview (native-lane-relative)
+EXACT shadow-obelisk ally-1-4-740-preview (native-lane-relative)
+EXACT sky-armor ally-1-1-740-preview
+EXACT sky-cleave ally-1-7-740-preview
+EXACT soul-ash ally-1-7-740-mixed
+EXACT storm-hammer enemy-2-7-800-prior
+EXACT verdant-heal ally-1-4-740-preview
+EXACT wind-guard ally-1-7-740-preview
+EXACT winter-wall ally-1-4-740-preview (native-lane-relative)
+25 (149.62509155273438, 149.6250875241784) (149.62509155273438, 149.6250875241784)
+25 (151.62509155273438, 151.6250875241784) (151.62509155273438, 151.6250875241784)
+EXACT reg-eternal-frost-old ally-1-1-740-preview (native-lane-relative)
+10 (136.19308471679688, 136.19308749872746) (136.19308471679688, 136.19308749872746)
+10 (134.19308471679688, 134.19308749872746) (134.19308471679688, 134.19308749872746)
+EXACT reg-frost-needles-old ally-1-4-740-preview (native-lane-relative)
+8 (147.1351776123047, 147.13518111888047) (147.88796997070312, 147.88796410991418)
+8 (145.1351776123047, 145.13518111888047) (145.88796997070312, 145.88796410991418)
+EXACT reg-frost-wind-old ally-1-4-740-preview (native-lane-relative)
+6 (147.48468017578125, 147.4846875) (147.48468017578125, 147.4846875)
+6 (149.48468017578125, 149.4846875) (149.48468017578125, 149.4846875)
+EXACT reg-ice-fracture-old ally-1-4-740-preview (native-lane-relative)
+54 (149.48468017578125, 149.4846875) (149.91668701171875, 149.91668752545095)
+54 (147.48468017578125, 147.4846875) (147.91668701171875, 147.91668752545095)
+EXACT reg-root-quake-old ally-1-1-740-preview (native-lane-relative)
+42 (149.290283203125, 149.2902875) (149.52789306640625, 149.52788750000002)
+42 (151.290283203125, 151.2902875) (151.52789306640625, 151.52788750000002)
+EXACT reg-shadow-might-old ally-1-4-740-preview (native-lane-relative)
+12 (148.32269287109375, 148.3226875) (148.32269287109375, 148.3226875)
+12 (148.32269287109375, 148.3226875) (148.32269287109375, 148.3226875)
+EXACT reg-shadow-obelisk-old ally-1-4-740-preview (native-lane-relative)
+11 (150.11209106445312, 150.1120875072111) (150.11209106445312, 150.1120875072111)
+11 (148.11209106445312, 148.1120875072111) (148.11209106445312, 148.1120875072111)
+EXACT reg-winter-wall-old ally-1-4-740-preview (native-lane-relative)
