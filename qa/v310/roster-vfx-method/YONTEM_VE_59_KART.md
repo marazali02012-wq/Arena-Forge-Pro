@@ -92,3 +92,7 @@ Video denetimi: [M01–M10 izleme ve hata durumu](../video-audit-m01-m10/TAKIP.m
 
 
 M59 sonrası: [oyun geneli yeniden denetim ve gerçek büyü/ayak testleri](../shared-fx-pass/REPORT.md). Kart raporu kaydı, 59 kartın bütün hareketlerine otomatik kabul değildir.
+
+### Oyun geneli: Zehir Hidrası asidi
+- [Kule 35 ve Gökyüzü Adası 20: Zehir Hidrası](../boss-hydra-acid/REPORT.md). Gerçek isabetle kalan dozun ayak hizasındaki kendine ait hareketli 3B damlaları; M46 sisi, Lav Ejderhası ve lonca yolları kapsam dışı ve değiştirilmedi.
+- [59 kart/25 büyü etki envanteri](../boss-hydra-acid/INVENTORY.json): sonraki açık aday Kül Çemberi gibi gerçek kalıcı alanın sınır ve bitiş okunurluğu; tüm alanların kabulü değil. M03–M59 normal yürüyüş/darbe tepkileri ayrı açık.

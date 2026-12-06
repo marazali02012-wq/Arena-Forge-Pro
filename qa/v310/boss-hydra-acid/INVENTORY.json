@@ -1,0 +1,60 @@
+{
+  "cards": 59,
+  "spells": 25,
+  "relevant": [
+    {
+      "id": "ru_wall",
+      "name": "Kül Çemberi",
+      "ops": [
+        {
+          "k": "zone",
+          "dps": 12,
+          "dur": 6,
+          "r": 0.12,
+          "kind": "burn"
+        },
+        {
+          "dps": 17
+        },
+        {
+          "dur": 9
+        }
+      ]
+    },
+    {
+      "id": "ru_wave",
+      "name": "Alev Geri Tepmesi",
+      "ops": [
+        {
+          "k": "dmg",
+          "a": 30
+        },
+        {
+          "k": "dot",
+          "dps": 5,
+          "dur": 3,
+          "kind": "burn"
+        },
+        {
+          "dps": 9,
+          "dur": 4
+        }
+      ]
+    },
+    {
+      "id": "ru_ash",
+      "name": "Can Külleşmesi",
+      "ops": [
+        {
+          "k": "soulBurn",
+          "dur": 5,
+          "finalPct": 0.15
+        },
+        {
+          "finalPct": 0.05
+        }
+      ]
+    }
+  ],
+  "regularDot": []
+}

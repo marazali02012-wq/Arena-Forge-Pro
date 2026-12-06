@@ -1,0 +1,15 @@
+tower single max doses 1 hp [ 467 ] heal null
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert.ok(tr.filter(f=>authored?f.acid:f.green).length>75)
+
+    at /tmp/hydra/qa/test.cjs:134:14
+    at runNextTicks (node:internal/process/task_queues:65:5)
+    at process.processImmediate (node:internal/timers:541:9) {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

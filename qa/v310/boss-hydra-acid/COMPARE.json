@@ -1,0 +1,708 @@
+{
+  "pairedCases": 34,
+  "motorSteps": 3910,
+  "rows": [
+    {
+      "arena": "tower",
+      "lane": 0,
+      "mode": "single",
+      "width": 740,
+      "quality": "normal",
+      "frames": 115,
+      "maxProjectedYPx": 0.6666666666666572,
+      "maxDose": 1,
+      "activeDraws": 90,
+      "hp": [
+        467
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "tower",
+      "lane": 1,
+      "mode": "fury",
+      "width": 800,
+      "quality": "normal",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 5,
+      "activeDraws": 450,
+      "hp": [
+        459,
+        459,
+        459,
+        459,
+        459,
+        500
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "tower",
+      "lane": 2,
+      "mode": "crowd",
+      "width": 740,
+      "quality": "normal",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 4,
+      "activeDraws": 360,
+      "hp": [
+        467,
+        467,
+        467,
+        467,
+        500,
+        500
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "tower",
+      "lane": 0,
+      "mode": "healing",
+      "width": 800,
+      "quality": "normal",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 1,
+      "activeDraws": 90,
+      "hp": [
+        567
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": [
+        20,
+        80,
+        true
+      ]
+    },
+    {
+      "arena": "tower",
+      "lane": 1,
+      "mode": "shield",
+      "width": 740,
+      "quality": "normal",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        500
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "tower",
+      "lane": 2,
+      "mode": "immune",
+      "width": 800,
+      "quality": "normal",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        500
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "tower",
+      "lane": 0,
+      "mode": "fatal",
+      "width": 740,
+      "quality": "normal",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        0
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "tower",
+      "lane": 1,
+      "mode": "m46",
+      "width": 800,
+      "quality": "normal",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        466
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "tower",
+      "lane": 2,
+      "mode": "dragon",
+      "width": 740,
+      "quality": "normal",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        475
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "sky",
+      "lane": 0,
+      "mode": "single",
+      "width": 740,
+      "quality": "normal",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 1,
+      "activeDraws": 90,
+      "hp": [
+        471
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "sky",
+      "lane": 1,
+      "mode": "fury",
+      "width": 800,
+      "quality": "normal",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 5,
+      "activeDraws": 450,
+      "hp": [
+        465,
+        465,
+        465,
+        465,
+        465,
+        500
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "sky",
+      "lane": 2,
+      "mode": "crowd",
+      "width": 740,
+      "quality": "normal",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 4,
+      "activeDraws": 360,
+      "hp": [
+        471,
+        471,
+        471,
+        471,
+        500,
+        500
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "sky",
+      "lane": 0,
+      "mode": "healing",
+      "width": 800,
+      "quality": "normal",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 1,
+      "activeDraws": 90,
+      "hp": [
+        571
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": [
+        20,
+        80,
+        true
+      ]
+    },
+    {
+      "arena": "sky",
+      "lane": 1,
+      "mode": "shield",
+      "width": 740,
+      "quality": "normal",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        500
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "sky",
+      "lane": 2,
+      "mode": "immune",
+      "width": 800,
+      "quality": "normal",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        500
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "sky",
+      "lane": 0,
+      "mode": "fatal",
+      "width": 740,
+      "quality": "normal",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        0
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "sky",
+      "lane": 1,
+      "mode": "m46",
+      "width": 800,
+      "quality": "normal",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        466
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "tower",
+      "lane": 0,
+      "mode": "single",
+      "width": 740,
+      "quality": "low",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 1,
+      "activeDraws": 90,
+      "hp": [
+        467
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "tower",
+      "lane": 1,
+      "mode": "fury",
+      "width": 800,
+      "quality": "low",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 5,
+      "activeDraws": 450,
+      "hp": [
+        459,
+        459,
+        459,
+        459,
+        459,
+        500
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "tower",
+      "lane": 2,
+      "mode": "crowd",
+      "width": 740,
+      "quality": "low",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 4,
+      "activeDraws": 360,
+      "hp": [
+        467,
+        467,
+        467,
+        467,
+        500,
+        500
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "tower",
+      "lane": 0,
+      "mode": "healing",
+      "width": 800,
+      "quality": "low",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 1,
+      "activeDraws": 90,
+      "hp": [
+        567
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": [
+        20,
+        80,
+        true
+      ]
+    },
+    {
+      "arena": "tower",
+      "lane": 1,
+      "mode": "shield",
+      "width": 740,
+      "quality": "low",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        500
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "tower",
+      "lane": 2,
+      "mode": "immune",
+      "width": 800,
+      "quality": "low",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        500
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "tower",
+      "lane": 0,
+      "mode": "fatal",
+      "width": 740,
+      "quality": "low",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        0
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "tower",
+      "lane": 1,
+      "mode": "m46",
+      "width": 800,
+      "quality": "low",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        466
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "tower",
+      "lane": 2,
+      "mode": "dragon",
+      "width": 740,
+      "quality": "low",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        475
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "sky",
+      "lane": 0,
+      "mode": "single",
+      "width": 740,
+      "quality": "low",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 1,
+      "activeDraws": 90,
+      "hp": [
+        471
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "sky",
+      "lane": 1,
+      "mode": "fury",
+      "width": 800,
+      "quality": "low",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 5,
+      "activeDraws": 450,
+      "hp": [
+        465,
+        465,
+        465,
+        465,
+        465,
+        500
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "sky",
+      "lane": 2,
+      "mode": "crowd",
+      "width": 740,
+      "quality": "low",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 4,
+      "activeDraws": 360,
+      "hp": [
+        471,
+        471,
+        471,
+        471,
+        500,
+        500
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "sky",
+      "lane": 0,
+      "mode": "healing",
+      "width": 800,
+      "quality": "low",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 1,
+      "activeDraws": 90,
+      "hp": [
+        571
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": [
+        20,
+        80,
+        true
+      ]
+    },
+    {
+      "arena": "sky",
+      "lane": 1,
+      "mode": "shield",
+      "width": 740,
+      "quality": "low",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        500
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "sky",
+      "lane": 2,
+      "mode": "immune",
+      "width": 800,
+      "quality": "low",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        500
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "sky",
+      "lane": 0,
+      "mode": "fatal",
+      "width": 740,
+      "quality": "low",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        0
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    },
+    {
+      "arena": "sky",
+      "lane": 1,
+      "mode": "m46",
+      "width": 800,
+      "quality": "low",
+      "frames": 115,
+      "maxProjectedYPx": 0,
+      "maxDose": 0,
+      "activeDraws": 0,
+      "hp": [
+        466
+      ],
+      "portal": [
+        39819,
+        39819
+      ],
+      "heal": null
+    }
+  ]
+}
