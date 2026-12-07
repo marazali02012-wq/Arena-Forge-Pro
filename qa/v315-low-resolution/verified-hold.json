@@ -1,0 +1,130 @@
+{
+  "run": 47805889707,
+  "scope": "WebView83 API30 separate emulator instances, test-only forced Canvas. Approximate system time alignment; no physical display FPS. Post-test screenshots have different map art, so do not support direct in-combat readability equivalence. Not accepted.",
+  "rows": [
+    {
+      "variant": "base",
+      "game_sha": "5b349c25ea66fa10a1c2674cc894f0e33e772df7be889b282749c6bc5f838230",
+      "qa_sha": "85bf07346ea01b034274fa296dee1951c596376aa688e3ac1260275cada80a9b",
+      "archive_sha": "b2801fec286e7d32e14dce7dcf45edac03265cc0ada727e9700ec8adb365808a",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "mode": "duel",
+      "contacts": 49,
+      "draw": {
+        "n": 503,
+        "p50": 33.4,
+        "p95": 57.1,
+        "p99": 240.2,
+        "over50": 36,
+        "max": 2957.4
+      },
+      "raf": {
+        "n": 968,
+        "p50": 16.67,
+        "p95": 33.33,
+        "p99": 133.33,
+        "over50": 27,
+        "max": 3050
+      },
+      "largest_gap": {
+        "at": 606,
+        "ms": 3050
+      },
+      "trace_roundtrip_clock_ms": 28,
+      "app_native_overlap": [
+        {
+          "name": "WebViewFunctor::drawGl",
+          "ms": 3265.7,
+          "at_ms": 395.9,
+          "overlap_ms": 3050
+        }
+      ],
+      "trace_stats": [],
+      "view_gfx_summary": [
+        "Total frames rendered: 606",
+        "Janky frames: 371 (61.22%)",
+        "50th percentile: 19ms",
+        "90th percentile: 38ms",
+        "95th percentile: 61ms",
+        "99th percentile: 400ms",
+        "Total frames rendered: 608",
+        "Janky frames: 373 (61.35%)",
+        "50th percentile: 19ms",
+        "90th percentile: 38ms",
+        "95th percentile: 61ms",
+        "99th percentile: 400ms"
+      ],
+      "screenshot_sha": "896a9669b999eb8261b6ae5c0c26f1af307acb634e29d094a2d64bcc690af356"
+    },
+    {
+      "variant": "candidate",
+      "game_sha": "d38dcc0c8a00caf84a419e1ba9957bcd83eeeac5793b38555c2a34b23d7cdb7e",
+      "qa_sha": "04752021e07c7e68d79a94379b2f6ba80152952aecd9585910d92b739fc30924",
+      "archive_sha": "75c30bc619f66cebbd8cda5e3a2083630f63c4ec9395d217150179c0ab0f4e27",
+      "canvas": [
+        925,
+        450
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "mode": "duel",
+      "contacts": 50,
+      "draw": {
+        "n": 499,
+        "p50": 33.2,
+        "p95": 50.2,
+        "p99": 191.7,
+        "over50": 26,
+        "max": 2243.5
+      },
+      "raf": {
+        "n": 973,
+        "p50": 16.67,
+        "p95": 16.67,
+        "p99": 100,
+        "over50": 20,
+        "max": 2183.33
+      },
+      "largest_gap": {
+        "at": 7720.2,
+        "ms": 2183.3
+      },
+      "trace_roundtrip_clock_ms": 28,
+      "app_native_overlap": [
+        {
+          "name": "WebViewFunctor::drawGl",
+          "ms": 2227.2,
+          "at_ms": 7681.6,
+          "overlap_ms": 2183.3
+        }
+      ],
+      "trace_stats": [],
+      "view_gfx_summary": [
+        "Total frames rendered: 615",
+        "Janky frames: 220 (35.77%)",
+        "50th percentile: 12ms",
+        "90th percentile: 29ms",
+        "95th percentile: 48ms",
+        "99th percentile: 600ms",
+        "Total frames rendered: 616",
+        "Janky frames: 221 (35.88%)",
+        "50th percentile: 13ms",
+        "90th percentile: 29ms",
+        "95th percentile: 48ms",
+        "99th percentile: 600ms"
+      ],
+      "screenshot_sha": "b5285cf1e0639468b32163a7bf7f02f7d0a171018580cf8fc5905243a38bd445"
+    }
+  ],
+  "archive_sha_and_crc_verified": true,
+  "decision": "Hold resolution patch and V315 distribution. Controls and hit counts passed, draw callback p95 improved 57.1→50.2 ms; native gfx p99 worsened 400→600 ms; biggest observed callback gap remains 2.18 s and falls within a 2.227 s native WebView draw scope. Separate emulators and different post-match art prevent strong causal or visual comparison. No physical Realme C55 evidence or online tests."
+}
