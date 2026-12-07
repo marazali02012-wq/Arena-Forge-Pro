@@ -85,7 +85,7 @@ window.afRosterAudit=(()=>{
     for(const shot of af323Shots){
       if(shot.u!==audit.actor||shot.target!==audit.target||audit.seen.has(shot)||!Number.isFinite(shot.x0)||!Number.isFinite(shot.y0))continue;
       audit.seen.add(shot);
-      const q={kind:shot.kind,t0:+shot.t0.toFixed(5),t1:+shot.t1.toFixed(5),x:+shot.x0.toFixed(5),y:+shot.y0.toFixed(5)};
+      const q={anchorY:+audit.actor._vis.y.toFixed(5),kind:shot.kind,t0:+shot.t0.toFixed(5),t1:+shot.t1.toFixed(5),x:+shot.x0.toFixed(5),y:+shot.y0.toFixed(5)};
       const framed=audit.lastBaked?.t===elapsed?audit.lastBaked.frame:null;
       if(framed!==null){
         const v=audit.actor._af321.V,z=audit.actor._vis,rec=afBatch2DData[audit.actor.heroType];

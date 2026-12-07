@@ -22,7 +22,7 @@ for w in (740,800):
         for q,r,h in zip(x['shots'],y['shots'],y['impacts'],strict=True):
             assert q['kind']==r['kind']=='arrow' and q['t0']==r['t0'] and q['t1']==r['t1'] and q['x']==r['x']
             raw_y=max(raw_y,abs(q['y']-r['y']))
-            assert abs((q['y']-x['xy']['y'])-(r['y']-y['xy']['y']))<.0001
+            assert abs((q['y']-q['anchorY'])-(r['y']-r['anchorY']))<.0001,(w,id,team,q,r)
             assert r['frame']==7 and 0<=r['skew']<=2.5
             assert r['t0']<r['t1']<=h['t']<=r['t1']+.04001
         rows.append({'name':y['name'],'team':team,'width':w,'frameCount':len(y['bakedFrames']),'shots':y['shots'],'impacts':y['impacts']})
