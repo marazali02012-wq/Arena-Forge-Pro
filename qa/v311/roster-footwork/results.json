@@ -1,0 +1,55 @@
+{
+  "cases": {
+    "af37_agir_zirhli": {
+      "cases": 6,
+      "walking_frames": 180,
+      "before_steps": 0,
+      "after_steps": 180
+    },
+    "af37_kizil_duellocu": {
+      "cases": 6,
+      "walking_frames": 138,
+      "before_steps": 0,
+      "after_steps": 138
+    },
+    "af37_buz_sovalyesi": {
+      "cases": 6,
+      "walking_frames": 168,
+      "before_steps": 0,
+      "after_steps": 168
+    },
+    "af37_golge_avcisi": {
+      "cases": 6,
+      "walking_frames": 132,
+      "before_steps": 0,
+      "after_steps": 132
+    }
+  },
+  "excluded_shared_rig": {
+    "af37_mizrak_ustasi": {
+      "ally": "stormcaller",
+      "enemy": "flameguard"
+    },
+    "af37_isik_okcusu": {
+      "ally": "stormcaller",
+      "enemy": "flameguard"
+    }
+  },
+  "matches": {
+    "tower": {
+      "completed": true,
+      "won": true,
+      "t": 28.96
+    },
+    "arena": {
+      "completed": true,
+      "won": true,
+      "t": 33.28
+    },
+    "echo": {
+      "completed": true,
+      "won": true,
+      "t": 115.64
+    }
+  }
+}
