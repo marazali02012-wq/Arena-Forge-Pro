@@ -1,0 +1,141 @@
+{
+  "actions": 47762461319,
+  "game_html_sha256": "eb8c33ed20e50ef01ac65431a21b3ae9b1036fdb16db80757f10719b1c5a1433",
+  "qa_html_sha256": "0fd6fd53143cbf523333ecb7e927cf30c69350b19a7db59d07172f12c12e9e06",
+  "profiles": {
+    "normal": {
+      "home": {
+        "wall": 15000.299999999996,
+        "raf": {
+          "n": 881,
+          "p50": 16.67,
+          "p95": 16.67,
+          "p99": 16.67,
+          "over50": 1,
+          "max": 316.67
+        },
+        "timers": {
+          "n": 293,
+          "p50": 50,
+          "p95": 50.3,
+          "p99": 51.7,
+          "over50": 119,
+          "max": 402.3
+        },
+        "tasks": [
+          {
+            "at": 1145,
+            "ms": 347.1
+          }
+        ]
+      },
+      "combat": {
+        "raf": {
+          "n": 1145,
+          "p50": 16.67,
+          "p95": 16.67,
+          "p99": 100,
+          "over50": 26,
+          "max": 933.33
+        },
+        "draw": {
+          "n": 581,
+          "p50": 33.4,
+          "p95": 50.8,
+          "p99": 300.7,
+          "over50": 30,
+          "max": 962.1
+        },
+        "heartbeat": {
+          "n": 471,
+          "p50": 50,
+          "p95": 61.2,
+          "p99": 125.1,
+          "over50": 169,
+          "max": 190.1
+        },
+        "contacts": 49,
+        "renderer": "2d",
+        "glDecision": {
+          "kind": "software",
+          "reason": "software-webgl-canvas"
+        }
+      }
+    },
+    "low": {
+      "home": {
+        "wall": 15000.499999999989,
+        "raf": {
+          "n": 885,
+          "p50": 16.67,
+          "p95": 16.67,
+          "p99": 16.67,
+          "over50": 1,
+          "max": 250
+        },
+        "timers": {
+          "n": 296,
+          "p50": 50,
+          "p95": 50.1,
+          "p99": 50.4,
+          "over50": 99,
+          "max": 285
+        },
+        "tasks": [
+          {
+            "at": 1658,
+            "ms": 271.2
+          }
+        ]
+      },
+      "combat": {
+        "raf": {
+          "n": 1183,
+          "p50": 16.67,
+          "p95": 16.67,
+          "p99": 83.33,
+          "over50": 21,
+          "max": 833.33
+        },
+        "draw": {
+          "n": 599,
+          "p50": 33.3,
+          "p95": 41.2,
+          "p99": 144.7,
+          "over50": 24,
+          "max": 883.2
+        },
+        "heartbeat": {
+          "n": 453,
+          "p50": 50,
+          "p95": 55.5,
+          "p99": 97.2,
+          "over50": 161,
+          "max": 292.7
+        },
+        "contacts": 48,
+        "renderer": "2d",
+        "glDecision": {
+          "kind": null,
+          "reason": null
+        }
+      }
+    }
+  },
+  "scope": "Same Android API30 emulator process, visible home and local bot duel; no physical device, no online matchmaking.",
+  "artifacts": [
+    {
+      "id": 16035520639,
+      "name": "arena-idle-control-low",
+      "digest": "sha256:f2b347c236d95accbc02cfd169d02576568017e3ddce6f152bb5c5103fbffb46",
+      "crc": "verified"
+    },
+    {
+      "id": 16034214126,
+      "name": "arena-idle-control-normal",
+      "digest": "sha256:8457c50660c8dce6fcf876044207129b542a63be0a4b17b624f75c039189be98",
+      "crc": "verified"
+    }
+  ],
+  "finding": "Occasional frame gaps already exist at home, but these runs show larger RAF gaps during battle. They do not establish a physical device result or a sole cause."
+}
