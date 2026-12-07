@@ -1,0 +1,2 @@
+# First idle-control QA APK
+47761814279: both artifacts passed archive SHA-256 and CRC; neither profile executed the idle or battle measurement. The original candidate HTML hash matched the prior successful WebView builds; new injected JS added logical assignment to the same enclosing script as the game boot. The Android screenshot shows the boot guard's error state. Replaced that test-only syntax with ordinary assignment, and saved page exceptions in the automation timeout message. Not evidence of a failure in the uninstrumented game.

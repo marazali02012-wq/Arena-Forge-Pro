@@ -98,9 +98,9 @@ window.afNativeBattleQA=(()=>{
        for(const x of l.getEntries())if(tasks.length<60)tasks.push({at:+(x.startTime-beg).toFixed(1),ms:+x.duration.toFixed(1)});
      }):null;
      try{observer?.observe({entryTypes:['longtask']});}catch(_){}
-     const pulse=t=>{if(prevRaf!==null)r.push(t-prevRaf);prevRaf=t;wasHidden||=document.hidden;rafId=requestAnimationFrame(pulse);};
+     const pulse=t=>{if(prevRaf!==null)r.push(t-prevRaf);prevRaf=t;wasHidden=wasHidden||document.hidden;rafId=requestAnimationFrame(pulse);};
      rafId=requestAnimationFrame(pulse);
-     const heartbeat=setInterval(()=>{const t=now();timers.push(t-prevTimer);prevTimer=t;wasHidden||=document.hidden;},50);
+     const heartbeat=setInterval(()=>{const t=now();timers.push(t-prevTimer);prevTimer=t;wasHidden=wasHidden||document.hidden;},50);
      setTimeout(()=>{
        clearInterval(heartbeat);cancelAnimationFrame(rafId);observer?.disconnect();
        resolve({wall:now()-beg,raf:stats(r),timers:stats(timers),tasks,hidden:wasHidden,playing,drawErrors:window.__afDrawErrors||0});
