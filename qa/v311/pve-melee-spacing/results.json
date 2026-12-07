@@ -1,0 +1,253 @@
+{
+  "affected": [
+    {
+      "mode": "tower",
+      "team": "ally",
+      "lane": 0,
+      "before": 0.06431999999999999,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "tower",
+      "team": "ally",
+      "lane": 1,
+      "before": 0.06431999999999999,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "tower",
+      "team": "ally",
+      "lane": 2,
+      "before": 0.06431999999999999,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "tower",
+      "team": "enemy",
+      "lane": 0,
+      "before": 0.06335999999999997,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "tower",
+      "team": "enemy",
+      "lane": 1,
+      "before": 0.06335999999999997,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "tower",
+      "team": "enemy",
+      "lane": 2,
+      "before": 0.06335999999999997,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "sky",
+      "team": "ally",
+      "lane": 0,
+      "before": 0.06431999999999999,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "sky",
+      "team": "ally",
+      "lane": 1,
+      "before": 0.06431999999999999,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "sky",
+      "team": "ally",
+      "lane": 2,
+      "before": 0.06431999999999999,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "sky",
+      "team": "enemy",
+      "lane": 0,
+      "before": 0.06335999999999997,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "sky",
+      "team": "enemy",
+      "lane": 1,
+      "before": 0.06335999999999997,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "sky",
+      "team": "enemy",
+      "lane": 2,
+      "before": 0.06335999999999997,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "echo",
+      "team": "ally",
+      "lane": 0,
+      "before": 0.06431999999999999,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "echo",
+      "team": "ally",
+      "lane": 1,
+      "before": 0.06431999999999999,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "echo",
+      "team": "ally",
+      "lane": 2,
+      "before": 0.06431999999999999,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "echo",
+      "team": "enemy",
+      "lane": 0,
+      "before": 0.06335999999999997,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "echo",
+      "team": "enemy",
+      "lane": 1,
+      "before": 0.06335999999999997,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "echo",
+      "team": "enemy",
+      "lane": 2,
+      "before": 0.06335999999999997,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "campaign",
+      "team": "ally",
+      "lane": 0,
+      "before": 0.06431999999999999,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "campaign",
+      "team": "ally",
+      "lane": 1,
+      "before": 0.06431999999999999,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "campaign",
+      "team": "ally",
+      "lane": 2,
+      "before": 0.06431999999999999,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "campaign",
+      "team": "enemy",
+      "lane": 0,
+      "before": 0.06335999999999997,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "campaign",
+      "team": "enemy",
+      "lane": 1,
+      "before": 0.06335999999999997,
+      "after": 0.06501000000000001,
+      "hits": 4
+    },
+    {
+      "mode": "campaign",
+      "team": "enemy",
+      "lane": 2,
+      "before": 0.06335999999999997,
+      "after": 0.06501000000000001,
+      "hits": 4
+    }
+  ],
+  "unchanged": 60,
+  "matches": [
+    {
+      "mode": "arena",
+      "won": true,
+      "seconds": 33.28,
+      "terminal": true
+    },
+    {
+      "mode": "boss",
+      "won": true,
+      "seconds": 13.101,
+      "terminal": true
+    },
+    {
+      "mode": "campaign",
+      "won": true,
+      "seconds": 42.76,
+      "terminal": true
+    },
+    {
+      "mode": "dark",
+      "won": true,
+      "seconds": 43.24,
+      "terminal": true
+    },
+    {
+      "mode": "echo",
+      "won": true,
+      "seconds": 115.64,
+      "terminal": true
+    },
+    {
+      "mode": "flag",
+      "won": true,
+      "seconds": 47.96,
+      "terminal": true
+    },
+    {
+      "mode": "secret",
+      "won": true,
+      "seconds": 39.84,
+      "terminal": true
+    },
+    {
+      "mode": "sky",
+      "won": true,
+      "seconds": 27.84,
+      "terminal": true
+    },
+    {
+      "mode": "tower",
+      "won": true,
+      "seconds": 28.96,
+      "terminal": true
+    }
+  ]
+}
