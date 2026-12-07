@@ -1,0 +1,6 @@
+# Arena Android WebView maç ölçümü
+Yalnız bir debug APK, ayrı CI emülatörü, ağ kapalı. V313 masaüstü regresyon yerine mevcut kontur adayının tam kaynak SHA'sı önce doğrulanır; geçici HTML'e test köprüsü eklenir. APK içindeki enjekte edilen SHA da doğrulanır. WebView inceleme erişimi sadece işte geçici kopyaya `BuildConfig.DEBUG` koşuluyla eklenir. APK dağıtılmaz; Play, ana dal ve canlı hesaplar kullanılmaz.
+
+Misafir düğmesine basılır, botlu Arena kontrollü bir deste ve başlangıç tohumu ile açılır. Gerçek WebView kare döngüsü çalışır; zaman ileri sarılmaz. Her çalışma ilk oyun çizimini, kare çağrı aralıklarını, botun ilk kartını, yerleştirmeyi ve temasları kaydeder. İki profil: ayarlara müdahale edilmemiş normal, sonra düşük grafik ve yazılım Canvas'a zorlama. Ayrı uygulama durumları, aynı emülatör ekranı. Emülatörün normal profilde seçtiği 2D/GL ayrıca kaydedilir, GL varsayılmaz.
+
+Ekran videosu tam kararma için taranır. `blackdetect` yalnız neredeyse tamamen siyah video görüntülerini bulur; yükleme mi savaş geçişi mi anlamak için video ve ölçüm zamanları birlikte okunur. Çizim çağrıları, fiziksel Realme C55 ekranında gösterilen FPS'e eşit değildir. Ağ kapalı olduğundan canlı eşleşme testi değildir.

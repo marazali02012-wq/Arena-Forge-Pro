@@ -1,0 +1,50 @@
+'use strict';
+const assert=require('node:assert/strict'),fs=require('node:fs');
+const [which,out]=process.argv.slice(2),pause=ms=>new Promise(r=>setTimeout(r,ms));
+const base='http://127.0.0.1:9222',root='https://appassets.androidplatform.net/assets/www/index.html';
+async function getTarget(){
+ for(let i=0;i<60;i++){
+  try{const a=await(await fetch(base+'/json/list',{signal:AbortSignal.timeout(900)})).json();const p=a.find(x=>x.type==='page'&&x.url.startsWith(root)&&x.webSocketDebuggerUrl);if(p)return p;}catch(_){}
+  await pause(550);
+ }
+ throw Error('Android WebView local target missing');
+}
+(async()=>{
+ const p=await getTarget(),ws=new WebSocket(p.webSocketDebuggerUrl),pending=new Map(),errors=[];
+ let id=0;
+ await new Promise((yes,no)=>{ws.addEventListener('open',yes,{once:true});ws.addEventListener('error',no,{once:true});});
+ ws.addEventListener('message',({data})=>{const m=JSON.parse(data);if(m.id&&pending.has(m.id)){const f=pending.get(m.id);pending.delete(m.id);m.error?f.reject(Error(JSON.stringify(m.error))):f.resolve(m.result);}
+ if(m.method==='Runtime.exceptionThrown')errors.push(m.params.exceptionDetails.exception?.description||m.params.exceptionDetails.text);});
+ const send=(method,params={})=>new Promise((resolve,reject)=>{const n=++id;const t=setTimeout(()=>{pending.delete(n);reject(Error('CDP timeout '+method));},12000);
+ pending.set(n,{resolve:v=>{clearTimeout(t);resolve(v);},reject:e=>{clearTimeout(t);reject(e);}});ws.send(JSON.stringify({id:n,method,params}));});
+ const ev=async expression=>{const r=await send('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});
+ if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);return r.result?.value;};
+ const wait=async (expr,n=90)=>{for(let i=0;i<n;i++){const r=await ev(expr);if(r)return r;await pause(350);}throw Error('state did not arrive: '+expr);};
+ try{
+  await send('Runtime.enable');
+  await wait('!!(window.afp309BootReady&&window.afNativeBattleQA)');
+  await ev('localStorage.setItem("afpFtueOffV1","1");true');
+  if(which==='low'){
+   await ev('localStorage.setItem("arenaForgeProSettingsV274",JSON.stringify({lowGraphics:true,sound:false,music:false}));true');
+   await send('Page.reload',{ignoreCache:true});
+   await pause(900);
+  }
+  await wait('!!(window.afp309BootReady&&window.afNativeBattleQA&&document.querySelector(\'button[data-act="guest"]\'))');
+  await ev('(document.querySelector(\'button[data-act="guest"]\').click(),true)');
+  await wait('(()=>{const b=document.querySelector(\'button[data-act="guest"]\');return !b||!b.getClientRects().length||getComputedStyle(b).visibility==="hidden"})()');
+  fs.writeFileSync(out+'/armed','ready\n');
+  await pause(1400);
+  const started=await ev('afNativeBattleQA.start('+(which==='low')+')');
+  assert.equal(started.mode,'arena');if(which==='low')assert.equal(started.low,true);
+  const samples=[];
+  for(let i=0;i<23;i++){await pause(1050);const s=await ev('afNativeBattleQA.snapshot()');samples.push(s);if(!s.playing&&s.contacts>0)break;}
+  const result={which,started,samples,errors,summary:samples.at(-1)};
+  fs.writeFileSync(out+'/battle.json',JSON.stringify(result,null,2)+'\n');
+  const s=result.summary;
+  assert(!errors.length&&!s.drawErrors&&!s.engineErrors&&!s.paused,JSON.stringify(result));
+  assert(Number.isFinite(s.firstGameDrawMs)&&s.draw.n>=24&&s.elapsed>=7&&s.deploys>=2&&s.firstBotAt!==null&&s.contacts>=1,JSON.stringify(s));
+  assert(s.renderer==='2d'||s.renderer==='gl',JSON.stringify(s));
+  if(which==='low')assert(s.renderer==='2d'&&s.outline?.hits>0,JSON.stringify(s));
+  console.log(JSON.stringify(s));
+ }finally{ws.close()}
+})().catch(e=>{console.error(e);process.exitCode=1});
