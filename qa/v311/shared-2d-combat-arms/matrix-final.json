@@ -1,0 +1,1078 @@
+{
+  "hash": "b2e1d6bebb957fe5f8e12a13e0d17bbac70e5294d08fbf913bed03ef11b8b28a",
+  "output": [
+    {
+      "id": "afn_alize_bicakli",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 2593892661
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 3758877529
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 3466157689
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 3037148072
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 1719400468
+        }
+      ]
+    },
+    {
+      "id": "afn_ayaz_kalkanlisi",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 766522667
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 3054643268
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 2759779339
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 3251622355
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 1424301462
+        }
+      ]
+    },
+    {
+      "id": "afn_bulut_dalgici",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 3443069340
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 2130305491
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 1621862767
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 3151033505
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 4115653467
+        }
+      ]
+    },
+    {
+      "id": "afn_buz_zurnacisi",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 3920321769
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 1251078848
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 2635312473
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 3820422881
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 2656766779
+        }
+      ]
+    },
+    {
+      "id": "afn_donuk_mizrakci",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 3195730739
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 184205471
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 2463012228
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 267710115
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 353824759
+        }
+      ]
+    },
+    {
+      "id": "afn_el_arabali_topcu",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 1365554603
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 2988001064
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 3783292201
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 3184867524
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 2017082233
+        }
+      ]
+    },
+    {
+      "id": "afn_firtina_baglayici",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 1867394448
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 1937074861
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 2666025728
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 2031469408
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 3594648279
+        }
+      ]
+    },
+    {
+      "id": "afn_gece_yirticisi",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 3764954207
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 2715602765
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 3438120543
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 3792495825
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 3506245110
+        }
+      ]
+    },
+    {
+      "id": "afn_kapi_ustasi",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 201247876
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 1927224784
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 2607029794
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 2615022023
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 1189171722
+        }
+      ]
+    },
+    {
+      "id": "afn_kar_fenercisi",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 3637468933
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 4037273655
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 282725713
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 3423193397
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 658444901
+        }
+      ]
+    },
+    {
+      "id": "afn_kehribar_sovalye",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 2334670111
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 1679787473
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 3934369358
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 1925379634
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 987737469
+        }
+      ]
+    },
+    {
+      "id": "afn_kiragi_dokuyucusu",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 3639939002
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 1833552652
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 3279537408
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 35475971
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 1339884629
+        }
+      ]
+    },
+    {
+      "id": "afn_kirik_kuklaci",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 2708477222
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 2247259325
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 1019551057
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 2458185655
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 2565340457
+        }
+      ]
+    },
+    {
+      "id": "afn_kirik_saat_efendisi",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 1133290430
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 3239399863
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 3808489143
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 2178602750
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 1314266672
+        }
+      ]
+    },
+    {
+      "id": "afn_kok_titani",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 1933315865
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 2159701615
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 2138634644
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 2623745729
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 2306018402
+        }
+      ]
+    },
+    {
+      "id": "afn_kutup_kiricisi",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 2507519809
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 2013179343
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 583539789
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 962099691
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 713669525
+        }
+      ]
+    },
+    {
+      "id": "afn_mantar_davulcusu",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 3558043168
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 2931110324
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 228510245
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 4181227269
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 3962593362
+        }
+      ]
+    },
+    {
+      "id": "afn_ocak_dovucusu",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 790471269
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 654568337
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 3695275583
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 2417646799
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 1958235996
+        }
+      ]
+    },
+    {
+      "id": "afn_sedef_pervane",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 1564207553
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 3227572177
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 3965232462
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 1732642194
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 1957800827
+        }
+      ]
+    },
+    {
+      "id": "afn_sicrayan_kocbasi",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 1368066532
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 1874457190
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 1876558147
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 1888168629
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 2136621416
+        }
+      ]
+    },
+    {
+      "id": "afn_toprak_yarici",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 3123760753
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 330861803
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 1829454103
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 102049671
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 2272227888
+        }
+      ]
+    },
+    {
+      "id": "afn_zincir_kiran",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 2294409986
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 3336026629
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 2969729902
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 3017922745
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 1590476718
+        }
+      ]
+    },
+    {
+      "id": "af37_golge_suikastci",
+      "status": "atlas-animated",
+      "read": [
+        {
+          "state": "attack",
+          "frame": 3,
+          "bitmap": 2594253379
+        },
+        {
+          "state": "attack",
+          "frame": 4,
+          "bitmap": 1848034647
+        },
+        {
+          "state": "attack",
+          "frame": 5,
+          "bitmap": 3206266507
+        },
+        {
+          "state": "attack",
+          "frame": 6,
+          "bitmap": 2446069781
+        },
+        {
+          "state": "attack",
+          "frame": 7,
+          "bitmap": 2759594831
+        }
+      ]
+    },
+    {
+      "id": "mage",
+      "art": "mage",
+      "status": "articulated",
+      "cold": 6.800000000046566,
+      "warm": [
+        0.30000000004656613,
+        0
+      ]
+    },
+    {
+      "id": "af37_kilicli_asker",
+      "art": "af37_kilicli_asker",
+      "status": "articulated",
+      "cold": 2.4000000001396984,
+      "warm": [
+        0.10000000009313226,
+        0.09999999986030161
+      ]
+    },
+    {
+      "id": "af37_orman_okcu",
+      "art": "af37_orman_okcu",
+      "status": "articulated",
+      "cold": 2.300000000046566,
+      "warm": [
+        0.30000000004656613,
+        0.10000000009313226
+      ]
+    },
+    {
+      "id": "af37_mavi_buyucu",
+      "art": "af37_mavi_buyucu",
+      "status": "articulated",
+      "cold": 1.6000000000931323,
+      "warm": [
+        0.19999999995343387,
+        0.09999999986030161
+      ]
+    },
+    {
+      "id": "af37_isik_sifacisi",
+      "art": "af37_isik_sifacisi",
+      "status": "articulated",
+      "cold": 1.4000000001396984,
+      "warm": [
+        0.10000000009313226,
+        0
+      ]
+    },
+    {
+      "id": "af37_cuce_savasci",
+      "art": "af37_cuce_savasci",
+      "status": "articulated",
+      "cold": 2.5999999998603016,
+      "warm": [
+        0,
+        0.30000000004656613
+      ]
+    },
+    {
+      "id": "af37_agir_zirhli",
+      "art": "af37_agir_zirhli",
+      "status": "articulated",
+      "cold": 1.5,
+      "warm": [
+        0.20000000018626451,
+        0.09999999986030161
+      ]
+    },
+    {
+      "id": "af37_kizil_duellocu",
+      "art": "af37_kizil_duellocu",
+      "status": "articulated",
+      "cold": 1.8999999999068677,
+      "warm": [
+        0.09999999986030161,
+        0.10000000009313226
+      ]
+    },
+    {
+      "id": "af37_kesifci",
+      "art": "af37_kesifci",
+      "status": "articulated",
+      "cold": 1.6000000000931323,
+      "warm": [
+        0.09999999986030161,
+        0
+      ]
+    },
+    {
+      "id": "af37_ates_buyucusu",
+      "art": "af37_ates_buyucusu",
+      "status": "articulated",
+      "cold": 2.8999999999068677,
+      "warm": [
+        0.19999999995343387,
+        0.19999999995343387
+      ]
+    },
+    {
+      "id": "af37_nekromanci",
+      "art": "af37_nekromanci",
+      "status": "articulated",
+      "cold": 2.5,
+      "warm": [
+        0,
+        0.19999999995343387
+      ]
+    },
+    {
+      "id": "af37_buz_sovalyesi",
+      "art": "af37_buz_sovalyesi",
+      "status": "articulated",
+      "cold": 3.9000000001396984,
+      "warm": [
+        0.10000000009313226,
+        0.19999999995343387
+      ]
+    },
+    {
+      "id": "af37_alev_muhafizi",
+      "art": "af37_alev_muhafizi",
+      "status": "articulated",
+      "cold": 2.5999999998603016,
+      "warm": [
+        0.10000000009313226,
+        0.09999999986030161
+      ]
+    },
+    {
+      "id": "af37_golge_buyucusu",
+      "art": "af37_golge_buyucusu",
+      "status": "articulated",
+      "cold": 3.1000000000931323,
+      "warm": [
+        0.19999999995343387,
+        0.09999999986030161
+      ]
+    },
+    {
+      "id": "af37_muhendis_nisanci",
+      "art": "af37_muhendis_nisanci",
+      "status": "articulated",
+      "cold": 3.4000000001396984,
+      "warm": [
+        0.09999999986030161,
+        0.09999999986030161
+      ]
+    },
+    {
+      "id": "af37_dovus_ustasi",
+      "art": "af37_dovus_ustasi",
+      "status": "articulated",
+      "cold": 4.2999999998137355,
+      "warm": [
+        0.10000000009313226,
+        0.09999999986030161
+      ]
+    },
+    {
+      "id": "af37_iskelet_savasci",
+      "art": "af37_iskelet_savasci",
+      "status": "articulated",
+      "cold": 3.1000000000931323,
+      "warm": [
+        0.19999999995343387,
+        0.09999999986030161
+      ]
+    },
+    {
+      "id": "af37_iskelet_kalkanli",
+      "art": "af37_iskelet_kalkanli",
+      "status": "articulated",
+      "cold": 2.5,
+      "warm": [
+        0.10000000009313226,
+        0
+      ]
+    },
+    {
+      "id": "af37_ork_savasci",
+      "art": "af37_ork_savasci",
+      "status": "articulated",
+      "cold": 2.4000000001396984,
+      "warm": [
+        0.09999999986030161,
+        0.10000000009313226
+      ]
+    },
+    {
+      "id": "af37_kristal_golem",
+      "art": "af37_kristal_golem",
+      "status": "articulated",
+      "cold": 2.5,
+      "warm": [
+        0.09999999986030161,
+        0.10000000009313226
+      ]
+    },
+    {
+      "id": "af37_lav_golemi",
+      "art": "af37_lav_golemi",
+      "status": "articulated",
+      "cold": 4.2999999998137355,
+      "warm": [
+        0.30000000004656613,
+        0.19999999995343387
+      ]
+    },
+    {
+      "id": "af37_ates_elementali",
+      "art": "af37_ates_elementali",
+      "status": "articulated",
+      "cold": 2.800000000046566,
+      "warm": [
+        0,
+        0.09999999986030161
+      ]
+    },
+    {
+      "id": "af37_buz_elementali",
+      "art": "af37_buz_elementali",
+      "status": "articulated",
+      "cold": 3.199999999953434,
+      "warm": [
+        0.19999999995343387,
+        0.19999999995343387
+      ]
+    },
+    {
+      "id": "af37_orman_ruhu",
+      "art": "af37_orman_ruhu",
+      "status": "articulated",
+      "cold": 2.7999999998137355,
+      "warm": [
+        0.10000000009313226,
+        0.09999999986030161
+      ]
+    },
+    {
+      "id": "af37_tas_devi",
+      "art": "af37_tas_devi",
+      "status": "articulated",
+      "cold": 3,
+      "warm": [
+        0,
+        0.20000000018626451
+      ]
+    },
+    {
+      "id": "af37_ruh_cagirici",
+      "art": "af37_ruh_cagirici",
+      "status": "articulated",
+      "cold": 2.8999999999068677,
+      "warm": [
+        0.19999999995343387,
+        0
+      ]
+    },
+    {
+      "id": "af37_zehirci",
+      "art": "af37_zehirci",
+      "status": "articulated",
+      "cold": 2.2999999998137355,
+      "warm": [
+        0.19999999995343387,
+        0.10000000009313226
+      ]
+    },
+    {
+      "id": "af37_golge_avcisi",
+      "art": "af37_golge_avcisi",
+      "status": "articulated",
+      "cold": 2.800000000046566,
+      "warm": [
+        0.09999999986030161,
+        0.10000000009313226
+      ]
+    },
+    {
+      "id": "af37_elit_kadin_savasci",
+      "art": "af37_elit_kadin_savasci",
+      "status": "articulated",
+      "cold": 3,
+      "warm": [
+        0.09999999986030161,
+        0.19999999995343387
+      ]
+    },
+    {
+      "id": "af37_buz_muhafizi",
+      "art": "af37_buz_muhafizi",
+      "status": "articulated",
+      "cold": 3.1000000000931323,
+      "warm": [
+        0.19999999995343387,
+        0.19999999995343387
+      ]
+    },
+    {
+      "id": "af37_altin_muhafiz",
+      "art": "af37_altin_muhafiz",
+      "status": "articulated",
+      "cold": 4.900000000139698,
+      "warm": [
+        0.19999999995343387,
+        0.10000000009313226
+      ]
+    },
+    {
+      "id": "af37_samuray",
+      "art": "af37_samuray",
+      "status": "articulated",
+      "cold": 2.300000000046566,
+      "warm": [
+        0.10000000009313226,
+        0.09999999986030161
+      ]
+    },
+    {
+      "id": "af37_dovus_ustasi_ii",
+      "art": "af37_dovus_ustasi_ii",
+      "status": "spear-pilot",
+      "cold": 3.0999999998603016,
+      "warm": [
+        0.19999999995343387,
+        0
+      ]
+    },
+    {
+      "id": "af37_arbaletci",
+      "art": "af37_arbaletci",
+      "status": "articulated",
+      "cold": 2.300000000046566,
+      "warm": [
+        0.30000000004656613,
+        0.2999999998137355
+      ]
+    },
+    {
+      "id": "af37_alev_silahcisi",
+      "art": "af37_alev_silahcisi",
+      "status": "articulated",
+      "cold": 4,
+      "warm": [
+        0.09999999986030161,
+        0.30000000004656613
+      ]
+    },
+    {
+      "id": "af37_savas_muhendisi",
+      "art": "af37_savas_muhendisi",
+      "status": "articulated",
+      "cold": 4.300000000046566,
+      "warm": [
+        0.19999999995343387,
+        0
+      ]
+    }
+  ]
+}
