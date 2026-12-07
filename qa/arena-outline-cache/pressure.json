@@ -1,0 +1,12 @@
+{
+  "made": 472,
+  "verified": 472,
+  "hit": true,
+  "rejected": true,
+  "peak": 4194064,
+  "limit": 4194304,
+  "bytes": 4161456,
+  "evictions": 453,
+  "warm": true,
+  "errors": []
+}

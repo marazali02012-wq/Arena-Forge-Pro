@@ -1,0 +1,15 @@
+{
+  "baseline_ms": [
+    68.8,
+    92.9
+  ],
+  "candidate_ms": [
+    57.6,
+    48.6
+  ],
+  "relative_mean_pair_gain": 0.3432,
+  "clear_gain": true,
+  "sustained_30_draw_p95": false,
+  "nominal_peak_bytes": 1184836,
+  "note": "Cloud Chromium positive heuristic, not physical Android FPS."
+}
