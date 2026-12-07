@@ -1,0 +1,28 @@
+{
+  "source_run": 47755593074,
+  "artifact": 16031767789,
+  "archive_sha256": "5bf46f98792b5401e2741588045a4a065dd407e77ab66e8324ce2cf8196a052d",
+  "clips": {
+    "normal": {
+      "first_flat": 33.559911,
+      "last_flat_sample": 33.726578,
+      "next_nonflat": 37.728044
+    },
+    "low": {
+      "first_flat": 31.626144,
+      "last_flat_sample": 31.725078,
+      "next_nonflat": 35.230833
+    }
+  },
+  "median_RGB": [
+    17,
+    30,
+    48
+  ],
+  "finding": "Full-frame dark navy, distinct from blackdetect threshold. MP4 variable frame rate; 4.17/3.60s encoded hold interval. Observed between fading guest entry and initial battlefield with no stable visible home in these clips. Cannot yet attribute to guest handoff or battle request because the recorder lacks aligned stage timestamps. Third run not a completed match. Not a physical phone test.",
+  "video_sha256": [
+    "0834f8c7165db9a6f823f4a5d1267b2c3879f77249af28cf33a0de397f4f1921  normal/clip.mp4",
+    "5a6d2e75f958d3051904a571e73192339824fc638a94ad780ebadfa657b31d17  low/clip.mp4",
+    "f8eba53b419270ecc8b72032a49f55c386d23cbcae0bfdae0d5a9167d17b53fe  classic-low/clip.mp4"
+  ]
+}
