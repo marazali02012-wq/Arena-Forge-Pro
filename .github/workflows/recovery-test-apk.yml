@@ -1,0 +1,131 @@
+name: Arena Forge Pro recovery TEST APK
+on:
+  push:
+    branches: ['experiment/arena-flow-recovery']
+    paths: ['.github/workflows/recovery-test-apk.yml','packaging/recovery-apk/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  battle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [arena, flag, tower]
+    env:
+      LOW: '1'
+      WIDTH: '740'
+      MODE: ${{ matrix.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify the same game that is bundled in the APK
+        shell: bash
+        run: |
+          bash packaging/recovery-apk/reconstruct.sh
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/playwright" playwright@1.62.1
+          export NODE_PATH="$RUNNER_TEMP/playwright/node_modules"
+          "$RUNNER_TEMP/playwright/node_modules/.bin/playwright" install --with-deps chromium
+          export B="$(node -p "require('playwright').chromium.executablePath()")"
+          node qa/v311/combat-readability/test.cjs app/src/main/assets/www/index.html evidence "$MODE:51150:14"
+          python3 packaging/recovery-apk/verify-battle.py evidence "$MODE" | tee mode-result.json
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: V313-recovery-web-${{ matrix.mode }}
+          path: |
+            mode-result.json
+            evidence/51150/*.json
+          if-no-files-found: ignore
+  build-test-apk:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Reconstruct and assemble TEST only
+        shell: bash
+        run: |
+          bash packaging/recovery-apk/reconstruct.sh
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$RUNNER_TEMP/android-sdk}}"
+          sm="$(command -v sdkmanager || true)"
+          if [[ -z "$sm" && -d "$sdk/cmdline-tools" ]]; then
+            sm="$(find "$sdk/cmdline-tools" -path '*/bin/sdkmanager' -type f | sort -V | tail -n 1)"
+          fi
+          if [[ -z "$sm" ]]; then
+            mkdir -p "$sdk/cmdline-tools"
+            curl -fLsS --retry 3 -o "$RUNNER_TEMP/android-tools.zip" https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
+            unzip -q "$RUNNER_TEMP/android-tools.zip" -d "$RUNNER_TEMP/android-tools"
+            mv "$RUNNER_TEMP/android-tools/cmdline-tools" "$sdk/cmdline-tools/release-tools"
+            sm="$sdk/cmdline-tools/release-tools/bin/sdkmanager"
+          fi
+          export ANDROID_HOME="$sdk" ANDROID_SDK_ROOT="$sdk"
+          printf 'ANDROID_HOME=%s\nANDROID_SDK_ROOT=%s\n' "$sdk" "$sdk" >> "$GITHUB_ENV"
+          set +o pipefail
+          yes | "$sm" --sdk_root="$sdk" --licenses >/dev/null
+          set -o pipefail
+          "$sm" --sdk_root="$sdk" 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools'
+          bash gradlew --no-daemon :app:assembleDebug
+      - name: Verify signed TEST APK contents
+        shell: bash
+        run: |
+          d=verified
+          mkdir -p "$d"
+          file="$d/ArenaForgePro_V313_GERI_DONUS_TEST.apk"
+          cp app/build/outputs/apk/debug/app-debug.apk "$file"
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose --print-certs "$file" > "$d/signature.txt"
+          "$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging "$file" > "$d/badging.txt"
+          python3 packaging/recovery-apk/verify-package.py "$d" "$GITHUB_SHA"
+          (cd "$d" && sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ArenaForgePro-V313-recovery-test-apk
+          path: verified/
+          if-no-files-found: error
+          retention-days: 21
+  android-boot:
+    needs: build-test-apk
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: ArenaForgePro-V313-recovery-test-apk
+          path: verified
+      - name: Enable Android emulator
+        run: |
+          (cd verified && sha256sum -c SHA256SUMS)
+          if [[ -e /dev/kvm ]]; then
+            echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+            sudo udevadm control --reload-rules
+            sudo udevadm trigger --name-match=kvm
+          fi
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          emulator-boot-timeout: 420
+          script: bash packaging/recovery-apk/native-smoke.sh verified/ArenaForgePro_V313_GERI_DONUS_TEST.apk
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: ArenaForgePro-V313-recovery-native-boot
+          path: native-results/
+          if-no-files-found: ignore
