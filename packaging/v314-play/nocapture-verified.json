@@ -1,0 +1,100 @@
+{
+  "actions": 47756466425,
+  "game_html_sha256": "080766af18f6946d2aa83358166610a353776f6d0f97cfd69b9f4d3eb6b2c27d",
+  "profiles": {
+    "normal": {
+      "renderer": "gl",
+      "first_game_draw_ms": 186.9,
+      "draw": {
+        "n": 429,
+        "p50": 41,
+        "p95": 110.1,
+        "p99": 688.6,
+        "over50": 159,
+        "max": 1982.1
+      },
+      "raf": {
+        "n": 611,
+        "p50": 16.67,
+        "p95": 83.34,
+        "p99": 316.67,
+        "over50": 135,
+        "max": 1900
+      },
+      "draw_wall_ms_peak": 1013.4,
+      "task_ms_peak": 1139.9,
+      "contacts": 48,
+      "outline_hits": 0
+    },
+    "low": {
+      "renderer": "2d",
+      "first_game_draw_ms": 107.1,
+      "draw": {
+        "n": 576,
+        "p50": 33.3,
+        "p95": 57.6,
+        "p99": 244.2,
+        "over50": 39,
+        "max": 2383.8
+      },
+      "raf": {
+        "n": 1078,
+        "p50": 16.67,
+        "p95": 33.33,
+        "p99": 116.67,
+        "over50": 29,
+        "max": 1933.39
+      },
+      "draw_wall_ms_peak": 119.6,
+      "task_ms_peak": 736.3,
+      "contacts": 49,
+      "outline_hits": 0
+    },
+    "classic-low": {
+      "renderer": "2d",
+      "first_game_draw_ms": 191.2,
+      "draw": {
+        "n": 536,
+        "p50": 33.2,
+        "p95": 63,
+        "p99": 323.1,
+        "over50": 32,
+        "max": 2500.3
+      },
+      "raf": {
+        "n": 1038,
+        "p50": 16.67,
+        "p95": 16.67,
+        "p99": 166.67,
+        "over50": 28,
+        "max": 1950
+      },
+      "draw_wall_ms_peak": 1046.5,
+      "task_ms_peak": 1103.6,
+      "contacts": 41,
+      "outline_hits": 2721
+    }
+  },
+  "decision": "Long stalls persist without the recording. Withhold V314 as ready pending bottleneck diagnosis.",
+  "artifacts": [
+    {
+      "id": 16032735876,
+      "name": "arena-native-nocapture-classic-low",
+      "digest": "sha256:fb35d169e610c1ef524732758166909274335368ab8104a94c8efdb39a858c42",
+      "crc": "verified"
+    },
+    {
+      "id": 16032536309,
+      "name": "arena-native-nocapture-low",
+      "digest": "sha256:b4b641e05b76c2283954c21357a96f0b8f57aeb6331fb6a3270ac41933debeea",
+      "crc": "verified"
+    },
+    {
+      "id": 16031768674,
+      "name": "arena-native-nocapture-normal",
+      "digest": "sha256:0dd0c8d9126017710d964f85811f3783371cfb73af9584a524fe8ba9f6aa9a10",
+      "crc": "verified"
+    }
+  ],
+  "next_phase_actions": 47757181876
+}
