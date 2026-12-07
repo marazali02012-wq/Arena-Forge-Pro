@@ -27,3 +27,10 @@ Yeni gövde, kullanıcının taş devinden 3/4 oyun duruşuna uyarlandı. 512×2
 - İlk karşılık testleri, sabit rakip mesafesinden hasar üretmedi ve başarısız sayıldı; hareket eden karşılıklı Taş Devi düzeneği kullanıldı.
 - Aday HTML SHA256: `3fb6fbb131adf8131d3f8d48954d1ce644e1a881bcc9df770c7a48a5eaffc57f`. Kaynak HTML yerine geri alınabilir yama, atlas ve bağlar depoda. Uygulama, test raporu ve yama bu özel deney içindir; yayın dalında/Play'de değiştirilmiş oyun yok.
 - Açık: özel Yer Sarsıntısı, render modları ve diğer koridorlar, tam maç, fiziksel Android, kart/portre çizimlerinin ayrı eşlemesi. Performans ölçülmedi; yayıma hazır denmedi.
+
+### Yer Sarsıntısı: 6/6 kontrollü karşılaştırma
+
+- 3 koridor × 2 ekip; her eşleşme 68 adım. Yalnız gerçek özel saldırı: normal ataklar testte devre dışı, yetenek motoru çalışır. Eski ve adayda ilk isabet adımı 53, hasar 56, hedefin itildiği normalleştirilmiş mesafe .044, sersemleme bitişi aynı, efekti besleyen olaylar aynı. Yeni gövdeye özgü performans iddiası yok.
+- [Gerçek oyun kareleri](TAS-DEVI-YER-SARSINTISI.webp) ve [sayısal sonuç](QUAKE-OZET.json). Üst koridor HUD örtüşmesi eski sürümde de görüldü; görsel kapsam gereği HUD değiştirilmedi.
+- Kullanıcının canlı renkler ve özgün detayların korunması talimatı geçerli. Renk paleti/karakter kimliği sıradaki gövdelerde de korunacak.
+- Android / WebGL, fiziksel cihaz ve tam maç ayrı açık. Aday yalnız deney dalında, Play yayını değil.

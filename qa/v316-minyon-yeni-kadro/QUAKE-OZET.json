@@ -1,0 +1,218 @@
+[
+  {
+    "w": 740,
+    "team": "ally",
+    "lane": 0,
+    "step": 53,
+    "loss": 56,
+    "enemyX": 0.544,
+    "stunEnd": 12.579999999999954,
+    "effect": [
+      [
+        "label",
+        0.42,
+        0,
+        "ally",
+        0,
+        0
+      ],
+      [
+        "lib",
+        0.42,
+        0,
+        "ally",
+        2.215,
+        211
+      ],
+      [
+        "ability_result",
+        0.544,
+        0,
+        "ally",
+        702,
+        3
+      ]
+    ],
+    "quake": []
+  },
+  {
+    "w": 740,
+    "team": "ally",
+    "lane": 1,
+    "step": 53,
+    "loss": 56,
+    "enemyX": 0.544,
+    "stunEnd": 12.579999999999954,
+    "effect": [
+      [
+        "label",
+        0.42,
+        1,
+        "ally",
+        0,
+        0
+      ],
+      [
+        "lib",
+        0.42,
+        1,
+        "ally",
+        2.215,
+        211
+      ],
+      [
+        "ability_result",
+        0.544,
+        1,
+        "ally",
+        702,
+        3
+      ]
+    ],
+    "quake": []
+  },
+  {
+    "w": 740,
+    "team": "ally",
+    "lane": 2,
+    "step": 53,
+    "loss": 56,
+    "enemyX": 0.544,
+    "stunEnd": 12.579999999999954,
+    "effect": [
+      [
+        "label",
+        0.42,
+        2,
+        "ally",
+        0,
+        0
+      ],
+      [
+        "lib",
+        0.42,
+        2,
+        "ally",
+        2.215,
+        211
+      ],
+      [
+        "ability_result",
+        0.544,
+        2,
+        "ally",
+        702,
+        3
+      ]
+    ],
+    "quake": []
+  },
+  {
+    "w": 800,
+    "team": "enemy",
+    "lane": 0,
+    "step": 53,
+    "loss": 56,
+    "enemyX": 0.456,
+    "stunEnd": 12.579999999999954,
+    "effect": [
+      [
+        "label",
+        0.58,
+        0,
+        "enemy",
+        0,
+        0
+      ],
+      [
+        "lib",
+        0.58,
+        0,
+        "enemy",
+        2.215,
+        211
+      ],
+      [
+        "ability_result",
+        0.456,
+        0,
+        "enemy",
+        702,
+        3
+      ]
+    ],
+    "quake": []
+  },
+  {
+    "w": 800,
+    "team": "enemy",
+    "lane": 1,
+    "step": 53,
+    "loss": 56,
+    "enemyX": 0.456,
+    "stunEnd": 12.579999999999954,
+    "effect": [
+      [
+        "label",
+        0.58,
+        1,
+        "enemy",
+        0,
+        0
+      ],
+      [
+        "lib",
+        0.58,
+        1,
+        "enemy",
+        2.215,
+        211
+      ],
+      [
+        "ability_result",
+        0.456,
+        1,
+        "enemy",
+        702,
+        3
+      ]
+    ],
+    "quake": []
+  },
+  {
+    "w": 800,
+    "team": "enemy",
+    "lane": 2,
+    "step": 53,
+    "loss": 56,
+    "enemyX": 0.456,
+    "stunEnd": 12.579999999999954,
+    "effect": [
+      [
+        "label",
+        0.58,
+        2,
+        "enemy",
+        0,
+        0
+      ],
+      [
+        "lib",
+        0.58,
+        2,
+        "enemy",
+        2.215,
+        211
+      ],
+      [
+        "ability_result",
+        0.456,
+        2,
+        "enemy",
+        702,
+        3
+      ]
+    ],
+    "quake": []
+  }
+]
