@@ -1,0 +1,184 @@
+{
+  "workflow": 47788520947,
+  "scope": "Four separate x86 Android API 30 emulators. rAF and draw callback gaps are not physically presented frames. Sample weights do not measure exact operation durations. No live matchmaking or device performance certification.",
+  "runs": {
+    "arena-trophy-base-normal": {
+      "artifact": 16046620344,
+      "zip_sha256": "ca6dcdfcea833c8a4f3ae11704dd1a03a3a526897345252f7d802746f11375b4",
+      "crc_verified": true,
+      "game_sha256": "eb8c33ed20e50ef01ac65431a21b3ae9b1036fdb16db80757f10719b1c5a1433",
+      "qa_sha256": "0fd6fd53143cbf523333ecb7e927cf30c69350b19a7db59d07172f12c12e9e06",
+      "home_raf": {
+        "n": 883,
+        "p50": 16.67,
+        "p95": 16.67,
+        "p99": 16.67,
+        "over50": 1,
+        "max": 283.33
+      },
+      "battle_raf": {
+        "n": 1205,
+        "p50": 16.67,
+        "p95": 16.67,
+        "p99": 66.67,
+        "over50": 16,
+        "max": 883.33
+      },
+      "battle_draw": {
+        "n": 612,
+        "p50": 33.4,
+        "p95": 40.4,
+        "p99": 131.4,
+        "over50": 21,
+        "max": 906.3
+      },
+      "first_game_draw_ms": 248,
+      "contacts": 50,
+      "start_mode": "duel",
+      "observed_modes": [
+        "duel"
+      ],
+      "last_mode": "duel",
+      "elapsed_game": 25.048,
+      "comparable_ranked_mode": true,
+      "renderer": "2d",
+      "counter_subtree_sample_weight_ms": {
+        "querySelectorAll": 66.657
+      },
+      "errors": 0
+    },
+    "arena-trophy-candidate-low": {
+      "artifact": 16046456293,
+      "zip_sha256": "0798ed3e04d80120ea06c5a2433ab6fbad8a4f1338e436a7be468d0039a7796b",
+      "crc_verified": true,
+      "game_sha256": "75465e6c3e93fa0b8917b17c2ecb67e4fff7c77edcf89d8f3730c3cf5c9bf59f",
+      "qa_sha256": "051b50f683e3b117d5e49236aec27665533589c55009019344755ac1c51c1aa0",
+      "home_raf": {
+        "n": 888,
+        "p50": 16.67,
+        "p95": 16.67,
+        "p99": 16.67,
+        "over50": 1,
+        "max": 200
+      },
+      "battle_raf": {
+        "n": 1179,
+        "p50": 16.67,
+        "p95": 16.67,
+        "p99": 66.67,
+        "over50": 16,
+        "max": 1300
+      },
+      "battle_draw": {
+        "n": 593,
+        "p50": 33.5,
+        "p95": 40.2,
+        "p99": 163,
+        "over50": 19,
+        "max": 1339.2
+      },
+      "first_game_draw_ms": 192.8,
+      "contacts": 50,
+      "start_mode": "duel",
+      "observed_modes": [
+        "duel"
+      ],
+      "last_mode": "duel",
+      "elapsed_game": 25.468,
+      "comparable_ranked_mode": true,
+      "renderer": "2d",
+      "counter_subtree_sample_weight_ms": {},
+      "errors": 0
+    },
+    "arena-trophy-candidate-normal": {
+      "artifact": 16045487258,
+      "zip_sha256": "6de01357d81188de99ed58d10d406aa92c4bc09abba6f74bffb84a8dbce94f4f",
+      "crc_verified": true,
+      "game_sha256": "75465e6c3e93fa0b8917b17c2ecb67e4fff7c77edcf89d8f3730c3cf5c9bf59f",
+      "qa_sha256": "051b50f683e3b117d5e49236aec27665533589c55009019344755ac1c51c1aa0",
+      "home_raf": {
+        "n": 899,
+        "p50": 16.67,
+        "p95": 16.67,
+        "p99": 16.67,
+        "over50": 0,
+        "max": 16.67
+      },
+      "battle_raf": {
+        "n": 1058,
+        "p50": 16.67,
+        "p95": 33.33,
+        "p99": 150,
+        "over50": 29,
+        "max": 2250
+      },
+      "battle_draw": {
+        "n": 600,
+        "p50": 33.4,
+        "p95": 55.9,
+        "p99": 253.9,
+        "over50": 36,
+        "max": 2157.7
+      },
+      "first_game_draw_ms": 319,
+      "contacts": 51,
+      "start_mode": "duel",
+      "observed_modes": [
+        "duel",
+        "arena"
+      ],
+      "last_mode": "arena",
+      "elapsed_game": 27.06,
+      "comparable_ranked_mode": false,
+      "renderer": "2d",
+      "counter_subtree_sample_weight_ms": {},
+      "errors": 0
+    },
+    "arena-trophy-base-low": {
+      "artifact": 16044659434,
+      "zip_sha256": "930d4395d2c5101f6afd696dc00922e34ac4369de83d80644806c7335eae044c",
+      "crc_verified": true,
+      "game_sha256": "eb8c33ed20e50ef01ac65431a21b3ae9b1036fdb16db80757f10719b1c5a1433",
+      "qa_sha256": "0fd6fd53143cbf523333ecb7e927cf30c69350b19a7db59d07172f12c12e9e06",
+      "home_raf": {
+        "n": 890,
+        "p50": 16.67,
+        "p95": 16.67,
+        "p99": 16.67,
+        "over50": 1,
+        "max": 166.67
+      },
+      "battle_raf": {
+        "n": 1177,
+        "p50": 16.67,
+        "p95": 16.67,
+        "p99": 66.67,
+        "over50": 22,
+        "max": 883.33
+      },
+      "battle_draw": {
+        "n": 597,
+        "p50": 33.3,
+        "p95": 45,
+        "p99": 147.9,
+        "over50": 26,
+        "max": 903.3
+      },
+      "first_game_draw_ms": 173.6,
+      "contacts": 50,
+      "start_mode": "duel",
+      "observed_modes": [
+        "duel"
+      ],
+      "last_mode": "duel",
+      "elapsed_game": 24.993,
+      "comparable_ranked_mode": true,
+      "renderer": "2d",
+      "counter_subtree_sample_weight_ms": {
+        "querySelectorAll": 79.534
+      },
+      "errors": 0
+    }
+  },
+  "decision": "Hold. Same ranked low comparison: draw p95 45→40.2 ms, largest rAF gap 883.33→1300 ms. Normal candidate switched from duel to arena mid-sample; runner's green result is not a valid matched ranked performance comparison. Counters' duplicate DOM work disappeared from CPU samples; this does not establish a fix for stutter."
+}
