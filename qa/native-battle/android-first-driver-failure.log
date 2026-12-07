@@ -1,0 +1,3 @@
+Error: state did not arrive: !!(window.afp309BootReady&&window.afNativeBattleQA&&document.querySelector('button[data-act="guest"]'))
+    at wait (/home/runner/work/Arena-Forge-Pro/Arena-Forge-Pro/qa/native-battle/driver.cjs:22:115)
+    at async /home/runner/work/Arena-Forge-Pro/Arena-Forge-Pro/qa/native-battle/driver.cjs:32:3
