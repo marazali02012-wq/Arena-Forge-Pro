@@ -1,4 +1,4 @@
-name: Arena renk önbelleği: Android ve 180 maç
+name: "Arena renk önbelleği: Android ve 180 maç"
 on:
   push:
     branches: ['experiment/arena-canvas-tint-313']
