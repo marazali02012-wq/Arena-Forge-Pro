@@ -1,0 +1,135 @@
+{
+  "workflow": 47826628074,
+  "commit": "06ec7551eb5eaf14e8e6135972700dbcb5bef16c",
+  "source_html_sha256": "5b349c25ea66fa10a1c2674cc894f0e33e772df7be889b282749c6bc5f838230",
+  "artifact_zip_sha256_verified": true,
+  "artifact_zip_crc_verified": true,
+  "artifacts": [
+    {
+      "id": 16064055413,
+      "sha256": "1d258128ca6d63b0af70d712d1e7281578fc4b193c8200356f6e596aad3fdd83"
+    },
+    {
+      "id": 16062144464,
+      "sha256": "de0e4163b7284e905583957e595ff912b144d1a8cfbf7dc9a75568f11c28ade6"
+    }
+  ],
+  "qa_html_sha256": "e5c2af9a0d4067fe0edcdf42714991626b62cb10dc550a4d36edc35ee1989ec6",
+  "same_cpu_model_across_runners": false,
+  "runs": [
+    {
+      "order": "ab",
+      "backend": "swiftshader_indirect",
+      "cpu": "Intel(R) Xeon(R) 6975P-C",
+      "android_image": "google/sdk_gphone_x86_64/generic_x86_64_arm64:11/RSR1.240422.006/12134477:userdebug/dev-keys",
+      "renderer": [
+        "GLES: Google (Google Inc.), Android Emulator OpenGL ES Translator (Google SwiftShader), OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1)"
+      ],
+      "raf": {
+        "n": 1015,
+        "p50": 16.67,
+        "p95": 16.67,
+        "p99": 83.33,
+        "over50": 18,
+        "max": 1016.67
+      },
+      "draw": {
+        "n": 518,
+        "p50": 33.4,
+        "p95": 44,
+        "p99": 188.6,
+        "over50": 21,
+        "max": 1024.9
+      },
+      "contact_count": 49,
+      "game_elapsed_s": 22.153,
+      "trace_sha256": "510b689aee09f14b011b4ccfac5e995eb037ba52e3df250bcc7412f81d362ead"
+    },
+    {
+      "order": "ab",
+      "backend": "swangle",
+      "cpu": "Intel(R) Xeon(R) 6975P-C",
+      "android_image": "google/sdk_gphone_x86_64/generic_x86_64_arm64:11/RSR1.240422.006/12134477:userdebug/dev-keys",
+      "renderer": [
+        "GLES: Google (Google Inc. (Google)), Android Emulator OpenGL ES Translator (ANGLE (Google, Vulkan 1.2.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)), OpenGL ES 3.1 (OpenGL ES 3.1.0 (ANGLE 2.1.17841 git hash: 5fa2e61da947))"
+      ],
+      "raf": {
+        "n": 1032,
+        "p50": 16.67,
+        "p95": 33.33,
+        "p99": 66.67,
+        "over50": 22,
+        "max": 166.69
+      },
+      "draw": {
+        "n": 546,
+        "p50": 33.9,
+        "p95": 56.8,
+        "p99": 81.3,
+        "over50": 49,
+        "max": 167.4
+      },
+      "contact_count": 49,
+      "game_elapsed_s": 21.596,
+      "trace_sha256": "db6f1111f8dc5e35a74ae63c7b0166cb0837d9e549575702b4fc8f0a4a69818d"
+    },
+    {
+      "order": "ba",
+      "backend": "swiftshader_indirect",
+      "cpu": "AMD EPYC 9V45 96-Core Processor",
+      "android_image": "google/sdk_gphone_x86_64/generic_x86_64_arm64:11/RSR1.240422.006/12134477:userdebug/dev-keys",
+      "renderer": [
+        "GLES: Google (Google Inc.), Android Emulator OpenGL ES Translator (Google SwiftShader), OpenGL ES 3.0 (OpenGL ES 3.0 SwiftShader 4.0.0.1)"
+      ],
+      "raf": {
+        "n": 1034,
+        "p50": 16.67,
+        "p95": 16.67,
+        "p99": 66.67,
+        "over50": 14,
+        "max": 1100
+      },
+      "draw": {
+        "n": 522,
+        "p50": 33.2,
+        "p95": 38.9,
+        "p99": 140,
+        "over50": 17,
+        "max": 1142.7
+      },
+      "contact_count": 50,
+      "game_elapsed_s": 21.939,
+      "trace_sha256": "d59e7c7f52af3ee8c3918c53a08412c3fe1bf965003bd8613ccce53fe0121611"
+    },
+    {
+      "order": "ba",
+      "backend": "swangle",
+      "cpu": "AMD EPYC 9V45 96-Core Processor",
+      "android_image": "google/sdk_gphone_x86_64/generic_x86_64_arm64:11/RSR1.240422.006/12134477:userdebug/dev-keys",
+      "renderer": [
+        "GLES: Google (Google Inc. (Google)), Android Emulator OpenGL ES Translator (ANGLE (Google, Vulkan 1.2.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)), OpenGL ES 3.1 (OpenGL ES 3.1.0 (ANGLE 2.1.17841 git hash: 5fa2e61da947))"
+      ],
+      "raf": {
+        "n": 1105,
+        "p50": 16.67,
+        "p95": 16.67,
+        "p99": 33.33,
+        "over50": 8,
+        "max": 183.34
+      },
+      "draw": {
+        "n": 559,
+        "p50": 33.5,
+        "p95": 44.2,
+        "p99": 74.8,
+        "over50": 19,
+        "max": 214.3
+      },
+      "contact_count": 49,
+      "game_elapsed_s": 21.225,
+      "trace_sha256": "66b907d9d5c57ae39d1fdbbcf70708e27824c6d78cdac651281226669375be58"
+    }
+  ],
+  "scope": "Same exact APK within each runner, same Android image, scene, seed and dimensions. Two runners have different CPUs; compare within runner. Counterbalanced, 1 observation per backend per runner. Reported gaps are WebView animation callback intervals, not independently presented display frames. Traces present and hashed, this proof does not attribute new individual slices. Both graphics backends run in software; physical Android performance and visual acceptance remain unverified. No change to game, AAB, production or Play.",
+  "conclusion": "Longest callback gap fell from 1016.67 to 166.69 ms and from 1100 to 183.34 ms. P95 did not improve, durations remain visible, and configuration is not an app fix. Hold V315."
+}
