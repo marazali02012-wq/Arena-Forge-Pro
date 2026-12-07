@@ -1,0 +1,32 @@
+{
+  "fixtures": {
+    "af37_kilicli_asker": {
+      "comparisons": 6,
+      "approach_frames": 57,
+      "before_legs": 0,
+      "after_legs": 57
+    },
+    "af37_cuce_savasci": {
+      "comparisons": 6,
+      "approach_frames": 63,
+      "before_legs": 0,
+      "after_legs": 63
+    },
+    "af37_orman_okcu": {
+      "comparisons": 6,
+      "approach_frames": 0,
+      "before_legs": 0,
+      "after_legs": 0
+    }
+  },
+  "matches": {
+    "tower": {
+      "finished": true,
+      "won": true
+    },
+    "arena": {
+      "finished": true,
+      "won": true
+    }
+  }
+}
