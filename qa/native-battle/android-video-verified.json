@@ -1,0 +1,143 @@
+{
+  "run": 47755593074,
+  "candidate": "080766af18f6946d2aa83358166610a353776f6d0f97cfd69b9f4d3eb6b2c27d",
+  "instrumented": "e9b7ab311fa00bc121c1d14be8eec0d9997ce818a8c2892f96db03a7ff382b37",
+  "profiles": {
+    "normal": {
+      "duration_sec": 47.097056,
+      "black_intervals": [],
+      "result": "combat documented",
+      "started": {
+        "mode": "duel",
+        "kind": "ranked",
+        "forcedCanvas": false,
+        "low": true,
+        "trophyTint": false
+      },
+      "summary": {
+        "elapsed": 27.14,
+        "mode": "duel",
+        "playing": true,
+        "paused": false,
+        "firstGameDrawMs": 230.5,
+        "draw": {
+          "n": 437,
+          "p50": 42.9,
+          "p95": 117.1,
+          "p99": 298.9,
+          "over50": 167,
+          "max": 2216.2
+        },
+        "raf": {
+          "n": 643,
+          "p50": 16.67,
+          "p95": 83.34,
+          "p99": 250,
+          "over50": 137,
+          "max": 2166.67
+        },
+        "peak": 6,
+        "contacts": 48,
+        "deploys": 5,
+        "firstBotAt": 5.173410000000004,
+        "firstEnemyAt": 5.273410000000004,
+        "initialEnemy": 39819,
+        "enemyHP": 1389,
+        "drawErrors": 0,
+        "engineErrors": 0,
+        "renderer": "gl",
+        "canvas": [
+          1110,
+          540
+        ],
+        "screen": [
+          740,
+          360
+        ],
+        "outline": {
+          "bytes": 0,
+          "peak": 0,
+          "limit": 4194304,
+          "hits": 0,
+          "misses": 0,
+          "evictions": 0,
+          "entries": 0
+        }
+      }
+    },
+    "low": {
+      "duration_sec": 47.077056,
+      "black_intervals": [],
+      "result": "combat documented",
+      "started": {
+        "mode": "duel",
+        "kind": "ranked",
+        "forcedCanvas": true,
+        "low": true,
+        "trophyTint": false
+      },
+      "summary": {
+        "elapsed": 26.976,
+        "mode": "arena",
+        "playing": false,
+        "paused": false,
+        "firstGameDrawMs": 247.9,
+        "draw": {
+          "n": 541,
+          "p50": 33.6,
+          "p95": 85.6,
+          "p99": 545.4,
+          "over50": 65,
+          "max": 1978.6
+        },
+        "raf": {
+          "n": 969,
+          "p50": 16.67,
+          "p95": 49.97,
+          "p99": 166.67,
+          "over50": 47,
+          "max": 1450
+        },
+        "peak": 6,
+        "contacts": 49,
+        "deploys": 5,
+        "firstBotAt": 5.209165999999988,
+        "firstEnemyAt": 5.209165999999988,
+        "initialEnemy": 39819,
+        "enemyHP": 0,
+        "drawErrors": 0,
+        "engineErrors": 0,
+        "renderer": "2d",
+        "canvas": [
+          1110,
+          540
+        ],
+        "screen": [
+          740,
+          360
+        ],
+        "outline": {
+          "bytes": 0,
+          "peak": 0,
+          "limit": 4194304,
+          "hits": 0,
+          "misses": 0,
+          "evictions": 0,
+          "entries": 0
+        }
+      }
+    },
+    "classic-low": {
+      "duration_sec": 12.647556,
+      "black_intervals": [],
+      "result": "test connector timed out, no combat statistics",
+      "error": "Error: CDP timeout Runtime.evaluate"
+    }
+  },
+  "scope": "Android API30 emulator with screen capture, not physical Android; black detection threshold 98% pixels below 10% luma for 0.20 s.",
+  "artifact": {
+    "id": 16031767789,
+    "digest": "sha256:5bf46f98792b5401e2741588045a4a065dd407e77ab66e8324ce2cf8196a052d",
+    "crc": "verified"
+  }
+}
