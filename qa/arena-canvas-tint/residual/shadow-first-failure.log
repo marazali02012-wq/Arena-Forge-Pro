@@ -1,0 +1,5 @@
+page.waitForFunction: Timeout 90000ms exceeded.
+    at /tmp/arena314/perf-shadow-sites.cjs:76:12 {
+  log: [],
+  name: 'TimeoutError'
+}
