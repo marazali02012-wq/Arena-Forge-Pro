@@ -1,0 +1,57 @@
+{
+  "sha": "8f3d0ee7cff4d567b66a370d7cb9f65678c8f68b0aa0946d66ad6f3b5d465597",
+  "battle_results": [
+    {
+      "mode": "arena",
+      "time": 41.2,
+      "won": true,
+      "firstOld": 5.16,
+      "firstV312": 0.76,
+      "firstCandidate": 5.16
+    },
+    {
+      "mode": "flag",
+      "time": 40.56,
+      "won": true,
+      "firstOld": 5.16,
+      "firstV312": 0.76,
+      "firstCandidate": 5.16
+    },
+    {
+      "mode": "dark",
+      "time": 43.24,
+      "won": true
+    },
+    {
+      "mode": "secret",
+      "time": 39.84,
+      "won": true
+    },
+    {
+      "mode": "tower",
+      "time": 28.96,
+      "won": true
+    },
+    {
+      "mode": "sky",
+      "time": 27.84,
+      "won": true
+    },
+    {
+      "mode": "boss",
+      "time": 13.09,
+      "won": true
+    },
+    {
+      "mode": "echo",
+      "time": 115.64,
+      "won": true
+    },
+    {
+      "mode": "campaign",
+      "time": 42.76,
+      "won": true
+    }
+  ],
+  "visual_comparisons": 6
+}
