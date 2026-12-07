@@ -1,0 +1,2 @@
+# Seri gölge testi
+Aynı oyun kaynağı ve aynı 24 birim. Sentetik, GPU'suz düşük grafik ve 2× CPU yavaşlatma. Beş koşu sırasıyla: normal, sadece 1.25 kontur kaldırılan QA, tüm gölge kaldırılan QA, yalnız kontur QA, normal. Oyun çizim çağrıları arası p95 sırasıyla 65.7, 53.3, 48, 50.2 ve 75.9 ms (226, 264, 269, 263, 207 örnek). Hiçbirinde kod veya çizim hatası yok. rAF daha sık çalışsa da gerçek çizim çağrıları 33.4 ms hedefini geçiyor; fiziksel Android ekran sunumu ölçülmedi. Konturları kapatmak yalnız teşhistir, canlıya veya aday oyuna uygulanmadı.
