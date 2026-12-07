@@ -1,0 +1,59 @@
+{
+  "actions": 47758747445,
+  "base_phases_actions": 47757181876,
+  "game_sha": "1a9991638ddc1802f6105fa6137f207ea3d8da96c3dc87777f4cafb8a3c85771",
+  "qa_sha": "3290d8d500c75b93d6671dbb8aab63e05aa7cebdc2d6fdb4a198f6637e3238da",
+  "profiles": {
+    "normal": {
+      "renderer": "gl",
+      "draw": {
+        "n": 481,
+        "p50": 39.5,
+        "p95": 107,
+        "p99": 276.7,
+        "over50": 153,
+        "max": 2042.5
+      },
+      "raf": {
+        "n": 722,
+        "p50": 16.67,
+        "p95": 66.67,
+        "p99": 216.67,
+        "over50": 124,
+        "max": 1916.67
+      },
+      "boundsReads": {
+        "stored": 85,
+        "raw": 0
+      },
+      "getImageData_sample_weight_ms": 0,
+      "contacts": 50
+    },
+    "low": {
+      "renderer": "2d",
+      "draw": {
+        "n": 601,
+        "p50": 33.3,
+        "p95": 44.7,
+        "p99": 137.9,
+        "over50": 27,
+        "max": 1562.4
+      },
+      "raf": {
+        "n": 1191,
+        "p50": 16.67,
+        "p95": 16.67,
+        "p99": 83.33,
+        "over50": 19,
+        "max": 1550
+      },
+      "boundsReads": {
+        "stored": 85,
+        "raw": 0
+      },
+      "getImageData_sample_weight_ms": 0,
+      "contacts": 49
+    }
+  },
+  "decision": "Prepared metadata works; prolonged WebView stalls remain; old V314 AAB held."
+}

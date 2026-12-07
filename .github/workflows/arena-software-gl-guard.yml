@@ -1,0 +1,79 @@
+name: "Arena: Android yazılım WebGL koruması"
+on:
+  push:
+    branches: ['experiment/arena-software-gl-guard-313']
+permissions:
+  contents: read
+jobs:
+  native-battle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 26
+    strategy:
+      fail-fast: false
+      matrix:
+        profile: [normal, low]
+    env:
+      AF_NATIVE_PROFILE: ${{ matrix.profile }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify candidate bytes and build isolated QA APK
+        shell: bash
+        run: |
+          bash qa/arena-outline-cache/reconstruct.sh "$RUNNER_TEMP/reconstructed"
+          python3 qa/arena-static-bounds/apply.py "$RUNNER_TEMP/reconstructed/outline.html" qa/arena-static-bounds/catalog.json "$RUNNER_TEMP/reconstructed/static-bounds.html"
+          python3 qa/arena-software-gl-guard/apply.py "$RUNNER_TEMP/reconstructed/static-bounds.html" "$RUNNER_TEMP/reconstructed/gl-guard.html"
+          node qa/arena-software-gl-guard/test-gl.cjs "$RUNNER_TEMP/reconstructed/gl-guard.html"
+          native_sha="$(python3 qa/arena-software-gl-guard/instrument.py "$RUNNER_TEMP/reconstructed/gl-guard.html" qa/arena-software-gl-guard/probe.js app/src/main/assets/www/index.html)"
+          python3 qa/native-battle/enable-debug.py app/src/main/java/com/arenaforgepro/game/GameActivity.java
+          mkdir -p native-battle-results
+          printf '%s\n' "$native_sha" > native-battle-results/qa-html-sha.txt
+          sha256sum "$RUNNER_TEMP/reconstructed/gl-guard.html" > native-battle-results/candidate-html-sha.txt
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$RUNNER_TEMP/android-sdk}}"
+          sm="$(command -v sdkmanager || true)"
+          if [[ -z "$sm" && -d "$sdk/cmdline-tools" ]]; then
+            sm="$(find "$sdk/cmdline-tools" -path '*/bin/sdkmanager' -type f | sort -V | tail -n 1)"
+          fi
+          if [[ -z "$sm" ]]; then
+            mkdir -p "$sdk/cmdline-tools"
+            curl -fLsS --retry 3 -o "$RUNNER_TEMP/android-tools.zip" https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
+            unzip -q "$RUNNER_TEMP/android-tools.zip" -d "$sdk/cmdline-tools"
+            mv "$sdk/cmdline-tools/cmdline-tools" "$sdk/cmdline-tools/release-tools"
+            sm="$sdk/cmdline-tools/release-tools/bin/sdkmanager"
+          fi
+          export ANDROID_HOME="$sdk" ANDROID_SDK_ROOT="$sdk"
+          set +o pipefail
+          yes | "$sm" --sdk_root="$sdk" --licenses >/dev/null
+          set -o pipefail
+          "$sm" --sdk_root="$sdk" 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools'
+          bash gradlew --no-daemon :app:assembleDebug
+          install -m644 app/build/outputs/apk/debug/app-debug.apk "$RUNNER_TEMP/arena-emulator-only.apk"
+          python3 -c 'import hashlib,sys,zipfile; z=zipfile.ZipFile(sys.argv[1]); assert z.testzip() is None; assert hashlib.sha256(z.read("assets/www/index.html")).hexdigest()==sys.argv[2]' "$RUNNER_TEMP/arena-emulator-only.apk" "$native_sha"
+          if [[ -e /dev/kvm ]]; then
+            echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+            sudo udevadm control --reload-rules
+            sudo udevadm trigger --name-match=kvm
+          fi
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          emulator-boot-timeout: 420
+          script: bash qa/native-battle-phases/run.sh "$RUNNER_TEMP/arena-emulator-only.apk"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: arena-software-gl-guard-${{ matrix.profile }}
+          path: native-battle-results/
+          if-no-files-found: warn
