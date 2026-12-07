@@ -1,0 +1,3 @@
+# V315: Maç başında ilk saha
+
+Sorun misafir girişindeki ana üs değil, VS/maç başlangıcından ilk savaş sahasına geçiş. Önceki altı iz ilk motor çizimini 186–231 ms ölçtü ancak VS atlandı. Exact V315 test kopyası iki yerel düello girişini (VS'yi erken dokunarak kapatma ve normal kendiliğinden geçiş) kaydeder; çevrimiçi kuyruk/gerçek hesap yok. Video, ilk çizim bayrağı ve gerçek arena önbelleği ayrı izlenir. Mevcut HTML'de koyu yedek zemin de ilk çizim bayrağını açabiliyor; hipotez, çalışırken ölçmeden kesin neden veya hata düzeltmesi değildir. Screenrecord ek yükü nedeniyle FPS/telefon onayı değildir. Oyun, Play ve AAB değişmez.
