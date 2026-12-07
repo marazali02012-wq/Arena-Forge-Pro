@@ -1,0 +1,276 @@
+{
+  "source": "0b60e2b63dbcc4a20df49a461c2c8c3936ce7c026856249c8e6d0aae94b68adf",
+  "candidate": "4bfdb27aaf2c4daf420a9ccfdca078368d1282ceea5f438ca4cbb463b3b588cd",
+  "cases": [
+    {
+      "unit": "af37_kilicli_asker",
+      "team": "ally",
+      "lane": 0,
+      "reach": [
+        0.066,
+        0.067
+      ],
+      "gap_before": 0.06431999999999999,
+      "gap_after": 0.06501000000000001,
+      "hits_before": 4,
+      "hits_after": 4,
+      "walk_ticks": 25,
+      "errors": 0
+    },
+    {
+      "unit": "af37_kilicli_asker",
+      "team": "ally",
+      "lane": 1,
+      "reach": [
+        0.066,
+        0.067
+      ],
+      "gap_before": 0.06431999999999999,
+      "gap_after": 0.06501000000000001,
+      "hits_before": 4,
+      "hits_after": 4,
+      "walk_ticks": 25,
+      "errors": 0
+    },
+    {
+      "unit": "af37_kilicli_asker",
+      "team": "ally",
+      "lane": 2,
+      "reach": [
+        0.066,
+        0.067
+      ],
+      "gap_before": 0.06431999999999999,
+      "gap_after": 0.06501000000000001,
+      "hits_before": 4,
+      "hits_after": 4,
+      "walk_ticks": 25,
+      "errors": 0
+    },
+    {
+      "unit": "af37_kilicli_asker",
+      "team": "enemy",
+      "lane": 0,
+      "reach": [
+        0.066,
+        0.067
+      ],
+      "gap_before": 0.06335999999999997,
+      "gap_after": 0.06501000000000001,
+      "hits_before": 4,
+      "hits_after": 4,
+      "walk_ticks": 24,
+      "errors": 0
+    },
+    {
+      "unit": "af37_kilicli_asker",
+      "team": "enemy",
+      "lane": 1,
+      "reach": [
+        0.066,
+        0.067
+      ],
+      "gap_before": 0.06335999999999997,
+      "gap_after": 0.06501000000000001,
+      "hits_before": 4,
+      "hits_after": 4,
+      "walk_ticks": 24,
+      "errors": 0
+    },
+    {
+      "unit": "af37_kilicli_asker",
+      "team": "enemy",
+      "lane": 2,
+      "reach": [
+        0.066,
+        0.067
+      ],
+      "gap_before": 0.06335999999999997,
+      "gap_after": 0.06501000000000001,
+      "hits_before": 4,
+      "hits_after": 4,
+      "walk_ticks": 24,
+      "errors": 0
+    },
+    {
+      "unit": "af37_cuce_savasci",
+      "team": "ally",
+      "lane": 0,
+      "reach": [
+        0.065,
+        0.067
+      ],
+      "gap_before": 0.06304280000000051,
+      "gap_after": 0.064025,
+      "hits_before": 3,
+      "hits_after": 3,
+      "walk_ticks": 29,
+      "errors": 0
+    },
+    {
+      "unit": "af37_cuce_savasci",
+      "team": "ally",
+      "lane": 1,
+      "reach": [
+        0.065,
+        0.067
+      ],
+      "gap_before": 0.06304280000000051,
+      "gap_after": 0.064025,
+      "hits_before": 3,
+      "hits_after": 3,
+      "walk_ticks": 29,
+      "errors": 0
+    },
+    {
+      "unit": "af37_cuce_savasci",
+      "team": "ally",
+      "lane": 2,
+      "reach": [
+        0.065,
+        0.067
+      ],
+      "gap_before": 0.06304280000000051,
+      "gap_after": 0.064025,
+      "hits_before": 3,
+      "hits_after": 3,
+      "walk_ticks": 29,
+      "errors": 0
+    },
+    {
+      "unit": "af37_cuce_savasci",
+      "team": "enemy",
+      "lane": 0,
+      "reach": [
+        0.065,
+        0.067
+      ],
+      "gap_before": 0.06304280000000051,
+      "gap_after": 0.064025,
+      "hits_before": 3,
+      "hits_after": 3,
+      "walk_ticks": 29,
+      "errors": 0
+    },
+    {
+      "unit": "af37_cuce_savasci",
+      "team": "enemy",
+      "lane": 1,
+      "reach": [
+        0.065,
+        0.067
+      ],
+      "gap_before": 0.06304280000000051,
+      "gap_after": 0.064025,
+      "hits_before": 3,
+      "hits_after": 3,
+      "walk_ticks": 29,
+      "errors": 0
+    },
+    {
+      "unit": "af37_cuce_savasci",
+      "team": "enemy",
+      "lane": 2,
+      "reach": [
+        0.065,
+        0.067
+      ],
+      "gap_before": 0.06304280000000051,
+      "gap_after": 0.064025,
+      "hits_before": 3,
+      "hits_after": 3,
+      "walk_ticks": 29,
+      "errors": 0
+    },
+    {
+      "unit": "af37_orman_okcu",
+      "team": "ally",
+      "lane": 0,
+      "reach": [
+        0.192,
+        0.067
+      ],
+      "gap_before": 0.0648628800000004,
+      "gap_after": 0.0648628800000004,
+      "hits_before": 3,
+      "hits_after": 3,
+      "walk_ticks": 11,
+      "errors": 0
+    },
+    {
+      "unit": "af37_orman_okcu",
+      "team": "ally",
+      "lane": 1,
+      "reach": [
+        0.192,
+        0.067
+      ],
+      "gap_before": 0.0648628800000004,
+      "gap_after": 0.0648628800000004,
+      "hits_before": 3,
+      "hits_after": 3,
+      "walk_ticks": 11,
+      "errors": 0
+    },
+    {
+      "unit": "af37_orman_okcu",
+      "team": "ally",
+      "lane": 2,
+      "reach": [
+        0.192,
+        0.067
+      ],
+      "gap_before": 0.0648628800000004,
+      "gap_after": 0.0648628800000004,
+      "hits_before": 3,
+      "hits_after": 3,
+      "walk_ticks": 11,
+      "errors": 0
+    },
+    {
+      "unit": "af37_orman_okcu",
+      "team": "enemy",
+      "lane": 0,
+      "reach": [
+        0.192,
+        0.067
+      ],
+      "gap_before": 0.06486287999999951,
+      "gap_after": 0.06486287999999951,
+      "hits_before": 3,
+      "hits_after": 3,
+      "walk_ticks": 11,
+      "errors": 0
+    },
+    {
+      "unit": "af37_orman_okcu",
+      "team": "enemy",
+      "lane": 1,
+      "reach": [
+        0.192,
+        0.067
+      ],
+      "gap_before": 0.06486287999999951,
+      "gap_after": 0.06486287999999951,
+      "hits_before": 3,
+      "hits_after": 3,
+      "walk_ticks": 11,
+      "errors": 0
+    },
+    {
+      "unit": "af37_orman_okcu",
+      "team": "enemy",
+      "lane": 2,
+      "reach": [
+        0.192,
+        0.067
+      ],
+      "gap_before": 0.06486287999999951,
+      "gap_after": 0.06486287999999951,
+      "hits_before": 3,
+      "hits_after": 3,
+      "walk_ticks": 11,
+      "errors": 0
+    }
+  ]
+}
