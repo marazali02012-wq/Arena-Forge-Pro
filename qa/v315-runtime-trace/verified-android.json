@@ -1,0 +1,47 @@
+{
+  "run": 47804551286,
+  "game_sha": "5b349c25ea66fa10a1c2674cc894f0e33e772df7be889b282749c6bc5f838230",
+  "qa_sha": "85bf07346ea01b034274fa296dee1951c596376aa688e3ac1260275cada80a9b",
+  "artifacts": [
+    {
+      "id": 16053760158,
+      "sha": "sha256:d7a4dc84389a021d68cf0fd54bd44edb8f7e5355dc01a385521f783482bd077c",
+      "name": "arena-v315-trace-low"
+    },
+    {
+      "id": 16052267923,
+      "sha": "sha256:8f5852be1a71df80509a56a51a69dab1b33517817a52160ca2b1e6e3a8bc1797",
+      "name": "arena-v315-trace-normal"
+    }
+  ],
+  "verifiedCRC": true,
+  "records": [
+    {
+      "profile": "low",
+      "rafGapMs": 1050,
+      "atMs": 7435.1,
+      "RenderThreadRunningMs": 1026.34,
+      "JSRendererSleepMs": 1028.04,
+      "AndroidDrawGlDurationMs": 1083.2,
+      "overlapMs": 1050,
+      "frameDrawP95Ms": 40.1,
+      "hostAnchorRoundtripMs": 17
+    },
+    {
+      "profile": "normal",
+      "rafGapMs": 1083.3,
+      "atMs": 7558.3,
+      "RenderThreadRunningMs": 1037.59,
+      "JSRendererSleepMs": 1059.8,
+      "AndroidDrawGlDurationMs": 1152.3,
+      "overlapMs": 1080.1,
+      "frameDrawP95Ms": 43.4,
+      "hostAnchorRoundtripMs": 26
+    }
+  ],
+  "notes": "Isolated Android 11 emulator, exact HTML plus QA hook; no screen recording or CDP sampler. Longest common callback gap aligns approximately with native RenderThread WebViewFunctor::drawGl (despite Canvas in both engine runs); renderer JS thread was mostly asleep in these specific windows. This points to Android/WebView composition in this test, not a confirmed sole cause, physical FPS, or live behavior. Smaller gaps had differing signatures. No change to AAB.",
+  "refs": [
+    "https://perfetto.dev/docs/data-sources/cpu-scheduling",
+    "https://developer.android.com/develop/ui/views/layout/webapps/trace-webview"
+  ]
+}
