@@ -1,0 +1,7 @@
+# Yakın dövüş 2B yedek çizimi — ilk toplu grup
+- Ağır Zırhlı tabanı 86e7b80 / Actions 47744268773: dokuz mod başarılı. Bu adayın HTML SHA256 31b40d738eb42ee95ac875823ac217b79189234f23aae727e9a6d9b9f60aca5f.
+- Gerçek motor, 59 katalog kartı × 2 takım = 118 eşli kontrollü karşılaştırma, her biri 48 motor adımı. WebGL kapalı, gerçek Arena tuvali ve sabit tohum. Önce: 23 ayrı kare atlası, 2 düzeltilmiş pilot, 34 kol pozunu sabit gövdeye çizen eski yol (20 yakın, 14 menzilli). Hepsi vuruş üretti; normal maç serisi veya doğal hedef seçimi değil.
+- Aynı ortak çizim koduyla dört yakın kart düzeltildi: Alev Muhafızı (smash), Altın Muhafız (slash), Kızıl Düellocu (slash) ve Kristal Golem (punch). Her birinin kendi orijinal sprite, rig ve poz serisi kullanılır; birbirine aynı varlık bağlanmadı. WebGL yolu ve özel yetenekler değişmedi; FBX değildir.
+- Her kart iki takımda 14–16 gerçek saldırı karesi kullandı. 118 eşleşmenin hepsinde vuruş ve hasar aynı, yatay ekran merkezi ve ölçek aynı, bağımsız sahne açılışlarında dikey çizim farkı en fazla 2 px. JS/motor/atlas hatası sıfır. Eşli oyun içi görseller kontrol edildi.
+- Dört kayıpsız WebP toplam 1505470 bayt. İhtiyaçta asenkron yükleme, hazır değilse eski yola dönüş var. Grup toplamının hesaplanan RGBA alanı 5854784 bayt; fiziksel cihaz bellek/FPS ölçümü değil. Bu statik kapıyla 59 kat toplu yükleme yok.
+- 16 yakın ve 14 menzilli hâlâ açık; menzilli gruba körlemesine ortak melee çözümü uygulanmaz. Gerçek Android performansı ve canlı iki cihaz açık, bu dal Play/AAB üretmez.
