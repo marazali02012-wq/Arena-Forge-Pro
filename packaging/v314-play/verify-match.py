@@ -1,0 +1,10 @@
+import json,sys
+from pathlib import Path
+root=Path(sys.argv[1]);mode=sys.argv[2];sha=sys.argv[3];d=json.loads((root/'51150'/f'{mode}.json').read_text())
+assert d['sha']==sha and d['mode']==mode and d['seed']==51150
+assert not d.get('error') and not d['errors'] and not d['summary']['errors']
+assert not d['summary']['playing'] and len(d['tally'])==1 and d['moves']
+if mode in ('arena','flag'):
+ deploy=[x['t'] for x in d.get('botActions',[]) if x.get('ok') and x.get('type')=='playCard']
+ assert bool(deploy) and round(deploy[0],2)==5.16
+print(json.dumps(dict(sha=sha,mode=mode,seed=d['seed'],terminal=d['tally'][0]['result'],moves=len(d['moves'])),indent=2))

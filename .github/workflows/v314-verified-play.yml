@@ -1,0 +1,143 @@
+name: V314 Play recovery
+on:
+  push:
+    branches: ['release/v314-verified-candidate']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  game-gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 17
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [arena, flag, tower, boss, campaign, sky, echo, dark, secret]
+    env:
+      MODE: ${{ matrix.mode }}
+      LOW: '1'
+      WIDTH: '740'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate the packaged game
+        run: |
+          bash packaging/v314-play/reconstruct.sh "$RUNNER_TEMP/reconstructed"
+          npm install --no-fund --no-audit --prefix "$RUNNER_TEMP/pw" playwright@1.62.1
+          export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+          export B="$(node -p "require('playwright').chromium.executablePath()")"
+          level=14; if [[ "$MODE" == campaign ]]; then level=1; fi
+          CAPTURE=0 node qa/final-regression/replay-batch.cjs app/src/main/assets/www/index.html evidence "$MODE:51150:$level"
+          html_sha="$(sha256sum app/src/main/assets/www/index.html | cut -d" " -f1)"
+          python3 packaging/v314-play/verify-match.py evidence "$MODE" "$html_sha" | tee mode-result.json
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: V314-Play-web-${{ matrix.mode }}
+          path: |
+            mode-result.json
+            evidence/51150/*.json
+          if-no-files-found: ignore
+  bundle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Build and verify unsigned AAB
+        shell: bash
+        run: |
+          bash packaging/v314-play/reconstruct.sh "$RUNNER_TEMP/reconstructed"
+          node --test test/client-version-gate.test.cjs
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$RUNNER_TEMP/android-sdk}}"
+          sm="$(command -v sdkmanager || true)"
+          if [[ -z "$sm" && -d "$sdk/cmdline-tools" ]]; then
+            sm="$(find "$sdk/cmdline-tools" -path '*/bin/sdkmanager' -type f | sort -V | tail -n 1)"
+          fi
+          if [[ -z "$sm" ]]; then
+            mkdir -p "$sdk/cmdline-tools"
+            curl -fLsS --retry 3 -o "$RUNNER_TEMP/android-tools.zip" https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
+            unzip -q "$RUNNER_TEMP/android-tools.zip" -d "$RUNNER_TEMP/android-tools"
+            mv "$RUNNER_TEMP/android-tools/cmdline-tools" "$sdk/cmdline-tools/release-tools"
+            sm="$sdk/cmdline-tools/release-tools/bin/sdkmanager"
+          fi
+          export ANDROID_HOME="$sdk" ANDROID_SDK_ROOT="$sdk"
+          set +o pipefail
+          yes | "$sm" --sdk_root="$sdk" --licenses >/dev/null
+          set -o pipefail
+          "$sm" --sdk_root="$sdk" 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools'
+          bash gradlew --no-daemon :app:bundleRelease
+          mkdir -p verified
+          d="$RUNNER_TEMP/bundletool.jar"
+          curl -fLsS --retry 3 -o "$d" https://github.com/google/bundletool/releases/download/1.18.2/bundletool-all-1.18.2.jar
+          aab=verified/ArenaForgePro_V314_PLAY_IMZASIZ.aab
+          cp app/build/outputs/bundle/release/app-release.aab "$aab"
+          java -jar "$d" validate --bundle="$aab" | tee verified/bundletool.txt
+          java -jar "$d" dump manifest --bundle="$aab" > verified/manifest.xml
+          html_sha="$(sha256sum app/src/main/assets/www/index.html | cut -d" " -f1)"
+          python3 packaging/v314-play/verify-aab.py verified "$GITHUB_SHA" "$html_sha"
+          (cd verified && sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ArenaForgePro-V314-Play-unsigned-AAB
+          path: verified/
+          if-no-files-found: error
+          retention-days: 21
+  android-from-release-bundle:
+    needs: [bundle, game-gate]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/download-artifact@v4
+        with:
+          name: ArenaForgePro-V314-Play-unsigned-AAB
+          path: verified
+      - name: Build a disposable emulator APK from that exact release bundle
+        shell: bash
+        run: |
+          (cd verified && sha256sum -c SHA256SUMS)
+          d="$RUNNER_TEMP/bundletool.jar"
+          curl -fLsS --retry 3 -o "$d" https://github.com/google/bundletool/releases/download/1.18.2/bundletool-all-1.18.2.jar
+          qa_pass="$(openssl rand -hex 16)"
+          echo "::add-mask::$qa_pass"
+          keytool -genkeypair -alias emulatorqa -keystore "$RUNNER_TEMP/emulatorqa.jks" -storepass "$qa_pass" -keypass "$qa_pass" -keyalg RSA -keysize 2048 -validity 10 -dname 'CN=Disposable Emulator QA'
+          java -jar "$d" build-apks --bundle=verified/ArenaForgePro_V314_PLAY_IMZASIZ.aab --output="$RUNNER_TEMP/qa.apks" --mode=universal --ks="$RUNNER_TEMP/emulatorqa.jks" --ks-key-alias=emulatorqa --ks-pass="pass:$qa_pass" --key-pass="pass:$qa_pass"
+          unzip -p "$RUNNER_TEMP/qa.apks" universal.apk > "$RUNNER_TEMP/v314-emulator-only.apk"
+          python3 -c 'import hashlib,json,sys,zipfile; z=zipfile.ZipFile(sys.argv[1]); assert z.testzip() is None; assert hashlib.sha256(z.read("assets/www/index.html")).hexdigest()==json.load(open(sys.argv[2]))["htmlSha256"]' "$RUNNER_TEMP/v314-emulator-only.apk" verified/receipt.json
+          if [[ -e /dev/kvm ]]; then
+            echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+            sudo udevadm control --reload-rules
+            sudo udevadm trigger --name-match=kvm
+          fi
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          emulator-boot-timeout: 420
+          script: bash packaging/v314-play/native-smoke.sh "$RUNNER_TEMP/v314-emulator-only.apk"
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: V314-Play-native-release-boot
+          path: native-results/
+          if-no-files-found: ignore
