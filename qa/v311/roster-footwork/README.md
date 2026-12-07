@@ -17,3 +17,5 @@ TYPES="$types" node fixture.cjs candidate.html roster-after
 node ../combat-readability/test.cjs candidate.html roster-matches tower:51150:14 arena:51150:14 echo:51150:14
 python3 verify.py heroic-roster-before/result.json heroic-roster-after/result.json heroic-roster-baseline/result.json roster-matches/51150
 ```
+
+> Düzeltme: İki yedek çizim gözlemi kadroda bulunmayan test anahtarlarıyla oluştu; gerçek oyun kartları için sonuç değildir. [Doğru kart ve bağımsız doğrulama](../spear-arm-fallback/README.md).

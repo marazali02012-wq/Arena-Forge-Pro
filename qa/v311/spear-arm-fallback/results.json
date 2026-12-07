@@ -1,0 +1,82 @@
+{
+  "focus": [
+    {
+      "team": "ally",
+      "lane": 0,
+      "steps": 24,
+      "hits": 4
+    },
+    {
+      "team": "ally",
+      "lane": 1,
+      "steps": 24,
+      "hits": 4
+    },
+    {
+      "team": "ally",
+      "lane": 2,
+      "steps": 24,
+      "hits": 4
+    },
+    {
+      "team": "enemy",
+      "lane": 0,
+      "steps": 24,
+      "hits": 5
+    },
+    {
+      "team": "enemy",
+      "lane": 1,
+      "steps": 24,
+      "hits": 5
+    },
+    {
+      "team": "enemy",
+      "lane": 2,
+      "steps": 24,
+      "hits": 5
+    }
+  ],
+  "comparison": [
+    {
+      "sha": "98790543609267e94e9042f894effc8a4407f9ad64eb30e660453581eed84b9b",
+      "renderer": "2d",
+      "cases": 2
+    },
+    {
+      "sha": "7dbc46e624f2679d2625007485e4a3facb095cb3710f0915562257cdf1c6dae0",
+      "renderer": "2d",
+      "cases": 14
+    },
+    {
+      "sha": "98790543609267e94e9042f894effc8a4407f9ad64eb30e660453581eed84b9b",
+      "renderer": "gl",
+      "cases": 2
+    },
+    {
+      "sha": "7dbc46e624f2679d2625007485e4a3facb095cb3710f0915562257cdf1c6dae0",
+      "renderer": "gl",
+      "cases": 2
+    }
+  ],
+  "strike_hand_offset_device_px": {
+    "ally": [
+      11.77,
+      11.77
+    ],
+    "enemy": [
+      11.77,
+      11.77
+    ]
+  },
+  "matches": {
+    "arena": {
+      "terminal": true,
+      "won": true
+    },
+    "tower": {
+      "terminal": true,
+      "won": true
+    }
+  }
+}
