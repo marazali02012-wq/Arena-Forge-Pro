@@ -1,11 +1,15 @@
 #!/usr/bin/env bash
 set -euo pipefail
 apk=${1:?instrumented debug APK}
-app=com.arenaforgepro.game.v313test
+version="$(awk -F= '$1=="versionCode"{print $2}' version.properties)"
+[[ "$version" == 315 ]]
+app="com.arenaforgepro.game.v${version}test"
 out="$PWD/native-battle-results"
 mkdir -p "$out"
 adb install "$apk" | tee "$out/install.txt"
 grep -q Success "$out/install.txt"
+adb shell pm path "$app" | tee "$out/installed-package.txt"
+grep -q '^package:' "$out/installed-package.txt"
 adb shell wm density 160
 adb shell svc wifi disable
 adb shell svc data disable
