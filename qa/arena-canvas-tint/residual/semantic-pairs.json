@@ -1,0 +1,57 @@
+{
+  "available": {
+    "arena": 20,
+    "boss": 20,
+    "campaign": 20,
+    "dark": 20,
+    "echo": 20,
+    "flag": 20,
+    "secret": 20,
+    "sky": 20,
+    "tower": 20
+  },
+  "paired": 180,
+  "matches": 175,
+  "terminalChanges": 0,
+  "differences": [
+    [
+      "arena",
+      53508,
+      [
+        "playerMoves"
+      ]
+    ],
+    [
+      "boss",
+      51936,
+      [
+        "playerMoves"
+      ]
+    ],
+    [
+      "campaign",
+      51936,
+      [
+        "state",
+        "playerMoves",
+        "botMoves"
+      ]
+    ],
+    [
+      "campaign",
+      53639,
+      [
+        "state",
+        "playerMoves",
+        "botMoves"
+      ]
+    ],
+    [
+      "flag",
+      52984,
+      [
+        "playerMoves"
+      ]
+    ]
+  ]
+}

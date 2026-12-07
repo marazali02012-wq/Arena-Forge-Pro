@@ -1,0 +1,85 @@
+{
+  "actions": 47751196769,
+  "html": "d4f3db35f3f2214f6e640c58426fa7650805f0f2213cdb60f2f8405338cf0f02",
+  "modes": {
+    "arena": {
+      "matches": 20,
+      "outcomes": {
+        "true": 20
+      },
+      "medianEngineSeconds": 33.18
+    },
+    "boss": {
+      "matches": 20,
+      "outcomes": {
+        "true": 20
+      },
+      "medianEngineSeconds": 14.619
+    },
+    "campaign": {
+      "matches": 20,
+      "outcomes": {
+        "true": 20
+      },
+      "medianEngineSeconds": 42.5
+    },
+    "dark": {
+      "matches": 20,
+      "outcomes": {
+        "true": 17,
+        "false": 3
+      },
+      "medianEngineSeconds": 35.08
+    },
+    "echo": {
+      "matches": 20,
+      "outcomes": {
+        "true": 20
+      },
+      "medianEngineSeconds": 116.78
+    },
+    "flag": {
+      "matches": 20,
+      "outcomes": {
+        "true": 20
+      },
+      "medianEngineSeconds": 37.22
+    },
+    "secret": {
+      "matches": 20,
+      "outcomes": {
+        "true": 19,
+        "false": 1
+      },
+      "medianEngineSeconds": 32.68
+    },
+    "sky": {
+      "matches": 20,
+      "outcomes": {
+        "true": 20
+      },
+      "medianEngineSeconds": 33.480000000000004
+    },
+    "tower": {
+      "matches": 20,
+      "outcomes": {
+        "true": 20
+      },
+      "medianEngineSeconds": 34.0
+    }
+  },
+  "nativeApi30": {
+    "360x740": {
+      "amStartMs": 1047,
+      "guestButton": true,
+      "fatal": false
+    },
+    "375x667": {
+      "amStartMs": 925,
+      "guestButton": true,
+      "fatal": false
+    }
+  },
+  "matchCount": 180,
+  "scope": "Scripted isolated engine matches, not live matchmaking. Emulator checks reached the account entry screen, not Android battle FPS."
+}
