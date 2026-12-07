@@ -1,0 +1,1188 @@
+{
+  "which": "low",
+  "started": {
+    "mode": "duel",
+    "kind": "ranked",
+    "forcedCanvas": true,
+    "low": true
+  },
+  "samples": [
+    {
+      "elapsed": 1.051,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "over50": 0,
+        "max": null
+      },
+      "raf": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "p99": null,
+        "over50": 0,
+        "max": null
+      },
+      "peak": 1,
+      "contacts": 0,
+      "deploys": 1,
+      "firstBotAt": null,
+      "initialEnemy": 39819,
+      "enemyHP": 39819,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 2.134,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 9,
+        "p50": 33.4,
+        "p95": 34.3,
+        "p99": 34.3,
+        "over50": 0,
+        "max": 34.9
+      },
+      "raf": {
+        "n": 17,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "over50": 0,
+        "max": 16.8
+      },
+      "peak": 1,
+      "contacts": 0,
+      "deploys": 1,
+      "firstBotAt": null,
+      "initialEnemy": 39819,
+      "enemyHP": 39819,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 3.168,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 40,
+        "p50": 33.3,
+        "p95": 34.6,
+        "p99": 34.9,
+        "over50": 0,
+        "max": 34.9
+      },
+      "raf": {
+        "n": 80,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "over50": 0,
+        "max": 16.8
+      },
+      "peak": 1,
+      "contacts": 0,
+      "deploys": 1,
+      "firstBotAt": null,
+      "initialEnemy": 39819,
+      "enemyHP": 39819,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 4.234,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 72,
+        "p50": 33.4,
+        "p95": 34.9,
+        "p99": 48.4,
+        "over50": 1,
+        "max": 59.9
+      },
+      "raf": {
+        "n": 140,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 33.3,
+        "over50": 0,
+        "max": 33.4
+      },
+      "peak": 3,
+      "contacts": 0,
+      "deploys": 2,
+      "firstBotAt": null,
+      "initialEnemy": 39819,
+      "enemyHP": 39819,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 5.268,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 103,
+        "p50": 33.4,
+        "p95": 36.1,
+        "p99": 42.6,
+        "over50": 1,
+        "max": 59.9
+      },
+      "raf": {
+        "n": 203,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "over50": 0,
+        "max": 33.4
+      },
+      "peak": 5,
+      "contacts": 1,
+      "deploys": 2,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 38708,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 6.334,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 133,
+        "p50": 33.4,
+        "p95": 40.2,
+        "p99": 48.4,
+        "over50": 2,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 262,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 33.3,
+        "over50": 1,
+        "max": 100
+      },
+      "peak": 5,
+      "contacts": 4,
+      "deploys": 2,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 37597,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 7.401,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 165,
+        "p50": 33.4,
+        "p95": 40.3,
+        "p99": 48.4,
+        "over50": 2,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 325,
+        "p50": 16.7,
+        "p95": 16.7,
+        "p99": 16.8,
+        "over50": 1,
+        "max": 100
+      },
+      "peak": 5,
+      "contacts": 7,
+      "deploys": 2,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 36486,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 8.434,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 196,
+        "p50": 33.4,
+        "p95": 40.5,
+        "p99": 50,
+        "over50": 2,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 388,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "over50": 1,
+        "max": 100
+      },
+      "peak": 5,
+      "contacts": 10,
+      "deploys": 2,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 35375,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 9.501,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 228,
+        "p50": 33.4,
+        "p95": 40.8,
+        "p99": 50,
+        "over50": 3,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 451,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "over50": 1,
+        "max": 100
+      },
+      "peak": 5,
+      "contacts": 15,
+      "deploys": 2,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 32782,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 10.567,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 260,
+        "p50": 33.4,
+        "p95": 40.5,
+        "p99": 50,
+        "over50": 3,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 515,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "over50": 1,
+        "max": 100
+      },
+      "peak": 5,
+      "contacts": 21,
+      "deploys": 2,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 30189,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 11.601,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 291,
+        "p50": 33.4,
+        "p95": 40.3,
+        "p99": 50,
+        "over50": 3,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 578,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "over50": 1,
+        "max": 100
+      },
+      "peak": 5,
+      "contacts": 26,
+      "deploys": 2,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 27596,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 12.667,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 323,
+        "p50": 33.4,
+        "p95": 40.3,
+        "p99": 48.4,
+        "over50": 3,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 641,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "over50": 1,
+        "max": 100
+      },
+      "peak": 5,
+      "contacts": 28,
+      "deploys": 2,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 25003,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 13.717,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 354,
+        "p50": 33.4,
+        "p95": 40.6,
+        "p99": 48.9,
+        "over50": 3,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 702,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "over50": 1,
+        "max": 100
+      },
+      "peak": 5,
+      "contacts": 29,
+      "deploys": 2,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 22410,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 14.784,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 385,
+        "p50": 33.4,
+        "p95": 40.7,
+        "p99": 50.1,
+        "over50": 5,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 761,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "over50": 2,
+        "max": 100
+      },
+      "peak": 6,
+      "contacts": 36,
+      "deploys": 3,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 17965,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 15.817,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 416,
+        "p50": 33.3,
+        "p95": 40.7,
+        "p99": 50,
+        "over50": 5,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 824,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "over50": 2,
+        "max": 100
+      },
+      "peak": 6,
+      "contacts": 41,
+      "deploys": 3,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 15372,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 16.9,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 448,
+        "p50": 33.4,
+        "p95": 41.2,
+        "p99": 50.1,
+        "over50": 6,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 886,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 33.3,
+        "over50": 2,
+        "max": 100
+      },
+      "peak": 6,
+      "contacts": 47,
+      "deploys": 3,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 12779,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 17.934,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 479,
+        "p50": 33.4,
+        "p95": 41.2,
+        "p99": 50.1,
+        "over50": 6,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 949,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "over50": 2,
+        "max": 100
+      },
+      "peak": 6,
+      "contacts": 50,
+      "deploys": 3,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 10927,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 19,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 510,
+        "p50": 33.4,
+        "p95": 41.9,
+        "p99": 53.1,
+        "over50": 9,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 1008,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 33.3,
+        "over50": 2,
+        "max": 100
+      },
+      "peak": 6,
+      "contacts": 50,
+      "deploys": 4,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 9075,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 20.084,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 542,
+        "p50": 33.3,
+        "p95": 41.9,
+        "p99": 53.6,
+        "over50": 10,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 1072,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 33.3,
+        "over50": 2,
+        "max": 100
+      },
+      "peak": 6,
+      "contacts": 50,
+      "deploys": 4,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 6112,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 21.117,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 573,
+        "p50": 33.3,
+        "p95": 42,
+        "p99": 53.6,
+        "over50": 10,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 1135,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 33.3,
+        "over50": 2,
+        "max": 100
+      },
+      "peak": 6,
+      "contacts": 50,
+      "deploys": 4,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 4538,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 22.184,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 605,
+        "p50": 33.3,
+        "p95": 41.9,
+        "p99": 53.1,
+        "over50": 10,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 1199,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 33.3,
+        "over50": 2,
+        "max": 100
+      },
+      "peak": 6,
+      "contacts": 50,
+      "deploys": 4,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 2964,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 23.25,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 637,
+        "p50": 33.3,
+        "p95": 41.6,
+        "p99": 53.1,
+        "over50": 10,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 1262,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 33.3,
+        "over50": 2,
+        "max": 100
+      },
+      "peak": 6,
+      "contacts": 50,
+      "deploys": 4,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 2131,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    {
+      "elapsed": 24.284,
+      "mode": "duel",
+      "playing": true,
+      "paused": false,
+      "firstGameDrawMs": 139.7,
+      "draw": {
+        "n": 668,
+        "p50": 33.3,
+        "p95": 41.4,
+        "p99": 53.1,
+        "over50": 10,
+        "max": 95.5
+      },
+      "raf": {
+        "n": 1325,
+        "p50": 16.7,
+        "p95": 16.8,
+        "p99": 16.8,
+        "over50": 2,
+        "max": 100
+      },
+      "peak": 6,
+      "contacts": 50,
+      "deploys": 5,
+      "firstBotAt": 5.167699999999977,
+      "initialEnemy": 39819,
+      "enemyHP": 649,
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "renderer": "2d",
+      "canvas": [
+        1110,
+        540
+      ],
+      "screen": [
+        740,
+        360
+      ],
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    }
+  ],
+  "errors": [],
+  "summary": {
+    "elapsed": 24.284,
+    "mode": "duel",
+    "playing": true,
+    "paused": false,
+    "firstGameDrawMs": 139.7,
+    "draw": {
+      "n": 668,
+      "p50": 33.3,
+      "p95": 41.4,
+      "p99": 53.1,
+      "over50": 10,
+      "max": 95.5
+    },
+    "raf": {
+      "n": 1325,
+      "p50": 16.7,
+      "p95": 16.8,
+      "p99": 16.8,
+      "over50": 2,
+      "max": 100
+    },
+    "peak": 6,
+    "contacts": 50,
+    "deploys": 5,
+    "firstBotAt": 5.167699999999977,
+    "initialEnemy": 39819,
+    "enemyHP": 649,
+    "drawErrors": 0,
+    "engineErrors": 0,
+    "renderer": "2d",
+    "canvas": [
+      1110,
+      540
+    ],
+    "screen": [
+      740,
+      360
+    ],
+    "outline": {
+      "bytes": 0,
+      "peak": 0,
+      "limit": 4194304,
+      "hits": 0,
+      "misses": 0,
+      "evictions": 0,
+      "entries": 0
+    }
+  }
+}

@@ -15,7 +15,7 @@ clean(){
  adb shell svc data enable >/dev/null 2>&1 || true
 }
 trap clean EXIT
-for which in normal low; do
+for which in normal low classic-low; do
  d="$out/$which"; mkdir -p "$d"
  adb shell am force-stop "$app"
  adb shell pm clear "$app" | tee "$d/storage-reset.txt"

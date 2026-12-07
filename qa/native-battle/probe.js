@@ -2,7 +2,7 @@
 window.afNativeBattleQA=(()=>{
  const original=draw;
  const renderIntervals=[],rafIntervals=[];
- let active=false,askedAt=0,firstPaint=null,lastPaint=null,lastRaf=null,id=0,deploys=0,peak=0,contacts=0,initialEnemy=null,firstBotAt=null,originalCommands=af330Command;
+ let active=false,askedAt=0,firstPaint=null,lastPaint=null,lastRaf=null,id=0,deploys=0,peak=0,contacts=0,initialEnemy=null,firstBotAt=null,firstEnemyAt=null,originalCommands=af330Command;
  const now=()=>performance.now();
  af330Command=function(cmd){
    const r=originalCommands.apply(this,arguments);
@@ -32,15 +32,16 @@ window.afNativeBattleQA=(()=>{
    if(!active)return;
    if(lastRaf!==null&&t-askedAt>2000)rafIntervals.push(t-lastRaf);
    lastRaf=t;peak=Math.max(peak,units.filter(x=>x.hp>0).length);
+   if(firstEnemyAt===null&&units.some(u=>u.team==='enemy'&&u.hp>0&&!u.isCommander&&!u.isTower&&!u._afTower&&!u.isHero&&!u.isBarrier))firstEnemyAt=elapsed;
    contacts=Math.max(contacts,units.reduce((s,x)=>s+(x._afHits||0),0));
-   if(t-askedAt<26500)requestAnimationFrame(frame);
+   if(t-askedAt<27500)requestAnimationFrame(frame);
  };
  const stats=a=>{
    const n=a.length,s=a.slice().sort((a,b)=>a-b),pct=p=>n?+s[Math.floor((n-1)*p)].toFixed(2):null;
    return {n,p50:pct(.5),p95:pct(.95),p99:pct(.99),over50:s.filter(x=>x>50).length,max:pct(1)};
  };
  return {
-   start(forceCanvas){
+   start(forceCanvas,classic){
      if(active||playing)throw Error('battle already started');
      window.__afSeed=51150;let seed=51150;
      Math.random=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};
@@ -49,16 +50,16 @@ window.afNativeBattleQA=(()=>{
      profile.unlocked=profile.unlocked||{};profile.heroLevels=profile.heroLevels||{};
      for(const type of types){profile.unlocked[type]=true;profile.heroLevels[type]=14;}
      preparedDeckTypes=types.slice();
-     window.__AFPDisguisedArena=true;window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;
+     window.__AFPDisguisedArena=!classic;window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;
      active=true;askedAt=now();
-     try{window.AFPOnlineBattleInternal.startDisguisedArena();}
+     try{if(classic)startGame('arena');else window.AFPOnlineBattleInternal.startDisguisedArena();}
      finally{window.__AFPQueueFallbackBypass=false;window.__afVsPass=false;}
      if(!playing)throw Error('Arena engine did not enter a local match');
      initialEnemy=enemySharedHP;
      requestAnimationFrame(frame);
      const h=setInterval(()=>{if(!active||!playing||now()-askedAt>=26500){clearInterval(h);return;}if(window.__AFPBattleSceneFrameReady&&!battlePaused)load();},410);
-     return {mode:gameMode,kind:af35MatchKind,forcedCanvas:!!forceCanvas,low:LOW_POWER_DEVICE};
+     return {mode:gameMode,kind:af35MatchKind,forcedCanvas:!!forceCanvas,low:LOW_POWER_DEVICE,trophyTint:window.__AFP_TROPHY_ARENA_VIBRANCE===true};
    },
-   snapshot:()=>({elapsed:+elapsed.toFixed(3),mode:gameMode,playing,paused:battlePaused,firstGameDrawMs:firstPaint===null?null:+firstPaint.toFixed(2),draw:stats(renderIntervals),raf:stats(rafIntervals),peak,contacts,deploys,firstBotAt,initialEnemy,enemyHP:enemySharedHP,drawErrors:window.__afDrawErrors||0,engineErrors:window.__arenaForgeTickErrors||0,renderer:af321Mode,canvas:[canvas.width,canvas.height],screen:[W,H],outline:AF321.partOutlineStats?.()||null}),
+   snapshot:()=>({elapsed:+elapsed.toFixed(3),mode:gameMode,playing,paused:battlePaused,firstGameDrawMs:firstPaint===null?null:+firstPaint.toFixed(2),draw:stats(renderIntervals),raf:stats(rafIntervals),peak,contacts,deploys,firstBotAt,firstEnemyAt,initialEnemy,enemyHP:enemySharedHP,drawErrors:window.__afDrawErrors||0,engineErrors:window.__arenaForgeTickErrors||0,renderer:af321Mode,canvas:[canvas.width,canvas.height],screen:[W,H],outline:AF321.partOutlineStats?.()||null}),
  };
 })();

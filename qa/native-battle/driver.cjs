@@ -1,6 +1,6 @@
 'use strict';
 const assert=require('node:assert/strict'),fs=require('node:fs');
-const [which,out]=process.argv.slice(2),pause=ms=>new Promise(r=>setTimeout(r,ms));
+const [which,out]=process.argv.slice(2),low=which!=='normal',classic=which==='classic-low',pause=ms=>new Promise(r=>setTimeout(r,ms));
 const base='http://127.0.0.1:9222',root='https://appassets.androidplatform.net/assets/www/index.html';
 async function getTarget(){
  for(let i=0;i<60;i++){
@@ -24,7 +24,7 @@ async function getTarget(){
   await send('Runtime.enable');
   await wait('!!(window.afp309BootReady&&window.afNativeBattleQA)');
   await ev('localStorage.setItem("afpFtueOffV1","1");true');
-  if(which==='low'){
+  if(low){
    await ev('localStorage.setItem("arenaForgeProSettingsV274",JSON.stringify({lowGraphics:true,sound:false,music:false}));true');
    await send('Page.reload',{ignoreCache:true});
    await pause(900);
@@ -37,17 +37,18 @@ async function getTarget(){
   await wait("!document.getElementById('afqEntry')");
   fs.writeFileSync(out+'/armed','ready\n');
   await pause(1400);
-  const started=await ev('afNativeBattleQA.start('+(which==='low')+')');
-  assert(started.mode==='duel'&&started.kind==='ranked',JSON.stringify(started));if(which==='low')assert.equal(started.low,true);
+  const started=await ev('afNativeBattleQA.start('+low+','+classic+')');
+  assert(started.mode===(classic?'arena':'duel')&&(classic||started.kind==='ranked'),JSON.stringify(started));if(low)assert.equal(started.low,true);
   const samples=[];
   for(let i=0;i<23;i++){await pause(1050);const s=await ev('afNativeBattleQA.snapshot()');samples.push(s);if(!s.playing&&s.contacts>0)break;}
   const result={which,started,samples,errors,summary:samples.at(-1)};
   fs.writeFileSync(out+'/battle.json',JSON.stringify(result,null,2)+'\n');
   const s=result.summary;
   assert(!errors.length&&!s.drawErrors&&!s.engineErrors&&!s.paused,JSON.stringify(result));
-  assert(Number.isFinite(s.firstGameDrawMs)&&s.draw.n>=24&&s.elapsed>=7&&s.deploys>=2&&s.firstBotAt!==null&&s.contacts>=1,JSON.stringify(s));
+  assert(Number.isFinite(s.firstGameDrawMs)&&s.draw.n>=24&&s.elapsed>=7&&s.deploys>=2&&(classic?s.firstEnemyAt!==null:s.firstBotAt!==null)&&s.contacts>=1,JSON.stringify(s));
   assert(s.renderer==='2d'||s.renderer==='gl',JSON.stringify(s));
-  if(which==='low')assert(s.renderer==='2d'&&s.outline?.hits>0,JSON.stringify(s));
+  if(low)assert.equal(s.renderer,'2d',JSON.stringify(s));
+  if(classic)assert(started.trophyTint&&s.outline?.hits>0,JSON.stringify(s));
   console.log(JSON.stringify(s));
  }finally{ws.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});
