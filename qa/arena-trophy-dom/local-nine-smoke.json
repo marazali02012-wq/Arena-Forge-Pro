@@ -1,0 +1,105 @@
+{
+  "scope": "One isolated full game per mode, Chromium 158. Not physical Android or online, not release acceptance.",
+  "candidate_sha256": "75465e6c3e93fa0b8917b17c2ecb67e4fff7c77edcf89d8f3730c3cf5c9bf59f",
+  "runs": [
+    {
+      "mode": "arena",
+      "sha": "75465e6c3e93fa0b8917b17c2ecb67e4fff7c77edcf89d8f3730c3cf5c9bf59f",
+      "width": 800,
+      "low": false,
+      "seed": 51150,
+      "level": 14,
+      "errors": [],
+      "terminal": true,
+      "report_sha256": "08e1229bdf24452bdc132f78c3b4f068238c9ffc22654609e5719cba7ef52286"
+    },
+    {
+      "mode": "boss",
+      "sha": "75465e6c3e93fa0b8917b17c2ecb67e4fff7c77edcf89d8f3730c3cf5c9bf59f",
+      "width": 800,
+      "low": false,
+      "seed": 51150,
+      "level": 14,
+      "errors": [],
+      "terminal": true,
+      "report_sha256": "ae05cef94ff83da84d6bde4b5717c256da7e1fa0d9602b49fbea15a5427837a8"
+    },
+    {
+      "mode": "campaign",
+      "sha": "75465e6c3e93fa0b8917b17c2ecb67e4fff7c77edcf89d8f3730c3cf5c9bf59f",
+      "width": 800,
+      "low": false,
+      "seed": 51150,
+      "level": 1,
+      "errors": [],
+      "terminal": true,
+      "report_sha256": "5c09723e5884e0503e502a9b90c419492d05b21d8d0ba4cc340291008f1273d3"
+    },
+    {
+      "mode": "dark",
+      "sha": "75465e6c3e93fa0b8917b17c2ecb67e4fff7c77edcf89d8f3730c3cf5c9bf59f",
+      "width": 800,
+      "low": false,
+      "seed": 51150,
+      "level": 14,
+      "errors": [],
+      "terminal": true,
+      "report_sha256": "cfb8c16ceb145ad0d820d2817a370544720f4e3cf403ea223ff628cf04b9a5bb"
+    },
+    {
+      "mode": "echo",
+      "sha": "75465e6c3e93fa0b8917b17c2ecb67e4fff7c77edcf89d8f3730c3cf5c9bf59f",
+      "width": 800,
+      "low": false,
+      "seed": 51150,
+      "level": 14,
+      "errors": [],
+      "terminal": true,
+      "report_sha256": "48727df24f9f6100b43674c19a2ce4e058d1da09ee530fa37f0c9cb8fe0c7231"
+    },
+    {
+      "mode": "flag",
+      "sha": "75465e6c3e93fa0b8917b17c2ecb67e4fff7c77edcf89d8f3730c3cf5c9bf59f",
+      "width": 800,
+      "low": false,
+      "seed": 51150,
+      "level": 14,
+      "errors": [],
+      "terminal": true,
+      "report_sha256": "4a87f8472329cd9c3155726d8a98df0aa36b102459973480be720f724cd5a7d2"
+    },
+    {
+      "mode": "secret",
+      "sha": "75465e6c3e93fa0b8917b17c2ecb67e4fff7c77edcf89d8f3730c3cf5c9bf59f",
+      "width": 800,
+      "low": false,
+      "seed": 51150,
+      "level": 14,
+      "errors": [],
+      "terminal": true,
+      "report_sha256": "532721d3eab05dfbcbabba87d8d1ce80f960c66eb549d653fecb60186aefd53f"
+    },
+    {
+      "mode": "sky",
+      "sha": "75465e6c3e93fa0b8917b17c2ecb67e4fff7c77edcf89d8f3730c3cf5c9bf59f",
+      "width": 800,
+      "low": false,
+      "seed": 51150,
+      "level": 14,
+      "errors": [],
+      "terminal": true,
+      "report_sha256": "ebd8fc424c1dcca56a957ed8714e6ad1676689d891eaf13d1f1c96dc69440ee6"
+    },
+    {
+      "mode": "tower",
+      "sha": "75465e6c3e93fa0b8917b17c2ecb67e4fff7c77edcf89d8f3730c3cf5c9bf59f",
+      "width": 800,
+      "low": false,
+      "seed": 51150,
+      "level": 14,
+      "errors": [],
+      "terminal": true,
+      "report_sha256": "7e933e9aee06c4942643445c204b8d069db1d843a8ca7a0d4fcb0f8d339dc7a1"
+    }
+  ]
+}
