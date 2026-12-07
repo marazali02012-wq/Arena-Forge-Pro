@@ -1,0 +1,142 @@
+{
+  "environment": "Chromium 158 local, same 740x360 viewport and guest click, all external network aborted",
+  "scope": "Stock overlay and FTUE-off home geometry match, image pixels may vary with animation. Not Android WebView or phone acceptance.",
+  "results": {
+    "base": {
+      "reports": [
+        {
+          "ftue": "stock",
+          "immediate": {
+            "bridge": true,
+            "entry": false,
+            "ready": "1",
+            "hidden": false,
+            "display": "block",
+            "opacity": "1",
+            "visibility": "visible",
+            "width": 740,
+            "shadowWidth": 740,
+            "center": "DIV",
+            "screen": "af324-on af-heroic-rebuild-v34201 af-heroic-v36000 afx-hub afx-home afx-map"
+          },
+          "after": {
+            "bridge": true,
+            "entry": false,
+            "ready": "1",
+            "hidden": false,
+            "display": "block",
+            "opacity": "1",
+            "visibility": "visible",
+            "width": 740,
+            "shadowWidth": 740,
+            "center": "DIV",
+            "screen": "af324-on af-heroic-rebuild-v34201 af-heroic-v36000 afx-hub afx-home afx-map"
+          },
+          "errors": []
+        },
+        {
+          "ftue": "off",
+          "immediate": {
+            "bridge": true,
+            "entry": false,
+            "ready": "1",
+            "hidden": false,
+            "display": "block",
+            "opacity": "1",
+            "visibility": "visible",
+            "width": 740,
+            "shadowWidth": 740,
+            "center": "af207Mount",
+            "screen": "af324-on af-heroic-rebuild-v34201 af-heroic-v36000 afx-hub afx-home afx-map"
+          },
+          "after": {
+            "bridge": true,
+            "entry": false,
+            "ready": "1",
+            "hidden": false,
+            "display": "block",
+            "opacity": "1",
+            "visibility": "visible",
+            "width": 740,
+            "shadowWidth": 740,
+            "center": "af207Mount",
+            "screen": "af324-on af-heroic-rebuild-v34201 af-heroic-v36000 afx-hub afx-home afx-map"
+          },
+          "errors": []
+        }
+      ],
+      "screenshots": {
+        "stock": "8b5bca6f5db3f9ff27fb14556cb13fa817e5b0ce555c4830b794794870e3f91f",
+        "off": "f4067013ee26957d89237e5e448318fddf310610d76290a025ae2dda849cf6e0"
+      }
+    },
+    "patched": {
+      "reports": [
+        {
+          "ftue": "stock",
+          "immediate": {
+            "bridge": true,
+            "entry": false,
+            "ready": "1",
+            "hidden": false,
+            "display": "block",
+            "opacity": "1",
+            "visibility": "visible",
+            "width": 740,
+            "shadowWidth": 740,
+            "center": "DIV",
+            "screen": "af324-on af-heroic-rebuild-v34201 af-heroic-v36000 afx-hub afx-home afx-map"
+          },
+          "after": {
+            "bridge": true,
+            "entry": false,
+            "ready": "1",
+            "hidden": false,
+            "display": "block",
+            "opacity": "1",
+            "visibility": "visible",
+            "width": 740,
+            "shadowWidth": 740,
+            "center": "DIV",
+            "screen": "af324-on af-heroic-rebuild-v34201 af-heroic-v36000 afx-hub afx-home afx-map"
+          },
+          "errors": []
+        },
+        {
+          "ftue": "off",
+          "immediate": {
+            "bridge": true,
+            "entry": false,
+            "ready": "1",
+            "hidden": false,
+            "display": "block",
+            "opacity": "1",
+            "visibility": "visible",
+            "width": 740,
+            "shadowWidth": 740,
+            "center": "af207Mount",
+            "screen": "af324-on af-heroic-rebuild-v34201 af-heroic-v36000 afx-hub afx-home afx-map"
+          },
+          "after": {
+            "bridge": true,
+            "entry": false,
+            "ready": "1",
+            "hidden": false,
+            "display": "block",
+            "opacity": "1",
+            "visibility": "visible",
+            "width": 740,
+            "shadowWidth": 740,
+            "center": "af207Mount",
+            "screen": "af324-on af-heroic-rebuild-v34201 af-heroic-v36000 afx-hub afx-home afx-map"
+          },
+          "errors": []
+        }
+      ],
+      "screenshots": {
+        "stock": "74c5e3097ae67f9b90a62a706856dec3242f5ad9dd0d7e651b93737208ffaa1e",
+        "off": "d870c725a2f98b651d92005ceeac96e5a0f3ad1c7df08bf68086d9f7b14a3230"
+      }
+    }
+  }
+}
