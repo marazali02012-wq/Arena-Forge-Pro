@@ -1,0 +1,41 @@
+{
+  "run": 47791895368,
+  "source": "15b65b4821762a940a5577ca1ed8ef422c68232b",
+  "archives": [
+    {
+      "name": "arena-visible-transition-normal",
+      "id": 16047855639,
+      "sha": "03bb3cd328714c1df20d63ba01a94dc3231522e8aa4b0a12485d9778b958b79b",
+      "crc_verified": true
+    },
+    {
+      "name": "arena-visible-transition-low",
+      "id": 16046778204,
+      "sha": "5c6eec28b2418b42171885100e5b75e9f4eb3610c138d26d291c260d6fac0ae9",
+      "crc_verified": true
+    }
+  ],
+  "game_sha256": "eb8c33ed20e50ef01ac65431a21b3ae9b1036fdb16db80757f10719b1c5a1433",
+  "qa_sha256": "0fd6fd53143cbf523333ecb7e927cf30c69350b19a7db59d07172f12c12e9e06",
+  "clips": {
+    "normal": {
+      "guest_press_epoch_delta": 1.203,
+      "guest_close_epoch_delta": 4.33,
+      "battle_request_epoch_delta": 16.589,
+      "first_flat_pts": 2.331033,
+      "last_sample_flat_pts": 3.726811,
+      "first_field_pts": 18.495078,
+      "encoded_hold_s": 16.164045
+    },
+    "low": {
+      "guest_press_epoch_delta": 1.272,
+      "guest_close_epoch_delta": 2.298,
+      "battle_request_epoch_delta": 14.426,
+      "first_flat_pts": 1.925522,
+      "last_sample_flat_pts": 2.540533,
+      "first_field_pts": 16.073833,
+      "encoded_hold_s": 14.148311
+    }
+  },
+  "finding": "In both clips the login image fades to a featureless navy RGB [17,30,48], which persists in playback throughout the explicitly pre-battle idle interval. The blank image starts well before the isolated local match request and ends with the visually recognizable battlefield. Launcher epoch and video PTS have an unknown encoder startup offset, so only stage ordering is concluded. QA disables FTUE and bypasses VS / queue. No conclusion yet about stock guest home, standard match entry from a visible home, one frame intervals below encoder resolution, or physical devices. All APKs are isolated debug builds; Play/AAB unchanged."
+}
