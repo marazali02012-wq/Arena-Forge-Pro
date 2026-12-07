@@ -1,0 +1,74 @@
+{
+  "actions": 47760362330,
+  "candidate_html_sha256": "eb8c33ed20e50ef01ac65431a21b3ae9b1036fdb16db80757f10719b1c5a1433",
+  "qa_html_sha256": "c70f4342deff2525eee2bbd728320d78fba5517334f5a17a19ba77683d58a7bf",
+  "profiles": {
+    "normal": {
+      "renderer": "2d",
+      "glDecision": {
+        "kind": "software",
+        "reason": "software-webgl-canvas"
+      },
+      "contacts": 50,
+      "draw": {
+        "n": 541,
+        "p50": 33.6,
+        "p95": 66,
+        "p99": 194.1,
+        "over50": 45,
+        "max": 2041.3
+      },
+      "raf": {
+        "n": 1038,
+        "p50": 16.67,
+        "p95": 33.33,
+        "p99": 150,
+        "over50": 33,
+        "max": 1966.67
+      },
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "boundsReads": {
+        "stored": 85,
+        "raw": 0
+      },
+      "largest_active_draw_ms": 124.4,
+      "largest_active_tick_ms": 317.5,
+      "gl_context_sample_weight_ms": 25.45
+    },
+    "low": {
+      "renderer": "2d",
+      "glDecision": {
+        "kind": null,
+        "reason": null
+      },
+      "contacts": 49,
+      "draw": {
+        "n": 563,
+        "p50": 33.5,
+        "p95": 62.6,
+        "p99": 219,
+        "over50": 41,
+        "max": 2264.9
+      },
+      "raf": {
+        "n": 1090,
+        "p50": 16.67,
+        "p95": 33.33,
+        "p99": 133.34,
+        "over50": 35,
+        "max": 1833.33
+      },
+      "drawErrors": 0,
+      "engineErrors": 0,
+      "boundsReads": {
+        "stored": 85,
+        "raw": 0
+      },
+      "largest_active_draw_ms": 132.8,
+      "largest_active_tick_ms": 133.4,
+      "gl_context_sample_weight_ms": 0.0
+    }
+  },
+  "scope": "Offline API30 emulator; draw loops are not physical C55 screen FPS."
+}
