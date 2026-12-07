@@ -2,7 +2,7 @@
 
 Taban: V316 `84ec443cd74ae404b43943601959121bdfb31df3`. Çizim, 2.5D gövde ve mobil sahadaki okunabilirlik kapsamda. Efekt, hasar, yetenek, denge, kadro, kart kimliği, oyun modları, ana dal ve Play sürümü kapsam dışı. Önceki Buz Elementali varyantı bu dala aktarılmadı.
 
-## Gönderilen sekiz görsel ve mevcut tariflerle eşleşme
+## Gönderilen dokuz görsel ve mevcut tariflerle eşleşme
 
 Referans görselleri T pozunda. Oyun duruşu kollar indirilmiş ve 3/4 açıyla; gövdenin kimliği, silüeti ve malzeme renkleri korunur. Dosya adları yalnız bu çalışmadaki referansları tanımlar. Mevcut yetenek ve kimliklerin kaynağı: [minyon envanteri](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/claude/minyon-yetenekleri-af285/minyon-yetenekleri/ENVANTER.md).
 
@@ -16,8 +16,9 @@ Referans görselleri T pozunda. Oyun duruşu kollar indirilmiş ve 3/4 açıyla;
 | Gözlüklü goblin | Mühendis Nişancı / `af37_muhendis_nisanci` olası | Küçük silüet, bakır gözlük, kulaklar; oyun silahı ve namlu eşleşmesi gerekir. | Kimlik önerisi |
 | Aslan omuzluklu, kırmızı taşlı şövalye | Ağır Zırhlı / `af37_agir_zirhli` olası | Miğfer, aslan kabartması, gümüş zırh ve kırmızı sancak; varsa orijinal kalkan korunur. | Kimlik önerisi |
 | Mor-altın giysili kurt adam | Kart eşleşmesi henüz kesin değil | Gri kürk, sivri kulaklar, altın işlemeli mor giysi, kırmızı taşlar, pençe ayaklar; rol ve saldırı silüeti doğrulanmadan kart seçilmez. | Referans kayda alındı |
+| Beyaz saçlı, maskeli ejder zırhlı savaşçı | Samuray / `af37_samuray` olası | Beyaz at kuyruğu, maske, ejderha omuzlukları, mor-altın zırh ve kızıl taşlar korunur; alfa kenarları ve mevcut kılıç eli doğrulanır. | Referans kayda alındı |
 
-59 minyonun geri kalanı otomatik renk değişimiyle veya aynı modelle doldurulmaz. Pano, gerçek saha, yürüyüş, normal/özel saldırı ve hasar ayrı denetlenir. Bu kayıtta bir gövde işlenir; diğer yedisi henüz oyunda değildir.
+59 minyonun geri kalanı otomatik renk değişimiyle veya aynı modelle doldurulmaz. Pano, gerçek saha, yürüyüş, normal/özel saldırı ve hasar ayrı denetlenir. Bu kayıtta bir gövde işlenir; diğer sekizi henüz oyunda değildir.
 
 ## Taş Devi: ilk oyun içi karşılaştırma
 
