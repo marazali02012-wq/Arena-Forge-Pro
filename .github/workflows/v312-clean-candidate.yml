@@ -1,0 +1,123 @@
+name: V312 clean candidate
+on:
+  push:
+    branches: ['release/v312-clean-candidate']
+    paths: ['.github/workflows/v312-clean-candidate.yml', 'packaging/v312/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: v312-clean-candidate
+  cancel-in-progress: false
+jobs:
+  browser-qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 17
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [arena, flag, boss, echo, tower, campaign, sky, dark, secret]
+    env:
+      MODE: ${{ matrix.mode }}
+      LOW: '1'
+      WIDTH: '740'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: bash packaging/v312/reconstruct.sh
+      - name: Play each mode to its real result
+        shell: bash
+        run: |
+          npm install --no-audit --no-fund --prefix "$RUNNER_TEMP/playwright" playwright@1.62.1
+          export NODE_PATH="$RUNNER_TEMP/playwright/node_modules"
+          "$RUNNER_TEMP/playwright/node_modules/.bin/playwright" install --with-deps chromium
+          export B=$(node -p "require('playwright').chromium.executablePath()")
+          level=14; if [[ "$MODE" == campaign ]]; then level=1; fi
+          node qa/v311/combat-readability/test.cjs app/src/main/assets/www/index.html evidence "$MODE:51150:$level"
+          python3 packaging/v312/verify-battle.py evidence "$MODE" | tee mode-result.json
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: V312-web-${{ matrix.mode }}
+          path: |
+            mode-result.json
+            evidence/51150/*.json
+          if-no-files-found: ignore
+
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Rebuild verified HTML and Android packages
+        shell: bash
+        run: |
+          bash packaging/v312/reconstruct.sh
+          node --test test/client-version-gate.test.cjs
+          sdkmanager 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools'
+          bash gradlew --no-daemon :app:assembleDebug :app:bundleRelease
+      - name: Validate actual unsigned release AAB and test APK
+        shell: bash
+        run: |
+          mkdir -p verified
+          curl -fLsS --retry 3 -o "$RUNNER_TEMP/bundletool.jar" https://github.com/google/bundletool/releases/download/1.18.2/bundletool-all-1.18.2.jar
+          cp app/build/outputs/bundle/release/app-release.aab verified/ArenaForgePro_V312_IMZASIZ.aab
+          cp app/build/outputs/apk/debug/app-debug.apk verified/ArenaForgePro_V312_TEST.apk
+          java -jar "$RUNNER_TEMP/bundletool.jar" validate --bundle=verified/ArenaForgePro_V312_IMZASIZ.aab | tee verified/bundletool-validation.txt
+          java -jar "$RUNNER_TEMP/bundletool.jar" dump manifest --bundle=verified/ArenaForgePro_V312_IMZASIZ.aab > verified/aab-manifest.xml
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose --print-certs verified/ArenaForgePro_V312_TEST.apk > verified/apksigner.txt
+          "$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging verified/ArenaForgePro_V312_TEST.apk > verified/apk-badging.txt
+          python3 packaging/v312/verify-package.py verified "$GITHUB_SHA"
+          (cd verified && sha256sum -c SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ArenaForgePro-V312-verified-unsigned
+          path: verified/
+          if-no-files-found: error
+          retention-days: 21
+
+  android-boot:
+    needs: build
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: ArenaForgePro-V312-verified-unsigned
+          path: verified
+      - name: Enable Android emulator
+        run: |
+          (cd verified && sha256sum -c SHA256SUMS)
+          if [[ -e /dev/kvm ]]; then
+            echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+            sudo udevadm control --reload-rules
+            sudo udevadm trigger --name-match=kvm
+          fi
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          emulator-boot-timeout: 420
+          script: bash packaging/v312/native-smoke.sh verified/ArenaForgePro_V312_TEST.apk
+      - uses: actions/upload-artifact@v4
+        if: ${{ always() }}
+        with:
+          name: ArenaForgePro-V312-native-boot
+          path: native-results/
+          if-no-files-found: ignore
