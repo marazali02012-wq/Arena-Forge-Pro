@@ -13,6 +13,6 @@ with zipfile.ZipFile(apk) as archive:
 b=(d/'badging.txt').read_text()
 assert "name='com.arenaforgepro.game.v313test'" in b and "versionCode='313'" in b and "versionName='3.60.313-test'" in b
 sig=(d/'signature.txt').read_text()
-assert 'Verifies' in sig and 'v2 (APK Signature Scheme v2): true' in sig
+assert 'Verifies' in sig and '(APK Signature Scheme v2): true' in sig
 (d/'SHA256SUMS').write_text(f'{h}  {apk.name}\n')
 (d/'receipt.json').write_text(json.dumps(dict(commit=sys.argv[2],appId='com.arenaforgepro.game.v313test',file=apk.name,size=apk.stat().st_size,sha256=h,htmlSha256=e),indent=2)+'\n')
