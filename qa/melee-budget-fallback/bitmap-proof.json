@@ -1,0 +1,536 @@
+{
+  "errors": [],
+  "stats": {
+    "bytes": 0,
+    "peak": 5854784,
+    "pending": 0,
+    "evictions": 26,
+    "ready": 0,
+    "limit": 6000000
+  },
+  "peakReal": 2,
+  "decodes": 31,
+  "peakObserved": 5854784,
+  "attempts": [
+    {
+      "k": "af37_alev_muhafizi",
+      "round": 0,
+      "loaded": true,
+      "after": {
+        "bytes": 2527680,
+        "peak": 2527680,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 2,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_altin_muhafiz",
+      "round": 0,
+      "loaded": true,
+      "after": {
+        "bytes": 2527680,
+        "peak": 2527680,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 2,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_kizil_duellocu",
+      "round": 0,
+      "loaded": true,
+      "after": {
+        "bytes": 4452928,
+        "peak": 4452928,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 3,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_kristal_golem",
+      "round": 0,
+      "loaded": true,
+      "after": {
+        "bytes": 5854784,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_ates_elementali",
+      "round": 0,
+      "loaded": false,
+      "after": {
+        "bytes": 5854784,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_buz_elementali",
+      "round": 0,
+      "loaded": false,
+      "after": {
+        "bytes": 5854784,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_buz_muhafizi",
+      "round": 0,
+      "loaded": false,
+      "after": {
+        "bytes": 5854784,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_buz_sovalyesi",
+      "round": 0,
+      "loaded": false,
+      "after": {
+        "bytes": 5854784,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_cuce_savasci",
+      "round": 0,
+      "loaded": false,
+      "after": {
+        "bytes": 5854784,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_dovus_ustasi",
+      "round": 0,
+      "loaded": false,
+      "after": {
+        "bytes": 5854784,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_alev_muhafizi",
+      "round": 1,
+      "loaded": true,
+      "after": {
+        "bytes": 5854784,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_altin_muhafiz",
+      "round": 1,
+      "loaded": true,
+      "after": {
+        "bytes": 5854784,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_kizil_duellocu",
+      "round": 1,
+      "loaded": true,
+      "after": {
+        "bytes": 5854784,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_kristal_golem",
+      "round": 1,
+      "loaded": true,
+      "after": {
+        "bytes": 5854784,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_ates_elementali",
+      "round": 1,
+      "loaded": true,
+      "after": {
+        "bytes": 5685632,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 1,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_buz_elementali",
+      "round": 1,
+      "loaded": true,
+      "after": {
+        "bytes": 5698816,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 2,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_buz_muhafizi",
+      "round": 1,
+      "loaded": true,
+      "after": {
+        "bytes": 4995456,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 3,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_buz_sovalyesi",
+      "round": 1,
+      "loaded": true,
+      "after": {
+        "bytes": 4690240,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 4,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_cuce_savasci",
+      "round": 1,
+      "loaded": true,
+      "after": {
+        "bytes": 4999872,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 5,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_dovus_ustasi",
+      "round": 1,
+      "loaded": true,
+      "after": {
+        "bytes": 4849984,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 6,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_alev_muhafizi",
+      "round": 2,
+      "loaded": true,
+      "after": {
+        "bytes": 4898176,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 7,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_altin_muhafiz",
+      "round": 2,
+      "loaded": true,
+      "after": {
+        "bytes": 5059136,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 8,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_kizil_duellocu",
+      "round": 2,
+      "loaded": true,
+      "after": {
+        "bytes": 5573824,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 9,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_kristal_golem",
+      "round": 2,
+      "loaded": true,
+      "after": {
+        "bytes": 5854784,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 10,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_ates_elementali",
+      "round": 2,
+      "loaded": true,
+      "after": {
+        "bytes": 5685632,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 11,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_buz_elementali",
+      "round": 2,
+      "loaded": true,
+      "after": {
+        "bytes": 5698816,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 12,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_buz_muhafizi",
+      "round": 2,
+      "loaded": true,
+      "after": {
+        "bytes": 4995456,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 13,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_buz_sovalyesi",
+      "round": 2,
+      "loaded": true,
+      "after": {
+        "bytes": 4690240,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 14,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_cuce_savasci",
+      "round": 2,
+      "loaded": true,
+      "after": {
+        "bytes": 4999872,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 15,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_dovus_ustasi",
+      "round": 2,
+      "loaded": true,
+      "after": {
+        "bytes": 4849984,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 16,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_alev_muhafizi",
+      "round": 3,
+      "loaded": true,
+      "after": {
+        "bytes": 4898176,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 17,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_altin_muhafiz",
+      "round": 3,
+      "loaded": true,
+      "after": {
+        "bytes": 5059136,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 18,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_kizil_duellocu",
+      "round": 3,
+      "loaded": true,
+      "after": {
+        "bytes": 5573824,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 19,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_kristal_golem",
+      "round": 3,
+      "loaded": true,
+      "after": {
+        "bytes": 5854784,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 20,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_ates_elementali",
+      "round": 3,
+      "loaded": true,
+      "after": {
+        "bytes": 5685632,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 21,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_buz_elementali",
+      "round": 3,
+      "loaded": true,
+      "after": {
+        "bytes": 5698816,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 22,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_buz_muhafizi",
+      "round": 3,
+      "loaded": true,
+      "after": {
+        "bytes": 4995456,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 23,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_buz_sovalyesi",
+      "round": 3,
+      "loaded": true,
+      "after": {
+        "bytes": 4690240,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 24,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_cuce_savasci",
+      "round": 3,
+      "loaded": true,
+      "after": {
+        "bytes": 4999872,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 25,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "k": "af37_dovus_ustasi",
+      "round": 3,
+      "loaded": true,
+      "after": {
+        "bytes": 4849984,
+        "peak": 5854784,
+        "pending": 0,
+        "evictions": 26,
+        "ready": 4,
+        "limit": 6000000
+      }
+    }
+  ]
+}
