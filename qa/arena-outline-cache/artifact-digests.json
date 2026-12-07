@@ -1,0 +1,62 @@
+[
+  {
+    "suite": "emulator-startup",
+    "id": 16031730841,
+    "sha256": "sha256:346d4ff6a91d320e38ff73e343fe08881914901de26fc90aadbf3945b667a12e",
+    "crc": "verified"
+  },
+  {
+    "suite": "flag",
+    "id": 16031721579,
+    "sha256": "sha256:141774f2cd78bea103699dd9d52bbe79211f139ccf188e6c87b8386decd73251",
+    "crc": "verified"
+  },
+  {
+    "suite": "sky",
+    "id": 16031546586,
+    "sha256": "sha256:94ddebac8fa516f47441af13da0931d3eed810898fc8bc395117171765540e34",
+    "crc": "verified"
+  },
+  {
+    "suite": "tower",
+    "id": 16031462184,
+    "sha256": "sha256:ed140bf42a085367f8e2afcd7538d6db5a7ecb3503936b197a3cc4576b2c6630",
+    "crc": "verified"
+  },
+  {
+    "suite": "echo",
+    "id": 16031009787,
+    "sha256": "sha256:442e44bc7db37f87f155996095ad3981e5bc18bb6775083fa8dc289e1598eda3",
+    "crc": "verified"
+  },
+  {
+    "suite": "secret",
+    "id": 16030767684,
+    "sha256": "sha256:8c67005b633c740f756f364e78110cdfa08183dc68cab301f5ee35f9dab6fc84",
+    "crc": "verified"
+  },
+  {
+    "suite": "dark",
+    "id": 16030719794,
+    "sha256": "sha256:1c77c1d28381be5575f03081842dbeab2fb3970ec54ae89eb2ec4794b5c411df",
+    "crc": "verified"
+  },
+  {
+    "suite": "boss",
+    "id": 16030579297,
+    "sha256": "sha256:f9d1fb0c47ffab8c772cd0b394c5d26c24facec2b879b559946a5c9f059ae574",
+    "crc": "verified"
+  },
+  {
+    "suite": "campaign",
+    "id": 16030384292,
+    "sha256": "sha256:e95b76e497df62e66121dd0958b5362ed84a5c051ebe1bee3b3089eb6ab036db",
+    "crc": "verified"
+  },
+  {
+    "suite": "arena",
+    "id": 16030304323,
+    "sha256": "sha256:8c79a86262a77562f4a1c54403ecedf9db4094c2abe6386203e70e4f1500afe8",
+    "crc": "verified"
+  }
+]

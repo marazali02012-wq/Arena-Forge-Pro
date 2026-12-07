@@ -1,0 +1,86 @@
+{
+  "commit": "891c60e5a2a1f297b67a6fac12b94a131d50ebc8",
+  "html_sha256": "080766af18f6946d2aa83358166610a353776f6d0f97cfd69b9f4d3eb6b2c27d",
+  "actions": 47753630112,
+  "modes": {
+    "arena": {
+      "clean": 20,
+      "wins": 20,
+      "losses": 0,
+      "seed_min": 51150,
+      "seed_max": 53639
+    },
+    "flag": {
+      "clean": 20,
+      "wins": 20,
+      "losses": 0,
+      "seed_min": 51150,
+      "seed_max": 53639
+    },
+    "tower": {
+      "clean": 20,
+      "wins": 20,
+      "losses": 0,
+      "seed_min": 51150,
+      "seed_max": 53639
+    },
+    "boss": {
+      "clean": 20,
+      "wins": 20,
+      "losses": 0,
+      "seed_min": 51150,
+      "seed_max": 53639
+    },
+    "campaign": {
+      "clean": 20,
+      "wins": 20,
+      "losses": 0,
+      "seed_min": 51150,
+      "seed_max": 53639
+    },
+    "sky": {
+      "clean": 20,
+      "wins": 20,
+      "losses": 0,
+      "seed_min": 51150,
+      "seed_max": 53639
+    },
+    "echo": {
+      "clean": 20,
+      "wins": 20,
+      "losses": 0,
+      "seed_min": 51150,
+      "seed_max": 53639
+    },
+    "dark": {
+      "clean": 20,
+      "wins": 17,
+      "losses": 3,
+      "seed_min": 51150,
+      "seed_max": 53639
+    },
+    "secret": {
+      "clean": 20,
+      "wins": 19,
+      "losses": 1,
+      "seed_min": 51150,
+      "seed_max": 53639
+    }
+  },
+  "emulator": {
+    "360x740": {
+      "launch_ms": 1273,
+      "cold": true,
+      "guest_visible": true,
+      "fatal": false
+    },
+    "375x667": {
+      "launch_ms": 1388,
+      "cold": true,
+      "guest_visible": true,
+      "fatal": false
+    }
+  },
+  "scope": "Isolated browser matches and API30 emulator cold launches only; not physical Android, actual Android FPS, or live matchmaking.",
+  "match_count": 180
+}
