@@ -1,0 +1,9 @@
+AssertionError [ERR_ASSERTION]: {"err":[],"r":{"readyMs":464.6,"firstRAF":464.6,"elapsed":4.473,"paused":true,"playing":true,"peakUnits":25,"raf":{"n":559,"p50":16.7,"p95":16.8,"p99":33.3,"over34":2,"over50":2,"max":83.4},"tick":{"n":572,"p50":0.1,"p95":7.2,"p99":30,"over34":3,"over50":3,"max":60.4},"draw":{"n":121,"p50":2.2,"p95":17.4,"p99":49.9,"over34":3,"over50":1,"max":86.6},"long":[367,67,101,80,84,90],"errors":1,"drawErrors":120,"hits":74,"pool":{"bytes":1100928,"peak":1100928,"pending":0,"evictions":0,"ready":1,"limit":6000000}}}
+    at /tmp/arena314/perf-attribution.cjs:81:4 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}

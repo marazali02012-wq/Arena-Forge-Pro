@@ -1,0 +1,102 @@
+name: Arena renk önbelleği: Android ve 180 maç
+on:
+  push:
+    branches: ['experiment/arena-canvas-tint-313']
+permissions:
+  contents: read
+jobs:
+  match-matrix:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 23
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [arena, flag, tower, boss, campaign, sky, echo, dark, secret]
+    env:
+      MODE: ${{ matrix.mode }}
+      LOW: '1'
+      WIDTH: '740'
+      CAPTURE: '0'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Exact source and twenty distinct full matches
+        run: |
+          bash qa/arena-canvas-tint/reconstruct.sh "$RUNNER_TEMP/reconstructed"
+          npm install --no-fund --no-audit --prefix "$RUNNER_TEMP/pw" playwright@1.62.1
+          export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+          export B="$(node -p "require('playwright').chromium.executablePath()")"
+          level=14; if [[ "$MODE" == campaign ]]; then level=1; fi
+          keys=()
+          for i in {0..19}; do keys+=("$MODE:$((51150 + i*131)):$level"); done
+          node qa/final-regression/replay-batch.cjs "$RUNNER_TEMP/reconstructed/tint.html" evidence "${keys[@]}"
+          python3 qa/arena-canvas-tint/verify-batch.py evidence "$MODE" | tee batch.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: arena-tint-${{ matrix.mode }}
+          path: |
+            evidence/*/${{ matrix.mode }}.json
+            batch.json
+          if-no-files-found: warn
+  native-startup:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 23
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Make an emulator-only build with exact candidate bytes
+        shell: bash
+        run: |
+          bash qa/arena-canvas-tint/reconstruct.sh "$RUNNER_TEMP/reconstructed"
+          install -m644 "$RUNNER_TEMP/reconstructed/tint.html" app/src/main/assets/www/index.html
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$RUNNER_TEMP/android-sdk}}"
+          sm="$(command -v sdkmanager || true)"
+          if [[ -z "$sm" && -d "$sdk/cmdline-tools" ]]; then
+            sm="$(find "$sdk/cmdline-tools" -path '*/bin/sdkmanager' -type f | sort -V | tail -n 1)"
+          fi
+          if [[ -z "$sm" ]]; then
+            mkdir -p "$sdk/cmdline-tools"
+            curl -fLsS --retry 3 -o "$RUNNER_TEMP/android-tools.zip" https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
+            unzip -q "$RUNNER_TEMP/android-tools.zip" -d "$sdk/cmdline-tools"
+            mv "$sdk/cmdline-tools/cmdline-tools" "$sdk/cmdline-tools/release-tools"
+            sm="$sdk/cmdline-tools/release-tools/bin/sdkmanager"
+          fi
+          export ANDROID_HOME="$sdk" ANDROID_SDK_ROOT="$sdk"
+          set +o pipefail
+          yes | "$sm" --sdk_root="$sdk" --licenses >/dev/null
+          set -o pipefail
+          "$sm" --sdk_root="$sdk" 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools'
+          bash gradlew --no-daemon :app:assembleDebug
+          install -m644 app/build/outputs/apk/debug/app-debug.apk "$RUNNER_TEMP/arena-emulator-only.apk"
+          python3 -c 'import hashlib,sys,zipfile; z=zipfile.ZipFile(sys.argv[1]); assert z.testzip() is None; assert hashlib.sha256(z.read("assets/www/index.html")).hexdigest()=="d4f3db35f3f2214f6e640c58426fa7650805f0f2213cdb60f2f8405338cf0f02"' "$RUNNER_TEMP/arena-emulator-only.apk"
+          if [[ -e /dev/kvm ]]; then
+            echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+            sudo udevadm control --reload-rules
+            sudo udevadm trigger --name-match=kvm
+          fi
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          emulator-boot-timeout: 420
+          script: bash qa/final-regression/native-qa.sh "$RUNNER_TEMP/arena-emulator-only.apk"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: arena-tint-emulator-startup
+          path: native-results/
+          if-no-files-found: warn

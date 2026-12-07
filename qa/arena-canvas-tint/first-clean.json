@@ -1,0 +1,102 @@
+{
+  "sha": [
+    "fe31047ab0a43fda3ce35fa0c3e3dd493fb8eb7b9fdd8e90da47acc061fd408e",
+    "d4f3db35f3f2214f6e640c58426fa7650805f0f2213cdb60f2f8405338cf0f02"
+  ],
+  "profile": "Cloud headless Chromium; forced low Canvas / software, synthetic 2x CPU throttle; not Android FPS",
+  "rounds": [
+    {
+      "version": 1,
+      "diag": null,
+      "unitsAtStart": 24,
+      "under30P95": true,
+      "readyMs": 702.6,
+      "firstRAF": 702.6,
+      "elapsed": 10.274,
+      "paused": false,
+      "playing": true,
+      "peakUnits": 26,
+      "raf": {
+        "n": 206,
+        "p50": 50,
+        "p95": 66.7,
+        "p99": 100,
+        "over34": 119,
+        "over50": 105,
+        "max": 200
+      },
+      "tick": {
+        "n": 208,
+        "p50": 8.2,
+        "p95": 24.7,
+        "p99": 54,
+        "over34": 3,
+        "over50": 3,
+        "max": 179.4
+      },
+      "draw": {
+        "n": 209,
+        "p50": 5.8,
+        "p95": 19,
+        "p99": 50.9,
+        "over34": 4,
+        "over50": 3,
+        "max": 147.1
+      },
+      "long": [
+        300,
+        466,
+        125,
+        175,
+        59,
+        57,
+        63,
+        56,
+        90,
+        69,
+        81,
+        66,
+        82,
+        56,
+        64,
+        66,
+        53,
+        96,
+        66,
+        58,
+        52,
+        52,
+        51,
+        95,
+        51,
+        56,
+        60,
+        83,
+        51,
+        61,
+        56,
+        57,
+        98,
+        82,
+        52,
+        55,
+        54,
+        60,
+        55,
+        63,
+        57
+      ],
+      "errors": 0,
+      "drawErrors": 0,
+      "hits": 173,
+      "pool": {
+        "bytes": 5151936,
+        "peak": 5151936,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      }
+    }
+  ]
+}
