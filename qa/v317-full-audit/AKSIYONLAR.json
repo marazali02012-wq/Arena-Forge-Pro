@@ -1,0 +1,205 @@
+[
+  {
+    "branch": "repair/v309",
+    "total": 5,
+    "runs": [
+      {
+        "id": 45939129759,
+        "n": "Arena Forge Pro Android",
+        "sha": "38839b185f7fa1531539d8d4e2471404b6736867",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 45938577463,
+        "n": "Arena Forge Pro Android",
+        "sha": "65597db495b4919059f06a8fad41b507fa22504a",
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "id": 45938101884,
+        "n": "Arena Forge Pro Android",
+        "sha": "8b3bd05e42d807ec73e5fc655349c5b498377dae",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 45937647458,
+        "n": "Arena Forge Pro Android",
+        "sha": "09046fd7b21fbcc4d694181150e3c5204b080daf",
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "id": 45937034604,
+        "n": "Arena Forge Pro Android",
+        "sha": "7a57406eb75cafcbb23707673f743e4b87c0ef72",
+        "status": "completed",
+        "conclusion": "failure"
+      }
+    ],
+    "error": null
+  },
+  {
+    "branch": "restart/v310-original-baseline",
+    "total": 71,
+    "runs": [
+      {
+        "id": 47057800183,
+        "n": "V310 social UI offline regression",
+        "sha": "ad6dadbf4a2e1614b60c45c923192b9dedf463ed",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 46922781454,
+        "n": "V310 M07 V2 full HTML delivery",
+        "sha": "14ce40e60f5245d0d1c0b2443e609d23c5783ade",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 46922151372,
+        "n": "M07 Earth Splitter travel atlas V2",
+        "sha": "e6384f25a15deb91fc7b195afe7c35d7fc8a0780",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 46916774848,
+        "n": "M07 Earth Splitter travel atlas",
+        "sha": "b22c7dd01c3f61800824d3d00d1e6e9182b5478d",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 46915436382,
+        "n": "M07 Earth Splitter baseline",
+        "sha": "b813ef35f101a6b8b07ce11a83ba8fb48a50ff5c",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "error": null
+  },
+  {
+    "branch": "release-candidate/v311-android",
+    "total": 3,
+    "runs": [
+      {
+        "id": 47730128917,
+        "n": "V311 Android candidate",
+        "sha": "7738d85efe258a1ff621f2f9a234189a040e8db4",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 47730073956,
+        "n": ".github/workflows/v311-android.yml",
+        "sha": "7a99d43b4b46305adf8c3e52ddbe93ab0c494a32",
+        "status": "completed",
+        "conclusion": "failure"
+      },
+      {
+        "id": 47729977212,
+        "n": "V311 Android candidate",
+        "sha": "9a904a602d84754ad466ea5d311bf872881dd966",
+        "status": "completed",
+        "conclusion": "failure"
+      }
+    ],
+    "error": null
+  },
+  {
+    "branch": "release/v312-clean-candidate",
+    "total": 2,
+    "runs": [
+      {
+        "id": 47739049946,
+        "n": "V312 clean candidate",
+        "sha": "b627edd8194b3dd38edb0ca912d3d8bd6cd92939",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 47738921631,
+        "n": "V312 clean candidate",
+        "sha": "6c0dae3820011204d5228b987a4725c67808095f",
+        "status": "completed",
+        "conclusion": "failure"
+      }
+    ],
+    "error": null
+  },
+  {
+    "branch": "release/v313-recovery",
+    "total": 1,
+    "runs": [
+      {
+        "id": 47741218188,
+        "n": "V313 Play recovery",
+        "sha": "ed05f66881061085952aa414c1f79a00c369ceb9",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "error": null
+  },
+  {
+    "branch": "release/v314-verified-candidate",
+    "total": 1,
+    "runs": [
+      {
+        "id": 47756278690,
+        "n": "V314 Play recovery",
+        "sha": "b6fd32d27a967f7e13db46a785d93b23d66194f1",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "error": null
+  },
+  {
+    "branch": "release/v315-first-field-candidate",
+    "total": 2,
+    "runs": [
+      {
+        "id": 47854983995,
+        "n": "V315 first-field release candidate",
+        "sha": "27d6101f044d1299ed083d15697c824df504766b",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 47852203154,
+        "n": "V315 first-field release candidate",
+        "sha": "40736ab0dc64abb8ec95013f2ca25b5e2bda0903",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ],
+    "error": null
+  },
+  {
+    "branch": "release/v316-grave-hit-candidate",
+    "total": 2,
+    "runs": [
+      {
+        "id": 47939475564,
+        "n": "Arena V316 unsigned candidate",
+        "sha": "84ec443cd74ae404b43943601959121bdfb31df3",
+        "status": "completed",
+        "conclusion": "success"
+      },
+      {
+        "id": 47938829455,
+        "n": "Arena V316 unsigned candidate",
+        "sha": "1e3d0ebc4a521a48cb9d6ddb7bc478b542464386",
+        "status": "completed",
+        "conclusion": "failure"
+      }
+    ],
+    "error": null
+  }
+]
