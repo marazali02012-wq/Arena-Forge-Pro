@@ -66,22 +66,7 @@ jobs:
           grep -F 'android:versionCode="311"' dist/aab/manifest.xml
           grep -F 'android:targetSdkVersion="36"' dist/aab/manifest.xml
           grep -F 'android:scheme="com.arenaforgepro.game"' dist/aab/manifest.xml
-          if unzip -Z1 "$AAB" | grep -Ei '^META-INF/.*\.(RSA|DSA|EC|SF)
-          (cd dist/apk && sha256sum *.apk >SHA256SUMS.txt)
-          (cd dist/aab && sha256sum *.aab >SHA256SUMS.txt)
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ArenaForgePro-V311-IMZASIZ-AAB
-          path: dist/aab/
-          if-no-files-found: error
-          compression-level: 0
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ArenaForgePro-V311-TEST-APK
-          path: dist/apk/
-          if-no-files-found: error
-          compression-level: 0
-; then exit 1; fi
+          if unzip -Z1 "$AAB" | grep -Ei '^META-INF/.*\.(RSA|DSA|EC|SF)$'; then exit 1; fi
           (cd dist/apk && sha256sum *.apk >SHA256SUMS.txt)
           (cd dist/aab && sha256sum *.aab >SHA256SUMS.txt)
       - uses: actions/upload-artifact@v4
