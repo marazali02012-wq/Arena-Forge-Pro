@@ -1,0 +1,5 @@
+tint.html: OK
+89376f96a8969c9a1384fb39f1f9885e31b3964b84a2ac21133634271e832df1
+Error: state did not arrive: !!(window.afp309BootReady&&window.afNativeBattleQA&&document.querySelector('button[data-act="guest"]'))
+    at wait (/tmp/arena-webview/local-driver.cjs:22:115)
+    at async /tmp/arena-webview/local-driver.cjs:32:3

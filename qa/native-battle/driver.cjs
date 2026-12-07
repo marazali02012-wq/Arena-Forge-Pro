@@ -29,13 +29,16 @@ async function getTarget(){
    await send('Page.reload',{ignoreCache:true});
    await pause(900);
   }
-  await wait('!!(window.afp309BootReady&&window.afNativeBattleQA&&document.querySelector(\'button[data-act="guest"]\'))');
-  await ev('(document.querySelector(\'button[data-act="guest"]\').click(),true)');
-  await wait('(()=>{const b=document.querySelector(\'button[data-act="guest"]\');return !b||!b.getClientRects().length||getComputedStyle(b).visibility==="hidden"})()');
+  const guest=await wait(`(()=>{const b=document.getElementById('afqEntry')?.shadowRoot?.querySelector('button[data-act="guest"]');
+   if(!window.afp309BootReady||!window.afNativeBattleQA||!b||b.hidden||b.disabled)return null;
+   const r=b.getBoundingClientRect();return r.width>0&&r.height>0?{x:r.x+r.width/2,y:r.y+r.height/2}:null;})()`);
+  await send('Input.dispatchMouseEvent',{type:'mousePressed',x:guest.x,y:guest.y,button:'left',clickCount:1});
+  await send('Input.dispatchMouseEvent',{type:'mouseReleased',x:guest.x,y:guest.y,button:'left',clickCount:1});
+  await wait("!document.getElementById('afqEntry')");
   fs.writeFileSync(out+'/armed','ready\n');
   await pause(1400);
   const started=await ev('afNativeBattleQA.start('+(which==='low')+')');
-  assert.equal(started.mode,'arena');if(which==='low')assert.equal(started.low,true);
+  assert(started.mode==='duel'&&started.kind==='ranked',JSON.stringify(started));if(which==='low')assert.equal(started.low,true);
   const samples=[];
   for(let i=0;i<23;i++){await pause(1050);const s=await ev('afNativeBattleQA.snapshot()');samples.push(s);if(!s.playing&&s.contacts>0)break;}
   const result={which,started,samples,errors,summary:samples.at(-1)};
