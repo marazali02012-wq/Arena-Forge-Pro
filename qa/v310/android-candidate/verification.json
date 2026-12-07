@@ -1,0 +1,25 @@
+{
+  "results": [
+    {
+      "file": "ArenaForgePro_V310_TEST.apk",
+      "bytes": 49440973,
+      "sha256": "3c2f5cdc96ae4e75f31e1d6627ab967b44081590cfd85166bbc7dbc4041ff45a"
+    },
+    {
+      "file": "ArenaForgePro_V310_IMZASIZ.aab",
+      "bytes": 47961925,
+      "sha256": "98e28a4f8686ecda8cfb3915dcd37e3870595d7a52185aec8c442fb706071107"
+    }
+  ],
+  "html_sha256": "2bbfed09642e5a62271b62f50a27698de9534a6eef1d9696730562fb2a5d5151",
+  "min_sdk": 24,
+  "target_sdk": 36,
+  "version_code": 310,
+  "apk_app_id": "com.arenaforgepro.game.v310test",
+  "aab_app_id": "com.arenaforgepro.game",
+  "native_libraries": 0,
+  "apk_debug_signature_verified": true,
+  "aab_play_signature_present": false,
+  "physical_device_tested": false,
+  "play_uploaded": false
+}
