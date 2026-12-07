@@ -14,6 +14,8 @@ for pair in range(1, 4):
             run = json.loads((d / "battle.json").read_text())
             beginning, end, s = (run[k] for k in ("started", "end", "summary"))
             assert beginning["seed"] == 51150 and beginning["trophies"] == beginning["battles"] == 0
+            live = [x for x in run["samples"] if x["playing"] and x["ready"]]
+            assert len(live) >= 3 and all(x["map"] == x["paintedMap"] == beginning["map"] for x in live)
             assert end["map"] == beginning["map"] or not end["playing"]
             assert s["screen"] == [740, 360] and s["canvas"] == backing and s["renderer"] == "2d"
             assert s["elapsed"] >= 7 and s["contacts"] >= 1 and s["deploys"] >= 2

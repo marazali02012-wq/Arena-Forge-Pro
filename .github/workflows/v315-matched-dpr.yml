@@ -50,10 +50,13 @@ jobs:
           yes | "$sm" --sdk_root="$sdk" --licenses >/dev/null
           set -o pipefail
           "$sm" --sdk_root="$sdk" 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools'
+          python3 qa/v315-matched/make-probe.py qa/arena-idle-control/probe.js "$RUNNER_TEMP/matched-probe.js"
           for variant in base candidate; do
             input="$game"; expected="$gsha"
             if [[ "$variant" == candidate ]]; then input="$candidate"; expected="$candidate_sha"; fi
-            native_sha="$(python3 qa/v315-low-resolution/instrument.py "$input" qa/arena-idle-control/probe.js app/src/main/assets/www/index.html "$expected")"
+            native_sha="$(python3 qa/v315-low-resolution/instrument.py "$input" "$RUNNER_TEMP/matched-probe.js" app/src/main/assets/www/index.html "$expected")"
+            python3 qa/v315-matched/check-scope.py app/src/main/assets/www/index.html "$RUNNER_TEMP/matched-syntax.js"
+            node --check "$RUNNER_TEMP/matched-syntax.js"
             printf '%s %s\n' "$expected" "$native_sha" > "native-battle-results/$variant-html-sha.txt"
             bash gradlew --no-daemon :app:assembleDebug
             install -m644 app/build/outputs/apk/debug/app-debug.apk "$RUNNER_TEMP/arena-$variant.apk"

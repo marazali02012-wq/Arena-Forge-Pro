@@ -46,19 +46,17 @@ async function getTarget(){
   assert(!idle.hidden&&!idle.playing&&!idle.drawErrors&&idle.raf.n>40&&idle.timers.n>25,JSON.stringify(idle));
   // System tracing only; do not start the CDP sampling profiler in this run.
   marks.matchRequestAt=Date.now();fs.writeFileSync(out+'/transition-marks.json',JSON.stringify(marks));
-  const started=await ev(`(()=>{profile.trophies=0;profile.battles=0;
-    const r=afNativeBattleQA.start(${low},${classic});
-    return {...r, map:af349ArenaKeyForCurrentMode(), trophies:profile.trophies, battles:profile.battles, seed:window.__afSeed};})()`);
+  const started=await ev('afNativeBattleQA.startMatched('+low+','+classic+')');
   assert.equal(started.trophies,0);assert.equal(started.battles,0);assert.equal(started.seed,51150);
   assert.equal(started.map,"aftower0");
 
   marks.matchResponseAt=Date.now();fs.writeFileSync(out+'/transition-marks.json',JSON.stringify(marks));
   assert(started.mode===(classic?'arena':'duel')&&(classic||started.kind==='ranked'),JSON.stringify(started));if(low)assert.equal(started.low,true);
   const samples=[];
-  for(let i=0;i<20;i++){await pause(1050);const s=await ev('({...afNativeBattleQA.snapshot(),map:af349ArenaKeyForCurrentMode(),ready:!!window.__AFPBattleSceneFrameReady})');samples.push(s);if(i%4===0)fs.writeFileSync(out+'/partial.json',JSON.stringify({which,started,summary:s,errors}));if(!s.playing&&s.contacts>0)break;}
+  for(let i=0;i<20;i++){await pause(1050);const s=await ev('({...afNativeBattleQA.snapshot(),...afNativeBattleQA.mapState()})');samples.push(s);if(i%4===0)fs.writeFileSync(out+'/partial.json',JSON.stringify({which,started,summary:s,errors}));if(!s.playing&&s.contacts>0)break;}
   const live=samples.filter(s=>s.playing&&s.ready);
-  assert(live.length>=3 && live.every(s=>s.map===started.map),JSON.stringify(live));
-  const end=await ev('({playing, map:af349ArenaKeyForCurrentMode(), ready:!!window.__AFPBattleSceneFrameReady})');
+  assert(live.length>=3 && live.every(s=>s.map===started.map&&s.paintedMap===started.map),JSON.stringify(live));
+  const end=await ev('afNativeBattleQA.mapState()');
   const result={which,started,idle,samples,errors,end,summary:samples.at(-1)};
   if(end.playing){ assert.equal(end.map,started.map);assert(end.ready); }
   fs.writeFileSync(out+'/battle.json',JSON.stringify(result,null,2)+'\n');
