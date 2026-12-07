@@ -1,0 +1,332 @@
+{
+  "arena": {
+    "sha": "5f11ee98d4519d43a46b8df90bee6265b993506f764ac3de39b0986e0d9ada23",
+    "mode": "arena",
+    "summary": {
+      "mode": "arena",
+      "kind": "ranked",
+      "playing": false,
+      "paused": false,
+      "time": 24.323,
+      "ally": 13471,
+      "enemy": 0,
+      "units": 0,
+      "bossDue": false,
+      "graves": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    "tally": [
+      {
+        "result": true,
+        "why": ""
+      }
+    ],
+    "peak": {
+      "t": 19.163,
+      "bosses": []
+    }
+  },
+  "boss": {
+    "sha": "5f11ee98d4519d43a46b8df90bee6265b993506f764ac3de39b0986e0d9ada23",
+    "mode": "boss",
+    "summary": {
+      "mode": "boss",
+      "kind": "boss",
+      "playing": false,
+      "paused": false,
+      "time": 15.074,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 0,
+      "bossDue": false,
+      "graves": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    "tally": [
+      {
+        "result": true,
+        "why": "TAŞ KOLOSUS DEVRİLDİ · PORTAL YIKILDI."
+      }
+    ],
+    "peak": {
+      "t": 1.594,
+      "bosses": [
+        [
+          "colossus.stone_golem",
+          336,
+          1
+        ]
+      ]
+    }
+  },
+  "campaign": {
+    "sha": "e8fb3e42ec6dccfd09edf7619ecd16fa0891292d9158a304581e2be4c4dbb7d2",
+    "mode": "campaign",
+    "summary": {
+      "mode": "campaign",
+      "kind": "campaign",
+      "playing": false,
+      "paused": false,
+      "time": 42.659,
+      "ally": 25563,
+      "enemy": 4465,
+      "units": 0,
+      "bossDue": false,
+      "graves": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    "tally": [
+      {
+        "result": true,
+        "why": "BÖLÜM BOSSU YENİLDİ · Volkan Etekleri tamamlandı."
+      }
+    ],
+    "peak": {
+      "t": 40.019,
+      "bosses": [
+        [
+          "boss.ancient_giant",
+          140,
+          1
+        ]
+      ]
+    }
+  },
+  "dark": {
+    "sha": "e8fb3e42ec6dccfd09edf7619ecd16fa0891292d9158a304581e2be4c4dbb7d2",
+    "mode": "dark",
+    "summary": {
+      "mode": "duel",
+      "kind": "dark",
+      "playing": false,
+      "paused": false,
+      "time": 33.262,
+      "ally": 0,
+      "enemy": 1,
+      "units": 0,
+      "bossDue": false,
+      "graves": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    "tally": [
+      {
+        "result": false,
+        "why": "Düello portallarının ortak canı tükendi."
+      }
+    ],
+    "peak": {
+      "t": 31.582,
+      "bosses": [
+        [
+          "afp263:boss_kullerin_hukumdari",
+          151,
+          1
+        ]
+      ]
+    }
+  },
+  "echo": {
+    "sha": "e8fb3e42ec6dccfd09edf7619ecd16fa0891292d9158a304581e2be4c4dbb7d2",
+    "mode": "echo",
+    "summary": {
+      "mode": "echo",
+      "kind": "echo",
+      "playing": false,
+      "paused": false,
+      "time": 108.812,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 0,
+      "bossDue": false,
+      "graves": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": {
+        "n": 4,
+        "waiting": false,
+        "active": false
+      },
+      "errors": 0
+    },
+    "tally": [
+      {
+        "result": true,
+        "why": "Ayna Celladı’nı yendin."
+      }
+    ],
+    "peak": {
+      "t": 100.972,
+      "bosses": [
+        [
+          "af37_kizil_sovalye",
+          300,
+          1
+        ]
+      ]
+    }
+  },
+  "flag": {
+    "sha": "5f11ee98d4519d43a46b8df90bee6265b993506f764ac3de39b0986e0d9ada23",
+    "mode": "flag",
+    "summary": {
+      "mode": "flag",
+      "kind": "flag",
+      "playing": false,
+      "paused": false,
+      "time": 52.338,
+      "ally": 0,
+      "enemy": 0,
+      "units": 0,
+      "bossDue": false,
+      "graves": 0,
+      "bosses": [],
+      "flag": {
+        "cap": [
+          1,
+          -0.7000000000000064,
+          -1
+        ],
+        "owner": [
+          "ally",
+          "enemy",
+          "enemy"
+        ],
+        "score": {
+          "ally": 50.63999999999906,
+          "enemy": 90.03999999999363
+        },
+        "captures": {
+          "ally": 1,
+          "enemy": 3
+        },
+        "done": true
+      },
+      "wave": null,
+      "errors": 0
+    },
+    "tally": [
+      {
+        "result": false,
+        "why": "Rakip 90 bayrak puanına önce ulaştı."
+      }
+    ],
+    "peak": {
+      "t": 5.818,
+      "bosses": []
+    }
+  },
+  "secret": {
+    "sha": "5f11ee98d4519d43a46b8df90bee6265b993506f764ac3de39b0986e0d9ada23",
+    "mode": "secret",
+    "summary": {
+      "mode": "duel",
+      "kind": "secret",
+      "playing": false,
+      "paused": false,
+      "time": 29.763,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 0,
+      "bossDue": false,
+      "graves": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    "tally": [
+      {
+        "result": true,
+        "why": ""
+      }
+    ],
+    "peak": {
+      "t": 6.563,
+      "bosses": []
+    }
+  },
+  "sky": {
+    "sha": "5f11ee98d4519d43a46b8df90bee6265b993506f764ac3de39b0986e0d9ada23",
+    "mode": "sky",
+    "summary": {
+      "mode": "sky",
+      "kind": "sky",
+      "playing": false,
+      "paused": false,
+      "time": 31.332,
+      "ally": 28244,
+      "enemy": 0,
+      "units": 0,
+      "bossDue": false,
+      "graves": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    "tally": [
+      {
+        "result": true,
+        "why": ""
+      }
+    ],
+    "peak": {
+      "t": 30.012,
+      "bosses": [
+        [
+          "boss.storm_dragon",
+          132,
+          1
+        ]
+      ]
+    }
+  },
+  "tower": {
+    "sha": "5f11ee98d4519d43a46b8df90bee6265b993506f764ac3de39b0986e0d9ada23",
+    "mode": "tower",
+    "summary": {
+      "mode": "tower",
+      "kind": "tower",
+      "playing": false,
+      "paused": false,
+      "time": 29.128,
+      "ally": 39819,
+      "enemy": 0,
+      "units": 0,
+      "bossDue": false,
+      "graves": 0,
+      "bosses": [],
+      "flag": null,
+      "wave": null,
+      "errors": 0
+    },
+    "tally": [
+      {
+        "result": true,
+        "why": ""
+      }
+    ],
+    "peak": {
+      "t": 27.568,
+      "bosses": [
+        [
+          "boss.ancient_giant",
+          130,
+          1
+        ]
+      ]
+    }
+  }
+}

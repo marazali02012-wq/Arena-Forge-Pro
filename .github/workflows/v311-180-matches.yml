@@ -1,0 +1,88 @@
+name: Arena Forge 180 maç görsel denetim
+on:
+  push:
+    branches: [experiment/v311-nine-mode-video]
+    paths: ['.github/workflows/v311-180-matches.yml','qa/v311/nine-video/**']
+permissions:
+  contents: read
+concurrency:
+  group: arena-nine-mode-180
+  cancel-in-progress: true
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 28
+    strategy:
+      fail-fast: false
+      max-parallel: 9
+      matrix:
+        mode: [arena, flag, boss, echo, tower, campaign, sky, dark, secret]
+    env:
+      MODE: ${{ matrix.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct exact isolated candidate
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/afp-candidate app/src/main/assets/www
+          command -v zstd
+          zstd -d --patch-from=v310-source/index.html packaging/v310-android/patch.zst -o /tmp/afp-candidate/index.html
+          ORIGINAL="$PWD/packaging/v311-android/apply.py"
+          (cd /tmp/afp-candidate && python3 "$ORIGINAL")
+          cp /tmp/afp-candidate/fixed.html app/src/main/assets/www/index.html
+          python3 tools/set-version.py 311
+          echo '0b60e2b63dbcc4a20df49a461c2c8c3936ce7c026856249c8e6d0aae94b68adf  app/src/main/assets/www/index.html' | sha256sum -c
+          python3 qa/v311/heroic/apply.py app/src/main/assets/www/index.html /tmp/afp-candidate/heroic.html
+          python3 qa/v311/fairbot/apply.py /tmp/afp-candidate/heroic.html /tmp/afp-candidate/fairbot.html
+          python3 qa/v311/nine-video/apply.py /tmp/afp-candidate/fairbot.html /tmp/afp-candidate/candidate.html
+          echo 'e8fb3e42ec6dccfd09edf7619ecd16fa0891292d9158a304581e2be4c4dbb7d2  /tmp/afp-candidate/candidate.html' | sha256sum -c
+      - name: Chromium test setup
+        run: |
+          set -euo pipefail
+          npm install --prefix "$RUNNER_TEMP/afp" --no-audit --no-fund playwright@1.62.1
+          "$RUNNER_TEMP/afp/node_modules/.bin/playwright" install --with-deps chromium
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
+      - name: 20 full matches, 20 in-game review clips
+        run: |
+          set -euo pipefail
+          export NODE_PATH="$RUNNER_TEMP/afp/node_modules"
+          export B="$(node -p 'require("playwright").chromium.executablePath()')"
+          mkdir -p batch
+          normal=(); low=()
+          for i in $(seq 1 20); do
+            seed=$((51031+i*119))
+            case $((i%5)) in
+              0) level=1 ;;
+              1) level=4 ;;
+              2) level=8 ;;
+              3) level=14 ;;
+              4) level=20 ;;
+            esac
+            if [ "$i" -le 10 ]; then normal+=("$MODE:$seed:$level"); else low+=("$MODE:$seed:$level"); fi
+          done
+          WIDTH=800 node qa/v311/nine-video/batch.cjs /tmp/afp-candidate/candidate.html batch "${normal[@]}" >batch/normal.log 2>&1 &
+          n=$!
+          LOW=1 WIDTH=740 node qa/v311/nine-video/batch.cjs /tmp/afp-candidate/candidate.html batch "${low[@]}" >batch/low.log 2>&1 &
+          l=$!
+          st=0
+          wait "$n" || st=1
+          wait "$l" || st=1
+          python3 qa/v311/nine-video/encode-batch.py batch "$MODE" | tee batch/status.log || st=1
+          exit "$st"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: combat-20-${{ matrix.mode }}
+          path: |
+            batch/*.log
+            batch/summary.json
+            batch/combat-contact.jpg
+            batch/*/*.json
+            batch/clips/*.mp4
+          if-no-files-found: warn
+          retention-days: 14

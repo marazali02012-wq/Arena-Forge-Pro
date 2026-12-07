@@ -1,0 +1,4 @@
+{"mode":"dark","before":{"hp":39819,"count":0,"pending":true,"guard":true},"after":{"hp":1,"count":1,"pending":false,"guard":true},"second":false,"dead":{"hp":0,"count":0,"pending":false,"guard":false}}
+{"mode":"secret","before":{"hp":39819,"count":0,"pending":false,"guard":false},"after":{"hp":0,"count":0,"pending":false,"guard":false},"second":false,"dead":{"hp":0,"count":0,"pending":false,"guard":false}}
+{"mode":"online","before":{"hp":39819,"count":0,"pending":false,"guard":false},"after":{"hp":0,"count":0,"pending":false,"guard":false},"second":false,"dead":{"hp":0,"count":0,"pending":false,"guard":false}}
+pageErrors []

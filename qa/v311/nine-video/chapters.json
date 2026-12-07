@@ -1,0 +1,146 @@
+[
+  {
+    "mode": "arena",
+    "title": "Arena",
+    "start": 0,
+    "duration": 5.88,
+    "t": 24.323,
+    "peak": {
+      "t": 19.163,
+      "bosses": []
+    },
+    "result": true
+  },
+  {
+    "mode": "flag",
+    "title": "Bayrak Savaşı",
+    "start": 5.88,
+    "duration": 5.88,
+    "t": 52.338,
+    "peak": {
+      "t": 5.818,
+      "bosses": []
+    },
+    "result": false
+  },
+  {
+    "mode": "boss",
+    "title": "Taş Kolosus · Solo",
+    "start": 11.76,
+    "duration": 5.88,
+    "t": 15.074,
+    "peak": {
+      "t": 1.594,
+      "bosses": [
+        [
+          "colossus.stone_golem",
+          336,
+          1
+        ]
+      ]
+    },
+    "result": true
+  },
+  {
+    "mode": "echo",
+    "title": "Yankı İstilası",
+    "start": 17.64,
+    "duration": 5.88,
+    "t": 108.812,
+    "peak": {
+      "t": 100.972,
+      "bosses": [
+        [
+          "af37_kizil_sovalye",
+          300,
+          1
+        ]
+      ]
+    },
+    "result": true
+  },
+  {
+    "mode": "tower",
+    "title": "Doruk Kulesi · Kat 5",
+    "start": 23.52,
+    "duration": 4.08,
+    "t": 29.128,
+    "peak": {
+      "t": 27.568,
+      "bosses": [
+        [
+          "boss.ancient_giant",
+          130,
+          1
+        ]
+      ]
+    },
+    "result": true
+  },
+  {
+    "mode": "campaign",
+    "title": "Hikâye Seferi · Bölüm 10",
+    "start": 27.6,
+    "duration": 5.16,
+    "t": 42.659,
+    "peak": {
+      "t": 40.019,
+      "bosses": [
+        [
+          "boss.ancient_giant",
+          140,
+          1
+        ]
+      ]
+    },
+    "result": true
+  },
+  {
+    "mode": "sky",
+    "title": "Gökyüzü Adaları · Ada 5",
+    "start": 32.76,
+    "duration": 3.84,
+    "t": 31.332,
+    "peak": {
+      "t": 30.012,
+      "bosses": [
+        [
+          "boss.storm_dragon",
+          132,
+          1
+        ]
+      ]
+    },
+    "result": true
+  },
+  {
+    "mode": "dark",
+    "title": "Karanlık Geçit",
+    "start": 36.6,
+    "duration": 4.2,
+    "t": 33.262,
+    "peak": {
+      "t": 31.582,
+      "bosses": [
+        [
+          "afp263:boss_kullerin_hukumdari",
+          151,
+          1
+        ]
+      ]
+    },
+    "result": false
+  },
+  {
+    "mode": "secret",
+    "title": "Gizli Bölge",
+    "start": 40.8,
+    "duration": 5.88,
+    "t": 29.763,
+    "peak": {
+      "t": 6.563,
+      "bosses": []
+    },
+    "result": true
+  }
+]
