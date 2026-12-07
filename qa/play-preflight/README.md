@@ -1,0 +1,7 @@
+# V313 üstüne ayrı Play öncesi denetim
+- Taban: Play için hazırlanan V313 HTML SHA256 c4d99ca39e2abb3979a8a85d1dc4c2ce186a33e82a5bfc6511df847e83e504d5, Actions 47741218188. Aday SHA256 e8b71c26100a17cbce2b25da6a85c840dcd5ffc2e36f37846040f327269bd84c.
+- Atlas yürüyüşü yalnız takım yönünü kabul ediyordu. Normal hareket niyeti ve gerçek yön eşleştiğinde geriye dönen birim artık yürüyüş karelerini kullanıyor. Mevcut görsel dosyalar, hasar, menzil, konum ve özel yetenekler değişmedi.
+- Kalabalıkta geçit açma için rakibe değil takım arkadaşına yapılan aday araması, yalnız bekleme süresi dolduğunda ve ayrı yakın dövüş şeridi ayrılmadığında gerekiyor. Gereksiz çağrıları atla, sıralama ve eşitlik davranışını koru. İlk tek-geçiş denemesi daha az mesafe hesabı eşiğini geçmedi ve bırakıldı.
+- 4096 kontrollü koşul aynı birim durumunu verdi. Gerçek Canvas atlas kontrolü: iki taraf için ileri yürüyüş, hedefe dönerek yürüyüş ve geri itilme. Önce/sonra 6 dizi görsel olarak incelendi. Bu bir kontrollü atlas testi; tam maç veya fiziksel FPS testi değildir.
+- 22 yerleşik atlasın beş durumunda sekiz ayrı kare doğrulandı. Gölge Suikastçı harici atlasını, diğer çizim yollarını ve FBX bağlantılarını bu sayım kapsamıyor.
+- Açık: WebGL çalışmadığında kullanılan 2B çizici gövdeyi tek parça çiziyor, kol/bacak kemiklerini çizmiyor. Araçta hız artsa da fiziksel Realme C55 kare hızı, açılış ve canlı iki telefon eşleşmesi henüz doğrulanmadı. Kullanıcı bunlar tamamlanmadan Play paketi istemiyor; bu dal AAB derlemiyor.

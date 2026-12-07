@@ -1,0 +1,52 @@
+name: Arena Play öncesi hareket denetimi
+on:
+  push:
+    branches: ['experiment/play-preflight-313']
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [arena, flag, tower, boss, campaign, sky, echo, dark, secret]
+    env:
+      MODE: ${{ matrix.mode }}
+      LOW: '1'
+      WIDTH: '740'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Exact V313 base and candidate
+        run: |
+          bash packaging/recovery-apk/reconstruct.sh
+          export OLD=app/src/main/assets/www/index.html
+          python3 qa/play-preflight/apply.py "$OLD" "$RUNNER_TEMP/candidate.html"
+          echo "e8b71c26100a17cbce2b25da6a85c840dcd5ffc2e36f37846040f327269bd84c  $RUNNER_TEMP/candidate.html" | sha256sum -c
+          npm install --no-fund --no-audit --prefix "$RUNNER_TEMP/pw" playwright@1.62.1
+          export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+          export B="$(node -p "require('playwright').chromium.executablePath()")"
+          if [[ "$MODE" == arena ]]; then
+            node qa/play-preflight/crowd-parity.cjs "$OLD" "$RUNNER_TEMP/candidate.html" | tee crowd-parity-result.json
+            node qa/play-preflight/atlas-turn.cjs "$OLD" "$RUNNER_TEMP/candidate.html"
+          fi
+          level=14; if [[ "$MODE" == campaign ]]; then level=1; fi
+          node qa/v311/combat-readability/test.cjs "$RUNNER_TEMP/candidate.html" evidence "$MODE:51150:$level"
+          python3 qa/play-preflight/verify-mode.py evidence "$MODE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: play-preflight-${{ matrix.mode }}
+          path: |
+            evidence/51150/*.json
+            atlas-turn-*.png
+            atlas-turn.json
+            crowd-parity-result.json
+          if-no-files-found: warn
