@@ -1,0 +1,23 @@
+{
+  "sourceSha": "1a9991638ddc1802f6105fa6137f207ea3d8da96c3dc87777f4cafb8a3c85771",
+  "listed": 59,
+  "inputs": 69,
+  "unknownFallback": {
+    "fallback": {
+      "b": {
+        "x": 2,
+        "y": 3,
+        "w": 4,
+        "h": 5
+      },
+      "coreTop": 3,
+      "base": 7,
+      "footX": 4,
+      "coreH": 8
+    },
+    "candidateMiss": true
+  },
+  "errors": [],
+  "collisions": [],
+  "catalogMatches": 69
+}

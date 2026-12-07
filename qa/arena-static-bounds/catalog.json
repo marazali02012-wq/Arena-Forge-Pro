@@ -1,0 +1,1380 @@
+{
+  "listed": 59,
+  "inputs": 69,
+  "table": {
+    "8767:MkTOdzUY2o4x1QkdMyNUVJ6k5N3wLhUx89jz8nHDUtS2EA9NubnTCxtVn8NcS3gtclUoVo8LIeRmdMRy": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 51,
+          "y": 10,
+          "w": 152,
+          "h": 238
+        },
+        "coreTop": 13,
+        "base": 247,
+        "footX": 154,
+        "coreH": 235
+      },
+      "owners": [
+        "battle:archer"
+      ]
+    },
+    "10663:P5LsKvZD7w85LJrE/XBSCpJvO+AJ4PXuLfmPZoF4H6WEAs+U3F/kBDPiex4t+rce03VUw8f8eemsZwI7": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 46,
+          "y": 10,
+          "w": 166,
+          "h": 237
+        },
+        "coreTop": 13,
+        "base": 246,
+        "footX": 106,
+        "coreH": 234
+      },
+      "owners": [
+        "battle:warrior"
+      ]
+    },
+    "9543:a2zjXrVXONJa1gl2s8xAkvUXbclLtoGG/HIAVAYGOVcWlZzSdMUmJ5HOlJBDYJ+G/R8d8e0ecw+Bcn0f": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 47,
+          "y": 10,
+          "w": 160,
+          "h": 236
+        },
+        "coreTop": 19,
+        "base": 245,
+        "footX": 157,
+        "coreH": 227
+      },
+      "owners": [
+        "battle:spearman"
+      ]
+    },
+    "13935:C6o8YMHhTZymJKsXMLfu4rf9+6DOszmDc4BVU5bAdLNY2wzjus966uRHFHy2l/XnMtxyS2B4wq4PNaI8": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 49,
+          "y": 7,
+          "w": 156,
+          "h": 244
+        },
+        "coreTop": 12,
+        "base": 250,
+        "footX": 162,
+        "coreH": 239
+      },
+      "owners": [
+        "battle:guardian"
+      ]
+    },
+    "7115:PMAXlOfDJcPfVnY9MgMpU1ijqnyqq1SWTpaT32UamGbdr3XSa7hZxhv+V9qzFYBK6hTAsiR96QCeFf1k": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 57,
+          "y": 10,
+          "w": 139,
+          "h": 238
+        },
+        "coreTop": 12,
+        "base": 247,
+        "footX": 158,
+        "coreH": 236
+      },
+      "owners": [
+        "battle:assassin"
+      ]
+    },
+    "15519:aVZoZx6qX47qITGmrHmgGkjqoOSL6B+WX+Fl42mf+0EaasV73KKkQ8GCADGHT4uxagoZdLPLr9CjpTAg": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 36,
+          "y": 7,
+          "w": 185,
+          "h": 242
+        },
+        "coreTop": 18,
+        "base": 247,
+        "footX": 119,
+        "coreH": 230
+      },
+      "owners": [
+        "battle:healer"
+      ]
+    },
+    "8663:uCyUb9ZzSKK8QDn0HtSalK06ozsMhJQoIKqEQoAPBobQ+Hqsw0HmN3RQPAX/fThKjp45zBSfpw8/l79C": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 46,
+          "y": 11,
+          "w": 161,
+          "h": 233
+        },
+        "coreTop": 14,
+        "base": 243,
+        "footX": 136,
+        "coreH": 230
+      },
+      "owners": [
+        "battle:ranger"
+      ]
+    },
+    "11755:3fy07EOVVFbjVlShFxv6qhiQ+H1phBaxFALBXaK1NFPL+gmlZ9TKONtkCMHx77iDssKp4OsPzsRCnES4": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 48,
+          "y": 5,
+          "w": 165,
+          "h": 246
+        },
+        "coreTop": 12,
+        "base": 250,
+        "footX": 143,
+        "coreH": 239
+      },
+      "owners": [
+        "battle:mage",
+        "ghost:mage"
+      ]
+    },
+    "22415:os8Amk5gNK5hEEAAkvAn8a/QmydoFTPSCwAapY3PYBnaZtqWf3uN9ENwrGACMtKfwO40qQBxIsMl6aBx": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 60,
+          "y": 48,
+          "w": 136,
+          "h": 188
+        },
+        "coreTop": 50,
+        "base": 235,
+        "footX": 94,
+        "coreH": 186
+      },
+      "owners": [
+        "battle:af37_kilicli_asker",
+        "ghost:af37_kilicli_asker"
+      ]
+    },
+    "23471:MAWeOE94DQYTvU4DU6nX6ockOovT2yQ+GgpXuutwVr6XhZzCq7dlwejqLHrifG0jrS9FQznMTuaAmuV/": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 49,
+          "y": 47,
+          "w": 158,
+          "h": 187
+        },
+        "coreTop": 48,
+        "base": 233,
+        "footX": 85,
+        "coreH": 186
+      },
+      "owners": [
+        "battle:af37_orman_okcu",
+        "ghost:af37_orman_okcu"
+      ]
+    },
+    "18015:9IEQkB31MEIOCpHUoKoDvruY7+qQ5vhKF/ph+UkPYoEC0xWpwT9X0yoZmGIXTi813l43ax/ur2k60aPm": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 37,
+          "y": 9,
+          "w": 196,
+          "h": 234
+        },
+        "coreTop": 11,
+        "base": 242,
+        "footX": 134,
+        "coreH": 232
+      },
+      "owners": [
+        "battle:af37_golge_suikastci",
+        "ghost:af37_golge_suikastci"
+      ]
+    },
+    "24759:EUIHl6+96lpavaspVS72LB4i61DtvXUQV0GKvwvQauA+sPE9wCjnAveXJqGIKjdnS6absiBiunBJiQDn": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 54,
+          "y": 47,
+          "w": 149,
+          "h": 189
+        },
+        "coreTop": 48,
+        "base": 234,
+        "footX": 126,
+        "coreH": 187
+      },
+      "owners": [
+        "battle:af37_mavi_buyucu",
+        "ghost:af37_mavi_buyucu"
+      ]
+    },
+    "21671:FK4jkXywhzEr83xXVb/td3M8pbG40pFMD7Vkf9oopc8HpxqpAboUkw3Du/W95SxYv4Rqp3bWb7PENbTX": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 68,
+          "y": 48,
+          "w": 119,
+          "h": 188
+        },
+        "coreTop": 59,
+        "base": 235,
+        "footX": 98,
+        "coreH": 177
+      },
+      "owners": [
+        "battle:af37_isik_sifacisi",
+        "ghost:af37_isik_sifacisi"
+      ]
+    },
+    "25547:OiI7SKhSkzutwlAcebGwDkcLZ+jTU4joNrLuPoQac81zFZmr6uwtMDIR+6o5iTKh+CWRc7uCxCXwvcgQ": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 34,
+          "y": 48,
+          "w": 188,
+          "h": 187
+        },
+        "coreTop": 54,
+        "base": 234,
+        "footX": 101,
+        "coreH": 181
+      },
+      "owners": [
+        "battle:af37_cuce_savasci",
+        "ghost:af37_cuce_savasci"
+      ]
+    },
+    "25863:orPLKoBGKY9nnvKG5JvpUwz/ff379kf6BixUi+AAPI6xad02ZqvGbqmajemVAaLzoZ2E6o2dTA0aMBrS": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 57,
+          "y": 22,
+          "w": 139,
+          "h": 213
+        },
+        "coreTop": 27,
+        "base": 234,
+        "footX": 102,
+        "coreH": 208
+      },
+      "owners": [
+        "battle:af37_agir_zirhli",
+        "ghost:af37_agir_zirhli"
+      ]
+    },
+    "22939:8vzPO8KQGy0/kvrzZiSJRNzED9gkSyS5r8X6N3ec6zT4wKEW50eMew4r52CwoUeNy7nYTbzVlEn/Oose": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 28,
+          "y": 47,
+          "w": 200,
+          "h": 189
+        },
+        "coreTop": 50,
+        "base": 234,
+        "footX": 115,
+        "coreH": 185
+      },
+      "owners": [
+        "battle:af37_kizil_duellocu",
+        "ghost:af37_kizil_duellocu"
+      ]
+    },
+    "19159:o4LFQFbkblbO/jZeLE9YXxwc6vpyNrmvCUsQ91K5FkU/WJziNl2bo4vvHbC7NMkmWTcP3RJB0zeFlJaY": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 59,
+          "y": 47,
+          "w": 137,
+          "h": 188
+        },
+        "coreTop": 48,
+        "base": 234,
+        "footX": 145,
+        "coreH": 187
+      },
+      "owners": [
+        "battle:af37_kesifci",
+        "ghost:af37_kesifci"
+      ]
+    },
+    "23491:pOW48arcPselmLm7VqB3oIZOp1TFgVO0xwIT0RQzMcv2bcjeTvdSXHyQHmZyPHJY34Ks9ypmxjMuiB/C": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 54,
+          "y": 49,
+          "w": 147,
+          "h": 187
+        },
+        "coreTop": 59,
+        "base": 235,
+        "footX": 123,
+        "coreH": 177
+      },
+      "owners": [
+        "battle:af37_ates_buyucusu",
+        "ghost:af37_ates_buyucusu"
+      ]
+    },
+    "22391:O6vWkjnmUFXEYO65abTQ2djpzbxHdu2NvwdtM4aOdQIm90Vc+JCr/+QPT8rSrvx5/97MYLnmRKaMoU6u": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 54,
+          "y": 47,
+          "w": 148,
+          "h": 189
+        },
+        "coreTop": 50,
+        "base": 235,
+        "footX": 131,
+        "coreH": 186
+      },
+      "owners": [
+        "battle:af37_nekromanci",
+        "ghost:af37_nekromanci"
+      ]
+    },
+    "29219:RI1jxcRwoK55Z2W2czMNlOvvxawcma1aWsZnrSkKI3B2Rbkvo8KRETpMNdCYuX2OE8jqsdgCuQMOcLru": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 54,
+          "y": 21,
+          "w": 149,
+          "h": 215
+        },
+        "coreTop": 39,
+        "base": 235,
+        "footX": 97,
+        "coreH": 197
+      },
+      "owners": [
+        "battle:af37_buz_sovalyesi",
+        "ghost:af37_buz_sovalyesi"
+      ]
+    },
+    "31079:6c3qlEcxVIAiMRbsLqRQGAt2WWfBN2j9MR9v05lWRfsz+4nNVC600pFe/l+CkB75hDHB6cMeGhoOmLey": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 44,
+          "y": 22,
+          "w": 165,
+          "h": 214
+        },
+        "coreTop": 32,
+        "base": 235,
+        "footX": 75,
+        "coreH": 204
+      },
+      "owners": [
+        "battle:af37_alev_muhafizi",
+        "ghost:af37_alev_muhafizi"
+      ]
+    },
+    "23691:CGJtsNjeMMmXqaB4Ijz1sJEPchJAZZiaRRHXj4UIdLcwnayZmJ5L6/tRMTsQNLdH7kXHu9eju8/EBaKb": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 61,
+          "y": 47,
+          "w": 131,
+          "h": 189
+        },
+        "coreTop": 54,
+        "base": 235,
+        "footX": 126,
+        "coreH": 182
+      },
+      "owners": [
+        "battle:af37_golge_buyucusu",
+        "ghost:af37_golge_buyucusu"
+      ]
+    },
+    "23923:HG761rb2Qq7H8mXui+vXikaPfaWsgrIOLLARiyvBh/9b3XZ+uN0dK9ESVvqvK+cvRWmKISHVgrW1dKb1": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 49,
+          "y": 47,
+          "w": 157,
+          "h": 189
+        },
+        "coreTop": 49,
+        "base": 235,
+        "footX": 106,
+        "coreH": 187
+      },
+      "owners": [
+        "battle:af37_muhendis_nisanci",
+        "ghost:af37_muhendis_nisanci"
+      ]
+    },
+    "21887:vq18I0R+f3IwkPm0uPpvsr5bUlIpNeuQBPvVtpvAPIWyid76AJd+rYZhEUyNrLuYX4+8zVbBxVaLP8bd": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 54,
+          "y": 47,
+          "w": 147,
+          "h": 189
+        },
+        "coreTop": 48,
+        "base": 235,
+        "footX": 77,
+        "coreH": 188
+      },
+      "owners": [
+        "battle:af37_dovus_ustasi",
+        "ghost:af37_dovus_ustasi"
+      ]
+    },
+    "17739:FPvqPQ+TWxh+ud9UDgYCIp2OGpPjEFSS9/gfDTWtd/MBnDtvrTizYc7tKzvBhvIXmnxt78DaJXJABg1r": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 67,
+          "y": 95,
+          "w": 122,
+          "h": 140
+        },
+        "coreTop": 96,
+        "base": 234,
+        "footX": 137,
+        "coreH": 139
+      },
+      "owners": [
+        "battle:af37_iskelet_savasci",
+        "ghost:af37_iskelet_savasci"
+      ]
+    },
+    "16427:MT4/ojzkmb+gVci9quXjB+XrABAi/D6dvytmeBDgRoQK7VdpWz6Htxkt2mbNr/faPfG3DbLvdiexvKZ0": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 75,
+          "y": 95,
+          "w": 107,
+          "h": 141
+        },
+        "coreTop": 102,
+        "base": 235,
+        "footX": 136,
+        "coreH": 134
+      },
+      "owners": [
+        "battle:af37_iskelet_kalkanli",
+        "ghost:af37_iskelet_kalkanli"
+      ]
+    },
+    "33663:VExeVQSIaHv8Z+dUGQSgg/Hp8/GXdu7UMjg+8kT3udbzvKjvjHZCjFU4jHVCNOyBt0UIkP9LjknUyNgz": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 23,
+          "y": 21,
+          "w": 212,
+          "h": 214
+        },
+        "coreTop": 24,
+        "base": 234,
+        "footX": 71,
+        "coreH": 211
+      },
+      "owners": [
+        "battle:af37_ork_savasci",
+        "ghost:af37_ork_savasci"
+      ]
+    },
+    "29691:3V88D8WxC0yxNbjQKjICaK70Jk35/yKFDghs7J+uAViQRSWIxlAFZuLdXs0uYijuYpTXd7xnwKuHvkPO": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 42,
+          "y": 22,
+          "w": 174,
+          "h": 212
+        },
+        "coreTop": 32,
+        "base": 233,
+        "footX": 105,
+        "coreH": 202
+      },
+      "owners": [
+        "battle:af37_kristal_golem",
+        "ghost:af37_kristal_golem"
+      ]
+    },
+    "27107:Ea4yChVbOcUNEbtCdDxIw0pw/NXRovujhWhSccSa2ZQKVf4rsvUINm8yUwTluJk4XHmX0k+Nx4PgaVTp": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 47,
+          "y": 21,
+          "w": 162,
+          "h": 213
+        },
+        "coreTop": 27,
+        "base": 233,
+        "footX": 109,
+        "coreH": 207
+      },
+      "owners": [
+        "battle:af37_lav_golemi",
+        "ghost:af37_lav_golemi"
+      ]
+    },
+    "31667:i4li6bewgRb74dEBIp16sry1iJDKx1lmverkx9rYoQiMXs3AqExW5A3k8rOylSClAHyBH/S/VNJkH4UV": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 54,
+          "y": 21,
+          "w": 147,
+          "h": 215
+        },
+        "coreTop": 23,
+        "base": 235,
+        "footX": 103,
+        "coreH": 213
+      },
+      "owners": [
+        "battle:af37_ates_elementali",
+        "ghost:af37_ates_elementali"
+      ]
+    },
+    "32831:a/9Uh+JrjEVXPnRb4CxZN8lyZL47NLN//2//jfn7/kAVPQ04bnlCu7Mik4Ngc5PHd05aXCApwqmhVVrX": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 43,
+          "y": 22,
+          "w": 172,
+          "h": 213
+        },
+        "coreTop": 25,
+        "base": 234,
+        "footX": 111,
+        "coreH": 210
+      },
+      "owners": [
+        "battle:af37_buz_elementali",
+        "ghost:af37_buz_elementali"
+      ]
+    },
+    "32007:CNC6COWXZQP9l+v4IpoWA7mFb/Zn0k1oSCzVpBBFjaCFdS0yamNYkyuJW+5PtoJOchscvWxDuh4DgABM": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 54,
+          "y": 22,
+          "w": 146,
+          "h": 214
+        },
+        "coreTop": 25,
+        "base": 234,
+        "footX": 97,
+        "coreH": 210
+      },
+      "owners": [
+        "battle:af37_orman_ruhu",
+        "ghost:af37_orman_ruhu"
+      ]
+    },
+    "32943:4vJMjMStzIL1TTZ5zpQDi/t9HL9088HzIYt/9JmRlTBHqVKcTNZ32orhkqqEyzxW19p2Nrr3fv+eAyHV": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 26,
+          "y": 21,
+          "w": 205,
+          "h": 214
+        },
+        "coreTop": 24,
+        "base": 234,
+        "footX": 97,
+        "coreH": 211
+      },
+      "owners": [
+        "battle:af37_tas_devi",
+        "ghost:af37_tas_devi"
+      ]
+    },
+    "24439:WtAJCkCHrS9FCpKypSKZLh7pg71BfnLXZC6nUj+8Ja7x0etIcRn4urr3W8IigOeWQ6zbrYOquuaFSMiT": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 63,
+          "y": 47,
+          "w": 130,
+          "h": 189
+        },
+        "coreTop": 47,
+        "base": 235,
+        "footX": 91,
+        "coreH": 189
+      },
+      "owners": [
+        "battle:af37_ruh_cagirici",
+        "ghost:af37_ruh_cagirici"
+      ]
+    },
+    "22479:gG6sSEi0r+pqKNDHF4X5FG+uPKpa3xh6KquguFmlUkdLD+RAUeD7qR2Z3Lf+bOEzZ3Xdz8n0DqBUpwrv": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 49,
+          "y": 47,
+          "w": 158,
+          "h": 189
+        },
+        "coreTop": 51,
+        "base": 235,
+        "footX": 75,
+        "coreH": 185
+      },
+      "owners": [
+        "battle:af37_zehirci",
+        "ghost:af37_zehirci"
+      ]
+    },
+    "22723:xIQB45pLzkh6pDBfO8PU7R+EFKEYXAKTrex5Xa9PbTWbA025/xzLdbmBtnnhy0E8L00DWu6H0+mltTR9": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 38,
+          "y": 48,
+          "w": 181,
+          "h": 188
+        },
+        "coreTop": 49,
+        "base": 235,
+        "footX": 140,
+        "coreH": 187
+      },
+      "owners": [
+        "battle:af37_golge_avcisi",
+        "ghost:af37_golge_avcisi"
+      ]
+    },
+    "27695:KkGFh9pX+fY8sFNtbEnDhhenV/6LOgbghubBTSr+pJ2/QNY/Mk4sX/a06NdJCcWsvvRa4cceoG2w2JGA": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 29,
+          "y": 47,
+          "w": 196,
+          "h": 188
+        },
+        "coreTop": 50,
+        "base": 234,
+        "footX": 131,
+        "coreH": 185
+      },
+      "owners": [
+        "battle:af37_elit_kadin_savasci",
+        "ghost:af37_elit_kadin_savasci"
+      ]
+    },
+    "24511:3UJ35lThPeqnJSkOi3MX936GXCtAmeXp5sSR8DwCkMlHiNa9iS6kWTqEv6W35R6C869JxT6yO3kHGzO8": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 57,
+          "y": 47,
+          "w": 141,
+          "h": 189
+        },
+        "coreTop": 49,
+        "base": 235,
+        "footX": 148,
+        "coreH": 187
+      },
+      "owners": [
+        "battle:af37_buz_muhafizi",
+        "ghost:af37_buz_muhafizi"
+      ]
+    },
+    "24359:KkmgghdCv6ViQAaQnZRnELll+KS2dpOVNz7/4PG1UmJhWB62HJbx2ZB9tXmQFE3a4UT0GnCFgRzoq+Bs": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 63,
+          "y": 48,
+          "w": 129,
+          "h": 188
+        },
+        "coreTop": 60,
+        "base": 234,
+        "footX": 137,
+        "coreH": 175
+      },
+      "owners": [
+        "battle:af37_altin_muhafiz",
+        "ghost:af37_altin_muhafiz"
+      ]
+    },
+    "22595:IZfgYBwJ4qTdsFJEWhjCWiqNaHnFK0DbJT39VQ9+dt095tJotAgxeWZY5s5pOhJYM1ct0ehi2LsBG4I5": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 49,
+          "y": 47,
+          "w": 154,
+          "h": 188
+        },
+        "coreTop": 53,
+        "base": 234,
+        "footX": 137,
+        "coreH": 182
+      },
+      "owners": [
+        "battle:af37_samuray",
+        "ghost:af37_samuray"
+      ]
+    },
+    "24231:l0CsG8ZVIaXp3GLr7bf2U5SVG9skW0HyT1Gaga3lwPGX/Tlgy4T61MRrQvRjjvK93kf4E90ANA64My6g": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 51,
+          "y": 47,
+          "w": 151,
+          "h": 189
+        },
+        "coreTop": 55,
+        "base": 235,
+        "footX": 120,
+        "coreH": 181
+      },
+      "owners": [
+        "battle:af37_dovus_ustasi_ii",
+        "ghost:af37_dovus_ustasi_ii"
+      ]
+    },
+    "20135:aB/mf6wvgAltRR7dxVLh0MkPcfDQqYBZ2M5mMxBZ99V/wYuLPPkaP2dTOFtbs2ek2SjBawIZoLleXcIK": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 50,
+          "y": 47,
+          "w": 154,
+          "h": 189
+        },
+        "coreTop": 50,
+        "base": 235,
+        "footX": 77,
+        "coreH": 186
+      },
+      "owners": [
+        "battle:af37_arbaletci",
+        "ghost:af37_arbaletci"
+      ]
+    },
+    "21259:6eFrLrAEECZa0bElSfgXBULwSSs3hTxOH+exfV+gtL7XpV+TPUZ1yaO9N0Zy7C7VPQ9pUQPs3xMWsIO4": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 46,
+          "y": 47,
+          "w": 163,
+          "h": 189
+        },
+        "coreTop": 49,
+        "base": 235,
+        "footX": 131,
+        "coreH": 187
+      },
+      "owners": [
+        "battle:af37_alev_silahcisi",
+        "ghost:af37_alev_silahcisi"
+      ]
+    },
+    "25087:G8Exhwo/NVtKqZY/5MpvN+b2cljrhyNyrKc+lrFVa7/0Chxf2Ra4tmhXt0NwKBINc7MIfk4ZMHfFHjfS": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 26,
+          "y": 47,
+          "w": 204,
+          "h": 189
+        },
+        "coreTop": 50,
+        "base": 235,
+        "footX": 128,
+        "coreH": 186
+      },
+      "owners": [
+        "battle:af37_savas_muhendisi",
+        "ghost:af37_savas_muhendisi"
+      ]
+    },
+    "32567:vR1RDj97xLqPw5tjQvcZuWTSlDmg3AD2t3+udBmLTPMFg5uM4vOA5WhmR8sEJCnAtepOtES8gGv6+Uar": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 28,
+          "y": 12,
+          "w": 199,
+          "h": 231
+        },
+        "coreTop": 19,
+        "base": 241,
+        "footX": 78,
+        "coreH": 223
+      },
+      "owners": [
+        "battle:afn_alize_bicakli",
+        "ghost:afn_alize_bicakli"
+      ]
+    },
+    "14731:+PvIfBs1wVfrhOjYZmZmZmZmzLQPLC0rhRubjlTvHuopZz7v3O9wARXJKfvVLnTdbGW7iPTkqVC1sSCq": {
+      "width": 256,
+      "height": 256,
+      "meta": {
+        "b": {
+          "x": 48,
+          "y": 55,
+          "w": 159,
+          "h": 146
+        },
+        "coreTop": 57,
+        "base": 200,
+        "footX": 124,
+        "coreH": 144
+      },
+      "owners": [
+        "battle:afn_ayaz_kalkanlisi",
+        "ghost:afn_ayaz_kalkanlisi"
+      ]
+    },
+    "56319:MHf/vfDHs7hCiI4SQDlKHKTnanGR2FZh/zDdYXP0jQzEQq3LEONInKF5/b6SDTq1Gli+XM+bQMc42FpF": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 40,
+          "y": 28,
+          "w": 302,
+          "h": 329
+        },
+        "coreTop": 37,
+        "base": 356,
+        "footX": 198,
+        "coreH": 320
+      },
+      "owners": [
+        "battle:afn_bulut_dalgici",
+        "ghost:afn_bulut_dalgici"
+      ]
+    },
+    "42631:5nIpGoVzDVQdQSYMNkUSyvf1eeKrDS48XvaU0RbwvrklxMWO0kyA8SGVsHPlWkRNH/ILVEPE0LbJzBF0": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 71,
+          "y": 25,
+          "w": 242,
+          "h": 334
+        },
+        "coreTop": 25,
+        "base": 358,
+        "footX": 227,
+        "coreH": 334
+      },
+      "owners": [
+        "battle:afn_buz_zurnacisi",
+        "ghost:afn_buz_zurnacisi"
+      ]
+    },
+    "52103:3Ah4HPqNS1LgFXIkTdv713sk0/fCGNuQAfcSYmA9jk6qh3OfFuESQXWRNgN9tK/SReDDdjwsH/VVDALm": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 39,
+          "y": 27,
+          "w": 306,
+          "h": 330
+        },
+        "coreTop": 27,
+        "base": 356,
+        "footX": 193,
+        "coreH": 330
+      },
+      "owners": [
+        "battle:afn_donuk_mizrakci",
+        "ghost:afn_donuk_mizrakci"
+      ]
+    },
+    "52895:8/0ITFJE3kQ6ixAeLzNqwnZiYWFHLjUZnH9gN6oU2stuaK7X/4RMD412pbx0FbZunAQ8AslM+25Hjdfa": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 27,
+          "y": 47,
+          "w": 331,
+          "h": 290
+        },
+        "coreTop": 52,
+        "base": 336,
+        "footX": 112,
+        "coreH": 285
+      },
+      "owners": [
+        "battle:afn_el_arabali_topcu",
+        "ghost:afn_el_arabali_topcu"
+      ]
+    },
+    "56279:gQDGor1CVAfBCBIAshRRG2pu8qoKjQXIgAE+KRKHq0mgQSwLnzqu8IWvYWyAgvUGFtirDR94NbtVSpFT": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 26,
+          "y": 44,
+          "w": 330,
+          "h": 295
+        },
+        "coreTop": 51,
+        "base": 338,
+        "footX": 137,
+        "coreH": 288
+      },
+      "owners": [
+        "battle:afn_firtina_baglayici",
+        "ghost:afn_firtina_baglayici"
+      ]
+    },
+    "46359:aFmpsvwY/fjPdR2Zl0Y4aHvfI+eIgEgBjiMYGy1Hax8oz/NFbtpsVWRatJ+HDYf06OsbhmpS34Porqd1": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 25,
+          "y": 75,
+          "w": 334,
+          "h": 233
+        },
+        "coreTop": 79,
+        "base": 306,
+        "footX": 175,
+        "coreH": 228
+      },
+      "owners": [
+        "battle:afn_gece_yirticisi",
+        "ghost:afn_gece_yirticisi"
+      ]
+    },
+    "47255:vWwZk6CYB1InhACgDnNIWom95XwE80N73kA29DWSjt/bNbywHHTbyFUF/YABHZ5peTMCbfj8w33Rg/15": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 41,
+          "y": 26,
+          "w": 300,
+          "h": 333
+        },
+        "coreTop": 29,
+        "base": 357,
+        "footX": 222,
+        "coreH": 329
+      },
+      "owners": [
+        "battle:afn_kapi_ustasi",
+        "ghost:afn_kapi_ustasi"
+      ]
+    },
+    "47043:Phhua9UiInx1DIhycbJ7ZuD7qZ8JE8uAmwAa508cUvRh3hnsFNV/iSgRIt0m/+cUg3e7GKK80/p2zADh": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 73,
+          "y": 28,
+          "w": 236,
+          "h": 328
+        },
+        "coreTop": 36,
+        "base": 355,
+        "footX": 218,
+        "coreH": 320
+      },
+      "owners": [
+        "battle:afn_kar_fenercisi",
+        "ghost:afn_kar_fenercisi"
+      ]
+    },
+    "53511:0Oip0SZ3kl7KTuDB66sCtDfTKffcyHN7zrToDluRtaAYqC0PezJxkMShotzQkNVCHeiW0wMDj5SY3Zly": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 40,
+          "y": 27,
+          "w": 306,
+          "h": 330
+        },
+        "coreTop": 38,
+        "base": 355,
+        "footX": 195,
+        "coreH": 318
+      },
+      "owners": [
+        "battle:afn_kehribar_sovalye",
+        "ghost:afn_kehribar_sovalye"
+      ]
+    },
+    "57439:BAjtYtIVVlUdl9Pn2lJKZB/HyyFw5tFpGTuFoKTxhfolg4TS8MQPcPPFcyUsXhp/f1m37Tnm1xTUGd03": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 49,
+          "y": 27,
+          "w": 285,
+          "h": 331
+        },
+        "coreTop": 46,
+        "base": 357,
+        "footX": 196,
+        "coreH": 312
+      },
+      "owners": [
+        "battle:afn_kiragi_dokuyucusu",
+        "ghost:afn_kiragi_dokuyucusu"
+      ]
+    },
+    "63755:q4ehQDJ6pW9CU2IbxCskdBk1nz7ds2mCqLtSywhDKLxV228e2SaD3UyX7kfnhYrYgIVMgLOB13Bdm0i7": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 25,
+          "y": 31,
+          "w": 333,
+          "h": 320
+        },
+        "coreTop": 32,
+        "base": 350,
+        "footX": 278,
+        "coreH": 319
+      },
+      "owners": [
+        "battle:afn_kirik_kuklaci",
+        "ghost:afn_kirik_kuklaci"
+      ]
+    },
+    "60027:MCkrTaODWiQjZ9KSrDKHzvf9yveOZSnKHZt13s2zgXcoa53c6P+LDq132GbCfYsQ6MrVVd7V/X0iusj7": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 67,
+          "y": 27,
+          "w": 250,
+          "h": 331
+        },
+        "coreTop": 31,
+        "base": 343,
+        "footX": 180,
+        "coreH": 313
+      },
+      "owners": [
+        "battle:afn_kirik_saat_efendisi",
+        "ghost:afn_kirik_saat_efendisi"
+      ]
+    },
+    "71151:tN5BuKPpl9aKaLvfKgUuvV4nFQg8CHShIVcFHPMdoBs7rTpAU0xz3TReF8tDJd1YGQwk7jH1GVjB9IdW": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 27,
+          "y": 35,
+          "w": 330,
+          "h": 313
+        },
+        "coreTop": 41,
+        "base": 344,
+        "footX": 185,
+        "coreH": 304
+      },
+      "owners": [
+        "battle:afn_kok_titani",
+        "ghost:afn_kok_titani"
+      ]
+    },
+    "49599:AFacDOfDOSwsSwaEQp6T49CYgD/4+oB/ZoY7TaDvSu+hgmAJzT1ArpIS7m5xvAyhfbtjugsJG9wUTHAZ": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 66,
+          "y": 26,
+          "w": 253,
+          "h": 332
+        },
+        "coreTop": 38,
+        "base": 357,
+        "footX": 253,
+        "coreH": 320
+      },
+      "owners": [
+        "battle:afn_kutup_kiricisi",
+        "ghost:afn_kutup_kiricisi"
+      ]
+    },
+    "53071:RwoAh7N/AoH3KwucKNdLDD77uEv69bj8IGuv6h8bi36TEVPgKDteGuOjUHvUuFas1ZvEo08G5s8YBGnw": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 51,
+          "y": 25,
+          "w": 285,
+          "h": 332
+        },
+        "coreTop": 29,
+        "base": 356,
+        "footX": 189,
+        "coreH": 328
+      },
+      "owners": [
+        "battle:afn_mantar_davulcusu",
+        "ghost:afn_mantar_davulcusu"
+      ]
+    },
+    "50663:QXM1bhadERc2aqhKbJZpwUJYcIV/LK5aDy6tO7KtYuDQfj2YPCzGBpxTZPI2Ny3B7VFxw/8Gwokr7m0x": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 49,
+          "y": 25,
+          "w": 284,
+          "h": 333
+        },
+        "coreTop": 37,
+        "base": 355,
+        "footX": 250,
+        "coreH": 319
+      },
+      "owners": [
+        "battle:afn_ocak_dovucusu",
+        "ghost:afn_ocak_dovucusu"
+      ]
+    },
+    "64383:kWTsG0W/ddxQyj1xpM5ZiUJ6nvOzW8xAg6B5SYKWc7KT5G2WFHesmlj/mL1ESqts2KR+wCHo3PeQqocH": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 28,
+          "y": 28,
+          "w": 329,
+          "h": 329
+        },
+        "coreTop": 33,
+        "base": 354,
+        "footX": 218,
+        "coreH": 322
+      },
+      "owners": [
+        "battle:afn_sedef_pervane",
+        "ghost:afn_sedef_pervane"
+      ]
+    },
+    "53003:c6XjRkJfiJCnviGBICHPPP9Ooo6WHE1QkpmtGkTCFf9bQIb3yEKJmxSDFTX2GMOzeVkuRHAqZjpTVAQh": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 26,
+          "y": 65,
+          "w": 331,
+          "h": 254
+        },
+        "coreTop": 73,
+        "base": 317,
+        "footX": 79,
+        "coreH": 245
+      },
+      "owners": [
+        "battle:afn_sicrayan_kocbasi",
+        "ghost:afn_sicrayan_kocbasi"
+      ]
+    },
+    "60735:JIFXAN7/UDksR5HFT5nlvN276ReaSAELxMYMY7qvK7+ukz1QpeE+yFKbP6GBDGf+2JOEUVjXWQDE7pmD": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 33,
+          "y": 27,
+          "w": 318,
+          "h": 330
+        },
+        "coreTop": 32,
+        "base": 356,
+        "footX": 270,
+        "coreH": 325
+      },
+      "owners": [
+        "battle:afn_toprak_yarici",
+        "ghost:afn_toprak_yarici"
+      ]
+    },
+    "53111:BP0AUMZprJ65zyIVWZQeUMkeLU2/XH1o2He2onD6CtIuXqp6kMGKoesDu/bvS5xi5roET8DozvKnriU0": {
+      "width": 384,
+      "height": 384,
+      "meta": {
+        "b": {
+          "x": 26,
+          "y": 51,
+          "w": 333,
+          "h": 284
+        },
+        "coreTop": 54,
+        "base": 334,
+        "footX": 256,
+        "coreH": 281
+      },
+      "owners": [
+        "battle:afn_zincir_kiran",
+        "ghost:afn_zincir_kiran"
+      ]
+    },
+    "29967:rfTZ4S5jfF3y/VLFv/nVlNJBQo9NWOPydBWJsS/EmB/6M53aTeXRVgwvC2BHoMzoyzWNbDvRC7GlliWF": {
+      "width": 310,
+      "height": 223,
+      "meta": {
+        "b": {
+          "x": 19,
+          "y": 21,
+          "w": 273,
+          "h": 190
+        },
+        "coreTop": 24,
+        "base": 202,
+        "footX": 183,
+        "coreH": 179
+      },
+      "owners": [
+        "battle:afBossSpider1"
+      ]
+    },
+    "11671:3/3BjtwZWUx5ic38LITkP2XvAJ53UDlyr/fEsaeHQqjXcUF9GLUZv3xgT8j7K+1pKALp8+zBgLSveakK": {
+      "width": 186,
+      "height": 141,
+      "meta": {
+        "b": {
+          "x": 20,
+          "y": 20,
+          "w": 147,
+          "h": 102
+        },
+        "coreTop": 23,
+        "base": 117,
+        "footX": 83,
+        "coreH": 95
+      },
+      "owners": [
+        "battle:afBossSpider2"
+      ]
+    },
+    "11711:or1F8V2gHtN68W/mHUV1BGQ7LlTIkSoHvnjz8WaCI3QmVQ4/9nICfgAPTXGgU5UQwQlW9YzJXZq92ARV": {
+      "width": 172,
+      "height": 128,
+      "meta": {
+        "b": {
+          "x": 19,
+          "y": 19,
+          "w": 134,
+          "h": 90
+        },
+        "coreTop": 21,
+        "base": 104,
+        "footX": 57,
+        "coreH": 84
+      },
+      "owners": [
+        "battle:afBossSpider3"
+      ]
+    }
+  },
+  "errors": [],
+  "collisions": [],
+  "sourceSha": "fba8489ce35a9a104d56a5dcf45ec0c3c3fcbaf0d0768f83560859be74a374ae",
+  "pageErrors": []
+}

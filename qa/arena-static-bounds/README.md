@@ -1,0 +1,6 @@
+# Arena ilk çizim yükü: hazır sprite sınırları
+Android WebView 47757181876 profili, yaklaşık 0.90 s GL ve 0.59 s zorlanan Canvas örnek ağırlığını hayalet sprite yüklenirken çalışan af320Measure → getImageData zincirine bağladı. Bunlar toplam örnek ağırlığıdır, tek çağrı veya fiziksel telefon süresi değildir. GL birleşimi ve WebView/işletim sistemi boşlukları da görüldü; bu yama onları çözülmüş saymaz.
+
+Uygulanan deney yalnızca paketlenmiş art dosyaları için çevrimdışı ölçülen sınır, ayak ve baş koordinatlarının hazır değerlerini kullanır. 59 minyon listesindeki ve diğer yerleşik görüntülerde 69 benzersiz kaynak için birebir karşılaştırma yapıldı. Yeni/uyuşmayan kaynak ve boyutlarda orijinal alfa ölçümü devam eder. Anahtar kısa içerik imzası ve doğal boyut kontrolüyle yalnız statik katalog eşleştirir; kriptografik doğrulama değildir. Paketlenecek temel HTML kesin SHA ile sabitlenir. Bilinmeyen 8×10 PNG sentetik testte orijinal ölçüme düştü. Piksel sınırı ve ayak/baş alanları 69/69 eşit, animasyonlar ve fizik değiştirilmedi.
+
+V314 eşdeğerinden türetilen yalnız Android karşılaştırma adayı. Android ölçümü sonuçlanmadan takılma düzeldi veya Play'e hazır denmez; imzasız AAB henüz gönderilmedi.
