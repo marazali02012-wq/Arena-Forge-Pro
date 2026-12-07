@@ -1,0 +1,568 @@
+[
+  {
+    "type": "af37_kilicli_asker",
+    "team": "ally",
+    "lane": 1,
+    "blocked": true,
+    "width": 740,
+    "legacy": false,
+    "hit": {
+      "hp": 10000,
+      "damage": 100,
+      "points": [
+        {
+          "rig": true,
+          "hurt": 0,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 382.432,
+          "assets": false,
+          "atlas": null,
+          "flash": 0.07999999999999999
+        },
+        {
+          "rig": true,
+          "hurt": 0.15882352941176694,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 382.432,
+          "assets": false,
+          "atlas": null,
+          "flash": 0.03999999999999999
+        },
+        {
+          "rig": true,
+          "hurt": 0.05294117647059276,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 382.432,
+          "assets": false,
+          "atlas": null,
+          "flash": 0
+        },
+        {
+          "rig": true,
+          "hurt": 0,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 382.432,
+          "assets": false,
+          "atlas": null,
+          "flash": 0
+        },
+        {
+          "rig": true,
+          "hurt": 0,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 382.432,
+          "assets": false,
+          "atlas": null,
+          "flash": 0
+        }
+      ]
+    },
+    "death": {
+      "first": {
+        "frames": [
+          {
+            "id": "af37_kilicli_asker",
+            "x": 382.432,
+            "y": 151.5062875,
+            "alpha": 1
+          }
+        ],
+        "graves": [
+          {
+            "id": "af37_kilicli_asker",
+            "life": 2.41,
+            "x": 0.52
+          }
+        ],
+        "body": 0,
+        "t": 10.239999999999995,
+        "pose": {
+          "rig": true,
+          "hurt": 0,
+          "hp": 0,
+          "x": 0.52,
+          "vis": 382.432,
+          "assets": false,
+          "atlas": null,
+          "flash": 0.07999999999999999
+        },
+        "error": null,
+        "victims": 0
+      },
+      "pixels": {
+        "colored": 626,
+        "x": 382.432,
+        "y": 151.5062875
+      }
+    },
+    "expiry": [
+      1,
+      0
+    ]
+  },
+  {
+    "type": "af37_agir_zirhli",
+    "team": "enemy",
+    "lane": 1,
+    "blocked": true,
+    "width": 740,
+    "legacy": false,
+    "hit": {
+      "hp": 10000,
+      "damage": 84,
+      "points": [
+        {
+          "rig": true,
+          "hurt": 0,
+          "hp": 9916,
+          "x": 0.52,
+          "vis": 382.432,
+          "assets": false,
+          "atlas": null,
+          "flash": 0.07999999999999999
+        },
+        {
+          "rig": true,
+          "hurt": 0.15882352941176694,
+          "hp": 9916,
+          "x": 0.52,
+          "vis": 382.432,
+          "assets": false,
+          "atlas": null,
+          "flash": 0.03999999999999999
+        },
+        {
+          "rig": true,
+          "hurt": 0.05294117647059276,
+          "hp": 9916,
+          "x": 0.52,
+          "vis": 382.432,
+          "assets": false,
+          "atlas": null,
+          "flash": 0
+        },
+        {
+          "rig": true,
+          "hurt": 0,
+          "hp": 9916,
+          "x": 0.52,
+          "vis": 382.432,
+          "assets": false,
+          "atlas": null,
+          "flash": 0
+        },
+        {
+          "rig": true,
+          "hurt": 0,
+          "hp": 9916,
+          "x": 0.52,
+          "vis": 382.432,
+          "assets": false,
+          "atlas": null,
+          "flash": 0
+        }
+      ]
+    },
+    "death": {
+      "first": {
+        "frames": [
+          {
+            "id": "af37_agir_zirhli",
+            "x": 382.432,
+            "y": 151.5062875,
+            "alpha": 1
+          }
+        ],
+        "graves": [
+          {
+            "id": "af37_agir_zirhli",
+            "life": 2.41,
+            "x": 0.52
+          }
+        ],
+        "body": 0,
+        "t": 10.239999999999995,
+        "pose": {
+          "rig": true,
+          "hurt": 0,
+          "hp": 0,
+          "x": 0.52,
+          "vis": 382.432,
+          "assets": false,
+          "atlas": null,
+          "flash": 0.07999999999999999
+        },
+        "error": null,
+        "victims": 0
+      },
+      "pixels": {
+        "colored": 878,
+        "x": 382.432,
+        "y": 151.5062875
+      }
+    },
+    "expiry": [
+      1,
+      0
+    ]
+  },
+  {
+    "type": "af37_kilicli_asker",
+    "team": "enemy",
+    "lane": 0,
+    "blocked": false,
+    "width": 800,
+    "legacy": false,
+    "hit": {
+      "hp": 10000,
+      "damage": 100,
+      "points": [
+        {
+          "rig": true,
+          "hurt": 0,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": false,
+          "atlas": null,
+          "flash": 0.07999999999999999
+        },
+        {
+          "rig": true,
+          "hurt": 0.15882352941176694,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": false,
+          "atlas": null,
+          "flash": 0.03999999999999999
+        },
+        {
+          "rig": true,
+          "hurt": 0.05294117647059276,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": false,
+          "atlas": null,
+          "flash": 0
+        },
+        {
+          "rig": true,
+          "hurt": 0,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": false,
+          "atlas": null,
+          "flash": 0
+        },
+        {
+          "rig": true,
+          "hurt": 0,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": false,
+          "atlas": null,
+          "flash": 0
+        }
+      ]
+    },
+    "death": {
+      "first": {
+        "frames": [
+          {
+            "id": "af37_kilicli_asker",
+            "x": 413.44,
+            "y": 101.58316250000001,
+            "alpha": 1
+          }
+        ],
+        "graves": [
+          {
+            "id": "af37_kilicli_asker",
+            "life": 2.41,
+            "x": 0.52
+          }
+        ],
+        "body": 0,
+        "t": 10.239999999999995,
+        "pose": {
+          "rig": true,
+          "hurt": 0,
+          "hp": 0,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": false,
+          "atlas": null,
+          "flash": 0.07999999999999999
+        },
+        "error": null,
+        "victims": 0
+      },
+      "pixels": {
+        "colored": 576,
+        "x": 413.44,
+        "y": 101.58316250000001
+      }
+    },
+    "expiry": [
+      1,
+      0
+    ]
+  },
+  {
+    "type": "afn_alize_bicakli",
+    "team": "ally",
+    "lane": 2,
+    "blocked": true,
+    "width": 800,
+    "legacy": false,
+    "hit": {
+      "hp": 10000,
+      "damage": 100,
+      "points": [
+        {
+          "rig": false,
+          "hurt": null,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": true,
+          "atlas": {
+            "state": "hurt",
+            "frame": 0
+          },
+          "flash": 0.07999999999999999
+        },
+        {
+          "rig": false,
+          "hurt": null,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": true,
+          "atlas": {
+            "state": "hurt",
+            "frame": 0
+          },
+          "flash": 0.03999999999999999
+        },
+        {
+          "rig": false,
+          "hurt": null,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": true,
+          "atlas": {
+            "state": "hurt",
+            "frame": 1
+          },
+          "flash": 0
+        },
+        {
+          "rig": false,
+          "hurt": null,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": true,
+          "atlas": {
+            "state": "idle",
+            "frame": 4
+          },
+          "flash": 0
+        },
+        {
+          "rig": false,
+          "hurt": null,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": true,
+          "atlas": {
+            "state": "idle",
+            "frame": 5
+          },
+          "flash": 0
+        }
+      ]
+    },
+    "death": {
+      "first": {
+        "frames": [
+          {
+            "id": "afn_alize_bicakli",
+            "x": 413.44,
+            "y": 201.42941249999996,
+            "alpha": 1
+          }
+        ],
+        "graves": [
+          {
+            "id": "afn_alize_bicakli",
+            "life": 2.41,
+            "x": 0.52
+          }
+        ],
+        "body": 0,
+        "t": 10.239999999999995,
+        "pose": {
+          "rig": false,
+          "hurt": null,
+          "hp": 0,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": true,
+          "atlas": {
+            "state": "idle",
+            "frame": 5
+          },
+          "flash": 0.07999999999999999
+        },
+        "error": null,
+        "victims": 0
+      },
+      "pixels": {
+        "colored": 891,
+        "x": 413.44,
+        "y": 201.42941249999996
+      }
+    },
+    "expiry": [
+      1,
+      0
+    ]
+  },
+  {
+    "type": "afn_alize_bicakli",
+    "team": "enemy",
+    "lane": 1,
+    "blocked": true,
+    "width": 800,
+    "legacy": true,
+    "hit": {
+      "hp": 10000,
+      "damage": 100,
+      "points": [
+        {
+          "rig": false,
+          "hurt": null,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": true,
+          "atlas": {
+            "state": "hurt",
+            "frame": 0
+          },
+          "flash": 0.07999999999999999
+        },
+        {
+          "rig": false,
+          "hurt": null,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": true,
+          "atlas": {
+            "state": "hurt",
+            "frame": 0
+          },
+          "flash": 0.03999999999999999
+        },
+        {
+          "rig": false,
+          "hurt": null,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": true,
+          "atlas": {
+            "state": "hurt",
+            "frame": 1
+          },
+          "flash": 0
+        },
+        {
+          "rig": false,
+          "hurt": null,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": true,
+          "atlas": {
+            "state": "idle",
+            "frame": 4
+          },
+          "flash": 0
+        },
+        {
+          "rig": false,
+          "hurt": null,
+          "hp": 9900,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": true,
+          "atlas": {
+            "state": "idle",
+            "frame": 5
+          },
+          "flash": 0
+        }
+      ]
+    },
+    "death": {
+      "first": {
+        "frames": [
+          {
+            "id": "afn_alize_bicakli",
+            "x": 413.44,
+            "y": 151.5062875,
+            "alpha": 1
+          }
+        ],
+        "graves": [
+          {
+            "id": "afn_alize_bicakli",
+            "life": 2.41,
+            "x": 0.52
+          }
+        ],
+        "body": 0,
+        "t": 10.239999999999995,
+        "pose": {
+          "rig": false,
+          "hurt": null,
+          "hp": 0,
+          "x": 0.52,
+          "vis": 413.44,
+          "assets": true,
+          "atlas": {
+            "state": "idle",
+            "frame": 5
+          },
+          "flash": 0.07999999999999999
+        },
+        "error": null,
+        "victims": 0
+      },
+      "pixels": {
+        "colored": 822,
+        "x": 413.44,
+        "y": 151.5062875
+      }
+    },
+    "expiry": [
+      1,
+      0
+    ]
+  }
+]
