@@ -1,0 +1,48 @@
+name: Arena V316 visual QA
+on:
+  push:
+    branches: ['experiment/v316-visual-sweep']
+permissions:
+  contents: read
+jobs:
+  bone-wall:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Compare the real Bone Wall animation and active roster
+        shell: bash
+        run: |
+          bash packaging/v315-play/reconstruct.sh "$RUNNER_TEMP/reconstructed"
+          source=app/src/main/assets/www/index.html
+          python3 qa/v315-entry/apply.py "$source" "$RUNNER_TEMP/field.html"
+          python3 qa/v315-grave-hit/apply.py "$RUNNER_TEMP/field.html" "$RUNNER_TEMP/tested.html"
+          cp "$RUNNER_TEMP/tested.html" "$source"
+          python3 tools/set-version.py 316
+          python3 packaging/v316-play/verify-html.py "$RUNNER_TEMP/tested.html" "$source"
+          python3 qa/v316-visual-sweep/apply-bone.py "$source" qa/v316-visual-sweep/bone-wall.webp "$RUNNER_TEMP/candidate.html"
+          test "$(sha256sum "$RUNNER_TEMP/candidate.html" | cut -d' ' -f1)" = 57a078b21608912a939ae6b6fd084242956abaad0fcd166d116e1ad7429d7323
+          npm install --no-fund --no-audit --prefix "$RUNNER_TEMP/pw" playwright@1.62.1
+          export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+          node qa/v316-visual-sweep/bone.cjs "$source" before
+          node qa/v316-visual-sweep/bone.cjs "$RUNNER_TEMP/candidate.html" after
+          node qa/v316-visual-sweep/roster.cjs "$source" active-roster
+          python3 -m venv "$RUNNER_TEMP/pillow"
+          "$RUNNER_TEMP/pillow/bin/pip" install Pillow==12.0.0
+          "$RUNNER_TEMP/pillow/bin/python" qa/v316-visual-sweep/compare-bone.py before after
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: V316-visual-sweep-proof
+          path: |
+            before/
+            after/
+            active-roster/
+            KEMIK-DUVARI-KANIT.webp
+          if-no-files-found: ignore
