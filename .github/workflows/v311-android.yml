@@ -1,0 +1,78 @@
+name: V311 Android candidate
+on:
+  push:
+    branches: [release-candidate/v311-android]
+    paths: ['packaging/v311-android/**', '.github/workflows/v311-android.yml']
+permissions:
+  contents: read
+concurrency:
+  group: v311-android
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - name: Reconstruct exact candidate
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/v311 app/src/main/assets/www
+          sha256sum -c <<'HASHES'
+          a7b255b92b5cbe92b54bb7213f8061074b0a5d784581ba4a834dc1ad1e26efbf  v310-source/index.html
+          3a9b338fc0c9b072f88c178220ad826d963d91f48397b6fa21ea0763a5c3f29e  packaging/v310-android/patch.zst
+          HASHES
+          zstd -d --patch-from=v310-source/index.html packaging/v310-android/patch.zst -o /tmp/v311/index.html
+          echo '98790543609267e94e9042f894effc8a4407f9ad64eb30e660453581eed84b9b  /tmp/v311/index.html' | sha256sum -c
+          PATCH="$PWD/packaging/v311-android/apply.py"
+          (cd /tmp/v311 && python3 "$PATCH")
+          cp /tmp/v311/fixed.html app/src/main/assets/www/index.html
+          python3 tools/set-version.py 311
+          python3 tools/set-version.py 311 --check
+          echo '0b60e2b63dbcc4a20df49a461c2c8c3936ce7c026856249c8e6d0aae94b68adf  app/src/main/assets/www/index.html' | sha256sum -c
+      - name: Build separate APK and unsigned AAB
+        run: |
+          set -euo pipefail
+          sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
+          bash gradlew --no-daemon :app:assembleDebug :app:bundleRelease
+          mkdir -p dist/apk dist/aab
+          cp app/build/outputs/apk/debug/app-debug.apk dist/apk/ArenaForgePro_V311_TEST.apk
+          cp app/build/outputs/bundle/release/app-release.aab dist/aab/ArenaForgePro_V311_IMZASIZ.aab
+      - name: Verify embedded game, package, build number and APK signing
+        run: |
+          set -euo pipefail
+          APK=dist/apk/ArenaForgePro_V311_TEST.apk
+          AAB=dist/aab/ArenaForgePro_V311_IMZASIZ.aab
+          SDK="$ANDROID_SDK_ROOT/build-tools/36.0.0"
+          unzip -tq "$APK"
+          unzip -tq "$AAB"
+          unzip -p "$APK" assets/www/index.html | cmp - app/src/main/assets/www/index.html
+          unzip -p "$AAB" base/assets/www/index.html | cmp - app/src/main/assets/www/index.html
+          "$SDK/aapt" dump badging "$APK" | grep -E "^package: name='com\.arenaforgepro\.game\.v311test' versionCode='311'"
+          "$SDK/zipalign" -c -P 16 4 "$APK"
+          "$SDK/apksigner" verify "$APK"
+          curl -fL --retry 3 https://github.com/google/bundletool/releases/download/1.18.2/bundletool-all-1.18.2.jar -o /tmp/v311/bundletool.jar
+          echo '378b5434cd1378bef6b2bc527b8c7f0ff2584b273830335bce54d6d0813c8584  /tmp/v311/bundletool.jar' | sha256sum -c
+          java -jar /tmp/v311/bundletool.jar validate --bundle="$AAB"
+          java -jar /tmp/v311/bundletool.jar dump manifest --bundle="$AAB" --module=base >dist/aab/manifest.xml
+          grep -F 'package="com.arenaforgepro.game"' dist/aab/manifest.xml
+          grep -F 'android:versionCode="311"' dist/aab/manifest.xml
+          (cd dist/apk && sha256sum *.apk >SHA256SUMS.txt)
+          (cd dist/aab && sha256sum *.aab >SHA256SUMS.txt)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ArenaForgePro-V311-IMZASIZ-AAB
+          path: dist/aab/
+          if-no-files-found: error
+          compression-level: 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ArenaForgePro-V311-TEST-APK
+          path: dist/apk/
+          if-no-files-found: error
+          compression-level: 0
