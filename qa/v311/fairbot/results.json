@@ -1,0 +1,1052 @@
+{
+  "sha": "5f11ee98d4519d43a46b8df90bee6265b993506f764ac3de39b0986e0d9ada23",
+  "groups": {
+    "ninefair-final-a/tower": {
+      "sha": "26fe438d970daae14113b0c414ab20df5e1430c3c6a9295995e1679037d63158",
+      "width": 800,
+      "low": false,
+      "t": 25.544,
+      "result": true,
+      "why": "",
+      "flag": null,
+      "fair": null,
+      "bot": [],
+      "waveChanges": 0,
+      "errors": 0
+    },
+    "ninefair-final-a/campaign": {
+      "sha": "26fe438d970daae14113b0c414ab20df5e1430c3c6a9295995e1679037d63158",
+      "width": 800,
+      "low": false,
+      "t": 25.312,
+      "result": true,
+      "why": "",
+      "flag": null,
+      "fair": null,
+      "bot": [],
+      "waveChanges": 0,
+      "errors": 0
+    },
+    "ninefair-final-a/sky": {
+      "sha": "26fe438d970daae14113b0c414ab20df5e1430c3c6a9295995e1679037d63158",
+      "width": 800,
+      "low": false,
+      "t": 27.799,
+      "result": true,
+      "why": "",
+      "flag": null,
+      "fair": null,
+      "bot": [],
+      "waveChanges": 0,
+      "errors": 0
+    },
+    "ninefair-final-b/boss": {
+      "sha": "26fe438d970daae14113b0c414ab20df5e1430c3c6a9295995e1679037d63158",
+      "width": 800,
+      "low": false,
+      "t": 10.71,
+      "result": true,
+      "why": "TAŞ KOLOSUS DEVRİLDİ · PORTAL YIKILDI.",
+      "flag": null,
+      "fair": null,
+      "bot": [],
+      "waveChanges": 0,
+      "errors": 0
+    },
+    "ninefair-final-b/echo": {
+      "sha": "26fe438d970daae14113b0c414ab20df5e1430c3c6a9295995e1679037d63158",
+      "width": 800,
+      "low": false,
+      "t": 112.677,
+      "result": true,
+      "why": "Ayna Celladı’nı yendin.",
+      "flag": null,
+      "fair": null,
+      "bot": [],
+      "waveChanges": 3,
+      "errors": 0
+    },
+    "ninefair-final-b/dark": {
+      "sha": "26fe438d970daae14113b0c414ab20df5e1430c3c6a9295995e1679037d63158",
+      "width": 800,
+      "low": false,
+      "t": 40.103,
+      "result": true,
+      "why": "",
+      "flag": null,
+      "fair": null,
+      "bot": [],
+      "waveChanges": 0,
+      "errors": 0
+    },
+    "ninefair-final-b/secret": {
+      "sha": "26fe438d970daae14113b0c414ab20df5e1430c3c6a9295995e1679037d63158",
+      "width": 800,
+      "low": false,
+      "t": 29.319,
+      "result": true,
+      "why": "",
+      "flag": null,
+      "fair": null,
+      "bot": [],
+      "waveChanges": 0,
+      "errors": 0
+    },
+    "ninefair-v3/arena": {
+      "sha": "5f11ee98d4519d43a46b8df90bee6265b993506f764ac3de39b0986e0d9ada23",
+      "width": 800,
+      "low": false,
+      "t": 24.732,
+      "result": true,
+      "why": "",
+      "flag": null,
+      "fair": {
+        "deckA": [
+          "afn_kar_fenercisi",
+          "af37_orman_okcu",
+          "af37_cuce_savasci",
+          "af37_iskelet_kalkanli",
+          "afn_toprak_yarici",
+          "afn_kapi_ustasi",
+          "afn_el_arabali_topcu",
+          "afn_bulut_dalgici",
+          "af37_kesifci",
+          "af37_isik_sifacisi",
+          "afn_gece_yirticisi",
+          "mage"
+        ],
+        "deckB": [
+          "afn_kar_fenercisi",
+          "af37_orman_okcu",
+          "af37_cuce_savasci",
+          "af37_iskelet_kalkanli",
+          "afn_toprak_yarici",
+          "afn_kapi_ustasi",
+          "afn_el_arabali_topcu",
+          "afn_bulut_dalgici",
+          "af37_kesifci",
+          "af37_isik_sifacisi",
+          "afn_gece_yirticisi",
+          "mage"
+        ],
+        "hand": 5,
+        "foeKeys": [
+          "portals",
+          "portalMax"
+        ],
+        "deny": {
+          "ok": false,
+          "code": "rejected",
+          "msg": "enerji yetersiz",
+          "commandId": "L-mxcmm7z4-3rw2m3#1"
+        },
+        "denyBad": {
+          "ok": false,
+          "code": "rejected",
+          "msg": "kart elde değil",
+          "commandId": "L-mxcmm7z4-3rw2m3#2"
+        },
+        "rejectInvisible": false,
+        "decision": {
+          "type": "playCard",
+          "cardId": "b4",
+          "lane": 2,
+          "x": 0.94,
+          "mode": "defend"
+        },
+        "label": "BOT · SAELİTH"
+      },
+      "bot": [
+        {
+          "t": 0.19579999999981373,
+          "type": "playCard",
+          "lane": 1,
+          "owned": true,
+          "ok": false,
+          "before": 0,
+          "after": 0,
+          "reason": "enerji yetersiz"
+        },
+        {
+          "t": 0.19579999999981373,
+          "type": "playCard",
+          "lane": 1,
+          "owned": false,
+          "ok": false,
+          "before": 2,
+          "after": 2,
+          "reason": "kart elde değil"
+        },
+        {
+          "t": 0.6924999999998136,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 1,
+          "owned": true,
+          "ok": true,
+          "before": 2,
+          "after": 1,
+          "reason": null
+        },
+        {
+          "t": 5.212499999999817,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 2,
+          "owned": true,
+          "ok": true,
+          "before": 2,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 8.45249999999981,
+          "type": "castAbility",
+          "slot": 0,
+          "lane": 2,
+          "owned": false,
+          "ok": true,
+          "before": 1,
+          "after": 1,
+          "reason": null
+        },
+        {
+          "t": 19.692499999999573,
+          "type": "playCard",
+          "choice": "defend",
+          "lane": 1,
+          "owned": true,
+          "ok": true,
+          "before": 4,
+          "after": 0,
+          "reason": null
+        }
+      ],
+      "waveChanges": 0,
+      "errors": 0
+    },
+    "ninefair-v3/flag": {
+      "sha": "5f11ee98d4519d43a46b8df90bee6265b993506f764ac3de39b0986e0d9ada23",
+      "width": 800,
+      "low": false,
+      "t": 62.777,
+      "result": false,
+      "why": "Rakip 90 bayrak puanına önce ulaştı.",
+      "flag": {
+        "cap": [
+          1,
+          -1,
+          -1
+        ],
+        "owner": [
+          "ally",
+          "enemy",
+          "enemy"
+        ],
+        "score": {
+          "ally": 69.27999999999767,
+          "enemy": 90.07999999999356
+        },
+        "captures": {
+          "ally": 4,
+          "enemy": 5
+        },
+        "done": true
+      },
+      "fair": {
+        "deckA": [
+          "afn_kar_fenercisi",
+          "af37_orman_okcu",
+          "af37_cuce_savasci",
+          "af37_iskelet_kalkanli",
+          "afn_toprak_yarici",
+          "afn_kapi_ustasi",
+          "afn_el_arabali_topcu",
+          "afn_bulut_dalgici",
+          "af37_kesifci",
+          "af37_isik_sifacisi",
+          "afn_gece_yirticisi",
+          "mage"
+        ],
+        "deckB": [
+          "afn_kar_fenercisi",
+          "af37_orman_okcu",
+          "af37_cuce_savasci",
+          "af37_iskelet_kalkanli",
+          "afn_toprak_yarici",
+          "afn_kapi_ustasi",
+          "afn_el_arabali_topcu",
+          "afn_bulut_dalgici",
+          "af37_kesifci",
+          "af37_isik_sifacisi",
+          "afn_gece_yirticisi",
+          "mage"
+        ],
+        "hand": 5,
+        "foeKeys": [
+          "portals",
+          "portalMax"
+        ],
+        "deny": {
+          "ok": false,
+          "code": "rejected",
+          "msg": "enerji yetersiz",
+          "commandId": "L-mxcmlzg8-1654edk#1"
+        },
+        "denyBad": {
+          "ok": false,
+          "code": "rejected",
+          "msg": "kart elde değil",
+          "commandId": "L-mxcmlzg8-1654edk#2"
+        },
+        "rejectInvisible": false,
+        "decision": {
+          "type": "playCard",
+          "cardId": "b12",
+          "lane": 0,
+          "x": 0.63,
+          "mode": "attack"
+        },
+        "label": "BOT · ELYVARA"
+      },
+      "bot": [
+        {
+          "t": 0.2572000000001863,
+          "type": "playCard",
+          "lane": 1,
+          "owned": true,
+          "ok": false,
+          "before": 0,
+          "after": 0,
+          "reason": "enerji yetersiz"
+        },
+        {
+          "t": 0.2572000000001863,
+          "type": "playCard",
+          "lane": 1,
+          "owned": false,
+          "ok": false,
+          "before": 2,
+          "after": 2,
+          "reason": "kart elde değil"
+        },
+        {
+          "t": 0.7372000000001864,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 0,
+          "owned": true,
+          "ok": true,
+          "before": 2,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 3.737200000000189,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 1,
+          "owned": true,
+          "ok": true,
+          "before": 2,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 14.577200000000053,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 1,
+          "owned": true,
+          "ok": true,
+          "before": 3,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 19.01719999999996,
+          "type": "playCard",
+          "choice": "defend",
+          "lane": 1,
+          "owned": true,
+          "ok": true,
+          "before": 3,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 24.13719999999985,
+          "type": "playCard",
+          "choice": "defend",
+          "lane": 0,
+          "owned": true,
+          "ok": true,
+          "before": 3,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 29.697199999999732,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 2,
+          "owned": true,
+          "ok": true,
+          "before": 3,
+          "after": 2,
+          "reason": null
+        },
+        {
+          "t": 33.13719999999966,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 0,
+          "owned": true,
+          "ok": true,
+          "before": 4,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 37.69719999999956,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 1,
+          "owned": true,
+          "ok": true,
+          "before": 3,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 42.49719999999946,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 2,
+          "owned": true,
+          "ok": true,
+          "before": 2,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 46.017199999999384,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 1,
+          "owned": true,
+          "ok": true,
+          "before": 3,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 50.81719999999928,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 2,
+          "owned": true,
+          "ok": true,
+          "before": 2,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 53.497199999999225,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 1,
+          "owned": true,
+          "ok": true,
+          "before": 2,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 58.09719999999913,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 2,
+          "owned": true,
+          "ok": true,
+          "before": 3,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 62.65719999999903,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 1,
+          "owned": true,
+          "ok": true,
+          "before": 2,
+          "after": 1,
+          "reason": null
+        }
+      ],
+      "waveChanges": 0,
+      "errors": 0
+    },
+    "ninefair-v3-low/arena": {
+      "sha": "5f11ee98d4519d43a46b8df90bee6265b993506f764ac3de39b0986e0d9ada23",
+      "width": 740,
+      "low": true,
+      "t": 22.135,
+      "result": false,
+      "why": "Düello portallarının ortak canı tükendi.",
+      "flag": null,
+      "fair": {
+        "deckA": [
+          "afn_kar_fenercisi",
+          "af37_orman_okcu",
+          "af37_cuce_savasci",
+          "af37_iskelet_kalkanli",
+          "afn_toprak_yarici",
+          "afn_kapi_ustasi",
+          "afn_el_arabali_topcu",
+          "afn_bulut_dalgici",
+          "af37_kesifci",
+          "af37_isik_sifacisi",
+          "afn_gece_yirticisi",
+          "mage"
+        ],
+        "deckB": [
+          "afn_kar_fenercisi",
+          "af37_orman_okcu",
+          "af37_cuce_savasci",
+          "af37_iskelet_kalkanli",
+          "afn_toprak_yarici",
+          "afn_kapi_ustasi",
+          "afn_el_arabali_topcu",
+          "afn_bulut_dalgici",
+          "af37_kesifci",
+          "af37_isik_sifacisi",
+          "afn_gece_yirticisi",
+          "mage"
+        ],
+        "hand": 5,
+        "foeKeys": [
+          "portals",
+          "portalMax"
+        ],
+        "deny": {
+          "ok": false,
+          "code": "rejected",
+          "msg": "enerji yetersiz",
+          "commandId": "L-mxcmmju8-cvmhbw#1"
+        },
+        "denyBad": {
+          "ok": false,
+          "code": "rejected",
+          "msg": "kart elde değil",
+          "commandId": "L-mxcmmju8-cvmhbw#2"
+        },
+        "rejectInvisible": false,
+        "decision": {
+          "type": "playCard",
+          "cardId": "b5",
+          "lane": 2,
+          "x": 0.94,
+          "mode": "defend"
+        },
+        "label": "BOT · SAELİTH"
+      },
+      "bot": [
+        {
+          "t": 0.2219000000001861,
+          "type": "playCard",
+          "lane": 1,
+          "owned": true,
+          "ok": false,
+          "before": 0,
+          "after": 0,
+          "reason": "enerji yetersiz"
+        },
+        {
+          "t": 0.2219000000001861,
+          "type": "playCard",
+          "lane": 1,
+          "owned": false,
+          "ok": false,
+          "before": 2,
+          "after": 2,
+          "reason": "kart elde değil"
+        },
+        {
+          "t": 0.8152000000001864,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 0,
+          "owned": true,
+          "ok": true,
+          "before": 2,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 3.935200000000189,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 0,
+          "owned": true,
+          "ok": true,
+          "before": 2,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 9.295200000000165,
+          "type": "castAbility",
+          "slot": 0,
+          "lane": 0,
+          "owned": false,
+          "ok": true,
+          "before": 2,
+          "after": 2,
+          "reason": null
+        },
+        {
+          "t": 10.615200000000137,
+          "type": "castAbility",
+          "slot": 1,
+          "lane": 0,
+          "owned": false,
+          "ok": true,
+          "before": 2,
+          "after": 2,
+          "reason": null
+        },
+        {
+          "t": 13.73520000000007,
+          "type": "playCard",
+          "choice": "defend",
+          "lane": 1,
+          "owned": true,
+          "ok": true,
+          "before": 3,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 18.575199999999967,
+          "type": "playCard",
+          "choice": "defend",
+          "lane": 1,
+          "owned": true,
+          "ok": true,
+          "before": 2,
+          "after": 0,
+          "reason": null
+        }
+      ],
+      "waveChanges": 0,
+      "errors": 0
+    },
+    "ninefair-v3-low/flag": {
+      "sha": "5f11ee98d4519d43a46b8df90bee6265b993506f764ac3de39b0986e0d9ada23",
+      "width": 740,
+      "low": true,
+      "t": 48.446,
+      "result": true,
+      "why": "SANCAK HÂKİMİYETİ KAZANILDI · 90 puana önce ulaştın.",
+      "flag": {
+        "cap": [
+          -1,
+          1,
+          1
+        ],
+        "owner": [
+          "enemy",
+          "ally",
+          "ally"
+        ],
+        "score": {
+          "ally": 90.03999999999354,
+          "enemy": 38.51999999999931
+        },
+        "captures": {
+          "ally": 3,
+          "enemy": 2
+        },
+        "done": true
+      },
+      "fair": {
+        "deckA": [
+          "afn_kar_fenercisi",
+          "af37_orman_okcu",
+          "af37_cuce_savasci",
+          "af37_iskelet_kalkanli",
+          "afn_toprak_yarici",
+          "afn_kapi_ustasi",
+          "afn_el_arabali_topcu",
+          "afn_bulut_dalgici",
+          "af37_kesifci",
+          "af37_isik_sifacisi",
+          "afn_gece_yirticisi",
+          "mage"
+        ],
+        "deckB": [
+          "afn_kar_fenercisi",
+          "af37_orman_okcu",
+          "af37_cuce_savasci",
+          "af37_iskelet_kalkanli",
+          "afn_toprak_yarici",
+          "afn_kapi_ustasi",
+          "afn_el_arabali_topcu",
+          "afn_bulut_dalgici",
+          "af37_kesifci",
+          "af37_isik_sifacisi",
+          "afn_gece_yirticisi",
+          "mage"
+        ],
+        "hand": 5,
+        "foeKeys": [
+          "portals",
+          "portalMax"
+        ],
+        "deny": {
+          "ok": false,
+          "code": "rejected",
+          "msg": "enerji yetersiz",
+          "commandId": "L-mxcmmbuo-d3n4t9#1"
+        },
+        "denyBad": {
+          "ok": false,
+          "code": "rejected",
+          "msg": "kart elde değil",
+          "commandId": "L-mxcmmbuo-d3n4t9#2"
+        },
+        "rejectInvisible": false,
+        "decision": {
+          "type": "playCard",
+          "cardId": "b11",
+          "lane": 0,
+          "x": 0.63,
+          "mode": "attack"
+        },
+        "label": "BOT · SAELİTH"
+      },
+      "bot": [
+        {
+          "t": 0.24610000000037327,
+          "type": "playCard",
+          "lane": 1,
+          "owned": true,
+          "ok": false,
+          "before": 0,
+          "after": 0,
+          "reason": "enerji yetersiz"
+        },
+        {
+          "t": 0.24610000000037327,
+          "type": "playCard",
+          "lane": 1,
+          "owned": false,
+          "ok": false,
+          "before": 2,
+          "after": 2,
+          "reason": "kart elde değil"
+        },
+        {
+          "t": 0.8061000000003734,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 0,
+          "owned": true,
+          "ok": true,
+          "before": 2,
+          "after": 1,
+          "reason": null
+        },
+        {
+          "t": 4.486100000000376,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 0,
+          "owned": true,
+          "ok": true,
+          "before": 2,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 7.406100000000379,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 0,
+          "owned": true,
+          "ok": true,
+          "before": 2,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 10.806100000000319,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 0,
+          "owned": true,
+          "ok": true,
+          "before": 2,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 16.92610000000019,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 0,
+          "owned": true,
+          "ok": true,
+          "before": 3,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 21.1661000000001,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 0,
+          "owned": true,
+          "ok": true,
+          "before": 3,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 26.446099999999987,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 0,
+          "owned": true,
+          "ok": true,
+          "before": 3,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 30.726099999999896,
+          "type": "playCard",
+          "choice": "defend",
+          "lane": 0,
+          "owned": true,
+          "ok": true,
+          "before": 3,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 35.486099999999794,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 0,
+          "owned": true,
+          "ok": true,
+          "before": 2,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 40.32609999999969,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 0,
+          "owned": true,
+          "ok": true,
+          "before": 3,
+          "after": 1,
+          "reason": null
+        },
+        {
+          "t": 43.12609999999963,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 0,
+          "owned": true,
+          "ok": true,
+          "before": 3,
+          "after": 0,
+          "reason": null
+        },
+        {
+          "t": 47.72609999999953,
+          "type": "playCard",
+          "choice": "attack",
+          "lane": 0,
+          "owned": true,
+          "ok": true,
+          "before": 3,
+          "after": 0,
+          "reason": null
+        }
+      ],
+      "waveChanges": 0,
+      "errors": 0
+    }
+  },
+  "boss": [
+    {
+      "mode": "arena",
+      "lv": 1,
+      "engine": "arena",
+      "kind": "ranked",
+      "playing": true,
+      "pending": false,
+      "guard": false,
+      "born": 0,
+      "key": null,
+      "afterPending": false,
+      "twice": false,
+      "active": false,
+      "damaged": false,
+      "secondPhase": null,
+      "errors": 0,
+      "lastError": null
+    },
+    {
+      "mode": "flag",
+      "lv": 1,
+      "engine": "flag",
+      "kind": "flag",
+      "playing": true,
+      "pending": false,
+      "guard": false,
+      "born": 0,
+      "key": null,
+      "afterPending": false,
+      "twice": false,
+      "active": false,
+      "damaged": false,
+      "secondPhase": null,
+      "errors": 0,
+      "lastError": null
+    },
+    {
+      "mode": "colossus",
+      "lv": 1,
+      "engine": "boss",
+      "kind": "boss",
+      "playing": true,
+      "pending": true,
+      "guard": false,
+      "born": 1,
+      "key": "colossus.stone_golem",
+      "afterPending": false,
+      "twice": false,
+      "active": true,
+      "damaged": true,
+      "secondPhase": 2,
+      "errors": 0,
+      "lastError": null
+    },
+    {
+      "mode": "echo",
+      "lv": 1,
+      "engine": "echo",
+      "kind": "echo",
+      "playing": true,
+      "pending": false,
+      "guard": false,
+      "born": 1,
+      "key": "af37_kizil_sovalye",
+      "afterPending": false,
+      "twice": false,
+      "active": true,
+      "damaged": true,
+      "secondPhase": null,
+      "errors": 0,
+      "lastError": null
+    },
+    {
+      "mode": "tower",
+      "lv": 5,
+      "engine": "tower",
+      "kind": "tower",
+      "playing": true,
+      "pending": true,
+      "guard": true,
+      "born": 1,
+      "key": "boss.ancient_giant",
+      "afterPending": false,
+      "twice": false,
+      "active": true,
+      "damaged": true,
+      "secondPhase": 2,
+      "errors": 0,
+      "lastError": null
+    },
+    {
+      "mode": "campaign",
+      "lv": 10,
+      "engine": "campaign",
+      "kind": "campaign",
+      "playing": true,
+      "pending": true,
+      "guard": false,
+      "born": 1,
+      "key": "boss.ancient_giant",
+      "afterPending": false,
+      "twice": false,
+      "active": true,
+      "damaged": true,
+      "secondPhase": 2,
+      "errors": 0,
+      "lastError": null
+    },
+    {
+      "mode": "sky",
+      "lv": 5,
+      "engine": "sky",
+      "kind": "sky",
+      "playing": true,
+      "pending": true,
+      "guard": true,
+      "born": 1,
+      "key": "boss.storm_dragon",
+      "afterPending": false,
+      "twice": false,
+      "active": true,
+      "damaged": true,
+      "secondPhase": 2,
+      "errors": 0,
+      "lastError": null
+    },
+    {
+      "mode": "dark",
+      "lv": 1,
+      "engine": "duel",
+      "kind": "dark",
+      "playing": true,
+      "pending": true,
+      "guard": false,
+      "born": 1,
+      "key": "afp263:boss_kullerin_hukumdari",
+      "afterPending": false,
+      "twice": false,
+      "active": true,
+      "damaged": true,
+      "secondPhase": 2,
+      "errors": 0,
+      "lastError": null
+    },
+    {
+      "mode": "secret",
+      "lv": 1,
+      "engine": "duel",
+      "kind": "secret",
+      "playing": true,
+      "pending": false,
+      "guard": false,
+      "born": 0,
+      "key": null,
+      "afterPending": false,
+      "twice": false,
+      "active": false,
+      "damaged": false,
+      "secondPhase": null,
+      "errors": 0,
+      "lastError": null
+    }
+  ]
+}
