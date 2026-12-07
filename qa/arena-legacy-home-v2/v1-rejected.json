@@ -1,0 +1,147 @@
+{
+  "run": 47796879552,
+  "commit": "e75e8bee0c3688d3598f250e8ee7cde342649441",
+  "rows": [
+    {
+      "profile": "arena-legacy-home-base-low",
+      "game_sha256": "eb8c33ed20e50ef01ac65431a21b3ae9b1036fdb16db80757f10719b1c5a1433",
+      "qa_sha256": "0fd6fd53143cbf523333ecb7e927cf30c69350b19a7db59d07172f12c12e9e06",
+      "crc_verified": true,
+      "archive_sha256": "253340f36ca1a8fc9e14b67bff03b749bd440e7040cd00d76772dca4e5243e0b",
+      "home": {
+        "world": [
+          800,
+          360
+        ],
+        "mount": [
+          0,
+          0
+        ],
+        "frame": [
+          0,
+          0
+        ]
+      },
+      "webview": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86_64 Build/RSR1.240422.006; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36",
+      "inset": false,
+      "dvh": false,
+      "ftue": "off",
+      "backdrop": {
+        "complete": true,
+        "width": 1536
+      },
+      "errors": 0,
+      "screenshots": {
+        "last.png": "5148361e8d742d7b0adbf5a7d57e88a49809df909095ded46f217aca63c483d9",
+        "webview-home.png": "7be415c66f12e0668aed714876cde3c79e99ea1e3d415c853f0257b20b51e6f2",
+        "clip.mp4": "cdd14e4bac6f2501e63cd64bc9120cbfda5f7da03d7d1d44c0303d3f2e1a7558"
+      }
+    },
+    {
+      "profile": "arena-legacy-home-base-normal",
+      "game_sha256": "eb8c33ed20e50ef01ac65431a21b3ae9b1036fdb16db80757f10719b1c5a1433",
+      "qa_sha256": "0fd6fd53143cbf523333ecb7e927cf30c69350b19a7db59d07172f12c12e9e06",
+      "crc_verified": true,
+      "archive_sha256": "4f36091ae7a23a7ee928e9014e1b2af284a141f38698450dc95cb52ebd83d81d",
+      "home": {
+        "world": [
+          740,
+          360
+        ],
+        "mount": [
+          0,
+          0
+        ],
+        "frame": [
+          0,
+          0
+        ]
+      },
+      "webview": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86_64 Build/RSR1.240422.006; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36",
+      "inset": false,
+      "dvh": false,
+      "ftue": "stock",
+      "backdrop": {
+        "complete": true,
+        "width": 1536
+      },
+      "errors": 0,
+      "screenshots": {
+        "last.png": "0839af5d6bb17d77d0d6d2732ef8f229b59238e7e069f54b6b90a6011c006d5a",
+        "webview-home.png": "3c3a4875590944984243e708128f52ba5ef838a5a4c5b68fe69eafdf2d2164d1",
+        "clip.mp4": "898908b6385c8502a9804c63447b0f751daa35b2bfcafd4570c670376af71e5d"
+      }
+    },
+    {
+      "profile": "arena-legacy-home-candidate-low",
+      "game_sha256": "2fc24c8c1a236ae5e49f0a182ba871840b8e7ff7946df0ee633c963a870d3d31",
+      "qa_sha256": "cafe89c101e732e22ac497f51d039f31dfbb60dcdddd3190ad44c2c4991cf4e7",
+      "crc_verified": true,
+      "archive_sha256": "fa648f6a80bf1178669419af9145f72dbeb8c6b484c5e230333effb9e5c66e8e",
+      "home": {
+        "world": [
+          800,
+          360
+        ],
+        "mount": [
+          800,
+          360
+        ],
+        "frame": [
+          800,
+          360
+        ]
+      },
+      "webview": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86_64 Build/RSR1.240422.006; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36",
+      "inset": false,
+      "dvh": false,
+      "ftue": "off",
+      "backdrop": {
+        "complete": true,
+        "width": 1536
+      },
+      "errors": 0,
+      "screenshots": {
+        "last.png": "9ae81ef1c3f212a3b0648b4978f98e15c3aee8854ff03eb66635cea4630f671b",
+        "webview-home.png": "d4b07ad5476f987c64099c54151ec0e2960a31e57dd953be43bd719a2e0bb854",
+        "clip.mp4": "1f19068e99372797eceb95ab8b8652fd4f73935782a5fde1aa96d5eb247ec761"
+      }
+    },
+    {
+      "profile": "arena-legacy-home-candidate-normal",
+      "game_sha256": "2fc24c8c1a236ae5e49f0a182ba871840b8e7ff7946df0ee633c963a870d3d31",
+      "qa_sha256": "cafe89c101e732e22ac497f51d039f31dfbb60dcdddd3190ad44c2c4991cf4e7",
+      "crc_verified": true,
+      "archive_sha256": "68dcd133136e460c333dd48263f899efd77c85e803fdee0f25516fbc45ff1d08",
+      "home": {
+        "world": [
+          740,
+          360
+        ],
+        "mount": [
+          740,
+          360
+        ],
+        "frame": [
+          740,
+          360
+        ]
+      },
+      "webview": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86_64 Build/RSR1.240422.006; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36",
+      "inset": false,
+      "dvh": false,
+      "ftue": "stock",
+      "backdrop": {
+        "complete": true,
+        "width": 1536
+      },
+      "errors": 0,
+      "screenshots": {
+        "last.png": "84cbb6be47d3429bf7da9fb870a1805da6e988a1f8ab4047c78be08d7ad0abe2",
+        "webview-home.png": "664437e0eeb8c54cd98dc3490ba24f95886d6ed6d80a34e4b3a41ee12a918045",
+        "clip.mp4": "320a4a1f1b88d82f3c34732308f62da2fa8ee89b5878c582b5db2d7ca4c73245"
+      }
+    }
+  ],
+  "visual_decision": "Rejected despite 4 green jobs: UI mounts recovered on both 740 and 800 px layouts, but top/dock/mode controls overlap near top on real native screenshots. Source has remaining multi-value inset and cqw/cqh declarations unsupported in WebView 83. Do not package V1."
+}
