@@ -1,0 +1,455 @@
+{
+  "run": 47819155943,
+  "artifact": 16060431305,
+  "sha256": "6f85def2ff733e72debe38efb1210917c4df4d830ae982d356334522d932a9a3",
+  "artifact_zip_verified": true,
+  "trace_processor": "59.1",
+  "method": "Use largest WebViewFunctor::drawGl on app RenderThread near worst reported rAF gap; match-start bracket is CDP request to reply widened by half host clock-anchor round trip and 25 ms measurement allowance. Bounds are conditional on the anchor model, not exact display timings. Thread states describe the native slice, not the entire rAF interval.",
+  "records": [
+    {
+      "trial": "1/base",
+      "js_gap_ms": 1466.7,
+      "gap_from_start_ms": 8264.8,
+      "initial_paint_ms": 215.3,
+      "anchor_rtt_ms": 46,
+      "cdp_request_to_reply_ms": 340,
+      "native_draw_gl_ms": 1533.42,
+      "bounded_overlap_ms_min": 1064.4,
+      "bounded_overlap_ms_max": 1466.7,
+      "native_start_from_match_request_ms": 8183.78,
+      "max_native_nested": [],
+      "thread_states_over_native_slice": [
+        {
+          "thread": "CrRendererMain",
+          "utid": 27,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "S",
+          "ms": 1437.31
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 27,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "R+",
+          "ms": 37.21
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 27,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "Running",
+          "ms": 32.7
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 27,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "R",
+          "ms": 26.2
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 60,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "Running",
+          "ms": 1468.66
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 60,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "R+",
+          "ms": 54.39
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 60,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "S",
+          "ms": 6.61
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 60,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "R",
+          "ms": 3.76
+        }
+      ]
+    },
+    {
+      "trial": "1/candidate",
+      "js_gap_ms": 1100,
+      "gap_from_start_ms": 1812.8,
+      "initial_paint_ms": 191.9,
+      "anchor_rtt_ms": 31,
+      "cdp_request_to_reply_ms": 313,
+      "native_draw_gl_ms": 1145.7,
+      "bounded_overlap_ms_min": 742.7,
+      "bounded_overlap_ms_max": 1100,
+      "native_start_from_match_request_ms": 1763.31,
+      "max_native_nested": [],
+      "thread_states_over_native_slice": [
+        {
+          "thread": "CrRendererMain",
+          "utid": 42,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "S",
+          "ms": 1033.23
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 42,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "R",
+          "ms": 44.83
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 42,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "Running",
+          "ms": 39.53
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 42,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "R+",
+          "ms": 28.11
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 104,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "S",
+          "ms": 1035.39
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 104,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "Running",
+          "ms": 97.82
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 104,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "R+",
+          "ms": 11.57
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 104,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "R",
+          "ms": 0.92
+        }
+      ]
+    },
+    {
+      "trial": "2/base",
+      "js_gap_ms": 1466.7,
+      "gap_from_start_ms": 558.7,
+      "initial_paint_ms": 187.9,
+      "anchor_rtt_ms": 21,
+      "cdp_request_to_reply_ms": 313,
+      "native_draw_gl_ms": 1650.22,
+      "bounded_overlap_ms_min": 1117.41,
+      "bounded_overlap_ms_max": 1466.7,
+      "native_start_from_match_request_ms": 374.39,
+      "max_native_nested": [],
+      "thread_states_over_native_slice": [
+        {
+          "thread": "CrRendererMain",
+          "utid": 22,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "S",
+          "ms": 1292
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 22,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "R",
+          "ms": 216.86
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 22,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "Running",
+          "ms": 82.5
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 22,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "R+",
+          "ms": 58.43
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 22,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "D",
+          "ms": 0.43
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 77,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "S",
+          "ms": 899.98
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 77,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "Running",
+          "ms": 728.1
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 77,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "R+",
+          "ms": 19.75
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 77,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "R",
+          "ms": 2.4
+        }
+      ]
+    },
+    {
+      "trial": "2/candidate",
+      "js_gap_ms": 1883.3,
+      "gap_from_start_ms": 8086.1,
+      "initial_paint_ms": 186,
+      "anchor_rtt_ms": 20,
+      "cdp_request_to_reply_ms": 307,
+      "native_draw_gl_ms": 2067.27,
+      "bounded_overlap_ms_min": 1548.15,
+      "bounded_overlap_ms_max": 1883.3,
+      "native_start_from_match_request_ms": 7908.98,
+      "max_native_nested": [],
+      "thread_states_over_native_slice": [
+        {
+          "thread": "CrRendererMain",
+          "utid": 50,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "S",
+          "ms": 1762.28
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 50,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "R",
+          "ms": 132.11
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 50,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "Running",
+          "ms": 81.82
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 50,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "R+",
+          "ms": 50.91
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 50,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "D",
+          "ms": 40.16
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 78,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "Running",
+          "ms": 2034.03
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 78,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "R+",
+          "ms": 21.5
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 78,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "S",
+          "ms": 6.63
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 78,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "R",
+          "ms": 5.11
+        }
+      ]
+    },
+    {
+      "trial": "3/base",
+      "js_gap_ms": 1916.7,
+      "gap_from_start_ms": 8728.8,
+      "initial_paint_ms": 231.1,
+      "anchor_rtt_ms": 19,
+      "cdp_request_to_reply_ms": 355,
+      "native_draw_gl_ms": 1931.79,
+      "bounded_overlap_ms_min": 1527.78,
+      "bounded_overlap_ms_max": 1916.7,
+      "native_start_from_match_request_ms": 8714.29,
+      "max_native_nested": [],
+      "thread_states_over_native_slice": [
+        {
+          "thread": "CrRendererMain",
+          "utid": 10,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "S",
+          "ms": 1729.26
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 10,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "R",
+          "ms": 100.56
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 10,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "R+",
+          "ms": 56.73
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 10,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "Running",
+          "ms": 45.23
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 59,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "Running",
+          "ms": 1762.64
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 59,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "S",
+          "ms": 141.7
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 59,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "R+",
+          "ms": 25.94
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 59,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "R",
+          "ms": 1.51
+        }
+      ]
+    },
+    {
+      "trial": "3/candidate",
+      "js_gap_ms": 1433.3,
+      "gap_from_start_ms": 7940.3,
+      "initial_paint_ms": 197,
+      "anchor_rtt_ms": 19,
+      "cdp_request_to_reply_ms": 329,
+      "native_draw_gl_ms": 1446.8,
+      "bounded_overlap_ms_min": 1071.8,
+      "bounded_overlap_ms_max": 1433.3,
+      "native_start_from_match_request_ms": 7928.81,
+      "max_native_nested": [],
+      "thread_states_over_native_slice": [
+        {
+          "thread": "CrRendererMain",
+          "utid": 8,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "S",
+          "ms": 1406.9
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 8,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "Running",
+          "ms": 27.4
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 8,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "R",
+          "ms": 7.91
+        },
+        {
+          "thread": "CrRendererMain",
+          "utid": 8,
+          "process": "com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0",
+          "state": "R+",
+          "ms": 4.58
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 28,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "Running",
+          "ms": 1287.98
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 28,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "S",
+          "ms": 150.25
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 28,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "R+",
+          "ms": 7.92
+        },
+        {
+          "thread": "RenderThread",
+          "utid": 28,
+          "process": "com.arenaforgepro.game.v315test",
+          "state": "R",
+          "ms": 0.65
+        }
+      ]
+    }
+  ],
+  "decision": "Android WebView composition strongly correlated in all six on API30 emulator, JavaScript renderer mostly sleeping during matched native slice; no sole cause, physical-device result, or V315 gameplay change established.",
+  "references": [
+    "https://perfetto.dev/docs/data-sources/cpu-scheduling",
+    "https://developer.android.com/develop/ui/views/layout/webapps/trace-webview"
+  ]
+}
