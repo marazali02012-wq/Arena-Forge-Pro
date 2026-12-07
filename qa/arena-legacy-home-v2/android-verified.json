@@ -1,0 +1,250 @@
+{
+  "run": 47798306412,
+  "scope": "Native WebView 83 Android API30, isolated disconnected debug. Visual PNG review: both candidate homes visible, top resources, middle arena cards and lower dock do not overlap, arena center hit-tests to correct button. Native candidate does not prove normal network queue, real phone, publish eligibility or combat FPS.",
+  "records": [
+    {
+      "profile": "arena-legacy-home-v2-base-low",
+      "sha": "eb8c33ed20e50ef01ac65431a21b3ae9b1036fdb16db80757f10719b1c5a1433",
+      "qa_sha": "0fd6fd53143cbf523333ecb7e927cf30c69350b19a7db59d07172f12c12e9e06",
+      "archive_sha256": "ed87c63fecc03a2e1841b31cf8d4af8f7fdb1e2dfffa929fc60928a82649cc2e",
+      "desktop_sizes": {
+        "world": [
+          800,
+          360
+        ],
+        "mount": [
+          0,
+          0
+        ],
+        "frame": [
+          0,
+          0
+        ]
+      },
+      "bars": {
+        "top": {
+          "x": 0,
+          "y": 0,
+          "right": 110.75,
+          "bottom": 0,
+          "width": 110.75,
+          "height": 0
+        },
+        "modes": {
+          "x": 0,
+          "y": 0,
+          "right": 87.625,
+          "bottom": 0,
+          "width": 87.625,
+          "height": 0
+        },
+        "dock": {
+          "x": 0,
+          "y": 0,
+          "right": 97.9375,
+          "bottom": 0,
+          "width": 97.9375,
+          "height": 0
+        },
+        "arena": {
+          "x": 51.5625,
+          "y": -0.14000000059604645,
+          "right": 63.5625,
+          "bottom": 2.140000209212303,
+          "width": 12,
+          "height": 2.2800002098083496
+        },
+        "arenaHit": false
+      },
+      "webview": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86_64 Build/RSR1.240422.006; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36",
+      "screenshots": {
+        "last.png": "5148361e8d742d7b0adbf5a7d57e88a49809df909095ded46f217aca63c483d9",
+        "clip.mp4": "8b5282bf6e193aedaa2b2667c3b3002c5dd83052e83adddb23d50e8a489be6d1"
+      },
+      "errors": 0
+    },
+    {
+      "profile": "arena-legacy-home-v2-base-normal",
+      "sha": "eb8c33ed20e50ef01ac65431a21b3ae9b1036fdb16db80757f10719b1c5a1433",
+      "qa_sha": "0fd6fd53143cbf523333ecb7e927cf30c69350b19a7db59d07172f12c12e9e06",
+      "archive_sha256": "1a5acf9f2185c1e40dc48fc681fe7dc7fb2973482b6b4b8c6da298364c89de90",
+      "desktop_sizes": {
+        "world": [
+          740,
+          360
+        ],
+        "mount": [
+          0,
+          0
+        ],
+        "frame": [
+          0,
+          0
+        ]
+      },
+      "bars": {
+        "top": {
+          "x": 0,
+          "y": 0,
+          "right": 107.375,
+          "bottom": 0,
+          "width": 107.375,
+          "height": 0
+        },
+        "modes": {
+          "x": 0,
+          "y": 0,
+          "right": 81.0625,
+          "bottom": 0,
+          "width": 81.0625,
+          "height": 0
+        },
+        "dock": {
+          "x": 0,
+          "y": 0,
+          "right": 95.984375,
+          "bottom": 0,
+          "width": 95.984375,
+          "height": 0
+        },
+        "arena": {
+          "x": 50.390625,
+          "y": -0.14000000059604645,
+          "right": 62.390625,
+          "bottom": 2.140000209212303,
+          "width": 12,
+          "height": 2.2800002098083496
+        },
+        "arenaHit": false
+      },
+      "webview": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86_64 Build/RSR1.240422.006; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36",
+      "screenshots": {
+        "last.png": "0839af5d6bb17d77d0d6d2732ef8f229b59238e7e069f54b6b90a6011c006d5a",
+        "clip.mp4": "2114fafa6dffbe5b081884a5c1e73cae7c68b003a75f71f966be1b2c263df755"
+      },
+      "errors": 0
+    },
+    {
+      "profile": "arena-legacy-home-v2-candidate-low",
+      "sha": "12f2e25129c887c684d8fd5de0bd23fe2ff74d0afa506973efb77b02300efc7c",
+      "qa_sha": "10ef89444902cd6dfee283b810f1bc5acbb062559d94989041c78dad01540839",
+      "archive_sha256": "78d45d950b0975e803c5f355f8feb6b8df73621b903b2c63f1138e9b2a7ec73d",
+      "desktop_sizes": {
+        "world": [
+          800,
+          360
+        ],
+        "mount": [
+          800,
+          360
+        ],
+        "frame": [
+          800,
+          360
+        ]
+      },
+      "bars": {
+        "top": {
+          "x": 12.390625,
+          "y": 3.59375,
+          "right": 792,
+          "bottom": 42.828125,
+          "width": 779.609375,
+          "height": 39.234375
+        },
+        "modes": {
+          "x": 17.4375,
+          "y": 235.4375,
+          "right": 782.5625,
+          "bottom": 305.984375,
+          "width": 765.125,
+          "height": 70.546875
+        },
+        "dock": {
+          "x": 13.59375,
+          "y": 313.578125,
+          "right": 787.203125,
+          "bottom": 352.625,
+          "width": 773.609375,
+          "height": 39.046875
+        },
+        "arena": {
+          "x": 330.875,
+          "y": 310.8448486328125,
+          "right": 560.34375,
+          "bottom": 355.3582763671875,
+          "width": 229.46875,
+          "height": 44.513427734375
+        },
+        "arenaHit": true
+      },
+      "webview": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86_64 Build/RSR1.240422.006; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36",
+      "screenshots": {
+        "last.png": "047f152c1f05cd8fdb95ef49a715bd13ae8110c24351e0be99b7a67d22b7c2f0",
+        "clip.mp4": "d82cba119ac3320a966af3fce0f952b8a7aeefaac949e1e4a342b88ffe76f424"
+      },
+      "errors": 0
+    },
+    {
+      "profile": "arena-legacy-home-v2-candidate-normal",
+      "sha": "12f2e25129c887c684d8fd5de0bd23fe2ff74d0afa506973efb77b02300efc7c",
+      "qa_sha": "10ef89444902cd6dfee283b810f1bc5acbb062559d94989041c78dad01540839",
+      "archive_sha256": "ee47a3fce5bab410e64b0ddbc7bd24ce6437391200b2f753f4f79d782137b401",
+      "desktop_sizes": {
+        "world": [
+          740,
+          360
+        ],
+        "mount": [
+          740,
+          360
+        ],
+        "frame": [
+          740,
+          360
+        ]
+      },
+      "bars": {
+        "top": {
+          "x": 11.46875,
+          "y": 3.59375,
+          "right": 732.609375,
+          "bottom": 42.828125,
+          "width": 721.140625,
+          "height": 39.234375
+        },
+        "modes": {
+          "x": 16.125,
+          "y": 235.4375,
+          "right": 723.875,
+          "bottom": 305.984375,
+          "width": 707.75,
+          "height": 70.546875
+        },
+        "dock": {
+          "x": 12.578125,
+          "y": 313.578125,
+          "right": 728.171875,
+          "bottom": 352.625,
+          "width": 715.59375,
+          "height": 39.046875
+        },
+        "arena": {
+          "x": 306.0625,
+          "y": 310.8448486328125,
+          "right": 518.328125,
+          "bottom": 355.3582763671875,
+          "width": 212.265625,
+          "height": 44.513427734375
+        },
+        "arenaHit": true
+      },
+      "webview": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86_64 Build/RSR1.240422.006; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36",
+      "screenshots": {
+        "last.png": "389cd094a7f0e48f9ddbaa3c20d1e3e6e692c715ce869d14dc3aaae4aa738f99",
+        "clip.mp4": "b4ae6bf09c2150f37d30d3c778b78bc2f6e68d14e0605994c5e4986c19e2b91f"
+      },
+      "errors": 0
+    }
+  ]
+}
