@@ -18,7 +18,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - uses: android-actions/setup-android@v3
       - name: Reconstruct exact candidate
         run: |
           set -euo pipefail
@@ -35,10 +34,11 @@ jobs:
           python3 tools/set-version.py 311
           python3 tools/set-version.py 311 --check
           echo '0b60e2b63dbcc4a20df49a461c2c8c3936ce7c026856249c8e6d0aae94b68adf  app/src/main/assets/www/index.html' | sha256sum -c
+      - name: Install verified Android SDK
+        run: bash packaging/v310-android/setup-sdk.sh build
       - name: Build separate APK and unsigned AAB
         run: |
           set -euo pipefail
-          sdkmanager 'platforms;android-36' 'build-tools;36.0.0'
           bash gradlew --no-daemon :app:assembleDebug :app:bundleRelease
           mkdir -p dist/apk dist/aab
           cp app/build/outputs/apk/debug/app-debug.apk dist/apk/ArenaForgePro_V311_TEST.apk
@@ -53,7 +53,9 @@ jobs:
           unzip -tq "$AAB"
           unzip -p "$APK" assets/www/index.html | cmp - app/src/main/assets/www/index.html
           unzip -p "$AAB" base/assets/www/index.html | cmp - app/src/main/assets/www/index.html
-          "$SDK/aapt" dump badging "$APK" | grep -E "^package: name='com\.arenaforgepro\.game\.v311test' versionCode='311'"
+          "$SDK/aapt2" dump badging "$APK" > /tmp/v311/apk.txt
+          grep -F "application-label:'Arena Forge Pro V311 Test'" /tmp/v311/apk.txt
+          grep -E "^package: name='com\.arenaforgepro\.game\.v311test' versionCode='311'" /tmp/v311/apk.txt
           "$SDK/zipalign" -c -P 16 4 "$APK"
           "$SDK/apksigner" verify "$APK"
           curl -fL --retry 3 https://github.com/google/bundletool/releases/download/1.18.2/bundletool-all-1.18.2.jar -o /tmp/v311/bundletool.jar
@@ -62,6 +64,24 @@ jobs:
           java -jar /tmp/v311/bundletool.jar dump manifest --bundle="$AAB" --module=base >dist/aab/manifest.xml
           grep -F 'package="com.arenaforgepro.game"' dist/aab/manifest.xml
           grep -F 'android:versionCode="311"' dist/aab/manifest.xml
+          grep -F 'android:targetSdkVersion="36"' dist/aab/manifest.xml
+          grep -F 'android:scheme="com.arenaforgepro.game"' dist/aab/manifest.xml
+          if unzip -Z1 "$AAB" | grep -Ei '^META-INF/.*\.(RSA|DSA|EC|SF)
+          (cd dist/apk && sha256sum *.apk >SHA256SUMS.txt)
+          (cd dist/aab && sha256sum *.aab >SHA256SUMS.txt)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ArenaForgePro-V311-IMZASIZ-AAB
+          path: dist/aab/
+          if-no-files-found: error
+          compression-level: 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ArenaForgePro-V311-TEST-APK
+          path: dist/apk/
+          if-no-files-found: error
+          compression-level: 0
+; then exit 1; fi
           (cd dist/apk && sha256sum *.apk >SHA256SUMS.txt)
           (cd dist/aab && sha256sum *.aab >SHA256SUMS.txt)
       - uses: actions/upload-artifact@v4

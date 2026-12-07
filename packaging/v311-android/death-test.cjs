@@ -46,6 +46,21 @@ window.af310SwordDeathQA=(()=>{
       fallen:fallenUnits.filter(f=>f.team===g.team&&f.lane===g.lane).map(f=>({heroType:f.heroType,kind:f.ref?.kind,life:f.life,max:f.max,facing:f.facingDir})),
       errors:(window.__arenaForgeTickErrors||0)-g.errors};
   },
+  fallback(){
+   stop();const old=drawAF342ArenaArt;drawAF342ArenaArt=()=>false;
+   battlefieldCacheCanvas=null;battlefieldCacheKey='';window.__AFPBattleSceneFrameReady=false;
+   stage.classList.add('afp-entry-wait');
+   try{draw(0);const css=getComputedStyle(canvas);return {ready:window.__AFPBattleSceneFrameReady,visibility:css.visibility,opacity:css.opacity,opaque:ctx.getImageData(Math.round(canvas.width*.25),Math.round(canvas.height*.1),1,1).data[3]};}
+   finally{drawAF342ArenaArt=old;}
+  },
+  stress(){
+   stop();units=[];fallenUnits=[];elapsed=30;draw(0);AFX.clear();
+   const id='af37_kilicli_asker',stats=heroStats(id),a=af214SpawnSquad(id,'ally',0,[.38],stats,stats.level)[0];
+   const victims=Array.from({length:30},(_,i)=>af214SpawnSquad(id,'enemy',i%3,[.46+i*.012],stats,stats.level)[0]);
+   units=[a,...victims];draw(0);AFX.clear();AFX.draw(0);elapsed+=1;AFX.draw(0);
+   for(const u of victims)AFX.hit(a,u,false);
+   return {...AFX.stats(),unitCount:units.length,low:LOW_POWER_DEVICE};
+  },
   end(){stop();g=null;playing=false;}
  };
 })();
@@ -66,6 +81,14 @@ async function main(){
   await page.waitForFunction(()=>window.afp309BootReady===true&&!!window.af310SwordDeathQA,{},{timeout:90000});
   const guest=page.locator('button[data-act="guest"]').first();await guest.waitFor({state:'visible'});await guest.click();await guest.waitFor({state:'hidden'});
   await page.evaluate(()=>window.af310SwordDeathQA.begin());await page.waitForFunction(()=>window.af310SwordDeathQA.ready(),{},{timeout:60000});
+  const checks={fallback:await page.evaluate(()=>window.af310SwordDeathQA.fallback()),
+                stress:await page.evaluate(()=>window.af310SwordDeathQA.stress())};
+  console.log(JSON.stringify(checks));fs.writeFileSync(path.join(out,'extra.json'),JSON.stringify(checks,null,2));
+  assert.equal(checks.fallback.opaque,255);
+  if(process.env.EXPECT_GRAVE==='1'){
+    assert.equal(checks.fallback.visibility,'visible');assert.equal(checks.fallback.ready,true);
+    assert.ok(checks.stress.active<= (checks.stress.low?3:6)&&checks.stress.active>0);
+  }
   for(const [width,lane] of [[740,0],[740,1],[740,2],[800,1]]){
    await page.setViewportSize({width,height:360});
    for(const team of ['ally','enemy']){
