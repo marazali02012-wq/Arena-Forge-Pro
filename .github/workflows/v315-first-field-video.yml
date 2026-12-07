@@ -35,7 +35,7 @@ jobs:
           gsha=5b349c25ea66fa10a1c2674cc894f0e33e772df7be889b282749c6bc5f838230
           if [[ "${{ matrix.variant }}" == "candidate" ]]; then
             gsha="$(python3 qa/v315-entry/apply.py "$game" "$RUNNER_TEMP/candidate.html")"
-            test "$gsha" = 78ab0141c57e1d4ae0d60c24432bac1357a578cbbe9e2668c764e88655db93de
+            test "$gsha" = 109c5cd7d338494d105b4822da9a573886b606b9e163f1967a9a417a948c5fd2
             game="$RUNNER_TEMP/candidate.html"
           fi
           python3 qa/native-battle/enable-debug.py app/src/main/java/com/arenaforgepro/game/GameActivity.java

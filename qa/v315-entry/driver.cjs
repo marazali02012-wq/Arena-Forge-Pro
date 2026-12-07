@@ -49,13 +49,27 @@ async function getTarget(){
   await wait('afEntryWatch.state().playing&&afEntryWatch.state().artSeen',18);
   await wait("!document.getElementById('af332Vs')",18);
   const state=await ev('afEntryWatch.state()');
-  const result={variant,which,host,vs,state,errors};
+  const hud=await ev(`(()=>{
+    function box(el){if(!el)return null;const r=el.getBoundingClientRect(),s=getComputedStyle(el);
+      return {left:r.left,top:r.top,right:r.right,bottom:r.bottom,width:r.width,height:r.height,display:s.display,visibility:s.visibility};}
+    const cards=Array.from(document.querySelectorAll('#battleRoster .battlePick[data-card-id]'));
+    const ready=cards.map(el=>{const b=box(el),hit=document.elementFromPoint(b.left+b.width/2,b.top+b.height/2);return {b,hit:!!hit&&el.contains(hit)};});
+    return {inset:CSS.supports('inset','0px'),viewport:[innerWidth,innerHeight],hud:box(document.getElementById('hud')),
+      header:box(document.getElementById('duelHeader')),skill:box(document.getElementById('skill')),cards:ready};
+  })()`);
+
+  const result={variant,which,host,vs,state,hud,errors};
   fs.writeFileSync(out+'/entry.json',JSON.stringify(result,null,2)+'\n');
   assert(!errors.length&&!state.drawErrors&&!state.engineErrors&&state.artSeen&&state.playing&&state.eventMap==='aftower0'&&state.paintedMap==='aftower0');
   if(variant==='candidate'){
     assert(vs.edges.every(d=>Math.abs(d)<2), 'VS failed to cover all viewport edges');
     const {realArenaArt,vsRemoved,fadeObserved}=state.events;
     assert(Number.isFinite(vsRemoved)&&vsRemoved>=realArenaArt&&!fadeObserved,'VS removal was ahead of art or still faded');
+    const [w,h]=hud.viewport;
+    const visible=b=>!!b&&b.width>8&&b.height>8&&b.left>=-1&&b.top>=-1&&b.right<=w+1&&b.bottom<=h+1&&b.display!=='none'&&b.visibility==='visible';
+    assert(visible(hud.hud)&&hud.hud.width>=w-2&&hud.hud.height>=h-2,'Battle HUD collapsed');
+    assert(visible(hud.header)&&visible(hud.skill)&&hud.cards.length===5&&hud.cards.every(c=>visible(c.b)&&c.hit),'Battle HUD, spell or cards not visible/hit-testable');
+
   }
   console.log('V315_ENTRY_SUMMARY '+JSON.stringify(result));
  }finally{ws.close()}
