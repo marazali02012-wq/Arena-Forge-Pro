@@ -1,0 +1,80 @@
+name: "Arena V315: eşleştirilmiş altı Android maçı"
+on:
+  push:
+    branches: ['experiment/v315-matched-dpr']
+permissions:
+  contents: read
+jobs:
+  native-battle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 42
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify candidate bytes and build isolated QA APK
+        shell: bash
+        run: |
+          bash packaging/v315-play/reconstruct.sh "$RUNNER_TEMP/reconstructed"
+          game="$RUNNER_TEMP/reconstructed/v315-release.html"
+          cp app/src/main/assets/www/index.html "$game"
+          sha256sum -c <<<"5b349c25ea66fa10a1c2674cc894f0e33e772df7be889b282749c6bc5f838230  $game"
+          gsha=5b349c25ea66fa10a1c2674cc894f0e33e772df7be889b282749c6bc5f838230
+          candidate="$RUNNER_TEMP/reconstructed/candidate-low.html"
+          candidate_sha="$(python3 qa/v315-low-resolution/apply.py "$game" "$candidate")"
+          test "$candidate_sha" = d38dcc0c8a00caf84a419e1ba9957bcd83eeeac5793b38555c2a34b23d7cdb7e
+          python3 qa/native-battle/enable-debug.py app/src/main/java/com/arenaforgepro/game/GameActivity.java
+          mkdir -p native-battle-results
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$RUNNER_TEMP/android-sdk}}"
+          sm="$(command -v sdkmanager || true)"
+          if [[ -z "$sm" && -d "$sdk/cmdline-tools" ]]; then
+            sm="$(find "$sdk/cmdline-tools" -path '*/bin/sdkmanager' -type f | sort -V | tail -n 1)"
+          fi
+          if [[ -z "$sm" ]]; then
+            mkdir -p "$sdk/cmdline-tools"
+            curl -fLsS --retry 3 -o "$RUNNER_TEMP/android-tools.zip" https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
+            unzip -q "$RUNNER_TEMP/android-tools.zip" -d "$sdk/cmdline-tools"
+            mv "$sdk/cmdline-tools/cmdline-tools" "$sdk/cmdline-tools/release-tools"
+            sm="$sdk/cmdline-tools/release-tools/bin/sdkmanager"
+          fi
+          export ANDROID_HOME="$sdk" ANDROID_SDK_ROOT="$sdk"
+          set +o pipefail
+          yes | "$sm" --sdk_root="$sdk" --licenses >/dev/null
+          set -o pipefail
+          "$sm" --sdk_root="$sdk" 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools'
+          for variant in base candidate; do
+            input="$game"; expected="$gsha"
+            if [[ "$variant" == candidate ]]; then input="$candidate"; expected="$candidate_sha"; fi
+            native_sha="$(python3 qa/v315-low-resolution/instrument.py "$input" qa/arena-idle-control/probe.js app/src/main/assets/www/index.html "$expected")"
+            printf '%s %s\n' "$expected" "$native_sha" > "native-battle-results/$variant-html-sha.txt"
+            bash gradlew --no-daemon :app:assembleDebug
+            install -m644 app/build/outputs/apk/debug/app-debug.apk "$RUNNER_TEMP/arena-$variant.apk"
+            python3 -c 'import hashlib,sys,zipfile; z=zipfile.ZipFile(sys.argv[1]); assert z.testzip() is None; assert hashlib.sha256(z.read("assets/www/index.html")).hexdigest()==sys.argv[2]' "$RUNNER_TEMP/arena-$variant.apk" "$native_sha"
+          done
+          if [[ -e /dev/kvm ]]; then
+            echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+            sudo udevadm control --reload-rules
+            sudo udevadm trigger --name-match=kvm
+          fi
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          emulator-boot-timeout: 420
+          script: bash qa/v315-matched/pairs.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: arena-v315-matched-dpr
+          path: native-battle-results/
+          if-no-files-found: warn
