@@ -1,0 +1,4 @@
+# Arena Forge Pro V316 imzasız aday
+- Düzeltme ve 180 çevrimdışı maç, dokuz mod: [47936166396](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/47936166396). Odaklı 5/5 de geçti.
+- Android API30/WebView 83.0.4103.106 önce/sonra 740 ve 800, iki takım, üç minyon × iki ölçü. [47936403311](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/47936403311). Altı eşli denemede hasar 100/84/100 iki ölçüde aynı, konum ve tek taş aynı, taşın görünür piksel farkları 249→628, 198→881, 251→892, 257→620, 208→866, 258→906. Android ekranından görsel denetim: ANDROID-KANIT.webp. Native test paketinde yalnız QA sürücüsü var; dağıtım adayında yok.
+- V316 HTML, test edilen adaydan yalnız iki sürüm metninde ayrılır. Android manifest min24/target36/paket kimliği aynı. Fiziksel C55, çevrimiçi ve Play onayı bu test kapsamında değil. Yükleme yapılmadı. Sürüm kodu 316; Play'de boş olup olmadığı ayrıca teyit edilmeli.
