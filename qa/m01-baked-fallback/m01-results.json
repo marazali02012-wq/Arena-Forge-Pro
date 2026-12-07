@@ -1,0 +1,178 @@
+{
+  "cases": [
+    {
+      "case": "candidate-740-ally-1",
+      "matchedTicks": 107,
+      "attackFramesDrawn": 13,
+      "hits": [
+        {
+          "kind": "basic",
+          "actor": 0,
+          "time": 12.919999999999938,
+          "before": 10000,
+          "after": 9991
+        },
+        {
+          "kind": "basic",
+          "actor": 1,
+          "time": 13.519999999999925,
+          "before": 9990,
+          "after": 9982
+        },
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9982,
+          "after": 9976
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9976,
+          "after": 9972
+        },
+        {
+          "kind": "basic",
+          "actor": 0,
+          "time": 14.19999999999991,
+          "before": 9971,
+          "after": 9962
+        }
+      ]
+    },
+    {
+      "case": "candidate-740-enemy-1",
+      "matchedTicks": 107,
+      "attackFramesDrawn": 13,
+      "hits": [
+        {
+          "kind": "basic",
+          "actor": 0,
+          "time": 12.919999999999938,
+          "before": 10000,
+          "after": 9991
+        },
+        {
+          "kind": "basic",
+          "actor": 1,
+          "time": 13.519999999999925,
+          "before": 9991,
+          "after": 9983
+        },
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9983,
+          "after": 9977
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9977,
+          "after": 9973
+        },
+        {
+          "kind": "basic",
+          "actor": 0,
+          "time": 14.19999999999991,
+          "before": 9973,
+          "after": 9964
+        }
+      ]
+    },
+    {
+      "case": "candidate-800-ally-1",
+      "matchedTicks": 107,
+      "attackFramesDrawn": 13,
+      "hits": [
+        {
+          "kind": "basic",
+          "actor": 0,
+          "time": 12.919999999999938,
+          "before": 10000,
+          "after": 9991
+        },
+        {
+          "kind": "basic",
+          "actor": 1,
+          "time": 13.519999999999925,
+          "before": 9990,
+          "after": 9982
+        },
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9982,
+          "after": 9976
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9976,
+          "after": 9972
+        },
+        {
+          "kind": "basic",
+          "actor": 0,
+          "time": 14.19999999999991,
+          "before": 9971,
+          "after": 9962
+        }
+      ]
+    },
+    {
+      "case": "candidate-800-enemy-1",
+      "matchedTicks": 107,
+      "attackFramesDrawn": 13,
+      "hits": [
+        {
+          "kind": "basic",
+          "actor": 0,
+          "time": 12.919999999999938,
+          "before": 10000,
+          "after": 9991
+        },
+        {
+          "kind": "basic",
+          "actor": 1,
+          "time": 13.519999999999925,
+          "before": 9991,
+          "after": 9983
+        },
+        {
+          "kind": "skill",
+          "actor": 0,
+          "time": 13.71999999999992,
+          "before": 9983,
+          "after": 9977
+        },
+        {
+          "kind": "skill",
+          "actor": 1,
+          "time": 13.839999999999918,
+          "before": 9977,
+          "after": 9973
+        },
+        {
+          "kind": "basic",
+          "actor": 0,
+          "time": 14.19999999999991,
+          "before": 9973,
+          "after": 9964
+        }
+      ]
+    }
+  ],
+  "negativeParity": [
+    "kill",
+    "shield",
+    "cancel"
+  ],
+  "repeatParity": true
+}
