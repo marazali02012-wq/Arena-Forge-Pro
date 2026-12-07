@@ -29,7 +29,7 @@ jobs:
           bash packaging/v315-play/reconstruct.sh "$RUNNER_TEMP/reconstructed"
           source=app/src/main/assets/www/index.html
           sha="$(python3 qa/v315-entry/apply.py "$source" "$RUNNER_TEMP/first-field.html")"
-          test "$sha" = 78ab0141c57e1d4ae0d60c24432bac1357a578cbbe9e2668c764e88655db93de
+          test "$sha" = 109c5cd7d338494d105b4822da9a573886b606b9e163f1967a9a417a948c5fd2
           mv "$RUNNER_TEMP/first-field.html" "$source"
           ! grep -aFq 'window.afEntryWatch=' "$source"
           npm install --no-fund --no-audit --prefix "$RUNNER_TEMP/pw" playwright@1.62.1
@@ -70,7 +70,7 @@ jobs:
           bash packaging/v315-play/reconstruct.sh "$RUNNER_TEMP/reconstructed"
           source=app/src/main/assets/www/index.html
           sha="$(python3 qa/v315-entry/apply.py "$source" "$RUNNER_TEMP/first-field.html")"
-          test "$sha" = 78ab0141c57e1d4ae0d60c24432bac1357a578cbbe9e2668c764e88655db93de
+          test "$sha" = 109c5cd7d338494d105b4822da9a573886b606b9e163f1967a9a417a948c5fd2
           mv "$RUNNER_TEMP/first-field.html" "$source"
           ! grep -aFq 'window.afEntryWatch=' "$source"
           node --test test/client-version-gate.test.cjs

@@ -27,6 +27,10 @@ once("let done=false,af366Faded=false;const af366Fade=()=>{if(af366Faded)return;
      "let done=false,af366Faded=false;const af366Fade=()=>{if(af366Faded)return;af366Faded=true;ov.remove();};")
 once("if((pl&&window.__AFPBattleSceneFrameReady&&af366Fr>=2)||performance.now()-af366T>3200)",
      "if((pl&&window.__AFPBattleSceneArtReady&&af366Fr>=2)||performance.now()-af366T>3200)")
+# The same unsupported shorthand collapsed the entire legacy battle HUD.
+once("#hud{position:absolute;inset:0;", "#hud{position:absolute;top:0;right:0;bottom:0;left:0;")
+once("#hud #duelHeader .duelScore{position:absolute!important;inset:0!important;",
+     "#hud #duelHeader .duelScore{position:absolute!important;top:0!important;right:0!important;bottom:0!important;left:0!important;")
 out=s.encode()
 dst.write_bytes(out)
 print(hashlib.sha256(out).hexdigest())
