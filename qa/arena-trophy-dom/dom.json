@@ -1,0 +1,93 @@
+{
+  "case": "actual DOM, exact function bytes, synthetic update sequence",
+  "before": {
+    "same": {
+      "value": [
+        "71",
+        "71"
+      ],
+      "writes": 2000
+    },
+    "win": {
+      "value": [
+        "104",
+        "104"
+      ],
+      "writes": 2
+    },
+    "zero": {
+      "value": [
+        "0",
+        "0"
+      ],
+      "writes": 2
+    },
+    "invalid": {
+      "value": [
+        "0",
+        "0"
+      ],
+      "writes": 2
+    },
+    "missing": {
+      "value": [
+        "19",
+        null
+      ],
+      "writes": 1
+    },
+    "remount": {
+      "value": [
+        "19",
+        "19"
+      ],
+      "writes": 2
+    },
+    "queries": 1005
+  },
+  "after": {
+    "same": {
+      "value": [
+        "71",
+        "71"
+      ],
+      "writes": 2
+    },
+    "win": {
+      "value": [
+        "104",
+        "104"
+      ],
+      "writes": 2
+    },
+    "zero": {
+      "value": [
+        "0",
+        "0"
+      ],
+      "writes": 2
+    },
+    "invalid": {
+      "value": [
+        "0",
+        "0"
+      ],
+      "writes": 0
+    },
+    "missing": {
+      "value": [
+        "19",
+        null
+      ],
+      "writes": 1
+    },
+    "remount": {
+      "value": [
+        "19",
+        "19"
+      ],
+      "writes": 1
+    },
+    "queries": 0
+  }
+}
