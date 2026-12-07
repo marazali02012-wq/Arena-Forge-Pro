@@ -1,0 +1,100 @@
+{
+  "receipt": {
+    "commit": "b6fd32d27a967f7e13db46a785d93b23d66194f1",
+    "appId": "com.arenaforgepro.game",
+    "versionName": "3.60.314",
+    "file": "ArenaForgePro_V314_PLAY_IMZASIZ.aab",
+    "size": 60697217,
+    "sha256": "f1f4cd00ae5c4bde53fb99bea1451a454807aaf0f27ca20be6ab108ebf96f73e",
+    "htmlSha256": "fba8489ce35a9a104d56a5dcf45ec0c3c3fcbaf0d0768f83560859be74a374ae",
+    "signed": false,
+    "referenceOutlineHtmlSha256": "080766af18f6946d2aa83358166610a353776f6d0f97cfd69b9f4d3eb6b2c27d"
+  },
+  "release_actions": 47756278690,
+  "release_checks": {
+    "modes": {
+      "arena": 12,
+      "flag": 12,
+      "tower": 9,
+      "boss": 3,
+      "campaign": 13,
+      "sky": 8,
+      "echo": 36,
+      "dark": 13,
+      "secret": 11
+    },
+    "native_boot_ms": {
+      "360x740": 735,
+      "375x667": 836
+    }
+  },
+  "scope": "Unsigned package, not a Play deployment; physical Android/live testing not done.",
+  "artifacts": [
+    {
+      "id": 16032945041,
+      "name": "V314-Play-web-flag",
+      "digest": "sha256:d7f6894ef9ae5cced87b872eb683549f7ca9954a60723be2197b72d518e8027f",
+      "crc": "verified"
+    },
+    {
+      "id": 16032681054,
+      "name": "V314-Play-web-echo",
+      "digest": "sha256:31411f22397650b7904ba51474881104d9df051b0ca7e4485e652e72728b5f32",
+      "crc": "verified"
+    },
+    {
+      "id": 16032640561,
+      "name": "V314-Play-web-arena",
+      "digest": "sha256:b8e73c0e475d9af80383219d3003d9befb9b162f5562cacef02aa33617c85643",
+      "crc": "verified"
+    },
+    {
+      "id": 16032490909,
+      "name": "V314-Play-web-dark",
+      "digest": "sha256:8d33a24f1886759cd74f4794b15c749e39b25cdc4e82bb32c9865cab4d08c83c",
+      "crc": "verified"
+    },
+    {
+      "id": 16032367250,
+      "name": "V314-Play-web-campaign",
+      "digest": "sha256:f1c7fbf78d537d9bbd1865a9f5c7e8e1a3d1a226643c8c7fe31698e931f3d5cc",
+      "crc": "verified"
+    },
+    {
+      "id": 16032360923,
+      "name": "V314-Play-web-secret",
+      "digest": "sha256:be1cc781c318bcae4d58caac85dae71d3295311508a842b8abebfd1c4bb969db",
+      "crc": "verified"
+    },
+    {
+      "id": 16032326390,
+      "name": "V314-Play-web-sky",
+      "digest": "sha256:b791309ace89b9fc380b26584baaf2b17ab6ac8eac56276364df069693374b70",
+      "crc": "verified"
+    },
+    {
+      "id": 16031864875,
+      "name": "V314-Play-web-tower",
+      "digest": "sha256:1f2ea362bee3d13e5ee9d8e9cf1f7dd6ae03c3a24df8fc912f0492d8ff9b40e9",
+      "crc": "verified"
+    },
+    {
+      "id": 16031748218,
+      "name": "ArenaForgePro-V314-Play-unsigned-AAB",
+      "digest": "sha256:acb9a87890e0a73e3aa3c06c911bbfec0dc5c461f8fdeb41b637e65589545f43",
+      "crc": "verified"
+    },
+    {
+      "id": 16031664249,
+      "name": "V314-Play-web-boss",
+      "digest": "sha256:9b6cfc29469663adb890e0d75d290809722abea073c22393a068ce02312ed492",
+      "crc": "verified"
+    },
+    {
+      "id": 16031703833,
+      "name": "V314-Play-native-release-boot",
+      "digest": "sha256:89823e1655458b6ef22e3da4cf1fcec59c7c8cdfd83b6d4bd9a414812950b7bb",
+      "crc": "verified"
+    }
+  ]
+}
