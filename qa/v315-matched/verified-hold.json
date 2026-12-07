@@ -1,0 +1,111 @@
+{
+  "base_release": "5b7b662c7b44bcdb043f88557ce7d1867b99946d",
+  "qa_commit": "3cb6a83c98d0c8d76ce7d73dbbfcdb98e798e69c",
+  "run_id": 47819155943,
+  "artifact_id": 16060431305,
+  "artifact_zip_sha256": "6f85def2ff733e72debe38efb1210917c4df4d830ae982d356334522d932a9a3",
+  "zip_crc_and_sha256_verified": true,
+  "comparison": {
+    "valid": true,
+    "map": [
+      "aftower0"
+    ],
+    "observations": [
+      {
+        "pair": 1,
+        "variant": "base",
+        "map": "aftower0",
+        "raf_max_ms": 1466.67,
+        "raf_p95_ms": 33.34,
+        "draw_p95_ms": 75.3,
+        "first_ms": 215.3,
+        "deploys": 4,
+        "contacts": 49,
+        "peak": 6,
+        "elapsed": 22.683,
+        "end_inside_match": false
+      },
+      {
+        "pair": 1,
+        "variant": "candidate",
+        "map": "aftower0",
+        "raf_max_ms": 1100,
+        "raf_p95_ms": 16.67,
+        "draw_p95_ms": 45.1,
+        "first_ms": 191.9,
+        "deploys": 4,
+        "contacts": 50,
+        "peak": 6,
+        "elapsed": 22.404,
+        "end_inside_match": true
+      },
+      {
+        "pair": 2,
+        "variant": "base",
+        "map": "aftower0",
+        "raf_max_ms": 1466.67,
+        "raf_p95_ms": 33.33,
+        "draw_p95_ms": 54.8,
+        "first_ms": 187.9,
+        "deploys": 4,
+        "contacts": 50,
+        "peak": 6,
+        "elapsed": 23.204,
+        "end_inside_match": true
+      },
+      {
+        "pair": 2,
+        "variant": "candidate",
+        "map": "aftower0",
+        "raf_max_ms": 1883.33,
+        "raf_p95_ms": 16.67,
+        "draw_p95_ms": 47.7,
+        "first_ms": 186,
+        "deploys": 4,
+        "contacts": 50,
+        "peak": 6,
+        "elapsed": 22.433,
+        "end_inside_match": true
+      },
+      {
+        "pair": 3,
+        "variant": "base",
+        "map": "aftower0",
+        "raf_max_ms": 1916.67,
+        "raf_p95_ms": 33.33,
+        "draw_p95_ms": 60.2,
+        "first_ms": 231.1,
+        "deploys": 4,
+        "contacts": 48,
+        "peak": 6,
+        "elapsed": 22.148,
+        "end_inside_match": true
+      },
+      {
+        "pair": 3,
+        "variant": "candidate",
+        "map": "aftower0",
+        "raf_max_ms": 1433.33,
+        "raf_p95_ms": 16.67,
+        "draw_p95_ms": 47.5,
+        "first_ms": 197,
+        "deploys": 4,
+        "contacts": 49,
+        "peak": 6,
+        "elapsed": 23.243,
+        "end_inside_match": true
+      }
+    ],
+    "errors": [],
+    "scope": "One API30 emulator; matched configuration, not frame-for-frame match parity or physical Android.",
+    "median_raf_max_ms": {
+      "base": 1466.67,
+      "candidate": 1433.33
+    },
+    "worst_raf_gap_ms": {
+      "base": 1916.67,
+      "candidate": 1883.33
+    }
+  },
+  "decision": "Rejected for release: p95 improves but worst gap remains 1883.33 ms; one of three pairs worsens. No release changes or Play publishing. Physical device acceptance open; screenshots alone do not establish visual parity."
+}
