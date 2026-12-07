@@ -1,4 +1,4 @@
-name: "Arena V315: İlk savaş sahnesi kararma denetimi"
+name: "Arena V315: İlk savaş sahnesi önce/sonra denetimi"
 on:
   push:
     branches: ['experiment/v315-first-field-video']
@@ -8,6 +8,10 @@ jobs:
   native-battle:
     runs-on: ubuntu-24.04
     timeout-minutes: 42
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [baseline, candidate]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -29,6 +33,11 @@ jobs:
           cp app/src/main/assets/www/index.html "$game"
           sha256sum -c <<<"5b349c25ea66fa10a1c2674cc894f0e33e772df7be889b282749c6bc5f838230  $game"
           gsha=5b349c25ea66fa10a1c2674cc894f0e33e772df7be889b282749c6bc5f838230
+          if [[ "${{ matrix.variant }}" == "candidate" ]]; then
+            gsha="$(python3 qa/v315-entry/apply.py "$game" "$RUNNER_TEMP/candidate.html")"
+            test "$gsha" = 78ab0141c57e1d4ae0d60c24432bac1357a578cbbe9e2668c764e88655db93de
+            game="$RUNNER_TEMP/candidate.html"
+          fi
           python3 qa/native-battle/enable-debug.py app/src/main/java/com/arenaforgepro/game/GameActivity.java
           mkdir -p native-battle-results
           sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$RUNNER_TEMP/android-sdk}}"
@@ -61,7 +70,7 @@ jobs:
             sudo udevadm control --reload-rules
             sudo udevadm trigger --name-match=kvm
           fi
-      - name: Capture the untouched VS-to-arena flow
+      - name: Capture the full VS-to-arena flow
         uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 30
@@ -69,10 +78,10 @@ jobs:
           target: google_apis
           disable-animations: true
           emulator-boot-timeout: 420
-          script: bash qa/v315-entry/record.sh "$RUNNER_TEMP/arena-315-local-qa.apk"
+          script: AFP_VS_VARIANT=${{ matrix.variant }} bash qa/v315-entry/record.sh "$RUNNER_TEMP/arena-315-local-qa.apk"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: arena-v315-first-field-video
+          name: arena-v315-first-field-${{ matrix.variant }}
           path: native-battle-results/
           if-no-files-found: warn

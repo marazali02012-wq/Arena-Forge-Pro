@@ -2,6 +2,7 @@
 const assert=require('node:assert/strict'),fs=require('node:fs');
 const [which,out]=process.argv.slice(2),pause=ms=>new Promise(r=>setTimeout(r,ms));
 assert(['tap','auto'].includes(which));
+const variant=process.env.AFP_VS_VARIANT||"baseline";
 const base='http://127.0.0.1:9222',root='https://appassets.androidplatform.net/assets/www/index.html';
 async function getTarget(){
  for(let i=0;i<60;i++){
@@ -39,7 +40,7 @@ async function getTarget(){
   const host={entryRequestMs:Date.now()};
   await ev('afEntryWatch.start()'); host.entryReplyMs=Date.now();
   const vs=await wait(`(()=>{const v=document.getElementById('af332Vs');if(!v)return null;
-    const r=v.getBoundingClientRect();return r.width>0&&r.height>0?{x:r.x+r.width/2,y:r.y+r.height/2}:null;})()`,8);
+    const r=v.getBoundingClientRect();return r.width>0&&r.height>0?{x:r.x+r.width/2,y:r.y+r.height/2,edges:[r.left,r.top,innerWidth-r.right,innerHeight-r.bottom]}:null;})()`,8);
   if(which==='tap'){
     host.vsTapMs=Date.now();
     await send('Input.dispatchMouseEvent',{type:'mousePressed',x:vs.x,y:vs.y,button:'left',clickCount:1});
@@ -48,9 +49,14 @@ async function getTarget(){
   await wait('afEntryWatch.state().playing&&afEntryWatch.state().artSeen',18);
   await wait("!document.getElementById('af332Vs')",18);
   const state=await ev('afEntryWatch.state()');
-  const result={which,host,state,errors};
+  const result={variant,which,host,vs,state,errors};
   fs.writeFileSync(out+'/entry.json',JSON.stringify(result,null,2)+'\n');
   assert(!errors.length&&!state.drawErrors&&!state.engineErrors&&state.artSeen&&state.playing&&state.eventMap==='aftower0'&&state.paintedMap==='aftower0');
+  if(variant==='candidate'){
+    assert(vs.edges.every(d=>Math.abs(d)<2), 'VS failed to cover all viewport edges');
+    const {realArenaArt,vsRemoved,fadeObserved}=state.events;
+    assert(Number.isFinite(vsRemoved)&&vsRemoved>=realArenaArt&&!fadeObserved,'VS removal was ahead of art or still faded');
+  }
   console.log('V315_ENTRY_SUMMARY '+JSON.stringify(result));
  }finally{ws.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});

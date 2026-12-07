@@ -2,6 +2,9 @@
 window.afEntryWatch=(()=>{
  let active=false,t0=0,events={};
  function mark(k){if(!Object.prototype.hasOwnProperty.call(events,k))events[k]=+(performance.now()-t0).toFixed(2);}
+ new MutationObserver(ms=>{
+   if(active&&ms.some(m=>Array.from(m.removedNodes).some(n=>n.id==='af332Vs')))mark('vsRemoved');
+ }).observe(document.body,{childList:true});
  const realBackground=drawBackground;
  drawBackground=function(...args){
    const v=realBackground.apply(this,args);
