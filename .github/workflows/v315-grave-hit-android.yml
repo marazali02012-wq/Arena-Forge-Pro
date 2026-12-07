@@ -1,0 +1,86 @@
+name: "Arena grave and hit: Android WebView proof"
+on:
+  push:
+    branches: ['experiment/v315-grave-hit-android']
+permissions:
+  contents: read
+jobs:
+  native-battle:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 42
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [baseline, candidate]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify exact V315 bytes and build one isolated QA APK
+        id: prepare
+        shell: bash
+        run: |
+          bash packaging/v315-play/reconstruct.sh "$RUNNER_TEMP/reconstructed"
+          game="$RUNNER_TEMP/reconstructed/v315-release.html"
+          python3 qa/v315-entry/apply.py app/src/main/assets/www/index.html "$game"
+          gsha=109c5cd7d338494d105b4822da9a573886b606b9e163f1967a9a417a948c5fd2
+          if [[ "${{ matrix.variant }}" == "candidate" ]]; then
+            gsha="$(python3 qa/v315-grave-hit/apply.py "$game" "$RUNNER_TEMP/candidate.html")"
+            test "$gsha" = bfaeab199720093951932e12c0770b1511f1f6cc5a1a436e05fede4dc679d1ed
+            game="$RUNNER_TEMP/candidate.html"
+          fi
+          python3 qa/native-battle/enable-debug.py app/src/main/java/com/arenaforgepro/game/GameActivity.java
+          mkdir -p native-battle-results
+          sdk="${ANDROID_HOME:-${ANDROID_SDK_ROOT:-$RUNNER_TEMP/android-sdk}}"
+          sm="$(command -v sdkmanager || true)"
+          if [[ -z "$sm" && -d "$sdk/cmdline-tools" ]]; then
+            sm="$(find "$sdk/cmdline-tools" -path '*/bin/sdkmanager' -type f | sort -V | tail -n 1)"
+          fi
+          if [[ -z "$sm" ]]; then
+            mkdir -p "$sdk/cmdline-tools"
+            curl -fLsS --retry 3 -o "$RUNNER_TEMP/android-tools.zip" https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip
+            unzip -q "$RUNNER_TEMP/android-tools.zip" -d "$sdk/cmdline-tools"
+            mv "$sdk/cmdline-tools/cmdline-tools" "$sdk/cmdline-tools/release-tools"
+            sm="$sdk/cmdline-tools/release-tools/bin/sdkmanager"
+          fi
+          export ANDROID_HOME="$sdk" ANDROID_SDK_ROOT="$sdk"
+          set +o pipefail
+          yes | "$sm" --sdk_root="$sdk" --licenses >/dev/null
+          set -o pipefail
+          "$sm" --sdk_root="$sdk" 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools'
+          python3 -c 'import pathlib,re,sys; s=pathlib.Path("qa/v315-grave-hit/test.cjs").read_text(); x=re.findall(r"const fixture=\x60(.*?)\x60;",s,re.S); assert len(x)==1; pathlib.Path(sys.argv[1]).write_text(x[0])' "$RUNNER_TEMP/matched-probe.js"
+          native_sha="$(python3 qa/v315-low-resolution/instrument.py "$game" "$RUNNER_TEMP/matched-probe.js" app/src/main/assets/www/index.html "$gsha")"
+          node --check "$RUNNER_TEMP/matched-probe.js" && node --check qa/v315-grave-hit/android.cjs && bash -n qa/v315-grave-hit/android.sh
+          printf '%s %s\n' "$gsha" "$native_sha" > native-battle-results/exact-html-sha.txt
+          grep -m1 'model name' /proc/cpuinfo > native-battle-results/runner-cpu.txt
+          bash gradlew --no-daemon :app:assembleDebug
+          install -m644 app/build/outputs/apk/debug/app-debug.apk "$RUNNER_TEMP/arena-315-local-qa.apk"
+          python3 -c 'import hashlib,sys,zipfile; z=zipfile.ZipFile(sys.argv[1]); assert z.testzip() is None; assert hashlib.sha256(z.read("assets/www/index.html")).hexdigest()==sys.argv[2]' "$RUNNER_TEMP/arena-315-local-qa.apk" "$native_sha"
+          if [[ -e /dev/kvm ]]; then
+            echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+            sudo udevadm control --reload-rules
+            sudo udevadm trigger --name-match=kvm
+          fi
+      - name: Run real game on isolated Android WebView
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          arch: x86_64
+          target: google_apis
+          disable-animations: true
+          emulator-boot-timeout: 420
+          script: VARIANT=${{ matrix.variant }} bash qa/v315-grave-hit/android.sh "$RUNNER_TEMP/arena-315-local-qa.apk"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: grave-hit-android-${{ matrix.variant }}
+          path: native-battle-results/
+          if-no-files-found: warn
