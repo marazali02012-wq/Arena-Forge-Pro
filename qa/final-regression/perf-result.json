@@ -1,0 +1,368 @@
+{
+  "sha": [
+    "c4d99ca39e2abb3979a8a85d1dc4c2ce186a33e82a5bfc6511df847e83e504d5",
+    "fe31047ab0a43fda3ce35fa0c3e3dd493fb8eb7b9fdd8e90da47acc061fd408e"
+  ],
+  "profile": "Cloud headless Chromium; forced low Canvas / software, synthetic 2x CPU throttle; not Android FPS",
+  "rounds": [
+    {
+      "version": 0,
+      "unitsAtStart": 0,
+      "under30P95": true,
+      "readyMs": 334.8,
+      "firstRAF": 334.8,
+      "elapsed": 1.996,
+      "paused": false,
+      "playing": true,
+      "peakUnits": 1,
+      "raf": {
+        "n": 35,
+        "p50": 16.7,
+        "p95": 83.4,
+        "p99": 83.4,
+        "over34": 12,
+        "over50": 12,
+        "max": 83.4
+      },
+      "tick": {
+        "n": 71,
+        "p50": 0.8,
+        "p95": 6.1,
+        "p99": 35,
+        "over34": 1,
+        "over50": 0,
+        "max": 35
+      },
+      "draw": {
+        "n": 44,
+        "p50": 0.7,
+        "p95": 18,
+        "p99": 76,
+        "over34": 1,
+        "over50": 1,
+        "max": 76
+      },
+      "long": [
+        263,
+        97,
+        52,
+        84,
+        88,
+        63,
+        63,
+        61,
+        75,
+        78,
+        61,
+        76,
+        62,
+        62,
+        57
+      ],
+      "errors": 0,
+      "drawErrors": 0,
+      "hits": 0,
+      "pool": null
+    },
+    {
+      "version": 1,
+      "unitsAtStart": 0,
+      "under30P95": true,
+      "readyMs": 498.2,
+      "firstRAF": 498.2,
+      "elapsed": 1.909,
+      "paused": false,
+      "playing": true,
+      "peakUnits": 1,
+      "raf": {
+        "n": 37,
+        "p50": 16.7,
+        "p95": 149.9,
+        "p99": 150.1,
+        "over34": 6,
+        "over50": 6,
+        "max": 150.1
+      },
+      "tick": {
+        "n": 62,
+        "p50": 0.9,
+        "p95": 12.8,
+        "p99": 32.6,
+        "over34": 0,
+        "over50": 0,
+        "max": 32.6
+      },
+      "draw": {
+        "n": 36,
+        "p50": 0.6,
+        "p95": 31.8,
+        "p99": 92.6,
+        "over34": 1,
+        "over50": 1,
+        "max": 92.6
+      },
+      "long": [
+        396,
+        54,
+        55,
+        98,
+        61,
+        143,
+        113,
+        104,
+        159
+      ],
+      "errors": 0,
+      "drawErrors": 0,
+      "hits": 0,
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      }
+    },
+    {
+      "version": 1,
+      "unitsAtStart": 24,
+      "under30P95": true,
+      "readyMs": 409.1,
+      "firstRAF": 409.1,
+      "elapsed": 10.464,
+      "paused": false,
+      "playing": true,
+      "peakUnits": 26,
+      "raf": {
+        "n": 14,
+        "p50": 816.6,
+        "p95": 1050,
+        "p99": 1050,
+        "over34": 14,
+        "over50": 14,
+        "max": 1050
+      },
+      "tick": {
+        "n": 16,
+        "p50": 54.4,
+        "p95": 136,
+        "p99": 136,
+        "over34": 13,
+        "over50": 10,
+        "max": 136
+      },
+      "draw": {
+        "n": 14,
+        "p50": 15.3,
+        "p95": 91.5,
+        "p99": 91.5,
+        "over34": 3,
+        "over50": 3,
+        "max": 91.5
+      },
+      "long": [
+        334,
+        51,
+        940,
+        1009,
+        916,
+        923,
+        868,
+        789,
+        810,
+        666,
+        783,
+        805,
+        58,
+        762,
+        801
+      ],
+      "errors": 0,
+      "drawErrors": 0,
+      "hits": 189,
+      "pool": {
+        "bytes": 5151936,
+        "peak": 5151936,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      }
+    },
+    {
+      "version": 0,
+      "unitsAtStart": 24,
+      "under30P95": true,
+      "readyMs": 424.6,
+      "firstRAF": 424.6,
+      "elapsed": 9.122,
+      "paused": false,
+      "playing": true,
+      "peakUnits": 26,
+      "raf": {
+        "n": 9,
+        "p50": 1133.3,
+        "p95": 1566.7,
+        "p99": 1566.7,
+        "over34": 9,
+        "over50": 9,
+        "max": 1566.7
+      },
+      "tick": {
+        "n": 11,
+        "p50": 66.4,
+        "p95": 134.6,
+        "p99": 134.6,
+        "over34": 10,
+        "over50": 10,
+        "max": 134.6
+      },
+      "draw": {
+        "n": 11,
+        "p50": 27.7,
+        "p95": 126.9,
+        "p99": 126.9,
+        "over34": 3,
+        "over50": 3,
+        "max": 126.9
+      },
+      "long": [
+        341,
+        56,
+        1156,
+        53,
+        1499,
+        1070,
+        921,
+        1026,
+        1324,
+        1224,
+        1119
+      ],
+      "errors": 0,
+      "drawErrors": 0,
+      "hits": 148,
+      "pool": null
+    },
+    {
+      "version": 0,
+      "unitsAtStart": 24,
+      "under30P95": true,
+      "readyMs": 364,
+      "firstRAF": 364,
+      "elapsed": 10.678,
+      "paused": false,
+      "playing": true,
+      "peakUnits": 26,
+      "raf": {
+        "n": 11,
+        "p50": 966.6,
+        "p95": 1066.6,
+        "p99": 1066.6,
+        "over34": 11,
+        "over50": 11,
+        "max": 1066.6
+      },
+      "tick": {
+        "n": 13,
+        "p50": 57.7,
+        "p95": 108.2,
+        "p99": 108.2,
+        "over34": 12,
+        "over50": 10,
+        "max": 108.2
+      },
+      "draw": {
+        "n": 13,
+        "p50": 11.8,
+        "p95": 81.4,
+        "p99": 81.4,
+        "over34": 3,
+        "over50": 3,
+        "max": 81.4
+      },
+      "long": [
+        288,
+        101,
+        859,
+        935,
+        1025,
+        1057,
+        885,
+        938,
+        923,
+        953,
+        999,
+        951
+      ],
+      "errors": 0,
+      "drawErrors": 0,
+      "hits": 193,
+      "pool": null
+    },
+    {
+      "version": 1,
+      "unitsAtStart": 24,
+      "under30P95": true,
+      "readyMs": 457.3,
+      "firstRAF": 457.3,
+      "elapsed": 10.22,
+      "paused": false,
+      "playing": true,
+      "peakUnits": 26,
+      "raf": {
+        "n": 14,
+        "p50": 916.5,
+        "p95": 1133.3,
+        "p99": 1133.3,
+        "over34": 13,
+        "over50": 13,
+        "max": 1133.3
+      },
+      "tick": {
+        "n": 16,
+        "p50": 49.1,
+        "p95": 108,
+        "p99": 108,
+        "over34": 12,
+        "over50": 7,
+        "max": 108
+      },
+      "draw": {
+        "n": 13,
+        "p50": 22.2,
+        "p95": 91.9,
+        "p99": 91.9,
+        "over34": 4,
+        "over50": 2,
+        "max": 91.9
+      },
+      "long": [
+        377,
+        108,
+        985,
+        1046,
+        925,
+        1007,
+        861,
+        789,
+        871,
+        673,
+        907,
+        804
+      ],
+      "errors": 0,
+      "drawErrors": 0,
+      "hits": 177,
+      "pool": {
+        "bytes": 5151936,
+        "peak": 5151936,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      }
+    }
+  ]
+}
