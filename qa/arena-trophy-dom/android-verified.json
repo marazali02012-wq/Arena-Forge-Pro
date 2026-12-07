@@ -129,10 +129,11 @@
       ],
       "last_mode": "arena",
       "elapsed_game": 27.06,
-      "comparable_ranked_mode": false,
+      "comparable_ranked_mode": true,
       "renderer": "2d",
       "counter_subtree_sample_weight_ms": {},
-      "errors": 0
+      "errors": 0,
+      "note": "All 22 active samples were ranked duel; arena appeared only in the final sample once playing=false. Metrics through final active sample: draw p95 55.9 ms, draw max 2157.7 ms, rAF max 2250 ms. Largest measured gap began 778.8 ms from request (spanned to about 3028.8 ms). No inference of black screen."
     },
     "arena-trophy-base-low": {
       "artifact": 16044659434,
@@ -180,5 +181,5 @@
       "errors": 0
     }
   },
-  "decision": "Hold. Same ranked low comparison: draw p95 45→40.2 ms, largest rAF gap 883.33→1300 ms. Normal candidate switched from duel to arena mid-sample; runner's green result is not a valid matched ranked performance comparison. Counters' duplicate DOM work disappeared from CPU samples; this does not establish a fix for stutter."
+  "decision": "Hold. Same ranked forced Canvas comparison: draw p95 45→40.2 ms, largest rAF gap 883.33→1300 ms. Normal candidate during active duel: draw p95 40.4→55.9 ms, largest rAF gap 883.33→2250 ms. Single independent emulator per cell cannot attribute variance to the patch. Counters' duplicate DOM work disappeared from CPU samples but no evidence for a stutter fix. AAB unchanged."
 }
