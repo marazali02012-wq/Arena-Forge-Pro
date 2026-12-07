@@ -1,0 +1,56 @@
+[
+  {
+    "mode": "tower",
+    "low": false,
+    "seconds": 32.52,
+    "ally": 39819,
+    "enemy": 0,
+    "numbers_before": 16,
+    "numbers_after": 1
+  },
+  {
+    "mode": "sky",
+    "low": false,
+    "seconds": 27.8,
+    "ally": 39819,
+    "enemy": 0,
+    "numbers_before": 16,
+    "numbers_after": 1
+  },
+  {
+    "mode": "echo",
+    "low": false,
+    "seconds": 115.64,
+    "ally": 39449,
+    "enemy": 0,
+    "numbers_before": 16,
+    "numbers_after": 1
+  },
+  {
+    "mode": "tower",
+    "low": true,
+    "seconds": 32.52,
+    "ally": 39819,
+    "enemy": 0,
+    "numbers_before": 16,
+    "numbers_after": 1
+  },
+  {
+    "mode": "sky",
+    "low": true,
+    "seconds": 27.8,
+    "ally": 39819,
+    "enemy": 0,
+    "numbers_before": 16,
+    "numbers_after": 1
+  },
+  {
+    "mode": "echo",
+    "low": true,
+    "seconds": 115.64,
+    "ally": 39449,
+    "enemy": 0,
+    "numbers_before": 16,
+    "numbers_after": 1
+  }
+]
