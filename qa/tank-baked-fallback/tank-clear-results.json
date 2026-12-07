@@ -1,0 +1,65 @@
+{
+  "cases": [
+    {
+      "case": "740-ally-0",
+      "ticks": 124,
+      "distinctNormalFrames": 15,
+      "normalHits": 3,
+      "specialHits": 3
+    },
+    {
+      "case": "740-enemy-0",
+      "ticks": 124,
+      "distinctNormalFrames": 15,
+      "normalHits": 3,
+      "specialHits": 3
+    },
+    {
+      "case": "740-ally-1",
+      "ticks": 124,
+      "distinctNormalFrames": 15,
+      "normalHits": 3,
+      "specialHits": 3
+    },
+    {
+      "case": "740-enemy-1",
+      "ticks": 124,
+      "distinctNormalFrames": 15,
+      "normalHits": 3,
+      "specialHits": 3
+    },
+    {
+      "case": "740-ally-2",
+      "ticks": 124,
+      "distinctNormalFrames": 15,
+      "normalHits": 3,
+      "specialHits": 3
+    },
+    {
+      "case": "740-enemy-2",
+      "ticks": 124,
+      "distinctNormalFrames": 15,
+      "normalHits": 3,
+      "specialHits": 3
+    },
+    {
+      "case": "800-ally-1",
+      "ticks": 124,
+      "distinctNormalFrames": 15,
+      "normalHits": 3,
+      "specialHits": 3
+    },
+    {
+      "case": "800-enemy-1",
+      "ticks": 124,
+      "distinctNormalFrames": 15,
+      "normalHits": 3,
+      "specialHits": 3
+    }
+  ],
+  "negativeParity": [
+    "shield",
+    "kill",
+    "cancel"
+  ]
+}

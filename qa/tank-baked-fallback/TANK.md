@@ -1,0 +1,8 @@
+# Ağır Zırhlı (Çelik Siper) — Play öncesi Canvas saldırı adayı
+- Düzeltme sırasındaki M02, kimlik af37_agir_zirhli; rozet kart kataloğunda 09. af37_kalkanli_savasci ayrıdır ve değiştirilmedi.
+- Taban: M01 e89d33e (Actions 47743518130, 9/9). WebGL kullanılamadığında gövde tek parça, kol gerçek kemik hareketini göstermiyordu. Kendi orijinal karakter dokusu SHA256 8547f3adcd60bbe345278ced36a44bf87ea7a07888b497b541d23fac62ff5905.
+- Çözüm: 16 hazırlık/isabet/toparlanma pozu orijinal rig ve SwiftShader çiziminden üretildi. Yalnız normal saldırının gerçek zaman işaretlerine bağlı, FBX aktarımı değil. Canlı birim ilk göründüğünde asenkron atlas hazırlanır; hazır değilse eski görüntü kalır. Çelik Siper, hasar, menzil, hareket, ölüm, GPU yolu, diğer kartlar korunur.
+- Üç çözünürlük/kalite adayı karşılaştırıldı: 128 ham kareler zırh detayını yumuşattı; 256 kareler benzer görünüm için 847060 bayt ve 4.25 MB RGBA gerektirdi. 128 karelerde yalnız alfa içindeki kenar kontrastı düzeltildi; alfa birebir, 295270 bayt ve yaklaşık 1.10 MB RGBA. Native cihaz belleği/performansı ölçülmedi.
+- 8 eşli savaş (740/800, iki takım, üç koridor), her biri 124 gerçek motor adımı. Her durumda üç normal ve üç Çelik Siper isabeti, koruma ve süre birebir. Üç ters durum: emici kalkan, ölüm, iptal. Normal saldırıda 15 farklı kare gerçek Canvas çiziminde görüldü. Bu kontrollü savaş; gerçek cihaz veya canlı eşleşme değil.
+- SHA256 WebP 57d44281a39b04436ae5a15910cc9914752939705c20d63e0b72c3e513d13105; aday HTML 27058fd39421dc526d6878cdd2bb93c0bc48efd390fbc090c6c83c5c428478fb.
+- Ana dal, Play ve canlı servis değiştirilmedi. Genel dokuz mod CI, fiziksel Android, iki cihaz ve kalan minyonlar açık. Herhangi bir AAB üretilmedi.
