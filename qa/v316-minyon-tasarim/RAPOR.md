@@ -1,0 +1,10 @@
+# Arena Forge Pro – Minyon gövdeleri, ilk tur
+Kapsam yalnız karakter/minyon görseli. Efekt, saldırı/hasar ve oyun dosyaları değiştirilmedi. Temel V316 release/v316-grave-hit-candidate 84ec443cd74ae404b43943601959121bdfb31df3 / AAB içi HTML 28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687.
+
+59 aktif V316 minyonunun gerçek sahadaki sabit duruşu incelendi. 59/59 ID, [minyon yetenek envanteri](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/claude/minyon-yetenekleri-af285/minyon-yetenekleri/ENVANTER.md) ile eşleşti. [Eski nadirlik testi](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/test/59-minyon-nadirlik-14-13-16-12-4/onarim/59_minion_rarity_manifest.json) arşiv doğrulaması, üretim nadirliği talimatı değildir. Kalanlar sabit durumda görünür; 59 animasyon onayından geçmiş sayılmaz. Var olan onaylı biçimler korunmalı.
+
+1. Buz Elementali: Parlak tek mavi değer ve sıkışan gövde/kol sınırını ayrı buz plakaları, koyu gövde, çatallı buz tacı ve ayak temasıyla ayır. Efsanevi arşiv, rol Kırılgan Buz; amaç şövalye değil elemental. Yeni özgün şeffaf 2.5D çizim OpenAI ImageGen ile üretildi. WebP 190×338. Aynı V316 gerçek arena, 740 ve 800, iki takımdan sabit poz önizlemesi. Tabandaki önce gerçek oyun çizimi, sonrası yalnız QA katmanı; FBX, oyun içi saldırı/yürüyüş ve Android doğrulaması yok. Yeni silüet daha dar; düşük boyutta okunurluk ikinci turda ölçülecek. Bu aşamada oyuna sabit resim eklenmez.
+2. Ateş Elementali: Buzla aynı kalıbın renk değiştirilmişi gibi görünüyor. Irmak lavı gövdesi, derin kömür kabuk ve eğimli güçlü omuz; efekt eklemeden ayrı dış çizgi.
+3. Donuk Mızrakçı: Soluk metal taş zemine yaklaşıyor. Gece mavisi giysi, temiz metal kenar ve seçilebilir tek uzun mızrak. Gerçek tekli yakın çekimde doğrulandıktan sonra tasarlanacak.
+
+Kırık Kuklacı ve Kırık Saat Efendisi, taşla benzer tonda; bunlar aday inceleme, değiştirilmiş sayılmaz. Tüm 59'u değiştirmeden ilk zayıf gövdenin tarzını ve deformasyonunu doğrula. Ayrı test dalı, ana dal/Play/AAB yok.
