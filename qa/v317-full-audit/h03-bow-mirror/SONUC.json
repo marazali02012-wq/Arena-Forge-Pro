@@ -1,0 +1,46 @@
+{
+  "before": {
+    "1": {
+      "width": 740,
+      "maxRearOffsetPx": 21.145,
+      "groupIds": [],
+      "shotCount": 13,
+      "authorityHits": 13
+    },
+    "2": {
+      "width": 800,
+      "maxRearOffsetPx": 0.0,
+      "groupIds": [],
+      "shotCount": 13,
+      "authorityHits": 0
+    }
+  },
+  "after": {
+    "1": {
+      "width": 740,
+      "maxRearOffsetPx": 22.297,
+      "groupIds": [],
+      "shotCount": 11,
+      "authorityHits": 13
+    },
+    "2": {
+      "width": 800,
+      "maxRearOffsetPx": 22.444,
+      "groupIds": [
+        1,
+        4
+      ],
+      "shotCount": 9,
+      "authorityHits": 0
+    },
+    "matchedRearShots": [
+      {
+        "time": 9.583,
+        "hostOffset": -22.297,
+        "peerOffset": 22.444,
+        "peerArrowVsWorldPx": 3.106,
+        "peerArrowVsDrawnPx": -19.338
+      }
+    ]
+  }
+}
