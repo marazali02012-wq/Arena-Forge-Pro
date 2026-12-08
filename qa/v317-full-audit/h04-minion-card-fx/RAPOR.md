@@ -1,0 +1,5 @@
+# H04b · Minyon kartının kendi Geliştir düğmesi
+
+Önceki adayda ışık Demirci Önizle ve deste ayrıntısını hedefliyordu; Minyonlar listesindeki kartın sağındaki Geliştirme paneli kapsam dışıydı. Yeni aday, seçili minyon kimliği eski işlemle eşleşirse ve kayıt başarılırsa aynı bir saniyeden kısa ışığı bu panele de verir. Yeni maliyet, yeni düğme, ödül veya ekonomi değişikliği yok. İlk aday SHA256 f3b6d7a7895b027bf06eda7926d87082d0c6be9da69fadd15e4b2e7bb6bf2a00; bu aday 78922601344bcd00e73a2225bfc5c1e6ed921baeed1664757dff5616f201b8f7.
+
+[Kanıt](KANIT.webp) ve [sonuçlar](checks.json): Misafir girişinden Minyonlar → Büyücü kartı → Geliştir. Beş aşama ve kaynaklar test profiline geçici verildi; gerçek düğme, harcama ve kayıt yolu kullanıldı. 740×360 önceki aday: seviye ve kayıt doğru, panel ışığı yok. 740×360 ve 800×360 yeni aday: seviye 1→2, bedel 50 kredi ve doğru parça, kayıt 2, panel ışığı bir kez, yetersiz kredide hiç ışık yok. Aynı doğal kaynak kazanımı, bütün minyonlar ve fiziksel cihaz bu çalışmada ölçülmedi. Canlıya, Play'e veya ana dala uygulanmadı. Geri dönüş: bu kaynak yamasını uygulamamak.

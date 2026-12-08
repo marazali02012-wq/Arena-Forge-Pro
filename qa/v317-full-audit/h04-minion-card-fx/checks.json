@@ -1,0 +1,26 @@
+{
+  "740-before": {
+    "tap": "Minyonlar → kart → Geliştir",
+    "no_glow_if_short": true,
+    "one_saved_level": true,
+    "credit_cost": 50,
+    "visible_after_success": false,
+    "key": "mage"
+  },
+  "740-candidate": {
+    "tap": "Minyonlar → kart → Geliştir",
+    "no_glow_if_short": true,
+    "one_saved_level": true,
+    "credit_cost": 50,
+    "visible_after_success": true,
+    "key": "mage"
+  },
+  "800-candidate": {
+    "tap": "Minyonlar → kart → Geliştir",
+    "no_glow_if_short": true,
+    "one_saved_level": true,
+    "credit_cost": 50,
+    "visible_after_success": true,
+    "key": "mage"
+  }
+}
