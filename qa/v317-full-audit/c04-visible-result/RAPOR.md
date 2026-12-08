@@ -1,0 +1,6 @@
+# V309 emülatör kontrolü: ikinci yalancı yeşil ve kesin V317 koşusu
+
+- [48113385334](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48113385334) yeşil, fakat SHA256 ile doğrulanan rapor arşivindeki iki gerçek PNG görsel olarak RED: 740×360 ve 800×360'da “Oyun açılamadı” durumu. [Kanıt arşivi](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48113385334/artifacts/16189809893). V309 debug, V317 değil.
+- Her iki XML gerçek hata örtüsü metnini ve arkasındaki tıklanabilir misafir girişini birlikte içeriyor. Eski kontrol sadece normal yükleme yazılarını reddediyor, “Oyun açılamadı” metnini kaçırıyordu. Yeni V317 koşusu aynı zamanda bu hata metnini reddediyor. İki eski XML bu nedenle başarılı kabul edilemez.
+- GameActivity aynı metni ana belge yükleme/HTTP hatasında veya açılış sinyali zaman aşımında gösterebilir. Bu iki PNG, hangi dalın olduğunu kanıtlamaz. Gerçek V317 koşusu sonucu gerekiyorsa yalnız testte bu nedenlerin ayrı ölçülmesiyle devam edilir.
+- [V317 exact Android koşusu](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48114955590) kaynak üretim ve SHA kontrolünden geçti; bu rapor yazılırken son Android sonucu bekleniyordu. Yeni AAB veya Play yüklemesi yok.
