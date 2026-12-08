@@ -1,0 +1,25 @@
+{
+  "size": 1471375,
+  "gif_sha256": "e6a6bdcc9739e8e2745ae588d296feabfeafc40f5859bf3d640e2f1771c09448",
+  "gif_frames": 66,
+  "fbx_sha256": "0556d52f6bce01c0982b3548ee3cdfa1b8270977507001f62cbdfcc405570842",
+  "reference_sha256": "d798ea906e271c9e5e81ab14751129a4125cf2c6ebc7fda4f4ae6c8ea5305369",
+  "bones": 65,
+  "walk_contacts": {
+    "near": {
+      "pairs": 28,
+      "max_dx": 0.0,
+      "max_ground_error": 0.0,
+      "max_contact_angle": 0.0
+    },
+    "back": {
+      "pairs": 28,
+      "max_dx": 0.0,
+      "max_ground_error": 0.0,
+      "max_contact_angle": 0.0
+    }
+  },
+  "rejected": [
+    "Sword_Attack_Standing: visual wrist or grip separation frame 80"
+  ]
+}
