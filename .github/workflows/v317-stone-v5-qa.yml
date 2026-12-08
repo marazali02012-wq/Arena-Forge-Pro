@@ -1,4 +1,4 @@
-name: V317 Stone gait V5 isolated evidence
+name: V317 Stone gait V6 isolated evidence
 on:
   push:
     branches: ['recovery/v317-full-audit']
@@ -23,7 +23,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
-      - name: Reconstruct exact V316 and V4, then isolated V5
+      - name: Reconstruct exact V316 and V4, then isolated V5 and V6
         shell: bash
         run: |
           set -euo pipefail
@@ -41,8 +41,10 @@ jobs:
           python3 "$a/apply-stone-body.py" "$w/316.html" "$a/stone-atlas.webp" "$a/stone-rig.json" "$w/body.html"
           python3 qa/v317-full-audit/apply-new-stone-walk-v4.py "$w/body.html" "$w/v4.html"
           python3 qa/v317-full-audit/apply-new-stone-walk-v5.py "$w/v4.html" "$w/v5.html"
-          sha256sum "$w/"{316,body,v4,v5}.html > evidence/html-sha256.txt
+          python3 qa/v317-full-audit/apply-new-stone-walk-v6.py "$w/v5.html" "$w/v6.html"
+          sha256sum "$w/"{316,body,v4,v5,v6}.html | tee evidence/html-sha256.txt
       - name: Controlled game gait and visual frames
+        id: gait
         shell: bash
         run: |
           set -euo pipefail
@@ -64,24 +66,39 @@ jobs:
           new=old+"""
              const folder=out+'/'+w+'-'+team;
              fs.mkdirSync(folder,{recursive:true});
-             await page.screenshot({path:folder+'/'+String(i).padStart(3,'0')+'.png'});
+             await page.screenshot({path:folder+'/'+String(i).padStart(3,'0')+'.jpg',type:'jpeg',quality:94});
           """
           assert src.count(old)==1
           Path('qa/v317-full-audit/.qa-gait-capture.cjs').write_text(src.replace(old,new))
           PY
-          for v in body v4 v5; do
+          for v in body v4 v5 v6; do
             node qa/v317-full-audit/.qa-gait-capture.cjs "$w/$v.html" "evidence/$v"
           done
           for pair in 740-ally 800-enemy; do
-            ffmpeg -nostdin -v error -framerate 25 -i "evidence/v4/$pair/%03d.png" -framerate 25 -i "evidence/v5/$pair/%03d.png" -filter_complex hstack=inputs=2 -c:v libx264 -pix_fmt yuv420p "evidence/$pair-v4-v5.mp4"
+            for base in v4 v5; do
+              ffmpeg -nostdin -v error -framerate 25 -i "evidence/$base/$pair/%03d.jpg" -framerate 25 -i "evidence/v6/$pair/%03d.jpg" -filter_complex hstack=inputs=2 -c:v libx264 -pix_fmt yuv420p "evidence/$pair-$base-v6.mp4"
+            done
           done
-          python3 qa/v317-full-audit/verify-new-walk.py evidence/v4 evidence/v5 > evidence/v4-v5-measurements.json
-          python3 qa/v317-full-audit/verify-new-walk.py evidence/body evidence/v5 > evidence/body-v5-measurements.json
-          python3 qa/v317-full-audit/verify-new-walk.py evidence/v4 evidence/v5 --strict > evidence/strict-v4-v5.json
+          for base in body v4 v5; do
+            python3 qa/v317-full-audit/verify-new-walk.py "evidence/$base" evidence/v6 | tee "evidence/$base-v6-measurements.json"
+          done
+          rc=0
+          for base in v4 v5; do
+            python3 qa/v317-full-audit/verify-new-walk.py "evidence/$base" evidence/v6 --strict > "evidence/strict-$base-v6.json" || rc=1
+          done
+          exit "$rc"
+      - name: Controlled four-case Stone combat parity
+        if: steps.gait.outcome == 'success'
+        shell: bash
+        run: |
+          set -euo pipefail
+          export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
+          w="$RUNNER_TEMP/stone"
+          python3 qa/v317-full-audit/stone-combat-matrix.py qa/v317-full-audit/hurt-actual-combat.cjs "$w/v4.html" "$w/v6.html" evidence/combat
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: stone-v5-controlled-gait-evidence
+          name: stone-v6-controlled-gait-evidence
           path: evidence/
           if-no-files-found: error
           retention-days: 14
