@@ -1,0 +1,22 @@
+{
+  "740": {
+    "card": "af37_kilicli_asker",
+    "slot": 0,
+    "no_glow_if_short": true,
+    "one_saved_level": true,
+    "credit_cost": 50,
+    "one_glow_on_shortcut": true,
+    "reopen_no_glow": true,
+    "same_12_cards": true
+  },
+  "800": {
+    "card": "af37_kilicli_asker",
+    "slot": 0,
+    "no_glow_if_short": true,
+    "one_saved_level": true,
+    "credit_cost": 50,
+    "one_glow_on_shortcut": true,
+    "reopen_no_glow": true,
+    "same_12_cards": true
+  }
+}
