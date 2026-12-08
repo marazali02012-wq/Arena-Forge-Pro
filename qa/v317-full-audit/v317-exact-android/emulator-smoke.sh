@@ -5,6 +5,14 @@ pkg=com.arenaforgepro.game.v317test
 activity=com.arenaforgepro.game.GameActivity
 results=fragment-emulator
 mkdir -p "$results"
+capture_ui() {
+  local target="$1" remote=/sdcard/arena-v317-guest.xml
+  rm -f -- "$target"
+  adb shell rm -f "$remote" || return 1
+  adb shell uiautomator dump "$remote" >/dev/null || return 1
+  adb pull "$remote" "$target" >/dev/null 2>&1 || { rm -f -- "$target"; return 1; }
+  [[ -s "$target" ]]
+}
 adb install "$apk"
 adb shell svc wifi disable
 adb shell svc data disable
@@ -17,9 +25,11 @@ for width in 740 800; do
   adb shell am start -W -n "$pkg/$activity" | tee "$results/start-$width.txt"
   grep -Fq 'Status: ok' "$results/start-$width.txt"
   for attempt in {1..12}; do
-    adb shell rm -f /sdcard/arena-c04.xml
-    adb shell uiautomator dump /sdcard/arena-c04.xml >/dev/null
-    adb pull /sdcard/arena-c04.xml "$results/window-$width.xml"
+    if ! capture_ui "$results/window-$width.xml"; then
+      printf 'UI snapshot unavailable: entry %s attempt %s\n' "$width" "$attempt" >> "$results/ui-retries.txt"
+      sleep 2
+      continue
+    fi
     if grep -Fq 'Oyun açılamadı' "$results/window-$width.xml"; then break; fi
     if python3 qa/v317-full-audit/c04-emulator-result/screen_ready.py "$results/window-$width.xml"; then break; fi
     sleep 3
@@ -34,13 +44,8 @@ for width in 740 800; do
   read -r x y < "$results/guest-tap-$width.txt"
   adb shell input tap "$x" "$y"
   helper=qa/v317-full-audit/v317-exact-android/ui-point.py
-  capture_ui() {
-    adb shell rm -f /sdcard/arena-v317-guest.xml
-    adb shell uiautomator dump /sdcard/arena-v317-guest.xml >/dev/null
-    adb pull /sdcard/arena-v317-guest.xml "$1" >/dev/null
-  }
   for step in {1..15}; do
-    capture_ui "$results/guest-$width.xml"
+    if ! capture_ui "$results/guest-$width.xml"; then sleep 2; continue; fi
     if python3 "$helper" "$results/guest-$width.xml" home; then break; fi
     if pos="$(python3 "$helper" "$results/guest-$width.xml" skip)"; then
       if [[ ! -s "$results/tutorial-$width.png" ]]; then
@@ -58,7 +63,7 @@ for width in 740 800; do
   adb shell am start -W -n "$pkg/$activity" | tee "$results/restart-$width.txt"
   grep -Fq 'Status: ok' "$results/restart-$width.txt"
   for step in {1..15}; do
-    capture_ui "$results/reopen-$width.xml"
+    if ! capture_ui "$results/reopen-$width.xml"; then sleep 2; continue; fi
     if python3 "$helper" "$results/reopen-$width.xml" home; then
       printf 'home\n' > "$results/reopen-state-$width.txt"
       break
@@ -75,5 +80,6 @@ for width in 740 800; do
   adb logcat -d -s AndroidRuntime:F > "$results/guest-runtime-$width.txt"
   if grep -Eq 'FATAL EXCEPTION|Process: com\.arenaforgepro\.game\.v317test' "$results/guest-runtime-$width.txt"; then exit 1; fi
 done
+
 
 
