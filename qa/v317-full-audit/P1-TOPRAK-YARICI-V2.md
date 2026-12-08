@@ -1,0 +1,7 @@
+# Toprak Yarıcı V2 — görsel QA adayı
+- Exact V316 taban SHA256 28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687. P1 sırası a11ffa4b697d4c38c7fa1371460b18c7c825cd31.
+- Özgün kaya kabuklu, kazıcı pençeli gövde. Atlas hücresi 80x80 → 240x240; 32 yeni 2.5D kare (idle/walk/attack/hurt), 8 eski ölüm fallback karesi 3x ölçekli. Gerçek FBX/3D değildir. Eski stride .114 ve hover 0 aynı.
+- V1 SHA256 7f7597ffd422541e5864d918a6af228bc34a0de76c96c9ecfd1642ed10c259d5. Gözle denetimde hazırlık pençe kaldırma zayıf; üretim RED. V2 hazırlık kaldırma 29 atlas px, ileri pençe kontrolü 35 atlas px; bunlar deformasyon kontrol noktası, gerçek dünya hareket ölçüsü değildir. Dört diğer atlas V1 ile bayt eşit. V2 görsel hamle daha belirgin fakat eski doğal saldırının tam eşdeğerliği kanıtlanmadı.
+- V2 SHA256 150f200da0b080172b37c92f277595a5c4537a7c5b4567eed830f08ea6c42953. Beş atlas toplam 496138 bayt. Sadece hedef minyonun atlas/geometri verileri değişti; ters diff exact ve tekrar uygulama cmp eşit. İzole gerçek drawFrame: 160 stok +160 aday başarılı, her durumda 8 ayrı çizim; görsel montaj gözle incelendi.
+- Yerel Arena_V317_Toprak_Yarici_V2_QA.zip 1645732 bayt, 16 giriş, CRC temiz, SHA256 8fef12419c589bbe1d1773d467b476d460d4eb4b98d1bc6c2a67b65aef648fb0. Atlas binary GitHub'a aktarılmadı; belge yalnız denetim kaydı.
+- Açık: gerçek maç, Toprak Çıkışı/dalma, normal saldırı, ayak teması, WebGL/Android ve üretim entegrasyonu. V316, ana dal, Play, hasar, hız, menzil, ekonomi ve diğer minyonlar değiştirilmedi.
