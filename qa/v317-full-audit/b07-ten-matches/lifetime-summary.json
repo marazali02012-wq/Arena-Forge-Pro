@@ -1,0 +1,61 @@
+[
+  {
+    "sample": "menu-cold",
+    "renderer_mib": 494.18,
+    "counters": {
+      "context.2d": 79,
+      "context.2d.attached": 1,
+      "interval.created": 26,
+      "context.2d.detached": 78,
+      "interval.cleared": 2,
+      "activeIntervals": 24
+    }
+  },
+  {
+    "sample": "menu-1-after-gc",
+    "renderer_mib": 563.8,
+    "counters": {
+      "context.2d": 88,
+      "context.2d.attached": 1,
+      "interval.created": 26,
+      "context.2d.detached": 87,
+      "interval.cleared": 2,
+      "context.webgl": 1,
+      "context.webgl.detached": 1,
+      "bitmap.created": 4,
+      "activeIntervals": 24
+    }
+  },
+  {
+    "sample": "menu-2-after-gc",
+    "renderer_mib": 585.13,
+    "counters": {
+      "context.2d": 88,
+      "context.2d.attached": 1,
+      "interval.created": 26,
+      "context.2d.detached": 87,
+      "interval.cleared": 2,
+      "context.webgl": 1,
+      "context.webgl.detached": 1,
+      "bitmap.created": 6,
+      "bitmap.close": 2,
+      "activeIntervals": 24
+    }
+  },
+  {
+    "sample": "menu-3-after-gc",
+    "renderer_mib": 593.5,
+    "counters": {
+      "context.2d": 88,
+      "context.2d.attached": 1,
+      "interval.created": 26,
+      "context.2d.detached": 87,
+      "interval.cleared": 2,
+      "context.webgl": 1,
+      "context.webgl.detached": 1,
+      "bitmap.created": 7,
+      "bitmap.close": 3,
+      "activeIntervals": 24
+    }
+  }
+]
