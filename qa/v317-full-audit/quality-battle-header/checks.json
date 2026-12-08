@@ -1,0 +1,36 @@
+[
+  {
+    "width": 740,
+    "old_clip_bottom": 45.390625,
+    "new_clip_bottom": 55.390625,
+    "home_glyph_bottom": 54.015625,
+    "enemy_glyph_bottom": 54.015625,
+    "orange_pixels_in_restored_row": [
+      0,
+      162
+    ],
+    "unchanged_hud_boxes": 10,
+    "timer": [
+      "03:00",
+      "02:59"
+    ],
+    "errors": []
+  },
+  {
+    "width": 800,
+    "old_clip_bottom": 45.390625,
+    "new_clip_bottom": 55.390625,
+    "home_glyph_bottom": 54.015625,
+    "enemy_glyph_bottom": 54.015625,
+    "orange_pixels_in_restored_row": [
+      0,
+      169
+    ],
+    "unchanged_hud_boxes": 10,
+    "timer": [
+      "03:00",
+      "02:59"
+    ],
+    "errors": []
+  }
+]

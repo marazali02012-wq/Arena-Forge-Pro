@@ -26,3 +26,5 @@ Bu liste önceki [yayın kapısına](../YAYIN-ONCESI-KESIN-LISTE-2026-12-08.md) 
 **Q04 ilk aday:** [Kapalı kapak → açılış → kartlar](../quality-chest/RAPOR.md); Basit/Usta iki boyutta kayıt ve yeniden açılış geçti. [Delüks üç kart yerleşimi](../quality-chest-deluxe/RAPOR.md) düzeltildi ve üç sandık iki boyutta yeniden kontrol edildi. Doğal kazanma, gerçek cihaz ve diğer ödüller açık. Sırada Q05 savaş HUD ve giriş.
 
 **Q05 ilk düzeltme:** [Maç sayacı görünür](../quality-battle-hud/RAPOR.md); 740×360 ve 800×360 yerel Arena testinde mevcut düzen korunuyor. Kalan HUD, açılış kararması ve fiziksel Android denetimi açık.
+
+**Q05 devam:** [Kesilen komutan satırı](../quality-battle-header/RAPOR.md) iki boyutta açıldı; mevcut HUD yerleşimi birebir. Kararma ve Android denetimi açık.
