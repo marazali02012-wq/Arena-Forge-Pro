@@ -1,0 +1,39 @@
+# V317 — herkese açık yayın öncesi kesin çalışma sırası (08.12.2026)
+Kullanıcı kararı: GIF/FBX gösterim deneylerini durdur; pürüzlü minyonları mevcut 2.5D oyunda düzelt, sonra yayın hazırlığı ve kalan eksikleri tamamla. 28 Aralık hedef, zorunlu tarih değil. Ana dal, Play, canlı servis, reklam ve mağaza değiştirilmez. Üretim erişimi başvurusu gerçek yayın değildir. Yeni işlev ekleme.
+## Doğrulanmış başlangıç
+- Dal: recovery/v317-full-audit; denetlenen HEAD 81542fe6db8d5f9d706bdd909c1b93ef8a2847f6. V316 kurtarma tabanı 84ec443cd74ae404b43943601959121bdfb31df3. V316 exact HTML SHA256 28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687.
+- [59 saha denetimi](P1-59-MINYON-SAVAS-GORSEL-SONUC.md): 472 kontrollü ekran, 118 satır, 117 hatasız kayıt ve 1 RED. Bu normal/özel saldırı, gerçek maç veya tüm minyonların kabulü değildir.
+- [Darbe](P0-DARBE.md), [dev çizim sırası](P0-DEV-KATMAN.md), [Taş Devi V8 üç yerel maç](stone-v8-full-match/RAPOR.md), [M01 WebGL](m01-havada-vurus-webgl/RAPOR.md) ayrı adaylar; tek paket veya fiziksel Android kabulü yok.
+- Önceki komut merkezi okundu. Son kullanıcı kararı GIF deneylerini kapsam dışı bırakır; gerçek oyundaki görsel ve mekanik kabul devam eder. M01 deneysel atlası otomatik entegre etme; stok M01 korunabilir, gerçek maç ve cihazda doğrula.
+## A — Görsel onarım (ilk iş; tek tek)
+| No | Minyon | Mevcut durum / sıradaki iş |
+|---|---|---|
+| A01 | Gece Yırtıcısı | V2 saldırı adayı var; atlas/patch binary GitHub'da yok; kurtar veya yeniden üret, doğal savaş ve pençe teması. |
+| A02 | Kök Titanı | V2 saldırı adayı var; binary yok; kabuk/yüz/pençe ayrımı ve gerçek saldırı. |
+| A03 | Toprak Yarıcı | V2 aday, binary yok; normal saldırı ve Toprak Çıkışı/dalma testi. |
+| A04 | Kehribar Şövalye | V7–V12 yürüyüş RED; başarısız raster yöntemini tekrarlama; güvenli stok veya üstün tutarlı aday. |
+| A05 | Sıçrayan Koçbaşı | Boynuz, bacak, gövde kenarları; özgün 2.5D, özel sıçrama korunur. |
+| A06 | Ateş Elementali | Konsept mevcut, atlas yok; Lav Golemi ile silüet farklı olmalı. |
+| A07 | Buz Elementali | Önceki aday var; uzun fixture ve üretim kabulü açık. |
+| A08 | Zincir Kıran | Metal/zincir ayrımı, kenar netliği. |
+| A09–16 | Kırık Kuklacı, Kırık Saat Efendisi, Donuk Mızrakçı, Kapı Ustası, İskelet Savaşçı, İskelet Kalkanlı, Taş Devi, Orman Ruhu | İkinci öncelik kontrast/silüet. Taş Devi V8 mevcut; yeniden çizmek yerine kanıtla. |
+- Gölge Suikastçı ayrı RED: rakipte 3 karede görsel çıpa yok. Gizlilik, fixture ve gerçek çizim koşulunu ayır; davranış kanıtlanmadan mekanik değiştirme.
+- 43 diğer kart için yeni tasarım zorunlu değil; gerçek saldırı, özel yetenek, yürüyüş, ölüm ve iki takım/üç koridor kontrolü yapılır.
+- Kabul: gerçek savaşta aynı tohum/ölçek/ekran, iki yön, 740/800x360, Canvas/WebGL, ayak teması, silah/uzuv, silüet, doğru isabet, hasar/menzil/hız değişmezliği, mezar taşı ve cihaz performansı. RED aday dışarıda kalır. GIF teslimi yok; gerçek kare ve motor kaydı yeterli kanıt parçaları, tek başına tam hareket kabulü değil.
+## B — Yayını engelleyen kritik sistemler (tamamı açık, önceki kısmi testler korunur)
+- [ ] B01: P0 darbe, dev örtüşme, ayak kayması, kesilen animasyon, M01 ve 59 kart gerçek isabet/yetenek/ölüm regresyonu; tek aday paketinde doğrulama.
+- [ ] B02: Gerçek iki Android cihaz online; eşleşme, bot fallback, bağlantı kopması, tekrar giriş, tek sonuç/tek ödül; çift zafer yok.
+- [ ] B03: Kupa, sıralama, sandık, Pass, Kupa Yolu, etkinlik ve minyon parçaları; sunucu verisi, tekrar ödül/yarış/hile koruması.
+- [ ] B04: Dokuz mevcut modda doğal tam maç; Kolosus 2v2 boss, Yankı, Bayrak ve diğer mevcut modlar; zafer/yenilgi ve sonuç ekranı.
+- [ ] B05: Google giriş, misafir, eğitim, profil/yükleme/senkron/yeniden kurulum ve kayıt kalıcılığı; çalışan giriş/ana üs korunur.
+- [ ] B06: Sohbet/arkadaş/PM gerçek iki hesap; gerekli sunucu SQL/politika ve erişim testleri.
+- [ ] B07: Fiziksel Realme C55 ve ikinci cihaz; FPS/frame-time, RAM, sıcaklık, uzun maç, uygulama arka plan/dönüş, HUD ve WebView. Düşük cihaz hedef 30 FPS; ölçüm olmadan kabul yok.
+- [ ] B08: Tüm değişiklikleri tek geri dönüşlü adayda birleştir, doğal maç/cihaz regresyonu ve temiz paketleme; kaynak diff/hash/CI ve gerçek kare kaydı. Reklam ve mağaza kapalı kalır.
+## C — Google Play yayın kapısı (hesap durumu ayrıca doğrulanacak)
+- [ ] C01: Play Console üretim erişimi başvurusu/kararını kontrol et; kapalı testi sürdür. Başvuruyu yayınla karıştırma.
+- [ ] C02: Güncel hedef API ve Play Console uyarıları, sürüm kodu, imzalama/uyumlu AAB, güncelleme ve temiz kurulum.
+- [ ] C03: Mağaza metni, gerçek oyun ekran görüntüleri, gizlilik politikası, veri güvenliği, içerik derecelendirmesi, hedef kitle, uygulama erişim talimatları; hesap oluşturuluyorsa hesap silme koşulları. Beyanları gerçek davranışla doğrula.
+- [ ] C04: Play ön yayın raporunu ve çökme/ANR uyarılarını değerlendir, son test kullanıcılarından geribildirim topla.
+- [ ] C05: A/B/C açık kritik iş kalmadığında kullanıcıya son yayın onayı için kanıt/özet sun. Kullanıcı onayı olmadan herkese açma.
+## Bu oturumdaki engeller
+GitHub bağlantı aracıyla dosyalar ve HEAD okunabildi; yerel Git DNS github.com çözümlenemedi. A01–03 yerel ZIP'leri bu oturumda bulunmadı, Drive isim sorgusu sonuç vermedi. Yeni minyon atlası veya oyun kodu değiştirilmedi ve fiziksel test yapılmadı. Bu belge mevcut gerçek raporların konsolidasyonudur, tamamlanmış onarım değildir. Önce A01 binary kurtarma/yeniden üretim ve gerçek karşılaştırma.
