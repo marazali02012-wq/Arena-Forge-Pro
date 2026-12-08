@@ -85,6 +85,8 @@ try{
       stage1:text.includes('İLK SAVAŞ · 1/2'),stage2:text.includes('İLK SAVAŞ · 2/2'),
       won:(()=>{const img=at('#end .afqv[data-kind="win"] .afqv-emb img[alt="ZAFER"]');const legacy=at("#endTitle");return (shown(img)&&img.complete&&img.naturalWidth>0)||(shown(legacy)&&legacy.innerText.trim()==="ZAFER!");})(),
       card,lane:Number.isFinite(laneY)?{x:innerWidth*.39,y:laneY}:null,
+      resultPanel:bounds(at('#end .afqv[data-kind="win"]')),
+      resultContinueHit:hit(at('#end .afqv [data-afqv-act="go"]'),center(at('#end .afqv [data-afqv-act="go"]'))),
       viewport:[innerWidth,innerHeight],
       pixelRatio:devicePixelRatio,
       visualViewport:visualViewport?[visualViewport.scale,visualViewport.offsetLeft,visualViewport.offsetTop]:null
@@ -147,6 +149,9 @@ try{
   await poll('training, unit deployed',15000,s=>s.playing&&s.stage2);
   await screenshot('tutorial-deployed');
   await poll('natural tutorial victory',120000,s=>!s.playing&&s.won);
+  evidence.victory=await poll('full visible results and hittable Continue',12000,s=>!s.playing&&s.won&&s.resultContinueHit&&
+    s.resultPanel?.every((n,i)=>Math.abs(n-[0,0,s.viewport[0],s.viewport[1]][i])<=1));
+  await save();
   await sleep(2500);
   await screenshot('tutorial-victory');
   await sleep(1400);

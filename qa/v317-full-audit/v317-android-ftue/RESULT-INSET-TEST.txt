@@ -1,0 +1,8 @@
+740 ftue-fallback.html legacySimulation=True fullViewport=False [[0, 0, 44, 44], [22, 22, 0, 0]]
+740 victory-fallback.html legacySimulation=True fullViewport=True [[0, 0, 740, 360], [0, 0, 740, 360]]
+740 ftue-fallback.html legacySimulation=False fullViewport=True [[0, 0, 740, 360], [0, 0, 740, 360]]
+740 victory-fallback.html legacySimulation=False fullViewport=True [[0, 0, 740, 360], [0, 0, 740, 360]]
+800 ftue-fallback.html legacySimulation=True fullViewport=False [[0, 0, 44, 44], [22, 22, 0, 0]]
+800 victory-fallback.html legacySimulation=True fullViewport=True [[0, 0, 800, 360], [0, 0, 800, 360]]
+800 ftue-fallback.html legacySimulation=False fullViewport=True [[0, 0, 800, 360], [0, 0, 800, 360]]
+800 victory-fallback.html legacySimulation=False fullViewport=True [[0, 0, 800, 360], [0, 0, 800, 360]]

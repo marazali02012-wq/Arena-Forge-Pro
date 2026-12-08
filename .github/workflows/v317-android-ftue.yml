@@ -3,7 +3,7 @@ name: Arena exact V317 Android tutorial
 on:
   push:
     branches: ['recovery/v317-full-audit']
-    paths: ['.github/workflows/v317-android-ftue.yml', 'qa/v317-full-audit/v317-android-ftue/emulator-ftue.sh', 'qa/v317-full-audit/v317-android-ftue/train.mjs', 'qa/v317-full-audit/v317-android-ftue/inset-fallback.py']
+    paths: ['.github/workflows/v317-android-ftue.yml', 'qa/v317-full-audit/v317-android-ftue/emulator-ftue.sh', 'qa/v317-full-audit/v317-android-ftue/train.mjs', 'qa/v317-full-audit/v317-android-ftue/result-inset-fallback.py']
 
 permissions:
   actions: read
@@ -46,9 +46,10 @@ jobs:
           printf '12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc  %s\n' "$staging/v317.html" | sha256sum -c -
           game="$staging/v317.html"
           if [[ "${{ matrix.variant }}" == fallback ]]; then
-            python3 qa/v317-full-audit/v317-android-ftue/inset-fallback.py "$game" "$staging/ftue-fallback.html"
+            python3 qa/v317-full-audit/v317-android-ftue/result-inset-fallback.py "$game" "$staging/ftue-fallback.html"
             game="$staging/ftue-fallback.html"
           fi
+          printf '54e968e575d1647cd0b98317ce16b6212cb870774f34139d2204eb6e9f9c861b  %s\n' "$game" | sha256sum -c -
           cp "$game" app/src/main/assets/www/index.html
           sha256sum "$game" | cut -d' ' -f1 > expected-html.txt
           printf 'versionCode=317\n' > version.properties
