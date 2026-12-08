@@ -1,0 +1,202 @@
+{
+  "runs": [
+    {
+      "sha256": "35afa5ec12af83cc28e994d81d82bf4b6fb154d78982e16ea50b280528b77343",
+      "rows": [
+        {
+          "width": 740,
+          "before": {
+            "wins": 0,
+            "losses": null,
+            "credits": 250,
+            "cups": 0
+          },
+          "after": {
+            "wins": 0,
+            "losses": null,
+            "credits": 290,
+            "cups": 0
+          },
+          "results": [
+            {
+              "v": "loss",
+              "mode": "arena",
+              "resultMode": "",
+              "kind": "ranked",
+              "sec": 53,
+              "gain": {
+                "cups": 0,
+                "credits": 40,
+                "tp": 35,
+                "dust": 0,
+                "levels": 0
+              },
+              "stats": {
+                "deployed": 7,
+                "kills": 19,
+                "damage": 879,
+                "towerDamage": 28883,
+                "portalTaken": 39819,
+                "spells": 0,
+                "lost": 4
+              }
+            }
+          ],
+          "errors": [],
+          "drags": 8,
+          "spawn_seen": false,
+          "attack_visible": false
+        }
+      ]
+    },
+    {
+      "sha256": "25614b8ae9d16553294659a0afe9825d57248872e567044d8608abcacdcfb327",
+      "fixture_card_level": 20,
+      "rows": [
+        {
+          "width": 740,
+          "before": {
+            "wins": 0,
+            "losses": null,
+            "credits": 250,
+            "cups": 0
+          },
+          "after": {
+            "wins": 1,
+            "losses": null,
+            "credits": 525,
+            "cups": 25
+          },
+          "results": [
+            {
+              "v": "win",
+              "mode": "arena",
+              "resultMode": "",
+              "kind": "ranked",
+              "sec": 30,
+              "gain": {
+                "cups": 25,
+                "credits": 275,
+                "tp": 100,
+                "dust": 0,
+                "levels": 1
+              },
+              "stats": {
+                "deployed": 5,
+                "kills": 16,
+                "damage": 663,
+                "towerDamage": 39819,
+                "portalTaken": 0,
+                "spells": 0,
+                "lost": 1
+              }
+            }
+          ],
+          "errors": [],
+          "drags": 6,
+          "spawn_seen": false,
+          "attack_visible": false
+        }
+      ]
+    },
+    {
+      "sha256": "35afa5ec12af83cc28e994d81d82bf4b6fb154d78982e16ea50b280528b77343",
+      "rows": [
+        {
+          "width": 800,
+          "before": {
+            "wins": 0,
+            "losses": null,
+            "credits": 250,
+            "cups": 0
+          },
+          "after": {
+            "wins": 0,
+            "losses": null,
+            "credits": 290,
+            "cups": 0
+          },
+          "results": [
+            {
+              "v": "loss",
+              "mode": "arena",
+              "resultMode": "",
+              "kind": "ranked",
+              "sec": 45,
+              "gain": {
+                "cups": 0,
+                "credits": 40,
+                "tp": 35,
+                "dust": 0,
+                "levels": 0
+              },
+              "stats": {
+                "deployed": 6,
+                "kills": 12,
+                "damage": 588,
+                "towerDamage": 13398,
+                "portalTaken": 39819,
+                "spells": 0,
+                "lost": 4
+              }
+            }
+          ],
+          "errors": [],
+          "drags": 7,
+          "spawn_seen": false,
+          "attack_visible": false
+        }
+      ]
+    },
+    {
+      "sha256": "25614b8ae9d16553294659a0afe9825d57248872e567044d8608abcacdcfb327",
+      "fixture_card_level": 20,
+      "rows": [
+        {
+          "width": 800,
+          "before": {
+            "wins": 0,
+            "losses": null,
+            "credits": 250,
+            "cups": 0
+          },
+          "after": {
+            "wins": 1,
+            "losses": null,
+            "credits": 525,
+            "cups": 25
+          },
+          "results": [
+            {
+              "v": "win",
+              "mode": "arena",
+              "resultMode": "",
+              "kind": "ranked",
+              "sec": 29,
+              "gain": {
+                "cups": 25,
+                "credits": 275,
+                "tp": 100,
+                "dust": 0,
+                "levels": 1
+              },
+              "stats": {
+                "deployed": 4,
+                "kills": 11,
+                "damage": 501,
+                "towerDamage": 39819,
+                "portalTaken": 21684,
+                "spells": 0,
+                "lost": 0
+              }
+            }
+          ],
+          "errors": [],
+          "drags": 4,
+          "spawn_seen": false,
+          "attack_visible": false
+        }
+      ]
+    }
+  ]
+}
