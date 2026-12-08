@@ -1,0 +1,29 @@
+{
+  "sha256": "12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc",
+  "rows": [
+    {
+      "sample": "menu-1-after-gc",
+      "renderer_rss_mib": 574.72,
+      "chrome_tmp_mapping_pss_mib": 107.99,
+      "anonymous_mapping_pss_mib": 352.4
+    },
+    {
+      "sample": "menu-3-after-gc",
+      "renderer_rss_mib": 608.85,
+      "chrome_tmp_mapping_pss_mib": 139.57,
+      "anonymous_mapping_pss_mib": 353.11
+    },
+    {
+      "sample": "before-pressure",
+      "renderer_rss_mib": 605.68,
+      "chrome_tmp_mapping_pss_mib": 136.86,
+      "anonymous_mapping_pss_mib": 355.1
+    },
+    {
+      "sample": "after-pressure",
+      "renderer_rss_mib": 480.71,
+      "chrome_tmp_mapping_pss_mib": 12.99,
+      "anonymous_mapping_pss_mib": 354.45
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+# B07 · Paylaşılan bellek Chromium eşlemelerine daraltıldı
+
+- 800×360 exact V317 Chromium, üç Yankı savaşı ve gerçek menüye çıkış. Aynı işleyicideki Linux smaps kayıtları ad bazında gruplandı; ham makine yolları ve özel adresler sonuç dosyasına alınmadı.
+- İlk→üçüncü menüde Chromium geçici dosya eşlemeleri PSS 107,99→139,57 MiB (+31,58). Normal bekleme sonrası yapay basınçta bu grup 136,86→12,99 MiB (−123,87), anonim eşlemeler 355,10→354,45 MiB. RSS 605,68→480,71 MiB. Ayrı ölçümde de benzer biçimde artan kısmın çoğu tarayıcının paylaşılan eşlemelerinden geldi.
+- Bu ad, hangi alt sistemin tek tek sahne kaynağını tuttuğunu kanıtlamaz. Chromium'un [atılabilir paylaşılan bellek kodu](https://chromium.googlesource.com/chromium/src.git/+/1d9a1d3425f0ab9b5350a70203c03a05ea83eabc/components/discardable_memory/service/discardable_shared_memory_manager.cc) basınç altında kullanılabilir belleğin boşaltılabildiği bir mekanizma gösterir; bu oyundaki tüm eşlemeleri o mekanizmaya atfetmiyoruz.
+- Aynı V317 ile 740/800'de normal ve 2D hızlandırma kapalı masaüstü tarayıcı karşılaştırması başladı. Bu yalnız yan etkinin kaynağını ayıran deneydir; oyun paketi, çizim kalitesi ve Android ayarı değişmedi. Fiziksel cihaz RAM/FPS hâlâ açık.
