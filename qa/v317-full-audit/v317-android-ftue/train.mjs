@@ -1,0 +1,133 @@
+import assert from 'node:assert/strict';
+import {execFileSync} from 'node:child_process';
+import {writeFile} from 'node:fs/promises';
+import {join} from 'node:path';
+import {setTimeout as sleep} from 'node:timers/promises';
+
+const deltas = {battles:1,wins:1,credits:50,xp:50};
+function validate(before,after) {
+  for(const [key,gain] of Object.entries(deltas)){
+    assert(Number.isInteger(before[key]) && Number.isInteger(after[key]), key+' not an integer');
+    assert.equal(after[key]-before[key],gain,key+' wrong tutorial delta');
+  }
+}
+if(process.argv[2]==='--self-test'){
+  const b={battles:0,wins:0,credits:250,xp:0};
+  validate(b,{battles:1,wins:1,credits:300,xp:50});
+  assert.throws(()=>validate(b,{battles:1,wins:1,credits:350,xp:50}));
+  assert.throws(()=>validate(b,{battles:1,wins:0,credits:300,xp:50}));
+  assert.throws(()=>validate(b,{battles:1,wins:1,credits:null,xp:50}));
+  process.exit(0);
+}
+const [port,out,width]=process.argv.slice(2);
+assert(/^\d+$/.test(port)&&out&&/^(740|800)$/.test(width));
+const deadline=Date.now()+30000;
+let target;
+while(!target&&Date.now()<deadline){
+  try{
+    const r=await fetch('http://127.0.0.1:'+port+'/json/list',{signal:AbortSignal.timeout(2000)});
+    if(r.ok)target=(await r.json()).find(x=>x.type==='page'&&x.url.endsWith('/assets/www/index.html'));
+  }catch{}
+  if(!target)await sleep(350);
+}
+assert(target?.webSocketDebuggerUrl,'Game WebView unavailable');
+const url=new URL(target.webSocketDebuggerUrl);
+assert.equal(url.protocol,'ws:');
+assert.equal(url.hostname,'127.0.0.1');
+assert.equal(url.port,port);
+const ws=new WebSocket(url);
+let seq=0;
+const waiting=new Map();
+ws.addEventListener('message',e=>{
+  const m=JSON.parse(e.data);
+  const handle=waiting.get(m.id);
+  if(handle)handle(m.error?Error(m.error.message):null,m.result);
+});
+try{
+  await new Promise((yes,no)=>{
+    const alarm=setTimeout(()=>no(Error('debugger connection timed out')),5000);
+    ws.addEventListener('open',()=>{clearTimeout(alarm);yes()},{once:true});
+    ws.addEventListener('error',()=>{clearTimeout(alarm);no(Error('debugger connection refused'))},{once:true});
+  });
+  const call=(method,params={})=>new Promise((resolve,reject)=>{
+    const id=++seq;
+    const timer=setTimeout(()=>{waiting.delete(id);reject(Error('CDP timeout: '+method))},6500);
+    waiting.set(id,(e,v)=>{clearTimeout(timer);waiting.delete(id);if(e)reject(e);else resolve(v);});
+    ws.send(JSON.stringify({id,method,params}));
+  });
+  const read=async(expression)=>{
+    const r=await call('Runtime.evaluate',{expression,returnByValue:true});
+    assert(!r.exceptionDetails,'read-only WebView probe failed: '+r.exceptionDetails?.text);
+    return r.result.value;
+  };
+  const state=()=>read(`(() => {
+    const shown=e=>{if(!e?.getClientRects().length)return false;const s=getComputedStyle(e);return s.display!=='none'&&s.visibility!=='hidden';};
+    const at=q=>document.querySelector(q);
+    const center=e=>{if(!shown(e))return null;const r=e.getBoundingClientRect();return {x:r.left+r.width/2,y:r.top+r.height/2};};
+    const text=document.body.innerText;
+    const go=at('#afpFtue [data-f="go"]');
+    const card=center(at('#battleRoster .battlePick.energy-ready'));
+    const laneY=window.__AFP295Debug?.snap?.()?.lanes?.[1];
+    return {
+      intro:shown(at('#afpFtue [data-f="skip"]')),
+      gift:shown(go)&&go.innerText.includes('SAVAŞA BAŞLA')?center(go):null,
+      playing:window.__AF39?.playing?.()===true,
+      stage1:text.includes('İLK SAVAŞ · 1/2'),stage2:text.includes('İLK SAVAŞ · 2/2'),
+      won:text.split(/\\n/).some(v=>v.trim()==='ZAFER'),
+      card,lane:Number.isFinite(laneY)?{x:innerWidth*.39,y:laneY}:null,
+      viewport:[innerWidth,innerHeight]
+    };
+  })()`);
+  const poll=async(label,ms,predicate)=>{
+    const end=Date.now()+ms;let x;
+    while(Date.now()<end){
+      x=await state();if(predicate(x))return x;
+      await sleep(250);
+    }
+    throw Error(label+' not observed; last='+JSON.stringify(x));
+  };
+  const screenshot=async(name)=>{
+    const data=execFileSync('adb',['exec-out','screencap','-p'],{timeout:10000,maxBuffer:16*1024*1024});
+    assert.equal(data.subarray(1,4).toString(),'PNG');
+    await writeFile(join(out,name+'-'+width+'.png'),data);
+  };
+  const point=(p,v)=>assert(p&&p.x>0&&p.y>0&&p.x<v[0]&&p.y<v[1],'point outside the visible viewport');
+  const touch=(type,p)=>call('Input.dispatchTouchEvent',{type,touchPoints:p?[{x:p.x,y:p.y,id:1}]:[]});
+  const counts=()=>read(`(() => {
+    const p=window.__AFP171Bridge?.getProfile?.();
+    return p?{battles:p.battles,wins:p.wins,credits:p.credits,xp:p.xp}:null;
+  })()`);
+  const evidence={};
+  const save=()=>writeFile(join(out,'training-'+width+'.json'),JSON.stringify(evidence,null,2)+'\n');
+  await poll('opening story',30000,s=>s.intro);
+  await screenshot('tutorial-story');
+  const gift=await poll('gift screen',30000,s=>s.gift);
+  evidence.before=await counts();await save();
+  assert(evidence.before&&evidence.before.battles===0&&evidence.before.wins===0,'not a fresh guest');
+  await screenshot('tutorial-gift');
+  point(gift.gift,gift.viewport);
+  await touch('touchStart',gift.gift);await touch('touchEnd');
+  const s=await poll('training, deploy step',35000,s=>s.playing&&s.stage1&&s.card&&s.lane);
+  await screenshot('tutorial-training');
+  point(s.card,s.viewport);point(s.lane,s.viewport);
+  evidence.touch={from:s.card,to:s.lane,viewport:s.viewport};await save();
+  await touch('touchStart',s.card);
+  for(let i=1;i<=12;i++){
+    await touch('touchMove',{x:s.card.x+(s.lane.x-s.card.x)*i/12,y:s.card.y+(s.lane.y-s.card.y)*i/12});
+    await sleep(24);
+  }
+  await touch('touchEnd');
+  await poll('training, unit deployed',15000,s=>s.playing&&s.stage2);
+  await screenshot('tutorial-deployed');
+  await poll('natural tutorial victory',120000,s=>!s.playing&&s.won);
+  await screenshot('tutorial-victory');
+  const end=Date.now()+8000;
+  let verdict;
+  do{
+    evidence.after=await counts();await save();
+    try{validate(evidence.before,evidence.after);verdict=null;break;}catch(e){verdict=e;}
+    await sleep(250);
+  }while(Date.now()<end);
+  if(verdict)throw verdict;
+  console.log('Natural training and earned progress verified at '+width);
+}finally{ws.close();}
