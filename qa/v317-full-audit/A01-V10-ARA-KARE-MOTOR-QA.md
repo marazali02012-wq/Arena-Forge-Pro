@@ -1,0 +1,6 @@
+# A01 V10 — 32 kareli yürüyüş ve regresyon QA, 08.12.2026
+- V9 çift pençe görüntüsü nedeniyle RED. V10 tek kaynak optical-flow ile 8 ana poz korunarak 24 ara poz ekledi. 32 kare 240x240, 4x8 lossless WebP; 4 hedefli kaynak farkı ve ters fark exact V8. V8 SHA256 36218aa1c6870285d2a5dd1772e6fea8e6184b69b1447d314b2a51a56f190e54, V10 410775a4a271bc63b8bacd5321436ca1702558316789b11a72f643f412ece872.
+- Gerçek kontrollü Canvas motoru: orta koridor 300/300, üç koridor savaş/ölüm 1380/1380, özel yetenek 1680/1680 eşli adım; mekanik fark 0. Tekrarlı test kapsamları birbirinden bağımsız değildir; toplama benzersiz senaryo sayısı denmez.
+- Aynı yürüyüş karesinde yatay öteleme V8 7.4592/8.064 CSS px, V10 40ms örneklemde 0 tekrar grubu. Fakat ilk dört karede arka tırnak parlak piksel merkezi yaklaşık 8.30–8.97 CSS px taşınıyor. Anatomik yük taşıyan pençe ölçümü değil; temas kabulü RED/açık. Ara kare tek başına çözüm olmadı.
+- WebGL izinli koşu 300 adım çalıştı fakat gerçek renderer Canvas 2D fallback; WebGL kabulü yok. Fiziksel cihaz ve doğal maç açık.
+- Geniş QA ZIP V317_A01_Gece_V10_Genis_QA.zip SHA256 8492f0e0f81281628e0ff0bae4b3ffc8381b4dc021eef5ef53055f1fdf98bf42. Binary yerelde; bu commit yalnız rapor. V8 ve üretim korunur. V11 yalnız pençe temas adayı, A02 ve yayın kapısı açık.
