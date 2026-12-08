@@ -1,0 +1,7 @@
+# A01 V12 — V316 karşılaştırmalı portal ve ödül QA
+08.12.2026. Önceki kontrollü V12 zafer kaydı a024a581741296d294f8d714d085c9a2dbdf95b8.
+- Exact V316 SHA256 28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687 ve V12 37d0028fe8cd5e46b3543744b3bd0f8501887968f3066a6040e461743cd014f0 yeniden doğrulandı.
+- V316 aynı fixture, seed, gerçek kart sürükleme ve doğal botla ayrı koşuda exit 0. Her iki sürümde başlangıç rakip portal 100 HP (QA only), 20 kayıt, zafer ve 1 settlement, hata 0. Son kayıtların zaman dışında tüm alanları birebir eşit: dost portal 38151, rakip 0, 1 dost kart, 4 bot birliği, damage17, allyDamage9, kredi275, TP100, kupa25, saved=true. V316 9.2531 ve V12 9.5001 oyun saniyesi; RAF zamanları aynı değil, tüm tick eşitliği iddiası yok. Üç saniye sonra ikinci settlement yok.
+- İki gerçek sonuç ekranı gözle karşılaştırıldı; ödül rakamları, sandık/kart kutuları, HUD aynı. Eğitim paneli her ikisinde mevcut, değiştirilmedi.
+- V317_A01_Portal_Karsilastirma_QA.zip 2774143 bayt, 15 giriş, CRC PASS; SHA256 5502679623323370cbc836ec671c52b89bbce4368dfed567cd37dceae6ea545a. Ham kayıt, testler, ekranlar, çalıştırılmış verify.py ve verification.json. Binary henüz GitHub'da değil.
+- Normal 39819 HP maç, canlı sunucu/disk kalıcılığı, anatomik pençe teması, gerçek WebGL ve Android performansı açık. Üretim kaynakları, ana dal, Play ve diğer minyonlar değişmedi. A01 kesin kabul yok.
