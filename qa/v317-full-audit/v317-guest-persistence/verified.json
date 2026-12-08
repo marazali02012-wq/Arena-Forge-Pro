@@ -1,0 +1,26 @@
+{
+  "740": {
+    "same_guest_identity": true,
+    "saved_counters": {
+      "level": 1,
+      "xp": 0,
+      "credits": 250,
+      "wins": 0,
+      "battles": 0
+    },
+    "initial_screen_after_reopen": "login",
+    "tutorial_image": false
+  },
+  "800": {
+    "same_guest_identity": true,
+    "saved_counters": {
+      "level": 1,
+      "xp": 0,
+      "credits": 250,
+      "wins": 0,
+      "battles": 0
+    },
+    "initial_screen_after_reopen": "login",
+    "tutorial_image": false
+  }
+}
