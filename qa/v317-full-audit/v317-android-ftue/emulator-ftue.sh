@@ -108,7 +108,7 @@ for width in 740 800; do
   python3 "$helper" "$results/reentered-$width.xml" home
   probe_profile "$results/guest-after-$width.json"
   cmp "$results/guest-before-$width.json" "$results/guest-after-$width.json"
-  if python3 "$helper" "$results/reentered-$width.xml" skip >/dev/null; then exit 1; fi
+  python3 qa/v317-full-audit/v317-android-ftue/no-returned-story.py "$results/reentered-$width.xml"
   adb logcat -d -s AndroidRuntime:F > "$results/guest-runtime-$width.txt"
   if grep -Eq 'FATAL EXCEPTION|Process: com\.arenaforgepro\.game\.v317test' "$results/guest-runtime-$width.txt"; then exit 1; fi
 done

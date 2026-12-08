@@ -122,12 +122,13 @@ try{
   const evidence={variant};
   const save=()=>writeFile(join(out,'training-'+width+'.json'),JSON.stringify(evidence,null,2)+'\n');
   evidence.intro=await poll('opening story DOM',30000,s=>s.intro);await save();
+  await sleep(1450);
   await screenshot('tutorial-story');
   const gift=await poll('gift screen',30000,s=>s.gift);
   evidence.gift=gift;
   evidence.before=await counts();await save();
   assert(evidence.before&&evidence.before.battles===0&&evidence.before.wins===0,'not a fresh guest');
-  await sleep(850); // wait for the actual emulator compositor after the DOM switches
+  await sleep(2000); // allow the emulator compositor to present the gift screen
   await screenshot('tutorial-gift');
   if(!gift.giftHit || !evidence.intro.introHit){
     if(variant==='exact' && !gift.insetSupported && !gift.giftHit){
@@ -138,6 +139,7 @@ try{
   }
   native('tap',...point(gift.gift,gift));
   const s=await poll('training, deploy step',35000,s=>s.playing&&s.stage1&&s.card&&s.lane);
+  await sleep(1300);
   await screenshot('tutorial-training');
   const from=point(s.card,s),to=point(s.lane,s);
   evidence.touch={source:'Android input',from,to,viewport:s.viewport};await save();
@@ -145,8 +147,10 @@ try{
   await poll('training, unit deployed',15000,s=>s.playing&&s.stage2);
   await screenshot('tutorial-deployed');
   await poll('natural tutorial victory',120000,s=>!s.playing&&s.won);
-  await sleep(850);
+  await sleep(2500);
   await screenshot('tutorial-victory');
+  await sleep(1400);
+  await screenshot('tutorial-victory-late');
   const end=Date.now()+8000;
   let verdict;
   do{
