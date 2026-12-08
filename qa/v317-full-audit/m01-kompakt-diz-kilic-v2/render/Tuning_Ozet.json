@@ -1,0 +1,17 @@
+{
+  "before": {
+    "walk_knee_mean": 37.074,
+    "walk_knee_max": 41.113,
+    "visor_clearance_min": 0.108,
+    "visor_proxy_intersection_frames": 4,
+    "max_hand_socket_displacement": 0.0
+  },
+  "after": {
+    "walk_knee_mean": 8.263,
+    "walk_knee_max": 13.5,
+    "visor_clearance_min": 18.206,
+    "visor_proxy_intersection_frames": 0,
+    "max_hand_socket_displacement": 0.0
+  },
+  "verified_contact_pairs": 90
+}

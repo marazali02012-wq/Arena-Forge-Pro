@@ -1,0 +1,7 @@
+# Arena Forge Pro · M01 düz diz ve kılıç V2
+- Kullanıcı geri bildirimi: ayak ve diz öne taşıyor, kılıç sorunlu, gövde daha iyi. Bu düzeltme yalnız önizleme. Gövde, zırh kimliği ve Quaternius kemik kaynakları değişmedi. Oyun kodu ve Play yok.
+- Kök neden: eski sabit 46+46 IK çözümü dizi daima en öne kırıyordu; iki dizlik katmanı görünümü büyütüyordu. FBX uyluk/baldır pozu yere projekte edildi, öne sapma sınırlandı; uylukta çifte dizlik kesildi, destek kilidi korundu.
+- 44 yürüyüş karesi × 2 bacakta dizin öne sapması ortalama **37.074 → 8.263 px**, en çok **41.113 → 13.5 px** (önizleme ölçeği, oyun fizik ölçüsü değil). 90 destek çifti x/y kilidi ve açı 0.
+- Kılıç kısaltıldı; kaldırış öne alındı, iki el aynı deri kabzanın iki ayrı opak noktasına bağlandı. 27 saldırı karesinde yaklaşık vizör merkezinin 8 px yakınından geçen kılıç **4 → 0 kare**. Minimum uzaklık 0.108 → 18.206 px. Kabza hedefi sapması 0 px. İlk QA'da arka el tokmağa denk geldi, gerçek deri pikseline alınıp tekrar doğrulandı.
+- [Önce/sonra kareleri](Once_Sonra.jpg), [sayısal kanıt](render/Tuning_Ozet.json). 218 kare FBX/GLB test GIF SHA256 `8e336a3f02c34f7b86dd0a541a3583ae30270840e17f092dd8a61320d7a9865a`.
+- Üretim: önceki M01 paketindeki saydam PNG'ler ve iki kaynak poz JSON'u ile `python tune/rig.py . && python tune/qa.py .`; QA önceki sürümü aynı klasörde `tune/rig-before.py` ve `tune/before.gif` olarak ister. Kullanıcı görsel onayı, gerçek sahada test ve fiziksel Android açık. M02 yok.
