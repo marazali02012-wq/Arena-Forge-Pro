@@ -1,0 +1,389 @@
+[
+  {
+    "stage": "cross",
+    "client": [
+      {
+        "arena": "aftower0",
+        "timer": {
+          "name": "02:48",
+          "rect": [
+            386.546875,
+            10.546875,
+            47.890625,
+            17.28125
+          ],
+          "opacity": 1,
+          "vis": "visible",
+          "display": "block"
+        },
+        "mode": {
+          "name": "\u2694 KUPA SAVA\u015eI \u00b7 \u00c7EVR\u0130M \u0130\u00c7\u0130",
+          "rect": [
+            335.125,
+            48.390625,
+            129.75,
+            12
+          ],
+          "opacity": 0,
+          "vis": "visible",
+          "display": "block"
+        },
+        "event": {
+          "name": "\ud83c\udf20 ORTAK ARENA",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "opacity": 1,
+          "vis": "visible",
+          "display": "none"
+        },
+        "notice": false,
+        "units": [
+          {
+            "t": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 1,
+            "x": 288,
+            "footY": 150,
+            "px": 67,
+            "boss": false,
+            "hp": 169
+          },
+          {
+            "t": "af37_tas_devi",
+            "team": "ally",
+            "lane": 0,
+            "x": 404,
+            "footY": 101,
+            "px": 85,
+            "boss": false,
+            "hp": 303
+          }
+        ]
+      },
+      {
+        "arena": "aftower0",
+        "timer": {
+          "name": "02:48",
+          "rect": [
+            356.546875,
+            10.546875,
+            47.890625,
+            17.28125
+          ],
+          "opacity": 1,
+          "vis": "visible",
+          "display": "block"
+        },
+        "mode": {
+          "name": "\u2694 KUPA SAVA\u015eI \u00b7 \u00c7EVR\u0130M \u0130\u00c7\u0130",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "opacity": 1,
+          "vis": "visible",
+          "display": "none"
+        },
+        "event": {
+          "name": "B\u0130RL\u0130K G\u00d6NDER\u0130LD\u0130",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "opacity": 1,
+          "vis": "visible",
+          "display": "none"
+        },
+        "notice": true,
+        "units": [
+          {
+            "t": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 1,
+            "x": 466,
+            "footY": 151,
+            "px": 67,
+            "boss": false,
+            "hp": 169
+          },
+          {
+            "t": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 0,
+            "x": 371,
+            "footY": 101,
+            "px": 85,
+            "boss": false,
+            "hp": 303
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "after",
+    "client": [
+      {
+        "arena": "aftower0",
+        "timer": {
+          "name": "02:42",
+          "rect": [
+            386.546875,
+            10.546875,
+            47.890625,
+            17.28125
+          ],
+          "opacity": 1,
+          "vis": "visible",
+          "display": "block"
+        },
+        "mode": {
+          "name": "\u2694 KUPA SAVA\u015eI \u00b7 \u00c7EVR\u0130M \u0130\u00c7\u0130",
+          "rect": [
+            335.125,
+            48.390625,
+            129.75,
+            12
+          ],
+          "opacity": 1,
+          "vis": "visible",
+          "display": "block"
+        },
+        "event": {
+          "name": "\ud83c\udf20 ORTAK ARENA",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "opacity": 1,
+          "vis": "visible",
+          "display": "none"
+        },
+        "notice": false,
+        "units": [
+          {
+            "t": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 1,
+            "x": 126,
+            "footY": 150,
+            "px": 67,
+            "boss": false,
+            "hp": 169
+          },
+          {
+            "t": "af37_tas_devi",
+            "team": "ally",
+            "lane": 0,
+            "x": 590,
+            "footY": 101,
+            "px": 85,
+            "boss": false,
+            "hp": 303
+          }
+        ]
+      },
+      {
+        "arena": "aftower0",
+        "timer": {
+          "name": "02:41",
+          "rect": [
+            356.546875,
+            10.546875,
+            47.890625,
+            17.28125
+          ],
+          "opacity": 1,
+          "vis": "visible",
+          "display": "block"
+        },
+        "mode": {
+          "name": "\u2694 KUPA SAVA\u015eI \u00b7 \u00c7EVR\u0130M \u0130\u00c7\u0130",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "opacity": 1,
+          "vis": "visible",
+          "display": "none"
+        },
+        "event": {
+          "name": "B\u0130RL\u0130K G\u00d6NDER\u0130LD\u0130",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "opacity": 1,
+          "vis": "visible",
+          "display": "none"
+        },
+        "notice": true,
+        "units": [
+          {
+            "t": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 1,
+            "x": 623,
+            "footY": 151,
+            "px": 67,
+            "boss": false,
+            "hp": 169
+          },
+          {
+            "t": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 0,
+            "x": 195,
+            "footY": 100,
+            "px": 85,
+            "boss": false,
+            "hp": 303
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "stage": "late",
+    "client": [
+      {
+        "arena": "aftower0",
+        "timer": {
+          "name": "02:35",
+          "rect": [
+            386.546875,
+            10.546875,
+            47.890625,
+            17.28125
+          ],
+          "opacity": 1,
+          "vis": "visible",
+          "display": "block"
+        },
+        "mode": {
+          "name": "\u2694 KUPA SAVA\u015eI \u00b7 \u00c7EVR\u0130M \u0130\u00c7\u0130",
+          "rect": [
+            335.125,
+            48.390625,
+            129.75,
+            12
+          ],
+          "opacity": 1,
+          "vis": "visible",
+          "display": "block"
+        },
+        "event": {
+          "name": "\ud83c\udf20 ORTAK ARENA",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "opacity": 1,
+          "vis": "visible",
+          "display": "none"
+        },
+        "notice": false,
+        "units": [
+          {
+            "t": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 1,
+            "x": 126,
+            "footY": 150,
+            "px": 67,
+            "boss": false,
+            "hp": 169
+          },
+          {
+            "t": "af37_tas_devi",
+            "team": "ally",
+            "lane": 0,
+            "x": 655,
+            "footY": 101,
+            "px": 85,
+            "boss": false,
+            "hp": 303
+          }
+        ]
+      },
+      {
+        "arena": "aftower0",
+        "timer": {
+          "name": "02:35",
+          "rect": [
+            356.546875,
+            10.546875,
+            47.890625,
+            17.28125
+          ],
+          "opacity": 1,
+          "vis": "visible",
+          "display": "block"
+        },
+        "mode": {
+          "name": "\u2694 KUPA SAVA\u015eI \u00b7 \u00c7EVR\u0130M \u0130\u00c7\u0130",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "opacity": 1,
+          "vis": "visible",
+          "display": "none"
+        },
+        "event": {
+          "name": "B\u0130RL\u0130K G\u00d6NDER\u0130LD\u0130",
+          "rect": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "opacity": 1,
+          "vis": "visible",
+          "display": "none"
+        },
+        "notice": true,
+        "units": [
+          {
+            "t": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 0,
+            "x": 134,
+            "footY": 100,
+            "px": 85,
+            "boss": false,
+            "hp": 303
+          },
+          {
+            "t": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 1,
+            "x": 623,
+            "footY": 151,
+            "px": 67,
+            "boss": false,
+            "hp": 169
+          }
+        ]
+      }
+    ]
+  }
+]

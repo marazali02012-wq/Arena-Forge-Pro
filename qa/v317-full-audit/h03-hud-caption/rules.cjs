@@ -1,0 +1,20 @@
+'use strict';
+const assert=require('node:assert/strict'), fs=require('node:fs'), vm=require('node:vm');
+const html=fs.readFileSync(process.argv[2],'utf8');
+const a=html.indexOf('let af317ModeCoverAt='), b=html.indexOf('function af320PrepareHudOffsets(order){',a);
+assert(a>0&&b>a);
+const classes=new Set();
+const classList={contains:x=>classes.has(x),toggle:(x,v)=>v?classes.add(x):classes.delete(x)};
+let now=100;
+const pill={textContent:'⚔ KUPA SAVAŞI · ÇEVRİM İÇİ',getBoundingClientRect:()=>({left:305,right:435,top:48,bottom:60,width:130,height:12})};
+const env={window:{__AFPOnlineContext:{modeId:'arena',active:true}}, playing:true,gameMode:'duel',W:740,H:360,
+ canvas:{getBoundingClientRect:()=>({left:0,top:0,width:740,height:360})},performance:{now:()=>now},$:id=>id==='battleProStrip'?{classList}:pill,af316DepthOrdinary:u=>u.hp>0};
+vm.createContext(env);vm.runInContext(html.slice(a,b),env);
+const g={lane:0,hp:303,_vis:{x:370,y:100,top:86,px:85}}, c='af317-mode-covered';
+const step=(rows,expected)=>{now+=100;env.af317ModeCaptionCover(rows);assert.equal(classes.has(c),expected);};
+step([],false);step([g],true);step([{...g,_vis:{...g._vis,x:490}}],false);
+step([{...g,lane:1}],false);step([{...g,hp:0}],false);step([{...g,_vis:{...g._vis,px:38}}],false);
+classes.add('notice-active');step([g],false);classes.delete('notice-active');
+pill.textContent='🤝 DOSTLUK MAÇI · ÇEVRİM İÇİ';step([g],false);
+pill.textContent='⚔ KUPA SAVAŞI · ÇEVRİM İÇİ';env.window.__AFPOnlineContext.modeId='flag';step([g],false);
+console.log('9/9: only active ranked Arena caption and actual upper-lane giant head; other labels and notices untouched');
