@@ -1,0 +1,7 @@
+# A01 Gece Yırtıcısı — saldırı V3, 08.12.2026
+Son kullanıcı kararı: GIF karelerinden 16 sorunlu minyonu yeniden çiz, gerçek oyunda kontrol et; tek tek kabul et, yayın kapısını geçmeden halka açma. Önceki GIF durdurma kararı bu kapsamda geçersizdir.
+- Başlangıç HEAD 3a79f985cf14d1ca6f56fbf7ceca2629378b0361; komut merkezi ve yayın listesi okundu.
+- Önceki A01 9 pozlu kaynak ve iki 8 kare koşu adayı incelendi. Koşu adayları altın zırh kenarı ve saldırı/koşu karışması nedeniyle RED.
+- Yeni saldırı V3: özgün gümüş zırhlı dört ayaklı tasarım, 8 ayrı çizilmiş hazırlık/pençe hamlesi/toparlanma karesi; hücre 240x240, 4x2 lossless WebP atlas. Sabit ölçek 193/397, sabit konum; alfa kutusunun alt sınırı 199–201 px. 8/8 benzersiz piksel hash, hücre kenarına temas yok, WebP görünür piksel ve alfa roundtrip eşitliği. Mevcut idle/hurt/grave referans dosyaları bayt eşit korundu. 68/136 px iki zemin montajı gözle incelendi; gerçek maç veya ayak sabitleme kanıtı değildir.
+- Yerel ZIP V317_A01_Gece_Saldiri_V3_QA.zip, 1931063 bayt, CRC PASS, SHA256 2cc343ba9d971c9c6f303a3e047157abc6de10cb2e0bf4a2f6065b00dd97bbbf. attack.webp SHA256 3b2f2d18c7a3b1f14025ce959b164c7a505ba805839ad8b5d217e1c55d881f90. Binary bu committe yok. Yeni yürüyüş yine altın zırh kenarı nedeniyle RED. Saldırı çizimi ön QA adayı; doğal maç, zamanlama, gerçek ayak temasları, Android ve üretim entegrasyonu açık.
+- Yerel Git DNS github.com çözümlenemiyor. Oyun kodu, mevcut APK/AAB, ana dal, Play, hasar, hız ve menzil değişmedi. A01 tamamlanmadı; A02'ye geçme. Yeni paket sadece QA, yayın paketi değil.
