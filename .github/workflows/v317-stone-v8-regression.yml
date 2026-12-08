@@ -1,0 +1,94 @@
+name: V317 Stone V8 combat and death regression
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-stone-v8-regression.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  stone-v8-regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: a31d954e30627d64bd2a787b9b13a7130d1b351c
+          path: stone-assets
+          sparse-checkout: qa/v316-minyon-yeni-kadro
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct exact V316 and V4, then isolated V5 V6 and V7
+        shell: bash
+        run: |
+          set -euo pipefail
+          w="$RUNNER_TEMP/stone"
+          mkdir -p "$w" evidence
+          bash packaging/v315-play/reconstruct.sh "$w/reconstruct"
+          python3 qa/v315-entry/apply.py app/src/main/assets/www/index.html "$w/field.html"
+          python3 qa/v315-grave-hit/apply.py "$w/field.html" app/src/main/assets/www/index.html
+          cp app/src/main/assets/www/index.html "$w/315.html"
+          python3 tools/set-version.py 316
+          python3 packaging/v316-play/verify-html.py "$w/315.html" app/src/main/assets/www/index.html
+          cp app/src/main/assets/www/index.html "$w/316.html"
+          echo "28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687  $w/316.html" | sha256sum -c
+          a=stone-assets/qa/v316-minyon-yeni-kadro
+          python3 "$a/apply-stone-body.py" "$w/316.html" "$a/stone-atlas.webp" "$a/stone-rig.json" "$w/body.html"
+          python3 qa/v317-full-audit/apply-new-stone-walk-v4.py "$w/body.html" "$w/v4.html"
+          python3 qa/v317-full-audit/apply-new-stone-walk-v5.py "$w/v4.html" "$w/v5.html"
+          python3 qa/v317-full-audit/apply-new-stone-walk-v6.py "$w/v5.html" "$w/v6.html"
+          python3 qa/v317-full-audit/apply-new-stone-walk-v7.py "$w/v6.html" "$w/v7.html"
+          python3 qa/v317-full-audit/apply-new-stone-walk-v8.py "$w/v7.html" "$w/v8.html"
+          sha256sum "$w/"{316,body,v4,v5,v6,v7,v8}.html | tee evidence/html-sha256.txt
+      - name: Install runtime and verify exact V8
+        shell: bash
+        run: |
+          set -euo pipefail
+          w="$RUNNER_TEMP/stone"
+          echo "947fdb0964b66414f093f389e5f408502c090e346e569da3b0e81f7f9374b7bd  $w/v8.html" | sha256sum -c
+          npm install --no-fund --no-audit --prefix "$RUNNER_TEMP/pw" playwright@1.62.1
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Controlled four-case Stone combat parity
+        shell: bash
+        run: |
+          set -euo pipefail
+          export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
+          w="$RUNNER_TEMP/stone"
+          python3 qa/v317-full-audit/stone-combat-matrix.py qa/v317-full-audit/hurt-actual-combat.cjs "$w/v7.html" "$w/v8.html" evidence/combat
+      - name: Controlled four-case Stone death and grave parity
+        shell: bash
+        run: |
+          set -euo pipefail
+          export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
+          w="$RUNNER_TEMP/stone"
+          for v in v7 v8; do
+            node qa/v317-full-audit/stone-death-matrix.cjs "$w/$v.html" "evidence/death/$v"
+          done
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          a,b=[json.loads(Path(f'evidence/death/{v}/results.json').read_text()) for v in ('v7','v8')]
+          assert len(a)==len(b)==4
+          summary=[]
+          for p,q in zip(a,b):
+              assert all(p[k]==q[k] for k in ('type','team','lane','blocked','width','legacy','expiry'))
+              assert p['hit']['damage']==q['hit']['damage']
+              assert [x['hp'] for x in p['hit']['points']]==[x['hp'] for x in q['hit']['points']]
+              assert p['death']['first']['graves']==q['death']['first']['graves']
+              assert all(x['death']['first']['victims']==0 and x['death']['first']['body']==0 and x['death']['pixels']['colored']>0 for x in (p,q))
+              summary.append({'team':p['team'],'width':p['width'],'grave':q['death']['first']['graves'],'expiry':q['expiry'],'visible_pixels':q['death']['pixels']['colored']})
+          Path('evidence/death/parity.json').write_text(json.dumps(summary,indent=2))
+          print(json.dumps(summary,indent=2))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stone-v8-combat-death-evidence
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 14
