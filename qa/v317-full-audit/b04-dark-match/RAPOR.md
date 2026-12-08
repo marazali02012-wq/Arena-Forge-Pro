@@ -1,0 +1,5 @@
+# V317 B04 · Karanlık Geçit kilidi ve doğal maç
+- Aday HTML SHA256 `35afa5ec12af83cc28e994d81d82bf4b6fb154d78982e16ea50b280528b77343`. Temiz Chromium misafiri 740×360/800×360. Ön şartlar yokken gerçek mod başlatıcısı “Karanlık Geçit kilitli” cevabı verdi. Yalnız izole test profiline 400 kupa, Kule 5 ve 5 zafer hazırlandı; kilit mevcut oyun işlevinden açıldı. Maç normal hızda, gerçek kart sürükleme, zor bot; sonuç/ödül yazılmadı.
+- 740: 48 sn, 12 minyon yerleştirme. 800: 46 sn, 12 yerleştirme. İki maçta birer zafer, Geçit sayacı 0→1, kupa 400→432 ve kredi 250→800 (+550); sonuç ekranında +2 Karanlık Mühür, +1 sandık ve +9 kart parçası. Sayfa hatası yok. Canlı kupa işlemi veya Android testi değil.
+- [740×360 savaş ve sonuç](740-savas-sonuc.webp), [800×360 savaş ve sonuç](800-savas-sonuc.webp), [sonuç](result.json), [test](dark.py). Savaş karesi ve ödül ekranı gözle incelendi. Kalabalık sağ koridorda yetenek etiketleri örtüşebiliyor; bu QA bunu düzeltmiş sayılmaz.
+- Mağlubiyet, gerçek hesabın eşiğe ilerlemesi, yeniden açılış ve canlı eşleşme açık. Yalnız QA; oyun kaynağı, ana dal, Play ve canlı değişmedi. Sırada Gizli Bölge.

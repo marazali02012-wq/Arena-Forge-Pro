@@ -1,0 +1,229 @@
+{
+  "sha256": "35afa5ec12af83cc28e994d81d82bf4b6fb154d78982e16ea50b280528b77343",
+  "rows": [
+    {
+      "width": 740,
+      "before": {
+        "floor": 0,
+        "darkWins": 0,
+        "credits": 250,
+        "cups": 400
+      },
+      "after": {
+        "floor": 0,
+        "darkWins": 1,
+        "credits": 800,
+        "cups": 432
+      },
+      "results": [
+        {
+          "v": "win",
+          "mode": "duel",
+          "resultMode": "",
+          "kind": "dark",
+          "sec": 48,
+          "gain": {
+            "cups": 32,
+            "credits": 550,
+            "tp": 125,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 12,
+            "kills": 12,
+            "damage": 708,
+            "towerDamage": 39819,
+            "portalTaken": 30178,
+            "spells": 0,
+            "lost": 3
+          }
+        }
+      ],
+      "errors": [],
+      "access": {
+        "denied": {
+          "unlocked": false,
+          "openedByAccess": false,
+          "ready": false,
+          "reqs": [
+            {
+              "key": "trophies",
+              "label": "Kupa",
+              "cur": 0,
+              "need": 400,
+              "ok": false
+            },
+            {
+              "key": "bestFloor",
+              "label": "Doruk Kulesi en iyi kat",
+              "cur": 0,
+              "need": 5,
+              "ok": false
+            },
+            {
+              "key": "wins",
+              "label": "Toplam zafer",
+              "cur": 0,
+              "need": 5,
+              "ok": false
+            }
+          ],
+          "unlockedAt": null
+        },
+        "guard": {
+          "ok": false,
+          "reason": "Karanlık Geçit kilitli"
+        },
+        "opened": {
+          "ok": true,
+          "already": true,
+          "status": {
+            "unlocked": true,
+            "openedByAccess": false,
+            "ready": true,
+            "reqs": [
+              {
+                "key": "trophies",
+                "label": "Kupa",
+                "cur": 400,
+                "need": 400,
+                "ok": true
+              },
+              {
+                "key": "bestFloor",
+                "label": "Doruk Kulesi en iyi kat",
+                "cur": 5,
+                "need": 5,
+                "ok": true
+              },
+              {
+                "key": "wins",
+                "label": "Toplam zafer",
+                "cur": 5,
+                "need": 5,
+                "ok": true
+              }
+            ],
+            "unlockedAt": 1796742456713
+          }
+        }
+      },
+      "drags": 13,
+      "spawn_seen": false,
+      "attack_visible": false
+    },
+    {
+      "width": 800,
+      "before": {
+        "floor": 0,
+        "darkWins": 0,
+        "credits": 250,
+        "cups": 400
+      },
+      "after": {
+        "floor": 0,
+        "darkWins": 1,
+        "credits": 800,
+        "cups": 432
+      },
+      "results": [
+        {
+          "v": "win",
+          "mode": "duel",
+          "resultMode": "",
+          "kind": "dark",
+          "sec": 46,
+          "gain": {
+            "cups": 32,
+            "credits": 550,
+            "tp": 125,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 12,
+            "kills": 9,
+            "damage": 648,
+            "towerDamage": 39826,
+            "portalTaken": 27864,
+            "spells": 0,
+            "lost": 7
+          }
+        }
+      ],
+      "errors": [],
+      "access": {
+        "denied": {
+          "unlocked": false,
+          "openedByAccess": false,
+          "ready": false,
+          "reqs": [
+            {
+              "key": "trophies",
+              "label": "Kupa",
+              "cur": 0,
+              "need": 400,
+              "ok": false
+            },
+            {
+              "key": "bestFloor",
+              "label": "Doruk Kulesi en iyi kat",
+              "cur": 0,
+              "need": 5,
+              "ok": false
+            },
+            {
+              "key": "wins",
+              "label": "Toplam zafer",
+              "cur": 0,
+              "need": 5,
+              "ok": false
+            }
+          ],
+          "unlockedAt": null
+        },
+        "guard": {
+          "ok": false,
+          "reason": "Karanlık Geçit kilitli"
+        },
+        "opened": {
+          "ok": true,
+          "already": true,
+          "status": {
+            "unlocked": true,
+            "openedByAccess": false,
+            "ready": true,
+            "reqs": [
+              {
+                "key": "trophies",
+                "label": "Kupa",
+                "cur": 400,
+                "need": 400,
+                "ok": true
+              },
+              {
+                "key": "bestFloor",
+                "label": "Doruk Kulesi en iyi kat",
+                "cur": 5,
+                "need": 5,
+                "ok": true
+              },
+              {
+                "key": "wins",
+                "label": "Toplam zafer",
+                "cur": 5,
+                "need": 5,
+                "ok": true
+              }
+            ],
+            "unlockedAt": 1796742456737
+          }
+        }
+      },
+      "drags": 12,
+      "spawn_seen": false,
+      "attack_visible": false
+    }
+  ]
+}
