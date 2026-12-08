@@ -1,0 +1,11 @@
+test_exact_payload (test_verify.ContentGateTests.test_exact_payload) ... ok
+test_reject_duplicate_payload (test_verify.ContentGateTests.test_reject_duplicate_payload) ... ok
+test_reject_invalid_expected_sha (test_verify.ContentGateTests.test_reject_invalid_expected_sha) ... ok
+test_reject_previous_payload (test_verify.ContentGateTests.test_reject_previous_payload) ... ok
+test_reject_unreadable_archive (test_verify.ContentGateTests.test_reject_unreadable_archive) ... ok
+test_reject_wrong_path (test_verify.ContentGateTests.test_reject_wrong_path) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.005s
+
+OK

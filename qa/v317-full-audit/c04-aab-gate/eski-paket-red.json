@@ -1,0 +1,1 @@
+{"actual_html_sha256": "28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687", "asset": "base/assets/www/index.html", "expected_html_sha256": "12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc", "matching_entries": 1, "result": "hash_mismatch"}
