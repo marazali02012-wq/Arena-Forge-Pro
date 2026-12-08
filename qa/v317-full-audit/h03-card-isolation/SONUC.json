@@ -1,0 +1,667 @@
+{
+  "sha256": "d93bc45a35d05f3785d9d2450fa7a459cb93ae616edce052f7460b402f1e37c3",
+  "setup": "normal card drags; test decks and initial energy prepared; QA-only software WebGL opt-in",
+  "deployed": [
+    1,
+    1
+  ],
+  "clock": 9.73,
+  "errors": [],
+  "logs": [
+    [
+      {
+        "c": 4,
+        "time": 9.549599999999996,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "ally",
+            "lane": 1,
+            "x": 0.4296552,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 2,
+            "x": 0.49640129999999993,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 9.649699999999996,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "ally",
+            "lane": 1,
+            "x": 0.43395950000000005,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 2,
+            "x": 0.48869359999999995,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 9.666299999999996,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "ally",
+            "lane": 1,
+            "x": 0.43467330000000004,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 2,
+            "x": 0.48741539999999994,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 9.682999999999996,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "ally",
+            "lane": 1,
+            "x": 0.43539140000000004,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 2,
+            "x": 0.48612949999999994,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 9.732899999999995,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "ally",
+            "lane": 1,
+            "x": 0.4375371,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 2,
+            "x": 0.4822871999999999,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 9.816399999999996,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "ally",
+            "lane": 1,
+            "x": 0.4411276,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 2,
+            "x": 0.47585769999999994,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 9.882999999999996,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "ally",
+            "lane": 1,
+            "x": 0.44399140000000004,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 2,
+            "x": 0.4707294999999999,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 9.949599999999995,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "ally",
+            "lane": 1,
+            "x": 0.4468552,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 2,
+            "x": 0.4656012999999999,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 10.016299999999996,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "ally",
+            "lane": 1,
+            "x": 0.4497233,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 2,
+            "x": 0.4604653999999999,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 10.082999999999997,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "ally",
+            "lane": 1,
+            "x": 0.4525914,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 2,
+            "x": 0.45532949999999994,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 10.149599999999996,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "ally",
+            "lane": 1,
+            "x": 0.45545519999999995,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 2,
+            "x": 0.4502012999999999,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 10.232999999999995,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "ally",
+            "lane": 1,
+            "x": 0.45904139999999993,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 2,
+            "x": 0.44377949999999994,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 10.332899999999995,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "ally",
+            "lane": 1,
+            "x": 0.46333709999999995,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 2,
+            "x": 0.43608719999999995,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 10.432999999999995,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "ally",
+            "lane": 1,
+            "x": 0.4676414,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 2,
+            "x": 0.42837949999999997,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 10.566299999999995,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "ally",
+            "lane": 1,
+            "x": 0.4733733,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "enemy",
+            "lane": 2,
+            "x": 0.41811539999999997,
+            "hp": 169
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "c": 4,
+        "time": 9.649699999999996,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 1,
+            "x": 0.5660405,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 2,
+            "x": 0.5113064,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 9.649699999999996,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 1,
+            "x": 0.5660405,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 2,
+            "x": 0.5113064,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 9.732899999999995,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 1,
+            "x": 0.5624629,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 2,
+            "x": 0.5177128000000001,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 9.732899999999995,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 1,
+            "x": 0.5624629,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 2,
+            "x": 0.5177128000000001,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 9.816399999999996,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 1,
+            "x": 0.5588724,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 2,
+            "x": 0.5241423000000001,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 9.882999999999996,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 1,
+            "x": 0.5560086,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 2,
+            "x": 0.5292705000000001,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 9.882999999999996,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 1,
+            "x": 0.5560086,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 2,
+            "x": 0.5292705000000001,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 10.016299999999996,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 1,
+            "x": 0.5502767,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 2,
+            "x": 0.5395346000000001,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 10.082999999999997,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 1,
+            "x": 0.5474086,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 2,
+            "x": 0.5446705000000001,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 10.232999999999995,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 1,
+            "x": 0.5409586000000001,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 2,
+            "x": 0.5562205,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 10.332899999999995,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 1,
+            "x": 0.5366629,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 2,
+            "x": 0.5639128,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 10.432999999999995,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 1,
+            "x": 0.5323586,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 2,
+            "x": 0.5716205000000001,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 10.432999999999995,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 1,
+            "x": 0.5323586,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 2,
+            "x": 0.5716205000000001,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 10.566299999999995,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 1,
+            "x": 0.5266267,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 2,
+            "x": 0.5818846,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 10.566299999999995,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 1,
+            "x": 0.5266267,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 2,
+            "x": 0.5818846,
+            "hp": 169
+          }
+        ]
+      },
+      {
+        "c": 4,
+        "time": 10.566299999999995,
+        "mode": "gl",
+        "units": [
+          {
+            "type": "af37_tas_devi",
+            "team": "enemy",
+            "lane": 1,
+            "x": 0.5266267,
+            "hp": 303
+          },
+          {
+            "type": "afn_zincir_kiran",
+            "team": "ally",
+            "lane": 2,
+            "x": 0.5818846,
+            "hp": 169
+          }
+        ]
+      }
+    ]
+  ]
+}
