@@ -1,0 +1,96 @@
+{
+  "740": {
+    "menu-3-after-gc": {
+      "renderer_mib": 616.41,
+      "js_mib": 63.27,
+      "dom": {
+        "documents": 1,
+        "nodes": 8555,
+        "jsEventListeners": 812
+      }
+    },
+    "final-idle-8s": {
+      "renderer_mib": 612.57,
+      "js_mib": 63.3,
+      "dom": {
+        "documents": 1,
+        "nodes": 8555,
+        "jsEventListeners": 812
+      }
+    },
+    "after-pressure-800ms": {
+      "renderer_mib": 479.26,
+      "js_mib": 63.3,
+      "dom": {
+        "documents": 1,
+        "nodes": 8555,
+        "jsEventListeners": 812
+      }
+    },
+    "after-pressure-4s": {
+      "renderer_mib": 474.08,
+      "js_mib": 63.32,
+      "dom": {
+        "documents": 1,
+        "nodes": 8555,
+        "jsEventListeners": 812
+      }
+    },
+    "after-pressure-8s": {
+      "renderer_mib": 473.09,
+      "js_mib": 63.36,
+      "dom": {
+        "documents": 1,
+        "nodes": 8555,
+        "jsEventListeners": 812
+      }
+    }
+  },
+  "800": {
+    "menu-3-after-gc": {
+      "renderer_mib": 603.58,
+      "js_mib": 64.22,
+      "dom": {
+        "documents": 1,
+        "nodes": 8553,
+        "jsEventListeners": 813
+      }
+    },
+    "final-idle-8s": {
+      "renderer_mib": 592.97,
+      "js_mib": 64.29,
+      "dom": {
+        "documents": 1,
+        "nodes": 8553,
+        "jsEventListeners": 813
+      }
+    },
+    "after-pressure-800ms": {
+      "renderer_mib": 472.02,
+      "js_mib": 64.29,
+      "dom": {
+        "documents": 1,
+        "nodes": 8553,
+        "jsEventListeners": 813
+      }
+    },
+    "after-pressure-4s": {
+      "renderer_mib": 471.88,
+      "js_mib": 64.29,
+      "dom": {
+        "documents": 1,
+        "nodes": 8553,
+        "jsEventListeners": 813
+      }
+    },
+    "after-pressure-8s": {
+      "renderer_mib": 481.98,
+      "js_mib": 64.29,
+      "dom": {
+        "documents": 1,
+        "nodes": 8553,
+        "jsEventListeners": 813
+      }
+    }
+  }
+}
