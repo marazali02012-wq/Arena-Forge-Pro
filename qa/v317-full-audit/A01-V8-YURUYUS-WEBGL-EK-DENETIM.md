@@ -1,0 +1,7 @@
+# A01 V8 — yürüyüş temas ön denetimi ve WebGL
+08.12.2026. Önceki özel yetenek kaydı edb7a19982018223247447863a8f36ac610cc412.
+- Yerel V316 SHA256 28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687 ve V8 SHA256 36218aa1c6870285d2a5dd1772e6fea8e6184b69b1447d314b2a51a56f190e54 yeniden doğrulandı.
+- Önceki gerçek motor kayıtlarının altı normal savaş senaryosunda her sürüm için 36 aynı yürüyüş karesi grubu ölçüldü. Aynı atlas frame ve ölçek korunurken görsel X hareketi en fazla 8.064 CSS px (altı senaryonun maksimumlarının en küçüğü 7.4592 px). Stok ve aday değerleri eşit. Bu, tek bir atlas karesi içinde sabit yerel pikselin dünya konumunda taşınmasıdır; anatomik destek pençesinin fazı ayrı ölçülmedi. Dolayısıyla kesin anatomik kayma ölçümü değil, sabit kare ötelemesi ölçümüdür.
+- Yeni 240x240 yürüyüş karelerinde feet çıpası 183, alfa>=128 alt sınırı 180–181. Sekiz karelik temas montajı gözle incelendi. Dikey hizalama yakın; yatay öteleme çözülmedi. Görsel yürüyüş tam kabulü YOK. En küçük güvenli sonraki çalışma: destek pençelerini fazlara göre işaretle, mevcut hareket hızına uygun ara pozlar üret, gerçek tick ile dünya temasını ölç; mekanik hız veya global renderer değiştirme.
+- WebGL izinli SwiftShader Chromium fixture denendi. 1 MiB parçalı yükleme boot'a ulaştı, 14s dış timeout exit124; savaş başlamadı. Test betiği Python syntax PASS, WebGL testi tamamlanmadı. Fiziksel cihaz performansı açık.
+- Oyun kaynakları, üretim AAB, ana dal, Play ve diğer minyonlar değiştirilmedi. A01 açık, A02 başlamadı.
