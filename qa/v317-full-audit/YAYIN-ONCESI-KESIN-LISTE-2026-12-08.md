@@ -53,3 +53,10 @@ GitHub bağlantı aracıyla dosyalar ve HEAD okunabildi; yerel Git DNS github.co
 
 ## B04 son durum · 8 Aralık
 - [Dokuz mod yerel tam maç matrisi](b04-mode-matrix/MOD-MATRISI.md): her mod en az bir kez, bazıları iki genişlikte. Savaş etiket düzeltmesi sonrası Karanlık/Gizli ve Arena regresyonu kayıtlı. B04 kapatılmadı; kalan doğal mağlubiyet, yeniden açılış, fiziksel Android, canlı eşleşme ve dört oyunculu Kolosus ayrı açık.
+
+## C01–C04 teyit edilen son durum · 8 Aralık
+- **C01:** [Play Console kaydı](c01-console/RAPOR.md): V315 dahili ve kapalı testte, üretim etkin değil. Üretim başvurusu gönderilmedi.
+- **C02:** [Kaynak ön kontrolü](c01-preflight/RAPOR.md): hedef API 36 ve paket kimliği kaynakta doğrulandı. Depo sürüm kodu ve paketlenen eski HTML V317 adayı ile eşleşmiyor. [AAB içerik kontrolü](c04-aab-gate/RAPOR.md) eski V316 örneğini doğru reddetti; V317 AAB mevcut değil.
+- **C03:** [Türkçe mağaza taslağı](c03-store-draft/MAGAZA-TASLAGI-TR.md) ayrı. [Play beyanları ve iki yasal URL](c03-live-legal/RAPOR.md) kontrol edildi. Gerçek hesap silme ve kişisel veri paylaşılmadan destek talebi açık; hazırlık hukukî/işlevsel kabul yerine geçmez.
+- **C04:** [Lansman raporu ve vitals](c04-console-results/RAPOR.md) açıldı; V317 raporu yok, kilitlenme/ANR ekranındaki “Sonuç yok” V317’nin hatasızlığını kanıtlamaz. [Fragment teşhisi ve başarılı debug CI](c04-fragment-ci/CI-SONUC.md) eski V309 tabanında. [İki boyutlu Android emülatör koşusu](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48112379505) başladı; henüz kabul yok.
+- **Yayın kapısı açık değil:** Fiziksel cihaz, V317 AAB, gerçek Play güncelleme ve canlı kabul açık. Bu kayıt üretimi veya eski test sürümlerini değiştirmez.
