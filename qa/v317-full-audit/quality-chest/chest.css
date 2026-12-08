@@ -1,0 +1,20 @@
+#chestRevealBackdrop .afp-chest-layers{position:absolute;top:0;right:0;bottom:0;left:0;pointer-events:none;isolation:isolate}
+#chestRevealBackdrop#chestRevealBackdrop#chestRevealBackdrop .afp-chest-layers img{position:absolute;left:50%;bottom:0;width:clamp(67px,23vh,120px);height:clamp(67px,23vh,120px);max-width:none;object-fit:contain;pointer-events:none;transform:translateX(-50%)}
+.afp-chest-sealed{z-index:2;animation:chestSeal .59s ease both}
+.afp-chest-open{z-index:2;animation:chestLift .84s .35s cubic-bezier(.2,.72,.3,1) both}
+.afp-chest-glow,.afp-chest-shaft{position:absolute;display:block;pointer-events:none}
+.afp-chest-glow{z-index:1;left:50%;bottom:7%;width:190%;height:150%;background:radial-gradient(ellipse at 50% 63%,#ffdfab8c,var(--afq-glow,#ffd18255) 17%,transparent 65%);animation:chestBloom 1.0s .33s ease-out both}
+.afp-chest-shaft{z-index:3;left:50%;bottom:26%;width:104%;height:125%;background:radial-gradient(ellipse at 50% 90%,#ffedbcb0,#ffc77726 46%,transparent 69%);clip-path:polygon(14% 0,86% 0,63% 100%,37% 100%);transform-origin:50% 100%;animation:chestRay .96s .39s ease-out both}
+#chestRevealBackdrop .chestRevealIcon.afp-chest-sequence::after{display:none!important}
+@keyframes chestSeal{0%{opacity:1;transform:translateX(-50%) scale(.87)}67%{opacity:1;transform:translateX(-50%) scale(1.04,.94)}100%{opacity:0;transform:translateX(-50%) scale(.99)}}
+@keyframes chestLift{0%{opacity:0;transform:translate(-50%,5%) scale(.96)}39%{opacity:1;transform:translate(-50%,-9%) scale(1.10)}100%{opacity:1;transform:translate(-50%,0) scale(1)}}
+@keyframes chestBloom{0%{opacity:0;transform:translateX(-50%) scale(.48)}26%{opacity:.83;transform:translateX(-50%) scale(1.14)}100%{opacity:.24;transform:translateX(-50%) scale(1)}}
+@keyframes chestRay{0%{opacity:0;transform:translateX(-50%) scaleY(.15)}30%{opacity:.9;transform:translateX(-50%) scaleY(1.16)}100%{opacity:0;transform:translateX(-50%) scaleY(1.02)}}
+#chestRevealBackdrop .afp-chest-paid .chestRevealCard.af190-emerge{animation-delay:calc(var(--af190-delay,.45s) + .24s)!important}
+@media(prefers-reduced-motion:reduce){.afp-chest-layers *{animation:none!important}.afp-chest-sealed,.afp-chest-glow,.afp-chest-shaft{display:none!important}}
+/* Keep the chest and payout cards in separate visual columns at landscape phone sizes. */
+html body #chestRevealBackdrop#chestRevealBackdrop#chestRevealBackdrop#chestRevealBackdrop#chestRevealBackdrop .afp-chest-paid .chestRevealIcon.afp-chest-sequence{left:27%!important;top:49%!important;bottom:auto!important;right:auto!important;width:clamp(96px,29vh,150px)!important;height:clamp(96px,29vh,150px)!important;transform:translate(-50%,-50%)!important;overflow:visible!important}
+html body #chestRevealBackdrop#chestRevealBackdrop#chestRevealBackdrop#chestRevealBackdrop .afp-chest-paid .chestRevealCards{left:65%!important}
+@media(prefers-reduced-motion:reduce){
+ #chestRevealBackdrop .afp-chest-paid .chestRevealCard.af190-emerge{animation:none!important;opacity:1!important;transform:none!important}
+}

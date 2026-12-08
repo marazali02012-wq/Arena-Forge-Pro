@@ -1,0 +1,22 @@
+{
+  "740": {
+    "tier": "small",
+    "credits_once": 75,
+    "cards_shown": 1,
+    "early_no_animation": true,
+    "rejected_save_no_animation_or_reward": true,
+    "next_chest_preserved": true,
+    "after_reload_unchanged": true,
+    "reduce_motion": true
+  },
+  "800": {
+    "tier": "battle",
+    "credits_once": 175,
+    "cards_shown": 2,
+    "early_no_animation": true,
+    "rejected_save_no_animation_or_reward": true,
+    "next_chest_preserved": true,
+    "after_reload_unchanged": true,
+    "reduce_motion": true
+  }
+}

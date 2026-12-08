@@ -1,0 +1,8 @@
+# Q04 · Sandık kapağı ve gerçek kayıt
+V317 taban 9531d65b54d5ca547d8591506ea6f182a2ef22792c41a5dfcf6fe60c0370c86a, ayrı aday fb47492c3bad359778e9de50976cb815dc803db180542a0ce6c2c44e45183182.
+
+Önceki gösterim açık sandıkla başlıyor, hareket ağırlıkla sönük parlama ve kart girişiydi. Özgün oyun varlıklarıyla kapalı silüet, kapak açılmış gerçek ikinci çizim, kısa derinlik ışığı ve ardından gerçek kart çıkışı. Yeni 3D model değil, iki özgün kareyle 2.5D. Ödül ekranında sandık üst başlığa binmiyor ve önceki başarısız kayıt uyarısı başarılı işlemin üzerinde kalmıyor. Tam ekran video veya sürekli parçacık yerine kısa CSS katmanları seçildi. Mevcut ödül, sayaç, şans/dağılım, ses çağrısı ve kaydetme yolu değiştirilmedi; ödeme kalıcı kaydedilmezse açılış oynamaz.
+
+[Gerçek tarayıcı kareleri](KANIT.webp) ve [sonuçlar](checks.json). Misafir → Sandık Odası → gerçek düğme. Son 2,7 sn geçici test profiline hazırlandı; gerçek kalan süre beklendi. 740×360 Basit +75 kredi, 1 kart; 800×360 Usta +175 kredi, 2 kart. Erken tıklama ve zorlanmış kayıt reddinde ödeme/efekt yok. Hazır ve kayıtlı ödül bir kez; devam ve yeniden yüklemede bakiye ve ikinci sandık korundu. Hareket azaltmada kapalı/açık geçişi oynatılmıyor. İlk görsel koşuda sandık küçük alanda başlığa taşıyordu (RED); konum ve eski uyarı düzeltildi. Test ardışık yeniden tıklamada mevcut düğme gecikmesini bekler. Video tarayıcı karelerinden zaman örnekleri; fiziksel telefon kaydı değildir.
+
+Açık: Delüks ve diğer ödül yolları, doğal maçtan tüm bekleme süresi, fiziksel Android/eski WebView, birleşik sürüm. Bayrak hareketi ayrı. Ana dal, canlı, Play ve AAB yok. Geri dönüş: bu kaynak ekini uygulamamak.

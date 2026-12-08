@@ -22,3 +22,5 @@ Bu liste önceki [yayın kapısına](../YAYIN-ONCESI-KESIN-LISTE-2026-12-08.md) 
 **Referanslar:** [Heroic ekran sanatçısının deste, minyon ve ilerleme portföyü](https://dreamaze.artstation.com/projects/0XDJz5); [Nordeus'un sefer ve ilerleme açıklaması](https://nordeus.com/press-releases/major-update-for-heroic-magic-duel/); [Warcraft Rumble resmî oyun özeti](https://news.blizzard.com/en-us/article/23785121/warcraft-rumbletm-gameplay-overview); [Clash Royale resmî kart/deste açıklaması](https://support.supercell.com/clash-royale/en/articles/cards-and-decks-6.html). Bizim tasarım çıkarımımız: önce odak nesneyi göster, gerçek değişimi yaz, sonra oyuncuya kontrolü bırak. Referanslarda doğrulanmamış efekt süreleri kopyalanmadı.
 
 **Android kabul sınırı:** [Mevcut AAB kontrolü](../c04-aab-gate/RAPOR.md) yanlış eski paketi reddediyor; son V317 adayı için gerçek yayın AAB'sine başarı kanıtı yok. Yükseltme görselleri, cihaz ve canlı maç kabulünün yerine geçmez.
+
+**Q04 ilk aday:** [Kapalı kapak → açılış → kartlar](../quality-chest/RAPOR.md); Basit/Usta iki boyutta kayıt ve yeniden açılış geçti. Delüks, gerçek cihaz ve diğer ödüller açık.

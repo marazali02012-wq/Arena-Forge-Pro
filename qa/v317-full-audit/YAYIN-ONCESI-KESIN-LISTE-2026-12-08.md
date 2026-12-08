@@ -83,7 +83,7 @@ Uygulama sırası: **H02 → H03/H16’nın yapılabilir işleri**, mevcut B/C k
 - [x] H04 görsel aday: kristal, kapı, meşaleler, sis; XP geçişi, tek seviye ışığı ve yalnız hazır sandığın ışığı. İki masaüstü tarayıcı boyutunda 45 erişilebilir düğme/konum değişmedi. [Test ve kaynak](h04-live-home/RAPOR.md) · [Önce/sonra](h04-live-home/KANIT.webp).
 - [ ] H04a: gerçek maçtan sonra XP, profil seviyesi ve aynı seviyeyi yeniden açma; yanlış veya tekrar ışık yok.
 - [x] H04b: Kahraman, minyon ve kale için kayıt sonrası kısa geliştirme ışığı ayrı adayda. Yetersiz kaynak üç tipte, minyon kayıt reddi ayrıca 740×360 ve 800×360’ta doğrulandı. [Test ve kareler](h04-growth-fx/RAPOR.md). Fiziksel Android ve doğal portal örneği açık. [Minyon kartı → Geliştir yolu](h04-minion-card-fx/RAPOR.md) ayrıca 740×360 ve 800×360’ta doğrulandı. [Deste kartı → Minyon Bilgisi → Geliştir](h04-deck-shortcut/RAPOR.md) gerçek kısayolda geçti; 740×360 alt mesaj taşması ayrı takip.
-- [ ] H04c: hazır/bekleyen sandığın ayrımı ve gerçek tek açılış animasyonu; çift ödül yok. Bayrak hareketi için bağımsız görsel katman, kilitli durum için simge ve yazı.
+- [ ] H04c: [Basit ve Usta sandık açılış adayı](quality-chest/RAPOR.md) iki tarayıcı boyutunda tek ödül ve kayıt reddiyle geçti. Delüks, cihaz ve doğal maç zinciri açık. Bayrak hareketi ve kilitli durum simgesi ayrı.
 - [ ] H04d: gerçek cihaz ve eski WebView, 740×360 ve 800×360 kontrolü, menüden savaşa geçiş, hareket azaltma. Fiziksel FPS/ısı ölçülmeden kabul yok.
 
 ## Oyun geneli kalite planı
