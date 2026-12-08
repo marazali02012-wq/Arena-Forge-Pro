@@ -1,0 +1,17 @@
+{
+  "sha256": "7897faa621ea22cabbeb1c8410ca0650a975fefd79616cad02ee1e02afaa47d0",
+  "cases": [
+    "a sends invite",
+    "b receives and accepts",
+    "b sends direct",
+    "a receives direct",
+    "a sends world",
+    "b receives world, direct text stays out of world",
+    "disconnected send preserves unsent text",
+    "retry delivers once"
+  ],
+  "widths": [
+    740,
+    800
+  ]
+}
