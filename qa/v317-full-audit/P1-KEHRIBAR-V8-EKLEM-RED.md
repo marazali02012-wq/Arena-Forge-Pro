@@ -1,0 +1,4 @@
+# Kehribar V8 — eklem bindirme denemesi RED
+- V7'nin parçalı bacak rig betiği üzerinden 7x7 eliptik kaynak maske genişletmesi ve 5x5 kaldırma maskesi genişletmesi denendi. 32 poz üretildi, iki ayak destek fazında hesaplanan dünya X çıpası farkı <1e-8. Bu yalnız kontrol noktası testi.
+- V7/V8 kareleri 0,6,12,16,22,28 yakınlaştırılarak gözle karşılaştırıldı. Bazı ayrık küçük pikseller azaldı; fakat diz ve üst bacakta komşu zırh/pelerin dokularının üst üste gelmesi ve biçim bozukluğu devam ediyor. V8 de RED. Mevcut düşük çözünürlüklü tek kareden maske genişletmek sorunu çözmüyor; temiz bağımsız eklem varlıkları gerekli.
+- V8 yerel görsel deney, üretim kaynaklarına uygulanmadı. V6 gerçek kontrollü savaş ve parite CI başarılı ancak doğal yürüyüş kabulü açık. AAB oluşturulmadı, diğer minyona geçilmedi.
