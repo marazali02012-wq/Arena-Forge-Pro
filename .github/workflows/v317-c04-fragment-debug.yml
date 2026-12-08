@@ -12,7 +12,7 @@ jobs:
   debug:
     if: github.repository == 'marazali02012-wq/Arena-Forge-Pro' && github.ref == 'refs/heads/recovery/v317-full-audit'
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 22
     steps:
       - uses: actions/checkout@v4
         with:
@@ -49,6 +49,19 @@ jobs:
           actual=$(unzip -p "$apk" assets/www/index.html | sha256sum | cut -d' ' -f1)
           test "$actual" = "$expected"
           printf 'SHA256 debug HTML: %s\n' "$actual"
+      - name: Enable KVM for the isolated emulator
+        shell: bash
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-arena-kvm.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          arch: x86_64
+          target: google_apis
+          emulator-boot-timeout: 420
+          script: bash qa/v317-full-audit/c04-fragment-ci/emulator-smoke.sh
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -57,3 +70,4 @@ jobs:
             fragment-baseline.txt
             fragment-candidate.txt
             debug-badging.txt
+            fragment-emulator/
