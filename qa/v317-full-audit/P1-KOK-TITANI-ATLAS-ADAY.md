@@ -1,0 +1,7 @@
+# Kök Titanı — V317 QA adayı
+- Kaynak V316 exact SHA256 28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687. P1 gerçek savaş görüntü denetimi a11ffa4b697d4c38c7fa1371460b18c7c825cd31.
+- Eski 80x80 hücre → yeni 240x240. Yeni özgün kök/kabuk/yeşil yosun konsepti. 32 yeni 2.5D hareket karesi (idle/walk/attack/hurt), dört ayrı ayak kontrolü, baş ve gövde deformasyonu. 8 eski ölüm fallback karesi 3x nearest; mezar taşı mantığı aynı. Gerçek 3D/FBX değildir.
+- Yeni çizim mevcut gövde oranına yaklaştırıldı, gerçek boy ve ayak teması doğal savaşta açık. 5 atlas toplam 674292 bayt, 960x480; stride .117 ve hover 0 aynı. Sadece 5 atlas ve geometri kaydı değişti, ters diff exact; tekrar uygulama cmp eşit. Aday SHA256 ef475711645174522963905f14606ea03daf87af7ad0a1e89c976efd11b79371.
+- Gerçek kaynak drawFrame Skia Canvas: iki takım, iki boyut, beş durum, sekiz kare; 160 eski +160 yeni PASS. Her durumda 8 farklı kare. Görsel montaj gözle incelendi; doğal animasyon kabulü değildir. Tam Chromium HTTP açılışı ERR_BLOCKED_BY_ADMINISTRATOR, gerçek savaş testi başlamadı.
+- Yerel Arena_V317_Kok_Titani_QA.zip 2232348 bayt, CRC temiz, SHA256 d156e8b5b00a2cd9c6af36a86f70a5583b28b26f4705edc56a5d90a629462131. Binary atlas ve patch henüz GitHub'a aktarılmadı, bu belge yalnız kanıt kaydıdır.
+- Açık: gerçek maç, özel yetenek, ayak teması, fiziksel Android, performans ve üretim entegrasyonu. V316/Play/ana dal, denge, ekonomi ve diğer minyonlar değiştirilmedi.
