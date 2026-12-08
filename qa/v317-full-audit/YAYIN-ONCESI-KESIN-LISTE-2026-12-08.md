@@ -48,6 +48,12 @@ Kullanıcı kararı: GIF/FBX gösterim deneylerini durdur; pürüzlü minyonlar�
 - [ ] C03: Mağaza metni, gerçek oyun ekran görüntüleri, gizlilik politikası, veri güvenliği, içerik derecelendirmesi, hedef kitle, uygulama erişim talimatları; hesap oluşturuluyorsa hesap silme koşulları. Beyanları gerçek davranışla doğrula.
 - [ ] C04: Play ön yayın raporunu ve çökme/ANR uyarılarını değerlendir, son test kullanıcılarından geribildirim topla.
 - [ ] C05: A/B/C açık kritik iş kalmadığında kullanıcıya son yayın onayı için kanıt/özet sun. Kullanıcı onayı olmadan herkese açma.
+## İlk yayın ve yayın sonrası gelir planı · 8 Aralık
+- [ ] M01 (C05 son yayın kapısı): İndirme ücretsiz. İlk herkese açık sürümde reklam ve oyun içi mağaza kapalı. Üretim erişimi onayı, canlıya çıkma onayı yerine geçmez. Önce fiziksel Android performansı, canlı eşleşme ve güncel paketin regresyonu; sonra kullanıcıdan yayın onayı.
+- [ ] M02 (yayın sonrası): 0,99 USD referans fiyatlı, yerel fiyatı Play Console'da ayrıca kontrol edilen, isteğe bağlı **tek seferlik kozmetik destek paketi**. İlk teklif: profil çerçevesi ve kart arkası. Hasar, kart gücü, kupa ve eşleşme avantajı satılmaz; reklam eklenmez.
+- [ ] M03 (M02'nin açılış kapısı): Google Play Billing ve güvenli satın alma doğrulaması; test kanalıyla başarılı/iptal/başarısız/askıda işlem, tekrar işlemde tek teslim, yeniden kurulumda geri yükleme, iade ve hak kaldırma. Kullanıcı ve Play onayı olmadan mağaza veya ödeme açılmaz. [Dijital ödeme kuralları](https://support.google.com/googleplay/android-developer/answer/9858738) ve [fiyatlandırma](https://support.google.com/googleplay/android-developer/answer/6334373).
+- Not: Bu kayıt yayımlama, fiyat değiştirme, mağaza açma veya Billing uygulamasını tamamlama değildir. Ücretsiz sunulan bir paket daha sonra ücretli indirmeye çevrilemez; oyun içi satış ayrı seçenektir.
+
 ## Bu oturumdaki engeller
 GitHub bağlantı aracıyla dosyalar ve HEAD okunabildi; yerel Git DNS github.com çözümlenemedi. A01–03 yerel ZIP'leri bu oturumda bulunmadı, Drive isim sorgusu sonuç vermedi. Yeni minyon atlası veya oyun kodu değiştirilmedi ve fiziksel test yapılmadı. Bu belge mevcut gerçek raporların konsolidasyonudur, tamamlanmış onarım değildir. Önce B02 çevrim içi doğrulama; A01–A16 sona ertelendi.
 
@@ -55,7 +61,7 @@ GitHub bağlantı aracıyla dosyalar ve HEAD okunabildi; yerel Git DNS github.co
 - [Dokuz mod yerel tam maç matrisi](b04-mode-matrix/MOD-MATRISI.md): her mod en az bir kez, bazıları iki genişlikte. Savaş etiket düzeltmesi sonrası Karanlık/Gizli ve Arena regresyonu kayıtlı. B04 kapatılmadı; kalan doğal mağlubiyet, yeniden açılış, fiziksel Android, canlı eşleşme ve dört oyunculu Kolosus ayrı açık.
 
 ## C01–C04 teyit edilen son durum · 8 Aralık
-- **C01:** [Play Console kaydı](c01-console/RAPOR.md): V315 dahili ve kapalı testte, üretim etkin değil. Üretim başvurusu gönderilmedi.
+- **C01:** [Play Console kaydı](c01-console/RAPOR.md): Önceki V315 test kaydı korunuyor. Üretim erişimi başvurusu 8 Aralık 20.58 TSİ’de gönderildi; Play Console alındı ve incelemede gösterdi. Herkese açık yayın yapılmadı.
 - **C02:** [Kaynak ön kontrolü](c01-preflight/RAPOR.md): hedef API 36 ve paket kimliği kaynakta doğrulandı. Depo sürüm kodu ve paketlenen eski HTML V317 adayı ile eşleşmiyor. [AAB içerik kontrolü](c04-aab-gate/RAPOR.md) eski V316 örneğini doğru reddetti; V317 AAB mevcut değil.
 - **C03:** [Türkçe mağaza taslağı](c03-store-draft/MAGAZA-TASLAGI-TR.md) ayrı. [Play beyanları ve iki yasal URL](c03-live-legal/RAPOR.md) kontrol edildi. Gerçek hesap silme ve kişisel veri paylaşılmadan destek talebi açık; hazırlık hukukî/işlevsel kabul yerine geçmez.
 - **C04:** [Lansman raporu ve vitals](c04-console-results/RAPOR.md) açıldı; V317 raporu yok, kilitlenme/ANR ekranındaki “Sonuç yok” V317’nin hatasızlığını kanıtlamaz. [Fragment teşhisi ve başarılı debug CI](c04-fragment-ci/CI-SONUC.md) eski V309 tabanında. [İki boyutlu Android emülatör koşusu](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48112379505) başladı; henüz kabul yok.
