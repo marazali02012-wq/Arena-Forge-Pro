@@ -1,0 +1,5 @@
+# V317 B04 · Gizli Bölge kilidi ve doğal maç
+- V317 aday SHA256 `35afa5ec12af83cc28e994d81d82bf4b6fb154d78982e16ea50b280528b77343`. 740×360 ve 800×360 gerçek Chromium misafir. Temiz profilde mod kilitli ve başlatma reddedildi; izole teste açık Karanlık Geçit, üç Geçit zaferi ve Kule 10 şartları hazırlandı. Kilit oyunun kendi yöntemiyle açıldı. Asıl maçlar gerçek kart sürükleme, normal saat ve yerel bot; kazanan ve ödül zorlanmadı.
+- 740: 38 sn, 10 geçerli kart. 800: 42 sn, 9 geçerli kart. Her maçta tek zafer; Gölge Yolu 1/3→2/3, Karanlık Geçit sayacı değişmedi. Kupa 400→432 ve kredi 250→800 (+550); ödül ekranında +1 Gölge Mührü, +1 sandık, +9 kart parçası. Sayfa hatası yok.
+- [740×360 gerçek ekranlar](740-savas-sonuc.webp) · [800×360 gerçek ekranlar](800-savas-sonuc.webp) · [sonuç](result.json) · [test](secret.py). Sonuç başlığı Gizli Bölge, savaş üst etiketi genel “Düello”; bu fark açık denetim maddesi.
+- Sonraki iki etap, haftalık ödül, doğal kayıp/yeniden açma, canlı ve fiziksel Android açık. Sadece QA; oyun kodu, ana dal, canlı ve Play değişmedi.

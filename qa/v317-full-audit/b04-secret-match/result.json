@@ -1,0 +1,259 @@
+{
+  "sha256": "35afa5ec12af83cc28e994d81d82bf4b6fb154d78982e16ea50b280528b77343",
+  "rows": [
+    {
+      "width": 740,
+      "before": {
+        "floor": 0,
+        "darkWins": 3,
+        "credits": 250,
+        "cups": 400
+      },
+      "after": {
+        "floor": 1,
+        "darkWins": 3,
+        "credits": 800,
+        "cups": 432
+      },
+      "results": [
+        {
+          "v": "win",
+          "mode": "duel",
+          "resultMode": "",
+          "kind": "secret",
+          "sec": 38,
+          "gain": {
+            "cups": 32,
+            "credits": 550,
+            "tp": 125,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 10,
+            "kills": 4,
+            "damage": 565,
+            "towerDamage": 39819,
+            "portalTaken": 23144,
+            "spells": 0,
+            "lost": 7
+          }
+        }
+      ],
+      "errors": [],
+      "access": {
+        "denied": {
+          "unlocked": false,
+          "openedByAccess": false,
+          "ready": false,
+          "reqs": [
+            {
+              "key": "darkPass",
+              "label": "Karanlık Geçit açık",
+              "cur": 0,
+              "need": 1,
+              "ok": false
+            },
+            {
+              "key": "darkWins",
+              "label": "Karanlık Geçit zaferi",
+              "cur": 0,
+              "need": 3,
+              "ok": false
+            },
+            {
+              "key": "bestFloor",
+              "label": "Doruk Kulesi en iyi kat",
+              "cur": 0,
+              "need": 10,
+              "ok": false
+            }
+          ],
+          "stage": 0,
+          "stages": 3,
+          "clears": 0,
+          "rewardThisWeek": false,
+          "reward": {
+            "credits": 250,
+            "dust": 15,
+            "stages": 3
+          }
+        },
+        "guard": {
+          "ok": false,
+          "reason": "Gizli Bölge kilitli"
+        },
+        "opened": {
+          "ok": true,
+          "status": {
+            "unlocked": true,
+            "openedByAccess": false,
+            "ready": true,
+            "reqs": [
+              {
+                "key": "darkPass",
+                "label": "Karanlık Geçit açık",
+                "cur": 1,
+                "need": 1,
+                "ok": true
+              },
+              {
+                "key": "darkWins",
+                "label": "Karanlık Geçit zaferi",
+                "cur": 3,
+                "need": 3,
+                "ok": true
+              },
+              {
+                "key": "bestFloor",
+                "label": "Doruk Kulesi en iyi kat",
+                "cur": 10,
+                "need": 10,
+                "ok": true
+              }
+            ],
+            "stage": 0,
+            "stages": 3,
+            "clears": 0,
+            "rewardThisWeek": false,
+            "reward": {
+              "credits": 250,
+              "dust": 15,
+              "stages": 3
+            }
+          }
+        }
+      },
+      "drags": 10,
+      "spawn_seen": false,
+      "attack_visible": false
+    },
+    {
+      "width": 800,
+      "before": {
+        "floor": 0,
+        "darkWins": 3,
+        "credits": 250,
+        "cups": 400
+      },
+      "after": {
+        "floor": 1,
+        "darkWins": 3,
+        "credits": 800,
+        "cups": 432
+      },
+      "results": [
+        {
+          "v": "win",
+          "mode": "duel",
+          "resultMode": "",
+          "kind": "secret",
+          "sec": 42,
+          "gain": {
+            "cups": 32,
+            "credits": 550,
+            "tp": 125,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 9,
+            "kills": 5,
+            "damage": 535,
+            "towerDamage": 39819,
+            "portalTaken": 17020,
+            "spells": 0,
+            "lost": 7
+          }
+        }
+      ],
+      "errors": [],
+      "access": {
+        "denied": {
+          "unlocked": false,
+          "openedByAccess": false,
+          "ready": false,
+          "reqs": [
+            {
+              "key": "darkPass",
+              "label": "Karanlık Geçit açık",
+              "cur": 0,
+              "need": 1,
+              "ok": false
+            },
+            {
+              "key": "darkWins",
+              "label": "Karanlık Geçit zaferi",
+              "cur": 0,
+              "need": 3,
+              "ok": false
+            },
+            {
+              "key": "bestFloor",
+              "label": "Doruk Kulesi en iyi kat",
+              "cur": 0,
+              "need": 10,
+              "ok": false
+            }
+          ],
+          "stage": 0,
+          "stages": 3,
+          "clears": 0,
+          "rewardThisWeek": false,
+          "reward": {
+            "credits": 250,
+            "dust": 15,
+            "stages": 3
+          }
+        },
+        "guard": {
+          "ok": false,
+          "reason": "Gizli Bölge kilitli"
+        },
+        "opened": {
+          "ok": true,
+          "status": {
+            "unlocked": true,
+            "openedByAccess": false,
+            "ready": true,
+            "reqs": [
+              {
+                "key": "darkPass",
+                "label": "Karanlık Geçit açık",
+                "cur": 1,
+                "need": 1,
+                "ok": true
+              },
+              {
+                "key": "darkWins",
+                "label": "Karanlık Geçit zaferi",
+                "cur": 3,
+                "need": 3,
+                "ok": true
+              },
+              {
+                "key": "bestFloor",
+                "label": "Doruk Kulesi en iyi kat",
+                "cur": 10,
+                "need": 10,
+                "ok": true
+              }
+            ],
+            "stage": 0,
+            "stages": 3,
+            "clears": 0,
+            "rewardThisWeek": false,
+            "reward": {
+              "credits": 250,
+              "dust": 15,
+              "stages": 3
+            }
+          }
+        }
+      },
+      "drags": 10,
+      "spawn_seen": false,
+      "attack_visible": false
+    }
+  ]
+}
