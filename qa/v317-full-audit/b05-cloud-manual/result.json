@@ -1,0 +1,65 @@
+{
+  "sha256": "7897faa621ea22cabbeb1c8410ca0650a975fefd79616cad02ee1e02afaa47d0",
+  "rows": [
+    {
+      "width": 740,
+      "case": "head-fails-no-upload",
+      "pass": true
+    },
+    {
+      "width": 740,
+      "case": "upload-disconnect-preserves-local",
+      "pass": true
+    },
+    {
+      "width": 740,
+      "case": "backup-after-reconnect",
+      "pass": true
+    },
+    {
+      "width": 740,
+      "case": "restore-disconnect-preserves-local",
+      "pass": true
+    },
+    {
+      "width": 740,
+      "case": "restore-cancel",
+      "pass": true
+    },
+    {
+      "width": 740,
+      "case": "restore-confirm-and-reopen-with-backup",
+      "pass": true
+    },
+    {
+      "width": 800,
+      "case": "head-fails-no-upload",
+      "pass": true
+    },
+    {
+      "width": 800,
+      "case": "upload-disconnect-preserves-local",
+      "pass": true
+    },
+    {
+      "width": 800,
+      "case": "backup-after-reconnect",
+      "pass": true
+    },
+    {
+      "width": 800,
+      "case": "restore-disconnect-preserves-local",
+      "pass": true
+    },
+    {
+      "width": 800,
+      "case": "restore-cancel",
+      "pass": true
+    },
+    {
+      "width": 800,
+      "case": "restore-confirm-and-reopen-with-backup",
+      "pass": true
+    }
+  ]
+}
