@@ -1,0 +1,266 @@
+{
+  "740-epic": {
+    "tier": "epic",
+    "credits_once": 350,
+    "cards_shown": 3,
+    "early_no_animation": true,
+    "rejected_save_no_animation_or_reward": true,
+    "next_chest_preserved": true,
+    "after_reload_unchanged": true,
+    "reduce_motion": true,
+    "layout": {
+      "chest": {
+        "left": 170.703125,
+        "top": 100.7578125,
+        "right": 253.5,
+        "bottom": 183.5546875
+      },
+      "cards": [
+        {
+          "left": 308.34478759765625,
+          "top": 136.1853790283203,
+          "right": 417.28021240234375,
+          "bottom": 259.6360778808594
+        },
+        {
+          "left": 423.47698974609375,
+          "top": 128.54286193847656,
+          "right": 535.6842651367188,
+          "bottom": 255.73703002929688
+        },
+        {
+          "left": 533.9381103515625,
+          "top": 130.86436462402344,
+          "right": 644.7857666015625,
+          "bottom": 256.1211242675781
+        }
+      ],
+      "footer": {
+        "left": 26.796875,
+        "top": 263.734375,
+        "right": 713.1875,
+        "bottom": 288.734375
+      },
+      "panel": {
+        "left": 14.796875,
+        "top": 18.25,
+        "right": 725.1875,
+        "bottom": 341.734375
+      }
+    }
+  },
+  "740-small": {
+    "tier": "small",
+    "credits_once": 75,
+    "cards_shown": 1,
+    "early_no_animation": true,
+    "rejected_save_no_animation_or_reward": true,
+    "next_chest_preserved": true,
+    "after_reload_unchanged": true,
+    "reduce_motion": true,
+    "layout": {
+      "chest": {
+        "left": 170.703125,
+        "top": 100.7578125,
+        "right": 253.5,
+        "bottom": 183.5546875
+      },
+      "cards": [
+        {
+          "left": 425.34478759765625,
+          "top": 136.1853790283203,
+          "right": 534.2802124023438,
+          "bottom": 259.6360778808594
+        }
+      ],
+      "footer": {
+        "left": 26.796875,
+        "top": 263.734375,
+        "right": 713.1875,
+        "bottom": 288.734375
+      },
+      "panel": {
+        "left": 14.796875,
+        "top": 18.25,
+        "right": 725.1875,
+        "bottom": 341.734375
+      }
+    }
+  },
+  "740-battle": {
+    "tier": "battle",
+    "credits_once": 175,
+    "cards_shown": 2,
+    "early_no_animation": true,
+    "rejected_save_no_animation_or_reward": true,
+    "next_chest_preserved": true,
+    "after_reload_unchanged": true,
+    "reduce_motion": true,
+    "layout": {
+      "chest": {
+        "left": 170.703125,
+        "top": 100.7578125,
+        "right": 253.5,
+        "bottom": 183.5546875
+      },
+      "cards": [
+        {
+          "left": 366.84478759765625,
+          "top": 136.1853790283203,
+          "right": 475.78021240234375,
+          "bottom": 259.6360778808594
+        },
+        {
+          "left": 481.90704345703125,
+          "top": 128.54286193847656,
+          "right": 594.146240234375,
+          "bottom": 255.73703002929688
+        }
+      ],
+      "footer": {
+        "left": 26.796875,
+        "top": 263.734375,
+        "right": 713.1875,
+        "bottom": 288.734375
+      },
+      "panel": {
+        "left": 14.796875,
+        "top": 18.25,
+        "right": 725.1875,
+        "bottom": 341.734375
+      }
+    }
+  },
+  "800-epic": {
+    "tier": "epic",
+    "credits_once": 350,
+    "cards_shown": 3,
+    "early_no_animation": true,
+    "rejected_save_no_animation_or_reward": true,
+    "next_chest_preserved": true,
+    "after_reload_unchanged": true,
+    "reduce_motion": true,
+    "layout": {
+      "chest": {
+        "left": 187.46875,
+        "top": 100.7578125,
+        "right": 270.265625,
+        "bottom": 183.5546875
+      },
+      "cards": [
+        {
+          "left": 347.56353759765625,
+          "top": 136.1853790283203,
+          "right": 456.49896240234375,
+          "bottom": 259.6360778808594
+        },
+        {
+          "left": 462.67498779296875,
+          "top": 128.54286193847656,
+          "right": 574.88232421875,
+          "bottom": 255.73703002929688
+        },
+        {
+          "left": 572.7053833007812,
+          "top": 130.86436462402344,
+          "right": 683.5476684570312,
+          "bottom": 256.1211242675781
+        }
+      ],
+      "footer": {
+        "left": 28,
+        "top": 263.734375,
+        "right": 772,
+        "bottom": 288.734375
+      },
+      "panel": {
+        "left": 16,
+        "top": 18.25,
+        "right": 784,
+        "bottom": 341.734375
+      }
+    }
+  },
+  "800-small": {
+    "tier": "small",
+    "credits_once": 75,
+    "cards_shown": 1,
+    "early_no_animation": true,
+    "rejected_save_no_animation_or_reward": true,
+    "next_chest_preserved": true,
+    "after_reload_unchanged": true,
+    "reduce_motion": true,
+    "layout": {
+      "chest": {
+        "left": 187.46875,
+        "top": 100.7578125,
+        "right": 270.265625,
+        "bottom": 183.5546875
+      },
+      "cards": [
+        {
+          "left": 464.56353759765625,
+          "top": 136.1853790283203,
+          "right": 573.4989624023438,
+          "bottom": 259.6360778808594
+        }
+      ],
+      "footer": {
+        "left": 28,
+        "top": 263.734375,
+        "right": 772,
+        "bottom": 288.734375
+      },
+      "panel": {
+        "left": 16,
+        "top": 18.25,
+        "right": 784,
+        "bottom": 341.734375
+      }
+    }
+  },
+  "800-battle": {
+    "tier": "battle",
+    "credits_once": 175,
+    "cards_shown": 2,
+    "early_no_animation": true,
+    "rejected_save_no_animation_or_reward": true,
+    "next_chest_preserved": true,
+    "after_reload_unchanged": true,
+    "reduce_motion": true,
+    "layout": {
+      "chest": {
+        "left": 187.46875,
+        "top": 100.7578125,
+        "right": 270.265625,
+        "bottom": 183.5546875
+      },
+      "cards": [
+        {
+          "left": 406.06353759765625,
+          "top": 136.1853790283203,
+          "right": 514.9989624023438,
+          "bottom": 259.6360778808594
+        },
+        {
+          "left": 521.1050415039062,
+          "top": 128.54286193847656,
+          "right": 633.34423828125,
+          "bottom": 255.73703002929688
+        }
+      ],
+      "footer": {
+        "left": 28,
+        "top": 263.734375,
+        "right": 772,
+        "bottom": 288.734375
+      },
+      "panel": {
+        "left": 16,
+        "top": 18.25,
+        "right": 784,
+        "bottom": 341.734375
+      }
+    }
+  }
+}
