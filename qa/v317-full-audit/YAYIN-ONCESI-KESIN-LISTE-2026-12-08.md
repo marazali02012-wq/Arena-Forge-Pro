@@ -1,11 +1,24 @@
 # V317 — herkese açık yayın öncesi kesin çalışma sırası (08.12.2026)
 Kullanıcı kararı: GIF/FBX gösterim deneylerini durdur; pürüzlü minyonları mevcut 2.5D oyunda düzelt, sonra yayın hazırlığı ve kalan eksikleri tamamla. 28 Aralık hedef, zorunlu tarih değil. Ana dal, Play, canlı servis, reklam ve mağaza değiştirilmez. Üretim erişimi başvurusu gerçek yayın değildir. Yeni işlev ekleme.
+## Son kullanıcı kararı — 08.12.2026: minyonlar sona
+**Bu bölüm önceki sıralamayı ve A01 bitmeden A02/diğer işe geçme şartını geçersiz kılar.** Görsel minyon yeniden çizimleri durduruldu. A01 Gece Yırtıcısı V13, SHA256 5e10935e09fc7e85b8c3e3fd439bce89586c6460132cdf172afe9e1d8591134f, [son denetim](A01-V13-TEMAS-QA.md) ile ayrı aday olarak korunur; üretime onaylanmış değildir. Diğer minyonlar değiştirilmez. Yeni öncelik:
+1. B02 çevrim içi eşleşme, bot yedeği, bağlantı kopması, çift zafer ve tek sonuç.
+2. B03 kupa, ödül, sıralama, sandık, Pass, etkinlik, Kupa Yolu ve minyon parçaları.
+3. B04 dokuz mevcut mod, özellikle 2v2 Kolosus.
+4. B05 giriş, kayıt ve senkronizasyon.
+5. B06 sosyal sistemler.
+6. B01 yalnız işlevsel savaş engelleri, B07 kararlılık ve performans; estetik minyon kusurları A aşamasına ertelenir.
+7. C01–C04 yayın ön hazırlığı.
+8. A01–A16 görsel onarım ve ilgili görsel kontroller toplu regresyonla.
+9. B08 tek aday, son cihaz testleri, AAB ve C05 kullanıcı yayın onayı.
+**Sıradaki aktif iş B02.** A01 için yeniden çizim/tekrar test yok. Gerçek üretim sürümü V316 korunur. Reklam/mağaza kapalı; ana dal, Play, canlı servis değiştirilmez. Önceki A/B/C ayrıntıları kabul koşulu olarak korunur, aşağıdaki eski sıra bağlayıcı değildir.
+
 ## Doğrulanmış başlangıç
 - Dal: recovery/v317-full-audit; denetlenen HEAD 81542fe6db8d5f9d706bdd909c1b93ef8a2847f6. V316 kurtarma tabanı 84ec443cd74ae404b43943601959121bdfb31df3. V316 exact HTML SHA256 28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687.
 - [59 saha denetimi](P1-59-MINYON-SAVAS-GORSEL-SONUC.md): 472 kontrollü ekran, 118 satır, 117 hatasız kayıt ve 1 RED. Bu normal/özel saldırı, gerçek maç veya tüm minyonların kabulü değildir.
 - [Darbe](P0-DARBE.md), [dev çizim sırası](P0-DEV-KATMAN.md), [Taş Devi V8 üç yerel maç](stone-v8-full-match/RAPOR.md), [M01 WebGL](m01-havada-vurus-webgl/RAPOR.md) ayrı adaylar; tek paket veya fiziksel Android kabulü yok.
 - Önceki komut merkezi okundu. Son kullanıcı kararı GIF deneylerini kapsam dışı bırakır; gerçek oyundaki görsel ve mekanik kabul devam eder. M01 deneysel atlası otomatik entegre etme; stok M01 korunabilir, gerçek maç ve cihazda doğrula.
-## A — Görsel onarım (ilk iş; tek tek)
+## A — Görsel onarım (sona ertelendi)
 | No | Minyon | Mevcut durum / sıradaki iş |
 |---|---|---|
 | A01 | Gece Yırtıcısı | V2 saldırı adayı var; atlas/patch binary GitHub'da yok; kurtar veya yeniden üret, doğal savaş ve pençe teması. |
@@ -36,4 +49,4 @@ Kullanıcı kararı: GIF/FBX gösterim deneylerini durdur; pürüzlü minyonlar�
 - [ ] C04: Play ön yayın raporunu ve çökme/ANR uyarılarını değerlendir, son test kullanıcılarından geribildirim topla.
 - [ ] C05: A/B/C açık kritik iş kalmadığında kullanıcıya son yayın onayı için kanıt/özet sun. Kullanıcı onayı olmadan herkese açma.
 ## Bu oturumdaki engeller
-GitHub bağlantı aracıyla dosyalar ve HEAD okunabildi; yerel Git DNS github.com çözümlenemedi. A01–03 yerel ZIP'leri bu oturumda bulunmadı, Drive isim sorgusu sonuç vermedi. Yeni minyon atlası veya oyun kodu değiştirilmedi ve fiziksel test yapılmadı. Bu belge mevcut gerçek raporların konsolidasyonudur, tamamlanmış onarım değildir. Önce A01 binary kurtarma/yeniden üretim ve gerçek karşılaştırma.
+GitHub bağlantı aracıyla dosyalar ve HEAD okunabildi; yerel Git DNS github.com çözümlenemedi. A01–03 yerel ZIP'leri bu oturumda bulunmadı, Drive isim sorgusu sonuç vermedi. Yeni minyon atlası veya oyun kodu değiştirilmedi ve fiziksel test yapılmadı. Bu belge mevcut gerçek raporların konsolidasyonudur, tamamlanmış onarım değildir. Önce B02 çevrim içi doğrulama; A01–A16 sona ertelendi.
