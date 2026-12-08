@@ -1,9 +1,9 @@
-name: Arena C04 Fragment debug verification
+name: Arena C04 Fragment debug and visible startup
 
 on:
   push:
     branches: ['recovery/v317-full-audit']
-    paths: ['.github/workflows/v317-c04-fragment-debug.yml']
+    paths: ['.github/workflows/v317-c04-fragment-debug.yml', 'qa/v317-full-audit/c04-fragment-ci/emulator-smoke.sh', 'qa/v317-full-audit/c04-emulator-result/screen_ready.py']
 
 permissions:
   contents: read
@@ -71,3 +71,4 @@ jobs:
             fragment-candidate.txt
             debug-badging.txt
             fragment-emulator/
+
