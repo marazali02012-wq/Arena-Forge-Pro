@@ -1,0 +1,108 @@
+{
+  "cardAtFullEnergy": {
+    "baseline": [
+      {
+        "className": "battlePick energy-short",
+        "cost": "4",
+        "label": "2. birlik kartı: Keşifçi · 4 enerji · enerji bekleniyor",
+        "energy": "4 / 4",
+        "seat": 1
+      },
+      {
+        "className": "battlePick energy-short",
+        "cost": "4",
+        "label": "2. birlik kartı: Keşifçi · 6 birlik · 4 enerji · enerji bekleniyor",
+        "energy": "4 / 4",
+        "seat": 2
+      }
+    ],
+    "followerOnly": [
+      {
+        "className": "battlePick energy-short",
+        "cost": "4",
+        "label": "5. birlik kartı: Keşifçi · 4 enerji · enerji bekleniyor",
+        "energy": "4 / 4",
+        "seat": 1
+      },
+      {
+        "className": "battlePick energy-ready",
+        "cost": "4",
+        "label": "5. birlik kartı: Keşifçi · 4 enerji · oynanabilir",
+        "energy": "4 / 4",
+        "seat": 2
+      }
+    ],
+    "fixed": [
+      {
+        "className": "battlePick energy-ready",
+        "cost": "4",
+        "label": "5. birlik kartı: Keşifçi · 4 enerji · oynanabilir",
+        "energy": "4 / 4",
+        "seat": 1
+      },
+      {
+        "className": "battlePick energy-ready",
+        "cost": "4",
+        "label": "5. birlik kartı: Keşifçi · 4 enerji · oynanabilir",
+        "energy": "4 / 4",
+        "seat": 2
+      }
+    ]
+  },
+  "battle": [
+    {
+      "width": 740,
+      "height": 360,
+      "seat": 1,
+      "layout": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "distinctHPChanges": 12,
+      "actualArrowSourceIds": 12,
+      "damageDisplayRequests": 89,
+      "matchedRemoteDisplayIds": 0,
+      "otherCanvasText": [
+        "ALT",
+        "ORTA",
+        "ÖN SINIR",
+        "ÜST"
+      ]
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "seat": 2,
+      "layout": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2,
+          2
+        ]
+      ],
+      "distinctHPChanges": 12,
+      "actualArrowSourceIds": null,
+      "damageDisplayRequests": 89,
+      "matchedRemoteDisplayIds": 89,
+      "otherCanvasText": [
+        "ALT",
+        "ORTA",
+        "ÖN SINIR",
+        "ÜST"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# H03: Keşifçi takım testi ve kartın hazır görünmesi
+Aday tabanı: 1f78ba80bc45be8c81c09f2b19016baa8e804b80; HTML SHA256 3372dcc00371e69e7cbd6e9fd5d6f1897f49c08b8e95ede130b7fa5943bda3f8.
+Aday SHA256: effc56bc2bbfcdde38e5085e6b9d9d9f71dbf07c93bcf90a6d57e63742774b65.
+
+- Kök neden: sayaç enerji artışını alıyor, ancak eldeki kartın hazır sınıfı ve erişilebilir etiketi aynı anda güncellenmiyordu. Eski adayda iki ekranda 4 / 4 iken 4 enerjilik Keşifçi, “enerji bekleniyor” kaldı. Yalnız ikinci oyuncu için eklenen ilk düzeltme o tarafta geçti, fakat ilk oyuncu enerji artışının ilk anında eski etiketi göstermeye devam etti.
+- Düzeltme: doğal enerji kazanımı veya eşten alınan yeni enerji gerçekten değeri değiştirdiğinde eldeki mevcut kart durumunu tekrar çiz. Kartın maliyeti, enerji kuralları, hamle kontrolü, hasar, hedefleme, portal ve savaş dengesi değişmedi.
+- Sınama: gerçek yerel WebSocket, 740 × 360 ve 800 × 360 Chromium; başlangıç 2 enerji, hazırlıkla enerji verilmez. Keşifçi desteye test için yerleştirildi, her iki oyuncu gerçek sürükle/bırak kullandı. Sahada iki takımın üç koridorunda ikişer, toplam 12 birlik. Can düşüşü ve gerçek ok isabeti ayrı izlenir; gösterim talepleri çizilen eşzamanlı sayı adedi değildir.
+- Kapsam: yerel maç içi regresyon; canlı servis, fiziksel Android, bütün kartlar ve tam maç sonucu kapsam dışı. Geri dönüş: 1f78ba8. apply.py girdi ve ters dönüşün bayt eşitliğini doğrular. verify.py önceki H03 yerel WS test sunucusuyla 27864 portunda tekrar çalıştırılır.
+- Son koşu (çıkış kodu 0): iki taraf 4/4'te hazır; 12/12 can kaybı kaydı her iki ekranda, Keşifçilerin 12/12 gerçek ok isabeti ev sahibi motorunda ve iki ekranda 89 saha içi hasar gösterim talebi (ikinci ekranda 89 ayrı kimlik). Görselde üst 740, alt 800; dipte sol eski yanlış kırmızı, sağ yeni hazır Keşifçi.
