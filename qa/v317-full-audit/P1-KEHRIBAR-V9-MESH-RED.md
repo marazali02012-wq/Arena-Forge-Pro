@@ -1,0 +1,5 @@
+# Kehribar V9 — kesintisiz bacak ağı denemesi (RED)
+- V8 kayıt başı 224bcb81a296d09e04244c3ec60b4c6b83ca2f2e. Kullanıcı zamanlama istemiyor; mevcut minyon üzerinde devam.
+- V7/V8'de kaynak tek resimden kesilen uyluk/baldır zırhında birleşim bozuluyordu. V9 her bacağı tek maske ve sürekli thin-plate spline ters dönüşümü ile 32 karede yeniden deforme etti. Ayak destek noktaları yarım döngü farkıyla sırayla sabit; varsayımsal 48 atlas px/cycle için kontrol noktası yatay kayması <1e-8. Bu, optik ayak takibi ve motor yürüyüş testi değildir.
+- Görsel montaj RED: ayakkabı şekli ve alt bacak bozuluyor, kaynak görüntüde saklı bölgelerden ve ters dönüşümden kalan parçalar mevcut. Kılıç ve üst gövde korunuyor ancak üretim kabulü yok. Sadece daha fazla örtüşme/deformasyon çözüm değil; eksiksiz, ayrı eklem/bacak çizimleri gerekli.
+- Yerel Kehribar_V9_RED_QA.zip 742103 bayt, CRC temiz, SHA256 c834f7c69ba89a1dd5e2d0d6e92bd9c9e9e377f9530944aefebb09f054d2c9bb. Bu rapor dışında üretim dalı ve Play değiştirilmedi; aday oyuna eklenmedi. Başka minyona geçilmedi.
