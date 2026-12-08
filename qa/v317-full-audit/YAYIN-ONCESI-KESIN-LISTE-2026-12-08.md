@@ -54,6 +54,12 @@ Kullanıcı kararı: GIF/FBX gösterim deneylerini durdur; pürüzlü minyonlar�
 - [ ] M03 (M02'nin açılış kapısı): Google Play Billing ve güvenli satın alma doğrulaması; test kanalıyla başarılı/iptal/başarısız/askıda işlem, tekrar işlemde tek teslim, yeniden kurulumda geri yükleme, iade ve hak kaldırma. Kullanıcı ve Play onayı olmadan mağaza veya ödeme açılmaz. [Dijital ödeme kuralları](https://support.google.com/googleplay/android-developer/answer/9858738) ve [fiyatlandırma](https://support.google.com/googleplay/android-developer/answer/6334373).
 - Not: Bu kayıt yayımlama, fiyat değiştirme, mağaza açma veya Billing uygulamasını tamamlama değildir. Ücretsiz sunulan bir paket daha sonra ücretli indirmeye çevrilemez; oyun içi satış ayrı seçenektir.
 
+## Heroic kıyası: H01–H17 · sistem ve ekran bazlı
+[Denetim ve sıralı iş listesi](heroic-gap/HEROIC-KARSILASTIRMA.md) · [Arena arayüzleri](heroic-gap/ARENA-EKRANLAR.webp) · [Arena savaş ekranları](heroic-gap/ARENA-SAVAS-KANIT.webp).
+- [ ] Önce H01 eski Android zafer görüntüsü, H02 gerçek eşleşme/tek sonuç, H03 saha okunurluğu ve H16 gerçek cihaz performansı. H01 eğitim ödülü emülatörde iki boyutta kalıcı, kırpılan zafer yamasının tam Android görsel kabulü açık.
+- [ ] Mevcut deste, kahraman, sefer, kule, ödül, lonca ve saha sistemlerinde H04–H15 kullanım/işlev farkları. Yeni sistem diye mevcut sistemi tekrarlama; bağış ve yeni yükseliş ağacı ayrı değerlendirme.
+- H17 ücretsiz ilk yayın; reklam/mağaza kapalı, kozmetik daha sonra ve ayrıca onaylı. Bu kıyas eski grafik, oyun dengesi, kod, canlı sunucu ya da Play değişikliği değildir.
+
 ## Bu oturumdaki engeller
 GitHub bağlantı aracıyla dosyalar ve HEAD okunabildi; yerel Git DNS github.com çözümlenemedi. A01–03 yerel ZIP'leri bu oturumda bulunmadı, Drive isim sorgusu sonuç vermedi. Yeni minyon atlası veya oyun kodu değiştirilmedi ve fiziksel test yapılmadı. Bu belge mevcut gerçek raporların konsolidasyonudur, tamamlanmış onarım değildir. Önce B02 çevrim içi doğrulama; A01–A16 sona ertelendi.
 
