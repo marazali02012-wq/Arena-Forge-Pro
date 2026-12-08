@@ -3,7 +3,7 @@ name: Arena exact V317 Android tutorial
 on:
   push:
     branches: ['recovery/v317-full-audit']
-    paths: ['.github/workflows/v317-android-ftue.yml', 'qa/v317-full-audit/v317-android-ftue/emulator-ftue.sh', 'qa/v317-full-audit/v317-android-ftue/train.mjs']
+    paths: ['.github/workflows/v317-android-ftue.yml', 'qa/v317-full-audit/v317-android-ftue/emulator-ftue.sh', 'qa/v317-full-audit/v317-android-ftue/train.mjs', 'qa/v317-full-audit/v317-android-ftue/inset-fallback.py']
 
 permissions:
   actions: read
@@ -14,6 +14,10 @@ jobs:
     if: github.repository == 'marazali02012-wq/Arena-Forge-Pro' && github.ref == 'refs/heads/recovery/v317-full-audit'
     runs-on: ubuntu-24.04
     timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        variant: [exact, fallback]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,7 +44,13 @@ jobs:
           unzip -p "${bundles[0]}" base/assets/www/index.html > "$staging/v316.html"
           bash qa/v317-full-audit/v317-reconstruction/rebuild.sh "$staging/v316.html" "$staging/v317.html"
           printf '12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc  %s\n' "$staging/v317.html" | sha256sum -c -
-          cp "$staging/v317.html" app/src/main/assets/www/index.html
+          game="$staging/v317.html"
+          if [[ "${{ matrix.variant }}" == fallback ]]; then
+            python3 qa/v317-full-audit/v317-android-ftue/inset-fallback.py "$game" "$staging/ftue-fallback.html"
+            game="$staging/ftue-fallback.html"
+          fi
+          cp "$game" app/src/main/assets/www/index.html
+          sha256sum "$game" | cut -d' ' -f1 > expected-html.txt
           printf 'versionCode=317\n' > version.properties
       - name: Verify baseline and compile isolated debug variant
         shell: bash
@@ -71,7 +81,7 @@ jobs:
           expected=$(sha256sum app/src/main/assets/www/index.html | cut -d' ' -f1)
           actual=$(unzip -p "$apk" assets/www/index.html | sha256sum | cut -d' ' -f1)
           test "$actual" = "$expected"
-          test "$actual" = 12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc
+          test "$actual" = "$(cat expected-html.txt)"
           printf 'SHA256 debug HTML: %s\n' "$actual"
       - name: Enable KVM for the isolated emulator
         shell: bash
@@ -85,15 +95,16 @@ jobs:
           arch: x86_64
           target: google_apis
           emulator-boot-timeout: 420
-          script: bash qa/v317-full-audit/v317-android-ftue/emulator-ftue.sh
+          script: bash qa/v317-full-audit/v317-android-ftue/emulator-ftue.sh ${{ matrix.variant }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v317-android-ftue-qa-only
+          name: v317-android-ftue-${{ matrix.variant }}-qa-only
           path: |
             fragment-baseline.txt
             fragment-candidate.txt
             debug-badging.txt
+            expected-html.txt
             fragment-emulator/
 
 

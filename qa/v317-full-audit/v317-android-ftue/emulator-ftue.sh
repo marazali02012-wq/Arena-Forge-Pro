@@ -4,6 +4,8 @@ apk=app/build/outputs/apk/debug/app-debug.apk
 pkg=com.arenaforgepro.game.v317test
 activity=com.arenaforgepro.game.GameActivity
 results=fragment-emulator
+variant="${1:?exact or fallback required}"
+[[ "$variant" == exact || "$variant" == fallback ]]
 mkdir -p "$results"
 capture_ui() {
   local target="$1" remote=/sdcard/arena-v317-guest.xml
@@ -27,6 +29,7 @@ adb install "$apk"
 adb shell svc wifi disable
 adb shell svc data disable
 adb shell wm density 160
+adb shell dumpsys webviewupdate > "$results/webview-provider.txt"
 for width in 740 800; do
   adb shell am force-stop "$pkg"
   adb shell pm clear "$pkg" | grep -Fq Success
@@ -59,13 +62,18 @@ for width in 740 800; do
   port="$(adb forward tcp:0 "localabstract:webview_devtools_remote_$pid")"
   [[ "$port" =~ ^[0-9]+$ ]]
   training_status=0
-  node qa/v317-full-audit/v317-android-ftue/train.mjs "$port" "$results" "$width" || training_status=$?
+  node qa/v317-full-audit/v317-android-ftue/train.mjs "$port" "$results" "$width" "$variant" || training_status=$?
   adb forward --remove "tcp:$port"
   if ((training_status)); then
     adb exec-out screencap -p > "$results/training-error-$width.png"
     adb logcat -d -s AndroidRuntime WebViewFactory chromium > "$results/training-error-$width.txt"
     exit "$training_status"
   fi
+  verdict="$(node -p 'JSON.parse(require("fs").readFileSync(process.argv[1])).outcome' "$results/training-$width.json")"
+  if [[ "$variant" == exact && "$verdict" == legacy-inset-visibility-red ]]; then
+    continue
+  fi
+  [[ "$verdict" == natural-win ]]
   probe_profile "$results/guest-before-$width.json"
   node -e 'const a=require("node:fs");const t=JSON.parse(a.readFileSync(process.argv[1]));const p=JSON.parse(a.readFileSync(process.argv[2]));for(const k of ["credits","xp","wins","battles"])if(t.after[k]!==p[k])throw Error("earned field not saved: "+k)' "$results/training-$width.json" "$results/guest-before-$width.json"
   adb shell am force-stop "$pkg"

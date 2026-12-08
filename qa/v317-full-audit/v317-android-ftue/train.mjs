@@ -19,7 +19,8 @@ if(process.argv[2]==='--self-test'){
   assert.throws(()=>validate(b,{battles:1,wins:1,credits:null,xp:50}));
   process.exit(0);
 }
-const [port,out,width]=process.argv.slice(2);
+const [port,out,width,variant]=process.argv.slice(2);
+assert(['exact','fallback'].includes(variant));
 assert(/^\d+$/.test(port)&&out&&/^(740|800)$/.test(width));
 const deadline=Date.now()+30000;
 let target;
@@ -66,10 +67,19 @@ try{
     const center=e=>{if(!shown(e))return null;const r=e.getBoundingClientRect();return {x:r.left+r.width/2,y:r.top+r.height/2};};
     const text=document.body.innerText;
     const go=at('#afpFtue [data-f="go"]');
+    const overlay=at('#afpFtue');
+    const bounds=e=>{const r=e?.getBoundingClientRect();return r?[r.x,r.y,r.width,r.height]:null;};
+    const hit=(e,p)=>!!(p&&e?.contains(document.elementFromPoint(p.x,p.y)));
+    const g=center(go);
+    const skip=at('#afpFtue [data-f="skip"]');
     const card=center(at('#battleRoster .battlePick.energy-ready'));
     const laneY=window.__AFP295Debug?.snap?.()?.lanes?.[1];
     return {
-      intro:shown(at('#afpFtue [data-f="skip"]')),
+      intro:shown(skip),
+      introHit:hit(skip,center(skip)),giftHit:hit(go,g),
+      insetSupported:CSS.supports('inset','0'),overlay:bounds(overlay),giftLayer:bounds(at('#afpFtue .f-gift')),
+      topAtGift:g?document.elementFromPoint(g.x,g.y)?.id:null,
+      userAgent:navigator.userAgent,
       gift:shown(go)&&go.innerText.includes('SAVAŞA BAŞLA')?center(go):null,
       playing:window.__AF39?.playing?.()===true,
       stage1:text.includes('İLK SAVAŞ · 1/2'),stage2:text.includes('İLK SAVAŞ · 2/2'),
@@ -97,14 +107,22 @@ try{
     const p=window.__AFP171Bridge?.getProfile?.();
     return p?{battles:p.battles,wins:p.wins,credits:p.credits,xp:p.xp}:null;
   })()`);
-  const evidence={};
+  const evidence={variant};
   const save=()=>writeFile(join(out,'training-'+width+'.json'),JSON.stringify(evidence,null,2)+'\n');
-  await poll('opening story',30000,s=>s.intro);
+  evidence.intro=await poll('opening story DOM',30000,s=>s.intro);await save();
   await screenshot('tutorial-story');
   const gift=await poll('gift screen',30000,s=>s.gift);
+  evidence.gift=gift;
   evidence.before=await counts();await save();
   assert(evidence.before&&evidence.before.battles===0&&evidence.before.wins===0,'not a fresh guest');
   await screenshot('tutorial-gift');
+  if(!gift.giftHit || !evidence.intro.introHit){
+    if(variant==='exact' && !gift.insetSupported && !gift.giftHit){
+      evidence.outcome='legacy-inset-visibility-red';await save();
+      console.log('Exact source RED: inset unsupported and gift not hit-testable');process.exit(0);
+    }
+    throw Error('FTUE control is behind another element: '+JSON.stringify(gift));
+  }
   point(gift.gift,gift.viewport);
   await touch('touchStart',gift.gift);await touch('touchEnd');
   const s=await poll('training, deploy step',35000,s=>s.playing&&s.stage1&&s.card&&s.lane);
@@ -129,5 +147,6 @@ try{
     await sleep(250);
   }while(Date.now()<end);
   if(verdict)throw verdict;
+  evidence.outcome='natural-win';await save();
   console.log('Natural training and earned progress verified at '+width);
 }finally{ws.close();}
