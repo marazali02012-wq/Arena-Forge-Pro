@@ -1,0 +1,7 @@
+# B02 — çevrim içi eşleşme zamanlayıcı denetimi, 08.12.2026
+Kullanıcı minyonları sona aldı. Yeni sıra d2eacf60049630663db5a4a43f3656398640817e. Üretim kaynağı exact V316 HTML SHA256 28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687 AAB içinden çıkarıldı.
+- Gerçek kaynak AUTO_MODES, beginSession, endSession, sessionTick, autoOpponent, resumeSearch, cancelQueue ve bağlantı/overlay temizleme fonksiyonları Node VM'de çalıştırıldı. Saat, DOM, socket ve bot başlatma stub; ağ/Android testi değil.
+- Arena ve Bayrak için 6'şar senaryo: zaman aşımında tek bot, süre öncesi iptal, hazırlık sırasında iptal, gerçek peer görülürse bot yok, yeni arama eski timer'ı etkisiz kılar, ağ hatası deadline'ı kısaltmaz ve retry. Ek olarak dostluk ve diğer modlarda otomatik bot devre dışı. 13/13 PASS; ikinci koşu JSON byte eşit.
+- Gerçek kaynak arama süresi 10000 ms; bot hazırlık/geri sayım sonrası başlatılır. Eski 60s yorumları mevcut davranışı temsil etmiyor. Bu tur süre değiştirilmedi; bot motorunun kendisi, gerçek eşleşme, çift zafer, canlı ödül ve reconnect ayrıca açık.
+- Yerel V317_B02_Queue_QA.zip CRC PASS, SHA256 8d0e9f1e2d8d9b10da842e0021f1d2c9e9c4b506137ea7c47a4ed6d164a7a8b5. test.cjs, result.json, README. Binary bu committe yok.
+- Sıradaki: B02 sunucu otoritesi, çift sonuç ve reconnect; gerçek iki cihaz erişimi gerektirir. Üretim kodu ve Play değişmedi. A01–A16 sona ertelendi.
