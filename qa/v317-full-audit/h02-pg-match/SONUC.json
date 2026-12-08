@@ -1,0 +1,395 @@
+{
+  "match": {
+    "sha256": "d93bc45a35d05f3785d9d2450fa7a459cb93ae616edce052f7460b402f1e37c3",
+    "start": [
+      {
+        "active": true,
+        "localBot": false,
+        "room": "local-test-room",
+        "seat": 1,
+        "authority": true,
+        "trophies": 100,
+        "wins": 0,
+        "losses": 0,
+        "credits": 250,
+        "settled": 0,
+        "conceded": false,
+        "concedePaid": false,
+        "elapsed": "03:00",
+        "timerVisible": "visible",
+        "ready": true,
+        "net": [
+          "construct",
+          "open",
+          "queue_waiting",
+          "match_found",
+          "player_ready",
+          "player_ready",
+          "room_ready",
+          "battle_setup_received",
+          "battle_setup_received",
+          "battle_start",
+          "construct",
+          "construct",
+          "construct",
+          "construct"
+        ],
+        "final": null,
+        "resultApplied": false,
+        "consensus": null,
+        "reason": null,
+        "homeReceipt": [],
+        "history": [],
+        "dailyBattles": 0,
+        "weekBattles": 0,
+        "persistedLosses": 0
+      },
+      {
+        "active": true,
+        "localBot": false,
+        "room": "local-test-room",
+        "seat": 2,
+        "authority": false,
+        "trophies": 100,
+        "wins": 0,
+        "losses": 0,
+        "credits": 250,
+        "settled": 0,
+        "conceded": false,
+        "concedePaid": false,
+        "elapsed": "03:00",
+        "timerVisible": "visible",
+        "ready": true,
+        "net": [
+          "construct",
+          "open",
+          "match_found",
+          "player_ready",
+          "player_ready",
+          "room_ready",
+          "battle_setup_received",
+          "battle_setup_received",
+          "battle_start",
+          "construct",
+          "construct",
+          "construct",
+          "construct"
+        ],
+        "final": null,
+        "resultApplied": false,
+        "consensus": null,
+        "reason": null,
+        "homeReceipt": [],
+        "history": [],
+        "dailyBattles": 0,
+        "weekBattles": 0,
+        "persistedLosses": 0
+      }
+    ],
+    "result": [
+      {
+        "active": false,
+        "localBot": false,
+        "room": "local-test-room",
+        "seat": 1,
+        "authority": true,
+        "trophies": 125,
+        "wins": 1,
+        "losses": 0,
+        "credits": 625,
+        "settled": 1,
+        "conceded": false,
+        "concedePaid": false,
+        "elapsed": "00:00",
+        "timerVisible": "visible",
+        "ready": true,
+        "net": [
+          "construct",
+          "open",
+          "queue_waiting",
+          "match_found",
+          "player_ready",
+          "player_ready",
+          "room_ready",
+          "battle_setup_received",
+          "battle_setup_received",
+          "battle_start",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "battle_result_received",
+          "battle_result_received",
+          "battle_result",
+          "trophy_update",
+          "close:1000"
+        ],
+        "final": 1,
+        "resultApplied": true,
+        "consensus": "win",
+        "reason": "timeout",
+        "homeReceipt": [],
+        "history": [
+          {
+            "result": "W",
+            "forfeit": false,
+            "cups": 25
+          }
+        ],
+        "dailyBattles": 1,
+        "weekBattles": 1,
+        "persistedLosses": 0
+      },
+      {
+        "active": false,
+        "localBot": false,
+        "room": "local-test-room",
+        "seat": 2,
+        "authority": false,
+        "trophies": 80,
+        "wins": 0,
+        "losses": 1,
+        "credits": 325,
+        "settled": 1,
+        "conceded": false,
+        "concedePaid": false,
+        "elapsed": "00:00",
+        "timerVisible": "visible",
+        "ready": true,
+        "net": [
+          "construct",
+          "open",
+          "match_found",
+          "player_ready",
+          "player_ready",
+          "room_ready",
+          "battle_setup_received",
+          "battle_setup_received",
+          "battle_start",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "battle_action",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "battle_result_received",
+          "battle_result_received",
+          "battle_result",
+          "trophy_update",
+          "close:1000"
+        ],
+        "final": 1,
+        "resultApplied": true,
+        "consensus": "loss",
+        "reason": "timeout",
+        "homeReceipt": [],
+        "history": [
+          {
+            "result": "L",
+            "forfeit": false,
+            "cups": -20
+          }
+        ],
+        "dailyBattles": 1,
+        "weekBattles": 1,
+        "persistedLosses": 1
+      }
+    ],
+    "errors": [],
+    "clocks": [
+      [
+        7.81,
+        "02:52",
+        "39819",
+        "38708",
+        "02:52"
+      ],
+      [
+        21.97,
+        "02:38",
+        "39819",
+        "38708",
+        "02:38"
+      ],
+      [
+        36.13,
+        "02:24",
+        "39819",
+        "38708",
+        "02:24"
+      ],
+      [
+        50.29,
+        "02:10",
+        "39819",
+        "38708",
+        "02:10"
+      ],
+      [
+        64.39,
+        "01:56",
+        "39819",
+        "38708",
+        "01:56"
+      ],
+      [
+        78.52,
+        "01:42",
+        "39819",
+        "38708",
+        "01:42"
+      ],
+      [
+        92.65,
+        "01:27",
+        "39819",
+        "38708",
+        "01:27"
+      ],
+      [
+        106.76,
+        "01:13",
+        "39819",
+        "38708",
+        "01:13"
+      ],
+      [
+        120.86,
+        "00:59",
+        "39819",
+        "38708",
+        "00:59"
+      ],
+      [
+        134.97,
+        "00:45",
+        "39819",
+        "38708",
+        "00:45"
+      ],
+      [
+        149.08,
+        "00:31",
+        "39819",
+        "38708",
+        "00:31"
+      ],
+      [
+        163.2,
+        "00:17",
+        "39819",
+        "38708",
+        "00:17"
+      ],
+      [
+        177.24,
+        "00:03",
+        "39819",
+        "38708",
+        "00:03"
+      ]
+    ],
+    "initialPortalDamage": 1111,
+    "real_seconds": 181.62
+  },
+  "postgres": {
+    "gitSha": "a766e53cb2e832a9bc0cfce3b3dfc1d200868ff8",
+    "version": "PostgreSQL 19.0 (PGlite 0.6.3) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+    "count": 1,
+    "params": {
+      "p_match_id": "local-test-room",
+      "p_winner": "00000000-0000-0000-0000-00000000000a",
+      "p_loser": "00000000-0000-0000-0000-00000000000b",
+      "p_draw": false,
+      "p_started_at": "2026-12-08T22:06:32.494Z",
+      "p_ended_at": "2026-12-08T22:09:32.543Z"
+    },
+    "data": {
+      "ok": true,
+      "loser": {
+        "after": 80,
+        "delta": -20,
+        "user_id": "00000000-0000-0000-0000-00000000000b"
+      },
+      "winner": {
+        "after": 125,
+        "delta": 25,
+        "user_id": "00000000-0000-0000-0000-00000000000a"
+      },
+      "applied": true
+    },
+    "ledger": [
+      {
+        "match_id": "local-test-room",
+        "user_id": "00000000-0000-0000-0000-00000000000b",
+        "outcome": "loss",
+        "delta": -20,
+        "trophies_before": 100,
+        "trophies_after": 80
+      },
+      {
+        "match_id": "local-test-room",
+        "user_id": "00000000-0000-0000-0000-00000000000a",
+        "outcome": "win",
+        "delta": 25,
+        "trophies_before": 100,
+        "trophies_after": 125
+      }
+    ],
+    "profiles": [
+      {
+        "user_id": "00000000-0000-0000-0000-00000000000a",
+        "trophies": 125
+      },
+      {
+        "user_id": "00000000-0000-0000-0000-00000000000b",
+        "trophies": 80
+      }
+    ]
+  }
+}
