@@ -1,0 +1,78 @@
+{
+  "gitSha": "a766e53cb2e832a9bc0cfce3b3dfc1d200868ff8",
+  "version": "PostgreSQL 19.0 (PGlite 0.6.3) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+  "win": {
+    "ok": true,
+    "loser": {
+      "after": 80,
+      "delta": -20,
+      "user_id": "00000000-0000-0000-0000-00000000000b"
+    },
+    "winner": {
+      "after": 125,
+      "delta": 25,
+      "user_id": "00000000-0000-0000-0000-00000000000a"
+    },
+    "applied": true
+  },
+  "replay": {
+    "ok": true,
+    "loser": {
+      "after": 80,
+      "delta": -20,
+      "user_id": "00000000-0000-0000-0000-00000000000b"
+    },
+    "winner": {
+      "after": 125,
+      "delta": 25,
+      "user_id": "00000000-0000-0000-0000-00000000000a"
+    },
+    "applied": false,
+    "duplicate": true
+  },
+  "draw": {
+    "ok": true,
+    "draw": true,
+    "loser": {
+      "after": 100,
+      "delta": 0,
+      "user_id": "00000000-0000-0000-0000-00000000000d"
+    },
+    "winner": {
+      "after": 100,
+      "delta": 0,
+      "user_id": "00000000-0000-0000-0000-00000000000c"
+    },
+    "applied": true
+  },
+  "tooShort": {
+    "ok": false,
+    "reason": "sure_gecersiz"
+  },
+  "ledger": [
+    {
+      "match_id": "arena-draw-local",
+      "outcome": "draw",
+      "delta": 0,
+      "trophies_after": 100
+    },
+    {
+      "match_id": "arena-draw-local",
+      "outcome": "draw",
+      "delta": 0,
+      "trophies_after": 100
+    },
+    {
+      "match_id": "arena-normal-local",
+      "outcome": "loss",
+      "delta": -20,
+      "trophies_after": 80
+    },
+    {
+      "match_id": "arena-normal-local",
+      "outcome": "win",
+      "delta": 25,
+      "trophies_after": 125
+    }
+  ]
+}
