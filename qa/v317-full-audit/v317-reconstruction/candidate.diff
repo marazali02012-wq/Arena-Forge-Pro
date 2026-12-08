@@ -1,0 +1,281 @@
+--- v316-approved.html
++++ v317-candidate.html
+@@ -10634,2 +10634,3 @@
+   sideL=$('.side.left'),sideR=$('.side.right'),bSignup=$('[data-act=signup]'),bGuest=$('[data-act=guest]'),bSwitch=$('[data-act=switch]'),bGoogle=$('[data-act=google]');
++ var bGoogleCancel=null;
+  if(location.hostname==='appassets.androidplatform.net'&&bGoogle){
+@@ -10642,2 +10643,11 @@
+   privacy.addEventListener('click',()=>document.getElementById('afpAndroidPrivacy')?.showModal());
++  bGoogleCancel=document.createElement('button');
++  bGoogleCancel.type='button';bGoogleCancel.className='alt';bGoogleCancel.dataset.act='cancel-google';
++  bGoogleCancel.textContent=LANG==='en'?'Cancel Google sign-in':'Google girişini iptal et';
++  bGoogleCancel.hidden=true;bGoogleCancel.style.setProperty('display','none','important');
++  bGoogleCancel.addEventListener('click',function(){
++   if(!window.AFPGoogleOAuth?.cancelNative?.())return;
++   setBusy(false);render('form');setMsg(LANG==='en'?'Google sign-in cancelled.':'Google girişi iptal edildi.','info');
++  });
++  sideR.appendChild(bGoogleCancel);
+   sideR.appendChild(privacy);
+@@ -10700,3 +10710,5 @@
+  var busy=false,leaving=false,closed=false,state='',reqSeq=0,verifySeq=0;
+- function setBusy(b){busy=b;wrap.classList.toggle('busy',b);inPass.disabled=b;inEmail.readOnly=b||state==='signed';remember.disabled=b;eye.disabled=b;
++ function setBusy(b){busy=b;
++  if(!b&&bGoogleCancel){bGoogleCancel.hidden=true;bGoogleCancel.style.setProperty('display','none','important');}
++  wrap.classList.toggle('busy',b);inPass.disabled=b;inEmail.readOnly=b||state==='signed';remember.disabled=b;eye.disabled=b;
+   [bSignup,bGuest,bSwitch,bGoogle].forEach(function(x){x.disabled=b;});var bFg=$('[data-act=forgot]');if(bFg)bFg.disabled=b;}
+@@ -10843,3 +10855,5 @@
+    if(!window.AFPGoogleOAuth||typeof window.AFPGoogleOAuth.start!=='function')throw new Error(LANG==='en'?'Google sign-in is not ready.':'Google giriş hizmeti hazır değil.');
+-   Promise.resolve(window.AFPGoogleOAuth.start()).catch(function(e){if(leaving)return;setBusy(false);setMsg(String(e&&e.message||e),'err');});
++   Promise.resolve(window.AFPGoogleOAuth.start()).then(function(nativeOpened){
++    if(nativeOpened===true&&busy&&!closed&&!leaving&&bGoogleCancel){bGoogleCancel.hidden=false;bGoogleCancel.style.removeProperty('display');layout();}
++   }).catch(function(e){if(leaving)return;setBusy(false);setMsg(String(e&&e.message||e),'err');});
+   }catch(e){setBusy(false);setMsg(String(e&&e.message||e),'err');}
+@@ -11335,3 +11349,3 @@
+   if(env.hp!==undefined){if(st.lastHp!==undefined&&env.hp<st.lastHp-.5&&env.t-st.hurtAt>.12)st.hurtAt=env.t;st.lastHp=env.hp;}
+-  const hT=env.t-st.hurtAt,hurt=(env.softMinionHurt?.18:.36)*(hT<0?0:hT<.032?hT/.032:Math.max(0,1-(hT-.032)/(env.softMinionHurt?.068:.116)));
++  const hT=env.t-st.hurtAt,hurt=(env.softMinionHurt?.10:.36)*(hT<0?0:hT<.032?hT/.032:Math.max(0,1-(hT-.032)/(env.softMinionHurt?.043:.116)));
+   st.hurt=hurt;
+@@ -11373,2 +11387,28 @@
+   }
++  // Stone Giant: settle each foot through a short lift, not across the ground.
++  // The rig, unit speed and attack timeline remain unchanged.
++  if(K.name==='af37_tas_devi'){
++    if(env.dead||env.stun){st.afpStoneSettle=null;st.afpStoneFeet=null;}
++    else if(moving){
++      st.afpStoneSettle=null;
++      st.afpStoneFeet=feet.map(v=>v.slice());
++    }else{
++      if(st.afpStoneFeet){
++        const from=st.afpStoneFeet;st.afpStoneFeet=null;
++        const ground=[0,1].map(i=>(K.footSole?K.footSole.g-K.footSole.o[i]:K.groundY)-R[i?'fR':'fL'][1]);
++        const first=(from[0][1]-ground[0])<=(from[1][1]-ground[1])?0:1;
++        st.afpStoneSettle={from,first,at:env.t};
++      }
++      const k=st.afpStoneSettle;
++      if(k&&env.t-k.at>=.28){for(const foot of feet){foot[0]=0;foot[1]=0;}}
++      else if(k){
++        for(let i=0;i<2;i++){
++          const p=clamp((env.t-k.at-(i===k.first?0:.14))/.14,0,1);
++          const turn=sstep(.12,.88,p);
++          feet[i][0]=lerp(k.from[i][0],0,turn);
++          feet[i][1]=lerp(k.from[i][1],0,turn)-Hs*.040*Math.sin(Math.PI*p);
++        }
++      }
++    }
++  }
+   // combat stance while engaged and not stepping
+@@ -11831,3 +11871,3 @@
+    const gentleHurt = !u.isBoss && !u._af205Boss && !u.isCommander && u.enemyType !== 'boss';
+-   const hurtRecent = !u._afBattleGhost && now - st.hurtAt < (gentleHurt ? .09 : .15);
++   const hurtRecent = !u._afBattleGhost && now - st.hurtAt < (gentleHurt ? .047 : .15);
+    if (!u._afBattleGhost && attackAge >= 0 && attackAge < recovery && !(hurtRecent && !gentleHurt && attackAge > recovery * .45)) {
+@@ -11843,3 +11883,3 @@
+      state = 'hurt';
+-     frame = Math.min(gentleHurt ? 1 : 7, Math.floor(Math.max(0, now - st.hurtAt) * 25));
++     frame = Math.min(gentleHurt ? 0 : 7, Math.floor(Math.max(0, now - st.hurtAt) * 25));
+    } else if (moving) {
+@@ -13049,2 +13089,4 @@
+  // One-time recognition of legitimately redeemed v3.60.181 pass rewards.
++ // Archived rewards at levels 15/25 were replaced; a level claim alone is no longer proof of old ownership.
++ if(t!=='af37_golge_suikastci' && profile?.unlocked?.[t]!==true)return false;
+  const sp=profile?.seasonPass;
+@@ -13534,3 +13576,3 @@
+       if(!portrait){portrait=document.createElement('img');portrait.className='heroPortrait';portrait.alt=info.name+' kahraman portresi';const replace=card.querySelector('.heroPortraitFallback,.heroIcon');if(replace)replace.replaceWith(portrait);else card.prepend(portrait);}
+-      portrait.src=visualPortrait;portrait.loading='lazy';portrait.decoding='async';portrait.style.display='block';portrait.alt=info.name+' kahraman portresi';
++      if(portrait.getAttribute('src')!==visualPortrait)portrait.src=visualPortrait;portrait.loading='lazy';portrait.decoding='async';portrait.style.display='block';portrait.alt=info.name+' kahraman portresi';
+     }else{
+@@ -16175,3 +16217,3 @@
+   ctx.scale(R.flip,1+breath);
+-  const hurtGlow=(u.hitFlash||0)>0?Math.min(.17,(u.hitFlash||0)/.18*.17):0;
++  const hurtGlow=(u.hitFlash||0)>0?Math.min(.17,(u.hitFlash||0)/.18*.17)*(af311UsesGrave(u)&&!u._af205Boss?.60:1):0;
+   let top=0;
+@@ -17463,3 +17505,3 @@
+   // ---- body ----
+-  const fl=(u.hitFlash||0)>0?Math.min(.16,(u.hitFlash||0)/.18*.16):st.hurt*.18;
++  const fl=(u.hitFlash||0)>0?Math.min(.16,(u.hitFlash||0)/.18*.16)*(env.softMinionHurt?.60:1):st.hurt*.18;
+   const flash=u._afBattleGhost&&!u._afBattleGhostValid?[1,.32,.32,.72]:(fl>0?[1,.96,.9,fl]:null);
+@@ -18425,2 +18467,32 @@
+ // Draw markers above unit artwork so a winning minion cannot hide the grave under its feet.
++function af316DepthOrdinary(u){
++  return !!(u&&u.isRoster&&u.hp>0&&!u.isBoss&&!u.isCommander&&!u.isBarrier&&!u._af205Boss
++    &&!u._afBattleGhost&&!u._afp177CaptiveBy&&!(u._afp177CaptiveUntil>elapsed)
++    &&!af264Hidden(u)&&!af264Buried(u)&&!afp179IsBuried(u));
++}
++function af316DepthCuts(order){
++  if(af321Mode!=='gl'||order.length<2||!window.AFNewMinions)return 0;
++  let cuts=0;
++  for(const g of order){
++    if(!af316DepthOrdinary(g)||window.AFNewMinions.has(g.heroType)||g.lane>=2)continue;
++    const gr=af320Resolve(g), gp=af320BodyPx(gr,g.lane);
++    if(gp<H*.19)continue;
++    const gx=laneX(g.x), gy=laneY(g.lane,gx), ln=g.lane+1;
++    for(const u of order){
++      if(u.lane!==ln||!af316DepthOrdinary(u)||!window.AFNewMinions.has(u.heroType))continue;
++      const x=laneX(u.x),y=laneY(ln,x),px=af320BodyPx(af320Resolve(u),ln);
++      if(px>=gp*.96||Math.abs(x-gx)>(gp+px)*.27||y-px>=gy+gp*.12)continue;
++      cuts|=1<<ln;break;
++    }
++  }
++  return cuts;
++}
++// WebGL bodies are composited as a group. Flush only the affected rear lane before canvas-front art;
++// a stable full-height pending band avoids changing WebGL canvas height twice each crowded frame.
++function af316FlushLaneDepth(){
++  if(!AF321.queueLength())return;
++  af321Band[0]=0;af321Band[1]=H;af321Flush();
++  AF321.begin();af321Band[0]=0;af321Band[1]=H;
++}
++
+ function af316DrawGraves(){
+@@ -18552,3 +18624,3 @@
+ }
+-function draw(dt=1/60){const af321T0=performance.now();if(af3711ResizePending){af3711ResizePending=false;try{resize(true);}catch(_){}}drawBackground();drawAFPortalAnim();try{afp295DrawLive();}catch(_){}af360DrawDeploymentBoundaries();afV310RealSpellsBegin();af332DrawZones();drawAmbientEffects(dt);af321Band[0]=1e9;af321Band[1]=-1e9;if(typeof AF321!=='undefined')AF321.begin();try{afp295DrawGroundShadows();}catch(_){}drawFallenUnits(dt);units.sort((a,b)=>a.x-b.x);const af320Order=units.slice().sort((a,b)=>((a.lane|0)-(b.lane|0))||(a.x-b.x));af320Order.forEach(u=>{if(u._afp177CaptiveBy){u._vis=null;return;}if(u.isBarrier)af334DrawBarrier(u);else {if(u._af203Echo){ctx.save();const px=laneX(u.x),py=laneY(u.lane,px);ctx.beginPath();ctx.ellipse(px,py+3,Math.max(15,W*.018),Math.max(6,H*.008),0,0,6.283);ctx.strokeStyle='#db9bff';ctx.lineWidth=2.2;ctx.shadowBlur=13;ctx.shadowColor='#a83bff';ctx.stroke();ctx.restore();}drawHero(u);}});afBattleDrawGhost();af320PrepareHudOffsets(af320Order);if(typeof AF321!=='undefined')af321Flush();afBattleDrawGhostDirectArt();afBattleDrawGhostMarker();af321DrawTrails();af321DrawProjectiles();afV310SoulLayers();afV310ChainLayer();af327DrawFx();af222DrawProcs();af332DrawFxExtra();try{AFX.draw(dt);}catch(_){}try{af285Draw();}catch(_){}af328DrawTeamMarks();af316DrawGraves();af320Order.forEach(af320DrawHud);try{af310DrawShadowCaptions();}catch(_){}try{afp296Preload();afp296Audit();}catch(_){}drawShots(dt);drawCombatTexts(dt);if(!(LOW_POWER_DEVICE&&playing&&window.__AFPOnlineContext?.active&&units.length>=24&&((af382DecorFrame++&1)===1)))drawParticles(dt);if(playing)af321PerfSample(performance.now()-af321T0);if(eventFlash>0){const world=ARENA_DATA[profile.arena]||ARENA_DATA.forest;ctx.save();ctx.globalAlpha=Math.min(.008,eventFlash*.006);const edge=ctx.createRadialGradient(W*.5,H*.52,Math.min(W,H)*.28,W*.5,H*.52,Math.max(W,H)*.72);edge.addColorStop(0,'rgba(0,0,0,0)');edge.addColorStop(1,world.eventColor+'22');ctx.fillStyle=edge;ctx.fillRect(0,0,W,H);ctx.restore();}}
++function draw(dt=1/60){const af321T0=performance.now();if(af3711ResizePending){af3711ResizePending=false;try{resize(true);}catch(_){}}drawBackground();drawAFPortalAnim();try{afp295DrawLive();}catch(_){}af360DrawDeploymentBoundaries();afV310RealSpellsBegin();af332DrawZones();drawAmbientEffects(dt);af321Band[0]=1e9;af321Band[1]=-1e9;if(typeof AF321!=='undefined')AF321.begin();try{afp295DrawGroundShadows();}catch(_){}drawFallenUnits(dt);units.sort((a,b)=>a.x-b.x);const af320Order=units.slice().sort((a,b)=>((a.lane|0)-(b.lane|0))||(a.x-b.x));const af316Cuts=af316DepthCuts(af320Order);let af316Lane=-1;af320Order.forEach(u=>{if(u.lane!==af316Lane){af316Lane=u.lane;if(af316Cuts&(1<<af316Lane))af316FlushLaneDepth();}if(u._afp177CaptiveBy){u._vis=null;return;}if(u.isBarrier)af334DrawBarrier(u);else {if(u._af203Echo){ctx.save();const px=laneX(u.x),py=laneY(u.lane,px);ctx.beginPath();ctx.ellipse(px,py+3,Math.max(15,W*.018),Math.max(6,H*.008),0,0,6.283);ctx.strokeStyle='#db9bff';ctx.lineWidth=2.2;ctx.shadowBlur=13;ctx.shadowColor='#a83bff';ctx.stroke();ctx.restore();}drawHero(u);}});afBattleDrawGhost();af320PrepareHudOffsets(af320Order);if(typeof AF321!=='undefined')af321Flush();afBattleDrawGhostDirectArt();afBattleDrawGhostMarker();af321DrawTrails();af321DrawProjectiles();afV310SoulLayers();afV310ChainLayer();af327DrawFx();af222DrawProcs();af332DrawFxExtra();try{AFX.draw(dt);}catch(_){}try{af285Draw();}catch(_){}af328DrawTeamMarks();af316DrawGraves();af320Order.forEach(af320DrawHud);try{af310DrawShadowCaptions();}catch(_){}try{afp296Preload();afp296Audit();}catch(_){}drawShots(dt);drawCombatTexts(dt);if(!(LOW_POWER_DEVICE&&playing&&window.__AFPOnlineContext?.active&&units.length>=24&&((af382DecorFrame++&1)===1)))drawParticles(dt);if(playing)af321PerfSample(performance.now()-af321T0);if(eventFlash>0){const world=ARENA_DATA[profile.arena]||ARENA_DATA.forest;ctx.save();ctx.globalAlpha=Math.min(.008,eventFlash*.006);const edge=ctx.createRadialGradient(W*.5,H*.52,Math.min(W,H)*.28,W*.5,H*.52,Math.max(W,H)*.72);edge.addColorStop(0,'rgba(0,0,0,0)');edge.addColorStop(1,world.eventColor+'22');ctx.fillStyle=edge;ctx.fillRect(0,0,W,H);ctx.restore();}}
+ /* v3.78.11: render-only safety net. A render exception used to pause the whole battle (and, if thrown between save()/restore(), leak
+@@ -29657,3 +29729,3 @@
+  const c=profile.afpCampaignBattle;
+- c.level=Math.max(1,Math.min(250,Math.floor(+c.level||1)));c.highest=Math.max(c.level,Math.min(250,Math.floor(+c.highest||1)));
++ c.level=Math.max(1,Math.min(250,Math.floor(+c.level||1)));c.highest=Math.max(1,Math.min(250,Math.floor(+c.highest||1)));
+  for(const k of ['wins','losses'])c[k]=Math.max(0,Math.floor(+c[k]||0));
+@@ -30297,3 +30369,3 @@
+  }}catch(e){console.warn('[AF36P] PvE yapay zekâ kurulumu',e);}
+- try{if(playing&&gameMode==='duel'&&(af35MatchKind==='dark'||af35MatchKind==='secret')){const mp=$('battleProMode');const st=Math.max(0,Math.floor(+((profile.af35Secret||{}).stage)||0));if(mp)mp.textContent=af35MatchKind==='dark'?'◉ KARANLIK GEÇİT':'▣ GİZLİ BÖLGE · GÖLGE YOLU '+(st+1)+'/3'; /* v3.60.71: zorluk yazmaz */}}catch(e){}
++ try{if(playing&&gameMode==='duel'&&(af35MatchKind==='dark'||af35MatchKind==='secret')){const mp=$('battleProMode');const st=Math.max(0,Math.floor(+((profile.af35Secret||{}).stage)||0));if(mp)mp.textContent=af35MatchKind==='dark'?'◉ KARANLIK GEÇİT':'▣ GİZLİ BÖLGE · GÖLGE YOLU '+(st+1)+'/3';const compact=$('enemyDifficultyLabel');if(compact)compact.textContent=af35MatchKind==='dark'?'KARANLIK GEÇİT':'GİZLİ BÖLGE'; /* v3.60.71: zorluk yazmaz */}}catch(e){}
+  return r;
+@@ -31280,3 +31352,18 @@
+  draw=function(){const r=drawWithColossus.apply(this,arguments);const c=onlineCtx(),s=window.__AFPColossusState;if(!c||c.modeId!=='colossus'||!s||!playing||gameMode!=='duel')return r;
+-  try{ctx.save();const x=W*clamp(s.x,.1,.9),y=laneY(1,x),owner=s.owner==='ally'?'#3c9eff':s.owner==='enemy'?'#ff596d':'#e4c66f';ctx.globalAlpha=.96;ctx.fillStyle='rgba(5,12,24,.78)';ctx.strokeStyle=owner;ctx.lineWidth=Math.max(2,W*.002);ctx.beginPath();ctx.arc(x,y,Math.max(16,H*.038),0,Math.PI*2);ctx.fill();ctx.stroke();ctx.fillStyle=owner;ctx.beginPath();ctx.moveTo(x,y-Math.max(14,H*.028));ctx.lineTo(x+Math.max(13,H*.026),y);ctx.lineTo(x,y+Math.max(14,H*.028));ctx.lineTo(x-Math.max(13,H*.026),y);ctx.closePath();ctx.fill();const bw=Math.max(70,W*.12),bh=Math.max(5,H*.009),bx=x-bw/2,by=y+Math.max(24,H*.045);ctx.fillStyle='rgba(0,0,0,.72)';ctx.fillRect(bx,by,bw,bh);ctx.fillStyle=owner;ctx.fillRect(bx,by,bw*clamp(s.hp/s.maxHp,0,1),bh);ctx.fillStyle='#f5f7ff';ctx.font='bold '+Math.max(10,H*.018)+'px Arial';ctx.textAlign='center';ctx.fillText('KOLOSUS · '+Math.round(s.score.ally)+' : '+Math.round(s.score.enemy),x,by+bh+Math.max(14,H*.022));const meterY=by+bh+Math.max(18,H*.03);ctx.fillStyle='rgba(0,0,0,.7)';ctx.fillRect(x-bw/2,meterY,bw,Math.max(4,bh*.65));ctx.fillStyle='#3c9eff';if(s.control>=0)ctx.fillRect(x,meterY,bw*.5*clamp(s.control/100,0,1),Math.max(4,bh*.65));ctx.fillStyle='#ff596d';if(s.control<0)ctx.fillRect(x-bw*.5*clamp(-s.control/100,0,1),meterY,bw*.5*clamp(-s.control/100,0,1),Math.max(4,bh*.65));ctx.restore();}catch(_){}return r;};
++  try{ctx.save();const x=W*clamp(s.x,.1,.9),y=laneY(1,x),owner=s.owner==='ally'?'#3c9eff':s.owner==='enemy'?'#ff596d':'#e4c66f';ctx.globalAlpha=.96;ctx.fillStyle='rgba(5,12,24,.78)';ctx.strokeStyle=owner;ctx.lineWidth=Math.max(2,W*.002);ctx.beginPath();ctx.arc(x,y,Math.max(16,H*.038),0,Math.PI*2);ctx.fill();ctx.stroke();/* B04: reuse the existing Kolosus atlas without creating a combat unit. */
++  const atlas=afpColossusAtlasImageV36074('idle');
++  let bossPainted=false;
++  if(atlas&&atlas.naturalWidth%4===0&&atlas.naturalHeight>0&&atlas.naturalHeight%2===0){
++   const sw=atlas.naturalWidth/4,sh=atlas.naturalHeight/2;
++   const frame=Math.floor(Math.max(0,Number(elapsed)||0)*7)%8;
++   const size=Math.min(H*.21,W*.14,y-H*.12);
++   if(size>0){
++    try{
++     ctx.drawImage(atlas,(frame%4)*sw,Math.floor(frame/4)*sh,sw,sh,x-size/2,y-size,size,size);
++     bossPainted=true;
++    }catch(_){/* Keep the original crystal marker if the image cannot be drawn. */}
++   }
++  }
++  if(!bossPainted){ctx.fillStyle=owner;ctx.beginPath();ctx.moveTo(x,y-Math.max(14,H*.028));ctx.lineTo(x+Math.max(13,H*.026),y);ctx.lineTo(x,y+Math.max(14,H*.028));ctx.lineTo(x-Math.max(13,H*.026),y);ctx.closePath();ctx.fill();}
++  const bw=Math.max(70,W*.12),bh=Math.max(5,H*.009),bx=x-bw/2,by=y+Math.max(24,H*.045);ctx.fillStyle='rgba(0,0,0,.72)';ctx.fillRect(bx,by,bw,bh);ctx.fillStyle=owner;ctx.fillRect(bx,by,bw*clamp(s.hp/s.maxHp,0,1),bh);ctx.fillStyle='#f5f7ff';ctx.font='bold '+Math.max(10,H*.018)+'px Arial';ctx.textAlign='center';ctx.fillText('KOLOSUS · '+Math.round(s.score.ally)+' : '+Math.round(s.score.enemy),x,by+bh+Math.max(14,H*.022));const meterY=by+bh+Math.max(18,H*.03);ctx.fillStyle='rgba(0,0,0,.7)';ctx.fillRect(x-bw/2,meterY,bw,Math.max(4,bh*.65));ctx.fillStyle='#3c9eff';if(s.control>=0)ctx.fillRect(x,meterY,bw*.5*clamp(s.control/100,0,1),Math.max(4,bh*.65));ctx.fillStyle='#ff596d';if(s.control<0)ctx.fillRect(x-bw*.5*clamp(-s.control/100,0,1),meterY,bw*.5*clamp(-s.control/100,0,1),Math.max(4,bh*.65));ctx.restore();}catch(_){}return r;};
+  const timeoutWithColossus=resolveMatchTimeout;
+@@ -35560,3 +35647,3 @@
+       if(!nb.openExternal(au.toString())){try{localStorage.removeItem(NATIVE_PENDING);}catch(_){}throw new Error('Güvenli Google giriş sayfası açılamadı. Cihazda bir tarayıcı (Chrome) olmalı.');}
+-      return;
++      return true;
+     }
+@@ -35590,2 +35677,6 @@
+   let nativeBusy=false;
++  function cancelNative(){
++    if(!bridge()||nativeBusy||!getNativePending())return false;
++    try{localStorage.removeItem(NATIVE_PENDING);return true;}catch(_){return false;}
++  }
+   async function completeFromApp(link){
+@@ -35595,6 +35686,9 @@
+     if(u.protocol+'//'+u.host!==back||u.searchParams.get('afp_google')!=='1')return false;
+-    nativeBusy=true;const pending=getNativePending();
++    const pending=getNativePending();
+     const code=u.searchParams.get('code'),err=u.searchParams.get('error')||u.searchParams.get('error_code'),tx=u.searchParams.get('afp_tx');
++    // A callback from a cancelled/older attempt must not clear a newer one.
++    if(!pending||!pending.tx||pending.tx!==tx||pending.origin!==back)return false;
++    nativeBusy=true;
+     try{
+-      if(!pending||!pending.tx||pending.tx!==tx||pending.origin!==back||Date.now()-pending.created>600000||Date.now()<pending.created-60000)throw new Error('Google oturum güvenliği doğrulanamadı. Girişi yeniden başlat.');
++      if(Date.now()-pending.created>600000||Date.now()<pending.created-60000)throw new Error('Google oturum güvenliği doğrulanamadı. Girişi yeniden başlat.');
+       if(err)throw new Error(err==='access_denied'?'Google girişi iptal edildi.':'Google giriş hatası: '+String(u.searchParams.get('error_description')||err).slice(0,120));
+@@ -35612,3 +35706,3 @@
+   }
+-  window.AFPGoogleOAuth=Object.freeze({start,complete,completeFromApp}); /* AFP_V306_ANDROID_GOOGLE_20261124 */
++  window.AFPGoogleOAuth=Object.freeze({start,complete,completeFromApp,cancelNative}); /* AFP_V306_ANDROID_GOOGLE_20261124 */
+   // Called once after the existing AFPCloudAuth module is installed. Never process arbitrary URL codes.
+@@ -40909,4 +41003,12 @@
+ }
+-let queued=false;
+-function schedule(){if(queued)return;queued=true;requestAnimationFrame(()=>{queued=false;try{applyArt();}catch(e){console.warn('[AFP v3.78.43 art]',e);}});}
++let queued=false,artPending=false;
++function artBattleActive(){return Boolean(window.__AF39?.playing?.());}
++function schedule(){
++ artPending=true;
++ if(queued||artBattleActive())return;
++ queued=true;requestAnimationFrame(()=>{
++  queued=false;if(artBattleActive())return;
++  artPending=false;try{applyArt();}catch(e){console.warn('[AFP v3.78.43 art]',e);}
++ });
++}
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',schedule,{once:true});else schedule();
+@@ -40914,2 +41016,3 @@
+ mo.observe(document.documentElement,{childList:true,subtree:true});
++new MutationObserver(()=>{if(artPending&&!artBattleActive())schedule();}).observe(document.documentElement,{attributes:true,attributeFilter:['class']});
+ window.__AFPReferenceArtRefreshV37843=schedule;
+@@ -47699,3 +47802,3 @@
+   if(!c||!c.conceded||!c.concedeConfirmed||c.concedeTrophyApplied||c.suspect||
+-     !x||x.ok!==true||x.authoritative!==true||x.duplicate===true||
++     !x||x.ok!==true||x.authoritative!==true||x.applied!==true||x.duplicate===true||
+      String(x.roomId||x.matchId||'')!==String(c.matchId)||
+@@ -47742,3 +47845,3 @@
+   }
+-  const paid=valid&&enabled&&!c.suspect;
++  const paid=valid&&x.applied===true&&enabled&&!c.suspect;
+   finish(out,'',paid?'rewarded':'confirmed',paid?{...extra,trophy:{after,delta}}:
+@@ -47751,7 +47854,8 @@
+  const finishVoid=text=>finish('draw',text,'void');
+- function verifyingUI(){const c=ctx();if(!c||c.verifyUiTimer)return;c.verifyUiTimer=setTimeout(()=>{const k=ctx();if(k&&!k.resultApplied)status('Maç sonucu kaydediliyor…','SONUÇ KAYDEDİLİYOR','verify');},1500);} /* v3.60.71: onay genelde 1 sn'den kısa sürer; ekran yalnız gecikirse görünür */
++ function verifyingUI(){const c=ctx();if(!c||c.verifyUiTimer)return;c.verifyUiTimer=setTimeout(()=>{const k=ctx();if(k===c&&c.active&&!c.resultApplied)status('Maç sonucu kaydediliyor…','SONUÇ KAYDEDİLİYOR','verify');},1500);} /* v3.60.71: onay genelde 1 sn'den kısa sürer; ekran yalnız gecikirse görünür */
+  function armVerifyTimer(c){if(c.verifyTimer)clearTimeout(c.verifyTimer);c.verifyTimer=setTimeout(()=>{
++  if(ctx()!==c||!c.active||c.resultApplied)return;
+   if(c.confirmedOutcome){const {out,extra}=c.confirmedOutcome;finish(out,'','confirmed',{...extra,note:rewardNote('settle_unavailable',c)});}
+   else finishUnverified('Sunucu sonucu '+(VERIFY_MS/1000)+' saniye içinde doğrulamadı. Kupa/ödül onayı alınamadı.');
+- },VERIFY_MS);}
++ },c.confirmedOutcome?VERIFY_MS:Math.max(VERIFY_MS,Number(c.peerReconnectUntil||0)-Date.now()+VERIFY_MS));}
+  function reportResult(final){
+@@ -47836,4 +47940,4 @@
+   c.resultReported=false;reportResult(c.final);armVerifyTimer(c);}}catch(_){}}
+- function onPeerReconnecting(x){const c=ctx();if(!c||!c.active||c.resultApplied)return;const g=Math.max(5000,Math.min(60000,Number(x&&x.graceMs)||25000));c.peerReconnectUntil=Date.now()+g;note('peer-reconnecting',{});status('Rakibin bağlantısı koptu. Geri dönmesi bekleniyor…','RAKİP BAĞLANIYOR','reconnect');}
+- function onPeerRejoined(){const c=ctx();if(!c)return;c.peerReconnectUntil=0;c.lastStateAt=Date.now();dismiss();note('peer-rejoined',{});}
++ function onPeerReconnecting(x){const c=ctx();if(!c||!c.active||c.resultApplied)return;const g=Math.max(5000,Math.min(60000,Number(x&&x.graceMs)||25000));c.peerReconnectUntil=Date.now()+g;if(c.verifyTimer&&!c.confirmedOutcome)armVerifyTimer(c);note('peer-reconnecting',{});status('Rakibin bağlantısı koptu. Geri dönmesi bekleniyor…','RAKİP BAĞLANIYOR','reconnect');}
++ function onPeerRejoined(){const c=ctx();if(!c)return;c.peerReconnectUntil=0;c.lastStateAt=Date.now();if(c.verifyTimer&&!c.confirmedOutcome)armVerifyTimer(c);dismiss();note('peer-rejoined',{});}
+  function onConnectionLost(reason){const c=ctx();if(!c||!c.active||c.resultApplied)return false;finishUnverified((reason||'Sunucu bağlantısı koptu.')+' Sonuç doğrulanamadı; bu cihazda zafer yazılmadı, kupa/ödül yok.');return true;}
+@@ -47848,2 +47952,3 @@
+   setTimeout(()=>{
++    if(ctx()!==c)return;
+     c.active=false;window.__AFPUseModeNetworkV1=false;clearMarker();
+@@ -49876,3 +49981,10 @@
+ }
+-async function loadState(){state=await rpc('afp_social_state',{});return state;}
++async function loadState(){
++ state=await rpc('afp_social_state',{});
++ if(dmWith){
++  const updated=state.friends.find(f=>f.user_id===dmWith.user_id);
++  if(updated)dmWith=updated;else clearDmSelection();
++ }
++ return state;
++}
+ 
+@@ -50112,4 +50224,9 @@
+ }
++function clearDmSelection(){
++ dmWith=null;dmRows=[];dmLast=0;dmGeneration++;
++ if(root)$('#dmForm input').value='';
++}
+ async function openDm(uid){
+  const f=state&&state.friends.find(x=>x.user_id===uid);if(!f)return;
++ if(dmWith?.user_id!==uid)clearDmSelection();
+  dmWith=f;dmGeneration++;tab='dm';renderShell();renderConvs();
+@@ -50250,4 +50367,4 @@
+  if(a==='add-user'){closePop();if(await act(()=>rpc('afp_friend_request',{p_code:null,p_user:uid}),reqMessage))await refreshState();return;}
+- if(a==='remove'){closePop();if(await act(()=>rpc('afp_friend_remove',{p_user:uid}),T.removed)){if(dmWith&&dmWith.user_id===uid)dmWith=null;await refreshState();}return;}
+- if(a==='block'){closePop();if(await act(()=>rpc('afp_block',{p_user:uid,p_block:true}),T.blockedOk)){if(dmWith&&dmWith.user_id===uid)dmWith=null;
++ if(a==='remove'){closePop();if(await act(()=>rpc('afp_friend_remove',{p_user:uid}),T.removed)){if(dmWith&&dmWith.user_id===uid)clearDmSelection();await refreshState();}return;}
++ if(a==='block'){closePop();if(await act(()=>rpc('afp_block',{p_user:uid,p_block:true}),T.blockedOk)){if(dmWith&&dmWith.user_id===uid)clearDmSelection();
+    worldRows=worldRows.filter(m=>m.user_id!==uid);root.querySelectorAll('#wMsgs .w').forEach(n=>{const k=n.querySelector('.n');if(k&&k.dataset.uid===uid)n.remove();});await refreshState();}return;}
+@@ -50388,5 +50505,6 @@
+  setTimeout(bgTick,9000);bgTimer=setInterval(bgTick,POLL_BG_MS);
+- window.addEventListener('afpSupabaseSessionChanged',()=>{bgAuthDead=false;const s=readSession();if(!s||String(s.user.id)!==meUid){me=null;meUid='';state=null;baseline=null;dmWith=null;dmGeneration++;worldGeneration++;worldRows=[];worldLast=0;worldLoaded=false;rankSeq++;rankCache.world=rankCache.friends=null;rankAt.world=rankAt.friends=0;updateBadge();if(openFlag)start();else setTimeout(bgTick,2500);}});
++ window.addEventListener('afpSupabaseSessionChanged',()=>{bgAuthDead=false;const s=readSession();if(!s||String(s.user.id)!==meUid){me=null;meUid='';state=null;baseline=null;clearDmSelection();worldGeneration++;worldRows=[];worldLast=0;worldLoaded=false;rankSeq++;rankCache.world=rankCache.friends=null;rankAt.world=rankAt.friends=0;updateBadge();if(openFlag)start();else setTimeout(bgTick,2500);}});
+  window.addEventListener('afp:mode-battle-start',()=>{if(openFlag)close();});
+  window.addEventListener('afp:trophies-changed',()=>{
++  rankSeq++; // Invalidate an in-flight result from before the trophy change.
+   rankAt.world=rankAt.friends=0;
