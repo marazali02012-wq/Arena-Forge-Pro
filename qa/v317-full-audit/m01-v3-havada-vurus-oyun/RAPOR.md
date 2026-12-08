@@ -1,0 +1,5 @@
+# M01: mevcut ilk isabete görsel havada vuruş
+Yalnız V317 kurtarma dalında, iki test bayrağı varsayılan kapalı. İlk vuruşta kalkış, havada kesiş ve iniş çiziliyor; sonraki isabetler yerde. İkinci bir darbe, yeni yetenek, ek hasar, menzil, çarpışma ya da oynanış değişikliği yok.
+Kök neden: V3 test atlasında sadece idle, walk, attack ve hurt vardı. Kaynak QA rig'indeki Jump_Start, Sword_Aerial_A (+ Rec) ve Jump_Land, gerçek parçalı M01 çiziminden 8 kareye işlendi. Eski isabetin 3 numaralı karesi korunuyor, atlas yüklenmemişse yerdeki animasyon kullanılıyor.
+Chromium Canvas 2D 800x360, orta ve alt koridor, iki takım, karşılaştırmada 300 eş zamanlı motor adımı; konumlar, can, isabet süreleri ve sayıları eşit. 10 toplam isabetin ikisi havada (her karşılaşmanın ilk vuruşu), sekizi yerde. İsabet karesinde ayak boşluğu 8,69–9,04 mantıksal piksel. Kanit.webp gerçek savaş karelerinden. WebGL/gerçek Android onayı yok. Ana dal ve Play değişmedi.
+Kazancı geri almak için ikinci bayrağı açmamak yeterli. Test HTML üretimi: önce önceki test atlasını uygula; sonra bu dizindeki apply.py ile havada vuruş adayını ayrı HTML'ye yaz.
