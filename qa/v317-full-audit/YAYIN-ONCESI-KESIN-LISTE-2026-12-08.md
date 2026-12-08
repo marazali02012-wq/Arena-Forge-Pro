@@ -57,9 +57,27 @@ Kullanıcı kararı: GIF/FBX gösterim deneylerini durdur; pürüzlü minyonlar�
 ## Heroic kıyası: H01–H17 · sistem ve ekran bazlı
 [Derin kural/akış/ödül/kayıt kıyası ve mod ayrımı](heroic-gap/HEROIC-SISTEM-DERIN-DENETIM.md) · [Seferin 250 tanımı ve kaynak ayarları](heroic-gap/SYSTEM-COUNTS.json). Bayrak taşıma ile alan tutma aynı değildir; Heroic arşivindeki Kolosus iki rakipli, Arena dört koltuklu hedefi ayrıdır. Dokuz yerel test lonca raid, Son Kahraman veya gerçek 2v2'yi kapsamaz.
 [Denetim ve sıralı iş listesi](heroic-gap/HEROIC-KARSILASTIRMA.md) · [Arena arayüzleri](heroic-gap/ARENA-EKRANLAR.webp) · [Arena savaş ekranları](heroic-gap/ARENA-SAVAS-KANIT.webp).
-- [ ] Önce H01 eski Android zafer görüntüsü, H02 gerçek eşleşme/tek sonuç, H03 saha okunurluğu ve H16 gerçek cihaz performansı. H01 eğitim ödülü emülatörde iki boyutta kalıcı, kırpılan zafer yamasının tam Android görsel kabulü açık.
-- [ ] Mevcut deste, kahraman, sefer, kule, ödül, lonca ve saha sistemlerinde H04–H15 kullanım/işlev farkları. Yeni sistem diye mevcut sistemi tekrarlama; bağış ve yeni yükseliş ağacı ayrı değerlendirme.
-- H17 ücretsiz ilk yayın; reklam/mağaza kapalı, kozmetik daha sonra ve ayrıca onaylı. Bu kıyas eski grafik, oyun dengesi, kod, canlı sunucu ya da Play değişikliği değildir.
+| No | Öncelik / durum | Yapılacak iş ve kabul kanıtı |
+|---|---|---|
+| H01 | Android emülatör geçti; fiziksel açık | Eğitim dokunuşu, kırpılmayan zafer ve erişilebilir Devam, tek ödül ve yeniden açma 740×360 ve 800×360’ta doğrulandı. [Kanıt ve aday](v317-android-ftue/victory-verified/RAPOR.md). Aynı akışı fiziksel cihazda doğrula. |
+| H02 | P0 · B02 · sıradaki | İki gerçek hesap/cihaz aynı eşleşmede; kopuş ve dönüş; karşıt tek sonuç ve doğru tek kupa/ödül. Bot ayrı etiketli. Önce izole aday, canlı kabul ayrı. |
+| H03 | P0 · B01 | Üç koridorda iki takım için dev örtüşmesi, ayak kayması, darbe ve atak/ölüm okunurluğu. Doğal maçta önce/sonra kanıtı; hasar ve menzil değişmez. |
+| H04 | P1 · mevcut ana üs | Yeni oyuncu Arena, Hikâye ve etkinliği doğru bulabiliyor mu? Yanlış dokunma ve adım sayısını ölç; ancak sorun varsa var olan düzeni bozmadan girişleri sadeleştir. |
+| H05 | P1 · mevcut deste | 12 kart ve iki farklı açık büyüyü koru. Eksik deste engeli, doğru desteyle savaşa giriş ve tekrar açılışta kayıt doğrulanır. |
+| H06 | P1 · mevcut kahraman/büyü | Hedef, etki alanı ve bekleme göstergesi gerçek motorla eşleşir. Geçersiz atış enerji harcatmaz. |
+| H07 | P1 · kart akışı; A01–A16 görselleri sona | Düşük enerji ve yanlış bırakma davranışı; geçerli bırakmada tek harcama ve doğru sıradaki kart. Minyon çizimlerine mevcut sıra gelmeden başlama. |
+| H08 | P1 · mevcut 250 hikâye tanımı | Beş kitaptan hücum, savunma ve boss için 15 örnek, 50→51 sınırı, tekrar oynama/ödül. 250 tanım, 250 oynanmış aşama değildir. |
+| H09 | P1 · mevcut kule ve Pass | Kat, boss, kilit, sezon kapanışı ve tek ödül. Yeni yükseliş ağacı yayın koşulu değil. |
+| H10 | P0 · B04 ve ayrı 2v2 kabulü | Mevcut solo/düello Kolosus kurallarını koru. Gerçek 2v2’de dört bağımsız koltuk, ortak boss canı, kopuş ve tek ödül; bot veya 1v1 kabul değildir. |
+| H11 | P1 · görev/maç geçmişi | Gerçek eylem maç detayına ve doğru görev sayacına geçsin; sonuç tekrar açılınca kazanım artmasın. |
+| H12 | P0 · B03 | Kupa eşiği, dolu sandık sırası, tek kalıcı ödül; canlı sıralama ve gerçek kupa kaydı ayrı doğrulanır. |
+| H13 | P1 · mevcut ekipman/yadigâr | Tak/çıkar, yuva değişimi ve tekrar giriş; PvE/PvP’de etkilenmemesi gereken moda katkı yok. Dengeyi değiştirme. |
+| H14 | P1 · B06 · gerçek hesap gerekli | İstek/kabul, davet, özel mesajın gizliliği, bağlantı dönüşü ve engel iki gerçek hesapla. Kart bağışı ayrı fikir; şimdi uygulama. |
+| H15 | P1 · mevcut 10 arena | Gerçek giriş/orta savaş/sonuç karelerinde zemin, portal, yazı ve örtüşme. Yalnız kanıtlanmış kusuru düzelt. |
+| H16 | P0 · B07 · cihaz gerekli | Fiziksel Realme C55 sınıfında 10 maç, 30 FPS hedefi, kare süresi, RAM ve ısınma. Emülatör fiziksel kabul yerine geçmez. |
+| H17 | Onaylı yayın tercihi | Ücretsiz ilk yayın; reklam/mağaza kapalı. Kozmetik paket yayın sonrası ve ayrı onayla. |
+
+Uygulama sırası: **H02 → H03/H16’nın yapılabilir işleri**, mevcut B/C kritik kabulü ve H10/H12 korunarak; ardından mevcut sistemlere ilişkin H04–H15 kontrolleri. A01–A16 yeniden çizimleri sona kalır. Bayrak alan tutma kuralı korunur. Canlıya dağıtım, ana dal veya Play değişikliği yok; yeni ekonomi/oyun sistemi bu listeyle açılmaz.
 
 ## Bu oturumdaki engeller
 GitHub bağlantı aracıyla dosyalar ve HEAD okunabildi; yerel Git DNS github.com çözümlenemedi. A01–03 yerel ZIP'leri bu oturumda bulunmadı, Drive isim sorgusu sonuç vermedi. Yeni minyon atlası veya oyun kodu değiştirilmedi ve fiziksel test yapılmadı. Bu belge mevcut gerçek raporların konsolidasyonudur, tamamlanmış onarım değildir. Önce B02 çevrim içi doğrulama; A01–A16 sona ertelendi.
