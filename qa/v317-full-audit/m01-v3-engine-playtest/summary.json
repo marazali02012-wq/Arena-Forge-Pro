@@ -1,0 +1,383 @@
+{
+  "base": "28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687",
+  "candidate": "f6f75c744684ba3a05741b34c16389f84476f1472e3e650c77303661c5468ca1",
+  "cases": [
+    {
+      "width": 740,
+      "team": "ally",
+      "lane": 0,
+      "hits": [
+        {
+          "tick": 41,
+          "second": 11.679999999999964,
+          "after_hp": 9983,
+          "frame": 3
+        },
+        {
+          "tick": 66,
+          "second": 12.679999999999943,
+          "after_hp": 9966,
+          "frame": 3
+        },
+        {
+          "tick": 91,
+          "second": 13.679999999999922,
+          "after_hp": 9949,
+          "frame": 3
+        },
+        {
+          "tick": 116,
+          "second": 14.6799999999999,
+          "after_hp": 9932,
+          "frame": 3
+        }
+      ]
+    },
+    {
+      "width": 740,
+      "team": "ally",
+      "lane": 1,
+      "hits": [
+        {
+          "tick": 41,
+          "second": 11.679999999999964,
+          "after_hp": 9983,
+          "frame": 3
+        },
+        {
+          "tick": 66,
+          "second": 12.679999999999943,
+          "after_hp": 9966,
+          "frame": 3
+        },
+        {
+          "tick": 91,
+          "second": 13.679999999999922,
+          "after_hp": 9949,
+          "frame": 3
+        },
+        {
+          "tick": 116,
+          "second": 14.6799999999999,
+          "after_hp": 9932,
+          "frame": 3
+        }
+      ]
+    },
+    {
+      "width": 740,
+      "team": "ally",
+      "lane": 2,
+      "hits": [
+        {
+          "tick": 41,
+          "second": 11.679999999999964,
+          "after_hp": 9983,
+          "frame": 3
+        },
+        {
+          "tick": 66,
+          "second": 12.679999999999943,
+          "after_hp": 9966,
+          "frame": 3
+        },
+        {
+          "tick": 91,
+          "second": 13.679999999999922,
+          "after_hp": 9949,
+          "frame": 3
+        },
+        {
+          "tick": 116,
+          "second": 14.6799999999999,
+          "after_hp": 9932,
+          "frame": 3
+        }
+      ]
+    },
+    {
+      "width": 740,
+      "team": "enemy",
+      "lane": 0,
+      "hits": [
+        {
+          "tick": 41,
+          "second": 11.679999999999964,
+          "after_hp": 9983,
+          "frame": 3
+        },
+        {
+          "tick": 66,
+          "second": 12.679999999999943,
+          "after_hp": 9966,
+          "frame": 3
+        },
+        {
+          "tick": 91,
+          "second": 13.679999999999922,
+          "after_hp": 9949,
+          "frame": 3
+        },
+        {
+          "tick": 116,
+          "second": 14.6799999999999,
+          "after_hp": 9932,
+          "frame": 3
+        }
+      ]
+    },
+    {
+      "width": 740,
+      "team": "enemy",
+      "lane": 1,
+      "hits": [
+        {
+          "tick": 41,
+          "second": 11.679999999999964,
+          "after_hp": 9983,
+          "frame": 3
+        },
+        {
+          "tick": 66,
+          "second": 12.679999999999943,
+          "after_hp": 9966,
+          "frame": 3
+        },
+        {
+          "tick": 91,
+          "second": 13.679999999999922,
+          "after_hp": 9949,
+          "frame": 3
+        },
+        {
+          "tick": 116,
+          "second": 14.6799999999999,
+          "after_hp": 9932,
+          "frame": 3
+        }
+      ]
+    },
+    {
+      "width": 740,
+      "team": "enemy",
+      "lane": 2,
+      "hits": [
+        {
+          "tick": 41,
+          "second": 11.679999999999964,
+          "after_hp": 9983,
+          "frame": 3
+        },
+        {
+          "tick": 66,
+          "second": 12.679999999999943,
+          "after_hp": 9966,
+          "frame": 3
+        },
+        {
+          "tick": 91,
+          "second": 13.679999999999922,
+          "after_hp": 9949,
+          "frame": 3
+        },
+        {
+          "tick": 116,
+          "second": 14.6799999999999,
+          "after_hp": 9932,
+          "frame": 3
+        }
+      ]
+    },
+    {
+      "width": 800,
+      "team": "ally",
+      "lane": 0,
+      "hits": [
+        {
+          "tick": 41,
+          "second": 11.679999999999964,
+          "after_hp": 9983,
+          "frame": 3
+        },
+        {
+          "tick": 66,
+          "second": 12.679999999999943,
+          "after_hp": 9966,
+          "frame": 3
+        },
+        {
+          "tick": 91,
+          "second": 13.679999999999922,
+          "after_hp": 9949,
+          "frame": 3
+        },
+        {
+          "tick": 116,
+          "second": 14.6799999999999,
+          "after_hp": 9932,
+          "frame": 3
+        }
+      ]
+    },
+    {
+      "width": 800,
+      "team": "ally",
+      "lane": 1,
+      "hits": [
+        {
+          "tick": 41,
+          "second": 11.679999999999964,
+          "after_hp": 9983,
+          "frame": 3
+        },
+        {
+          "tick": 66,
+          "second": 12.679999999999943,
+          "after_hp": 9966,
+          "frame": 3
+        },
+        {
+          "tick": 91,
+          "second": 13.679999999999922,
+          "after_hp": 9949,
+          "frame": 3
+        },
+        {
+          "tick": 116,
+          "second": 14.6799999999999,
+          "after_hp": 9932,
+          "frame": 3
+        }
+      ]
+    },
+    {
+      "width": 800,
+      "team": "ally",
+      "lane": 2,
+      "hits": [
+        {
+          "tick": 41,
+          "second": 11.679999999999964,
+          "after_hp": 9983,
+          "frame": 3
+        },
+        {
+          "tick": 66,
+          "second": 12.679999999999943,
+          "after_hp": 9966,
+          "frame": 3
+        },
+        {
+          "tick": 91,
+          "second": 13.679999999999922,
+          "after_hp": 9949,
+          "frame": 3
+        },
+        {
+          "tick": 116,
+          "second": 14.6799999999999,
+          "after_hp": 9932,
+          "frame": 3
+        }
+      ]
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "lane": 0,
+      "hits": [
+        {
+          "tick": 41,
+          "second": 11.679999999999964,
+          "after_hp": 9983,
+          "frame": 3
+        },
+        {
+          "tick": 66,
+          "second": 12.679999999999943,
+          "after_hp": 9966,
+          "frame": 3
+        },
+        {
+          "tick": 91,
+          "second": 13.679999999999922,
+          "after_hp": 9949,
+          "frame": 3
+        },
+        {
+          "tick": 116,
+          "second": 14.6799999999999,
+          "after_hp": 9932,
+          "frame": 3
+        }
+      ]
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "lane": 1,
+      "hits": [
+        {
+          "tick": 41,
+          "second": 11.679999999999964,
+          "after_hp": 9983,
+          "frame": 3
+        },
+        {
+          "tick": 66,
+          "second": 12.679999999999943,
+          "after_hp": 9966,
+          "frame": 3
+        },
+        {
+          "tick": 91,
+          "second": 13.679999999999922,
+          "after_hp": 9949,
+          "frame": 3
+        },
+        {
+          "tick": 116,
+          "second": 14.6799999999999,
+          "after_hp": 9932,
+          "frame": 3
+        }
+      ]
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "lane": 2,
+      "hits": [
+        {
+          "tick": 41,
+          "second": 11.679999999999964,
+          "after_hp": 9983,
+          "frame": 3
+        },
+        {
+          "tick": 66,
+          "second": 12.679999999999943,
+          "after_hp": 9966,
+          "frame": 3
+        },
+        {
+          "tick": 91,
+          "second": 13.679999999999922,
+          "after_hp": 9949,
+          "frame": 3
+        },
+        {
+          "tick": 116,
+          "second": 14.6799999999999,
+          "after_hp": 9932,
+          "frame": 3
+        }
+      ]
+    }
+  ],
+  "isabet": 48,
+  "steps": 1560,
+  "burial": 12,
+  "max_visible_height_ratio_delta": 0.039952718676123045,
+  "renderer": "Chromium Canvas 2D"
+}
