@@ -1,0 +1,80 @@
+{
+  "red": {
+    "errors": [],
+    "cardDrags": [
+      1,
+      1
+    ],
+    "screens": [
+      {
+        "width": 740,
+        "seat": 1,
+        "frames": 161,
+        "minionDamage": 0,
+        "screenStatusWords": [],
+        "hits": 18,
+        "transferIds": 0
+      },
+      {
+        "width": 800,
+        "seat": 2,
+        "frames": 177,
+        "minionDamage": 0,
+        "screenStatusWords": [],
+        "hits": 18,
+        "transferIds": 0
+      }
+    ]
+  },
+  "green": {
+    "errors": [],
+    "cardDrags": [
+      1,
+      1
+    ],
+    "screens": [
+      {
+        "width": 740,
+        "seat": 1,
+        "frames": 231,
+        "minionDamage": 91,
+        "screenStatusWords": [
+          "ALT",
+          "ORTA",
+          "ÖN SINIR",
+          "×2",
+          "×3",
+          "ÜST"
+        ],
+        "hits": 18,
+        "transferIds": 0
+      },
+      {
+        "width": 800,
+        "seat": 2,
+        "frames": 253,
+        "minionDamage": 91,
+        "screenStatusWords": [
+          "ALT",
+          "ORTA",
+          "ÖN SINIR",
+          "×2",
+          "×3",
+          "ÜST"
+        ],
+        "hits": 18,
+        "transferIds": 91
+      }
+    ]
+  },
+  "controlled": {
+    "melee": {
+      "hpLoss": 72,
+      "display": "-72"
+    },
+    "archer": {
+      "hpLoss": 72,
+      "display": "-72"
+    }
+  }
+}
