@@ -96,6 +96,31 @@ jobs:
           export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
           w="$RUNNER_TEMP/stone"
           python3 qa/v317-full-audit/stone-combat-matrix.py qa/v317-full-audit/hurt-actual-combat.cjs "$w/v4.html" "$w/v7.html" evidence/combat
+      - name: Controlled four-case Stone death and grave parity
+        shell: bash
+        run: |
+          set -euo pipefail
+          export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
+          w="$RUNNER_TEMP/stone"
+          for v in v4 v7; do
+            node qa/v317-full-audit/stone-death-matrix.cjs "$w/$v.html" "evidence/death/$v"
+          done
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          a,b=[json.loads(Path(f'evidence/death/{v}/results.json').read_text()) for v in ('v4','v7')]
+          assert len(a)==len(b)==4
+          summary=[]
+          for p,q in zip(a,b):
+              assert all(p[k]==q[k] for k in ('type','team','lane','blocked','width','legacy','expiry'))
+              assert p['hit']['damage']==q['hit']['damage']
+              assert [x['hp'] for x in p['hit']['points']]==[x['hp'] for x in q['hit']['points']]
+              assert p['death']['first']['graves']==q['death']['first']['graves']
+              assert all(x['death']['first']['victims']==0 and x['death']['first']['body']==0 and x['death']['pixels']['colored']>0 for x in (p,q))
+              summary.append({'team':p['team'],'width':p['width'],'grave':q['death']['first']['graves'],'expiry':q['expiry'],'visible_pixels':q['death']['pixels']['colored']})
+          Path('evidence/death/parity.json').write_text(json.dumps(summary,indent=2))
+          print(json.dumps(summary,indent=2))
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
