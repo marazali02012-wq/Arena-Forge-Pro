@@ -1,0 +1,383 @@
+{
+  "width": 740,
+  "before": {
+    "stage": 1,
+    "wins": 0,
+    "losses": 0,
+    "dust": 0,
+    "best": 0
+  },
+  "after": {
+    "stage": 1,
+    "wins": 0,
+    "losses": 1,
+    "dust": 0,
+    "best": 25
+  },
+  "results": [
+    {
+      "v": "loss",
+      "mode": "echo",
+      "resultMode": "",
+      "kind": "echo",
+      "sec": 99,
+      "gain": {
+        "cups": 0,
+        "credits": 0,
+        "tp": 0,
+        "dust": 0,
+        "levels": 0
+      },
+      "stats": {
+        "deployed": 24,
+        "kills": 25,
+        "damage": 1210,
+        "towerDamage": 0,
+        "portalTaken": 39819,
+        "spells": 0,
+        "lost": 15
+      }
+    }
+  ],
+  "errors": [],
+  "drags": 24,
+  "waves": [
+    {
+      "label": "1. DALGA TEMİZLENDİ",
+      "hp_before": 36859,
+      "units_before": 3,
+      "hp_after": 36859,
+      "units_after": 3
+    }
+  ],
+  "ledger_before": {
+    "arena": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Arena Arması",
+        "icon": "🏆",
+        "win": 2,
+        "rule": "Dereceli zafer başına +2 Arena Arması; 5 zaferde +4 arma.",
+        "milestone": 5,
+        "bonus": 4
+      }
+    },
+    "colossus": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Titan Çekirdeği",
+        "icon": "🗿",
+        "win": 1,
+        "rule": "Kolosus zaferi başına +1 Titan Çekirdeği; her 5. boss kademesinde +3 çekirdek.",
+        "stageEvery": 5,
+        "bonus": 3
+      }
+    },
+    "boss": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Yankı Özü",
+        "icon": "✦",
+        "win": 0,
+        "rule": "Yankı İstilası ödülleri ayrı etkinlik kaydına işlenir; diğer oyun modlarını etkilemez.",
+        "stageEvery": 0,
+        "bonus": 0
+      }
+    },
+    "tower": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Kule Mührü",
+        "icon": "🗼",
+        "win": 1,
+        "rule": "Kule katı başına +1 Kule Mührü; her 5. katta +3 mühür.",
+        "stageEvery": 5,
+        "bonus": 3
+      }
+    },
+    "campaign": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Hikâye Sayfası",
+        "icon": "📜",
+        "win": 1,
+        "rule": "Sefer aşaması başına +1 Hikâye Sayfası; her 10. aşamada +5 sayfa.",
+        "stageEvery": 10,
+        "bonus": 5
+      }
+    },
+    "sky": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Gök Kristali",
+        "icon": "💠",
+        "win": 2,
+        "rule": "Ada fethi başına +2 Gök Kristali; her 5. adadaki muhafızda +4 kristal.",
+        "stageEvery": 5,
+        "bonus": 4
+      }
+    },
+    "flag": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Sancak Madalyası",
+        "icon": "🚩",
+        "win": 1,
+        "rule": "Bayrak zaferi başına +1 Sancak Madalyası; 2 veya daha fazla bayrak ele geçirmede +1 madalya.",
+        "captureBonus": 1
+      }
+    },
+    "secret": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Gölge Mührü",
+        "icon": "🌑",
+        "win": 1,
+        "rule": "Gölge Yolu aşaması başına +1 Gölge Mührü; 3 aşamalı yol tamamlanınca +5 mühür.",
+        "secretClearBonus": 5
+      }
+    },
+    "dark": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Karanlık Mühür",
+        "icon": "🌘",
+        "win": 2,
+        "rule": "Karanlık Geçit zaferi başına +2 Karanlık Mühür; 3 galibiyetlik seride +3 mühür.",
+        "streakEvery": 3,
+        "bonus": 3
+      }
+    }
+  },
+  "ledger_after": {
+    "arena": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Arena Arması",
+        "icon": "🏆",
+        "win": 2,
+        "rule": "Dereceli zafer başına +2 Arena Arması; 5 zaferde +4 arma.",
+        "milestone": 5,
+        "bonus": 4
+      }
+    },
+    "colossus": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Titan Çekirdeği",
+        "icon": "🗿",
+        "win": 1,
+        "rule": "Kolosus zaferi başına +1 Titan Çekirdeği; her 5. boss kademesinde +3 çekirdek.",
+        "stageEvery": 5,
+        "bonus": 3
+      }
+    },
+    "boss": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Yankı Özü",
+        "icon": "✦",
+        "win": 0,
+        "rule": "Yankı İstilası ödülleri ayrı etkinlik kaydına işlenir; diğer oyun modlarını etkilemez.",
+        "stageEvery": 0,
+        "bonus": 0
+      }
+    },
+    "tower": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Kule Mührü",
+        "icon": "🗼",
+        "win": 1,
+        "rule": "Kule katı başına +1 Kule Mührü; her 5. katta +3 mühür.",
+        "stageEvery": 5,
+        "bonus": 3
+      }
+    },
+    "campaign": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Hikâye Sayfası",
+        "icon": "📜",
+        "win": 1,
+        "rule": "Sefer aşaması başına +1 Hikâye Sayfası; her 10. aşamada +5 sayfa.",
+        "stageEvery": 10,
+        "bonus": 5
+      }
+    },
+    "sky": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Gök Kristali",
+        "icon": "💠",
+        "win": 2,
+        "rule": "Ada fethi başına +2 Gök Kristali; her 5. adadaki muhafızda +4 kristal.",
+        "stageEvery": 5,
+        "bonus": 4
+      }
+    },
+    "flag": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Sancak Madalyası",
+        "icon": "🚩",
+        "win": 1,
+        "rule": "Bayrak zaferi başına +1 Sancak Madalyası; 2 veya daha fazla bayrak ele geçirmede +1 madalya.",
+        "captureBonus": 1
+      }
+    },
+    "secret": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Gölge Mührü",
+        "icon": "🌑",
+        "win": 1,
+        "rule": "Gölge Yolu aşaması başına +1 Gölge Mührü; 3 aşamalı yol tamamlanınca +5 mühür.",
+        "secretClearBonus": 5
+      }
+    },
+    "dark": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Karanlık Mühür",
+        "icon": "🌘",
+        "win": 2,
+        "rule": "Karanlık Geçit zaferi başına +2 Karanlık Mühür; 3 galibiyetlik seride +3 mühür.",
+        "streakEvery": 3,
+        "bonus": 3
+      }
+    }
+  },
+  "observations": {
+    "samples": 117,
+    "first": {
+      "playing": true,
+      "enemyHP": 0,
+      "allyHP": 39819,
+      "lanes": [
+        100.6,
+        150.5,
+        200.4
+      ]
+    },
+    "last": {
+      "playing": false,
+      "enemyHP": 0,
+      "allyHP": 0,
+      "lanes": [
+        100.6,
+        150.5,
+        200.4
+      ]
+    },
+    "both_live_portal_zero": 0
+  }
+}

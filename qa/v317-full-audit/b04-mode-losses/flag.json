@@ -1,0 +1,120 @@
+{
+  "width": 740,
+  "before": {
+    "matches": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "best": 0,
+    "history": []
+  },
+  "after": {
+    "matches": 1,
+    "wins": 0,
+    "losses": 1,
+    "draws": 0,
+    "best": 48,
+    "history": [
+      {
+        "result": "loss",
+        "ally": 48,
+        "enemy": 90,
+        "at": 1796741852563
+      }
+    ]
+  },
+  "results": [
+    {
+      "v": "loss",
+      "mode": "flag",
+      "resultMode": "",
+      "kind": "flag",
+      "sec": 55,
+      "gain": {
+        "cups": 0,
+        "credits": 40,
+        "tp": 35,
+        "dust": 0,
+        "levels": 0
+      },
+      "stats": {
+        "deployed": 1,
+        "kills": 0,
+        "damage": 0,
+        "towerDamage": 22680,
+        "portalTaken": 39819,
+        "spells": 0,
+        "lost": 0
+      }
+    }
+  ],
+  "errors": [],
+  "drags": 1,
+  "ledger_before": {
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "tokens": 0,
+    "streak": 0,
+    "best": 0,
+    "history": [],
+    "definition": {
+      "name": "Sancak Madalyası",
+      "icon": "🚩",
+      "win": 1,
+      "rule": "Bayrak zaferi başına +1 Sancak Madalyası; 2 veya daha fazla bayrak ele geçirmede +1 madalya.",
+      "captureBonus": 1
+    }
+  },
+  "ledger_after": {
+    "wins": 0,
+    "losses": 1,
+    "draws": 0,
+    "tokens": 0,
+    "streak": 0,
+    "best": 0,
+    "history": [
+      {
+        "at": 1796741852623,
+        "result": "loss",
+        "stage": 0,
+        "tokens": 0,
+        "bonus": 0
+      }
+    ],
+    "lastResult": "loss",
+    "lastStage": 0,
+    "lastTokens": 0,
+    "definition": {
+      "name": "Sancak Madalyası",
+      "icon": "🚩",
+      "win": 1,
+      "rule": "Bayrak zaferi başına +1 Sancak Madalyası; 2 veya daha fazla bayrak ele geçirmede +1 madalya.",
+      "captureBonus": 1
+    }
+  },
+  "observations": {
+    "samples": 80,
+    "first": {
+      "playing": true,
+      "enemyHP": 39819,
+      "allyHP": 39819,
+      "lanes": [
+        101.2,
+        152.5,
+        203.7
+      ]
+    },
+    "last": {
+      "playing": false,
+      "enemyHP": 17139,
+      "allyHP": 0,
+      "lanes": [
+        101.2,
+        152.5,
+        203.7
+      ]
+    },
+    "both_live_portal_zero": 22
+  }
+}
