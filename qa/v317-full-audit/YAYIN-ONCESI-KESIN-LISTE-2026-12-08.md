@@ -55,6 +55,7 @@ Kullanıcı kararı: GIF/FBX gösterim deneylerini durdur; pürüzlü minyonlar�
 - Not: Bu kayıt yayımlama, fiyat değiştirme, mağaza açma veya Billing uygulamasını tamamlama değildir. Ücretsiz sunulan bir paket daha sonra ücretli indirmeye çevrilemez; oyun içi satış ayrı seçenektir.
 
 ## Heroic kıyası: H01–H17 · sistem ve ekran bazlı
+[Derin kural/akış/ödül/kayıt kıyası ve mod ayrımı](heroic-gap/HEROIC-SISTEM-DERIN-DENETIM.md) · [Seferin 250 tanımı ve kaynak ayarları](heroic-gap/SYSTEM-COUNTS.json). Bayrak taşıma ile alan tutma aynı değildir; Heroic arşivindeki Kolosus iki rakipli, Arena dört koltuklu hedefi ayrıdır. Dokuz yerel test lonca raid, Son Kahraman veya gerçek 2v2'yi kapsamaz.
 [Denetim ve sıralı iş listesi](heroic-gap/HEROIC-KARSILASTIRMA.md) · [Arena arayüzleri](heroic-gap/ARENA-EKRANLAR.webp) · [Arena savaş ekranları](heroic-gap/ARENA-SAVAS-KANIT.webp).
 - [ ] Önce H01 eski Android zafer görüntüsü, H02 gerçek eşleşme/tek sonuç, H03 saha okunurluğu ve H16 gerçek cihaz performansı. H01 eğitim ödülü emülatörde iki boyutta kalıcı, kırpılan zafer yamasının tam Android görsel kabulü açık.
 - [ ] Mevcut deste, kahraman, sefer, kule, ödül, lonca ve saha sistemlerinde H04–H15 kullanım/işlev farkları. Yeni sistem diye mevcut sistemi tekrarlama; bağış ve yeni yükseliş ağacı ayrı değerlendirme.

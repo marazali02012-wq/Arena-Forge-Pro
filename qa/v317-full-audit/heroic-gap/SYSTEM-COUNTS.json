@@ -1,0 +1,165 @@
+{
+  "book": {
+    "1": "KOR VADİSİ",
+    "2": "DONMUŞ TAHT",
+    "3": "FIRTINA KIYISI",
+    "4": "BOŞLUK YARIGI",
+    "5": "YAŞAM KÖKÜ"
+  },
+  "flagTarget": 90,
+  "timing": {
+    "energy": {
+      "start": 2,
+      "capStart": 2,
+      "capMax": 12,
+      "regenSec": 1.7,
+      "capPerDraw": 1,
+      "lockSec": 6
+    },
+    "hand": {
+      "size": 5,
+      "drawSec": 4
+    },
+    "match": {
+      "arena": {
+        "dur": 180,
+        "ot": 30
+      },
+      "echo": {
+        "dur": 205,
+        "ot": 0
+      },
+      "tower": {
+        "dur": 180,
+        "ot": 30
+      },
+      "duel": {
+        "dur": 180,
+        "ot": 30
+      },
+      "event": {
+        "dur": 180,
+        "ot": 30
+      }
+    }
+  },
+  "checkedLevels": 250,
+  "examples": [
+    {
+      "level": 1,
+      "book": 1,
+      "chapter": 1,
+      "within": 1,
+      "kind": "assault",
+      "zone": "Volkan Etekleri",
+      "duration": 150,
+      "goal": "Üç koridordan düşman portalını yık"
+    },
+    {
+      "level": 3,
+      "book": 1,
+      "chapter": 1,
+      "within": 3,
+      "kind": "defense",
+      "zone": "Volkan Etekleri",
+      "duration": 70,
+      "goal": "70 saniye boyunca portalını koru"
+    },
+    {
+      "level": 6,
+      "book": 1,
+      "chapter": 1,
+      "within": 6,
+      "kind": "defense",
+      "zone": "Volkan Etekleri",
+      "duration": 70,
+      "goal": "70 saniye boyunca portalını koru"
+    },
+    {
+      "level": 10,
+      "book": 1,
+      "chapter": 1,
+      "within": 10,
+      "kind": "boss",
+      "zone": "Volkan Etekleri",
+      "duration": 180,
+      "goal": "Bölüm bossunu yen veya düşman portalını yık"
+    },
+    {
+      "level": 50,
+      "book": 1,
+      "chapter": 5,
+      "within": 10,
+      "kind": "boss",
+      "zone": "Magma Tahtı",
+      "duration": 180,
+      "goal": "Bölüm bossunu yen veya düşman portalını yık"
+    },
+    {
+      "level": 51,
+      "book": 2,
+      "chapter": 1,
+      "within": 1,
+      "kind": "assault",
+      "zone": "Ayaz Ovası",
+      "duration": 150,
+      "goal": "Üç koridordan düşman portalını yık"
+    },
+    {
+      "level": 60,
+      "book": 2,
+      "chapter": 1,
+      "within": 10,
+      "kind": "boss",
+      "zone": "Ayaz Ovası",
+      "duration": 180,
+      "goal": "Bölüm bossunu yen veya düşman portalını yık"
+    },
+    {
+      "level": 101,
+      "book": 3,
+      "chapter": 1,
+      "within": 1,
+      "kind": "assault",
+      "zone": "Yıldırım Plajı",
+      "duration": 150,
+      "goal": "Üç koridordan düşman portalını yık"
+    },
+    {
+      "level": 151,
+      "book": 4,
+      "chapter": 1,
+      "within": 1,
+      "kind": "assault",
+      "zone": "Alacakaranlık Ormanı",
+      "duration": 150,
+      "goal": "Üç koridordan düşman portalını yık"
+    },
+    {
+      "level": 201,
+      "book": 5,
+      "chapter": 1,
+      "within": 1,
+      "kind": "assault",
+      "zone": "Şifa Ormanı",
+      "duration": 150,
+      "goal": "Üç koridordan düşman portalını yık"
+    },
+    {
+      "level": 250,
+      "book": 5,
+      "chapter": 5,
+      "within": 10,
+      "kind": "boss",
+      "zone": "Kök Tapınağı",
+      "duration": 180,
+      "goal": "Bölüm bossunu yen veya düşman portalını yık"
+    }
+  ],
+  "kindCounts": {
+    "assault": 175,
+    "defense": 50,
+    "boss": 25
+  },
+  "scope": "Offline Chromium read-only enumeration of stage definitions, not 250 natural matches."
+}
