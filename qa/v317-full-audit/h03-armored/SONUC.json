@@ -1,0 +1,150 @@
+{
+  "controlled160ms": {
+    "740": [
+      {
+        "groundDriftPx": 4.3692,
+        "liftSamples": [
+          0,
+          0
+        ],
+        "frames": 14,
+        "stopFrame": 34
+      },
+      {
+        "groundDriftPx": 0.0,
+        "liftSamples": [
+          4,
+          4
+        ],
+        "frames": 14,
+        "stopFrame": 34
+      }
+    ],
+    "800": [
+      {
+        "groundDriftPx": 5.9815,
+        "liftSamples": [
+          1,
+          0
+        ],
+        "frames": 14,
+        "stopFrame": 34
+      },
+      {
+        "groundDriftPx": 0.0075,
+        "liftSamples": [
+          5,
+          3
+        ],
+        "frames": 14,
+        "stopFrame": 34
+      }
+    ]
+  },
+  "localOld": {
+    "740": {
+      "ally": {
+        "samples": 12,
+        "stop": 12.599,
+        "driftPx": 2.73,
+        "maxHits": 5
+      },
+      "enemy": {
+        "samples": 12,
+        "stop": 12.599,
+        "driftPx": 8.78,
+        "maxHits": 5
+      }
+    },
+    "800": {
+      "ally": {
+        "samples": 7,
+        "stop": 12.599,
+        "driftPx": 2.761,
+        "maxHits": 5
+      },
+      "enemy": {
+        "samples": 7,
+        "stop": 12.599,
+        "driftPx": 2.516,
+        "maxHits": 5
+      }
+    }
+  },
+  "localNew": {
+    "740": {
+      "ally": {
+        "samples": 18,
+        "stop": 9.35,
+        "driftPx": 31.685,
+        "maxHits": 6
+      },
+      "enemy": {
+        "samples": 18,
+        "stop": 9.35,
+        "driftPx": 30.405,
+        "maxHits": 6
+      }
+    },
+    "800": {
+      "ally": {
+        "samples": 12,
+        "stop": 10.616,
+        "driftPx": 0.0,
+        "maxHits": 6
+      },
+      "enemy": {
+        "samples": 12,
+        "stop": 10.616,
+        "driftPx": 0.0,
+        "maxHits": 6
+      }
+    }
+  },
+  "abilityTrace": {
+    "before": {
+      "740": {
+        "ally": {
+          "hits": 6,
+          "abilityPose": 14
+        },
+        "enemy": {
+          "hits": 6,
+          "abilityPose": 14
+        }
+      },
+      "800": {
+        "ally": {
+          "hits": 6,
+          "abilityPose": 11
+        },
+        "enemy": {
+          "hits": 6,
+          "abilityPose": 11
+        }
+      }
+    },
+    "after": {
+      "740": {
+        "ally": {
+          "hits": 6,
+          "abilityPose": 11
+        },
+        "enemy": {
+          "hits": 6,
+          "abilityPose": 11
+        }
+      },
+      "800": {
+        "ally": {
+          "hits": 6,
+          "abilityPose": 12
+        },
+        "enemy": {
+          "hits": 6,
+          "abilityPose": 12
+        }
+      }
+    }
+  }
+}
