@@ -1,0 +1,118 @@
+name: V317 Stone V8 isolated startup correction
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-stone-v8.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  stone-v8:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: a31d954e30627d64bd2a787b9b13a7130d1b351c
+          path: stone-assets
+          sparse-checkout: qa/v316-minyon-yeni-kadro
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct exact V316 and V4, then isolated V5 V6 and V7
+        shell: bash
+        run: |
+          set -euo pipefail
+          w="$RUNNER_TEMP/stone"
+          mkdir -p "$w" evidence
+          bash packaging/v315-play/reconstruct.sh "$w/reconstruct"
+          python3 qa/v315-entry/apply.py app/src/main/assets/www/index.html "$w/field.html"
+          python3 qa/v315-grave-hit/apply.py "$w/field.html" app/src/main/assets/www/index.html
+          cp app/src/main/assets/www/index.html "$w/315.html"
+          python3 tools/set-version.py 316
+          python3 packaging/v316-play/verify-html.py "$w/315.html" app/src/main/assets/www/index.html
+          cp app/src/main/assets/www/index.html "$w/316.html"
+          echo "28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687  $w/316.html" | sha256sum -c
+          a=stone-assets/qa/v316-minyon-yeni-kadro
+          python3 "$a/apply-stone-body.py" "$w/316.html" "$a/stone-atlas.webp" "$a/stone-rig.json" "$w/body.html"
+          python3 qa/v317-full-audit/apply-new-stone-walk-v4.py "$w/body.html" "$w/v4.html"
+          python3 qa/v317-full-audit/apply-new-stone-walk-v5.py "$w/v4.html" "$w/v5.html"
+          python3 qa/v317-full-audit/apply-new-stone-walk-v6.py "$w/v5.html" "$w/v6.html"
+          python3 qa/v317-full-audit/apply-new-stone-walk-v7.py "$w/v6.html" "$w/v7.html"
+          python3 qa/v317-full-audit/apply-new-stone-walk-v8.py "$w/v7.html" "$w/v8.html"
+          sha256sum "$w/"{316,body,v4,v5,v6,v7,v8}.html | tee evidence/html-sha256.txt
+      - name: Measure real sole contact at start and stop
+        shell: bash
+        run: |
+          set -euo pipefail
+          w="$RUNNER_TEMP/stone"
+          echo "25ee6200bd45a9fc7e5b99c223abf1c9f7386d1b497a0b8fc08c95adc2f73dcc  $w/v7.html" | sha256sum -c
+          npm install --no-fund --no-audit --prefix "$RUNNER_TEMP/pw" playwright@1.62.1
+          export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+          node --check qa/v317-full-audit/stone-contact-probe.cjs
+          node --check qa/v317-full-audit/stone-contact-matrix.cjs
+          for v in v7 v8; do
+            node qa/v317-full-audit/stone-contact-matrix.cjs "$w/$v.html" "evidence/$v"
+          done
+          python3 - <<'PY'
+          import json, math, statistics
+          from pathlib import Path
+          a,b=[json.loads(Path(f'evidence/{v}/contact-transition.json').read_text()) for v in ('v7','v8')]
+          cases=[(w,t) for w in (740,800) for t in ('ally','enemy')]
+          keys='command t hp enemyHp x enemyX facing hits phase enemyStun effects quake kind'.split()
+          commands=['idle']*15+['forward']*36+['stop']*20
+          phases={'start':(15,21),'steady':(21,51),'stop':(51,57),'settled':(65,71)}
+          def metrics(trace,lo,hi):
+              vals=[]; pairs=0; no_match=0
+              for k in range(lo,hi):
+                  step=[]
+                  for side,(p,q) in enumerate(zip(trace[k-1]['soleContact'],trace[k]['soleContact'])):
+                      if not all((r['p']+.5*side)%1<r['sf'] for r in (trace[k-1],trace[k])): continue
+                      old={v[0]:v[1:] for v in p['contact']}
+                      new={v[0]:v[1:] for v in q['contact']}
+                      step.extend(abs(old[i][0]-new[i][0]) for i in old.keys() & new.keys())
+                  if step:
+                      pairs+=1
+                      vals.extend(step)
+                  else:
+                      no_match+=1
+              return dict(pairs=pairs,no_match=no_match,vertices=len(vals),max_dx=max(vals) if vals else None,median_dx=statistics.median(vals) if vals else None)
+          for rows in (a,b):
+              assert [(r['w'],r['team']) for r in rows]==cases
+          results=[]
+          for p,q in zip(a,b):
+              x,y=p['trace'],q['trace']
+              assert len(x)==len(y)==71 and all(all(u[k]==v[k] for k in keys) for u,v in zip(x,y))
+              for trace in (x,y):
+                  assert [v['command'] for v in trace]==commands
+                  assert all(v['kind']=='af317_tas_body_candidate' and not v['err'] for v in trace)
+                  assert abs(trace[50]['x']-trace[15]['x'])>.03 and abs(trace[70]['x']-trace[51]['x'])<1e-6
+                  for frame in trace:
+                      for side,c in enumerate(frame['soleContact']):
+                          assert c['count']>0 and math.isclose(c['bottom'],frame['soles'][side],abs_tol=1e-3)
+                          assert all(all(math.isfinite(n) for n in v) and abs(v[2]-frame['vis']['y'])<=1.500001 for v in c['contact'])
+              for phase,(lo,hi) in phases.items():
+                  results.append(dict(width=p['w'],team=p['team'],phase=phase,v7=metrics(x,lo,hi),v8=metrics(y,lo,hi)))
+          Path('evidence/sole-contact-metrics.json').write_text(json.dumps(results,indent=2))
+          print(json.dumps(results,indent=2))
+          assert all(r[v]['pairs']>0 for r in results if r['phase']=='steady' for v in ('v7','v8')), 'no steady contact evidence'
+          for r in results:
+              old,new=r['v7'],r['v8']
+              if r['phase'] in ('start','steady'):
+                  assert new['pairs']>=old['pairs'] and new['max_dx'] is not None and old['max_dx'] is not None, 'lost contact evidence'
+                  assert new['max_dx']<=old['max_dx']+.05, ('worse slip',r)
+              if r['phase']=='start':
+                  assert new['max_dx']<old['max_dx']-.20, ('startup improvement not observed',r)
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stone-v8-startup-evidence
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 14
