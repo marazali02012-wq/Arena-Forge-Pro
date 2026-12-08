@@ -1,0 +1,69 @@
+name: V317 Amber Knight real combat gate
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-kehribar-live.yml', 'qa/v317-full-audit/kehribar-live/**', 'qa/v317-full-audit/kehribar-v6/**']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  roster:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct exact V316 baseline without candidate integration
+        shell: bash
+        run: |
+          set -euo pipefail
+          w="$RUNNER_TEMP/roster"
+          mkdir -p "$w" evidence
+          bash packaging/v315-play/reconstruct.sh "$w/reconstruct"
+          python3 qa/v315-entry/apply.py app/src/main/assets/www/index.html "$w/field.html"
+          python3 qa/v315-grave-hit/apply.py "$w/field.html" app/src/main/assets/www/index.html
+          cp app/src/main/assets/www/index.html "$w/315.html"
+          python3 tools/set-version.py 316
+          python3 packaging/v316-play/verify-html.py "$w/315.html" app/src/main/assets/www/index.html
+          cp app/src/main/assets/www/index.html "$w/316.html"
+          echo "28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687  $w/316.html" | sha256sum -c
+          sha256sum "$w/316.html" > evidence/html-sha256.txt
+      - name: Reconstruct and verify candidates
+        shell: bash
+        run: |
+          set -euo pipefail
+          w="$RUNNER_TEMP/roster"
+          python3 qa/v317-full-audit/kehribar-v5/apply.py "$w/316.html" "$w/v5.html"
+          echo "94fef20f47570f4525a2d9736e6fc3721c03768e08d87c0c94e4701617f92411  $w/v5.html" | sha256sum -c
+          if test -f qa/v317-full-audit/kehribar-v6/apply.py; then
+            python3 qa/v317-full-audit/kehribar-v6/apply.py "$w/v5.html" "$w/v6.html"
+            echo "7de7014402b6add1cd1b88caa1d31de67078ba41d4c2e90068a3c3335c4fae3f  $w/v6.html" | sha256sum -c
+          else
+            echo 'V6 asset not committed; V6 NOT TESTED' | tee evidence/v6-missing.txt
+          fi
+      - name: Run controlled real combat
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm install --no-fund --no-audit --prefix "$RUNNER_TEMP/pw" playwright@1.62.1
+          export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+          node --check qa/v317-full-audit/kehribar-live/combat.cjs
+          w="$RUNNER_TEMP/roster"
+          for version in 316 v5 v6; do
+            if test -f "$w/$version.html"; then
+              node qa/v317-full-audit/kehribar-live/combat.cjs "$w/$version.html" "evidence/$version"
+            fi
+          done
+          test -f evidence/v6/results.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: amber-live-combat
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 14
