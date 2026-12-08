@@ -13,6 +13,16 @@ capture_ui() {
   adb pull "$remote" "$target" >/dev/null 2>&1 || { rm -f -- "$target"; return 1; }
   [[ -s "$target" ]]
 }
+probe_profile() {
+  local pid port status=0
+  pid="$(adb shell pidof "$pkg" | tr -d '\r')"
+  [[ "$pid" =~ ^[0-9]+$ ]] || return 1
+  port="$(adb forward tcp:0 "localabstract:webview_devtools_remote_$pid")" || return 1
+  [[ "$port" =~ ^[0-9]+$ ]] || return 1
+  node qa/v317-full-audit/v317-exact-android/guest-profile.mjs "$port" "$1" || status=$?
+  adb forward --remove "tcp:$port"
+  return "$status"
+}
 adb install "$apk"
 adb shell svc wifi disable
 adb shell svc data disable
@@ -59,6 +69,7 @@ for width in 740 800; do
   done
   adb exec-out screencap -p > "$results/home-$width.png"
   python3 "$helper" "$results/guest-$width.xml" home
+  probe_profile "$results/guest-before-$width.json"
   adb shell am force-stop "$pkg"
   adb shell am start -W -n "$pkg/$activity" | tee "$results/restart-$width.txt"
   grep -Fq 'Status: ok' "$results/restart-$width.txt"
@@ -77,9 +88,24 @@ for width in 740 800; do
   done
   adb exec-out screencap -p > "$results/reopen-$width.png"
   test -s "$results/reopen-state-$width.txt"
+  if [[ "$(cat "$results/reopen-state-$width.txt")" == login ]]; then
+    pos="$(python3 "$helper" "$results/reopen-$width.xml" guest)"
+    read -r x y <<< "$pos"
+    adb shell input tap "$x" "$y"
+  fi
+  for step in {1..15}; do
+    if capture_ui "$results/reentered-$width.xml" &&
+       python3 "$helper" "$results/reentered-$width.xml" home; then break; fi
+    sleep 2
+  done
+  adb exec-out screencap -p > "$results/reentered-$width.png"
+  python3 "$helper" "$results/reentered-$width.xml" home
+  probe_profile "$results/guest-after-$width.json"
+  cmp "$results/guest-before-$width.json" "$results/guest-after-$width.json"
   adb logcat -d -s AndroidRuntime:F > "$results/guest-runtime-$width.txt"
   if grep -Eq 'FATAL EXCEPTION|Process: com\.arenaforgepro\.game\.v317test' "$results/guest-runtime-$width.txt"; then exit 1; fi
 done
+
 
 
 

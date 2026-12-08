@@ -22,6 +22,9 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - uses: gradle/actions/setup-gradle@v4
       - name: Reconstruct the byte-exact V317 game HTML
         shell: bash
@@ -57,6 +60,9 @@ jobs:
           if [[ ! -f "$ANDROID_HOME/platforms/android-36/android.jar" || ! -x "$ANDROID_HOME/build-tools/36.0.0/aapt2" ]]; then
             sdkmanager 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools'
           fi
+          activity=app/src/main/java/com/arenaforgepro/game/GameActivity.java
+          test "$(grep -Fxc '        super.onCreate(state);' "$activity")" -eq 1
+          sed -i '/super.onCreate(state);/a\        if (BuildConfig.DEBUG) WebView.setWebContentsDebuggingEnabled(true);' "$activity"
           bash gradlew --no-daemon :app:assembleDebug
           apk=app/build/outputs/apk/debug/app-debug.apk
           test -s "$apk"
@@ -89,4 +95,5 @@ jobs:
             fragment-candidate.txt
             debug-badging.txt
             fragment-emulator/
+
 
