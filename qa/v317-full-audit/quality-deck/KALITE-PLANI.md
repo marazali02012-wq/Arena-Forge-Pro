@@ -24,3 +24,5 @@ Bu liste önceki [yayın kapısına](../YAYIN-ONCESI-KESIN-LISTE-2026-12-08.md) 
 **Android kabul sınırı:** [Mevcut AAB kontrolü](../c04-aab-gate/RAPOR.md) yanlış eski paketi reddediyor; son V317 adayı için gerçek yayın AAB'sine başarı kanıtı yok. Yükseltme görselleri, cihaz ve canlı maç kabulünün yerine geçmez.
 
 **Q04 ilk aday:** [Kapalı kapak → açılış → kartlar](../quality-chest/RAPOR.md); Basit/Usta iki boyutta kayıt ve yeniden açılış geçti. [Delüks üç kart yerleşimi](../quality-chest-deluxe/RAPOR.md) düzeltildi ve üç sandık iki boyutta yeniden kontrol edildi. Doğal kazanma, gerçek cihaz ve diğer ödüller açık. Sırada Q05 savaş HUD ve giriş.
+
+**Q05 ilk düzeltme:** [Maç sayacı görünür](../quality-battle-hud/RAPOR.md); 740×360 ve 800×360 yerel Arena testinde mevcut düzen korunuyor. Kalan HUD, açılış kararması ve fiziksel Android denetimi açık.

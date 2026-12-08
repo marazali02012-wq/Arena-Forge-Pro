@@ -1,0 +1,28 @@
+{
+  "stock_sha256": "6748de5e1b17395894f5b02b110afbc246711698b1e47d470aff9e03c4e0292c",
+  "candidate_sha256": "7c8ce8badbd2c22fc9174135bd0a1cfffc70c7f767b7322e0582c0ca4e9d52fe",
+  "rows": [
+    {
+      "width": 740,
+      "hidden_before": true,
+      "visible_after": true,
+      "ticks": [
+        "03:00",
+        "02:59"
+      ],
+      "unchanged_boxes": 10,
+      "script_errors": []
+    },
+    {
+      "width": 800,
+      "hidden_before": true,
+      "visible_after": true,
+      "ticks": [
+        "03:00",
+        "02:59"
+      ],
+      "unchanged_boxes": 10,
+      "script_errors": []
+    }
+  ]
+}

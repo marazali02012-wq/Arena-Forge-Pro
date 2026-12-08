@@ -101,3 +101,5 @@ GitHub bağlantı aracıyla dosyalar ve HEAD okunabildi; yerel Git DNS github.co
 - **C03:** [Türkçe mağaza taslağı](c03-store-draft/MAGAZA-TASLAGI-TR.md) ayrı. [Play beyanları ve iki yasal URL](c03-live-legal/RAPOR.md) kontrol edildi. Gerçek hesap silme ve kişisel veri paylaşılmadan destek talebi açık; hazırlık hukukî/işlevsel kabul yerine geçmez.
 - **C04:** [Lansman raporu ve vitals](c04-console-results/RAPOR.md) açıldı; V317 raporu yok, kilitlenme/ANR ekranındaki “Sonuç yok” V317’nin hatasızlığını kanıtlamaz. [Fragment teşhisi ve başarılı debug CI](c04-fragment-ci/CI-SONUC.md) eski V309 tabanında. [İki boyutlu Android emülatör koşusu](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48112379505) başladı; henüz kabul yok.
 - **Yayın kapısı açık değil:** Fiziksel cihaz, V317 AAB, gerçek Play güncelleme ve canlı kabul açık. Bu kayıt üretimi veya eski test sürümlerini değiştirmez.
+
+- [ ] Q05: [Maç sayacı](quality-battle-hud/RAPOR.md) açılıştan itibaren görünür; kalan HUD, kararma ve fiziksel cihaz açık.
