@@ -50,3 +50,6 @@ Kullanıcı kararı: GIF/FBX gösterim deneylerini durdur; pürüzlü minyonlar�
 - [ ] C05: A/B/C açık kritik iş kalmadığında kullanıcıya son yayın onayı için kanıt/özet sun. Kullanıcı onayı olmadan herkese açma.
 ## Bu oturumdaki engeller
 GitHub bağlantı aracıyla dosyalar ve HEAD okunabildi; yerel Git DNS github.com çözümlenemedi. A01–03 yerel ZIP'leri bu oturumda bulunmadı, Drive isim sorgusu sonuç vermedi. Yeni minyon atlası veya oyun kodu değiştirilmedi ve fiziksel test yapılmadı. Bu belge mevcut gerçek raporların konsolidasyonudur, tamamlanmış onarım değildir. Önce B02 çevrim içi doğrulama; A01–A16 sona ertelendi.
+
+## B04 son durum · 8 Aralık
+- [Dokuz mod yerel tam maç matrisi](b04-mode-matrix/MOD-MATRISI.md): her mod en az bir kez, bazıları iki genişlikte. Savaş etiket düzeltmesi sonrası Karanlık/Gizli ve Arena regresyonu kayıtlı. B04 kapatılmadı; kalan doğal mağlubiyet, yeniden açılış, fiziksel Android, canlı eşleşme ve dört oyunculu Kolosus ayrı açık.
