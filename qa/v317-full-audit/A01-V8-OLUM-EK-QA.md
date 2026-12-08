@@ -1,0 +1,7 @@
+# A01 V8 ölüm yaşam döngüsü — ek QA
+08.12.2026, önceki kayıt eb2227495771a1bf38b1998d8027e0c8ffc3ce91.
+- Exact V316 (28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687) ve V8 (36218aa1c6870285d2a5dd1772e6fea8e6184b69b1447d314b2a51a56f190e54) kaynaklarından af327DealDamage, af311UsesGrave, ölü birim filtreleme, drawFallenUnits ve af316DrawGraves blokları çıkarıldı. Beş blok byte eşit.
+- Node VM: 2 takım x 3 koridor x 2 HP koşulu = 12/12 PASS, ikinci çalıştırmada yeniden PASS. HP1 ve hasar10: HP0, ölü birim kaldırıldı, tek doğru kimlik/takım/koridor mezarı, 2.45s ömür, 2s sonra mevcut, 2.5s sonra yok. HP100 ve hasar10: HP90, birim yaşamaya devam ediyor, mezar yok. Diğer birim her koşulda canlı.
+- Dış bağımlılıklar ve mezar çizici çağrı kaydı stub; bu kontrollü gerçek kod bloğu testi, tam maç, gerçek savaşta isabet veya piksel testi değildir. Önceki 472 gerçek izole mezar çizimi ve 300 merkez koridor motor adımı ayrı kanıtlardır.
+- Tam tarayıcı ölüm denemesi tekrar 17s dış timeout ile yükleme aşamasında kesildi (exit124); sonucu yok. Üst/alt koridorda gerçek savaş, ölümcül isabetin gerçek tick akışı, doğal maç, WebGL ve fiziksel Android açık.
+- Yerel ek QA ZIP V317_A01_V8_Olum_Ek_QA.zip, 6865 bayt, CRC PASS, SHA256 834071c0f7fa2b781873bccacd6a24d2c75c5be7ab9f3540125aa48ccf7a8d34; extract.py, lifecycle.cjs, source-blocks.json, lifecycle-result.json. Binary bu committe yok. Mevcut V8 ve oyun dosyaları değişmedi, A02 açılmadı, yayın onayı yok.
