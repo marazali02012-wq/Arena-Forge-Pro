@@ -1,0 +1,7 @@
+# H03 · Kalabalık İskelet Kalkanlı yazıları
+
+Aynı koridor ve takımda yakın tekrarlanan Kemik Duvarı yazıları, yerleşim onları başka noktalara taşımadan önce ayıklanıyor. EMİLDİ için yalnız kalabalık savaşta İskelet Kalkanlı'nın aynı takım/koridor içindeki aktif yakın tekrarları atlanıyor; hasar rakamları bu kurala girmiyor. Koruma efektleri, HP, menzil, enerji ve simülasyon değişmedi.
+
+İki yerel 740/800 Chromium + gerçek WebSocket, hazırlanmış başlangıç enerjisi ile iki standart sürükleme; 18 birim, üç koridor. Bir çizimde iki savaş yazısının toplam tepe sayısı ilk ekranda 15→10, ikinci ekranda 11→6; ilk ekranda EMİLDİ 12→6. Her koşuda 18 ayrı birim isabet kaydetti; aktif kalkan vardı ve ilk ekranda sayısal hasar çizildi. Birim kural testi 6/6. Tam maç veya fiziksel cihaz testi değil; farklı duvar-kare zamanları nedeniyle görseller birebir eşli kare değil. İkinci ekranda sayısal hasar yazısı iki koşuda da gözlenmedi, ayrı denetim gerekiyor. [Kareler](YAZI.webp) · [ölçümler](SONUC.json).
+
+Bir aday denemesinde eski en az 51 birim-içeren-kare ölçüm kapısı çalışmayı durdurdu, kare izlemesi yeni ölçümde tüm çizim adımlarını esas alıp 18 gerçek birimi ayrıca doğruladı; tekrar koşusu başarılı. Girdi `6ce095500f21e05b2bb5d621bbca45cc127c1e006c03a090cd34b4ae78340ec1`, aday `13720822fc119bd40852baaa18f3b3152de312d83dbc67b34c89539cfd38e3a3`. Ters dönüş bayt bayt aynı. Play, canlı, ana dal ve AAB değişmedi.

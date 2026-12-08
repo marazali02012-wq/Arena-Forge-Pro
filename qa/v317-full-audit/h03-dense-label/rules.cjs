@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs');
+const text=fs.readFileSync(process.argv[2],'utf8');
+const b=text.indexOf('function af327Text(u,txt,color)'),e=text.indexOf('function af327AuraFrom',b);
+assert(b>0&&e>b);
+const labels=[],units=new Array(18);
+const api={playing:true,units,combatTexts:labels,laneX:x=>x,laneY:()=>130,addCombatText(x,y,text,color,meta){labels.push({x,y,text,color,life:.68,shieldLabel:meta});}};
+vm.createContext(api);vm.runInContext(text.slice(b,e),api);
+const one=(x=350,lane=1,team='ally',type='af37_iskelet_kalkanli')=>({x,lane,team,heroType:type});
+const msg=(u,label='EMİLDİ')=>api.af327Text(u,label,'blue');
+msg(one());msg(one(380));assert.equal(labels.length,1);
+msg(one(435));msg(one(350,0));msg(one(350,1,'enemy'));assert.equal(labels.length,4);
+msg(one(),'-3');msg(one(),'-3');assert.equal(labels.filter(x=>x.text==='-3').length,2);
+msg(one(350,1,'ally','af37_agir_zirhli'));assert.equal(labels.length,7);
+labels[0].life=.15;msg(one());assert.equal(labels.length,8);
+api.units=[];msg(one());msg(one());assert.equal(labels.length,10);
+console.log('6 focused assertions: redundant shield words only; numbers survive.');
