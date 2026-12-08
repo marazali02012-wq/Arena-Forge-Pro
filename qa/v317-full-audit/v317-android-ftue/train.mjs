@@ -72,8 +72,10 @@ try{
     const hit=(e,p)=>!!(p&&e?.contains(document.elementFromPoint(p.x,p.y)));
     const g=center(go);
     const skip=at('#afpFtue [data-f="skip"]');
-    const card=center(at('#battleRoster .battlePick.energy-ready'));
-    const laneY=window.__AFP295Debug?.snap?.()?.lanes?.[1];
+    const cardEl=at('#battleRoster .battlePick[data-hero-type="afn_alize_bicakli"].energy-ready') ?? at('#battleRoster .battlePick.energy-ready');
+    const card=center(cardEl);
+    const zone=at('#afpGuideRing2');
+    const drop=center(zone);
     return {
       intro:shown(skip),
       introHit:hit(skip,center(skip)),giftHit:hit(go,g),
@@ -84,7 +86,7 @@ try{
       playing:window.__AF39?.playing?.()===true,
       stage1:text.includes('İLK SAVAŞ · 1/2'),stage2:text.includes('İLK SAVAŞ · 2/2'),
       won:(()=>{const img=at('#end .afqv[data-kind="win"] .afqv-emb img[alt="ZAFER"]');const legacy=at("#endTitle");return (shown(img)&&img.complete&&img.naturalWidth>0)||(shown(legacy)&&legacy.innerText.trim()==="ZAFER!");})(),
-      card,lane:Number.isFinite(laneY)?{x:innerWidth*.39,y:laneY}:null,
+      card,cardHit:hit(cardEl,card),guideDrop:drop,guideBounds:bounds(zone),
       resultPanel:bounds(at('#end .afqv[data-kind="win"]')),
       resultContinueHit:hit(at('#end .afqv [data-afqv-act="go"]'),center(at('#end .afqv [data-afqv-act="go"]'))),
       viewport:[innerWidth,innerHeight],
@@ -140,11 +142,12 @@ try{
     throw Error('FTUE control is behind another element: '+JSON.stringify(gift));
   }
   native('tap',...point(gift.gift,gift));
-  const s=await poll('training, deploy step',35000,s=>s.playing&&s.stage1&&s.card&&s.lane);
+  const s=await poll('training, deploy step',35000,s=>s.playing&&s.stage1&&s.card&&s.cardHit&&s.guideDrop);
   await sleep(1300);
   await screenshot('tutorial-training');
-  const from=point(s.card,s),to=point(s.lane,s);
-  evidence.touch={source:'Android input',from,to,viewport:s.viewport};await save();
+  const target=await poll('visible card and highlighted drop zone',10000,s=>s.playing&&s.stage1&&s.card&&s.cardHit&&s.guideDrop);
+  const from=point(target.card,target),to=point(target.guideDrop,target);
+  evidence.touch={source:'Android input',from,to,guideBounds:target.guideBounds,viewport:target.viewport};await save();
   native('swipe',...from,...to,'450');
   await poll('training, unit deployed',15000,s=>s.playing&&s.stage2);
   await screenshot('tutorial-deployed');
