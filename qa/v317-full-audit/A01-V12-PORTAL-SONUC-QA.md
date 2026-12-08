@@ -1,0 +1,7 @@
+# A01 V12 — kontrollü portal bitişi ve tek ödül
+08.12.2026. V12 exact SHA256 37d0028fe8cd5e46b3543744b3bd0f8501887968f3066a6040e461743cd014f0 doğrulandı.
+- Önceki doğal maç 23 oyun saniyesinde timeout olmuştu. Bu ayrı fixture rakip ortak portal HP ve üç lane HP değerini başlangıçta 100 olarak ayarladı. Gerçek kart sürükleme, doğal RAF/tick ve bot çalıştı. EndGame doğrudan çağrılmadı, zaman hızlandırılmadı. Üretim 39819 ayarı korunur.
+- Chromium Canvas 2D, ağ kapalı, bellek storage shim, seed 0x317. Test log PASS. 20 kayıt, 9.5001 oyun saniyesinde rakip ortak portal HP0, dost portal 38151, üs100, 1 dost kart, 4 bot birliği, damage17, allyDamage9. Zafer ekranı açık, playing=false. Page/draw error 0.
+- grantProgression gözleyicisi tek karar kaydetti: true, kredi275, TP100, kupa+25, saved=true. Son iki kayıt aynı ödül dizisi; üç saniye sonra ikinci ödül yok. Bellek shim nedeniyle disk kalıcılığı veya canlı sunucu testi değildir.
+- V317_A01_V12_Portal_Sonuc_QA.zip SHA256 67ac808c66c6f41677fcb51bd85021eb378b26a9fb9164cee7ca7a6e7da7d9fb, 8 giriş CRC PASS; ham kayıt tekrar okunup doğrulandı. Binary GitHub'a aktarılmadı.
+- Normal 39819 HP doğal maç, WebGL, fiziksel Android, anatomik temas ve üretim entegrasyonu açık. Üretim ve Play değişmedi. A02 başlamadı.
