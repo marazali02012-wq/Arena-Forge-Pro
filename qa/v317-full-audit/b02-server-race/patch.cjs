@@ -1,0 +1,6 @@
+const oldStart = "      room.status = 'started'; room.startAtMs = startAt; room.seed = seed;";
+const newStart = "      // An async persistence operation must not revive a room cancelled meanwhile.\n      if (room.status !== 'ready' || activeRooms.get(room.id) !== room || room.clients.size !== 2 ||\n          [...room.clients.values()].some(({socket}) => socket.readyState !== WebSocket.OPEN)) {\n        if (room.status === 'ready') markRoomAborted(room, 'peer_disconnected');\n        // markStarted may have completed after the first abort write; restore terminal state.\n        if (room.status === 'aborted') dbUpdate(room, { status: 'aborted' }, 'abort after start persistence');\n        return;\n      }\n      room.status = 'started'; room.startAtMs = startAt; room.seed = seed;";
+const oldLeave = "  const room = activeRooms.get(roomId); if (!room) return;\n  // 3.60.104:";
+const newLeave = "  const room = activeRooms.get(roomId); if (!room || room.clients.get(ws.userId)?.socket !== ws) return;\n  // 3.60.104:";
+function replaceOnce(s,a,b){if(s.split(a).length!==2)throw Error('not exactly one anchor');return s.replace(a,b)}
+module.exports={oldStart,newStart,oldLeave,newLeave,apply:s=>replaceOnce(replaceOnce(s,oldStart,newStart),oldLeave,newLeave),replaceOnce};
