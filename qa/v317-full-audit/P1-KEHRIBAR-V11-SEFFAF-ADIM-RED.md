@@ -1,0 +1,6 @@
+# Kehribar Şövalye V11 — şeffaf çizim denetimi, RED
+- 1448x1086 RGBA yeni çizim, SHA256 460caf713288575557c66dd31065b8d5d0f447ee8deec34b98166fd87c32f03c. Alpha=0 piksel oranı %59.80. Alpha>128 eşiğinde 8 büyük bağımsız bağlı bileşen bulundu. Sabit gridin ilk iki hücresinde sınır çakışması var; bileşen bazlı ayırma ile 8 poz kesilmeden ayrıldı.
+- V10'daki yapay eklem deformasyonu bu çizimde yok. Ancak gözle kontrolde iki yarım döngüde aynı yakın bacak sürekli önde görünüyor; anatomik destek değişimi kabul edilmedi. Hizalanmış silüet IoU çiftleri (1,5) .8575, (2,6) .8489, (3,7) .8635, (4,8) .8093. IoU tek başına ayak kimliği veya kaymasızlık kanıtı değildir.
+- Ayrıca V5/V6'daki büyük miğfer boynuzları, göğüs mücevheri ve zırh kütlesi bu yeni çizimde değişmiş. Saldırı-yürüme geçişinde karakter kimliği sıçraması riski var. Kılıç bağlamadan ve motor entegrasyonu yapmadan aday reddedildi.
+- Sonraki çözüm: yalnız eksik karşı adımı, aynı perspektif ve zırh kimliğinde, yakın bacak geride/uzak bacak önde olacak şekilde eksiksiz çizmek. Her iki destek fazı ve kılıç tutuşu görsel olarak doğrulandıktan sonra motor testine geç.
+- V6 kontrollü savaş kabulü korunuyor; V11 gerçek oyun testi yapılmadı. Üretim, Play, AAB, ana dal, denge ve diğer minyonlar değiştirilmedi. Zamanlama kurulmadı.
