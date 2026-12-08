@@ -1,0 +1,54 @@
+{
+  "sha256": "e36c50b0072e2c0b94e6e6b8bc9df9641db2336c2aed5db17d8ee756909ce092",
+  "rows": [
+    {
+      "test": "web",
+      "width": 740,
+      "observed": "Web: Google ve misafir görünür",
+      "errors": [],
+      "settings_calls": 0
+    },
+    {
+      "test": "native-no-bridge",
+      "width": 740,
+      "observed": "Android köprüsü yok: Google gizli, misafir kullanılabilir",
+      "errors": [],
+      "settings_calls": 0
+    },
+    {
+      "test": "disabled",
+      "width": 740,
+      "observed": "henüz etkin değil",
+      "errors": [],
+      "settings_calls": 1
+    },
+    {
+      "test": "unknown",
+      "width": 800,
+      "observed": "etkinliği doğrulanamadı",
+      "errors": [],
+      "settings_calls": 1
+    },
+    {
+      "test": "settings503",
+      "width": 800,
+      "observed": "HTTP 503",
+      "errors": [],
+      "settings_calls": 1
+    },
+    {
+      "test": "no-browser",
+      "width": 740,
+      "observed": "Güvenli Google giriş sayfası açılamadı",
+      "errors": [],
+      "settings_calls": 1
+    },
+    {
+      "test": "ready-native",
+      "width": 800,
+      "observed": "Geçerli PKCE dış tarayıcı isteği (sahte köprü); gerçek oturum yok",
+      "errors": [],
+      "settings_calls": 1
+    }
+  ]
+}
