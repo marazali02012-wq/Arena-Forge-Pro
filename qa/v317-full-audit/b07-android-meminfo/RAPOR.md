@@ -1,0 +1,5 @@
+# B07 Android bellek ölçüm hazırlığı
+
+Araç tek bir Android Arena Forge Pro süreç anlık görüntüsünü okur, oyuna dokunmaz. Android'in resmi [dumpsys meminfo](https://developer.android.com/tools/dumpsys) PSS, RSS ve Swap PSS alanlarını ayrı tutar; eksik RSS 0'a çevrilmez. Paket/PID değişirse veya sonuç karışıksa ölçümü reddeder. Ayrı WebView işleyicisini güvenli şekilde eşleyemediği için bu ölçüm **yalnız uygulama sürecine** aittir; toplam RAM, FPS, sızıntı ve fiziksel Android kabulü değildir.
+
+Plan: yetkili cihazda aynı build ile soğuk ana üs, gerçek 10 maç ve her maç sonrası aynı gecikme ile ana üs; son durak 60 s ve tek süreç. Örnek 1: `python sample.py --phase home-cold --match 0 --out 00-home.json`. Diğer kayıtlar için ilk JSON'daki PID ile `--expect-pid` ekle, her dosya adı yeni olmalı. Fiziksel telefon ile emülatör ayrı, 30/60 FPS için ayrıca kare zamanı ölçülür. Test seçici PID doğrulaması kullanıcıya ait kayıt veya oyun durumuna dokunmaz. Birim testleri yapay meminfo örnekleridir, gerçek cihazda bu araç henüz çalıştırılmadı.

@@ -1,0 +1,9 @@
+test_bad_samples_never_pass_as_zero_memory (__main__.MeminfoTest.test_bad_samples_never_pass_as_zero_memory) ... ok
+test_legacy_does_not_invent_rss (__main__.MeminfoTest.test_legacy_does_not_invent_rss) ... ok
+test_modern_distinguishes_pss_rss_and_swap (__main__.MeminfoTest.test_modern_distinguishes_pss_rss_and_swap) ... ok
+test_modern_totals_on_separate_lines (__main__.MeminfoTest.test_modern_totals_on_separate_lines) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK
