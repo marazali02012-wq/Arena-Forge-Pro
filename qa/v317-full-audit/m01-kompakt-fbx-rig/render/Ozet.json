@@ -1,0 +1,74 @@
+{
+  "source_bones": 65,
+  "source_hash": "0556d52f6bce01c0982b3548ee3cdfa1b8270977507001f62cbdfcc405570842",
+  "defend_source": "UAL2 actual Sword_Block GLB: ad3ae049c7d3d4846133b59dba6218fdabebe05d3aec646caef6665f6c540684",
+  "clips": {
+    "idle": "Sword_Idle",
+    "walk": "Walk_Loop",
+    "attack": "Sword_Attack_Standing",
+    "hurt": "Hit_Chest",
+    "defend": "Sword_Block",
+    "jump": "Jump_Start",
+    "land": "Jump_Land"
+  },
+  "motions": {
+    "idle": 34,
+    "walk": 88,
+    "attack": 27,
+    "hurt": 15,
+    "defend": 20,
+    "jump": 18,
+    "land": 16
+  },
+  "contact_pairs": {
+    "L": 44,
+    "R": 46
+  },
+  "max_hilt_offset_px": 0.0,
+  "max_airborne_px": 37.93,
+  "parts_png": 22,
+  "outputs": {
+    "idle": {
+      "gif": "M01_idle.gif",
+      "frames": 20,
+      "sha256": "2b3a52445384cc7dd5665e815e741ddcd4af583bb7120bac98a10c0ada4f2236",
+      "bytes": 425923
+    },
+    "walk": {
+      "gif": "M01_walk.gif",
+      "frames": 44,
+      "sha256": "6ecfb25b250319b693bdc7cca0cb7a077dd0b911ed43330ddfae3a6a876fde42",
+      "bytes": 942402
+    },
+    "attack": {
+      "gif": "M01_attack.gif",
+      "frames": 27,
+      "sha256": "a5bf6a0b0f5f46abcf759d097c66521600537be3974cd53b9a882ff1115f0895",
+      "bytes": 587926
+    },
+    "defend": {
+      "gif": "M01_defend.gif",
+      "frames": 20,
+      "sha256": "34d5d3ff504d87271ca72f9422bf4f2cc93f2ec9a73605165b2ae3611e597359",
+      "bytes": 431186
+    },
+    "hurt": {
+      "gif": "M01_hurt.gif",
+      "frames": 15,
+      "sha256": "5c95f64df95136ec9300c1c85479230d311d3f3cc9e7adce89d795ce61bd79d6",
+      "bytes": 333425
+    },
+    "jump_land": {
+      "gif": "M01_jump_land.gif",
+      "frames": 34,
+      "sha256": "e5b6e8fb5816f735a5f670595307baf0a10360cb7d5be804198750facf4a6ddf",
+      "bytes": 717346
+    },
+    "savas": {
+      "gif": "M01_savas.gif",
+      "frames": 218,
+      "sha256": "15029251b0df0c9cdc630968ca4a00905963bff16c4c0cd059e97a602e809d7c",
+      "bytes": 4675474
+    }
+  }
+}
