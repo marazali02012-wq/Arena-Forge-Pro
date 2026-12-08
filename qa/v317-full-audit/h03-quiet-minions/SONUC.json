@@ -1,0 +1,35 @@
+{
+  "squads": {
+    "740": {
+      "overMinionWordsInFixture": 0,
+      "portalCanvasLabels": [
+        "-185"
+      ],
+      "renderFrames": 223,
+      "unitsWithHit": 18,
+      "protectedSamples": 349
+    },
+    "800": {
+      "overMinionWordsInFixture": 0,
+      "portalCanvasLabels": [],
+      "renderFrames": 250,
+      "unitsWithHit": 18,
+      "protectedSamples": 390
+    },
+    "melee": {
+      "width": 740,
+      "fixtureDamage": 72
+    },
+    "archer": {
+      "width": 800,
+      "fixtureDamage": 72
+    }
+  },
+  "portal": {
+    "hp": [
+      "39819",
+      "38708"
+    ],
+    "damageNumber": "-1111"
+  }
+}
