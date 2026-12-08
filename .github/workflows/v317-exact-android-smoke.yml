@@ -1,0 +1,92 @@
+name: Arena exact V317 Android smoke
+
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-exact-android-smoke.yml', 'qa/v317-full-audit/v317-exact-android/emulator-smoke.sh']
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  debug:
+    if: github.repository == 'marazali02012-wq/Arena-Forge-Pro' && github.ref == 'refs/heads/recovery/v317-full-audit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Reconstruct the byte-exact V317 game HTML
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          staging="$RUNNER_TEMP/v316-verified"
+          mkdir -p "$staging"
+          gh run download 47939475564 -R "$GITHUB_REPOSITORY" -n ArenaForgePro-V316-grave-hit-unsigned-AAB --dir "$staging"
+          mapfile -d '' bundles < <(find "$staging" -type f -iname '*.aab' -print0)
+          test "${#bundles[@]}" -eq 1
+          unzip -p "${bundles[0]}" base/assets/www/index.html > "$staging/v316.html"
+          bash qa/v317-full-audit/v317-reconstruction/rebuild.sh "$staging/v316.html" "$staging/v317.html"
+          printf '12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc  %s\n' "$staging/v317.html" | sha256sum -c -
+          cp "$staging/v317.html" app/src/main/assets/www/index.html
+          printf 'versionCode=317\n' > version.properties
+      - name: Verify baseline and compile isolated debug variant
+        shell: bash
+        run: |
+          set -euo pipefail
+          info=(:app:dependencyInsight --dependency androidx.fragment:fragment --configuration releaseRuntimeClasspath)
+          bash gradlew --no-daemon "${info[@]}" | tee fragment-baseline.txt
+          grep -Eq '^androidx\.fragment:fragment:1\.0\.0([[:space:]]|$)' fragment-baseline.txt
+          if grep -Eq 'FAILED|Could not resolve' fragment-baseline.txt; then exit 1; fi
+          marker="    implementation 'com.google.android.play:app-update:2.1.0'"
+          test "$(grep -Fxc "$marker" app/build.gradle)" -eq 1
+          sed -i "/app-update:2.1.0/a\    implementation 'androidx.fragment:fragment:1.2.1'" app/build.gradle
+          bash gradlew --no-daemon "${info[@]}" | tee fragment-candidate.txt
+          grep -Eq '^androidx\.fragment:fragment:1\.2\.1([[:space:]]|$)' fragment-candidate.txt
+          grep -Fq '1.0.0 -> 1.2.1' fragment-candidate.txt
+          if grep -Eq 'FAILED|Could not resolve' fragment-candidate.txt; then exit 1; fi
+          if [[ ! -f "$ANDROID_HOME/platforms/android-36/android.jar" || ! -x "$ANDROID_HOME/build-tools/36.0.0/aapt2" ]]; then
+            sdkmanager 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools'
+          fi
+          bash gradlew --no-daemon :app:assembleDebug
+          apk=app/build/outputs/apk/debug/app-debug.apk
+          test -s "$apk"
+          "$ANDROID_HOME/build-tools/36.0.0/aapt2" dump badging "$apk" > debug-badging.txt
+          grep -E "^package: name='com\.arenaforgepro\.game\.v317test' versionCode='317'" debug-badging.txt
+          expected=$(sha256sum app/src/main/assets/www/index.html | cut -d' ' -f1)
+          actual=$(unzip -p "$apk" assets/www/index.html | sha256sum | cut -d' ' -f1)
+          test "$actual" = "$expected"
+          test "$actual" = 12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc
+          printf 'SHA256 debug HTML: %s\n' "$actual"
+      - name: Enable KVM for the isolated emulator
+        shell: bash
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-arena-kvm.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          arch: x86_64
+          target: google_apis
+          emulator-boot-timeout: 420
+          script: bash qa/v317-full-audit/v317-exact-android/emulator-smoke.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-exact-android-qa-only
+          path: |
+            fragment-baseline.txt
+            fragment-candidate.txt
+            debug-badging.txt
+            fragment-emulator/
+
