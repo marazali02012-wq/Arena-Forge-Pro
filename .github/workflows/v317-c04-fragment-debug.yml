@@ -1,0 +1,59 @@
+name: Arena C04 Fragment debug verification
+
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-c04-fragment-debug.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  debug:
+    if: github.repository == 'marazali02012-wq/Arena-Forge-Pro' && github.ref == 'refs/heads/recovery/v317-full-audit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Verify baseline and compile isolated debug variant
+        shell: bash
+        run: |
+          set -euo pipefail
+          info=(:app:dependencyInsight --dependency androidx.fragment:fragment --configuration releaseRuntimeClasspath)
+          bash gradlew --no-daemon "${info[@]}" | tee fragment-baseline.txt
+          grep -Eq '^androidx\.fragment:fragment:1\.0\.0([[:space:]]|$)' fragment-baseline.txt
+          if grep -Eq 'FAILED|Could not resolve' fragment-baseline.txt; then exit 1; fi
+          marker="    implementation 'com.google.android.play:app-update:2.1.0'"
+          test "$(grep -Fxc "$marker" app/build.gradle)" -eq 1
+          sed -i "/app-update:2.1.0/a\    implementation 'androidx.fragment:fragment:1.2.1'" app/build.gradle
+          bash gradlew --no-daemon "${info[@]}" | tee fragment-candidate.txt
+          grep -Eq '^androidx\.fragment:fragment:1\.2\.1([[:space:]]|$)' fragment-candidate.txt
+          grep -Fq '1.0.0 -> 1.2.1' fragment-candidate.txt
+          if grep -Eq 'FAILED|Could not resolve' fragment-candidate.txt; then exit 1; fi
+          if [[ ! -f "$ANDROID_HOME/platforms/android-36/android.jar" || ! -x "$ANDROID_HOME/build-tools/36.0.0/aapt2" ]]; then
+            sdkmanager 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools'
+          fi
+          bash gradlew --no-daemon :app:assembleDebug
+          apk=app/build/outputs/apk/debug/app-debug.apk
+          test -s "$apk"
+          "$ANDROID_HOME/build-tools/36.0.0/aapt2" dump badging "$apk" > debug-badging.txt
+          grep -E "^package: name='com\.arenaforgepro\.game\.v[0-9]+test'" debug-badging.txt
+          expected=$(sha256sum app/src/main/assets/www/index.html | cut -d' ' -f1)
+          actual=$(unzip -p "$apk" assets/www/index.html | sha256sum | cut -d' ' -f1)
+          test "$actual" = "$expected"
+          printf 'SHA256 debug HTML: %s\n' "$actual"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fragment-debug-logs-only
+          path: |
+            fragment-baseline.txt
+            fragment-candidate.txt
+            debug-badging.txt
