@@ -1,0 +1,74 @@
+name: V317 Stone transition V7
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-stone-transition.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  stone-transition:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: a31d954e30627d64bd2a787b9b13a7130d1b351c
+          path: stone-assets
+          sparse-checkout: qa/v316-minyon-yeni-kadro
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct exact V316 and V4, then isolated V5 V6 and V7
+        shell: bash
+        run: |
+          set -euo pipefail
+          w="$RUNNER_TEMP/stone"
+          mkdir -p "$w" evidence
+          bash packaging/v315-play/reconstruct.sh "$w/reconstruct"
+          python3 qa/v315-entry/apply.py app/src/main/assets/www/index.html "$w/field.html"
+          python3 qa/v315-grave-hit/apply.py "$w/field.html" app/src/main/assets/www/index.html
+          cp app/src/main/assets/www/index.html "$w/315.html"
+          python3 tools/set-version.py 316
+          python3 packaging/v316-play/verify-html.py "$w/315.html" app/src/main/assets/www/index.html
+          cp app/src/main/assets/www/index.html "$w/316.html"
+          echo "28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687  $w/316.html" | sha256sum -c
+          a=stone-assets/qa/v316-minyon-yeni-kadro
+          python3 "$a/apply-stone-body.py" "$w/316.html" "$a/stone-atlas.webp" "$a/stone-rig.json" "$w/body.html"
+          python3 qa/v317-full-audit/apply-new-stone-walk-v4.py "$w/body.html" "$w/v4.html"
+          python3 qa/v317-full-audit/apply-new-stone-walk-v5.py "$w/v4.html" "$w/v5.html"
+          python3 qa/v317-full-audit/apply-new-stone-walk-v6.py "$w/v5.html" "$w/v6.html"
+          python3 qa/v317-full-audit/apply-new-stone-walk-v7.py "$w/v6.html" "$w/v7.html"
+          sha256sum "$w/"{316,body,v4,v5,v6,v7}.html | tee evidence/html-sha256.txt
+      - name: Controlled first step stop and reversal
+        shell: bash
+        run: |
+          set -euo pipefail
+          w="$RUNNER_TEMP/stone"
+          echo "25ee6200bd45a9fc7e5b99c223abf1c9f7386d1b497a0b8fc08c95adc2f73dcc  $w/v7.html" | sha256sum -c
+          npm install --no-fund --no-audit --prefix "$RUNNER_TEMP/pw" playwright@1.62.1
+          export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+          node --check qa/v317-full-audit/stone-transition-matrix.cjs
+          for v in v4 v7; do
+            node qa/v317-full-audit/stone-transition-matrix.cjs "$w/$v.html" "evidence/$v"
+          done
+          if ! command -v ffmpeg >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y ffmpeg
+          fi
+          for pair in 740-ally 740-enemy 800-ally 800-enemy; do
+            ffmpeg -nostdin -v error -framerate 25 -i "evidence/v4/$pair/%03d.jpg" -framerate 25 -i "evidence/v7/$pair/%03d.jpg" -filter_complex hstack=inputs=2 -c:v libx264 -pix_fmt yuv420p "evidence/$pair-v4-v7.mp4"
+          done
+          python3 qa/v317-full-audit/verify-stone-transition.py evidence/v4 evidence/v7 | tee evidence/transition-parity.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stone-v7-transition-evidence
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 14
