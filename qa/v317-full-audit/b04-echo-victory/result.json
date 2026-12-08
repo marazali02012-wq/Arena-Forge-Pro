@@ -1,0 +1,74 @@
+{
+  "sha256": "35afa5ec12af83cc28e994d81d82bf4b6fb154d78982e16ea50b280528b77343",
+  "fixture_card_level": 20,
+  "rows": [
+    {
+      "width": 800,
+      "before": {
+        "stage": 1,
+        "wins": 0,
+        "losses": 0,
+        "dust": 0,
+        "best": 0
+      },
+      "after": {
+        "stage": 2,
+        "wins": 1,
+        "losses": 0,
+        "dust": 2,
+        "best": 70
+      },
+      "results": [
+        {
+          "v": "win",
+          "mode": "echo",
+          "resultMode": "",
+          "kind": "echo",
+          "sec": 139,
+          "gain": {
+            "cups": 0,
+            "credits": 38,
+            "tp": 0,
+            "dust": 0,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 35,
+            "kills": 70,
+            "damage": 3059,
+            "towerDamage": 0,
+            "portalTaken": 17952,
+            "spells": 0,
+            "lost": 1
+          }
+        }
+      ],
+      "errors": [],
+      "drags": 37,
+      "waves": [
+        {
+          "label": "1. DALGA TEMİZLENDİ",
+          "hp_before": 39819,
+          "units_before": 5,
+          "hp_after": 39819,
+          "units_after": 5
+        },
+        {
+          "label": "2. DALGA TEMİZLENDİ",
+          "hp_before": 34821,
+          "units_before": 4,
+          "hp_after": 34821,
+          "units_after": 4
+        },
+        {
+          "label": "3. DALGA TEMİZLENDİ",
+          "hp_before": 33156,
+          "units_before": 6,
+          "hp_after": 33156,
+          "units_after": 6
+        }
+      ],
+      "observations": 168
+    }
+  ]
+}

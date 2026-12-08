@@ -1,0 +1,5 @@
+# V317 B04 · Yankı İstilası dört dalgalı doğal zafer
+- Kaynak aday SHA256 `35afa5ec12af83cc28e994d81d82bf4b6fb154d78982e16ea50b280528b77343`. 800×360 Chromium misafir; test için açık kartlar seviye 20, normal oyun saati ve gerçek kart sürükleme/dalga düğmeleri. Oyun kaynağı, denge ve sonucu değişmedi. Geçerli doğal savaş; yeni oyuncu desteğiyle ölçüm değil.
+- 139 saniyede dört dalga, üç kullanıcı geçişi, 35 geçerli kart yerleştirme ve bir zafer kaydı. Can 39.819, 34.821 ve 33.156; birlik sayısı 5, 4 ve 6. Her geçişte önce/sonra aynı. Sonuç +38 kredi, +2 Yankı Özü, 0 kupa; kademe 1→2. Öze özgü kayıt değişti, diğer modların ödül defterleri eşit. Sayfa hatası yok.
+- [800×360 gerçek final geçişi ve ödül ekranı](800-final-sonuc.webp) gözle incelendi. [Sonuç](result.json) · [koşucu](echo-win.py). Önceki [740×360 başlangıç destesi mağlubiyeti](../b04-mode-losses/RAPOR.md) ayrı.
+- Fiziksel Android, yeniden başlatıp ödül kalıcılığı ve kalan modlar açık. Hiçbir yayın, AAB, ana dal veya canlı değişikliği yok. Sırada Doruk Kulesi.
