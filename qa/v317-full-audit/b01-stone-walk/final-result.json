@@ -1,0 +1,74 @@
+[
+  {
+    "width": 740,
+    "frames": 113,
+    "stop_frame": 30,
+    "sample_interval_ms": 40,
+    "old": {
+      "near_ground_total_px": 16.5488,
+      "by_foot": [
+        7.416800370541125,
+        9.131963212597668
+      ],
+      "max_lift_px": 1.0059357986985162
+    },
+    "new": {
+      "near_ground_total_px": 0.0,
+      "by_foot": [
+        2.2360485729677748e-05,
+        2.6882450583798345e-05
+      ],
+      "max_lift_px": 3.942734701355306
+    },
+    "walk_before_stop_equal": true,
+    "mechanics_equal": [
+      "phase",
+      "enemyStun",
+      "effects",
+      "quake",
+      "t",
+      "hp",
+      "enemyHp",
+      "x",
+      "enemyX",
+      "facing",
+      "hits"
+    ]
+  },
+  {
+    "width": 800,
+    "frames": 113,
+    "stop_frame": 30,
+    "sample_interval_ms": 40,
+    "old": {
+      "near_ground_total_px": 25.9009,
+      "by_foot": [
+        11.405220794770798,
+        14.49566885125489
+      ],
+      "max_lift_px": 9.16090382929724e-06
+    },
+    "new": {
+      "near_ground_total_px": 0.0,
+      "by_foot": [
+        1.1992903750979167e-05,
+        1.977320761170631e-05
+      ],
+      "max_lift_px": 3.39962579620493
+    },
+    "walk_before_stop_equal": true,
+    "mechanics_equal": [
+      "phase",
+      "enemyStun",
+      "effects",
+      "quake",
+      "t",
+      "hp",
+      "enemyHp",
+      "x",
+      "enemyX",
+      "facing",
+      "hits"
+    ]
+  }
+]

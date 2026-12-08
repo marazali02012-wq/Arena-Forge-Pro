@@ -1,0 +1,22 @@
+[
+  {
+    "width": 740,
+    "status": "RED",
+    "frame": 33,
+    "both_feet_above_idle_ground_px": [
+      1.517,
+      2.174
+    ],
+    "reason": "Overlap in settling windows lifts both feet."
+  },
+  {
+    "width": 800,
+    "status": "RED",
+    "frame": 33,
+    "both_feet_above_idle_ground_px": [
+      1.513,
+      2.174
+    ],
+    "reason": "Overlap in settling windows lifts both feet."
+  }
+]
