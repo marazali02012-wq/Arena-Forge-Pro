@@ -1,0 +1,13 @@
+{
+  "package": "com.arenaforgepro.game",
+  "production_enabled": false,
+  "apply_for_production_visible": true,
+  "closed_test_threshold_checks": ["release", "minimum_12_testers", "minimum_14_days"],
+  "active_closed_alpha": 315,
+  "active_internal": 315,
+  "unnumbered_internal_draft": true,
+  "listed_bundle_codes": [315,310,309,308,306,301,254,253],
+  "read_only": true,
+  "submitted": false,
+  "uploaded": false
+}
