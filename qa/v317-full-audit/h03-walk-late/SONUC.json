@@ -1,0 +1,104 @@
+{
+  "controlled160ms": {
+    "740": [
+      {
+        "groundDriftPx": 0.0001,
+        "liftSamples": [
+          1,
+          1
+        ],
+        "frames": 14,
+        "stopFrame": 30
+      },
+      {
+        "groundDriftPx": 0.0,
+        "liftSamples": [
+          5,
+          4
+        ],
+        "frames": 14,
+        "stopFrame": 30
+      }
+    ],
+    "800": [
+      {
+        "groundDriftPx": 11.6404,
+        "liftSamples": [
+          0,
+          1
+        ],
+        "frames": 14,
+        "stopFrame": 30
+      },
+      {
+        "groundDriftPx": 0.0,
+        "liftSamples": [
+          4,
+          4
+        ],
+        "frames": 14,
+        "stopFrame": 30
+      }
+    ]
+  },
+  "localOld": {
+    "740": {
+      "ally": {
+        "samples": 12,
+        "stop": 11.516,
+        "driftPx": 9.404,
+        "maxHits": 5
+      },
+      "enemy": {
+        "samples": 12,
+        "stop": 11.516,
+        "driftPx": 9.362,
+        "maxHits": 5
+      }
+    },
+    "800": {
+      "ally": {
+        "samples": 7,
+        "stop": 11.55,
+        "driftPx": 0.0,
+        "maxHits": 5
+      },
+      "enemy": {
+        "samples": 7,
+        "stop": 11.55,
+        "driftPx": 0.0,
+        "maxHits": 5
+      }
+    }
+  },
+  "localNew": {
+    "740": {
+      "ally": {
+        "samples": 11,
+        "stop": 11.049,
+        "driftPx": 0.0,
+        "maxHits": 4
+      },
+      "enemy": {
+        "samples": 11,
+        "stop": 11.049,
+        "driftPx": 0.0,
+        "maxHits": 4
+      }
+    },
+    "800": {
+      "ally": {
+        "samples": 7,
+        "stop": 11.049,
+        "driftPx": 0.0,
+        "maxHits": 4
+      },
+      "enemy": {
+        "samples": 7,
+        "stop": 11.049,
+        "driftPx": 0.0,
+        "maxHits": 4
+      }
+    }
+  }
+}
