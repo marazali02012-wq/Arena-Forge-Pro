@@ -1,0 +1,423 @@
+{
+  "sha256": "25614b8ae9d16553294659a0afe9825d57248872e567044d8608abcacdcfb327",
+  "rows": [
+    {
+      "width": 740,
+      "before": {
+        "raid": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0,
+          "activeLevel": 1,
+          "lastResult": "",
+          "history": []
+        },
+        "coins": 250,
+        "cups": 0,
+        "chests": 0,
+        "ledger": {
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 0,
+          "streak": 0,
+          "best": 0,
+          "history": [],
+          "definition": {
+            "name": "Titan Çekirdeği",
+            "icon": "🗿",
+            "win": 1,
+            "rule": "Kolosus zaferi başına +1 Titan Çekirdeği; her 5. boss kademesinde +3 çekirdek.",
+            "stageEvery": 5,
+            "bonus": 3
+          }
+        }
+      },
+      "after": {
+        "raid": {
+          "level": 2,
+          "highest": 1,
+          "wins": 1,
+          "losses": 0,
+          "activeLevel": 0,
+          "lastResult": "win",
+          "history": [
+            {
+              "level": 1,
+              "result": "win",
+              "at": 1796743474393
+            }
+          ]
+        },
+        "coins": 450,
+        "cups": 0,
+        "chests": 1,
+        "ledger": {
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 1,
+          "streak": 1,
+          "best": 1,
+          "history": [
+            {
+              "at": 1796743474364,
+              "result": "win",
+              "stage": 1,
+              "tokens": 1,
+              "bonus": 0
+            }
+          ],
+          "lastResult": "win",
+          "lastStage": 1,
+          "lastTokens": 1,
+          "definition": {
+            "name": "Titan Çekirdeği",
+            "icon": "🗿",
+            "win": 1,
+            "rule": "Kolosus zaferi başına +1 Titan Çekirdeği; her 5. boss kademesinde +3 çekirdek.",
+            "stageEvery": 5,
+            "bonus": 3
+          }
+        }
+      },
+      "reopen": [
+        {
+          "raid": {
+            "level": 2,
+            "highest": 1,
+            "wins": 1,
+            "losses": 0,
+            "activeLevel": 0,
+            "lastResult": "win",
+            "history": [
+              {
+                "level": 1,
+                "result": "win",
+                "at": 1796743474393
+              }
+            ]
+          },
+          "coins": 450,
+          "cups": 0,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 1,
+            "streak": 1,
+            "best": 1,
+            "history": [
+              {
+                "at": 1796743474364,
+                "result": "win",
+                "stage": 1,
+                "tokens": 1,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 1,
+            "lastTokens": 1,
+            "definition": {
+              "name": "Titan Çekirdeği",
+              "icon": "🗿",
+              "win": 1,
+              "rule": "Kolosus zaferi başına +1 Titan Çekirdeği; her 5. boss kademesinde +3 çekirdek.",
+              "stageEvery": 5,
+              "bonus": 3
+            }
+          }
+        },
+        {
+          "raid": {
+            "level": 2,
+            "highest": 1,
+            "wins": 1,
+            "losses": 0,
+            "activeLevel": 0,
+            "lastResult": "win",
+            "history": [
+              {
+                "level": 1,
+                "result": "win",
+                "at": 1796743474393
+              }
+            ]
+          },
+          "coins": 450,
+          "cups": 0,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 1,
+            "streak": 1,
+            "best": 1,
+            "history": [
+              {
+                "at": 1796743474364,
+                "result": "win",
+                "stage": 1,
+                "tokens": 1,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 1,
+            "lastTokens": 1,
+            "definition": {
+              "name": "Titan Çekirdeği",
+              "icon": "🗿",
+              "win": 1,
+              "rule": "Kolosus zaferi başına +1 Titan Çekirdeği; her 5. boss kademesinde +3 çekirdek.",
+              "stageEvery": 5,
+              "bonus": 3
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "v": "win",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 38,
+          "gain": {
+            "cups": 0,
+            "credits": 200,
+            "tp": 100,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 9,
+            "kills": 2,
+            "damage": 552,
+            "towerDamage": 7776,
+            "portalTaken": 6116,
+            "spells": 0,
+            "lost": 11
+          }
+        }
+      ],
+      "errors": [],
+      "drags": 9,
+      "spawn_seen": true,
+      "attack_visible": true
+    },
+    {
+      "width": 800,
+      "before": {
+        "raid": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0,
+          "activeLevel": 1,
+          "lastResult": "",
+          "history": []
+        },
+        "coins": 250,
+        "cups": 0,
+        "chests": 0,
+        "ledger": {
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 0,
+          "streak": 0,
+          "best": 0,
+          "history": [],
+          "definition": {
+            "name": "Titan Çekirdeği",
+            "icon": "🗿",
+            "win": 1,
+            "rule": "Kolosus zaferi başına +1 Titan Çekirdeği; her 5. boss kademesinde +3 çekirdek.",
+            "stageEvery": 5,
+            "bonus": 3
+          }
+        }
+      },
+      "after": {
+        "raid": {
+          "level": 2,
+          "highest": 1,
+          "wins": 1,
+          "losses": 0,
+          "activeLevel": 0,
+          "lastResult": "win",
+          "history": [
+            {
+              "level": 1,
+              "result": "win",
+              "at": 1796743461223
+            }
+          ]
+        },
+        "coins": 450,
+        "cups": 0,
+        "chests": 1,
+        "ledger": {
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 1,
+          "streak": 1,
+          "best": 1,
+          "history": [
+            {
+              "at": 1796743461195,
+              "result": "win",
+              "stage": 1,
+              "tokens": 1,
+              "bonus": 0
+            }
+          ],
+          "lastResult": "win",
+          "lastStage": 1,
+          "lastTokens": 1,
+          "definition": {
+            "name": "Titan Çekirdeği",
+            "icon": "🗿",
+            "win": 1,
+            "rule": "Kolosus zaferi başına +1 Titan Çekirdeği; her 5. boss kademesinde +3 çekirdek.",
+            "stageEvery": 5,
+            "bonus": 3
+          }
+        }
+      },
+      "reopen": [
+        {
+          "raid": {
+            "level": 2,
+            "highest": 1,
+            "wins": 1,
+            "losses": 0,
+            "activeLevel": 0,
+            "lastResult": "win",
+            "history": [
+              {
+                "level": 1,
+                "result": "win",
+                "at": 1796743461223
+              }
+            ]
+          },
+          "coins": 450,
+          "cups": 0,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 1,
+            "streak": 1,
+            "best": 1,
+            "history": [
+              {
+                "at": 1796743461195,
+                "result": "win",
+                "stage": 1,
+                "tokens": 1,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 1,
+            "lastTokens": 1,
+            "definition": {
+              "name": "Titan Çekirdeği",
+              "icon": "🗿",
+              "win": 1,
+              "rule": "Kolosus zaferi başına +1 Titan Çekirdeği; her 5. boss kademesinde +3 çekirdek.",
+              "stageEvery": 5,
+              "bonus": 3
+            }
+          }
+        },
+        {
+          "raid": {
+            "level": 2,
+            "highest": 1,
+            "wins": 1,
+            "losses": 0,
+            "activeLevel": 0,
+            "lastResult": "win",
+            "history": [
+              {
+                "level": 1,
+                "result": "win",
+                "at": 1796743461223
+              }
+            ]
+          },
+          "coins": 450,
+          "cups": 0,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 1,
+            "streak": 1,
+            "best": 1,
+            "history": [
+              {
+                "at": 1796743461195,
+                "result": "win",
+                "stage": 1,
+                "tokens": 1,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 1,
+            "lastTokens": 1,
+            "definition": {
+              "name": "Titan Çekirdeği",
+              "icon": "🗿",
+              "win": 1,
+              "rule": "Kolosus zaferi başına +1 Titan Çekirdeği; her 5. boss kademesinde +3 çekirdek.",
+              "stageEvery": 5,
+              "bonus": 3
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "v": "win",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 25,
+          "gain": {
+            "cups": 0,
+            "credits": 200,
+            "tp": 100,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 7,
+            "kills": 1,
+            "damage": 349,
+            "towerDamage": 0,
+            "portalTaken": 1112,
+            "spells": 0,
+            "lost": 8
+          }
+        }
+      ],
+      "errors": [],
+      "drags": 7,
+      "spawn_seen": true,
+      "attack_visible": true
+    }
+  ]
+}

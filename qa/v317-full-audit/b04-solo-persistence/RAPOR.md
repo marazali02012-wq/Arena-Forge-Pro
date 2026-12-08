@@ -1,0 +1,5 @@
+# V317 B04 · Solo Kolosus yerel maç sonrası kalıcılık
+- Aday SHA256 `25614b8ae9d16553294659a0afe9825d57248872e567044d8608abcacdcfb327`. 740/800×360 gerçek Chromium misafir, normal saat ve gerçek kart sürükleme. Taze oturumlarda 38/25 sn doğal zafer, toplamda iki maç. Her maçtan sonra sayfa kapatıldı ve **aynı tarayıcı profili/Origin** ile iki yeni sayfa açıldı. Ağ yok; kullanıcı hesabı veya fiziksel Android testi değildir.
+- Her maçta tek zafer kaydı, kademe 1→2, kredi 250→450, Titan Çekirdeği 0→1, bir sandık, sıfır kupa. İki yeni sayfada kademe, kredi, çekirdek, sandık, zafer ve ödül geçmişi birebir korundu; ikinci bir ödeme veya sonuç kaydı yok. Dört yeni sayfada ve iki maçta sayfa hatası yok.
+- [740×360 sonuç ve yeniden açılış](740-odul-acilis.webp) · [800×360 sonuç ve yeniden açılış](800-odul-acilis.webp) · [Ham sonuç](result.json) · [Sürücü](solo-reload.py). Ana ekrana dönüşte 450 kredi, bir sandık ve Kademe 2 ekranda doğrulandı.
+- Yerel Chromium profili kalıcılığıdır; tarayıcı sürecini yeniden kurma, Google hesap senkronizasyonu, gerçek cihaz, canlı veritabanı ve dört oyunculu Kolosus ayrı açık. Ana dal, Play ve canlı değişmedi.
