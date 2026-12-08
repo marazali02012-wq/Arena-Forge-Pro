@@ -60,6 +60,8 @@ jobs:
             fi
           done
           test -f evidence/v6/results.json
+          node --check qa/v317-full-audit/kehribar-live/compare.cjs
+          node qa/v317-full-audit/kehribar-live/compare.cjs evidence
       - uses: actions/upload-artifact@v4
         if: always()
         with:
