@@ -1,0 +1,8 @@
+# V317 minyon görsel denetimi — 08.12.2026
+- 59 aktif kimlik. Önceki sabit duruş envanteri: [99a05f3](https://github.com/marazali02012-wq/Arena-Forge-Pro/tree/99a05f336902b23443dde8be35a58e8750e3f149/qa/v316-minyon-tasarim). Sabit duruş animasyon kabulü değildir.
+- Buz Elementali: eski tek mavi değer, okunmayan kol/gövde sınırı. Önce/sonra kareleri yeniden gözle incelendi; yeni çizimde koyu iç yüz ve açık buz levhaları ayrışmış, silüet dar. Önceki 66 tick mekanik eşliği belgeli, uzun fixture kararsız; üretim onayı yok.
+- Taş Devi: [önce/sonra](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/a31d954e30627d64bd2a787b9b13a7130d1b351c/qa/v316-minyon-yeni-kadro/TAS-DEVI-ONCE-SONRA.webp) yeniden gözle incelendi. Aday mavi-altın zırh sınırları stok kahverengiye göre daha belirgin. V8 savaş/ölüm CI 47964298342 başarılı; fiziksel cihaz ve üretim entegrasyonu açık.
+- Ateş Elementali: önceki raporda Buz Elementaliyle benzer silüet. Yeni tasarım hedefi: kömür kabuk, turuncu lav çatlakları, ayrı geniş omuz, yumruk ve taban; yapay dış efekt yok. Mevcut rol ve boy korunacak. Henüz yeni atlas veya rig yok.
+- Donuk Mızrakçı: önceki raporda metal gövde ve mızrak zemine karışıyor. Kırık Kuklacı ve Kırık Saat Efendisi için tekli çekim gerekli. Üçü yeni kareler incelenmeden kabul/red olmayacak.
+- [CI 47965745990](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/47965745990): exact V316 yeniden oluşturma GREEN, kare taraması sürüyor, artifact henüz yok. 59 x 2 x 4 kare hedefi; kontrollü 2D fixture, doğal maç değil. Normal/özel atak, WebGL ve fiziksel Android ayrı.
+- Yeni görsel üretim HTML'ye eklenmedi. Savaş, ekonomi, HUD, ana dal ve Play değiştirilmedi. Bu kayıt kanıt ve açık iş takibidir.
