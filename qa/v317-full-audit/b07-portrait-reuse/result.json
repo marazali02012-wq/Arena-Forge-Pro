@@ -1,0 +1,35 @@
+{
+  "before": {
+    "sha256": "f40a88522aaf61d7d2bf76bfecb7f52e3b3c297ac94b69c9ce43ec0cc76556a6",
+    "width": 800,
+    "rounds": {
+      "1": 118,
+      "2": 118
+    },
+    "assignments": 236,
+    "distinct_images": 59,
+    "page_errors": []
+  },
+  "after": {
+    "sha256": "12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc",
+    "width": 800,
+    "rounds": {},
+    "assignments": 0,
+    "distinct_images": 0,
+    "page_errors": []
+  },
+  "visual_roster": {
+    "740": {
+      "count": 66,
+      "portraits": 59,
+      "hash": "ced17c72febdb9b7dac895f64b9f961e1b9622b3ae39f0b2c0d6b49118222a6b",
+      "screen": "minions"
+    },
+    "800": {
+      "count": 66,
+      "portraits": 59,
+      "hash": "ced17c72febdb9b7dac895f64b9f961e1b9622b3ae39f0b2c0d6b49118222a6b",
+      "screen": "minions"
+    }
+  }
+}

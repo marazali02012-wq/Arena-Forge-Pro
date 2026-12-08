@@ -1,0 +1,6 @@
+menu-cold 60.72 {'documents': 2, 'nodes': 8207, 'jsEventListeners': 803} 514992
+Traceback (most recent call last):
+  File "/workspace/shared/afp-b04/b07/memory/portraits/visual-audit.py", line 51, in <module>
+    assert q['count']==59 and q['portraits']==59,q
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'count': 66, 'portraits': 59, 'hash': 'ced17c72febdb9b7dac895f64b9f961e1b9622b3ae39f0b2c0d6b49118222a6b', 'screen': 'minions'}
