@@ -73,7 +73,7 @@ try{
       gift:shown(go)&&go.innerText.includes('SAVAŞA BAŞLA')?center(go):null,
       playing:window.__AF39?.playing?.()===true,
       stage1:text.includes('İLK SAVAŞ · 1/2'),stage2:text.includes('İLK SAVAŞ · 2/2'),
-      won:text.split(/\\n/).some(v=>v.trim()==='ZAFER'),
+      won:(()=>{const img=at('#end .afqv[data-kind="win"] .afqv-emb img[alt="ZAFER"]');const legacy=at("#endTitle");return (shown(img)&&img.complete&&img.naturalWidth>0)||(shown(legacy)&&legacy.innerText.trim()==="ZAFER!");})(),
       card,lane:Number.isFinite(laneY)?{x:innerWidth*.39,y:laneY}:null,
       viewport:[innerWidth,innerHeight]
     };
