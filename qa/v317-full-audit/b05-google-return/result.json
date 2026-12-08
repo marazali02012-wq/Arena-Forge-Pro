@@ -1,0 +1,37 @@
+{
+  "sha256": "e36c50b0072e2c0b94e6e6b8bc9df9641db2336c2aed5db17d8ee756909ce092",
+  "rows": [
+    {
+      "test": "cancel",
+      "width": 740,
+      "observed": "Google girişi iptal edildi",
+      "errors": [],
+      "settings_calls": 1,
+      "synthetic_exchange_calls": 0
+    },
+    {
+      "test": "missing-code",
+      "width": 800,
+      "observed": "doğrulama kodu dönmedi",
+      "errors": [],
+      "settings_calls": 1,
+      "synthetic_exchange_calls": 0
+    },
+    {
+      "test": "expired",
+      "width": 740,
+      "observed": "oturum güvenliği doğrulanamadı",
+      "errors": [],
+      "settings_calls": 1,
+      "synthetic_exchange_calls": 0
+    },
+    {
+      "test": "exchange-failed",
+      "width": 800,
+      "observed": "HTTP 503",
+      "errors": [],
+      "settings_calls": 1,
+      "synthetic_exchange_calls": 1
+    }
+  ]
+}

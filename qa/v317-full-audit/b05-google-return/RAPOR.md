@@ -1,0 +1,5 @@
+# V317 B05 · Android Google dönüş hata yolları
+- Aday SHA256 `e36c50b0072e2c0b94e6e6b8bc9df9641db2336c2aed5db17d8ee756909ce092`. 740×360 ve 800×360 yerel Chromium. Gerçek giriş bileşeni ve geri dönüş işleyicisi; sentetik Android köprüsü ve yapay sağlayıcı cevapları. Hiçbir harici istek, hesap, gerçek doğrulama kodu veya token yok.
+- 4/4: iptal geri dönüşü, kod dönmemesi, süresi geçmiş istek, doğrulama servisi HTTP 503. İlk üçü token değişimine ulaşmadı. Sonuncu sahte servis isteği bir kez işlendi ve oturum oluşmadı. Dördünde geçici istek anahtarı silindi, kullanıcıya uygun hata çıktı, Google ve misafir tekrar kullanılabilir. Sayfa hatası yok.
+- [İptal ve 503 ekranları](donus-ornekleri.webp), [sonuç](result.json), [test](google-return-fixture.py). Önceki [başlatma 7/7](../b05-google-entry/RAPOR.md), toplam 11 ayrı yerel senaryo.
+- Açık: Android tarayıcısının hiç geri dönüş bağlantısı vermeden kapatılması, gerçek dönüş ve Google hesabı/hesap değiştirme, bulut senkronizasyonu, fiziksel cihaz. Bunlar giriş onayı değildir. Hesap ayarları, ana dal, Play ve canlı değişmedi.
