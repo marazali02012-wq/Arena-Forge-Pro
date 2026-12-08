@@ -1,0 +1,21 @@
+{
+  "sha256": "fcc98a7e5134d8525cf8a0696497c68dc5b2eb91b48cc797ed9a2328b39c708a",
+  "cases": [
+    "a sends invite",
+    "b receives and accepts",
+    "b sends direct",
+    "a receives direct",
+    "a sends world",
+    "b receives world, direct text stays out of world",
+    "disconnected send preserves unsent text",
+    "retry delivers once",
+    "friend removal: initiator list refreshes",
+    "friend removal: other client closes stale composer",
+    "decline removes pending invite for both",
+    "block hides displayed message and unblock removes list entry"
+  ],
+  "widths": [
+    740,
+    800
+  ]
+}
