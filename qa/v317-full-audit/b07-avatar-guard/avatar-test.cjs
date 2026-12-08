@@ -1,0 +1,11 @@
+const fs=require('node:fs'),vm=require('node:vm'), assert=require('node:assert/strict');
+const s=fs.readFileSync(process.argv[2],'utf8');
+const src=s.match(/const hv=\$\('homeAvatar'\);if\(hv\).*?(?=if\(\$\('homeRankBadge'\)\))/s)?.[0];
+assert(src);
+let writes=0, url='portrait-a', current=null;const image={getAttribute:(key)=>key==='src'?current:null,set src(x){writes++;current=x;}};
+const box={id:'hero',h:{outfit:'default'},$:()=>image,af332DataUrl:()=>url};
+const run=()=>vm.runInNewContext('{' + src + '}',box);
+run();assert.equal(current,'portrait-a');run();assert.equal(current,'portrait-a');
+url='portrait-b';run();assert.equal(current,'portrait-b');run();
+assert.equal(writes,2);
+console.log('4 portrait refreshes: 2 necessary writes, 0 duplicates');

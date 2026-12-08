@@ -1,0 +1,382 @@
+[
+  {
+    "phase": "before",
+    "sha256": "12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc",
+    "width": 740,
+    "page_errors": [],
+    "samples": [
+      {
+        "name": "menu-cold",
+        "playing": false,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "match-1-mid",
+        "playing": true,
+        "avatar_writes": {
+          "same": 1,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "match-1-end",
+        "playing": true,
+        "avatar_writes": {
+          "same": 1,
+          "changed": 0
+        },
+        "portrait_loaded": true,
+        "drags": 3,
+        "peak_units": 5,
+        "seconds": 7.81
+      },
+      {
+        "name": "menu-1-natural",
+        "playing": false,
+        "avatar_writes": {
+          "same": 1,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "menu-1-after-gc",
+        "playing": false,
+        "avatar_writes": {
+          "same": 1,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "match-2-mid",
+        "playing": true,
+        "avatar_writes": {
+          "same": 2,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "match-2-end",
+        "playing": true,
+        "avatar_writes": {
+          "same": 2,
+          "changed": 0
+        },
+        "portrait_loaded": true,
+        "drags": 2,
+        "peak_units": 5,
+        "seconds": 7.07
+      },
+      {
+        "name": "menu-2-natural",
+        "playing": false,
+        "avatar_writes": {
+          "same": 2,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "menu-2-after-gc",
+        "playing": false,
+        "avatar_writes": {
+          "same": 2,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      }
+    ]
+  },
+  {
+    "phase": "after",
+    "sha256": "99fc427954cc85ac7906d5cb3e8b20bb113670b957a91b9c299db3c9e3f498ca",
+    "width": 740,
+    "page_errors": [],
+    "samples": [
+      {
+        "name": "menu-cold",
+        "playing": false,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "match-1-mid",
+        "playing": true,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "match-1-end",
+        "playing": true,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true,
+        "drags": 2,
+        "peak_units": 7,
+        "seconds": 7.17
+      },
+      {
+        "name": "menu-1-natural",
+        "playing": false,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "menu-1-after-gc",
+        "playing": false,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "match-2-mid",
+        "playing": true,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "match-2-end",
+        "playing": true,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true,
+        "drags": 2,
+        "peak_units": 6,
+        "seconds": 7.32
+      },
+      {
+        "name": "menu-2-natural",
+        "playing": false,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "menu-2-after-gc",
+        "playing": false,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      }
+    ]
+  },
+  {
+    "phase": "before",
+    "sha256": "12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc",
+    "width": 800,
+    "page_errors": [],
+    "samples": [
+      {
+        "name": "menu-cold",
+        "playing": false,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "match-1-mid",
+        "playing": true,
+        "avatar_writes": {
+          "same": 1,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "match-1-end",
+        "playing": true,
+        "avatar_writes": {
+          "same": 1,
+          "changed": 0
+        },
+        "portrait_loaded": true,
+        "drags": 2,
+        "peak_units": 4,
+        "seconds": 7.07
+      },
+      {
+        "name": "menu-1-natural",
+        "playing": false,
+        "avatar_writes": {
+          "same": 1,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "menu-1-after-gc",
+        "playing": false,
+        "avatar_writes": {
+          "same": 1,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "match-2-mid",
+        "playing": true,
+        "avatar_writes": {
+          "same": 2,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "match-2-end",
+        "playing": true,
+        "avatar_writes": {
+          "same": 2,
+          "changed": 0
+        },
+        "portrait_loaded": true,
+        "drags": 3,
+        "peak_units": 6,
+        "seconds": 7.95
+      },
+      {
+        "name": "menu-2-natural",
+        "playing": false,
+        "avatar_writes": {
+          "same": 2,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "menu-2-after-gc",
+        "playing": false,
+        "avatar_writes": {
+          "same": 2,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      }
+    ]
+  },
+  {
+    "phase": "after",
+    "sha256": "99fc427954cc85ac7906d5cb3e8b20bb113670b957a91b9c299db3c9e3f498ca",
+    "width": 800,
+    "page_errors": [],
+    "samples": [
+      {
+        "name": "menu-cold",
+        "playing": false,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "match-1-mid",
+        "playing": true,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "match-1-end",
+        "playing": true,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true,
+        "drags": 3,
+        "peak_units": 5,
+        "seconds": 7.51
+      },
+      {
+        "name": "menu-1-natural",
+        "playing": false,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "menu-1-after-gc",
+        "playing": false,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "match-2-mid",
+        "playing": true,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "match-2-end",
+        "playing": true,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true,
+        "drags": 3,
+        "peak_units": 7,
+        "seconds": 7.29
+      },
+      {
+        "name": "menu-2-natural",
+        "playing": false,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      },
+      {
+        "name": "menu-2-after-gc",
+        "playing": false,
+        "avatar_writes": {
+          "same": 0,
+          "changed": 0
+        },
+        "portrait_loaded": true
+      }
+    ]
+  }
+]
