@@ -1,0 +1,72 @@
+[
+  {
+    "width": 740,
+    "height": 360,
+    "sha256": "12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc",
+    "screens": [
+      "intro",
+      "gift",
+      "training",
+      "deployed",
+      "training-end",
+      "reopened"
+    ],
+    "page_errors": [],
+    "profile_before": {
+      "battles": 0,
+      "wins": 0,
+      "credits": 250,
+      "xp": 0,
+      "trophies": 0
+    },
+    "profile_after": {
+      "battles": 1,
+      "wins": 1,
+      "credits": 300,
+      "xp": 50,
+      "trophies": 0
+    },
+    "profile_reopened": {
+      "battles": 1,
+      "wins": 1,
+      "credits": 300,
+      "xp": 50,
+      "trophies": 0
+    }
+  },
+  {
+    "width": 800,
+    "height": 360,
+    "sha256": "12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc",
+    "screens": [
+      "intro",
+      "gift",
+      "training",
+      "deployed",
+      "training-end",
+      "reopened"
+    ],
+    "page_errors": [],
+    "profile_before": {
+      "battles": 0,
+      "wins": 0,
+      "credits": 250,
+      "xp": 0,
+      "trophies": 0
+    },
+    "profile_after": {
+      "battles": 1,
+      "wins": 1,
+      "credits": 300,
+      "xp": 50,
+      "trophies": 0
+    },
+    "profile_reopened": {
+      "battles": 1,
+      "wins": 1,
+      "credits": 300,
+      "xp": 50,
+      "trophies": 0
+    }
+  }
+]
