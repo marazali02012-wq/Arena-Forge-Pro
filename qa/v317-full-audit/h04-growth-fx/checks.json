@@ -1,0 +1,50 @@
+{
+  "740": {
+    "fort": {
+      "blocked_no_glow": true,
+      "real_button_increment": 1,
+      "credits_spent": 100,
+      "effect_auto_clears": true
+    },
+    "hero": {
+      "blocked_no_glow": true,
+      "real_button_increment": 1,
+      "credits_spent": 50,
+      "effect_auto_clears": true
+    },
+    "minion": {
+      "blocked_no_glow": true,
+      "real_button_increment": 1,
+      "credits_spent": 0,
+      "effect_auto_clears": true
+    },
+    "save_rejected_minion": {
+      "no_glow": true,
+      "growth_rolled_back": true
+    }
+  },
+  "800": {
+    "fort": {
+      "blocked_no_glow": true,
+      "real_button_increment": 1,
+      "credits_spent": 100,
+      "effect_auto_clears": true
+    },
+    "hero": {
+      "blocked_no_glow": true,
+      "real_button_increment": 1,
+      "credits_spent": 50,
+      "effect_auto_clears": true
+    },
+    "minion": {
+      "blocked_no_glow": true,
+      "real_button_increment": 1,
+      "credits_spent": 0,
+      "effect_auto_clears": true
+    },
+    "save_rejected_minion": {
+      "no_glow": true,
+      "growth_rolled_back": true
+    }
+  }
+}

@@ -1,0 +1,8 @@
+# H04b · Başarılı geliştirme ışığı
+Ana üs hareket katmanı dahil taban `0259ded829c445a6dac8b8dd838816d65c3800968c4a56a2ad2be9295ac44a6d`. Ayrı aday `f3b6d7a7895b027bf06eda7926d87082d0c6be9da69fadd15e4b2e7bb6bf2a00` (+1833 bayt).
+
+Kahraman seviyesinde altın, minyon seviyesinde/güç adımında camgöbeği, kale/portal geliştirmesinde bronz vurgu. Tek kısa çevre ışığı (850 ms içinde kalkar); veri değişikliğinin ve mevcut kayıt çağrısının başarısına bağlıdır. Reddedilen işlem için ışık yok. Yükseltme bedeli, kilit, XP, kayıt ve savaşa uygulanma kuralları değiştirilmedi. Hareket azaltmada animasyon yerine sabit kısa kenar vurgusu. Tam ekran efekt veya yeni video/texture yerine hedefli CSS seçildi.
+
+[Kontroller](checks.json) ve [oyun kareleri](KANIT.webp): 740×360 ve 800×360, yerel Chromium. Testte kaynaklar geçici hazırlanır, gerçek düğmeler ve oyun motorunun mevcut kaydı kullanılır. İki genişlikte kale +1/-100 kredi ve kahraman +1/-50 kredi saklandı; Büyücü güç 0→1, rünle, ekstra kredi yok. Yetersiz kaynak üç tipte düğmeyi engelledi; ışık çıkmadı. Minyon kayıt reddinde güç geri alındı, ışık çıkmadı. İlk test koşusu demirci işlevinin yanlış kapsamdan çağrılması, sonraki koşu pencere kapanışını beklememesi nedeniyle eksikti; son koşuda her iki genişlik de geçti. Fikstür kancaları yayın adayında yok.
+
+Açık: fiziksel cihaz ve eski WebView, doğal kazanım sonrası yeniden açma, portal için ayrı doğal örnek, minyonda güç aşaması dışındaki seviye yolunun doğal tekrarı, kahraman/kale kayıt reddinde mevcut oyunun geri alma davranışı. Play ve canlı sürüm değiştirilmedi. Geri dönüş için bu kaynak yamasını uygulamamak yeterli. Sırada H04c sandığın gerçek açılışı ve bayrak katmanı; H02 yayın engeli aynen durur.
