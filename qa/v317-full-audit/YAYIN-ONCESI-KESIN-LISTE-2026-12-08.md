@@ -79,6 +79,13 @@ Kullanıcı kararı: GIF/FBX gösterim deneylerini durdur; pürüzlü minyonlar�
 
 Uygulama sırası: **H02 → H03/H16’nın yapılabilir işleri**, mevcut B/C kritik kabulü ve H10/H12 korunarak; ardından mevcut sistemlere ilişkin H04–H15 kontrolleri. A01–A16 yeniden çizimleri sona kalır. Bayrak alan tutma kuralı korunur. Canlıya dağıtım, ana dal veya Play değişikliği yok; yeni ekonomi/oyun sistemi bu listeyle açılmaz.
 
+## Ana üs: hareket, seviye ve yükseltme geri bildirimi
+- [x] H04 görsel aday: kristal, kapı, meşaleler, sis; XP geçişi, tek seviye ışığı ve yalnız hazır sandığın ışığı. İki masaüstü tarayıcı boyutunda 45 erişilebilir düğme/konum değişmedi. [Test ve kaynak](h04-live-home/RAPOR.md) · [Önce/sonra](h04-live-home/KANIT.webp).
+- [ ] H04a: gerçek maçtan sonra XP, profil seviyesi ve aynı seviyeyi yeniden açma; yanlış veya tekrar ışık yok.
+- [ ] H04b: Geliştirme iç ekranlarında kahraman, minyon ve üs için başarılı yükseltmede tek kısa etki; yetersiz kaynak veya hatalı işlemde kutlama yok. Oyun ekonomisi değişmez.
+- [ ] H04c: hazır/bekleyen sandığın ayrımı ve gerçek tek açılış animasyonu; çift ödül yok. Bayrak hareketi için bağımsız görsel katman, kilitli durum için simge ve yazı.
+- [ ] H04d: gerçek cihaz ve eski WebView, 740×360 ve 800×360 kontrolü, menüden savaşa geçiş, hareket azaltma. Fiziksel FPS/ısı ölçülmeden kabul yok.
+
 ## Bu oturumdaki engeller
 GitHub bağlantı aracıyla dosyalar ve HEAD okunabildi; yerel Git DNS github.com çözümlenemedi. A01–03 yerel ZIP'leri bu oturumda bulunmadı, Drive isim sorgusu sonuç vermedi. Yeni minyon atlası veya oyun kodu değiştirilmedi ve fiziksel test yapılmadı. Bu belge mevcut gerçek raporların konsolidasyonudur, tamamlanmış onarım değildir. Önce B02 çevrim içi doğrulama; A01–A16 sona ertelendi.
 

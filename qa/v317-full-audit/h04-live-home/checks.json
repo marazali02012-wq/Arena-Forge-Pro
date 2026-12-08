@@ -1,0 +1,30 @@
+{
+  "740": {
+    "buttons_unchanged": 45,
+    "level_flash_one_shot": true,
+    "chest_ready_only": true,
+    "reduce_motion": true,
+    "dialog_pause_and_resume": true,
+    "decks_open_original_route": true,
+    "castle_visual_diff_bounds": [
+      0,
+      0,
+      740,
+      145
+    ]
+  },
+  "800": {
+    "buttons_unchanged": 45,
+    "level_flash_one_shot": true,
+    "chest_ready_only": true,
+    "reduce_motion": true,
+    "dialog_pause_and_resume": true,
+    "decks_open_original_route": true,
+    "castle_visual_diff_bounds": [
+      0,
+      0,
+      800,
+      145
+    ]
+  }
+}
