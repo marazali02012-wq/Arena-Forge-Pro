@@ -1,0 +1,64 @@
+[
+  {
+    "width": 740,
+    "hard_checks": {
+      "result_panel": [
+        0,
+        0,
+        740,
+        360
+      ],
+      "continue_hit": true,
+      "same_guest": true
+    },
+    "before_game": {
+      "battles": 0,
+      "wins": 0,
+      "credits": 250,
+      "xp": 0
+    },
+    "after_game": {
+      "battles": 1,
+      "wins": 1,
+      "credits": 300,
+      "xp": 50
+    },
+    "after_restart": {
+      "battles": 1,
+      "wins": 1,
+      "credits": 300,
+      "xp": 50
+    }
+  },
+  {
+    "width": 800,
+    "hard_checks": {
+      "result_panel": [
+        0,
+        0,
+        800,
+        360
+      ],
+      "continue_hit": true,
+      "same_guest": true
+    },
+    "before_game": {
+      "battles": 0,
+      "wins": 0,
+      "credits": 250,
+      "xp": 0
+    },
+    "after_game": {
+      "battles": 1,
+      "wins": 1,
+      "credits": 300,
+      "xp": 50
+    },
+    "after_restart": {
+      "battles": 1,
+      "wins": 1,
+      "credits": 300,
+      "xp": 50
+    }
+  }
+]
