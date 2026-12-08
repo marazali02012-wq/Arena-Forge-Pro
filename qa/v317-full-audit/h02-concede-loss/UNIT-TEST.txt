@@ -1,0 +1,9 @@
+Original:
+ℹ tests 4
+ℹ pass 2
+ℹ fail 2
+
+Candidate:
+ℹ tests 4
+ℹ pass 4
+ℹ fail 0
