@@ -3,7 +3,7 @@ name: Arena exact V317 Android smoke
 on:
   push:
     branches: ['recovery/v317-full-audit']
-    paths: ['.github/workflows/v317-exact-android-smoke.yml', 'qa/v317-full-audit/v317-exact-android/emulator-smoke.sh']
+    paths: ['.github/workflows/v317-exact-android-smoke.yml', 'qa/v317-full-audit/v317-exact-android/emulator-smoke.sh', 'qa/v317-full-audit/v317-exact-android/guest-profile.mjs']
 
 permissions:
   actions: read
@@ -95,5 +95,6 @@ jobs:
             fragment-candidate.txt
             debug-badging.txt
             fragment-emulator/
+
 
 

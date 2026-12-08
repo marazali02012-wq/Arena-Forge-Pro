@@ -4,14 +4,16 @@ import { writeFile } from 'node:fs/promises';
 const [port, output] = process.argv.slice(2);
 if (!/^\d+$/.test(port) || !output) throw Error('local debug port and result filename required');
 const url = `http://127.0.0.1:${port}/json/list`;
+const guestIdPattern = /^AFP-[A-Z0-9]{8}$/;
 const expression = `(() => {
   const raw = localStorage.getItem('arenaForgeProProfileV19');
-  if (!raw) return null;
+  if (!raw) return {state:'no-save'};
   const p = JSON.parse(raw);
   const id = p?.af328?.id;
-  if (typeof id !== 'string' || !/^[A-Za-z0-9]{8}$/.test(id)) return null;
+  if (typeof id !== 'string') return {state:'no-id'};
+  if (!${guestIdPattern}.test(id)) return {state:'id-format'};
   const fields = ['level','xp','credits','wins','battles'];
-  return {id, values: Object.fromEntries(fields.map(k => [k, Number.isFinite(+p[k]) ? +p[k] : null]))};
+  return {state:'ready', id, values: Object.fromEntries(fields.map(k => [k, p[k]!=null && Number.isFinite(+p[k]) ? +p[k] : null]))};
 })()`;
 
 async function inspect(wsURL) {
@@ -44,7 +46,8 @@ for (let n=0, verified=false; !verified && n<12; n++) {
     const page = pages.find(x => x.type === 'page' && x.url.endsWith('/assets/www/index.html'));
     if (!page?.webSocketDebuggerUrl) throw Error('game WebView not found');
     const p = await inspect(page.webSocketDebuggerUrl);
-    if (!p || typeof p.id!=='string') throw Error('generated saved guest ID not found');
+    if (p?.state!=='ready' || !guestIdPattern.test(p.id)) throw Error('guest snapshot rejected: '+(p?.state||'no-value'));
+    if (['level','xp','credits'].some(k=>p.values[k]===null)) throw Error('saved counters incomplete');
     const identitySHA256 = createHash('sha256').update(p.id).digest('hex');
     await writeFile(output, JSON.stringify({identitySHA256, ...p.values}, null, 2) + '\n');
     verified=true;
@@ -53,4 +56,5 @@ for (let n=0, verified=false; !verified && n<12; n++) {
     await new Promise(r => setTimeout(r,800));
   }
 }
+
 
