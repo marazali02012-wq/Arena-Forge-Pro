@@ -1,0 +1,51 @@
+{
+  "frames": 225,
+  "airborne_slash_frames": 17,
+  "impact_poses": [
+    [
+      9,
+      39.344
+    ],
+    [
+      10,
+      38.935
+    ],
+    [
+      11,
+      37.458
+    ]
+  ],
+  "hilt_cuff_max_px": 0.0,
+  "v2_cuff_max_px": 2.571,
+  "boots_px": {
+    "L": [
+      [
+        47,
+        33
+      ],
+      [
+        37,
+        27
+      ]
+    ],
+    "R": [
+      [
+        51,
+        34
+      ],
+      [
+        40,
+        28
+      ]
+    ]
+  },
+  "visible_gaps": [],
+  "sources": {
+    "strike": "Sword_Aerial_A",
+    "recovery": "Sword_Aerial_A_Rec"
+  },
+  "orientation_offset": [
+    0.2,
+    0.36
+  ]
+}
