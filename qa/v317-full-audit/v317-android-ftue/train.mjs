@@ -85,7 +85,9 @@ try{
       stage1:text.includes('İLK SAVAŞ · 1/2'),stage2:text.includes('İLK SAVAŞ · 2/2'),
       won:(()=>{const img=at('#end .afqv[data-kind="win"] .afqv-emb img[alt="ZAFER"]');const legacy=at("#endTitle");return (shown(img)&&img.complete&&img.naturalWidth>0)||(shown(legacy)&&legacy.innerText.trim()==="ZAFER!");})(),
       card,lane:Number.isFinite(laneY)?{x:innerWidth*.39,y:laneY}:null,
-      viewport:[innerWidth,innerHeight]
+      viewport:[innerWidth,innerHeight],
+      pixelRatio:devicePixelRatio,
+      visualViewport:visualViewport?[visualViewport.scale,visualViewport.offsetLeft,visualViewport.offsetTop]:null
     };
   })()`);
   const poll=async(label,ms,predicate)=>{
@@ -96,13 +98,23 @@ try{
     }
     throw Error(label+' not observed; last='+JSON.stringify(x));
   };
-  const screenshot=async(name)=>{
+  const frame=()=>{
     const data=execFileSync('adb',['exec-out','screencap','-p'],{timeout:10000,maxBuffer:16*1024*1024});
     assert.equal(data.subarray(1,4).toString(),'PNG');
-    await writeFile(join(out,name+'-'+width+'.png'),data);
+    return data;
   };
-  const point=(p,v)=>assert(p&&p.x>0&&p.y>0&&p.x<v[0]&&p.y<v[1],'point outside the visible viewport');
-  const touch=(type,p)=>call('Input.dispatchTouchEvent',{type,touchPoints:p?[{x:p.x,y:p.y,id:1}]:[]});
+  const screenshot=async(name)=>writeFile(join(out,name+'-'+width+'.png'),frame());
+  const point=(p,v)=>{
+    const image=frame();
+    assert.equal(image.readUInt32BE(16),+width);
+    assert.equal(image.readUInt32BE(20),360);
+    assert.equal(v.pixelRatio,1,'native input needs one-to-one density');
+    assert.deepEqual(v.viewport,[+width,360]);
+    assert.deepEqual(v.visualViewport,[1,0,0]);
+    assert(p&&p.x>0&&p.y>0&&p.x<v.viewport[0]&&p.y<v.viewport[1],'point outside the visible viewport');
+    return [String(Math.round(p.x)),String(Math.round(p.y))];
+  };
+  const native=(...args)=>execFileSync('adb',['shell','input',...args],{timeout:12000});
   const counts=()=>read(`(() => {
     const p=window.__AFP171Bridge?.getProfile?.();
     return p?{battles:p.battles,wins:p.wins,credits:p.credits,xp:p.xp}:null;
@@ -115,6 +127,7 @@ try{
   evidence.gift=gift;
   evidence.before=await counts();await save();
   assert(evidence.before&&evidence.before.battles===0&&evidence.before.wins===0,'not a fresh guest');
+  await sleep(850); // wait for the actual emulator compositor after the DOM switches
   await screenshot('tutorial-gift');
   if(!gift.giftHit || !evidence.intro.introHit){
     if(variant==='exact' && !gift.insetSupported && !gift.giftHit){
@@ -123,21 +136,16 @@ try{
     }
     throw Error('FTUE control is behind another element: '+JSON.stringify(gift));
   }
-  point(gift.gift,gift.viewport);
-  await touch('touchStart',gift.gift);await touch('touchEnd');
+  native('tap',...point(gift.gift,gift));
   const s=await poll('training, deploy step',35000,s=>s.playing&&s.stage1&&s.card&&s.lane);
   await screenshot('tutorial-training');
-  point(s.card,s.viewport);point(s.lane,s.viewport);
-  evidence.touch={from:s.card,to:s.lane,viewport:s.viewport};await save();
-  await touch('touchStart',s.card);
-  for(let i=1;i<=12;i++){
-    await touch('touchMove',{x:s.card.x+(s.lane.x-s.card.x)*i/12,y:s.card.y+(s.lane.y-s.card.y)*i/12});
-    await sleep(24);
-  }
-  await touch('touchEnd');
+  const from=point(s.card,s),to=point(s.lane,s);
+  evidence.touch={source:'Android input',from,to,viewport:s.viewport};await save();
+  native('swipe',...from,...to,'450');
   await poll('training, unit deployed',15000,s=>s.playing&&s.stage2);
   await screenshot('tutorial-deployed');
   await poll('natural tutorial victory',120000,s=>!s.playing&&s.won);
+  await sleep(850);
   await screenshot('tutorial-victory');
   const end=Date.now()+8000;
   let verdict;

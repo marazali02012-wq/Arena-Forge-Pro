@@ -1,0 +1,75 @@
+{
+  "variant": "fallback",
+  "intro": {
+    "intro": true,
+    "introHit": true,
+    "giftHit": false,
+    "insetSupported": false,
+    "overlay": [
+      0,
+      0,
+      740,
+      360
+    ],
+    "giftLayer": null,
+    "topAtGift": null,
+    "userAgent": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86_64 Build/RSR1.240422.006; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36",
+    "gift": null,
+    "playing": false,
+    "stage1": false,
+    "stage2": false,
+    "won": false,
+    "card": null,
+    "lane": {
+      "x": 288.6,
+      "y": 180
+    },
+    "viewport": [
+      740,
+      360
+    ]
+  },
+  "gift": {
+    "intro": false,
+    "introHit": false,
+    "giftHit": true,
+    "insetSupported": false,
+    "overlay": [
+      0,
+      0,
+      740,
+      360
+    ],
+    "giftLayer": [
+      0,
+      0,
+      740,
+      360
+    ],
+    "topAtGift": "",
+    "userAgent": "Mozilla/5.0 (Linux; Android 11; sdk_gphone_x86_64 Build/RSR1.240422.006; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/83.0.4103.106 Mobile Safari/537.36",
+    "gift": {
+      "x": 369.6640625,
+      "y": 235
+    },
+    "playing": false,
+    "stage1": false,
+    "stage2": false,
+    "won": false,
+    "card": null,
+    "lane": {
+      "x": 288.6,
+      "y": 180
+    },
+    "viewport": [
+      740,
+      360
+    ]
+  },
+  "before": {
+    "battles": 0,
+    "wins": 0,
+    "credits": 250,
+    "xp": 0
+  }
+}
