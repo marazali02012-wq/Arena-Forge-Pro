@@ -1,0 +1,60 @@
+name: V317 B02 isolated PostgreSQL QA
+on:
+  push:
+    branches: [recovery/v317-full-audit]
+    paths:
+      - 'qa/v317-full-audit/b02-trophy-atomic/**'
+      - '.github/workflows/v317-b02-trophy-atomic.yml'
+permissions:
+  contents: read
+jobs:
+  local-postgres:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: local-qa-only
+          POSTGRES_DB: afp_qa
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d afp_qa"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+    env:
+      PGHOST: 127.0.0.1
+      PGPORT: 5432
+      PGUSER: postgres
+      PGPASSWORD: local-qa-only
+      PGDATABASE: afp_qa
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install isolated test schema
+        run: |
+          psql -X -v ON_ERROR_STOP=1 <<'SQL'
+          CREATE ROLE anon NOLOGIN;
+          CREATE ROLE authenticated NOLOGIN;
+          CREATE ROLE service_role NOLOGIN;
+          CREATE SCHEMA auth;
+          CREATE FUNCTION auth.uid() RETURNS uuid LANGUAGE sql STABLE AS 'SELECT NULL::uuid';
+          SQL
+          psql -X -v ON_ERROR_STOP=1 -f sunucu/01_kupa_otorite.sql
+      - name: Build and test atomic settlement candidate
+        run: |
+          python3 qa/v317-full-audit/b02-trophy-atomic/build.py sunucu/01_kupa_otorite.sql /tmp/b02-settle.sql
+          python3 qa/v317-full-audit/b02-trophy-atomic/test.py /tmp/b02-settle.sql
+      - name: Save test results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: b02-postgres-qa
+          path: |
+            before.json
+            after.json
+          if-no-files-found: warn
