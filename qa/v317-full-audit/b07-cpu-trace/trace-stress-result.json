@@ -1,0 +1,265 @@
+{
+  "width": 740,
+  "clock_mark": "I",
+  "observer_long_tasks": 159,
+  "draw_gaps": 175,
+  "top_exclusive_ms": {
+    "observer": {
+      "Commit": 10566.43,
+      "FunctionCall:45742": 2012.29,
+      "UpdateLayoutTree": 1536.12,
+      "Decode Image": 290.9,
+      "unattributed": 254.66,
+      "v8.callFunction": 127.36,
+      "FunctionCall:41005": 109.73,
+      "Layerize": 75.8,
+      "Layout": 68.92,
+      "FunctionCall:40894": 62.99,
+      "FunctionCall:40642": 58.39,
+      "PrePaint": 55.9,
+      "Paint": 46.12,
+      "FunctionCall:37726": 41.03,
+      "FunctionCall:14048": 25.74,
+      "ParseHTML": 21.81,
+      "PaintImage": 21.15,
+      "FunctionCall:watch": 21.13,
+      "HitTest": 19.79,
+      "FireAnimationFrame": 15.93,
+      "FunctionCall:44763": 15.16,
+      "UpdateLayer": 11.14
+    },
+    "draw-gap": {
+      "Commit": 11254.24,
+      "FunctionCall:45742": 2144.45,
+      "UpdateLayoutTree": 1618.13,
+      "unattributed": 844.05,
+      "Decode Image": 290.9,
+      "v8.callFunction": 163.36,
+      "FunctionCall:41005": 118.43,
+      "Layerize": 80.35,
+      "Layout": 76.51,
+      "FunctionCall:40894": 67.86,
+      "PrePaint": 65.36,
+      "FunctionCall:40642": 60.3,
+      "Paint": 45.79,
+      "FunctionCall:37726": 45.06,
+      "FunctionCall:14048": 45.05,
+      "FunctionCall:tick": 39.46,
+      "ParseHTML": 35.5,
+      "HitTest": 32.46,
+      "FunctionCall:53341": 27.06,
+      "FunctionCall:watch": 21.84,
+      "PaintImage": 21.61,
+      "IntersectionObserverController::computeIntersections": 20.25
+    }
+  },
+  "long_tasks": [
+    {
+      "click_ms": 7104.9,
+      "duration_ms": 288,
+      "kind": "observer",
+      "run_tasks": 5,
+      "exclusive_ms": {
+        "Commit": 231.74,
+        "UpdateLayoutTree": 32.04,
+        "FunctionCall:45742": 16.39,
+        "Layout": 1.5,
+        "unattributed": 1.46,
+        "Layerize": 1.07,
+        "FunctionCall:40642": 0.89,
+        "FunctionCall:apply": 0.66,
+        "v8.callFunction": 0.58
+      }
+    },
+    {
+      "click_ms": 7115.6,
+      "duration_ms": 287.2,
+      "kind": "draw-gap",
+      "run_tasks": 22,
+      "exclusive_ms": {
+        "Commit": 232.06,
+        "UpdateLayoutTree": 32.04,
+        "FunctionCall:45742": 11.34,
+        "unattributed": 5.11,
+        "Layout": 1.5,
+        "Layerize": 1.07,
+        "FunctionCall:40642": 0.89,
+        "FunctionCall:apply": 0.66,
+        "v8.callFunction": 0.6
+      }
+    },
+    {
+      "click_ms": 8152.6,
+      "duration_ms": 273.6,
+      "kind": "draw-gap",
+      "run_tasks": 19,
+      "exclusive_ms": {
+        "Commit": 218.08,
+        "UpdateLayoutTree": 30.02,
+        "FunctionCall:45742": 13.45,
+        "unattributed": 2.32,
+        "Layout": 1.87,
+        "Paint": 1.11,
+        "FunctionCall:40642": 1.1,
+        "v8.callFunction": 1.05,
+        "FunctionCall:apply": 0.91
+      }
+    },
+    {
+      "click_ms": 8143.3,
+      "duration_ms": 271,
+      "kind": "observer",
+      "run_tasks": 1,
+      "exclusive_ms": {
+        "Commit": 217.45,
+        "UpdateLayoutTree": 30.02,
+        "FunctionCall:45742": 14.13,
+        "Layout": 1.87,
+        "unattributed": 1.17,
+        "Paint": 1.11,
+        "FunctionCall:40642": 1.1,
+        "ParseHTML": 1.05,
+        "FunctionCall:apply": 0.91
+      }
+    },
+    {
+      "click_ms": 6847.6,
+      "duration_ms": 268.0,
+      "kind": "draw-gap",
+      "run_tasks": 77,
+      "exclusive_ms": {
+        "Commit": 235.36,
+        "FunctionCall:45742": 18.37,
+        "Decode Image": 5.13,
+        "unattributed": 4.62,
+        "FunctionCall:bgTick": 1.11,
+        "UpdateLayoutTree": 1.02,
+        "Layerize": 0.74,
+        "FunctionCall:53529": 0.3,
+        "FunctionCall:installUI": 0.29
+      }
+    },
+    {
+      "click_ms": 13303.5,
+      "duration_ms": 264.3,
+      "kind": "draw-gap",
+      "run_tasks": 20,
+      "exclusive_ms": {
+        "Commit": 187.47,
+        "UpdateLayoutTree": 30.75,
+        "FunctionCall:45742": 17.47,
+        "PaintImage": 6.68,
+        "unattributed": 4.78,
+        "FunctionCall:41005": 2.9,
+        "Layout": 2.56,
+        "PrePaint": 2.38,
+        "FunctionCall:44763": 2.12
+      }
+    },
+    {
+      "click_ms": 13291.7,
+      "duration_ms": 262,
+      "kind": "observer",
+      "run_tasks": 5,
+      "exclusive_ms": {
+        "Commit": 187.46,
+        "UpdateLayoutTree": 30.66,
+        "FunctionCall:45742": 18.77,
+        "PaintImage": 6.68,
+        "FunctionCall:41005": 2.9,
+        "Layout": 2.56,
+        "unattributed": 2.55,
+        "PrePaint": 2.38,
+        "FunctionCall:44763": 2.12
+      }
+    },
+    {
+      "click_ms": 7646.9,
+      "duration_ms": 254.7,
+      "kind": "draw-gap",
+      "run_tasks": 17,
+      "exclusive_ms": {
+        "Commit": 232.46,
+        "FunctionCall:45742": 11.3,
+        "unattributed": 4.82,
+        "UpdateLayoutTree": 1.95,
+        "IntersectionObserverController::computeIntersections": 0.96,
+        "FunctionCall:tick": 0.87,
+        "Paint": 0.84,
+        "v8.callFunction": 0.73,
+        "Layerize": 0.39
+      }
+    },
+    {
+      "click_ms": 6845.5,
+      "duration_ms": 254,
+      "kind": "observer",
+      "run_tasks": 4,
+      "exclusive_ms": {
+        "Commit": 234.62,
+        "FunctionCall:45742": 8.72,
+        "Decode Image": 5.13,
+        "unattributed": 3.18,
+        "UpdateLayoutTree": 1.02,
+        "Layerize": 0.74,
+        "HitTest": 0.14,
+        "Paint": 0.1,
+        "PrePaint": 0.07
+      }
+    },
+    {
+      "click_ms": 7639.0,
+      "duration_ms": 251,
+      "kind": "observer",
+      "run_tasks": 1,
+      "exclusive_ms": {
+        "Commit": 232.45,
+        "FunctionCall:45742": 12.28,
+        "UpdateLayoutTree": 1.95,
+        "unattributed": 1.11,
+        "FireAnimationFrame": 0.94,
+        "Paint": 0.84,
+        "IntersectionObserverController::computeIntersections": 0.77,
+        "Layerize": 0.39,
+        "PrePaint": 0.06
+      }
+    },
+    {
+      "click_ms": 7901.6,
+      "duration_ms": 251.0,
+      "kind": "draw-gap",
+      "run_tasks": 25,
+      "exclusive_ms": {
+        "Commit": 223.54,
+        "FunctionCall:45742": 12.99,
+        "unattributed": 6.65,
+        "UpdateLayoutTree": 2.4,
+        "ParseHTML": 1.05,
+        "FunctionCall:53341": 1.02,
+        "FunctionCall:44763": 0.97,
+        "HitTest": 0.58,
+        "FunctionCall:37726": 0.46
+      }
+    },
+    {
+      "click_ms": 13747.6,
+      "duration_ms": 250,
+      "kind": "observer",
+      "run_tasks": 1,
+      "exclusive_ms": {
+        "Commit": 196.77,
+        "UpdateLayoutTree": 29.89,
+        "FunctionCall:45742": 16.16,
+        "FunctionCall:40642": 1.26,
+        "unattributed": 1.16,
+        "Layout": 1.12,
+        "FunctionCall:MutationObserver.observe.childList": 0.74,
+        "Paint": 0.71,
+        "UpdateLayer": 0.66
+      }
+    }
+  ],
+  "max_draw_gap_ms": 287.2,
+  "draws": 235,
+  "tepe": 14
+}

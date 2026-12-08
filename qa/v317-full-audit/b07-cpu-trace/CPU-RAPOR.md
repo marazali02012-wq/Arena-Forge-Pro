@@ -1,0 +1,8 @@
+# V317 B07 | Takılma profili: motor ve tarayıcı işlem yükünü ayırma
+
+- Dal: recovery/v317-full-audit; önceki baş 04a47c6e87c31c23ae5720309c618cfbf057ee1a. Aday 0dde31cb378ed2854b4117b7c0f2b1490bbdc8c30cfd96a86f2b07e25b8d2bce. Kaynak değişmedi.
+- Chromium DevTools CPU örneklemesi 740/800. Komut ile sayfa saati arasındaki açılış belirsizliği 537/467 ms'di; uzun görev aralığına kesin fonksiyon atama için RED. Bu örnekler yalnız teşhis için saklandı (cpu-condensed.json).
+- Sonra aynı saatten User Timing işaretiyle DevTools zaman çizelgesi eşlendi. 740 px, tam hızda 20 sn: gözlenen 50 ms üstü çizim aralığı 0 (maks. 49.6 ms). İlk B07 çalışmasındaki uzun takılmalar bu koşuda yeniden çıkmadı (trace-unthrottled.json).
+- Aynı senaryo, 740 px ve kontrollü 4× CPU yavaşlatma: 159 uzun görev ve 175 uzun çizim aralığı. En uzun görev 288 ms; bunun yaklaşık 232 ms'si tarayıcının kareyi işleme aşaması (Commit), 32 ms stil ağacı güncellemesi ve 16 ms oyun çağrısı. Diğer büyük kesintide de Commit baskın. En uzun ölçülen çizim aralığı 287.2 ms. Bunlar gerçek telefon ölçümü veya ham sabit FPS hedefi değildir.
+- Kaynakta gözlenen ek iş: 41005 oyun dışı referans resim yenileyicisi, tüm DOM eklemelerini dinliyor ve savaş sırasında da yeniden tarıyor. Stres uzun görevlerinde bu çağrı yaklaşık 110 ms toplam pay aldı. Diğer tarayıcı Commit yükünün tamamının bu işten geldiği kanıtlanmadı.
+- Sıradaki küçük A/B: yalnız menü resim taramasını savaşta beklet, menüye dönüşte yenile; doğrulanmış aynı üç koridor ve HUD görünümüyle eş faaliyet ölçümü yap. Maç kontrolü ve normal telefon testleri açık. Ana, canlı ve Play değiştirilmedi.
