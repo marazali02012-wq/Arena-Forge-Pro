@@ -1,0 +1,6 @@
+# A01 V12 — savaş ve özel yetenek regresyonu
+08.12.2026. Exact V12 HTML SHA256 37d0028fe8cd5e46b3543744b3bd0f8501887968f3066a6040e461743cd014f0 yeniden ölçüldü.
+- Önceki V11 ham kayıtlarına karşı 12 savaş/ölüm senaryosu, 1380 eşli motor adımı; yalnız atlas (132) ve vis (102) farkı, mekanik fark 0. 12 özel yetenek senaryosu, 1680 eşli adım, alan farkı 0. İki takım üç koridor. Son özel yetenek senaryosu ayrı koşuda tamamlandı, 63 hasar, 40 tick tutma, 9 tick drag ve bırakma. İki kayıt grubunda page/draw hatası 0.
+- Paket doğrulayıcısındaki result[k] anahtar hatası result[kind] olarak düzeltildi (önceden rapor özeti bir grubu örtüyordu, assert'ler değil). Arşiv ayrı dizine çıkarıldı ve düzeltilmiş doğrulayıcı paket içindeki V11 referanslarıyla tekrar çalıştırıldı: full ve special iki ayrı sonuç, 3060 eşli adım, 24 senaryo, 0 mekanik fark.
+- V317_A01_V12_Regresyon_Dogrulanmis.zip 8197291 bayt; SHA256 0a61a5bf0266b54357dfd27d0f66e98a605e80f815bc6ddc400fa97ea89be12c; CRC PASS. Binary GitHub'a aktarılmadı. Oyun kaynakları değiştirilmedi.
+- Kontrollü Canvas testi; gerçek doğal maç, WebGL ve fiziksel Android değildir. Tam anatomik ayak teması ve görsel ritim açık; önceki 27->4 referans penceresi 4.98 CSS px. V12 üretim onayı yok, A02 başlanmadı, Play değişmedi.
