@@ -11,7 +11,7 @@ Kullanıcı kararı: GIF/FBX gösterim deneylerini durdur; pürüzlü minyonlar�
 7. C01–C04 yayın ön hazırlığı.
 8. A01–A16 görsel onarım ve ilgili görsel kontroller toplu regresyonla.
 9. B08 tek aday, son cihaz testleri, AAB ve C05 kullanıcı yayın onayı.
-**Sıradaki aktif iş B02.** A01 için yeniden çizim/tekrar test yok. Gerçek üretim sürümü V316 korunur. Reklam/mağaza kapalı; ana dal, Play, canlı servis değiştirilmez. Önceki A/B/C ayrıntıları kabul koşulu olarak korunur, aşağıdaki eski sıra bağlayıcı değildir.
+**Sıradaki aktif iş B04.** B02/B03 yerel geçişleri kapandı; canlı/cihaz/görsel kabul ayrı açık. B04 ilk kayıt: [Kolosus görünürlüğü ve gerçek 2v2 sınırı](b04-kolosus-visibility/RAPOR.md). Dokuz mod ve doğal maçlar açık. A01 için yeniden çizim/tekrar test yok. Gerçek üretim sürümü V316 korunur. Reklam/mağaza kapalı; ana dal, Play, canlı servis değiştirilmez. Önceki A/B/C ayrıntıları kabul koşulu olarak korunur, aşağıdaki eski sıra bağlayıcı değildir.
 
 ## Doğrulanmış başlangıç
 - Dal: recovery/v317-full-audit; denetlenen HEAD 81542fe6db8d5f9d706bdd909c1b93ef8a2847f6. V316 kurtarma tabanı 84ec443cd74ae404b43943601959121bdfb31df3. V316 exact HTML SHA256 28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687.

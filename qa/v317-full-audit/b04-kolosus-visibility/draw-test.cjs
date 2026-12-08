@@ -1,0 +1,20 @@
+const fs=require('node:fs'), vm=require('node:vm'), assert=require('node:assert/strict');
+const src=fs.readFileSync(process.argv[2],'utf8');
+const a=src.indexOf(' const drawWithColossus=draw;'), b=src.indexOf(' const timeoutWithColossus=resolveMatchTimeout;',a);
+assert(a>=0&&b>a&&b-a<7000);
+const counts={atlas:0,diamond:0,base:0,bars:0,text:0,saves:0,restores:0};
+const atlas={naturalWidth:1776,naturalHeight:886};
+const f=()=>{};
+const box={W:740,H:360,elapsed:1.2,playing:true,gameMode:'duel',c:{modeId:'colossus'},window:{__AFPColossusState:{x:.5,hp:560,maxHp:1000,owner:null,control:0,score:{ally:2,enemy:1}}},draw:()=>{counts.base++;return 42},laneY:()=>150,clamp:(n,a,b)=>Math.max(a,Math.min(b,n)),afpColossusAtlasImageV36074:()=>atlas,afp286AtlasBases:()=>[410,410,410,410,410,410,410,410],
+  ctx:{beginPath:f,arc:f,fill:f,stroke:f,moveTo(){counts.diamond++},lineTo:f,closePath:f,fillRect(){counts.bars++},fillText(){counts.text++},save(){counts.saves++},restore(){counts.restores++},drawImage(im,...r){assert.equal(im,atlas);assert.equal(r.length,8);assert(r[5]>0&&r[5]+r[7]<=150);counts.atlas++}}};
+box.onlineCtx=()=>box.c;
+vm.runInNewContext(src.slice(a,b),box);
+const state=JSON.stringify(box.window.__AFPColossusState);
+assert.equal(box.draw(),42); assert.equal(counts.bars,4); assert.equal(counts.text,1); assert.equal(JSON.stringify(box.window.__AFPColossusState),state);
+console.log('Objective, asset ready:',JSON.stringify(counts));
+assert.equal(counts.atlas,1,'existing boss atlas never used by the objective renderer');
+assert.equal(counts.diamond,0);assert.equal(counts.saves,counts.restores);
+box.afpColossusAtlasImageV36074=()=>null; box.draw();assert.equal(counts.atlas,1);assert.equal(counts.diamond,1);assert.equal(counts.text,2);
+box.c.modeId='arena';box.draw();assert.equal(counts.base,3);assert.equal(counts.text,2);
+box.c.modeId='colossus';box.gameMode='boss';box.draw();assert.equal(counts.base,4);assert.equal(counts.text,2);
+console.log('Fallback, Arena and solo boss draw isolation PASS');
