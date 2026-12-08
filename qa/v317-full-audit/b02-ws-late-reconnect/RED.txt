@@ -1,0 +1,20 @@
+[matchmaking] rejected: rejoin_not_available
+✖ uçtan uca: flags, kupa yetkisi AÇIK (14982.749235ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 0
+ℹ fail 1
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 15111.163525
+
+✖ failing tests:
+
+test at test/late-reconnect.test.js:42:3
+✖ uçtan uca: flags, kupa yetkisi AÇIK (14982.749235ms)
+  Error: timeout waiting rejoin_ok got server_error
+      at Object.wait (/tmp/afp-isolated-b02-2008/test/late-reconnect.test.js:51:208)
+      at async TestContext.<anonymous> (/tmp/afp-isolated-b02-2008/test/late-reconnect.test.js:84:19)
+      at async Test.run (node:internal/test_runner/test:1409:7)
+      at async startSubtestAfterBootstrap (node:internal/test_runner/harness:387:3)
