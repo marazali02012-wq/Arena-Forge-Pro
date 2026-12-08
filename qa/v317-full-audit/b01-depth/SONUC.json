@@ -1,0 +1,158 @@
+[
+  {
+    "fixture": "final-layer",
+    "mode": "2d",
+    "case": "front",
+    "frames": 28,
+    "reordered": [],
+    "mid_old": [
+      "canvas"
+    ],
+    "mid_new": [
+      "canvas"
+    ],
+    "hp_levels_equal": true,
+    "world_x_and_lane_equal": true,
+    "both_sizes_equal": true
+  },
+  {
+    "fixture": "final-layer",
+    "mode": "2d",
+    "case": "back",
+    "frames": 28,
+    "reordered": [],
+    "mid_old": [
+      "canvas"
+    ],
+    "mid_new": [
+      "canvas"
+    ],
+    "hp_levels_equal": true,
+    "world_x_and_lane_equal": true,
+    "both_sizes_equal": true
+  },
+  {
+    "fixture": "final-layer",
+    "mode": "gl",
+    "case": "front",
+    "frames": 28,
+    "reordered": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "mid_old": [
+      "canvas",
+      "webgl"
+    ],
+    "mid_new": [
+      "webgl",
+      "canvas"
+    ],
+    "hp_levels_equal": true,
+    "world_x_and_lane_equal": true,
+    "both_sizes_equal": true
+  },
+  {
+    "fixture": "final-layer",
+    "mode": "gl",
+    "case": "back",
+    "frames": 28,
+    "reordered": [],
+    "mid_old": [
+      "canvas",
+      "webgl"
+    ],
+    "mid_new": [
+      "canvas",
+      "webgl"
+    ],
+    "hp_levels_equal": true,
+    "world_x_and_lane_equal": true,
+    "both_sizes_equal": true
+  },
+  {
+    "fixture": "mirror-layer",
+    "mode": "2d",
+    "case": "front",
+    "frames": 15,
+    "reordered": [],
+    "mid_old": [
+      "canvas"
+    ],
+    "mid_new": [
+      "canvas"
+    ],
+    "hp_levels_equal": true,
+    "world_x_and_lane_equal": true,
+    "both_sizes_equal": true
+  },
+  {
+    "fixture": "mirror-layer",
+    "mode": "2d",
+    "case": "back",
+    "frames": 15,
+    "reordered": [],
+    "mid_old": [
+      "canvas"
+    ],
+    "mid_new": [
+      "canvas"
+    ],
+    "hp_levels_equal": true,
+    "world_x_and_lane_equal": true,
+    "both_sizes_equal": true
+  },
+  {
+    "fixture": "mirror-layer",
+    "mode": "gl",
+    "case": "front",
+    "frames": 15,
+    "reordered": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "mid_old": [
+      "canvas",
+      "webgl"
+    ],
+    "mid_new": [
+      "webgl",
+      "canvas"
+    ],
+    "hp_levels_equal": true,
+    "world_x_and_lane_equal": true,
+    "both_sizes_equal": true
+  },
+  {
+    "fixture": "mirror-layer",
+    "mode": "gl",
+    "case": "back",
+    "frames": 15,
+    "reordered": [],
+    "mid_old": [
+      "canvas",
+      "webgl"
+    ],
+    "mid_new": [
+      "canvas",
+      "webgl"
+    ],
+    "hp_levels_equal": true,
+    "world_x_and_lane_equal": true,
+    "both_sizes_equal": true
+  }
+]
