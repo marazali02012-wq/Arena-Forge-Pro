@@ -1,0 +1,62 @@
+{
+  "hits": [
+    {
+      "width": 740,
+      "team": "ally",
+      "lane": 1,
+      "hitAt": 11.68,
+      "damage": 72,
+      "recoveryFrames": 8,
+      "opposingHit": false,
+      "hurtPeak": 0.0814
+    },
+    {
+      "width": 740,
+      "team": "enemy",
+      "lane": 2,
+      "hitAt": 11.68,
+      "damage": 72,
+      "recoveryFrames": 8,
+      "opposingHit": true,
+      "hurtPeak": 0.0814
+    },
+    {
+      "width": 800,
+      "team": "ally",
+      "lane": 1,
+      "hitAt": 11.68,
+      "damage": 72,
+      "recoveryFrames": 8,
+      "opposingHit": false,
+      "hurtPeak": 0.0814
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "lane": 2,
+      "hitAt": 11.68,
+      "damage": 72,
+      "recoveryFrames": 8,
+      "opposingHit": true,
+      "hurtPeak": 0.0814
+    }
+  ],
+  "graves": [
+    {
+      "width": 740,
+      "lane": 1,
+      "team": "enemy",
+      "x": 0.464096,
+      "graveSeconds": 2.44,
+      "nonGraveCorpses": 0
+    },
+    {
+      "width": 800,
+      "lane": 2,
+      "team": "ally",
+      "x": 0.535904,
+      "graveSeconds": 2.44,
+      "nonGraveCorpses": 0
+    }
+  ]
+}
