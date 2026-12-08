@@ -22,7 +22,15 @@ def validate(a, b):
         require(min(r['hp'] for r in rows) < rows[0]['hp'], 'no received damage')
         require(min(r['enemyHp'] for r in rows) < rows[0]['enemyHp'], 'no inflicted damage')
         require(any(f[0] == 'lib' for r in rows for f in r['effects']), 'no special effect')
-        require(any(r['quake'] for r in rows), 'no quake event')
+        # The transient quake queue is empty after resolution in this fixture.
+        # Require a real resolved special hit, not queue presence or a label.
+        impacts = [i for i, (prev, cur) in enumerate(zip(rows, rows[1:]), 1)
+                   if cur['phase'] == 3 and cur['enemyHp'] < prev['enemyHp']
+                   and cur['enemyStun'] > cur['t'] and cur['enemyStun'] > prev['enemyStun']
+                   and cur['enemyX'] != prev['enemyX'] and cur['hits'] == prev['hits']
+                   and any(f[0] == 'lib' for f in cur['effects'])
+                   and any(f[0] == 'ability_result' and f[4] == 702 for f in cur['effects'])]
+        require(bool(impacts), 'no resolved special hit with damage, stun and displacement')
     for i, (u, v) in enumerate(zip(a, b)):
         require(all(u[k] == v[k] for k in KEYS), f'mechanics mismatch at frame {i}')
     return {'frames': 113, 'final_hp': a[-1]['hp'], 'final_enemy_hp': a[-1]['enemyHp'], 'normal_hits': a[-1]['hits'], 'equal_fields': KEYS}
