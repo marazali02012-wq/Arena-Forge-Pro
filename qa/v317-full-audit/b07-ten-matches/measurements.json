@@ -1,0 +1,194 @@
+{
+  "740": {
+    "sha256": "12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc",
+    "menu_samples": [
+      {
+        "name": "menu-1-after-gc",
+        "rss_mib": 626.42,
+        "js_mib": 62.72,
+        "dom": {
+          "documents": 1,
+          "nodes": 8562,
+          "jsEventListeners": 805
+        }
+      }
+    ],
+    "battle_samples": [
+      {
+        "seconds": 40.25,
+        "drags": 9,
+        "peak_units": 12,
+        "wave_transitions": 1
+      }
+    ],
+    "page_errors": []
+  },
+  "800": {
+    "sha256": "12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc",
+    "menu_samples": [
+      {
+        "name": "menu-1-after-gc",
+        "rss_mib": 609.15,
+        "js_mib": 62.93,
+        "dom": {
+          "documents": 1,
+          "nodes": 8562,
+          "jsEventListeners": 807
+        }
+      },
+      {
+        "name": "menu-2-after-gc",
+        "rss_mib": 619.94,
+        "js_mib": 62.76,
+        "dom": {
+          "documents": 1,
+          "nodes": 8560,
+          "jsEventListeners": 810
+        }
+      },
+      {
+        "name": "menu-3-after-gc",
+        "rss_mib": 635.59,
+        "js_mib": 62.91,
+        "dom": {
+          "documents": 1,
+          "nodes": 8553,
+          "jsEventListeners": 809
+        }
+      },
+      {
+        "name": "menu-4-after-gc",
+        "rss_mib": 645.67,
+        "js_mib": 62.94,
+        "dom": {
+          "documents": 1,
+          "nodes": 8563,
+          "jsEventListeners": 816
+        }
+      },
+      {
+        "name": "menu-5-after-gc",
+        "rss_mib": 657.13,
+        "js_mib": 63.25,
+        "dom": {
+          "documents": 1,
+          "nodes": 8564,
+          "jsEventListeners": 816
+        }
+      },
+      {
+        "name": "menu-6-after-gc",
+        "rss_mib": 675.91,
+        "js_mib": 63.32,
+        "dom": {
+          "documents": 1,
+          "nodes": 8564,
+          "jsEventListeners": 816
+        }
+      },
+      {
+        "name": "menu-7-after-gc",
+        "rss_mib": 684.4,
+        "js_mib": 63.31,
+        "dom": {
+          "documents": 1,
+          "nodes": 8564,
+          "jsEventListeners": 816
+        }
+      },
+      {
+        "name": "menu-8-after-gc",
+        "rss_mib": 699.32,
+        "js_mib": 63.48,
+        "dom": {
+          "documents": 1,
+          "nodes": 8557,
+          "jsEventListeners": 815
+        }
+      },
+      {
+        "name": "menu-9-after-gc",
+        "rss_mib": 715.54,
+        "js_mib": 63.52,
+        "dom": {
+          "documents": 1,
+          "nodes": 8570,
+          "jsEventListeners": 819
+        }
+      },
+      {
+        "name": "menu-10-after-gc",
+        "rss_mib": 722.66,
+        "js_mib": 63.4,
+        "dom": {
+          "documents": 1,
+          "nodes": 8564,
+          "jsEventListeners": 816
+        }
+      }
+    ],
+    "battle_samples": [
+      {
+        "seconds": 38.15,
+        "drags": 8,
+        "peak_units": 12,
+        "wave_transitions": 1
+      },
+      {
+        "seconds": 16.57,
+        "drags": 5,
+        "peak_units": 7,
+        "wave_transitions": 0
+      },
+      {
+        "seconds": 16.28,
+        "drags": 4,
+        "peak_units": 9,
+        "wave_transitions": 0
+      },
+      {
+        "seconds": 16.35,
+        "drags": 4,
+        "peak_units": 7,
+        "wave_transitions": 0
+      },
+      {
+        "seconds": 16.18,
+        "drags": 4,
+        "peak_units": 8,
+        "wave_transitions": 0
+      },
+      {
+        "seconds": 16.2,
+        "drags": 4,
+        "peak_units": 9,
+        "wave_transitions": 0
+      },
+      {
+        "seconds": 16.49,
+        "drags": 5,
+        "peak_units": 9,
+        "wave_transitions": 0
+      },
+      {
+        "seconds": 16.07,
+        "drags": 4,
+        "peak_units": 9,
+        "wave_transitions": 0
+      },
+      {
+        "seconds": 16.23,
+        "drags": 4,
+        "peak_units": 9,
+        "wave_transitions": 0
+      },
+      {
+        "seconds": 16.38,
+        "drags": 4,
+        "peak_units": 8,
+        "wave_transitions": 0
+      }
+    ],
+    "page_errors": []
+  }
+}
