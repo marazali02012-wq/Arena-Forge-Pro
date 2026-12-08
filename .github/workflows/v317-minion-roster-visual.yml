@@ -1,0 +1,84 @@
+name: V317 all 59 minion visual inventory
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-minion-roster-visual.yml', 'qa/v317-full-audit/minion-roster-visual.cjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  roster:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct exact V316 baseline without candidate integration
+        shell: bash
+        run: |
+          set -euo pipefail
+          w="$RUNNER_TEMP/roster"
+          mkdir -p "$w" evidence
+          bash packaging/v315-play/reconstruct.sh "$w/reconstruct"
+          python3 qa/v315-entry/apply.py app/src/main/assets/www/index.html "$w/field.html"
+          python3 qa/v315-grave-hit/apply.py "$w/field.html" app/src/main/assets/www/index.html
+          cp app/src/main/assets/www/index.html "$w/315.html"
+          python3 tools/set-version.py 316
+          python3 packaging/v316-play/verify-html.py "$w/315.html" app/src/main/assets/www/index.html
+          cp app/src/main/assets/www/index.html "$w/316.html"
+          echo "28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687  $w/316.html" | sha256sum -c
+          sha256sum "$w/316.html" > evidence/html-sha256.txt
+      - name: Capture actual renderer from controlled idle, walk and hit scenarios
+        shell: bash
+        run: |
+          set -euo pipefail
+          npm install --no-fund --no-audit --prefix "$RUNNER_TEMP/pw" playwright@1.62.1
+          export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+          node --check qa/v317-full-audit/minion-roster-visual.cjs
+          node qa/v317-full-audit/minion-roster-visual.cjs "$RUNNER_TEMP/roster/316.html" evidence
+      - name: Build unscaled contact sheets for manual review
+        if: always()
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -f evidence/results.json
+          python3 -m venv "$RUNNER_TEMP/roster-py"
+          "$RUNNER_TEMP/roster-py/bin/pip" install pillow
+          "$RUNNER_TEMP/roster-py/bin/python" - <<'PY'
+          from PIL import Image,ImageDraw
+          from pathlib import Path
+          import json,math
+          d=Path('evidence')
+          data=json.loads((d/'results.json').read_text())
+          for team in ('ally','enemy'):
+              rows=[r for r in data['results'] if r['team']==team]
+              for start in range(0,len(rows),8):
+                  batch=rows[start:start+8]
+                  sheet=Image.new('RGB',(800,200*len(batch)),(25,27,32))
+                  draw=ImageDraw.Draw(sheet)
+                  for i,r in enumerate(batch):
+                      draw.text((4,i*200+2),r['type']+' / '+team,fill='white')
+                      for j,f in enumerate(r['frames']):
+                          v=f['pose'].get('vis')
+                          if not v or not all(isinstance(v.get(k),(int,float)) and math.isfinite(v[k]) for k in ('x','y')): continue
+                          im=Image.open(d/f['file']).convert('RGB')
+                          x=round(v['x']-100);y=round(v['y']-150)
+                          crop=im.crop((x,y,x+200,y+175))
+                          sheet.paste(crop,(200*j,i*200+18))
+                          draw.text((200*j+3,i*200+184),f['label'],fill='white')
+                  sheet.save(d/f'contact-{team}-{start//8+1:02d}.png')
+          print('Rows captured:',len(data['results']))
+          print('Manual visual acceptance still pending; screenshots do not certify quality.')
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-minion-roster-visual
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 14
