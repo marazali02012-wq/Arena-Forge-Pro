@@ -1,0 +1,18 @@
+{
+  "front": {
+    "olderShown": [],
+    "candidateShown": [],
+    "size_position_hp_equal": true
+  },
+  "back": {
+    "olderShown": [],
+    "candidateShown": [
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "size_position_hp_equal": true
+  }
+}
