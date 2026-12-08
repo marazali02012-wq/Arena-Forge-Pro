@@ -1,0 +1,52 @@
+{
+  "normal": [
+    {
+      "width": 740,
+      "side": "ally",
+      "launch": 10.6,
+      "resolution": 10.76,
+      "flightMs": 160,
+      "damage": 72,
+      "incomingDamageAfterLaunch": 0
+    },
+    {
+      "width": 740,
+      "side": "enemy",
+      "launch": 10.6,
+      "resolution": 10.76,
+      "flightMs": 160,
+      "damage": 72,
+      "incomingDamageAfterLaunch": 23
+    },
+    {
+      "width": 800,
+      "side": "ally",
+      "launch": 10.6,
+      "resolution": 10.76,
+      "flightMs": 160,
+      "damage": 72,
+      "incomingDamageAfterLaunch": 0
+    },
+    {
+      "width": 800,
+      "side": "enemy",
+      "launch": 10.6,
+      "resolution": 10.76,
+      "flightMs": 160,
+      "damage": 72,
+      "incomingDamageAfterLaunch": 23
+    }
+  ],
+  "targetLost": [
+    {
+      "width": 740,
+      "extraDamage": 0,
+      "graveCount": 1
+    },
+    {
+      "width": 800,
+      "extraDamage": 0,
+      "graveCount": 1
+    }
+  ]
+}
