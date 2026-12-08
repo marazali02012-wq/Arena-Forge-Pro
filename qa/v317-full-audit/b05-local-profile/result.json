@@ -1,0 +1,181 @@
+{
+  "sha256": "7897faa621ea22cabbeb1c8410ca0650a975fefd79616cad02ee1e02afaa47d0",
+  "rows": [
+    {
+      "width": 740,
+      "case": "guest-initial",
+      "active": "guest",
+      "credits": 917,
+      "level": 8,
+      "pass": true
+    },
+    {
+      "width": 740,
+      "case": "new-a-no-copy",
+      "active": "test-a",
+      "credits": 250,
+      "level": 1,
+      "pass": true
+    },
+    {
+      "width": 740,
+      "case": "a-reopen",
+      "active": "test-a",
+      "credits": 351,
+      "level": 3,
+      "pass": true
+    },
+    {
+      "width": 740,
+      "case": "guest-after-a",
+      "active": "guest",
+      "credits": 917,
+      "level": 8,
+      "pass": true
+    },
+    {
+      "width": 740,
+      "case": "new-b-no-copy",
+      "active": "test-b",
+      "credits": 250,
+      "level": 1,
+      "pass": true
+    },
+    {
+      "width": 740,
+      "case": "guest-after-b",
+      "active": "guest",
+      "credits": 917,
+      "level": 8,
+      "pass": true
+    },
+    {
+      "width": 740,
+      "case": "returning-a",
+      "active": "test-a",
+      "credits": 351,
+      "level": 3,
+      "pass": true
+    },
+    {
+      "width": 740,
+      "case": "returning-b",
+      "active": "test-b",
+      "credits": 453,
+      "level": 4,
+      "pass": true
+    },
+    {
+      "width": 740,
+      "case": "recover-b-own-slot",
+      "active": "test-b",
+      "credits": 453,
+      "level": 4,
+      "pass": true
+    },
+    {
+      "width": 740,
+      "case": "explicit-guest-copy",
+      "active": "test-c",
+      "credits": 917,
+      "level": 8,
+      "pass": true
+    },
+    {
+      "width": 740,
+      "case": "guest-unchanged-after-copy",
+      "active": "guest",
+      "credits": 917,
+      "level": 8,
+      "pass": true
+    },
+    {
+      "width": 800,
+      "case": "guest-initial",
+      "active": "guest",
+      "credits": 917,
+      "level": 8,
+      "pass": true
+    },
+    {
+      "width": 800,
+      "case": "new-a-no-copy",
+      "active": "test-a",
+      "credits": 250,
+      "level": 1,
+      "pass": true
+    },
+    {
+      "width": 800,
+      "case": "a-reopen",
+      "active": "test-a",
+      "credits": 351,
+      "level": 3,
+      "pass": true
+    },
+    {
+      "width": 800,
+      "case": "guest-after-a",
+      "active": "guest",
+      "credits": 917,
+      "level": 8,
+      "pass": true
+    },
+    {
+      "width": 800,
+      "case": "new-b-no-copy",
+      "active": "test-b",
+      "credits": 250,
+      "level": 1,
+      "pass": true
+    },
+    {
+      "width": 800,
+      "case": "guest-after-b",
+      "active": "guest",
+      "credits": 917,
+      "level": 8,
+      "pass": true
+    },
+    {
+      "width": 800,
+      "case": "returning-a",
+      "active": "test-a",
+      "credits": 351,
+      "level": 3,
+      "pass": true
+    },
+    {
+      "width": 800,
+      "case": "returning-b",
+      "active": "test-b",
+      "credits": 453,
+      "level": 4,
+      "pass": true
+    },
+    {
+      "width": 800,
+      "case": "recover-b-own-slot",
+      "active": "test-b",
+      "credits": 453,
+      "level": 4,
+      "pass": true
+    },
+    {
+      "width": 800,
+      "case": "explicit-guest-copy",
+      "active": "test-c",
+      "credits": 917,
+      "level": 8,
+      "pass": true
+    },
+    {
+      "width": 800,
+      "case": "guest-unchanged-after-copy",
+      "active": "guest",
+      "credits": 917,
+      "level": 8,
+      "pass": true
+    }
+  ]
+}
