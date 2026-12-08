@@ -1,0 +1,1254 @@
+[
+  {
+    "width": 740,
+    "method": "default",
+    "sha256": "12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc",
+    "samples": [
+      {
+        "name": "menu-cold",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 470875,
+            "Pss_Anon": 328460,
+            "Pss_File": 62546,
+            "Pss_Shmem": 79868,
+            "Shared_Dirty": 15460,
+            "Private_Clean": 46432,
+            "Private_Dirty": 400600,
+            "Anonymous": 331796
+          },
+          "GPU": {
+            "Pss": 30461,
+            "Pss_Anon": 8782,
+            "Pss_File": 17340,
+            "Pss_Shmem": 4338,
+            "Shared_Dirty": 15204,
+            "Private_Clean": 8548,
+            "Private_Dirty": 5520,
+            "Anonymous": 12168
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 88368,
+          "renderer": 517424,
+          "GPU": 66388,
+          "network.mojom.NetworkService": 60540,
+          "audio.mojom.AudioService": 51952
+        },
+        "playing": false
+      },
+      {
+        "name": "match-1-mid",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 89452,
+          "renderer": 642908,
+          "GPU": 69932,
+          "network.mojom.NetworkService": 60540,
+          "audio.mojom.AudioService": 52020
+        },
+        "playing": true
+      },
+      {
+        "name": "match-1-end",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 89296,
+          "renderer": 628936,
+          "GPU": 70044,
+          "network.mojom.NetworkService": 60540,
+          "audio.mojom.AudioService": 52028
+        },
+        "playing": true
+      },
+      {
+        "name": "menu-1-natural",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90860,
+          "renderer": 624068,
+          "GPU": 74468,
+          "network.mojom.NetworkService": 60540,
+          "audio.mojom.AudioService": 52028
+        },
+        "playing": false
+      },
+      {
+        "name": "menu-1-after-gc",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 550962,
+            "Pss_Anon": 367806,
+            "Pss_File": 63709,
+            "Pss_Shmem": 119446,
+            "Shared_Dirty": 20428,
+            "Private_Clean": 47220,
+            "Private_Dirty": 477040,
+            "Anonymous": 371140
+          },
+          "GPU": {
+            "Pss": 34431,
+            "Pss_Anon": 9214,
+            "Pss_File": 18406,
+            "Pss_Shmem": 6810,
+            "Shared_Dirty": 20148,
+            "Private_Clean": 8972,
+            "Private_Dirty": 5952,
+            "Anonymous": 12600
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90800,
+          "renderer": 601068,
+          "GPU": 74324,
+          "network.mojom.NetworkService": 60540,
+          "audio.mojom.AudioService": 52028
+        },
+        "playing": false
+      },
+      {
+        "name": "match-2-mid",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90776,
+          "renderer": 671104,
+          "GPU": 74200,
+          "network.mojom.NetworkService": 60604,
+          "audio.mojom.AudioService": 52028
+        },
+        "playing": true
+      },
+      {
+        "name": "match-2-end",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90780,
+          "renderer": 665344,
+          "GPU": 73864,
+          "network.mojom.NetworkService": 60604,
+          "audio.mojom.AudioService": 52284
+        },
+        "playing": true
+      },
+      {
+        "name": "menu-2-natural",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90876,
+          "renderer": 681376,
+          "GPU": 76684,
+          "network.mojom.NetworkService": 60604,
+          "audio.mojom.AudioService": 52284
+        },
+        "playing": false
+      },
+      {
+        "name": "menu-2-after-gc",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 584834,
+            "Pss_Anon": 378638,
+            "Pss_File": 63723,
+            "Pss_Shmem": 142472,
+            "Shared_Dirty": 22632,
+            "Private_Clean": 47228,
+            "Private_Dirty": 509796,
+            "Anonymous": 381972
+          },
+          "GPU": {
+            "Pss": 35683,
+            "Pss_Anon": 9198,
+            "Pss_File": 18390,
+            "Pss_Shmem": 8094,
+            "Shared_Dirty": 22332,
+            "Private_Clean": 8972,
+            "Private_Dirty": 6128,
+            "Anonymous": 12584
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90876,
+          "renderer": 636124,
+          "GPU": 76684,
+          "network.mojom.NetworkService": 60604,
+          "audio.mojom.AudioService": 52284
+        },
+        "playing": false
+      },
+      {
+        "name": "match-3-mid",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90872,
+          "renderer": 727296,
+          "GPU": 73712,
+          "network.mojom.NetworkService": 60604,
+          "audio.mojom.AudioService": 52284
+        },
+        "playing": true
+      },
+      {
+        "name": "match-3-end",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90360,
+          "renderer": 738752,
+          "GPU": 73704,
+          "network.mojom.NetworkService": 60604,
+          "audio.mojom.AudioService": 52284
+        },
+        "playing": true
+      },
+      {
+        "name": "menu-3-natural",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90516,
+          "renderer": 673612,
+          "GPU": 76708,
+          "network.mojom.NetworkService": 60544,
+          "audio.mojom.AudioService": 52284
+        },
+        "playing": false
+      },
+      {
+        "name": "menu-3-after-gc",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 599029,
+            "Pss_Anon": 374396,
+            "Pss_File": 63686,
+            "Pss_Shmem": 160946,
+            "Shared_Dirty": 22240,
+            "Private_Clean": 47176,
+            "Private_Dirty": 524224,
+            "Anonymous": 377720
+          },
+          "GPU": {
+            "Pss": 35791,
+            "Pss_Anon": 8984,
+            "Pss_File": 18460,
+            "Pss_Shmem": 8346,
+            "Shared_Dirty": 21920,
+            "Private_Clean": 8984,
+            "Private_Dirty": 6372,
+            "Anonymous": 12360
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90476,
+          "renderer": 650160,
+          "GPU": 76708,
+          "network.mojom.NetworkService": 60544,
+          "audio.mojom.AudioService": 52284
+        },
+        "playing": false
+      },
+      {
+        "name": "before-pressure",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 588332,
+            "Pss_Anon": 366852,
+            "Pss_File": 63541,
+            "Pss_Shmem": 157938,
+            "Shared_Dirty": 18856,
+            "Private_Clean": 47072,
+            "Private_Dirty": 515364,
+            "Anonymous": 370176
+          },
+          "GPU": {
+            "Pss": 33169,
+            "Pss_Anon": 8720,
+            "Pss_File": 18434,
+            "Pss_Shmem": 6014,
+            "Shared_Dirty": 18536,
+            "Private_Clean": 8984,
+            "Private_Dirty": 5468,
+            "Anonymous": 12096
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90288,
+          "renderer": 637764,
+          "GPU": 72396,
+          "network.mojom.NetworkService": 60536,
+          "audio.mojom.AudioService": 52512
+        },
+        "playing": false
+      },
+      {
+        "name": "after-pressure",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 435687,
+            "Pss_Anon": 365952,
+            "Pss_File": 63498,
+            "Pss_Shmem": 6236,
+            "Shared_Dirty": 17612,
+            "Private_Clean": 47004,
+            "Private_Dirty": 363384,
+            "Anonymous": 369276
+          },
+          "GPU": {
+            "Pss": 32727,
+            "Pss_Anon": 8688,
+            "Pss_File": 18570,
+            "Pss_Shmem": 5468,
+            "Shared_Dirty": 17444,
+            "Private_Clean": 9028,
+            "Private_Dirty": 5436,
+            "Anonymous": 12064
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90328,
+          "renderer": 484540,
+          "GPU": 71528,
+          "network.mojom.NetworkService": 60664,
+          "audio.mojom.AudioService": 52512
+        },
+        "playing": false
+      }
+    ]
+  },
+  {
+    "width": 740,
+    "method": "software",
+    "sha256": "12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc",
+    "samples": [
+      {
+        "name": "menu-cold",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 469600,
+            "Pss_Anon": 326582,
+            "Pss_File": 63010,
+            "Pss_Shmem": 80008,
+            "Shared_Dirty": 15376,
+            "Private_Clean": 47164,
+            "Private_Dirty": 398904,
+            "Anonymous": 329916
+          },
+          "GPU": {
+            "Pss": 30258,
+            "Pss_Anon": 8744,
+            "Pss_File": 17243,
+            "Pss_Shmem": 4270,
+            "Shared_Dirty": 15128,
+            "Private_Clean": 8332,
+            "Private_Dirty": 5452,
+            "Anonymous": 12132
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 88000,
+          "renderer": 515832,
+          "GPU": 65924,
+          "network.mojom.NetworkService": 60460,
+          "audio.mojom.AudioService": 52408
+        },
+        "playing": false
+      },
+      {
+        "name": "match-1-mid",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 88952,
+          "renderer": 628680,
+          "GPU": 70280,
+          "network.mojom.NetworkService": 60460,
+          "audio.mojom.AudioService": 52408
+        },
+        "playing": true
+      },
+      {
+        "name": "match-1-end",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 88924,
+          "renderer": 672988,
+          "GPU": 70420,
+          "network.mojom.NetworkService": 60460,
+          "audio.mojom.AudioService": 52556
+        },
+        "playing": true
+      },
+      {
+        "name": "menu-1-natural",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90408,
+          "renderer": 619784,
+          "GPU": 74512,
+          "network.mojom.NetworkService": 60460,
+          "audio.mojom.AudioService": 52556
+        },
+        "playing": false
+      },
+      {
+        "name": "menu-1-after-gc",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 546106,
+            "Pss_Anon": 365282,
+            "Pss_File": 64074,
+            "Pss_Shmem": 116750,
+            "Shared_Dirty": 20556,
+            "Private_Clean": 47996,
+            "Private_Dirty": 471756,
+            "Anonymous": 368616
+          },
+          "GPU": {
+            "Pss": 34448,
+            "Pss_Anon": 9194,
+            "Pss_File": 18417,
+            "Pss_Shmem": 6836,
+            "Shared_Dirty": 20256,
+            "Private_Clean": 8828,
+            "Private_Dirty": 5904,
+            "Anonymous": 12580
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90404,
+          "renderer": 595844,
+          "GPU": 74512,
+          "network.mojom.NetworkService": 60460,
+          "audio.mojom.AudioService": 52556
+        },
+        "playing": false
+      },
+      {
+        "name": "match-2-mid",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90784,
+          "renderer": 652768,
+          "GPU": 71536,
+          "network.mojom.NetworkService": 60524,
+          "audio.mojom.AudioService": 52556
+        },
+        "playing": true
+      },
+      {
+        "name": "match-2-end",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90476,
+          "renderer": 706024,
+          "GPU": 71424,
+          "network.mojom.NetworkService": 60524,
+          "audio.mojom.AudioService": 52624
+        },
+        "playing": true
+      },
+      {
+        "name": "menu-2-natural",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90480,
+          "renderer": 669048,
+          "GPU": 74036,
+          "network.mojom.NetworkService": 60524,
+          "audio.mojom.AudioService": 52624
+        },
+        "playing": false
+      },
+      {
+        "name": "menu-2-after-gc",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 588626,
+            "Pss_Anon": 380086,
+            "Pss_File": 64073,
+            "Pss_Shmem": 144466,
+            "Shared_Dirty": 20132,
+            "Private_Clean": 48004,
+            "Private_Dirty": 514488,
+            "Anonymous": 383420
+          },
+          "GPU": {
+            "Pss": 34195,
+            "Pss_Anon": 9170,
+            "Pss_File": 18414,
+            "Pss_Shmem": 6610,
+            "Shared_Dirty": 19804,
+            "Private_Clean": 8828,
+            "Private_Dirty": 5880,
+            "Anonymous": 12556
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90664,
+          "renderer": 638184,
+          "GPU": 74036,
+          "network.mojom.NetworkService": 60524,
+          "audio.mojom.AudioService": 52624
+        },
+        "playing": false
+      },
+      {
+        "name": "match-3-mid",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90508,
+          "renderer": 708996,
+          "GPU": 71952,
+          "network.mojom.NetworkService": 60524,
+          "audio.mojom.AudioService": 52624
+        },
+        "playing": true
+      },
+      {
+        "name": "match-3-end",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90208,
+          "renderer": 729732,
+          "GPU": 71560,
+          "network.mojom.NetworkService": 60468,
+          "audio.mojom.AudioService": 52624
+        },
+        "playing": true
+      },
+      {
+        "name": "menu-3-natural",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90636,
+          "renderer": 749760,
+          "GPU": 74408,
+          "network.mojom.NetworkService": 60468,
+          "audio.mojom.AudioService": 52624
+        },
+        "playing": false
+      },
+      {
+        "name": "menu-3-after-gc",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 594767,
+            "Pss_Anon": 375144,
+            "Pss_File": 64063,
+            "Pss_Shmem": 155560,
+            "Shared_Dirty": 20516,
+            "Private_Clean": 48004,
+            "Private_Dirty": 520448,
+            "Anonymous": 378468
+          },
+          "GPU": {
+            "Pss": 34224,
+            "Pss_Anon": 8982,
+            "Pss_File": 18433,
+            "Pss_Shmem": 6808,
+            "Shared_Dirty": 20184,
+            "Private_Clean": 8828,
+            "Private_Dirty": 5700,
+            "Anonymous": 12360
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90372,
+          "renderer": 644524,
+          "GPU": 74296,
+          "network.mojom.NetworkService": 60468,
+          "audio.mojom.AudioService": 52624
+        },
+        "playing": false
+      },
+      {
+        "name": "before-pressure",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 563042,
+            "Pss_Anon": 377156,
+            "Pss_File": 32581,
+            "Pss_Shmem": 153304,
+            "Shared_Dirty": 16548,
+            "Private_Clean": 1812,
+            "Private_Dirty": 522188,
+            "Anonymous": 380480
+          },
+          "GPU": {
+            "Pss": 23175,
+            "Pss_Anon": 8694,
+            "Pss_File": 9656,
+            "Pss_Shmem": 4824,
+            "Shared_Dirty": 16216,
+            "Private_Clean": 640,
+            "Private_Dirty": 5412,
+            "Anonymous": 12072
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90236,
+          "renderer": 642296,
+          "GPU": 70040,
+          "network.mojom.NetworkService": 60468,
+          "audio.mojom.AudioService": 52976
+        },
+        "playing": false
+      },
+      {
+        "name": "after-pressure",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 406389,
+            "Pss_Anon": 369624,
+            "Pss_File": 31742,
+            "Pss_Shmem": 5022,
+            "Shared_Dirty": 15304,
+            "Private_Clean": 364,
+            "Private_Dirty": 366996,
+            "Anonymous": 372948
+          },
+          "GPU": {
+            "Pss": 22426,
+            "Pss_Anon": 8670,
+            "Pss_File": 9479,
+            "Pss_Shmem": 4276,
+            "Shared_Dirty": 15120,
+            "Private_Clean": 232,
+            "Private_Dirty": 5388,
+            "Anonymous": 12048
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90460,
+          "renderer": 485856,
+          "GPU": 69176,
+          "network.mojom.NetworkService": 60644,
+          "audio.mojom.AudioService": 52972
+        },
+        "playing": false
+      }
+    ]
+  },
+  {
+    "width": 800,
+    "method": "default",
+    "sha256": "12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc",
+    "samples": [
+      {
+        "name": "menu-cold",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 470090,
+            "Pss_Anon": 327622,
+            "Pss_File": 62115,
+            "Pss_Shmem": 80352,
+            "Shared_Dirty": 16152,
+            "Private_Clean": 45440,
+            "Private_Dirty": 399900,
+            "Anonymous": 330956
+          },
+          "GPU": {
+            "Pss": 31580,
+            "Pss_Anon": 8874,
+            "Pss_File": 17531,
+            "Pss_Shmem": 5174,
+            "Shared_Dirty": 15892,
+            "Private_Clean": 8888,
+            "Private_Dirty": 6104,
+            "Anonymous": 12260
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 88068,
+          "renderer": 517336,
+          "GPU": 67048,
+          "network.mojom.NetworkService": 60080,
+          "audio.mojom.AudioService": 51452
+        },
+        "playing": false
+      },
+      {
+        "name": "match-1-mid",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 88952,
+          "renderer": 596708,
+          "GPU": 70208,
+          "network.mojom.NetworkService": 60080,
+          "audio.mojom.AudioService": 51656
+        },
+        "playing": true
+      },
+      {
+        "name": "match-1-end",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 88960,
+          "renderer": 621712,
+          "GPU": 70356,
+          "network.mojom.NetworkService": 60064,
+          "audio.mojom.AudioService": 51648
+        },
+        "playing": true
+      },
+      {
+        "name": "menu-1-natural",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90436,
+          "renderer": 602996,
+          "GPU": 75628,
+          "network.mojom.NetworkService": 60064,
+          "audio.mojom.AudioService": 51648
+        },
+        "playing": false
+      },
+      {
+        "name": "menu-1-after-gc",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 530462,
+            "Pss_Anon": 362522,
+            "Pss_File": 63527,
+            "Pss_Shmem": 104412,
+            "Shared_Dirty": 22048,
+            "Private_Clean": 46536,
+            "Private_Dirty": 455912,
+            "Anonymous": 365856
+          },
+          "GPU": {
+            "Pss": 35533,
+            "Pss_Anon": 9198,
+            "Pss_File": 18792,
+            "Pss_Shmem": 7542,
+            "Shared_Dirty": 21780,
+            "Private_Clean": 9460,
+            "Private_Dirty": 5852,
+            "Anonymous": 12584
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90444,
+          "renderer": 581736,
+          "GPU": 75628,
+          "network.mojom.NetworkService": 60064,
+          "audio.mojom.AudioService": 51648
+        },
+        "playing": false
+      },
+      {
+        "name": "match-2-mid",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90524,
+          "renderer": 659668,
+          "GPU": 71776,
+          "network.mojom.NetworkService": 60064,
+          "audio.mojom.AudioService": 51652
+        },
+        "playing": true
+      },
+      {
+        "name": "match-2-end",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 91100,
+          "renderer": 673796,
+          "GPU": 71972,
+          "network.mojom.NetworkService": 60064,
+          "audio.mojom.AudioService": 51844
+        },
+        "playing": true
+      },
+      {
+        "name": "menu-2-natural",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 91064,
+          "renderer": 694352,
+          "GPU": 75480,
+          "network.mojom.NetworkService": 60064,
+          "audio.mojom.AudioService": 51844
+        },
+        "playing": false
+      },
+      {
+        "name": "menu-2-after-gc",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 553623,
+            "Pss_Anon": 368418,
+            "Pss_File": 63543,
+            "Pss_Shmem": 121662,
+            "Shared_Dirty": 21876,
+            "Private_Clean": 46544,
+            "Private_Dirty": 479144,
+            "Anonymous": 371752
+          },
+          "GPU": {
+            "Pss": 35463,
+            "Pss_Anon": 9238,
+            "Pss_File": 18776,
+            "Pss_Shmem": 7448,
+            "Shared_Dirty": 21592,
+            "Private_Clean": 9460,
+            "Private_Dirty": 5892,
+            "Anonymous": 12624
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90512,
+          "renderer": 604868,
+          "GPU": 75480,
+          "network.mojom.NetworkService": 60064,
+          "audio.mojom.AudioService": 51844
+        },
+        "playing": false
+      },
+      {
+        "name": "match-3-mid",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90608,
+          "renderer": 634988,
+          "GPU": 71668,
+          "network.mojom.NetworkService": 60064,
+          "audio.mojom.AudioService": 51844
+        },
+        "playing": true
+      },
+      {
+        "name": "match-3-end",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90520,
+          "renderer": 671904,
+          "GPU": 71436,
+          "network.mojom.NetworkService": 60004,
+          "audio.mojom.AudioService": 51844
+        },
+        "playing": true
+      },
+      {
+        "name": "menu-3-natural",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90272,
+          "renderer": 630864,
+          "GPU": 75568,
+          "network.mojom.NetworkService": 60004,
+          "audio.mojom.AudioService": 51844
+        },
+        "playing": false
+      },
+      {
+        "name": "menu-3-after-gc",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 561288,
+            "Pss_Anon": 366564,
+            "Pss_File": 63535,
+            "Pss_Shmem": 131188,
+            "Shared_Dirty": 22100,
+            "Private_Clean": 46544,
+            "Private_Dirty": 486704,
+            "Anonymous": 369888
+          },
+          "GPU": {
+            "Pss": 35395,
+            "Pss_Anon": 9034,
+            "Pss_File": 18794,
+            "Pss_Shmem": 7566,
+            "Shared_Dirty": 21812,
+            "Private_Clean": 9460,
+            "Private_Dirty": 5696,
+            "Anonymous": 12412
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90352,
+          "renderer": 612652,
+          "GPU": 75568,
+          "network.mojom.NetworkService": 60004,
+          "audio.mojom.AudioService": 51844
+        },
+        "playing": false
+      },
+      {
+        "name": "before-pressure",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 558224,
+            "Pss_Anon": 366084,
+            "Pss_File": 63575,
+            "Pss_Shmem": 128564,
+            "Shared_Dirty": 17300,
+            "Private_Clean": 46604,
+            "Private_Dirty": 486000,
+            "Anonymous": 369408
+          },
+          "GPU": {
+            "Pss": 32783,
+            "Pss_Anon": 8838,
+            "Pss_File": 18779,
+            "Pss_Shmem": 5166,
+            "Shared_Dirty": 17012,
+            "Private_Clean": 9460,
+            "Private_Dirty": 5500,
+            "Anonymous": 12216
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90100,
+          "renderer": 607212,
+          "GPU": 70572,
+          "network.mojom.NetworkService": 60004,
+          "audio.mojom.AudioService": 52008
+        },
+        "playing": false
+      },
+      {
+        "name": "after-pressure",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 427442,
+            "Pss_Anon": 358484,
+            "Pss_File": 63395,
+            "Pss_Shmem": 5562,
+            "Shared_Dirty": 16088,
+            "Private_Clean": 46288,
+            "Private_Dirty": 356004,
+            "Anonymous": 361808
+          },
+          "GPU": {
+            "Pss": 32293,
+            "Pss_Anon": 8794,
+            "Pss_File": 18879,
+            "Pss_Shmem": 4620,
+            "Shared_Dirty": 15920,
+            "Private_Clean": 9500,
+            "Private_Dirty": 5456,
+            "Anonymous": 12172
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90364,
+          "renderer": 476004,
+          "GPU": 69628,
+          "network.mojom.NetworkService": 60248,
+          "audio.mojom.AudioService": 52008
+        },
+        "playing": false
+      }
+    ]
+  },
+  {
+    "width": 800,
+    "method": "software",
+    "sha256": "12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc",
+    "samples": [
+      {
+        "name": "menu-cold",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 469252,
+            "Pss_Anon": 326802,
+            "Pss_File": 62075,
+            "Pss_Shmem": 80374,
+            "Shared_Dirty": 16148,
+            "Private_Clean": 45640,
+            "Private_Dirty": 399104,
+            "Anonymous": 330136
+          },
+          "GPU": {
+            "Pss": 31450,
+            "Pss_Anon": 8870,
+            "Pss_File": 17328,
+            "Pss_Shmem": 5252,
+            "Shared_Dirty": 15888,
+            "Private_Clean": 8760,
+            "Private_Dirty": 6180,
+            "Anonymous": 12260
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 88692,
+          "renderer": 516448,
+          "GPU": 66656,
+          "network.mojom.NetworkService": 59844,
+          "audio.mojom.AudioService": 52196
+        },
+        "playing": false
+      },
+      {
+        "name": "match-1-mid",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 89644,
+          "renderer": 623908,
+          "GPU": 70468,
+          "network.mojom.NetworkService": 59844,
+          "audio.mojom.AudioService": 52312
+        },
+        "playing": true
+      },
+      {
+        "name": "match-1-end",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 89412,
+          "renderer": 678968,
+          "GPU": 70524,
+          "network.mojom.NetworkService": 59844,
+          "audio.mojom.AudioService": 52320
+        },
+        "playing": true
+      },
+      {
+        "name": "menu-1-natural",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90712,
+          "renderer": 702276,
+          "GPU": 75236,
+          "network.mojom.NetworkService": 59844,
+          "audio.mojom.AudioService": 52320
+        },
+        "playing": false
+      },
+      {
+        "name": "menu-1-after-gc",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 545467,
+            "Pss_Anon": 365488,
+            "Pss_File": 63441,
+            "Pss_Shmem": 116538,
+            "Shared_Dirty": 21440,
+            "Private_Clean": 46628,
+            "Private_Dirty": 471308,
+            "Anonymous": 368820
+          },
+          "GPU": {
+            "Pss": 35362,
+            "Pss_Anon": 9268,
+            "Pss_File": 18685,
+            "Pss_Shmem": 7408,
+            "Shared_Dirty": 21156,
+            "Private_Clean": 9360,
+            "Private_Dirty": 6100,
+            "Anonymous": 12656
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90712,
+          "renderer": 596500,
+          "GPU": 75236,
+          "network.mojom.NetworkService": 59844,
+          "audio.mojom.AudioService": 52320
+        },
+        "playing": false
+      },
+      {
+        "name": "match-2-mid",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90696,
+          "renderer": 658996,
+          "GPU": 71780,
+          "network.mojom.NetworkService": 59844,
+          "audio.mojom.AudioService": 52320
+        },
+        "playing": true
+      },
+      {
+        "name": "match-2-end",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90720,
+          "renderer": 673560,
+          "GPU": 74840,
+          "network.mojom.NetworkService": 59844,
+          "audio.mojom.AudioService": 52532
+        },
+        "playing": true
+      },
+      {
+        "name": "menu-2-natural",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90796,
+          "renderer": 656780,
+          "GPU": 78668,
+          "network.mojom.NetworkService": 59844,
+          "audio.mojom.AudioService": 52532
+        },
+        "playing": false
+      },
+      {
+        "name": "menu-2-after-gc",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 582550,
+            "Pss_Anon": 378980,
+            "Pss_File": 63527,
+            "Pss_Shmem": 140042,
+            "Shared_Dirty": 24992,
+            "Private_Clean": 46708,
+            "Private_Dirty": 506528,
+            "Anonymous": 382312
+          },
+          "GPU": {
+            "Pss": 37012,
+            "Pss_Anon": 9264,
+            "Pss_File": 18669,
+            "Pss_Shmem": 9078,
+            "Shared_Dirty": 24688,
+            "Private_Clean": 9360,
+            "Private_Dirty": 6000,
+            "Anonymous": 12652
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90796,
+          "renderer": 635416,
+          "GPU": 78668,
+          "network.mojom.NetworkService": 59844,
+          "audio.mojom.AudioService": 52532
+        },
+        "playing": false
+      },
+      {
+        "name": "match-3-mid",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90804,
+          "renderer": 695260,
+          "GPU": 74500,
+          "network.mojom.NetworkService": 59844,
+          "audio.mojom.AudioService": 52532
+        },
+        "playing": true
+      },
+      {
+        "name": "match-3-end",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90240,
+          "renderer": 688648,
+          "GPU": 74808,
+          "network.mojom.NetworkService": 59844,
+          "audio.mojom.AudioService": 52532
+        },
+        "playing": true
+      },
+      {
+        "name": "menu-3-natural",
+        "process_rollup_kib": {},
+        "browser_processes_rss_kib": {
+          "browser": 90516,
+          "renderer": 681204,
+          "GPU": 78252,
+          "network.mojom.NetworkService": 59796,
+          "audio.mojom.AudioService": 52532
+        },
+        "playing": false
+      },
+      {
+        "name": "menu-3-after-gc",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 609755,
+            "Pss_Anon": 383634,
+            "Pss_File": 63520,
+            "Pss_Shmem": 162600,
+            "Shared_Dirty": 24728,
+            "Private_Clean": 46708,
+            "Private_Dirty": 533872,
+            "Anonymous": 386956
+          },
+          "GPU": {
+            "Pss": 36692,
+            "Pss_Anon": 9060,
+            "Pss_File": 18687,
+            "Pss_Shmem": 8944,
+            "Shared_Dirty": 24404,
+            "Private_Clean": 9360,
+            "Private_Dirty": 5804,
+            "Anonymous": 12440
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90512,
+          "renderer": 662496,
+          "GPU": 78252,
+          "network.mojom.NetworkService": 59796,
+          "audio.mojom.AudioService": 52532
+        },
+        "playing": false
+      },
+      {
+        "name": "before-pressure",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 605720,
+            "Pss_Anon": 383622,
+            "Pss_File": 63143,
+            "Pss_Shmem": 158954,
+            "Shared_Dirty": 19948,
+            "Private_Clean": 46360,
+            "Private_Dirty": 532604,
+            "Anonymous": 386944
+          },
+          "GPU": {
+            "Pss": 34055,
+            "Pss_Anon": 8832,
+            "Pss_File": 18669,
+            "Pss_Shmem": 6554,
+            "Shared_Dirty": 19624,
+            "Private_Clean": 9356,
+            "Private_Dirty": 5576,
+            "Anonymous": 12212
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90236,
+          "renderer": 656080,
+          "GPU": 73224,
+          "network.mojom.NetworkService": 59776,
+          "audio.mojom.AudioService": 52688
+        },
+        "playing": false
+      },
+      {
+        "name": "after-pressure",
+        "process_rollup_kib": {
+          "renderer": {
+            "Pss": 445693,
+            "Pss_Anon": 376274,
+            "Pss_File": 63056,
+            "Pss_Shmem": 6362,
+            "Shared_Dirty": 18708,
+            "Private_Clean": 46244,
+            "Private_Dirty": 373284,
+            "Anonymous": 379596
+          },
+          "GPU": {
+            "Pss": 33601,
+            "Pss_Anon": 8788,
+            "Pss_File": 18802,
+            "Pss_Shmem": 6010,
+            "Shared_Dirty": 18536,
+            "Private_Clean": 9412,
+            "Private_Dirty": 5532,
+            "Anonymous": 12168
+          }
+        },
+        "browser_processes_rss_kib": {
+          "browser": 90212,
+          "renderer": 495524,
+          "GPU": 72348,
+          "network.mojom.NetworkService": 60020,
+          "audio.mojom.AudioService": 52688
+        },
+        "playing": false
+      }
+    ]
+  }
+]
