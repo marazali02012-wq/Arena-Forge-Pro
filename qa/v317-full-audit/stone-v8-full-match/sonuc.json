@@ -1,0 +1,125 @@
+[
+  {
+    "file": "740",
+    "lane": 1,
+    "w": 740,
+    "last": {
+      "t": 46.746000000000144,
+      "playing": false,
+      "gold": 7,
+      "duration": 180,
+      "settlements": [
+        {
+          "decision": false,
+          "reward": {
+            "creditGain": 40,
+            "gain": 35,
+            "cupText": "KUPA DEĞİŞMEDİ",
+            "saved": true
+          }
+        }
+      ],
+      "result": "PORTALLARIN DÜŞTÜ",
+      "shown": true,
+      "base": 100,
+      "enemyBase": [
+        39819,
+        39819,
+        39819
+      ],
+      "deployed": 1,
+      "enemy": 16,
+      "damage": 489,
+      "allyDamage": 211,
+      "units": 0,
+      "error": null,
+      "stone": null
+    },
+    "maxHits": 16,
+    "facing": [
+      1
+    ]
+  },
+  {
+    "file": "800",
+    "lane": 0,
+    "w": 800,
+    "last": {
+      "t": 46.51950000000018,
+      "playing": false,
+      "gold": 7,
+      "duration": 180,
+      "settlements": [
+        {
+          "decision": false,
+          "reward": {
+            "creditGain": 40,
+            "gain": 35,
+            "cupText": "KUPA DEĞİŞMEDİ",
+            "saved": true
+          }
+        }
+      ],
+      "result": "PORTALLARIN DÜŞTÜ",
+      "shown": true,
+      "base": 100,
+      "enemyBase": [
+        39819,
+        39819,
+        39819
+      ],
+      "deployed": 1,
+      "enemy": 17,
+      "damage": 501,
+      "allyDamage": 229,
+      "units": 0,
+      "error": null,
+      "stone": null
+    },
+    "maxHits": 17,
+    "facing": [
+      1
+    ]
+  },
+  {
+    "file": "740-bottom",
+    "lane": 2,
+    "w": 740,
+    "last": {
+      "t": 39.98210000000025,
+      "playing": false,
+      "gold": 7,
+      "duration": 180,
+      "settlements": [
+        {
+          "decision": false,
+          "reward": {
+            "creditGain": 40,
+            "gain": 35,
+            "cupText": "KUPA DEĞİŞMEDİ",
+            "saved": true
+          }
+        }
+      ],
+      "result": "PORTALLARIN DÜŞTÜ",
+      "shown": true,
+      "base": 100,
+      "enemyBase": [
+        39819,
+        39819,
+        39819
+      ],
+      "deployed": 1,
+      "enemy": 15,
+      "damage": 393,
+      "allyDamage": 177,
+      "units": 0,
+      "error": null,
+      "stone": null
+    },
+    "maxHits": 14,
+    "facing": [
+      1
+    ]
+  }
+]
