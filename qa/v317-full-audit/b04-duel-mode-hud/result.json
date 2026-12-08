@@ -1,0 +1,702 @@
+{
+  "dark-740": {
+    "before": {
+      "label": "DÜELLO",
+      "strip": "◉ KARANLIK GEÇİT",
+      "width": 31.703125,
+      "x": 534.5625,
+      "right": 566.265625,
+      "viewport": 740,
+      "wrapRight": 601.421875,
+      "width_case": 740,
+      "errors": [],
+      "access": {
+        "denied": {
+          "unlocked": false,
+          "openedByAccess": false,
+          "ready": false,
+          "reqs": [
+            {
+              "key": "trophies",
+              "label": "Kupa",
+              "cur": 0,
+              "need": 400,
+              "ok": false
+            },
+            {
+              "key": "bestFloor",
+              "label": "Doruk Kulesi en iyi kat",
+              "cur": 0,
+              "need": 5,
+              "ok": false
+            },
+            {
+              "key": "wins",
+              "label": "Toplam zafer",
+              "cur": 0,
+              "need": 5,
+              "ok": false
+            }
+          ],
+          "unlockedAt": null
+        },
+        "guard": {
+          "ok": false,
+          "reason": "Karanlık Geçit kilitli"
+        },
+        "opened": {
+          "ok": true,
+          "already": true,
+          "status": {
+            "unlocked": true,
+            "openedByAccess": false,
+            "ready": true,
+            "reqs": [
+              {
+                "key": "trophies",
+                "label": "Kupa",
+                "cur": 400,
+                "need": 400,
+                "ok": true
+              },
+              {
+                "key": "bestFloor",
+                "label": "Doruk Kulesi en iyi kat",
+                "cur": 5,
+                "need": 5,
+                "ok": true
+              },
+              {
+                "key": "wins",
+                "label": "Toplam zafer",
+                "cur": 5,
+                "need": 5,
+                "ok": true
+              }
+            ],
+            "unlockedAt": 1796742818491
+          }
+        }
+      }
+    },
+    "after": {
+      "label": "KARANLIK GEÇİT",
+      "strip": "◉ KARANLIK GEÇİT",
+      "width": 66.28125,
+      "x": 499.984375,
+      "right": 566.265625,
+      "viewport": 740,
+      "wrapRight": 601.421875,
+      "width_case": 740,
+      "errors": [],
+      "access": {
+        "denied": {
+          "unlocked": false,
+          "openedByAccess": false,
+          "ready": false,
+          "reqs": [
+            {
+              "key": "trophies",
+              "label": "Kupa",
+              "cur": 0,
+              "need": 400,
+              "ok": false
+            },
+            {
+              "key": "bestFloor",
+              "label": "Doruk Kulesi en iyi kat",
+              "cur": 0,
+              "need": 5,
+              "ok": false
+            },
+            {
+              "key": "wins",
+              "label": "Toplam zafer",
+              "cur": 0,
+              "need": 5,
+              "ok": false
+            }
+          ],
+          "unlockedAt": null
+        },
+        "guard": {
+          "ok": false,
+          "reason": "Karanlık Geçit kilitli"
+        },
+        "opened": {
+          "ok": true,
+          "already": true,
+          "status": {
+            "unlocked": true,
+            "openedByAccess": false,
+            "ready": true,
+            "reqs": [
+              {
+                "key": "trophies",
+                "label": "Kupa",
+                "cur": 400,
+                "need": 400,
+                "ok": true
+              },
+              {
+                "key": "bestFloor",
+                "label": "Doruk Kulesi en iyi kat",
+                "cur": 5,
+                "need": 5,
+                "ok": true
+              },
+              {
+                "key": "wins",
+                "label": "Toplam zafer",
+                "cur": 5,
+                "need": 5,
+                "ok": true
+              }
+            ],
+            "unlockedAt": 1796742852378
+          }
+        }
+      }
+    }
+  },
+  "dark-800": {
+    "before": {
+      "label": "DÜELLO",
+      "strip": "◉ KARANLIK GEÇİT",
+      "width": 31.703125,
+      "x": 586.9375,
+      "right": 618.640625,
+      "viewport": 800,
+      "wrapRight": 653.796875,
+      "width_case": 800,
+      "errors": [],
+      "access": {
+        "denied": {
+          "unlocked": false,
+          "openedByAccess": false,
+          "ready": false,
+          "reqs": [
+            {
+              "key": "trophies",
+              "label": "Kupa",
+              "cur": 0,
+              "need": 400,
+              "ok": false
+            },
+            {
+              "key": "bestFloor",
+              "label": "Doruk Kulesi en iyi kat",
+              "cur": 0,
+              "need": 5,
+              "ok": false
+            },
+            {
+              "key": "wins",
+              "label": "Toplam zafer",
+              "cur": 0,
+              "need": 5,
+              "ok": false
+            }
+          ],
+          "unlockedAt": null
+        },
+        "guard": {
+          "ok": false,
+          "reason": "Karanlık Geçit kilitli"
+        },
+        "opened": {
+          "ok": true,
+          "already": true,
+          "status": {
+            "unlocked": true,
+            "openedByAccess": false,
+            "ready": true,
+            "reqs": [
+              {
+                "key": "trophies",
+                "label": "Kupa",
+                "cur": 400,
+                "need": 400,
+                "ok": true
+              },
+              {
+                "key": "bestFloor",
+                "label": "Doruk Kulesi en iyi kat",
+                "cur": 5,
+                "need": 5,
+                "ok": true
+              },
+              {
+                "key": "wins",
+                "label": "Toplam zafer",
+                "cur": 5,
+                "need": 5,
+                "ok": true
+              }
+            ],
+            "unlockedAt": 1796742827591
+          }
+        }
+      }
+    },
+    "after": {
+      "label": "KARANLIK GEÇİT",
+      "strip": "◉ KARANLIK GEÇİT",
+      "width": 66.28125,
+      "x": 551.484375,
+      "right": 617.765625,
+      "viewport": 800,
+      "wrapRight": 652.921875,
+      "width_case": 800,
+      "errors": [],
+      "access": {
+        "denied": {
+          "unlocked": false,
+          "openedByAccess": false,
+          "ready": false,
+          "reqs": [
+            {
+              "key": "trophies",
+              "label": "Kupa",
+              "cur": 0,
+              "need": 400,
+              "ok": false
+            },
+            {
+              "key": "bestFloor",
+              "label": "Doruk Kulesi en iyi kat",
+              "cur": 0,
+              "need": 5,
+              "ok": false
+            },
+            {
+              "key": "wins",
+              "label": "Toplam zafer",
+              "cur": 0,
+              "need": 5,
+              "ok": false
+            }
+          ],
+          "unlockedAt": null
+        },
+        "guard": {
+          "ok": false,
+          "reason": "Karanlık Geçit kilitli"
+        },
+        "opened": {
+          "ok": true,
+          "already": true,
+          "status": {
+            "unlocked": true,
+            "openedByAccess": false,
+            "ready": true,
+            "reqs": [
+              {
+                "key": "trophies",
+                "label": "Kupa",
+                "cur": 400,
+                "need": 400,
+                "ok": true
+              },
+              {
+                "key": "bestFloor",
+                "label": "Doruk Kulesi en iyi kat",
+                "cur": 5,
+                "need": 5,
+                "ok": true
+              },
+              {
+                "key": "wins",
+                "label": "Toplam zafer",
+                "cur": 5,
+                "need": 5,
+                "ok": true
+              }
+            ],
+            "unlockedAt": 1796742861035
+          }
+        }
+      }
+    }
+  },
+  "secret-740": {
+    "before": {
+      "label": "DÜELLO",
+      "strip": "▣ GİZLİ BÖLGE · GÖLGE YOLU 1/3",
+      "width": 31.703125,
+      "x": 534.5625,
+      "right": 566.265625,
+      "viewport": 740,
+      "wrapRight": 601.421875,
+      "width_case": 740,
+      "errors": [],
+      "access": {
+        "denied": {
+          "unlocked": false,
+          "openedByAccess": false,
+          "ready": false,
+          "reqs": [
+            {
+              "key": "darkPass",
+              "label": "Karanlık Geçit açık",
+              "cur": 0,
+              "need": 1,
+              "ok": false
+            },
+            {
+              "key": "darkWins",
+              "label": "Karanlık Geçit zaferi",
+              "cur": 0,
+              "need": 3,
+              "ok": false
+            },
+            {
+              "key": "bestFloor",
+              "label": "Doruk Kulesi en iyi kat",
+              "cur": 0,
+              "need": 10,
+              "ok": false
+            }
+          ],
+          "stage": 0,
+          "stages": 3,
+          "clears": 0,
+          "rewardThisWeek": false,
+          "reward": {
+            "credits": 250,
+            "dust": 15,
+            "stages": 3
+          }
+        },
+        "guard": {
+          "ok": false,
+          "reason": "Gizli Bölge kilitli"
+        },
+        "opened": {
+          "ok": true,
+          "status": {
+            "unlocked": true,
+            "openedByAccess": false,
+            "ready": true,
+            "reqs": [
+              {
+                "key": "darkPass",
+                "label": "Karanlık Geçit açık",
+                "cur": 1,
+                "need": 1,
+                "ok": true
+              },
+              {
+                "key": "darkWins",
+                "label": "Karanlık Geçit zaferi",
+                "cur": 3,
+                "need": 3,
+                "ok": true
+              },
+              {
+                "key": "bestFloor",
+                "label": "Doruk Kulesi en iyi kat",
+                "cur": 10,
+                "need": 10,
+                "ok": true
+              }
+            ],
+            "stage": 0,
+            "stages": 3,
+            "clears": 0,
+            "rewardThisWeek": false,
+            "reward": {
+              "credits": 250,
+              "dust": 15,
+              "stages": 3
+            }
+          }
+        }
+      }
+    },
+    "after": {
+      "label": "GİZLİ BÖLGE",
+      "strip": "▣ GİZLİ BÖLGE · GÖLGE YOLU 1/3",
+      "width": 49.625,
+      "x": 512.0625,
+      "right": 561.6875,
+      "viewport": 740,
+      "wrapRight": 596.84375,
+      "width_case": 740,
+      "errors": [],
+      "access": {
+        "denied": {
+          "unlocked": false,
+          "openedByAccess": false,
+          "ready": false,
+          "reqs": [
+            {
+              "key": "darkPass",
+              "label": "Karanlık Geçit açık",
+              "cur": 0,
+              "need": 1,
+              "ok": false
+            },
+            {
+              "key": "darkWins",
+              "label": "Karanlık Geçit zaferi",
+              "cur": 0,
+              "need": 3,
+              "ok": false
+            },
+            {
+              "key": "bestFloor",
+              "label": "Doruk Kulesi en iyi kat",
+              "cur": 0,
+              "need": 10,
+              "ok": false
+            }
+          ],
+          "stage": 0,
+          "stages": 3,
+          "clears": 0,
+          "rewardThisWeek": false,
+          "reward": {
+            "credits": 250,
+            "dust": 15,
+            "stages": 3
+          }
+        },
+        "guard": {
+          "ok": false,
+          "reason": "Gizli Bölge kilitli"
+        },
+        "opened": {
+          "ok": true,
+          "status": {
+            "unlocked": true,
+            "openedByAccess": false,
+            "ready": true,
+            "reqs": [
+              {
+                "key": "darkPass",
+                "label": "Karanlık Geçit açık",
+                "cur": 1,
+                "need": 1,
+                "ok": true
+              },
+              {
+                "key": "darkWins",
+                "label": "Karanlık Geçit zaferi",
+                "cur": 3,
+                "need": 3,
+                "ok": true
+              },
+              {
+                "key": "bestFloor",
+                "label": "Doruk Kulesi en iyi kat",
+                "cur": 10,
+                "need": 10,
+                "ok": true
+              }
+            ],
+            "stage": 0,
+            "stages": 3,
+            "clears": 0,
+            "rewardThisWeek": false,
+            "reward": {
+              "credits": 250,
+              "dust": 15,
+              "stages": 3
+            }
+          }
+        }
+      }
+    }
+  },
+  "secret-800": {
+    "before": {
+      "label": "DÜELLO",
+      "strip": "▣ GİZLİ BÖLGE · GÖLGE YOLU 1/3",
+      "width": 31.703125,
+      "x": 583.625,
+      "right": 615.328125,
+      "viewport": 800,
+      "wrapRight": 650.484375,
+      "width_case": 800,
+      "errors": [],
+      "access": {
+        "denied": {
+          "unlocked": false,
+          "openedByAccess": false,
+          "ready": false,
+          "reqs": [
+            {
+              "key": "darkPass",
+              "label": "Karanlık Geçit açık",
+              "cur": 0,
+              "need": 1,
+              "ok": false
+            },
+            {
+              "key": "darkWins",
+              "label": "Karanlık Geçit zaferi",
+              "cur": 0,
+              "need": 3,
+              "ok": false
+            },
+            {
+              "key": "bestFloor",
+              "label": "Doruk Kulesi en iyi kat",
+              "cur": 0,
+              "need": 10,
+              "ok": false
+            }
+          ],
+          "stage": 0,
+          "stages": 3,
+          "clears": 0,
+          "rewardThisWeek": false,
+          "reward": {
+            "credits": 250,
+            "dust": 15,
+            "stages": 3
+          }
+        },
+        "guard": {
+          "ok": false,
+          "reason": "Gizli Bölge kilitli"
+        },
+        "opened": {
+          "ok": true,
+          "status": {
+            "unlocked": true,
+            "openedByAccess": false,
+            "ready": true,
+            "reqs": [
+              {
+                "key": "darkPass",
+                "label": "Karanlık Geçit açık",
+                "cur": 1,
+                "need": 1,
+                "ok": true
+              },
+              {
+                "key": "darkWins",
+                "label": "Karanlık Geçit zaferi",
+                "cur": 3,
+                "need": 3,
+                "ok": true
+              },
+              {
+                "key": "bestFloor",
+                "label": "Doruk Kulesi en iyi kat",
+                "cur": 10,
+                "need": 10,
+                "ok": true
+              }
+            ],
+            "stage": 0,
+            "stages": 3,
+            "clears": 0,
+            "rewardThisWeek": false,
+            "reward": {
+              "credits": 250,
+              "dust": 15,
+              "stages": 3
+            }
+          }
+        }
+      }
+    },
+    "after": {
+      "label": "GİZLİ BÖLGE",
+      "strip": "▣ GİZLİ BÖLGE · GÖLGE YOLU 1/3",
+      "width": 49.625,
+      "x": 569.015625,
+      "right": 618.640625,
+      "viewport": 800,
+      "wrapRight": 653.796875,
+      "width_case": 800,
+      "errors": [],
+      "access": {
+        "denied": {
+          "unlocked": false,
+          "openedByAccess": false,
+          "ready": false,
+          "reqs": [
+            {
+              "key": "darkPass",
+              "label": "Karanlık Geçit açık",
+              "cur": 0,
+              "need": 1,
+              "ok": false
+            },
+            {
+              "key": "darkWins",
+              "label": "Karanlık Geçit zaferi",
+              "cur": 0,
+              "need": 3,
+              "ok": false
+            },
+            {
+              "key": "bestFloor",
+              "label": "Doruk Kulesi en iyi kat",
+              "cur": 0,
+              "need": 10,
+              "ok": false
+            }
+          ],
+          "stage": 0,
+          "stages": 3,
+          "clears": 0,
+          "rewardThisWeek": false,
+          "reward": {
+            "credits": 250,
+            "dust": 15,
+            "stages": 3
+          }
+        },
+        "guard": {
+          "ok": false,
+          "reason": "Gizli Bölge kilitli"
+        },
+        "opened": {
+          "ok": true,
+          "status": {
+            "unlocked": true,
+            "openedByAccess": false,
+            "ready": true,
+            "reqs": [
+              {
+                "key": "darkPass",
+                "label": "Karanlık Geçit açık",
+                "cur": 1,
+                "need": 1,
+                "ok": true
+              },
+              {
+                "key": "darkWins",
+                "label": "Karanlık Geçit zaferi",
+                "cur": 3,
+                "need": 3,
+                "ok": true
+              },
+              {
+                "key": "bestFloor",
+                "label": "Doruk Kulesi en iyi kat",
+                "cur": 10,
+                "need": 10,
+                "ok": true
+              }
+            ],
+            "stage": 0,
+            "stages": 3,
+            "clears": 0,
+            "rewardThisWeek": false,
+            "reward": {
+              "credits": 250,
+              "dust": 15,
+              "stages": 3
+            }
+          }
+        }
+      }
+    }
+  }
+}
