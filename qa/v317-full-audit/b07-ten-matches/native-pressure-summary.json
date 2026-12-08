@@ -1,0 +1,78 @@
+{
+  "candidate_sha256": "12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc",
+  "dump_points": [
+    "before-pressure",
+    "after-pressure"
+  ],
+  "cdp_guids": [
+    1,
+    2
+  ],
+  "trace_ids": [
+    0,
+    1
+  ],
+  "time_gaps_s": [
+    8.281
+  ],
+  "selected": [
+    {
+      "process": "GPU Process",
+      "allocator": "cc",
+      "before_mib": 2.0,
+      "after_mib": 2.0
+    },
+    {
+      "process": "GPU Process",
+      "allocator": "malloc",
+      "before_mib": 5.411,
+      "after_mib": 5.341
+    },
+    {
+      "process": "GPU Process",
+      "allocator": "shared_memory",
+      "before_mib": 2.292,
+      "after_mib": 2.292
+    },
+    {
+      "process": "Renderer",
+      "allocator": "cc",
+      "before_mib": 132.383,
+      "after_mib": 131.633
+    },
+    {
+      "process": "Renderer",
+      "allocator": "cc/image_memory",
+      "before_mib": 130.633,
+      "after_mib": 130.633
+    },
+    {
+      "process": "Renderer",
+      "allocator": "cc/tile_memory",
+      "before_mib": 1.75,
+      "after_mib": 1.0
+    },
+    {
+      "process": "Renderer",
+      "allocator": "malloc",
+      "before_mib": 49.742,
+      "after_mib": 49.3
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc",
+      "before_mib": 37.589,
+      "after_mib": 32.234
+    },
+    {
+      "process": "Renderer",
+      "allocator": "shared_memory",
+      "before_mib": 9.304,
+      "after_mib": 8.554
+    }
+  ],
+  "renderer_rss_mib": [
+    628.25,
+    486.73
+  ]
+}
