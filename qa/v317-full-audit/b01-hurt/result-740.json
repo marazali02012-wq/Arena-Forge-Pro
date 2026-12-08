@@ -1,0 +1,25 @@
+{
+  "frames": 113,
+  "hurt_changed_frames": [
+    92,
+    93
+  ],
+  "old_max": 0.15882352941176694,
+  "candidate_max": 0.08139534883721129,
+  "both_final_hp": 9943,
+  "both_final_enemy_hp": 9798,
+  "both_normal_hits": 2,
+  "same_mechanics_fields": [
+    "phase",
+    "enemyStun",
+    "effects",
+    "quake",
+    "t",
+    "hp",
+    "enemyHp",
+    "x",
+    "enemyX",
+    "facing",
+    "hits"
+  ]
+}
