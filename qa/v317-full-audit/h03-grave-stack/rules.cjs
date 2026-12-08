@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict'),vm=require('node:vm'),fs=require('node:fs');
+const t=fs.readFileSync(process.argv[2],'utf8'),i=t.indexOf('function af317GraveClusters'),j=t.indexOf('function af317DrawGraveBadge',i);
+assert(i>0&&j>i);
+const group=vm.runInNewContext(t.slice(i,j)+';af317GraveClusters');
+const row=(x,y=100,team='ally',lane=1,alpha=1)=>({x,y,team,lane,alpha});
+assert.equal(group([row(100)]).length,0);
+assert.equal(group([row(100),row(109),row(113)]).at(0).n,3);
+assert.equal(group([row(100),row(116)]).length,0);
+assert.equal(group([row(100,100),row(100,114)]).length,0);
+assert.equal(group([row(100),row(100,100,'enemy')]).length,0);
+assert.equal(group([row(100),row(100,100,'ally',2)]).length,0);
+const entries=[row(3,100,'ally',1,.2),row(12,105,'ally',1,.7)];
+const before=JSON.stringify(entries),g=group(entries).at(0);
+assert.equal(g.sumX/g.n,7.5);assert.equal(g.base,105);assert.equal(g.alpha,.7);
+assert.equal(JSON.stringify(entries),before);
+console.log('7 collision and immutability checks passed.');
