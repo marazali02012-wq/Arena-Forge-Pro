@@ -1,0 +1,81 @@
+name: V317 Stone gait V5 isolated evidence
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-stone-v5-qa.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  stone-gait:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: a31d954e30627d64bd2a787b9b13a7130d1b351c
+          path: stone-assets
+          sparse-checkout: qa/v316-minyon-yeni-kadro
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Reconstruct exact V316 and V4, then isolated V5
+        shell: bash
+        run: |
+          set -euo pipefail
+          w="$RUNNER_TEMP/stone"
+          mkdir -p "$w" evidence
+          bash packaging/v315-play/reconstruct.sh "$w/reconstruct"
+          python3 qa/v315-entry/apply.py app/src/main/assets/www/index.html "$w/field.html"
+          python3 qa/v315-grave-hit/apply.py "$w/field.html" app/src/main/assets/www/index.html
+          cp app/src/main/assets/www/index.html "$w/315.html"
+          python3 tools/set-version.py 316
+          python3 packaging/v316-play/verify-html.py "$w/315.html" app/src/main/assets/www/index.html
+          cp app/src/main/assets/www/index.html "$w/316.html"
+          echo "28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687  $w/316.html" | sha256sum -c
+          a=stone-assets/qa/v316-minyon-yeni-kadro
+          python3 "$a/apply-stone-body.py" "$w/316.html" "$a/stone-atlas.webp" "$a/stone-rig.json" "$w/body.html"
+          python3 qa/v317-full-audit/apply-new-stone-walk-v4.py "$w/body.html" "$w/v4.html"
+          python3 qa/v317-full-audit/apply-new-stone-walk-v5.py "$w/v4.html" "$w/v5.html"
+          sha256sum "$w/"{316,body,v4,v5}.html > evidence/html-sha256.txt
+      - name: Controlled game gait and visual frames
+        shell: bash
+        run: |
+          set -euo pipefail
+          w="$RUNNER_TEMP/stone"
+          npm install --no-fund --no-audit --prefix "$RUNNER_TEMP/pw" playwright@1.62.1
+          export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
+          "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
+          command -v ffmpeg
+          python3 - <<'PY'
+          from pathlib import Path
+          src=Path('qa/v317-full-audit/test-new-stone-gait.cjs').read_text()
+          old="const p=await page.evaluate(()=>qaBodyPreview.step()); trace.push(p);"
+          new=old+"""
+             const folder=out+'/'+w+'-'+team;
+             fs.mkdirSync(folder,{recursive:true});
+             await page.screenshot({path:folder+'/'+String(i).padStart(3,'0')+'.png'});
+          """
+          assert src.count(old)==1
+          Path('qa/v317-full-audit/.qa-gait-capture.cjs').write_text(src.replace(old,new))
+          PY
+          for v in body v4 v5; do
+            node qa/v317-full-audit/.qa-gait-capture.cjs "$w/$v.html" "evidence/$v"
+          done
+          for pair in 740-ally 800-enemy; do
+            ffmpeg -nostdin -v error -framerate 25 -i "evidence/v4/$pair/%03d.png" -framerate 25 -i "evidence/v5/$pair/%03d.png" -filter_complex hstack=inputs=2 -c:v libx264 -pix_fmt yuv420p "evidence/$pair-v4-v5.mp4"
+          done
+          python3 qa/v317-full-audit/verify-new-walk.py evidence/v4 evidence/v5 > evidence/v4-v5-measurements.json
+          python3 qa/v317-full-audit/verify-new-walk.py evidence/body evidence/v5 > evidence/body-v5-measurements.json
+          python3 qa/v317-full-audit/verify-new-walk.py evidence/v4 evidence/v5 --strict > evidence/strict-v4-v5.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: stone-v5-controlled-gait-evidence
+          path: evidence/
+          if-no-files-found: error
+          retention-days: 14
