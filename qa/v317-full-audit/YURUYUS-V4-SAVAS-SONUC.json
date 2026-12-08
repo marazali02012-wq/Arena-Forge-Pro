@@ -1,0 +1,19 @@
+{
+  "frames": 113,
+  "both_final_hp": 9943,
+  "both_final_enemy_hp": 9798,
+  "both_normal_hits": 2,
+  "same_mechanics_fields": [
+    "phase",
+    "enemyStun",
+    "effects",
+    "quake",
+    "t",
+    "hp",
+    "enemyHp",
+    "x",
+    "enemyX",
+    "facing",
+    "hits"
+  ]
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "width": 740,
+    "team": "ally",
+    "old": {
+      "steps_per_sec": 3.2404780785940486,
+      "sole_abs_mean": 1.226552672786408,
+      "deepest_screen_px": 2.4231836689619115,
+      "most_above_screen_px": -2.2959545371316494,
+      "ankle_horizontal_p99": 0.029149391300990146,
+      "contact_samples": 104
+    },
+    "new": {
+      "steps_per_sec": 2.746167863215294,
+      "sole_abs_mean": 0.8162669989446135,
+      "deepest_screen_px": 1.7125413306069106,
+      "most_above_screen_px": -3.237277188302812,
+      "ankle_horizontal_p99": 0.020395682758362454,
+      "contact_samples": 104
+    }
+  },
+  {
+    "width": 800,
+    "team": "enemy",
+    "old": {
+      "steps_per_sec": 3.5032195444260035,
+      "sole_abs_mean": 1.2016193390220415,
+      "deepest_screen_px": 2.456163907765216,
+      "most_above_screen_px": -2.340278489036251,
+      "ankle_horizontal_p99": 0.018928195928879177,
+      "contact_samples": 105
+    },
+    "new": {
+      "steps_per_sec": 2.9688301223949187,
+      "sole_abs_mean": 0.8591842587501884,
+      "deepest_screen_px": 1.7391537562103565,
+      "most_above_screen_px": -3.228919704364955,
+      "ankle_horizontal_p99": 0.03754105663097107,
+      "contact_samples": 105
+    }
+  }
+]
