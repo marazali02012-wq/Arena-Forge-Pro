@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "application_id": true,
+    "target_api": true,
+    "documented_min_sdk": true,
+    "version_expected_and_above_known_minimum": false,
+    "exact_game_asset": false,
+    "pinned_gradle_wrapper": true
+  },
+  "source_ready": false,
+  "application_id": "com.arenaforgepro.game",
+  "compile_sdk": 36,
+  "target_sdk": 36,
+  "min_sdk": 24,
+  "version_code": 309,
+  "gradle": "8.13",
+  "agp": "8.13.2",
+  "candidate_sha": null,
+  "console_version_confirmed": false
+}
