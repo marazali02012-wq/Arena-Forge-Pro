@@ -1,0 +1,135 @@
+{
+  "frames": 23,
+  "unique_art_frames": 8,
+  "canvas": [
+    640,
+    390
+  ],
+  "planted_baseline_y": 320,
+  "sprite_cleaning": [
+    {
+      "cell": [
+        0,
+        0,
+        443,
+        443
+      ],
+      "bbox": [
+        68,
+        20,
+        408,
+        407
+      ],
+      "removed_alpha_pixels": 42706
+    },
+    {
+      "cell": [
+        443,
+        0,
+        887,
+        443
+      ],
+      "bbox": [
+        87,
+        20,
+        408,
+        406
+      ],
+      "removed_alpha_pixels": 53142
+    },
+    {
+      "cell": [
+        887,
+        0,
+        1330,
+        443
+      ],
+      "bbox": [
+        84,
+        21,
+        407,
+        405
+      ],
+      "removed_alpha_pixels": 46023
+    },
+    {
+      "cell": [
+        1330,
+        0,
+        1774,
+        443
+      ],
+      "bbox": [
+        94,
+        20,
+        407,
+        405
+      ],
+      "removed_alpha_pixels": 35965
+    },
+    {
+      "cell": [
+        0,
+        443,
+        444,
+        887
+      ],
+      "bbox": [
+        87,
+        29,
+        408,
+        410
+      ],
+      "removed_alpha_pixels": 33074
+    },
+    {
+      "cell": [
+        444,
+        443,
+        890,
+        887
+      ],
+      "bbox": [
+        44,
+        2,
+        331,
+        408
+      ],
+      "removed_alpha_pixels": 30716
+    },
+    {
+      "cell": [
+        890,
+        443,
+        1379,
+        887
+      ],
+      "bbox": [
+        19,
+        47,
+        464,
+        405
+      ],
+      "removed_alpha_pixels": 35917
+    },
+    {
+      "cell": [
+        1379,
+        443,
+        1774,
+        887
+      ],
+      "bbox": [
+        29,
+        37,
+        340,
+        408
+      ],
+      "removed_alpha_pixels": 28387
+    }
+  ],
+  "bytes": 1224123,
+  "sha256": "2db66733add2f26fed9679aafd476ae53055dc153a3252129f26de0992258e47",
+  "rig": "drawn keyframes only; no FBX binding",
+  "left": "mirrored artwork"
+}
