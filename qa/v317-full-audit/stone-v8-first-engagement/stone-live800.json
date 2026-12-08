@@ -1,0 +1,285 @@
+{
+  "trace": [
+    {
+      "t": 2.307200000000001,
+      "playing": true,
+      "deployed": 1,
+      "enemy": 1,
+      "damage": 0,
+      "allyDamage": 0,
+      "units": 2,
+      "error": null,
+      "stone": {
+        "x": 0.18814570000000005,
+        "lane": 1,
+        "hp": 303,
+        "facing": 1,
+        "walk": 0.9999274765064768,
+        "rig": "af317_tas_body_candidate",
+        "hit": 0,
+        "target": null
+      }
+    },
+    {
+      "t": 2.5406000000000004,
+      "playing": true,
+      "deployed": 1,
+      "enemy": 1,
+      "damage": 0,
+      "allyDamage": 0,
+      "units": 2,
+      "error": null,
+      "stone": {
+        "x": 0.19818190000000008,
+        "lane": 1,
+        "hp": 303,
+        "facing": 1,
+        "walk": 0.9999965106671483,
+        "rig": "af317_tas_body_candidate",
+        "hit": 0,
+        "target": null
+      }
+    },
+    {
+      "t": 2.7739,
+      "playing": true,
+      "deployed": 1,
+      "enemy": 1,
+      "damage": 0,
+      "allyDamage": 0,
+      "units": 2,
+      "error": null,
+      "stone": {
+        "x": 0.20821380000000006,
+        "lane": 1,
+        "hp": 303,
+        "facing": 1,
+        "walk": 0.9999998318988575,
+        "rig": "af317_tas_body_candidate",
+        "hit": 0,
+        "target": null
+      }
+    },
+    {
+      "t": 2.9906000000000006,
+      "playing": true,
+      "deployed": 1,
+      "enemy": 1,
+      "damage": 0,
+      "allyDamage": 0,
+      "units": 2,
+      "error": null,
+      "stone": {
+        "x": 0.21753190000000008,
+        "lane": 1,
+        "hp": 303,
+        "facing": 1,
+        "walk": 0.9999999899510733,
+        "rig": "af317_tas_body_candidate",
+        "hit": 0,
+        "target": null
+      }
+    },
+    {
+      "t": 3.2238999999999995,
+      "playing": true,
+      "deployed": 1,
+      "enemy": 1,
+      "damage": 0,
+      "allyDamage": 0,
+      "units": 2,
+      "error": null,
+      "stone": {
+        "x": 0.2275638000000001,
+        "lane": 1,
+        "hp": 303,
+        "facing": 1,
+        "walk": 0.9999999995158857,
+        "rig": "af317_tas_body_candidate",
+        "hit": 0,
+        "target": null
+      }
+    },
+    {
+      "t": 3.4406,
+      "playing": true,
+      "deployed": 1,
+      "enemy": 1,
+      "damage": 0,
+      "allyDamage": 0,
+      "units": 2,
+      "error": null,
+      "stone": {
+        "x": 0.23688190000000017,
+        "lane": 1,
+        "hp": 303,
+        "facing": 1,
+        "walk": 0.9999999999710601,
+        "rig": "af317_tas_body_candidate",
+        "hit": 0,
+        "target": null
+      }
+    },
+    {
+      "t": 3.6572,
+      "playing": true,
+      "deployed": 1,
+      "enemy": 1,
+      "damage": 0,
+      "allyDamage": 0,
+      "units": 2,
+      "error": null,
+      "stone": {
+        "x": 0.2461957000000002,
+        "lane": 1,
+        "hp": 303,
+        "facing": 1,
+        "walk": 0.9999999999982678,
+        "rig": "af317_tas_body_candidate",
+        "hit": 0,
+        "target": null
+      }
+    },
+    {
+      "t": 3.8571999999999997,
+      "playing": true,
+      "deployed": 1,
+      "enemy": 1,
+      "damage": 0,
+      "allyDamage": 0,
+      "units": 2,
+      "error": null,
+      "stone": {
+        "x": 0.2547957000000002,
+        "lane": 1,
+        "hp": 303,
+        "facing": 1,
+        "walk": 0.9999999999998713,
+        "rig": "af317_tas_body_candidate",
+        "hit": 0,
+        "target": null
+      }
+    },
+    {
+      "t": 4.0572,
+      "playing": true,
+      "deployed": 1,
+      "enemy": 1,
+      "damage": 0,
+      "allyDamage": 0,
+      "units": 2,
+      "error": null,
+      "stone": {
+        "x": 0.2633957000000001,
+        "lane": 1,
+        "hp": 303,
+        "facing": 1,
+        "walk": 0.9999999999999905,
+        "rig": "af317_tas_body_candidate",
+        "hit": 0,
+        "target": null
+      }
+    },
+    {
+      "t": 4.2738,
+      "playing": true,
+      "deployed": 1,
+      "enemy": 1,
+      "damage": 0,
+      "allyDamage": 0,
+      "units": 2,
+      "error": null,
+      "stone": {
+        "x": 0.2727095,
+        "lane": 1,
+        "hp": 303,
+        "facing": 1,
+        "walk": 0.9999999999999994,
+        "rig": "af317_tas_body_candidate",
+        "hit": 0,
+        "target": null
+      }
+    },
+    {
+      "t": 4.507200000000001,
+      "playing": true,
+      "deployed": 1,
+      "enemy": 1,
+      "damage": 0,
+      "allyDamage": 0,
+      "units": 2,
+      "error": null,
+      "stone": {
+        "x": 0.2748595,
+        "lane": 1,
+        "hp": 303,
+        "facing": 1,
+        "walk": 0.2635268549170703,
+        "rig": "af317_tas_body_candidate",
+        "hit": 0,
+        "target": null
+      }
+    },
+    {
+      "t": 4.740399999999999,
+      "playing": true,
+      "deployed": 1,
+      "enemy": 1,
+      "damage": 0,
+      "allyDamage": 0,
+      "units": 2,
+      "error": null,
+      "stone": {
+        "x": 0.2748595,
+        "lane": 1,
+        "hp": 303,
+        "facing": 1,
+        "walk": 0.0407948267889335,
+        "rig": "af317_tas_body_candidate",
+        "hit": 0,
+        "target": null
+      }
+    },
+    {
+      "t": 4.9572,
+      "playing": true,
+      "deployed": 1,
+      "enemy": 1,
+      "damage": 0,
+      "allyDamage": 6,
+      "units": 2,
+      "error": null,
+      "stone": {
+        "x": 0.2748595,
+        "lane": 1,
+        "hp": 297,
+        "facing": 1,
+        "walk": 0.0072005346411620035,
+        "rig": "af317_tas_body_candidate",
+        "hit": 0,
+        "target": null
+      }
+    },
+    {
+      "t": 5.173799999999998,
+      "playing": true,
+      "deployed": 1,
+      "enemy": 1,
+      "damage": 30,
+      "allyDamage": 6,
+      "units": 2,
+      "error": null,
+      "stone": {
+        "x": 0.2748595,
+        "lane": 1,
+        "hp": 297,
+        "facing": 1,
+        "walk": 0.001272973215606742,
+        "rig": "af317_tas_body_candidate",
+        "hit": 0,
+        "target": 2
+      }
+    }
+  ],
+  "errors": []
+}
