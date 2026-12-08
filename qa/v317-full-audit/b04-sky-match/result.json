@@ -1,0 +1,93 @@
+{
+  "sha256": "35afa5ec12af83cc28e994d81d82bf4b6fb154d78982e16ea50b280528b77343",
+  "rows": [
+    {
+      "width": 740,
+      "before": {
+        "floor": 1,
+        "best": 0,
+        "credits": 250,
+        "cups": 0
+      },
+      "after": {
+        "floor": 2,
+        "best": 1,
+        "credits": 515,
+        "cups": 0
+      },
+      "results": [
+        {
+          "v": "win",
+          "mode": "sky",
+          "resultMode": "",
+          "kind": "sky",
+          "sec": 35,
+          "gain": {
+            "cups": 0,
+            "credits": 265,
+            "tp": 100,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 8,
+            "kills": 5,
+            "damage": 227,
+            "towerDamage": 39819,
+            "portalTaken": 19440,
+            "spells": 0,
+            "lost": 2
+          }
+        }
+      ],
+      "errors": [],
+      "drags": 9,
+      "spawn_seen": false,
+      "attack_visible": false
+    },
+    {
+      "width": 800,
+      "before": {
+        "floor": 1,
+        "best": 0,
+        "credits": 250,
+        "cups": 0
+      },
+      "after": {
+        "floor": 2,
+        "best": 1,
+        "credits": 515,
+        "cups": 0
+      },
+      "results": [
+        {
+          "v": "win",
+          "mode": "sky",
+          "resultMode": "",
+          "kind": "sky",
+          "sec": 46,
+          "gain": {
+            "cups": 0,
+            "credits": 265,
+            "tp": 100,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 12,
+            "kills": 5,
+            "damage": 500,
+            "towerDamage": 39819,
+            "portalTaken": 25823,
+            "spells": 0,
+            "lost": 3
+          }
+        }
+      ],
+      "errors": [],
+      "drags": 12,
+      "spawn_seen": false,
+      "attack_visible": false
+    }
+  ]
+}
