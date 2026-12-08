@@ -1,0 +1,8 @@
+# V317 C03 | Play beyanı ve canlı yasal bağlantılar
+
+- Dal: recovery/v317-full-audit; önceki baş 6f9eb1266352df06bd63bd899a72c71528d9aaaa. 08.12.2026. Arena Forge Pro com.arenaforgepro.game.
+- Play Console, Uygulama içeriği: bekleyen beyan görünmüyor, 11 tamamlanmış beyan var. Veri güvenliği ve gizlilik politikası ekranındaki kayıt tarihi 17 Kasım 2026. Özet “3 veri türü toplanıyor veya paylaşılıyor” diyor; tek başına türlerin ve işleme amaçlarının V317'ye uyduğunu kanıtlamaz.
+- Console'da girilmiş iki adres: [Gizlilik](https://arena-forge-pro-yasal.netlify.app/gizlilik.html) ve [Hesap ve veri silme](https://arena-forge-pro-yasal.netlify.app/hesap-silme.html). İkisi de 200/HTTPS, HTML başlıkları Arena Forge Pro ile eşleşiyor. Canlı metinler mevcut repo taslaklarıyla aynı baytlar değil.
+- Uygulama içi kılavuzdaki Ayarlar → Hesap ve kayıt adı ve silme düğmesi kaynakla eşleşiyor. Canlı sunucunun gerçekten hesap/verileri sildiği doğrulanmadı. Hesap silme sayfasında dış yol olarak herkese açık GitHub issue ve Play geliştirici iletişimine yönlendirme var; doğrudan özel talep formu veya mailto görünmüyor. Sayfanın kendisi kişisel bilgi yazılmamasını söylüyor. Gerçek özel destek kanalı ve güvenli doğrulama akışı yayın öncesi ayrıca test edilmeli; test için kimsenin hesabı silinmedi.
+- [Google Play hesap silme politikası](https://support.google.com/googleplay/android-developer/answer/18265346) uygulama içinde ve dışında silme isteği başlatabilme ister. Burada link erişimi doğrulandı, talebin sunucuda sonuca ulaşması ve güncel veri güvenliği uyumu açık.
+- verify-legal.py salt okunur HTTPS sayfa doğrulaması; talep göndermez. Play/Netlify/ana dal/canlı oyun değişmedi, veri veya hesap silinmedi.

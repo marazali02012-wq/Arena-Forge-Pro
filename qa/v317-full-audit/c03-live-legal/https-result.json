@@ -1,0 +1,18 @@
+[
+  {
+    "url": "https://arena-forge-pro-yasal.netlify.app/gizlilik.html",
+    "status": 200,
+    "sha256": "763075f3b6e9f6f221bba6deb0f13b299996615c28d1c6b5586ae112eea119d1",
+    "links_public_issue": true,
+    "direct_email_link": false,
+    "embedded_form_present": false
+  },
+  {
+    "url": "https://arena-forge-pro-yasal.netlify.app/hesap-silme.html",
+    "status": 200,
+    "sha256": "6b2b54f2a63fd925ec5a2771e503b9b1772b8c6e5cc7479b3b11b09556625f04",
+    "links_public_issue": true,
+    "direct_email_link": false,
+    "embedded_form_present": false
+  }
+]
