@@ -1,4 +1,4 @@
-name: V317 Stone transition V7
+name: V317 Stone target direction V7
 on:
   push:
     branches: ['recovery/v317-full-audit']
@@ -7,7 +7,7 @@ on:
 permissions:
   contents: read
 jobs:
-  stone-transition:
+  stone-target-direction:
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -44,7 +44,7 @@ jobs:
           python3 qa/v317-full-audit/apply-new-stone-walk-v6.py "$w/v5.html" "$w/v6.html"
           python3 qa/v317-full-audit/apply-new-stone-walk-v7.py "$w/v6.html" "$w/v7.html"
           sha256sum "$w/"{316,body,v4,v5,v6,v7}.html | tee evidence/html-sha256.txt
-      - name: Controlled first step stop and reversal
+      - name: Controlled front and rear target policy
         shell: bash
         run: |
           set -euo pipefail
@@ -53,22 +53,41 @@ jobs:
           npm install --no-fund --no-audit --prefix "$RUNNER_TEMP/pw" playwright@1.62.1
           export NODE_PATH="$RUNNER_TEMP/pw/node_modules"
           "$RUNNER_TEMP/pw/node_modules/.bin/playwright" install --with-deps chromium
-          node --check qa/v317-full-audit/stone-transition-matrix.cjs
+          node --check qa/v317-full-audit/stone-target-direction.cjs
           for v in v4 v7; do
-            node qa/v317-full-audit/stone-transition-matrix.cjs "$w/$v.html" "evidence/$v"
+            node qa/v317-full-audit/stone-target-direction.cjs "$w/$v.html" "evidence/$v"
           done
-          if ! command -v ffmpeg >/dev/null; then
-            sudo apt-get update
-            sudo apt-get install -y ffmpeg
-          fi
-          for pair in 740-ally 740-enemy 800-ally 800-enemy; do
-            ffmpeg -nostdin -v error -framerate 25 -i "evidence/v4/$pair/%03d.jpg" -framerate 25 -i "evidence/v7/$pair/%03d.jpg" -filter_complex hstack=inputs=2 -c:v libx264 -pix_fmt yuv420p "evidence/$pair-v4-v7.mp4"
-          done
-          python3 qa/v317-full-audit/verify-stone-transition.py evidence/v4 evidence/v7 | tee evidence/transition-parity.json
+          python3 - <<'PY'
+          import json,math
+          from pathlib import Path
+          a,b=[json.loads(Path(f'evidence/{v}/target-direction.json').read_text()) for v in ('v4','v7')]
+          expected=[(w,t,s) for w in (740,800) for t in ('ally','enemy') for s in ('rear','front')]
+          keys='command target phase enemyStun effects quake t hp enemyHp x enemyX facing hits kind'.split()
+          results=[]
+          for rows in (a,b):
+              assert [(x['w'],x['team'],x['side']) for x in rows]==expected
+          for p,q in zip(a,b):
+              x,y=p['trace'],q['trace']
+              assert len(x)==len(y)==90
+              assert all(all(u[k]==v[k] for k in keys) for u,v in zip(x,y))
+              sign=1 if p['team']=='ally' else -1
+              for trace in (x,y):
+                  assert all(v['kind']=='af317_tas_body_candidate' and not v['err'] and math.isfinite(v['k']) and v['facing']==sign and v['k']*sign>0 for v in trace)
+                  assert all(v['t']>u['t'] for u,v in zip(trace,trace[1:]))
+                  if p['side']=='rear':
+                      assert all(v['target']!=702 for v in trace), 'rear target incorrectly selected'
+                      assert (trace[-1]['x']-trace[0]['x'])*sign>.03, 'no forward movement'
+                  else:
+                      assert any(v['target']==702 for v in trace), 'front target never selected'
+                      assert trace[-1]['hits']>trace[0]['hits'] and trace[-1]['enemyHp']<trace[0]['enemyHp'], 'no front normal hit'
+              results.append({'width':p['w'],'team':p['team'],'side':p['side'],'ticks':90,'target_frames':sum(v['target']==702 for v in y),'normal_hits':y[-1]['hits'],'final_enemy_hp':y[-1]['enemyHp'],'facing':sign})
+          Path('evidence/target-parity.json').write_text(json.dumps(results,indent=2))
+          print(json.dumps(results,indent=2))
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: stone-v7-transition-evidence
+          name: stone-v7-target-direction-evidence
           path: evidence/
           if-no-files-found: error
           retention-days: 14
