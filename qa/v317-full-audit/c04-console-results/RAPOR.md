@@ -1,0 +1,9 @@
+# Arena Forge Pro V317 | C04 Play Console salt okunur denetim
+
+8 Aralık 2026. Dal: recovery/v317-full-audit. Başlangıç: f627cfdea88b2ea09d6979ecf317f45254879935.
+
+- **Lansman öncesi rapor:** Genel bakışta test sonucu yerine “Lansman öncesi rapor oluşturmak için yapı yükleyin” gösterildi. Ne V315 ne de V317 için görünen bir rapor vardı. Yeni yükleme veya test talebi yapılmadı.
+- **Android vitals:** Kilitlenmeler ve ANR'ler, son 28 gün (10 Kasım–8 Aralık), kullanıcı tarafından algılanan sorunlar filtresi: “Sonuç yok”. Bu ekran sıfır hata, her sürümün denendiği veya V317'nin belirli bir FPS değerine ulaştığı anlamına gelmez.
+- **V315 uyarıları:** En yeni sürümler ve paketler ekranı dahili ve kapalı testte 315 (3.60.315) gösterdi; aynı sürüm için eski AndroidX Fragment 1.0.0 (Console önerisi 1.2.1+) ve büyük ekranda yeniden boyutlandırma/yön kısıtlaması uyarıları görüldü. Bunlar V317 kurulumu veya testi değildir.
+- **Çapraz kontrol:** Eski yerel V316 AAB'nin bağımlılık metaverisinde de androidx.fragment:fragment:1.0.0 görüldü. Dalın Gradle dosyasında Fragment doğrudan yok; tek doğrudan uygulama bağımlılığı app-update:2.1.0. [Google Maven POM](https://dl.google.com/dl/android/maven2/com/google/android/play/app-update/2.1.0/app-update-2.1.0.pom) onun üç doğrudan bağımlılığını doğruladı ancak alt POM sorguları zaman aşımına uğradı. Fragment'i getiren zincir henüz doğrulanmadı. Manifest sensörlü yatay yön istiyor; tablet/katlanabilir testi olmadan yönü değiştirme.
+- **Sonraki doğrulama:** Android SDK bulunan ortamda `./gradlew :app:dependencyInsight --dependency androidx.fragment:fragment --configuration releaseRuntimeClasspath` ile zinciri doğrula; sürüm değişirse uygulama içi güncelleme ve açılış testi yap. V317 cihaz ve Play kabulü açık. Sadece görüntülendi; Play, paket, oyun dosyası ve kullanıcı/üretim ayarlarına dokunulmadı.
