@@ -1,0 +1,10 @@
+# H02: Arena uzatma saati ve beraberlik
+
+Kök neden: otorite uzatmayı açıp geçen süreyi mevcut anlık durumla gönderiyor, diğer koltuk süreyi alıyor ama yerel uzatma göstergesini değiştirmiyor. Bu yüzden ev sahibi `UZ 00:29` görürken rakibinde `00:00` takılı kalıyordu. Onaylı ve sıralı aktif Arena durumu ana süreyi geçtiğinde, ikinci istemci mevcut uzatma göstergesini seçer. Son durum paketi tek başına uzatma başlatmaz. Sunucu protokolü, süre, hasar, diğer modlar ve ekran yerleşimi değişmez.
+
+- Birim: 7 saat kontrolü, stok RED ve aday GREEN. Mevcut süre sonu kuralında üstün portal oranı, eşitlik ve uzatma sonu için 5/5 kontrol iki kaynakta da geçti; oyun kuralı değişmedi.
+- 740×360 ve 800×360 iki yerel Chromium oturumu, aynı sunucu adayı, sahte hesap/SQL. Eski ve yeni yapı ayrı odalarda, saat hızlandırılmadan 180 sn düzenli süre + 30 sn uzatma. Beraberlik senaryosunda iki taraf da kart oynamadı ve portal canları 39.819 kaldı. Stok ikinci oturum `00:00`; yeni aday `UZ 00:29` (gerçek ekran kanıtı).
+- Beraberlik iki oturumda da aynı; iki bakiyede 100 kupa korunur. Bir yerel kupa kayıt isteği (beraberlik için sıfır değişim döndüren sahte SQL). Canlı hesap, gerçek SQL, diğer modlar ve fiziksel Android açık. Yayın, ana dal ve canlı değişmedi.
+- [İki uzatma ekranı](UZATMA.webp) · [Ham ölçüm](SONUC.json). Giriş SHA256 `256c06a6432622f8907e89c71876974b161c770eae0b22eb26a2b2bcee98350e`; çıkış `d93bc45a35d05f3785d9d2450fa7a459cb93ae616edce052f7460b402f1e37c3`.
+- Tekrar: `python apply.py V317.html candidate.html`; önceki H02 yerel sunucu fixture'ında beraberlik makbuzu için iki tarafa 0 değişim/100 kupa döndür. Ayrı süreçlerde `QA_VARIANT=stock|fixed CHROMIUM=… python verify.py V317.html|candidate.html`. Geri dönüş: yalnız bu yama adımını atla.
+- Koşular beklenen sonuç ve zaman doğrulamalarını bitirip JSON yazdı. İlk test dosyasında son temizleme sırasında tarayıcı değişkeni saha ölçümüyle çakıştığı için çıkış kodu 1 oluştu; bu test koşucu hatasıdır. Değişken adı kayıtta düzeltildi ve ham iki koşu `collect.py` ile bağımsız olarak yeniden doğrulandı; oyun sürümü veya maç sonucu değişmedi.
