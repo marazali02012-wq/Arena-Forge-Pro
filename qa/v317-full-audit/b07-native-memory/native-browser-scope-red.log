@@ -1,0 +1,22 @@
+menu-cold 60.57 {'documents': 2, 'nodes': 8205, 'jsEventListeners': 689} 527484
+match-1-mid 64.47 {'documents': 1, 'nodes': 8265, 'jsEventListeners': 793} 615800
+match-1-end 64.46 {'documents': 1, 'nodes': 8247, 'jsEventListeners': 796} 668284
+menu-1-natural 67.86 {'documents': 1, 'nodes': 11299, 'jsEventListeners': 821} 688664
+menu-1-after-gc 63.99 {'documents': 1, 'nodes': 8547, 'jsEventListeners': 797} 632836
+match-2-mid 65.01 {'documents': 1, 'nodes': 8492, 'jsEventListeners': 808} 696124
+match-2-end 63.49 {'documents': 1, 'nodes': 8480, 'jsEventListeners': 808} 716704
+menu-2-natural 63.05 {'documents': 1, 'nodes': 8594, 'jsEventListeners': 808} 689960
+menu-2-after-gc 62.82 {'documents': 1, 'nodes': 8556, 'jsEventListeners': 808} 668056
+match-3-mid 64.2 {'documents': 1, 'nodes': 8528, 'jsEventListeners': 808} 740300
+match-3-end 63.62 {'documents': 1, 'nodes': 8487, 'jsEventListeners': 808} 737356
+menu-3-natural 62.93 {'documents': 1, 'nodes': 9240, 'jsEventListeners': 819} 691196
+menu-3-after-gc 62.67 {'documents': 1, 'nodes': 8557, 'jsEventListeners': 808} 668832
+match-4-mid 64.68 {'documents': 1, 'nodes': 8499, 'jsEventListeners': 818} 716928
+match-4-end 64.05 {'documents': 1, 'nodes': 8490, 'jsEventListeners': 814} 735712
+menu-4-natural 63.57 {'documents': 1, 'nodes': 10939, 'jsEventListeners': 839} 702636
+menu-4-after-gc 62.8 {'documents': 1, 'nodes': 8560, 'jsEventListeners': 814} 680340
+Traceback (most recent call last):
+  File "/workspace/shared/afp-b04/b07/memory/native-dump.py", line 86, in <module>
+    assert len(mem_stream)==1
+           ^^^^^^^^^^^^^^^^^^
+AssertionError

@@ -1,0 +1,563 @@
+{
+  "candidate_sha256": "f40a88522aaf61d7d2bf76bfecb7f52e3b3c297ac94b69c9ce43ec0cc76556a6",
+  "dump_points": [
+    "menu-cold",
+    "menu-1-after-gc",
+    "menu-2-after-gc",
+    "menu-3-after-gc"
+  ],
+  "cdp_guids": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "trace_ids": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "time_gaps_s": [
+    14.651,
+    14.407,
+    14.16
+  ],
+  "before_warm": "menu-1-after-gc",
+  "after_warm": "menu-3-after-gc",
+  "process_names": [
+    "Browser",
+    "GPU Process",
+    "Renderer",
+    "unknown"
+  ],
+  "top_renderer_or_gpu_changes": [
+    {
+      "process": "Renderer",
+      "allocator": "cc",
+      "before_mib": 100.16,
+      "after_mib": 121.402,
+      "delta_mib": 21.242
+    },
+    {
+      "process": "Renderer",
+      "allocator": "cc/image_memory",
+      "before_mib": 96.105,
+      "after_mib": 117.324,
+      "delta_mib": 21.219
+    },
+    {
+      "process": "Renderer",
+      "allocator": "cc/image_memory/cache_<id>",
+      "before_mib": 37.434,
+      "after_mib": 57.785,
+      "delta_mib": 20.352
+    },
+    {
+      "process": "Renderer",
+      "allocator": "cc/image_memory/cache_<id>/at_raster",
+      "before_mib": 37.434,
+      "after_mib": 57.785,
+      "delta_mib": 20.352
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc/allocated_objects",
+      "before_mib": 24.525,
+      "after_mib": 30.668,
+      "delta_mib": 6.143
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc/allocated_objects/<unspecified>",
+      "before_mib": 24.525,
+      "after_mib": 30.668,
+      "delta_mib": 6.143
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc/partitions",
+      "before_mib": 8.464,
+      "after_mib": 4.821,
+      "delta_mib": -3.642
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc/partitions/buffer",
+      "before_mib": 7.901,
+      "after_mib": 4.515,
+      "delta_mib": -3.386
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc/partitions/buffer/buckets",
+      "before_mib": 7.901,
+      "after_mib": 4.515,
+      "delta_mib": -3.386
+    },
+    {
+      "process": "Renderer",
+      "allocator": "malloc",
+      "before_mib": 55.003,
+      "after_mib": 57.68,
+      "delta_mib": 2.676
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc",
+      "before_mib": 32.989,
+      "after_mib": 35.489,
+      "delta_mib": 2.5
+    },
+    {
+      "process": "Renderer",
+      "allocator": "malloc/allocated_objects",
+      "before_mib": 40.55,
+      "after_mib": 42.732,
+      "delta_mib": 2.182
+    },
+    {
+      "process": "Renderer",
+      "allocator": "malloc/allocated_objects/<unspecified>",
+      "before_mib": 40.55,
+      "after_mib": 42.732,
+      "delta_mib": 2.182
+    },
+    {
+      "process": "Renderer",
+      "allocator": "discardable/segment_24",
+      "before_mib": 1.785,
+      "after_mib": 0.004,
+      "delta_mib": -1.781
+    },
+    {
+      "process": "Renderer",
+      "allocator": "discardable/segment_24/<unspecified>",
+      "before_mib": 1.785,
+      "after_mib": 0.004,
+      "delta_mib": -1.781
+    },
+    {
+      "process": "Renderer",
+      "allocator": "discardable/segment_24/allocated_objects",
+      "before_mib": 2.219,
+      "after_mib": 4.0,
+      "delta_mib": 1.781
+    },
+    {
+      "process": "Renderer",
+      "allocator": "discardable",
+      "before_mib": 1.906,
+      "after_mib": 0.578,
+      "delta_mib": -1.328
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc/partitions/buffer/buckets/directMap_9",
+      "before_mib": 2.791,
+      "after_mib": 1.566,
+      "delta_mib": -1.226
+    },
+    {
+      "process": "Renderer",
+      "allocator": "web_cache",
+      "before_mib": 48.392,
+      "after_mib": 49.616,
+      "delta_mib": 1.224
+    },
+    {
+      "process": "Renderer",
+      "allocator": "web_cache/Image_resources",
+      "before_mib": 48.359,
+      "after_mib": 49.583,
+      "delta_mib": 1.224
+    },
+    {
+      "process": "Renderer",
+      "allocator": "blink_gc",
+      "before_mib": 6.892,
+      "after_mib": 7.968,
+      "delta_mib": 1.076
+    },
+    {
+      "process": "Renderer",
+      "allocator": "blink_gc/main",
+      "before_mib": 6.892,
+      "after_mib": 7.968,
+      "delta_mib": 1.076
+    },
+    {
+      "process": "Renderer",
+      "allocator": "blink_gc/main/heap",
+      "before_mib": 6.892,
+      "after_mib": 7.968,
+      "delta_mib": 1.076
+    },
+    {
+      "process": "Renderer",
+      "allocator": "cc/image_memory/cache_<id>",
+      "before_mib": 58.672,
+      "after_mib": 59.539,
+      "delta_mib": 0.867
+    },
+    {
+      "process": "Renderer",
+      "allocator": "cc/image_memory/cache_<id>/at_raster",
+      "before_mib": 58.672,
+      "after_mib": 59.539,
+      "delta_mib": 0.867
+    },
+    {
+      "process": "Renderer",
+      "allocator": "skia",
+      "before_mib": 2.889,
+      "after_mib": 3.639,
+      "delta_mib": 0.75
+    },
+    {
+      "process": "Renderer",
+      "allocator": "skia/sk_resource_cache",
+      "before_mib": 2.291,
+      "after_mib": 2.98,
+      "delta_mib": 0.689
+    },
+    {
+      "process": "Renderer",
+      "allocator": "v8",
+      "before_mib": 65.541,
+      "after_mib": 66.195,
+      "delta_mib": 0.654
+    },
+    {
+      "process": "Renderer",
+      "allocator": "v8/main",
+      "before_mib": 65.06,
+      "after_mib": 65.715,
+      "delta_mib": 0.654
+    },
+    {
+      "process": "Renderer",
+      "allocator": "malloc/partitions/allocator/buckets/directMap_4",
+      "before_mib": 0.896,
+      "after_mib": 0.257,
+      "delta_mib": -0.639
+    },
+    {
+      "process": "Renderer",
+      "allocator": "v8/main/heap",
+      "before_mib": 64.582,
+      "after_mib": 65.219,
+      "delta_mib": 0.637
+    },
+    {
+      "process": "Renderer",
+      "allocator": "malloc/partitions/allocator/buckets",
+      "before_mib": 11.964,
+      "after_mib": 12.508,
+      "delta_mib": 0.544
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc/partitions/buffer/buckets/directMap_10",
+      "before_mib": 1.167,
+      "after_mib": 0.655,
+      "delta_mib": -0.512
+    },
+    {
+      "process": "Renderer",
+      "allocator": "v8/main/heap/code_space",
+      "before_mib": 2.227,
+      "after_mib": 2.73,
+      "delta_mib": 0.504
+    },
+    {
+      "process": "Renderer",
+      "allocator": "malloc/partitions/allocator",
+      "before_mib": 14.397,
+      "after_mib": 14.892,
+      "delta_mib": 0.496
+    },
+    {
+      "process": "Renderer",
+      "allocator": "malloc/partitions",
+      "before_mib": 14.453,
+      "after_mib": 14.948,
+      "delta_mib": 0.495
+    },
+    {
+      "process": "Renderer",
+      "allocator": "blink_gc/main/heap/NormalPageSpace3",
+      "before_mib": 2.25,
+      "after_mib": 2.666,
+      "delta_mib": 0.415
+    },
+    {
+      "process": "Renderer",
+      "allocator": "blink_gc/main/heap/NormalPageSpace3/pages",
+      "before_mib": 2.25,
+      "after_mib": 2.666,
+      "delta_mib": 0.415
+    },
+    {
+      "process": "GPU Process",
+      "allocator": "malloc",
+      "before_mib": 6.152,
+      "after_mib": 6.553,
+      "delta_mib": 0.4
+    },
+    {
+      "process": "GPU Process",
+      "allocator": "malloc/partitions",
+      "before_mib": 1.087,
+      "after_mib": 1.463,
+      "delta_mib": 0.376
+    },
+    {
+      "process": "GPU Process",
+      "allocator": "malloc/partitions/allocator",
+      "before_mib": 1.043,
+      "after_mib": 1.407,
+      "delta_mib": 0.364
+    },
+    {
+      "process": "GPU Process",
+      "allocator": "malloc/partitions/allocator/buckets",
+      "before_mib": 0.996,
+      "after_mib": 1.347,
+      "delta_mib": 0.351
+    },
+    {
+      "process": "Renderer",
+      "allocator": "malloc/partitions/allocator/buckets/directMap_5",
+      "before_mib": 0.547,
+      "after_mib": 0.882,
+      "delta_mib": 0.335
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc/partitions/array_buffer",
+      "before_mib": 0.563,
+      "after_mib": 0.307,
+      "delta_mib": -0.256
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc/partitions/array_buffer/buckets",
+      "before_mib": 0.563,
+      "after_mib": 0.307,
+      "delta_mib": -0.256
+    },
+    {
+      "process": "Renderer",
+      "allocator": "v8/main/heap/large_object_space",
+      "before_mib": 45.602,
+      "after_mib": 45.359,
+      "delta_mib": -0.242
+    },
+    {
+      "process": "Renderer",
+      "allocator": "v8/main/heap/trusted_space",
+      "before_mib": 1.316,
+      "after_mib": 1.551,
+      "delta_mib": 0.234
+    },
+    {
+      "process": "Renderer",
+      "allocator": "blink_gc/main/heap/NormalPageSpace2",
+      "before_mib": 1.532,
+      "after_mib": 1.72,
+      "delta_mib": 0.187
+    },
+    {
+      "process": "Renderer",
+      "allocator": "blink_gc/main/heap/NormalPageSpace2/pages",
+      "before_mib": 1.532,
+      "after_mib": 1.72,
+      "delta_mib": 0.187
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc/partitions/buffer/buckets/directMap_16",
+      "before_mib": 0.413,
+      "after_mib": 0.232,
+      "delta_mib": -0.181
+    }
+  ],
+  "top_unfiltered_changes": [
+    {
+      "process": "Renderer",
+      "allocator": "cc",
+      "before_mib": 100.16,
+      "after_mib": 121.402,
+      "delta_mib": 21.242
+    },
+    {
+      "process": "Renderer",
+      "allocator": "cc/image_memory",
+      "before_mib": 96.105,
+      "after_mib": 117.324,
+      "delta_mib": 21.219
+    },
+    {
+      "process": "Renderer",
+      "allocator": "cc/image_memory/cache_<id>",
+      "before_mib": 37.434,
+      "after_mib": 57.785,
+      "delta_mib": 20.352
+    },
+    {
+      "process": "Renderer",
+      "allocator": "cc/image_memory/cache_<id>/at_raster",
+      "before_mib": 37.434,
+      "after_mib": 57.785,
+      "delta_mib": 20.352
+    },
+    {
+      "process": "Browser",
+      "allocator": "discardable",
+      "before_mib": 100.148,
+      "after_mib": 120.168,
+      "delta_mib": 20.02
+    },
+    {
+      "process": "Browser",
+      "allocator": "discardable/process_2",
+      "before_mib": 100.148,
+      "after_mib": 120.168,
+      "delta_mib": 20.02
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc/allocated_objects",
+      "before_mib": 24.525,
+      "after_mib": 30.668,
+      "delta_mib": 6.143
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc/allocated_objects/<unspecified>",
+      "before_mib": 24.525,
+      "after_mib": 30.668,
+      "delta_mib": 6.143
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc/partitions",
+      "before_mib": 8.464,
+      "after_mib": 4.821,
+      "delta_mib": -3.642
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc/partitions/buffer",
+      "before_mib": 7.901,
+      "after_mib": 4.515,
+      "delta_mib": -3.386
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc/partitions/buffer/buckets",
+      "before_mib": 7.901,
+      "after_mib": 4.515,
+      "delta_mib": -3.386
+    },
+    {
+      "process": "Renderer",
+      "allocator": "malloc",
+      "before_mib": 55.003,
+      "after_mib": 57.68,
+      "delta_mib": 2.676
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc",
+      "before_mib": 32.989,
+      "after_mib": 35.489,
+      "delta_mib": 2.5
+    },
+    {
+      "process": "Renderer",
+      "allocator": "malloc/allocated_objects",
+      "before_mib": 40.55,
+      "after_mib": 42.732,
+      "delta_mib": 2.182
+    },
+    {
+      "process": "Renderer",
+      "allocator": "malloc/allocated_objects/<unspecified>",
+      "before_mib": 40.55,
+      "after_mib": 42.732,
+      "delta_mib": 2.182
+    },
+    {
+      "process": "Renderer",
+      "allocator": "discardable/segment_24",
+      "before_mib": 1.785,
+      "after_mib": 0.004,
+      "delta_mib": -1.781
+    },
+    {
+      "process": "Renderer",
+      "allocator": "discardable/segment_24/<unspecified>",
+      "before_mib": 1.785,
+      "after_mib": 0.004,
+      "delta_mib": -1.781
+    },
+    {
+      "process": "Renderer",
+      "allocator": "discardable/segment_24/allocated_objects",
+      "before_mib": 2.219,
+      "after_mib": 4.0,
+      "delta_mib": 1.781
+    },
+    {
+      "process": "unknown",
+      "allocator": "malloc",
+      "before_mib": 2.667,
+      "after_mib": 4.027,
+      "delta_mib": 1.36
+    },
+    {
+      "process": "Renderer",
+      "allocator": "discardable",
+      "before_mib": 1.906,
+      "after_mib": 0.578,
+      "delta_mib": -1.328
+    },
+    {
+      "process": "Renderer",
+      "allocator": "partition_alloc/partitions/buffer/buckets/directMap_9",
+      "before_mib": 2.791,
+      "after_mib": 1.566,
+      "delta_mib": -1.226
+    },
+    {
+      "process": "Renderer",
+      "allocator": "web_cache",
+      "before_mib": 48.392,
+      "after_mib": 49.616,
+      "delta_mib": 1.224
+    },
+    {
+      "process": "Renderer",
+      "allocator": "web_cache/Image_resources",
+      "before_mib": 48.359,
+      "after_mib": 49.583,
+      "delta_mib": 1.224
+    },
+    {
+      "process": "unknown",
+      "allocator": "malloc/allocated_objects",
+      "before_mib": 2.043,
+      "after_mib": 3.267,
+      "delta_mib": 1.224
+    },
+    {
+      "process": "Renderer",
+      "allocator": "blink_gc",
+      "before_mib": 6.892,
+      "after_mib": 7.968,
+      "delta_mib": 1.076
+    }
+  ]
+}
