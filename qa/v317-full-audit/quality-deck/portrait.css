@@ -1,0 +1,11 @@
+#hmdHeroDetailOverlay .afp93-upgrade{min-height:0;overflow-y:auto;overscroll-behavior:contain;padding-bottom:8px}
+.afp93-rank-fx{position:absolute;top:0;right:0;bottom:0;left:0;z-index:9;overflow:hidden;pointer-events:none;isolation:isolate}
+.afp93-rank-fx i{position:absolute;display:block}
+.afp93-rank-bloom{top:20%;left:-15%;width:130%;height:95%;background:radial-gradient(ellipse at 50% 70%,#fab94a81, #7855212b 44%,transparent 68%);animation:rankBloom 1.25s ease both}
+.afp93-rank-sweep{top:-20%;left:-62%;width:34%;height:150%;background:linear-gradient(90deg,transparent,#f6c07444 35%,#fff3c696 52%,#f6c07444 58%,transparent);transform:skewX(-19deg);animation:rankSweep .78s .13s cubic-bezier(.28,.06,.32,1) both}
+.afp93-rank-mark{position:absolute;right:4%;bottom:5%;left:4%;display:flex;align-items:center;justify-content:center;gap:7px;min-height:32px;padding:4px 6px;color:#ffdc89;background:linear-gradient(150deg,#253044f5,#101725 55%,#2a2530);border:1px solid #d0a15c;border-radius:9px;box-shadow:inset 0 1px #fff1b967,0 6px 15px #0009;text-shadow:0 2px #000;font:800 12px/1.15 system-ui,sans-serif;letter-spacing:.03em;animation:rankMark 1.25s cubic-bezier(.22,.8,.28,1) both}
+.afp93-rank-mark small{font-size:11px;color:#d3c5ad}.afp93-rank-mark b{font-size:15px;color:#fff1b1}
+@keyframes rankBloom{0%,100%{opacity:0}26%{opacity:1}70%{opacity:.39}}
+@keyframes rankSweep{0%{transform:translateX(0) skewX(-19deg);opacity:0}22%{opacity:.85}100%{transform:translateX(510%) skewX(-19deg);opacity:0}}
+@keyframes rankMark{0%,8%{opacity:0;transform:translateY(10px) scale(.96)}30%,78%{opacity:1;transform:translateY(0) scale(1)}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.afp93-rank-fx i{display:none}.afp93-rank-mark{animation:none}}

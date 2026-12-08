@@ -86,6 +86,9 @@ Uygulama sırası: **H02 → H03/H16’nın yapılabilir işleri**, mevcut B/C k
 - [ ] H04c: hazır/bekleyen sandığın ayrımı ve gerçek tek açılış animasyonu; çift ödül yok. Bayrak hareketi için bağımsız görsel katman, kilitli durum için simge ve yazı.
 - [ ] H04d: gerçek cihaz ve eski WebView, 740×360 ve 800×360 kontrolü, menüden savaşa geçiş, hareket azaltma. Fiziksel FPS/ısı ölçülmeden kabul yok.
 
+## Oyun geneli kalite planı
+[Q01–Q12: arayüz, savaş, minyonlar, arenalar, modlar, cihaz ve AAB](quality-deck/KALITE-PLANI.md). [Q01 portre odaklı yükseltme](quality-deck/RAPOR.md) yerel iki boyutta ayrı aday olarak geçti. Sırada Q04 sandık ve Q05 savaş ekranı; kritik yayın kapıları açık.
+
 ## Bu oturumdaki engeller
 GitHub bağlantı aracıyla dosyalar ve HEAD okunabildi; yerel Git DNS github.com çözümlenemedi. A01–03 yerel ZIP'leri bu oturumda bulunmadı, Drive isim sorgusu sonuç vermedi. Yeni minyon atlası veya oyun kodu değiştirilmedi ve fiziksel test yapılmadı. Bu belge mevcut gerçek raporların konsolidasyonudur, tamamlanmış onarım değildir. Önce B02 çevrim içi doğrulama; A01–A16 sona ertelendi.
 
