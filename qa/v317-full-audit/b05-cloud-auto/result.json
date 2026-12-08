@@ -1,0 +1,17 @@
+{
+  "sha256": "7897faa621ea22cabbeb1c8410ca0650a975fefd79616cad02ee1e02afaa47d0",
+  "rows": [
+    {
+      "case": "network-disconnect-no-write-local-preserved",
+      "pass": true
+    },
+    {
+      "case": "online-event-retries",
+      "pass": true
+    },
+    {
+      "case": "older-second-client-does-not-replace-cloud",
+      "pass": true
+    }
+  ]
+}
