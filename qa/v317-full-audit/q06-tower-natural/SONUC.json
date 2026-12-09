@@ -1,0 +1,254 @@
+{
+ "controlled": 18,
+ "controlled_mechanics_equal": true,
+ "controlled_boss_visual_walk_blend_differences": [
+  [
+   740,
+   "sky",
+   0.858,
+   0.926
+  ],
+  [
+   740,
+   "sky",
+   0.989,
+   0.994
+  ],
+  [
+   740,
+   "sky",
+   0.999,
+   1
+  ]
+ ],
+ "natural": [
+  {
+   "phase": "after",
+   "sha": "982784706d8a45bef592af2bc5029d44ffa0e0fb1edb2a07ceacc150f9f2da3b",
+   "exit": 0,
+   "alize_frames": 0,
+   "alize_max_px": null,
+   "width": 740,
+   "before": {
+    "floor": 5,
+    "best": 0,
+    "credits": 250,
+    "cups": 0
+   },
+   "after": {
+    "floor": 6,
+    "best": 5,
+    "credits": 510,
+    "cups": 0
+   },
+   "results": [
+    {
+     "v": "win",
+     "mode": "tower",
+     "resultMode": "",
+     "kind": "tower",
+     "sec": 44,
+     "gain": {
+      "cups": 0,
+      "credits": 260,
+      "tp": 100,
+      "dust": 0,
+      "levels": 1
+     },
+     "stats": {
+      "deployed": 10,
+      "kills": 6,
+      "damage": 461,
+      "towerDamage": 39819,
+      "portalTaken": 29632,
+      "spells": 0,
+      "lost": 3
+     }
+    }
+   ],
+   "errors": [],
+   "drags": 10,
+   "observed": {
+    "spawn": 1,
+    "walk": true,
+    "pairs": 248,
+    "shift": 0,
+    "normalBoss": 3,
+    "normalAlly": 6,
+    "specialBoss": 0,
+    "lane": 1
+   }
+  },
+  {
+   "phase": "after",
+   "sha": "982784706d8a45bef592af2bc5029d44ffa0e0fb1edb2a07ceacc150f9f2da3b",
+   "exit": 1,
+   "alize_frames": 21,
+   "alize_max_px": 15.48,
+   "width": 800,
+   "before": {
+    "floor": 5,
+    "best": 0,
+    "credits": 250,
+    "cups": 0
+   },
+   "after": {
+    "floor": 6,
+    "best": 5,
+    "credits": 510,
+    "cups": 0
+   },
+   "results": [
+    {
+     "v": "win",
+     "mode": "tower",
+     "resultMode": "",
+     "kind": "tower",
+     "sec": 41,
+     "gain": {
+      "cups": 0,
+      "credits": 260,
+      "tp": 100,
+      "dust": 0,
+      "levels": 1
+     },
+     "stats": {
+      "deployed": 10,
+      "kills": 6,
+      "damage": 542,
+      "towerDamage": 39822,
+      "portalTaken": 26391,
+      "spells": 0,
+      "lost": 5
+     }
+    }
+   ],
+   "errors": [],
+   "drags": 10,
+   "observed": {
+    "spawn": 1,
+    "walk": false,
+    "pairs": 692,
+    "shift": 15.479999999999999,
+    "normalBoss": 4,
+    "normalAlly": 5,
+    "specialBoss": 0,
+    "lane": 1
+   }
+  },
+  {
+   "phase": "guarded",
+   "sha": "18f77ce1304cc4492f36fac70b0b725b4cdb70482a5bd49c3ffa65ecd213394d",
+   "exit": 0,
+   "alize_frames": 0,
+   "alize_max_px": null,
+   "width": 740,
+   "before": {
+    "floor": 5,
+    "best": 0,
+    "credits": 250,
+    "cups": 0
+   },
+   "after": {
+    "floor": 6,
+    "best": 5,
+    "credits": 510,
+    "cups": 0
+   },
+   "results": [
+    {
+     "v": "win",
+     "mode": "tower",
+     "resultMode": "",
+     "kind": "tower",
+     "sec": 44,
+     "gain": {
+      "cups": 0,
+      "credits": 260,
+      "tp": 100,
+      "dust": 0,
+      "levels": 1
+     },
+     "stats": {
+      "deployed": 11,
+      "kills": 7,
+      "damage": 452,
+      "towerDamage": 39853,
+      "portalTaken": 14904,
+      "spells": 0,
+      "lost": 8
+     }
+    }
+   ],
+   "errors": [],
+   "drags": 11,
+   "observed": {
+    "spawn": 1,
+    "walk": true,
+    "pairs": 344,
+    "shift": 0.8047675831472859,
+    "normalBoss": 6,
+    "normalAlly": 8,
+    "specialBoss": 5,
+    "lane": 1
+   }
+  },
+  {
+   "phase": "guarded",
+   "sha": "18f77ce1304cc4492f36fac70b0b725b4cdb70482a5bd49c3ffa65ecd213394d",
+   "exit": 1,
+   "alize_frames": 39,
+   "alize_max_px": 0,
+   "width": 800,
+   "before": {
+    "floor": 5,
+    "best": 0,
+    "credits": 250,
+    "cups": 0
+   },
+   "after": {
+    "floor": 6,
+    "best": 5,
+    "credits": 510,
+    "cups": 0
+   },
+   "results": [
+    {
+     "v": "win",
+     "mode": "tower",
+     "resultMode": "",
+     "kind": "tower",
+     "sec": 47,
+     "gain": {
+      "cups": 0,
+      "credits": 260,
+      "tp": 100,
+      "dust": 0,
+      "levels": 1
+     },
+     "stats": {
+      "deployed": 12,
+      "kills": 8,
+      "damage": 600,
+      "towerDamage": 39819,
+      "portalTaken": 27864,
+      "spells": 0,
+      "lost": 0
+     }
+    }
+   ],
+   "errors": [],
+   "drags": 12,
+   "observed": {
+    "spawn": 1,
+    "walk": false,
+    "pairs": 330,
+    "shift": 8.64,
+    "normalBoss": 4,
+    "normalAlly": 6,
+    "specialBoss": 0,
+    "lane": 1
+   }
+  }
+ ]
+}
