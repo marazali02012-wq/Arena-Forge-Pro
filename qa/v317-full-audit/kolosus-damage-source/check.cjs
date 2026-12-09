@@ -1,0 +1,10 @@
+'use strict';
+const assert=require('node:assert/strict'),{createStatusOwners}=require('./provenance.js');
+const authors=createStatusOwners(),one={seat:1,team:'A'},two={seat:2,team:'B'};
+const old={},next={};
+if(!process.env.QA_ORIGINAL)authors.remember(null,old,one);
+assert.deepEqual(authors.read(old),one,'Ruul burn must retain the actual applying unit');
+authors.remember(old,old,two);assert.deepEqual(authors.read(old),one);
+authors.remember(old,next,two);assert.deepEqual(authors.read(next),two);
+assert.equal(authors.read({}),undefined);
+console.log('PASS status source stays with real application; refresh cannot transfer credit');
