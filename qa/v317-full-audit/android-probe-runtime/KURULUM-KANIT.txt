@@ -1,0 +1,12 @@
+offline confirmed
+Performing Streamed Install
+Success
+    versionCode=317 minSdk=24 targetSdk=36
+    versionName=3.60.317-test
+Starting: Intent { cmp=com.arenaforgepro.game.v317test/com.arenaforgepro.game.GameActivity }
+Status: timeout
+LaunchState: UNKNOWN (-1)
+Activity: com.arenaforgepro.game.v317test/com.arenaforgepro.game.GameActivity
+WaitTime: 12172
+Complete
+INFO         | Boot completed in 310750 ms
