@@ -9,8 +9,14 @@ permissions:
 jobs:
   old-start-diagnosis:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -26,14 +32,26 @@ jobs:
           [[ "${#files[@]}" -eq 1 ]]
           unzip -p "${files[0]}" base/assets/www/index.html > old-build/v316.html
           echo '28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687  old-build/v316.html' | sha256sum -c - | tee old-start-proof/source-check.txt
-      - name: Start the exact legacy game in an isolated Chromium
+      - name: Reconstruct the byte-exact V317 game HTML
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash qa/v317-full-audit/v317-reconstruction/rebuild.sh old-build/v316.html old-build/v317-base.html
+          printf '12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc  %s\n' old-build/v317-base.html | sha256sum -c -
+          python3 qa/v317-full-audit/android-current-kvm/bridge.py old-build/v317-base.html old-build/v317-bridge.html qa/v317-full-audit
+          python3 qa/v317-full-audit/android-current-kvm/rebuild.py old-build/v317-bridge.html old-build/v317-current.html qa/v317-full-audit
+          python3 qa/v317-full-audit/android-card-fit/fit.py old-build/v317-current.html old-build/v317-fit.html
+          python3 qa/v317-full-audit/android-tutorial-clock/patch.py old-build/v317-fit.html old-build/v317.html
+          printf '591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b  %s\n' old-build/v317.html | sha256sum -c - | tee old-start-proof/candidate-check.txt
+          cp old-build/v316.html old-build/game.html
+      - name: Verify browser profile transition across the exact old and new game sources
         shell: bash
         run: |
           set -euo pipefail
           pip install --disable-pip-version-check playwright==1.51.0
           python -m playwright install --with-deps chromium
           python -u - <<'PY' | tee old-start-proof/trace.log
-          import json, re, time
+          import json, re, time, os, shutil
           from pathlib import Path
           from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
           from functools import partial
@@ -60,7 +78,7 @@ jobs:
           with sync_playwright() as pw:
             browser=pw.chromium.launch(args=['--no-sandbox','--disable-dev-shm-usage'])
             rows={}
-            for case in ('fresh-observe','tower-native-positions'):
+            for case in ('tower-native-positions','fresh-observe'):
               errors=[]; trace=[]
               ctx=browser.new_context(viewport={'width':800,'height':360},has_touch=True)
               ctx.route('**/*',lambda r:r.continue_() if r.request.url.startswith(origin+'/') else r.abort())
@@ -70,7 +88,7 @@ jobs:
                 p.screenshot(path=str(out/f'{case}-{label}.png'),timeout=10000)
                 return obs
               try:
-                p.goto(origin+'/v316.html',wait_until='load',timeout=80000)
+                p.goto(origin+'/game.html',wait_until='load',timeout=80000)
                 p.locator('button[data-act=guest]').first.tap(timeout=26000)
                 p.wait_for_timeout(2300)
                 frame('guest')
@@ -110,6 +128,36 @@ jobs:
                         go.tap(timeout=4000)
                         p.wait_for_timeout(1300)
                         frame('after-tutorial-continue')
+                      assert summary['battles']==1 and trace[-1]['stage']=='after-tutorial-continue', 'V316 result was not completed via Continue'
+                      read_profile=r"""() => {
+                        const raw=localStorage.getItem('arenaForgeProProfileV19'); if(!raw)return null;
+                        const p=JSON.parse(raw);
+                        return {id:p.af328?.id??null, level:p.level, xp:p.xp, credits:p.credits, battles:p.battles??0, wins:p.wins??0};
+                      }"""
+                      before=p.evaluate(read_profile)
+                      assert before and re.fullmatch(r'AFP-[A-Z0-9]{8}',before['id']) and before['battles']==1
+                      trace[-1]['public_counters']={k:v for k,v in before.items() if k!='id'}
+                      shutil.copyfile('old-build/v317.html','old-build/game-swap.html')
+                      os.replace('old-build/game-swap.html','old-build/game.html')
+                      for restart in (1,2):
+                        p.close()
+                        p=ctx.new_page()
+                        p.on('pageerror',lambda e:errors.append(str(e)[:400]))
+                        response=p.goto(origin+'/game.html',wait_until='load',timeout=80000)
+                        assert response and response.ok
+                        import hashlib
+                        assert hashlib.sha256(response.body()).hexdigest()=='591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b'
+                        p.wait_for_function("window.afp309BootReady===true",timeout=25000)
+                        guest=p.locator('button[data-act=guest]:visible').first
+                        if guest.count(): guest.tap(timeout=22000)
+                        p.wait_for_timeout(20000)
+                        result=frame(f'v317-reopen-{restart}')
+                        got=p.evaluate(read_profile)
+                        trace[-1]['identity_unchanged']=bool(got and got['id']==before['id'])
+                        trace[-1]['public_counters']={k:v for k,v in (got or {}).items() if k!='id'}
+                        assert got==before,'saved guest identity or game counters changed'
+                        assert not result['ftue'] and not result['playing'],'first tutorial replayed or battle started'
+
                 else:
                   for index, xy in enumerate(((765,270),(260,270),(73,126)),1):
                     p.touchscreen.tap(*xy)
@@ -125,6 +173,9 @@ jobs:
                 ctx.close()
             print(json.dumps(rows,ensure_ascii=False,indent=2))
             assert all(x['trace'] for x in rows.values()),'No old game UI state captured'
+            fresh=rows['fresh-observe']
+            assert not fresh['errors'],'Browser proof stopped; inspect states and screenshots'
+            assert [x['stage'] for x in fresh['trace'][-2:]]==['v317-reopen-1','v317-reopen-2']
             browser.close()
           PY
       - uses: actions/upload-artifact@v4
