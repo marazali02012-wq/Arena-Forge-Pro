@@ -1,0 +1,64 @@
+{
+  "sha256": "c2e79fe3118f46d536a1376d5a6e9b08cd21422f1076ce49e9a7baadbd0e9f37",
+  "mode": "flag",
+  "reported_mode": [
+    {
+      "mode": "flag",
+      "matchMode": "flag",
+      "visible": "03:00"
+    },
+    {
+      "mode": "flag",
+      "matchMode": "flag",
+      "visible": "03:00"
+    }
+  ],
+  "errors": [],
+  "drag_attempts": [
+    13,
+    13
+  ],
+  "real_seconds": 54.59,
+  "clients": [
+    {
+      "seat": 1,
+      "outcome": "loss",
+      "winner_seat": 2,
+      "settled": 1,
+      "starting_cups": 100,
+      "final_cups": 80,
+      "reason": "flags",
+      "local_paid_plays": 13,
+      "draws": 12,
+      "lanes": [
+        9029,
+        10334,
+        7666
+      ],
+      "hud_overlap_count": 0,
+      "peak_units": 16
+    },
+    {
+      "seat": 2,
+      "outcome": "win",
+      "winner_seat": 2,
+      "settled": 1,
+      "starting_cups": 100,
+      "final_cups": 125,
+      "reason": "flags",
+      "local_paid_plays": 13,
+      "draws": 12,
+      "lanes": [
+        8710,
+        10241,
+        7756
+      ],
+      "hud_overlap_count": 0,
+      "peak_units": 17
+    }
+  ],
+  "proof": {
+    "A-NORMAL-RESULT.png": "94d09892e8af47d9f9998a88828654aa1a28d82fce6d9e0910cef3c69489ca9d",
+    "B-NORMAL-RESULT.png": "3815941eebaefb6283819101c8035fd0560eb79c38949f32c889d44ca6099f64"
+  }
+}
