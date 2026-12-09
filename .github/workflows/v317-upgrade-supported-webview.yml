@@ -1,0 +1,157 @@
+name: Arena V317 upgrade with supported WebView
+
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-upgrade-supported-webview.yml', 'qa/v317-full-audit/android-supported-webview/**']
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  upgrade:
+    if: github.repository == 'marazali02012-wq/Arena-Forge-Pro' && github.ref == 'refs/heads/recovery/v317-full-audit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        api: [32]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Reconstruct the byte-exact V317 game HTML
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          staging="$RUNNER_TEMP/v316-verified"
+          mkdir -p "$staging"
+          gh run download 47939475564 -R "$GITHUB_REPOSITORY" -n ArenaForgePro-V316-grave-hit-unsigned-AAB --dir "$staging"
+          mapfile -d '' bundles < <(find "$staging" -type f -iname '*.aab' -print0)
+          test "${#bundles[@]}" -eq 1
+          unzip -p "${bundles[0]}" base/assets/www/index.html > "$staging/v316.html"
+          python3 qa/v317-full-audit/android-supported-webview/css-check.py "$staging/v316.html"
+          bash qa/v317-full-audit/v317-reconstruction/rebuild.sh "$staging/v316.html" "$staging/v317.html"
+          printf '12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc  %s\n' "$staging/v317.html" | sha256sum -c -
+          python3 qa/v317-full-audit/android-current-kvm/bridge.py "$staging/v317.html" "$staging/bridge.html" qa/v317-full-audit
+          python3 qa/v317-full-audit/android-current-kvm/rebuild.py "$staging/bridge.html" "$staging/current.html" qa/v317-full-audit
+          python3 qa/v317-full-audit/android-card-fit/fit.py "$staging/current.html" "$staging/fit.html" | tee expected-fit-html.txt
+          printf '50d19f03fdf0bf6c7871ffc0eb9d38e2ae8f64da45fbf871a65d7e9d76a1478d  %s\n' "$staging/fit.html" | sha256sum -c -
+          if node qa/v317-full-audit/android-tutorial-clock/test-clock.mjs "$staging/fit.html" > clock-red.txt 2>&1; then exit 1; fi
+          grep -Fq 'first tutorial awaiting card' clock-red.txt
+          if node qa/v317-full-audit/android-tutorial-clock/test-hud.mjs "$staging/fit.html" > hud-red.txt 2>&1; then exit 1; fi
+          grep -Fq 'HUD must display the initialized training portal' hud-red.txt
+          python3 qa/v317-full-audit/android-tutorial-clock/patch.py "$staging/fit.html" "$staging/clock.html" | tee expected-fit-html.txt
+          node qa/v317-full-audit/android-tutorial-clock/test-clock.mjs "$staging/clock.html" | tee clock-green.txt
+          node qa/v317-full-audit/android-tutorial-clock/test-hud.mjs "$staging/clock.html" | tee hud-green.txt
+          printf '591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b  %s\n' "$staging/clock.html" | sha256sum -c -
+          cp --remove-destination "$staging/clock.html" app/src/main/assets/www/index.html
+          printf 'versionCode=317\n' > version.properties
+      - name: Compile V317 using the verified release configuration
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$(git show HEAD:version.properties)" == 'versionCode=309' ]]
+          marker="    implementation 'com.google.android.play:app-update:2.1.0'"
+          test "$(grep -Fxc "$marker" app/build.gradle)" -eq 1
+          sed -i "/app-update:2.1.0/a\    implementation 'androidx.fragment:fragment:1.2.1'" app/build.gradle
+          if grep -Eq 'setWebContentsDebuggingEnabled\(true\)|android:debuggable="true"' app/src/main/AndroidManifest.xml app/src/main/java/com/arenaforgepro/game/GameActivity.java; then exit 1; fi
+          if [[ ! -f "$ANDROID_HOME/platforms/android-36/android.jar" || ! -x "$ANDROID_HOME/build-tools/36.0.0/aapt2" ]]; then
+            sdkmanager 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools'
+          fi
+          mkdir -p release-evidence
+          printf '%s\n' "$GITHUB_SHA" > release-evidence/git-head.txt
+          git diff -- app/build.gradle version.properties > release-evidence/runner-only-inputs.diff
+          bash gradlew --no-daemon :app:dependencyInsight --dependency androidx.fragment:fragment --configuration releaseRuntimeClasspath | tee release-evidence/release-fragment.txt
+          grep -Eq '^androidx\.fragment:fragment:1\.2\.1([[:space:]]|$)' release-evidence/release-fragment.txt
+          if grep -Eq 'FAILED|Could not resolve' release-evidence/release-fragment.txt; then exit 1; fi
+          bash gradlew --no-daemon :app:bundleRelease | tee release-evidence/gradle.txt
+          test -s app/build/outputs/bundle/release/app-release.aab
+      - name: Prepare V316 and V317 APKs with the same throwaway emulator key
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          staging="$RUNNER_TEMP/v316-verified"
+          mkdir -p upgrade-evidence
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq python3-plyvel python3-pil tesseract-ocr tesseract-ocr-tur
+          mapfile -d '' old < <(find "$staging" -type f -iname '*.aab' -print0)
+          [[ "${#old[@]}" == 1 ]]
+          gh release download 1.18.1 -R google/bundletool -p bundletool-all-1.18.1.jar --dir "$staging"
+          jar="$staging/bundletool-all-1.18.1.jar"
+          key="$staging/disposable-ci.jks"
+          passfile="$staging/disposable.pass"
+          (umask 077; openssl rand -hex 16 > "$passfile")
+          keytool -genkeypair -noprompt -keystore "$key" -storetype JKS -storepass:file "$passfile" -keypass:file "$passfile" -alias ephemeral -keyalg RSA -keysize 2048 -validity 3 -dname 'CN=Disposable Arena CI'
+          for version in 316 317; do
+            if [[ "$version" == 316 ]]; then bundle="${old[0]}"; else bundle=app/build/outputs/bundle/release/app-release.aab; fi
+            java -jar "$jar" validate --bundle="$bundle" > "upgrade-evidence/bundle-validate-$version.txt"
+            java -jar "$jar" build-apks --mode=universal --bundle="$bundle" --output="$staging/v$version.apks" --ks="$key" --ks-key-alias=ephemeral --ks-pass="file:$passfile" --key-pass="file:$passfile"
+            apk="$staging/v$version-universal.apk"
+            unzip -p "$staging/v$version.apks" universal.apk > "$apk"
+            sha256sum "$apk" > "upgrade-evidence/apk-$version.sha256"
+            "$ANDROID_HOME/build-tools/36.0.0/aapt2" dump badging "$apk" > "upgrade-evidence/badging-$version.txt"
+            grep -F "package: name='com.arenaforgepro.game' versionCode='$version'" "upgrade-evidence/badging-$version.txt"
+            if grep -Fq application-debuggable "upgrade-evidence/badging-$version.txt"; then exit 1; fi
+            "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --print-certs "$apk" > "upgrade-evidence/signer-$version.txt"
+            html="$(unzip -p "$apk" assets/www/index.html | sha256sum | cut -d' ' -f1)"
+            if [[ "$version" == 316 ]]; then expected=28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687
+            else expected=591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b; fi
+            [[ "$html" == "$expected" ]]
+            echo "$html" > "upgrade-evidence/html-$version.sha256"
+          done
+          cmp <(grep -m1 'certificate SHA-256 digest:' upgrade-evidence/signer-316.txt) <(grep -m1 'certificate SHA-256 digest:' upgrade-evidence/signer-317.txt)
+          shred -u "$key" "$passfile"
+      - name: Enable KVM for the isolated emulator
+        shell: bash
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0660", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-arena-kvm.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          sudo udevadm settle --timeout=15 || true
+          for attempt in {1..15}; do
+            if [[ -c /dev/kvm ]]; then break; fi
+            sleep 1
+          done
+          if [[ ! -c /dev/kvm ]]; then
+            echo 'KVM_ENODEV: no character device on this disposable runner' >&2
+            exit 79
+          fi
+          # Only this test runner; grant the runner user access, not every user.
+          if [[ ! -r /dev/kvm || ! -w /dev/kvm ]]; then
+            sudo chown "$(id -u):$(id -g)" /dev/kvm
+            sudo chmod u+rw /dev/kvm
+          fi
+          ls -l /dev/kvm
+          if [[ ! -r /dev/kvm || ! -w /dev/kvm ]]; then
+            echo 'KVM_EACCES: runner cannot use /dev/kvm after setup' >&2
+            exit 80
+          fi
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: ${{ matrix.api }}
+          arch: x86_64
+          target: google_apis
+          emulator-boot-timeout: 420
+          script: bash -o pipefail -c 'bash qa/v317-full-audit/android-supported-webview/webview-precheck.sh && bash qa/v317-full-audit/android-visible-gate/verify.sh 800 | tee upgrade-evidence/result.log'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-supported-webview-api-${{ matrix.api }}
+          path: upgrade-evidence/
+          if-no-files-found: warn
+          retention-days: 14
