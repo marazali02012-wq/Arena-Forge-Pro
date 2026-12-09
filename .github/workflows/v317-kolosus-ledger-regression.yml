@@ -1,0 +1,38 @@
+name: Arena Kolosus local result integrity regression
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths:
+      - '.github/workflows/v317-kolosus-ledger-regression.yml'
+      - 'qa/v317-full-audit/kolosus-result-store/**'
+      - 'qa/v317-full-audit/kolosus-damage-source/**/coverage.json'
+permissions:
+  contents: read
+jobs:
+  ledger:
+    if: github.repository == 'marazali02012-wq/Arena-Forge-Pro' && github.ref == 'refs/heads/recovery/v317-full-audit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify original evidence fixtures and test local SQLite only
+        shell: bash
+        run: |
+          set -euo pipefail
+          qa=qa/v317-full-audit
+          test "$(git hash-object "$qa/kolosus-damage-source/fixed740/coverage.json")" = d227e79a35a65fd6c88866219a6b936c0ba34f9f
+          test "$(git hash-object "$qa/kolosus-damage-source/fixed800/coverage.json")" = 4aa92f40752043788164c9459d90c4fbb9dfceff
+          test "$(git hash-object "$qa/kolosus-damage-source/heal740/coverage.json")" = 94b9bde91f947f6cf8d662ab8db4256ecddd93ed
+          mkdir -p ledger-evidence
+          python3 "$qa/kolosus-result-store/check.py" | tee ledger-evidence/engine-regression.json
+          (cd "$qa/kolosus-result-store" && python3 -W error::ResourceWarning -m unittest -v test_edge) 2>&1 | tee ledger-evidence/edge.txt
+          printf '%s\n' "$GITHUB_SHA" > ledger-evidence/git-head.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kolosus-ledger-regression-evidence
+          path: ledger-evidence/
+          if-no-files-found: warn
+          retention-days: 14
