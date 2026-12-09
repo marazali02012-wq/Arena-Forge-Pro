@@ -42,6 +42,7 @@ Kullanıcı kararı: GIF/FBX gösterim deneylerini durdur; pürüzlü minyonlar�
 - [ ] B06: Sohbet/arkadaş/PM gerçek iki hesap; gerekli sunucu SQL/politika ve erişim testleri.
 - [ ] B07: Fiziksel Realme C55 ve ikinci cihaz; FPS/frame-time, RAM, sıcaklık, uzun maç, uygulama arka plan/dönüş, HUD ve WebView. Düşük cihaz hedef 30 FPS; ölçüm olmadan kabul yok.
   - Açık kalacak: tarayıcıda Tekrar Oyna saldırı atlası temizliği geçti; bu toplam RAM çözümü değil. Realme C55'te art arda en az 10 gerçek maçta toplam RAM/kare süresi/donma ölçülmeden B07/H16 kapatılmaz.
+  - Son birleşik aday: [10 tam Doruk maçı, aynı Chromium işleyicisi](b07-latest-ten/RAPOR.md). Tarayıcıda toplam çizim süreci belleği artmaya devam etti (+149,43 MiB ilk–son); fiziksel RAM kabulü yapılmadı. B07/H16 açık.
 - [ ] B08: Tüm değişiklikleri tek geri dönüşlü adayda birleştir, doğal maç/cihaz regresyonu ve temiz paketleme; kaynak diff/hash/CI ve gerçek kare kaydı. Reklam ve mağaza kapalı kalır.
 ## C — Google Play yayın kapısı (hesap durumu ayrıca doğrulanacak)
 - [ ] C01: Play Console üretim erişimi başvurusu/kararını kontrol et; kapalı testi sürdür. Başvuruyu yayınla karıştırma.
