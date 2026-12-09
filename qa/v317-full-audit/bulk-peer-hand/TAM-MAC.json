@@ -1,0 +1,30 @@
+{
+  "sha": "30fca53e5116e1d2bc4aa911f847cad3ccbbb41f37d1b0cb2729fbff2cfe8c2d",
+  "mode": "dark",
+  "natural_end": true,
+  "elapsed_wall": 64.52,
+  "seats": {
+    "2": {
+      "result": "loss",
+      "reason": "portal",
+      "kupa": 80,
+      "rewarded": 1,
+      "width": 740,
+      "drag_attempts": 15,
+      "peak": 12,
+      "damage_draws": 9990,
+      "hud": 0
+    },
+    "1": {
+      "result": "win",
+      "reason": "portal",
+      "kupa": 125,
+      "rewarded": 1,
+      "width": 800,
+      "drag_attempts": 16,
+      "peak": 12,
+      "damage_draws": 14413,
+      "hud": 0
+    }
+  }
+}

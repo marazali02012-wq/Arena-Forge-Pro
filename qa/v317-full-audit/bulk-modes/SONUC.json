@@ -1,0 +1,173 @@
+{
+  "candidate": "062050b4000508e7c4c70ec2810befee77bd2f858d78136fafa43d203092700a",
+  "rounds": [
+    {
+      "mode": "flag",
+      "reported": [
+        {
+          "mode": "flag",
+          "matchMode": null,
+          "visible": "03:00"
+        },
+        {
+          "mode": "flag",
+          "matchMode": null,
+          "visible": "03:00"
+        }
+      ],
+      "main_lane": 1,
+      "seconds": 61.95,
+      "results": [
+        {
+          "width": 740,
+          "seat": 1,
+          "result": "win",
+          "reason": "flags",
+          "settled": 1,
+          "trophies": 125,
+          "wins": 1,
+          "losses": 0,
+          "peak": 13,
+          "lanes": [
+            8195,
+            7105,
+            8315
+          ],
+          "damage_draws": 9712,
+          "hud_intersections": 0
+        },
+        {
+          "width": 800,
+          "seat": 2,
+          "result": "loss",
+          "reason": "flags",
+          "settled": 1,
+          "trophies": 80,
+          "wins": 0,
+          "losses": 1,
+          "peak": 13,
+          "lanes": [
+            8858,
+            7590,
+            9044
+          ],
+          "damage_draws": 4047,
+          "hud_intersections": 0
+        }
+      ],
+      "errors": []
+    },
+    {
+      "mode": "dark",
+      "reported": [
+        {
+          "mode": "duel",
+          "matchMode": "dark",
+          "visible": "03:00"
+        },
+        {
+          "mode": "duel",
+          "matchMode": "dark",
+          "visible": "03:00"
+        }
+      ],
+      "main_lane": 1,
+      "seconds": 71.55,
+      "results": [
+        {
+          "width": 740,
+          "seat": 1,
+          "result": "win",
+          "reason": "portal",
+          "settled": 1,
+          "trophies": 125,
+          "wins": 1,
+          "losses": 0,
+          "peak": 15,
+          "lanes": [
+            0,
+            25964,
+            0
+          ],
+          "damage_draws": 12995,
+          "hud_intersections": 0
+        },
+        {
+          "width": 800,
+          "seat": 2,
+          "result": "loss",
+          "reason": "portal",
+          "settled": 1,
+          "trophies": 80,
+          "wins": 0,
+          "losses": 1,
+          "peak": 15,
+          "lanes": [
+            0,
+            28160,
+            0
+          ],
+          "damage_draws": 5123,
+          "hud_intersections": 0
+        }
+      ],
+      "errors": []
+    },
+    {
+      "mode": "secret",
+      "reported": [
+        {
+          "mode": "duel",
+          "matchMode": "secret",
+          "visible": "03:00"
+        },
+        {
+          "mode": "duel",
+          "matchMode": "secret",
+          "visible": "03:00"
+        }
+      ],
+      "main_lane": 2,
+      "seconds": 55.77,
+      "results": [
+        {
+          "width": 740,
+          "seat": 1,
+          "result": "win",
+          "reason": "portal",
+          "settled": 1,
+          "trophies": 125,
+          "wins": 1,
+          "losses": 0,
+          "peak": 16,
+          "lanes": [
+            0,
+            0,
+            16908
+          ],
+          "damage_draws": 9478,
+          "hud_intersections": 0
+        },
+        {
+          "width": 800,
+          "seat": 2,
+          "result": "loss",
+          "reason": "portal",
+          "settled": 1,
+          "trophies": 80,
+          "wins": 0,
+          "losses": 1,
+          "peak": 16,
+          "lanes": [
+            0,
+            0,
+            18917
+          ],
+          "damage_draws": 3978,
+          "hud_intersections": 0
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
