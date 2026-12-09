@@ -1,0 +1,44 @@
+{
+  "base": "3b82a40dd224d7c625b50e0d4de0540aba0d3a0e23ceb785e6868d29d8ba7856",
+  "candidate": "b5faaf9f094b4bb0be45694809df02f59f2e47e6642cc622bcf4eb93a6daa36a",
+  "controlled_encounters": 4,
+  "matched_ticks": 400,
+  "runs": [
+    {
+      "w": 740,
+      "team": "ally",
+      "id": "afn_mantar_davulcusu",
+      "matched_engine_steps": 100,
+      "activated_frames": 17,
+      "confirmed_reflection": false,
+      "tempo_applied": true
+    },
+    {
+      "w": 740,
+      "team": "ally",
+      "id": "afn_sedef_pervane",
+      "matched_engine_steps": 100,
+      "activated_frames": 12,
+      "confirmed_reflection": true,
+      "tempo_applied": false
+    },
+    {
+      "w": 800,
+      "team": "enemy",
+      "id": "afn_mantar_davulcusu",
+      "matched_engine_steps": 100,
+      "activated_frames": 17,
+      "confirmed_reflection": false,
+      "tempo_applied": true
+    },
+    {
+      "w": 800,
+      "team": "enemy",
+      "id": "afn_sedef_pervane",
+      "matched_engine_steps": 100,
+      "activated_frames": 12,
+      "confirmed_reflection": true,
+      "tempo_applied": false
+    }
+  ]
+}
