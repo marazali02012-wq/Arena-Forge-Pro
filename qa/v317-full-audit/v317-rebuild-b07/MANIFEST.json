@@ -70,5 +70,11 @@
     "script_sha256": "64efdd887071d00eedb6c5a0aeace863daf2481d0dfbaf40a27e317e1b4cce19",
     "input_sha256": "c2e79fe3118f46d536a1376d5a6e9b08cd21422f1076ce49e9a7baadbd0e9f37",
     "output_sha256": "db3b4826f1ea66847477193b6438aee09e2e119d9923faa8cfca38e5d632d5ce"
+  },
+  {
+    "path": "q08-guide-copy/apply.py",
+    "script_sha256": "7ffa217ebc21a3fbff6dae12cb874f1a45a0904cb87f431a8a55ba900efe59a8",
+    "input_sha256": "db3b4826f1ea66847477193b6438aee09e2e119d9923faa8cfca38e5d632d5ce",
+    "output_sha256": "1f422eaca8033a59f7fcd5c8632d0110d4acd091fde3580c7fb80e6aa5353dd2"
   }
 ]

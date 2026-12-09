@@ -1,0 +1,122 @@
+[
+  {
+    "sha256": "1f422eaca8033a59f7fcd5c8632d0110d4acd091fde3580c7fb80e6aa5353dd2",
+    "width": 740,
+    "mode": "controlled result using actual renderer and exit",
+    "start": {
+      "guide": {
+        "started": true,
+        "step": 1,
+        "done": false,
+        "off": false,
+        "ok": [],
+        "skip": [],
+        "bonus": false
+      },
+      "credits": 250,
+      "chests": [
+        "afguide-1796793047310"
+      ],
+      "trophies": 0
+    },
+    "result": {
+      "guide": {
+        "started": true,
+        "step": 1,
+        "done": false,
+        "off": false,
+        "ok": [],
+        "skip": [],
+        "bonus": false
+      },
+      "credits": 494,
+      "chests": [
+        "afguide-1796793047310",
+        "af40-1796793047852-1"
+      ],
+      "trophies": 0
+    },
+    "home": {
+      "guide": {
+        "started": true,
+        "step": 1,
+        "done": false,
+        "off": false,
+        "ok": [],
+        "skip": [],
+        "bonus": false
+      },
+      "credits": 494,
+      "chests": [
+        "afguide-1796793047310",
+        "af40-1796793047852-1"
+      ],
+      "trophies": 0
+    },
+    "visible_on_result": false,
+    "visible_on_home": true,
+    "home_text": "1/4 · SANDIK AÇ\nADIMI ATLA\nKAPAT\n\nBir sandığın hazır. SANDIKLAR’a gir ve sandığını aç.",
+    "errors": [],
+    "home_png_sha256": "3aef2d8a08af472a9e1290570d8b7c4c720da278587dd56f26bab7cff70786e9"
+  },
+  {
+    "sha256": "1f422eaca8033a59f7fcd5c8632d0110d4acd091fde3580c7fb80e6aa5353dd2",
+    "width": 800,
+    "mode": "controlled result using actual renderer and exit",
+    "start": {
+      "guide": {
+        "started": true,
+        "step": 1,
+        "done": false,
+        "off": false,
+        "ok": [],
+        "skip": [],
+        "bonus": false
+      },
+      "credits": 250,
+      "chests": [
+        "afguide-1796793056634"
+      ],
+      "trophies": 0
+    },
+    "result": {
+      "guide": {
+        "started": true,
+        "step": 1,
+        "done": false,
+        "off": false,
+        "ok": [],
+        "skip": [],
+        "bonus": false
+      },
+      "credits": 494,
+      "chests": [
+        "afguide-1796793056634",
+        "af40-1796793057189-1"
+      ],
+      "trophies": 0
+    },
+    "home": {
+      "guide": {
+        "started": true,
+        "step": 1,
+        "done": false,
+        "off": false,
+        "ok": [],
+        "skip": [],
+        "bonus": false
+      },
+      "credits": 494,
+      "chests": [
+        "afguide-1796793056634",
+        "af40-1796793057189-1"
+      ],
+      "trophies": 0
+    },
+    "visible_on_result": false,
+    "visible_on_home": true,
+    "home_text": "1/4 · SANDIK AÇ\nADIMI ATLA\nKAPAT\n\nBir sandığın hazır. SANDIKLAR’a gir ve sandığını aç.",
+    "errors": [],
+    "home_png_sha256": "7dabc53c134405ee7fac94004a425f5bf1ad04bc70478d8dbd2026d7721342ef"
+  }
+]

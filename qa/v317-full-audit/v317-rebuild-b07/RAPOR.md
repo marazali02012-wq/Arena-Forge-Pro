@@ -8,3 +8,6 @@ Kullanım: python3 qa/v317-full-audit/v317-rebuild-b07/rebuild.py <doğrulanmı�
 
 ## Sonuç rehberi sonrası 12. adım
 `MANIFEST.11.json` önceki doğrulanmış c2e79fe3… zincirini arşivler. Güncel manifest sonuç rehberi adımını ekler; yerelde 12/12 adım ve gerçek çıktı byte eşleşmesiyle SHA256 db3b4826f1ea66847477193b6438aee09e2e119d9923faa8cfca38e5d632d5ce doğrulandı.
+
+## Sonuçtan bağımsız sandık metni, 13. adım
+MANIFEST.12.json db3b4826… zincirinin arşivi. Güncel 13/13 yerel adım çıkışı 1f422eaca8033a59f7fcd5c8632d0110d4acd091fde3580c7fb80e6aa5353dd2 ve adayla byte eşit.
