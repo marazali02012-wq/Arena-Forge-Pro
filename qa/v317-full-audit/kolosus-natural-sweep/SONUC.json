@@ -1,0 +1,113 @@
+[
+  {
+    "width": 740,
+    "seed": 317,
+    "gameSeconds": 10.84,
+    "accepted": 10,
+    "rejected": 0,
+    "cards": [
+      "Cüce Savaşçı",
+      "Dövüş Ustası",
+      "Kılıçlı Asker",
+      "Orman Okçusu",
+      "İskelet Savaşçı"
+    ],
+    "finished": true,
+    "damage": {
+      "A": 73,
+      "B": 263,
+      "unattributed": 0,
+      "bySeat": [
+        32,
+        159,
+        41,
+        104
+      ],
+      "total": 336
+    },
+    "receipt": "boss_defeated:29"
+  },
+  {
+    "width": 800,
+    "seed": 811,
+    "gameSeconds": 8.56,
+    "accepted": 10,
+    "rejected": 0,
+    "cards": [
+      "Cüce Savaşçı",
+      "Dövüş Ustası",
+      "Kılıçlı Asker",
+      "Orman Okçusu",
+      "İskelet Savaşçı"
+    ],
+    "finished": true,
+    "damage": {
+      "A": 290,
+      "B": 46,
+      "unattributed": 0,
+      "bySeat": [
+        239,
+        0,
+        51,
+        46
+      ],
+      "total": 336
+    },
+    "receipt": "boss_defeated:25"
+  },
+  {
+    "width": 740,
+    "seed": 2027,
+    "gameSeconds": 12.8,
+    "accepted": 11,
+    "rejected": 0,
+    "cards": [
+      "Cüce Savaşçı",
+      "Dövüş Ustası",
+      "Kılıçlı Asker",
+      "Orman Okçusu",
+      "İskelet Savaşçı"
+    ],
+    "finished": true,
+    "damage": {
+      "A": 275,
+      "B": 69,
+      "unattributed": 0,
+      "bySeat": [
+        221,
+        0,
+        54,
+        69
+      ],
+      "total": 344
+    },
+    "receipt": "boss_defeated:36"
+  },
+  {
+    "width": 800,
+    "seed": 4703,
+    "gameSeconds": 9.6,
+    "accepted": 9,
+    "rejected": 0,
+    "cards": [
+      "Cüce Savaşçı",
+      "Kılıçlı Asker",
+      "Orman Okçusu",
+      "İskelet Savaşçı"
+    ],
+    "finished": true,
+    "damage": {
+      "A": 209,
+      "B": 127,
+      "unattributed": 0,
+      "bySeat": [
+        57,
+        127,
+        152,
+        0
+      ],
+      "total": 336
+    },
+    "receipt": "boss_defeated:26"
+  }
+]

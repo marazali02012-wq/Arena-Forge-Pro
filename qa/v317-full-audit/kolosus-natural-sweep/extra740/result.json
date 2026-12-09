@@ -1,0 +1,143 @@
+{
+  "seed": 2027,
+  "width": 740,
+  "openingHands": [
+    [
+      "afn_donuk_mizrakci",
+      "af37_zehirci",
+      "af37_orman_okcu",
+      "af37_isik_sifacisi",
+      "af37_dovus_ustasi"
+    ],
+    [
+      "afn_el_arabali_topcu",
+      "af37_iskelet_kalkanli",
+      "af37_isik_sifacisi",
+      "af37_cuce_savasci",
+      "af37_zehirci"
+    ],
+    [
+      "af37_kilicli_asker",
+      "af37_iskelet_savasci",
+      "af37_cuce_savasci",
+      "af37_dovus_ustasi",
+      "af37_iskelet_kalkanli"
+    ],
+    [
+      "af37_orman_okcu",
+      "mage",
+      "af37_dovus_ustasi",
+      "af37_zehirci",
+      "af37_iskelet_savasci"
+    ]
+  ],
+  "clock": 12.79759999999923,
+  "finalHp": 0,
+  "trace": [
+    {
+      "seat": 1,
+      "name": "Orman Okçusu",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 2,
+      "name": "Cüce Savaşçı",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 3,
+      "name": "Kılıçlı Asker",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 4,
+      "name": "Orman Okçusu",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 3,
+      "name": "İskelet Savaşçı",
+      "energy": 1,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 4,
+      "name": "İskelet Savaşçı",
+      "energy": 1,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 1,
+      "name": "Dövüş Ustası",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 3,
+      "name": "Cüce Savaşçı",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 4,
+      "name": "Dövüş Ustası",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 1,
+      "name": "İskelet Savaşçı",
+      "energy": 1,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 3,
+      "name": "Dövüş Ustası",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    }
+  ],
+  "tally": {
+    "A": 275,
+    "B": 69,
+    "unattributed": 0,
+    "bySeat": [
+      221,
+      0,
+      54,
+      69
+    ],
+    "total": 344
+  },
+  "heals": [
+    {
+      "before": 148,
+      "after": 156,
+      "amount": 8,
+      "t": 7.93119999999929
+    }
+  ],
+  "slamTeams": [
+    "A",
+    "B"
+  ],
+  "reconciled": true,
+  "pageErrors": [],
+  "finished": true,
+  "finish": "boss_defeated:36"
+}

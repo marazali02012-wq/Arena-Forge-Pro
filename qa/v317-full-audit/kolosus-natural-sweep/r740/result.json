@@ -1,0 +1,129 @@
+{
+  "seed": 317,
+  "width": 740,
+  "openingHands": [
+    [
+      "af37_zehirci",
+      "af37_kilicli_asker",
+      "af37_iskelet_kalkanli",
+      "af37_iskelet_savasci",
+      "afn_donuk_mizrakci"
+    ],
+    [
+      "af37_iskelet_kalkanli",
+      "af37_orman_okcu",
+      "af37_iskelet_savasci",
+      "mage",
+      "afn_el_arabali_topcu"
+    ],
+    [
+      "af37_iskelet_savasci",
+      "af37_isik_sifacisi",
+      "mage",
+      "afn_alize_bicakli",
+      "af37_kilicli_asker"
+    ],
+    [
+      "mage",
+      "af37_cuce_savasci",
+      "afn_alize_bicakli",
+      "afn_donuk_mizrakci",
+      "af37_orman_okcu"
+    ]
+  ],
+  "clock": 10.840000000001115,
+  "finalHp": 0,
+  "trace": [
+    {
+      "seat": 1,
+      "name": "Kılıçlı Asker",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 2,
+      "name": "Orman Okçusu",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 3,
+      "name": "İskelet Savaşçı",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 4,
+      "name": "Cüce Savaşçı",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 1,
+      "name": "İskelet Savaşçı",
+      "energy": 1,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 2,
+      "name": "İskelet Savaşçı",
+      "energy": 1,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 3,
+      "name": "Kılıçlı Asker",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 4,
+      "name": "Orman Okçusu",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 2,
+      "name": "Cüce Savaşçı",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "seat": 3,
+      "name": "Dövüş Ustası",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    }
+  ],
+  "tally": {
+    "A": 73,
+    "B": 263,
+    "unattributed": 0,
+    "bySeat": [
+      32,
+      159,
+      41,
+      104
+    ],
+    "total": 336
+  },
+  "heals": [],
+  "slamTeams": [
+    "A",
+    "B"
+  ],
+  "reconciled": true,
+  "pageErrors": [],
+  "finished": true,
+  "finish": "boss_defeated:29"
+}
