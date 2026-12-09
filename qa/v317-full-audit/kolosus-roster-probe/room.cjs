@@ -34,6 +34,12 @@ function createFourSeatRoom(){
       if(p.connected)return no('already_connected');
       p.generation=++serial;p.connected=true;return ok(p);
     },
+    checkConnection(id,g){
+      const r=lookup(id,g);
+      if(!r.ok)return r;
+      const {seat,team,connected}=r.p;
+      return connected?{ok:true,seat,team}:no('disconnected');
+    },
     snapshot(){
       return {phase,players:[...roster].map(([id,{seat,team,connected,ready}])=>({id,seat,team,connected,ready}))};
     }

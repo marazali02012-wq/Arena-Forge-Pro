@@ -1,0 +1,7 @@
+# H10 · Dört koltuk için kart komutu kuyruğu
+
+İzole oda için V317'nin normal kart komutundan `playCard`, sayısal `cardId`, üç koridor ve normal yerleştirme koordinatı alındı. V317'de kart numaraları 1–12, normal x aralığı .035–.52; arka konuşlanma ve özel yetenek henüz bağlanmadı. Koltuk ve takım oturumdan alınır. Kabul yanıtı yalnız kuyruğa alındığını belirtir. Oyun motorunun ele alınan hamleyi işledikten sonra onaylaması için sıranın başı ayrı tutulur. Aynı son komut tekrar gelirse ikinci kez sıraya girmez; önceki soketin oturum nesli kullanılamaz. Kuyruk sınırlı ve maç bitince kapalıdır.
+
+RED: önceki adayın kart komutu alım yüzeyi yoktu. GREEN: yeni komut testi, önceki ortak boss canı testi, 576 oda dizilimi, ayrıca dört ayrı loopback WebSocket bağlantısı geçti. Dört koltuktan sırayla beş farklı komut alındı; iki tekrar elendi. Yeniden bağlanan 2. koltuk ilk hamlesini çoğaltmadan ikinci hamlesini gönderdi. Boss hasarı hâlâ ayrı, güvenilen test karelerinden gelir; kart komutu HP düşürmez.
+
+Bu aşama oyun motorunda minyon doğurduğunu, 2v2'nin oynanabildiğini veya görsel kabulü kanıtlamaz. Sonraki kapı: sırayı gerçek motorun el/enerji/saha kontrolüne bağlamak ve normal bir hamleyi bir kez uygulayıp dört istemcide gözlemlemek. Takım sonucu, ödül ve canlı kimlik hâlâ açık. Oyun HTML'i, 1v1 sunucusu ve Play paketi değişmedi. Geri dönüş: bu değişiklik commit'ini geri al; maç durumu ve roster önceki sürüme döner.
