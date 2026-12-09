@@ -1,0 +1,6 @@
+# Q06 · Arka minyon kontrast denemesi RED
+
+- Exact başlangıç: `920f72fba349517bcd3a05b316df27a75bfd439a63963397986788e96d02929c`. İzole aday: `c1d0cadb31008a26236641848559aab0876e4322c528fd5c834571dd2bd6c0b7`. Yalnız arkada ve yakın bir Atlas karakterinin mevcut görünen pikselleri 1.24 parlaklık / 1.12 doygunlukla çizildi. Yeni resim, HUD yazısı, parıltı, kopya gövde yok.
+- 740×360 ve 800×360 yazılım WebGL; iki takım yönü. Sabit pozda arka/yakın, arka/uzak, ön/yakın: iki sürümde toplam 12 işlenen sahne. İki boyut PASS; HP, dünya konumu, koridor, görsel çıpa ve Canvas/WebGL sırası aynı. Sadece arka/yakın durumunda filtre etkin. Bu fiziksel cihaz veya doğal geçiş sonucu değil.
+- Görsel RED. [Yakın kareler](KIYAS.jpg): mevcut bedenin az görünen kısmı bir miktar açılıyor, ancak oyuncunun birimi daha iyi ayırt etmesine yetecek fark yok. Sadece renk ayarı devin arkasındaki kayıp silüeti geri getirmiyor. Bu yama etkin aday zincirine **alınmadı**; exact başlangıç korunur. Önceden reddedilen can barı, yeni yazı ve dev boyu değişikliği uygulanmadı.
+- Sonraki aday varsa gerçek maçta konum hissini koruyarak daha belirgin çözüm veya başka savaş kalemi. Aynı parlaklık yolunu kuvvetlendirerek tekrarlama.
