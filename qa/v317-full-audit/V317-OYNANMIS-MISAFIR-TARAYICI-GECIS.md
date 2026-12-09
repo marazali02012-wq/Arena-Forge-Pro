@@ -1,0 +1,7 @@
+# V316 → V317 · oynanmış misafir kaydı tarayıcıda korundu
+
+- [CI 48337747115](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48337747115), Chromium çevrimdışı 800×360. V316 exact HTML `28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687`; V317 exact `591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b`. Aynı yerel origin ve tarayıcı profili, iki bağımsız yeni sekme. Depolama elle yazılmadı; yalnız sunulan oyun sürümü değişti.
+- V316 doğal eğitim zaferi ve Devam sonrası **Sv1, 50 TP, 300 kredi, 1 maç, 1 zafer**. İki V317 açılışında bu sayaçlar ve misafir kimliği aynı. İki ekran da ana üste açıldı, ilk eğitim maçı tekrarlanmadı; mevcut Sandık Aç rehberi yerini korudu.
+- İlk test 48336923566, büyük HTML gövdesi inspector önbelleğinden çıkarıldığı için doğrulama adımında kesildi. Son koşuda sunulan tam baytlar sunucuda özetlendi, her navigasyon digest'i doğrulandı ve cache kapatıldı; oyun dosyaları değiştirilmedi.
+- [Kanıt ZIP'i](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48337747115/artifacts/16302527923), SHA256 `0da7630714004747ab7030ce1bc31440d4512e877abe87cf067402e08faf914f`. SHA, ZIP CRC, eski/yeni sayaçlar, kimlik eşitliği ve iki gerçek ekran ayrı doğrulandı.
+- Bu sonuç, ilerlemiş profilin oyun kodu seviyesinde geçişidir. Gerçek Android yükseltme, Google Play imzalı fiziksel cihaz, canlı hesap ve yayın kontrolü açık; AAB yüklenmedi veya teslim edilmedi.
