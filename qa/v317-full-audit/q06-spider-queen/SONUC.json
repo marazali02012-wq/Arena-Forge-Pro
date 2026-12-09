@@ -1,0 +1,292 @@
+{
+ "rows": [
+  {
+   "variant": "natural-740",
+   "sha256": "31e9fc249211984cd65f575fc7142fd15bf7dd89a899341d8de63255fe215d1c",
+   "first_paint": {
+    "t": 1.0261999999998133,
+    "x": 0.94,
+    "hp": 369,
+    "ok": true,
+    "kind": "mesh",
+    "visualClass": "boss",
+    "pulse": 0,
+    "walk": 0
+   },
+   "hits": 27,
+   "status_labels": null,
+   "damage_number_events": null,
+   "poison_actor_frames": null,
+   "web_actor_frames": null,
+   "spawned_stationary": true,
+   "width": 740,
+   "before": {
+    "level": 5,
+    "highest": 0,
+    "wins": 0,
+    "losses": 0,
+    "activeLevel": 5,
+    "lastResult": "",
+    "credits": 250,
+    "trophies": 0,
+    "relicDust": 0
+   },
+   "after": {
+    "level": 6,
+    "highest": 5,
+    "wins": 1,
+    "losses": 0,
+    "activeLevel": 0,
+    "lastResult": "win",
+    "credits": 636,
+    "trophies": 0,
+    "relicDust": 8
+   },
+   "results": [
+    {
+     "v": "win",
+     "mode": "boss",
+     "resultMode": "",
+     "kind": "boss",
+     "sec": 20,
+     "gain": {
+      "cups": 0,
+      "credits": 200,
+      "tp": 100,
+      "dust": 0,
+      "levels": 1
+     },
+     "stats": {
+      "deployed": 5,
+      "kills": 1,
+      "damage": 369,
+      "towerDamage": 0,
+      "portalTaken": 2224,
+      "spells": 0,
+      "lost": 1
+     }
+    }
+   ],
+   "errors": [],
+   "drags": 5,
+   "spawn_seen": true,
+   "attack_visible": true
+  },
+  {
+   "variant": "fixed-740",
+   "sha256": "12507864a9495000efebb4b96c3924af2e36dc51fd62e0639a4dafb5f13927fc",
+   "first_paint": {
+    "t": 1.0278000000001872,
+    "x": 0.94,
+    "hp": 369,
+    "ok": true,
+    "kind": "mesh",
+    "visualClass": "boss",
+    "pulse": 0,
+    "walk": 0
+   },
+   "hits": 29,
+   "status_labels": [],
+   "damage_number_events": 69,
+   "poison_actor_frames": 352,
+   "web_actor_frames": 0,
+   "spawned_stationary": true,
+   "width": 740,
+   "before": {
+    "level": 5,
+    "highest": 0,
+    "wins": 0,
+    "losses": 0,
+    "activeLevel": 5,
+    "lastResult": "",
+    "credits": 250,
+    "trophies": 0,
+    "relicDust": 0
+   },
+   "after": {
+    "level": 6,
+    "highest": 5,
+    "wins": 1,
+    "losses": 0,
+    "activeLevel": 0,
+    "lastResult": "win",
+    "credits": 636,
+    "trophies": 0,
+    "relicDust": 8
+   },
+   "results": [
+    {
+     "v": "win",
+     "mode": "boss",
+     "resultMode": "",
+     "kind": "boss",
+     "sec": 23,
+     "gain": {
+      "cups": 0,
+      "credits": 200,
+      "tp": 100,
+      "dust": 0,
+      "levels": 1
+     },
+     "stats": {
+      "deployed": 6,
+      "kills": 1,
+      "damage": 369,
+      "towerDamage": 0,
+      "portalTaken": 3892,
+      "spells": 0,
+      "lost": 3
+     }
+    }
+   ],
+   "errors": [],
+   "drags": 6,
+   "spawn_seen": true,
+   "attack_visible": true
+  },
+  {
+   "variant": "natural-800",
+   "sha256": "31e9fc249211984cd65f575fc7142fd15bf7dd89a899341d8de63255fe215d1c",
+   "first_paint": {
+    "t": 1.0253000000001873,
+    "x": 0.94,
+    "hp": 369,
+    "ok": true,
+    "kind": "mesh",
+    "visualClass": "boss",
+    "pulse": 0,
+    "walk": 0
+   },
+   "hits": 40,
+   "status_labels": null,
+   "damage_number_events": null,
+   "poison_actor_frames": null,
+   "web_actor_frames": null,
+   "spawned_stationary": true,
+   "width": 800,
+   "before": {
+    "level": 5,
+    "highest": 0,
+    "wins": 0,
+    "losses": 0,
+    "activeLevel": 5,
+    "lastResult": "",
+    "credits": 250,
+    "trophies": 0,
+    "relicDust": 0
+   },
+   "after": {
+    "level": 6,
+    "highest": 5,
+    "wins": 1,
+    "losses": 0,
+    "activeLevel": 0,
+    "lastResult": "win",
+    "credits": 636,
+    "trophies": 0,
+    "relicDust": 8
+   },
+   "results": [
+    {
+     "v": "win",
+     "mode": "boss",
+     "resultMode": "",
+     "kind": "boss",
+     "sec": 33,
+     "gain": {
+      "cups": 0,
+      "credits": 200,
+      "tp": 100,
+      "dust": 0,
+      "levels": 1
+     },
+     "stats": {
+      "deployed": 8,
+      "kills": 1,
+      "damage": 369,
+      "towerDamage": 0,
+      "portalTaken": 10008,
+      "spells": 0,
+      "lost": 8
+     }
+    }
+   ],
+   "errors": [],
+   "drags": 8,
+   "spawn_seen": true,
+   "attack_visible": true
+  },
+  {
+   "variant": "fixed-800",
+   "sha256": "12507864a9495000efebb4b96c3924af2e36dc51fd62e0639a4dafb5f13927fc",
+   "first_paint": {
+    "t": 1.0833000000000004,
+    "x": 0.94,
+    "hp": 369,
+    "ok": true,
+    "kind": "mesh",
+    "visualClass": "boss",
+    "pulse": 0,
+    "walk": 0
+   },
+   "hits": 20,
+   "status_labels": [],
+   "damage_number_events": 78,
+   "poison_actor_frames": 29,
+   "web_actor_frames": 0,
+   "spawned_stationary": true,
+   "width": 800,
+   "before": {
+    "level": 5,
+    "highest": 0,
+    "wins": 0,
+    "losses": 0,
+    "activeLevel": 5,
+    "lastResult": "",
+    "credits": 250,
+    "trophies": 0,
+    "relicDust": 0
+   },
+   "after": {
+    "level": 6,
+    "highest": 5,
+    "wins": 1,
+    "losses": 0,
+    "activeLevel": 0,
+    "lastResult": "win",
+    "credits": 636,
+    "trophies": 0,
+    "relicDust": 8
+   },
+   "results": [
+    {
+     "v": "win",
+     "mode": "boss",
+     "resultMode": "",
+     "kind": "boss",
+     "sec": 28,
+     "gain": {
+      "cups": 0,
+      "credits": 200,
+      "tp": 100,
+      "dust": 0,
+      "levels": 1
+     },
+     "stats": {
+      "deployed": 5,
+      "kills": 1,
+      "damage": 369,
+      "towerDamage": 0,
+      "portalTaken": 6950,
+      "spells": 0,
+      "lost": 1
+     }
+    }
+   ],
+   "errors": [],
+   "drags": 6,
+   "spawn_seen": true,
+   "attack_visible": true
+  }
+ ]
+}

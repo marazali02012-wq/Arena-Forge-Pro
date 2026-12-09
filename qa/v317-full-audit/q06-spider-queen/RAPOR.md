@@ -1,0 +1,7 @@
+# Örümcek Akını · Kraliçe ve minyonların doğru geri bildirimi
+
+- 5. kademe, kendi Örümcek Akını ekranındaki gerçek Savaşa Gir ve fareyle kart oynama. Yalnız bölüm test profiline hazırlandı. 740×360 ve 800×360: önce ve sonra dört doğal tam maç. Kraliçe ilk çizimde kendi gövdesiyle beliriyor ve iki yönde gerçek can kaybı oluşuyor. Bu modda kaynak Kraliçe'yi portal yanında sabit tutuyor; yürüyüş eklemedim. Kırmızı/mor kaynak çizim kum sahasında seçiliyor, yeniden çizim gerektiren hata bulunmadı.
+- Doğal 800 önceki karede minyon üzerinde “KRALİÇE ZEHİRİ” yazısı vardı. Küçük örümceğin “ZEHİR” etiketi ve ağ “AĞA TAKILDI” etiketi de önceki sessiz minyon çizim kuralını ayrı çıkıştan atlıyordu. Üçü sıradan minyonlar için ortak filtreye bağlandı. Hasar sayıları, zehir, ağ, görsel parçacık, komutan/boss metinleri korunuyor.
+- 27 izole sonuç: üç saldırgan, minyon/komutan/boss hedefi, sıfır/gerçek/öldürücü darbe; etiket dışında aynı. Son iki doğal maçta durum etiketi 0, gerçek zehir ve hasar sayıları görüldü. Ağ örneği doğal maçta tetiklenmedi, yalnız izole test.
+- İki yeni maçta tek zafer, kademe 5→6. İlk maç salonu önce/sonra aynı işlev; karşılaşma süresi ve hasar toplamları rastlantılı doğal sonuçlardır, eşli denge testi değildir.
+- Yeni aday SHA256 `12507864a9495000efebb4b96c3924af2e36dc51fd62e0639a4dafb5f13927fc`; ters yama exact 31e9fc… tabanı. `KRALICE.webp` solda önce, sağda sonra; ayrı doğal maç kareleri. Android/fiziksel cihaz ve yayın açık.
