@@ -1,0 +1,119 @@
+{
+  "sha256": "920f72fba349517bcd3a05b316df27a75bfd439a63963397986788e96d02929c",
+  "cases": [
+    {
+      "mode": "flag",
+      "wall_seconds": 55.37,
+      "main_lane": 1,
+      "clients": [
+        {
+          "width": 740,
+          "seat": 2,
+          "outcome": "win",
+          "reason": "flags",
+          "cups": [
+            100,
+            125
+          ],
+          "credits": [
+            250,
+            685
+          ],
+          "settlement_count": 1,
+          "paid_plays": 13,
+          "draws": 11,
+          "units_peak": 13,
+          "lane_draws": [
+            7893,
+            8639,
+            6769
+          ],
+          "damage_draws": 5787,
+          "hud_intersections": 0
+        },
+        {
+          "width": 800,
+          "seat": 1,
+          "outcome": "loss",
+          "reason": "flags",
+          "cups": [
+            100,
+            80
+          ],
+          "credits": [
+            250,
+            365
+          ],
+          "settlement_count": 1,
+          "paid_plays": 13,
+          "draws": 12,
+          "units_peak": 13,
+          "lane_draws": [
+            7782,
+            8456,
+            6585
+          ],
+          "damage_draws": 12717,
+          "hud_intersections": 0
+        }
+      ]
+    },
+    {
+      "mode": "secret",
+      "wall_seconds": 87.71,
+      "main_lane": 2,
+      "clients": [
+        {
+          "width": 740,
+          "seat": 2,
+          "outcome": "win",
+          "reason": "portal",
+          "cups": [
+            100,
+            125
+          ],
+          "credits": [
+            250,
+            625
+          ],
+          "settlement_count": 1,
+          "paid_plays": 20,
+          "draws": 18,
+          "units_peak": 16,
+          "lane_draws": [
+            0,
+            0,
+            35507
+          ],
+          "damage_draws": 13394,
+          "hud_intersections": 0
+        },
+        {
+          "width": 800,
+          "seat": 1,
+          "outcome": "loss",
+          "reason": "portal",
+          "cups": [
+            100,
+            80
+          ],
+          "credits": [
+            250,
+            365
+          ],
+          "settlement_count": 1,
+          "paid_plays": 20,
+          "draws": 19,
+          "units_peak": 16,
+          "lane_draws": [
+            0,
+            0,
+            35762
+          ],
+          "damage_draws": 21054,
+          "hud_intersections": 0
+        }
+      ]
+    }
+  ]
+}
