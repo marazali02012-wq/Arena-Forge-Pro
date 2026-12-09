@@ -1,0 +1,208 @@
+{
+  "natural": [
+    {
+      "width": 800,
+      "matches": [
+        "win",
+        "win"
+      ],
+      "rapid_repeat_retained": 5,
+      "retained_on_menu": 5,
+      "drawn_before": 5,
+      "retained_after_13s": 0,
+      "emitted_before_idle": 25,
+      "missed_before_idle": 0,
+      "cold_events": [],
+      "full_natural_plus_cold_exit": 1
+    },
+    {
+      "width": 740,
+      "matches": [
+        "win",
+        "win"
+      ],
+      "rapid_repeat_retained": 5,
+      "retained_on_menu": 5,
+      "drawn_before": 3,
+      "retained_after_13s": 0,
+      "emitted_before_idle": 18,
+      "missed_before_idle": 0,
+      "cold_events": [],
+      "full_natural_plus_cold_exit": 1
+    }
+  ],
+  "controlled": [
+    {
+      "sha256": "0ba71ffa9a4f31bfff3432a232a51a794c920d8c2d21fc9e3250d6ee68693faa",
+      "width": 800,
+      "first": {
+        "id": 1,
+        "ready": true,
+        "w": 800,
+        "h": 800
+      },
+      "warm": {
+        "id": 1,
+        "ready": true,
+        "w": 800,
+        "h": 800
+      },
+      "warm_used": {
+        "id": 1,
+        "ready": true,
+        "w": 800,
+        "h": 800
+      },
+      "active_after_timer": {
+        "id": 1,
+        "ready": true,
+        "w": 800,
+        "h": 800
+      },
+      "at_idle": {
+        "id": 1,
+        "ready": true,
+        "w": 800,
+        "h": 800
+      },
+      "cold_before": {
+        "id": 1,
+        "ready": true,
+        "w": 800,
+        "h": 800
+      },
+      "cold": {
+        "id": 1,
+        "ready": true,
+        "w": 800,
+        "h": 800
+      },
+      "frames": [
+        {
+          "sourceUnchanged": true,
+          "drawn": true
+        },
+        {
+          "sourceUnchanged": true,
+          "drawn": true
+        },
+        {
+          "sourceUnchanged": true,
+          "drawn": true
+        }
+      ],
+      "errors": [],
+      "test": "base-800",
+      "exit": 1,
+      "cast3_sha256": "e8b81cdf6173b84d0934b3de45bcf7a7230836c2765492491e601f903d1e4b98"
+    },
+    {
+      "sha256": "2ec02331548e7f81eacba81acfec81a8c1c616cea4b31dc1b15c13da85d44ad8",
+      "width": 800,
+      "first": {
+        "id": 1,
+        "ready": true,
+        "w": 800,
+        "h": 800
+      },
+      "warm": {
+        "id": 1,
+        "ready": true,
+        "w": 800,
+        "h": 800
+      },
+      "warm_used": {
+        "id": 1,
+        "ready": true,
+        "w": 800,
+        "h": 800
+      },
+      "active_after_timer": {
+        "id": 1,
+        "ready": true,
+        "w": 800,
+        "h": 800
+      },
+      "at_idle": null,
+      "cold_before": null,
+      "cold": {
+        "id": 2,
+        "ready": true,
+        "w": 800,
+        "h": 800
+      },
+      "frames": [
+        {
+          "sourceUnchanged": true,
+          "drawn": true
+        },
+        {
+          "sourceUnchanged": true,
+          "drawn": true
+        },
+        {
+          "sourceUnchanged": true,
+          "drawn": true
+        }
+      ],
+      "errors": [],
+      "test": "new-800",
+      "exit": 0,
+      "cast3_sha256": "1264987fe112425d43783a8bfa7aae28b0af246bf3121344aa0a0acbfbe8b9e1"
+    },
+    {
+      "sha256": "2ec02331548e7f81eacba81acfec81a8c1c616cea4b31dc1b15c13da85d44ad8",
+      "width": 740,
+      "first": {
+        "id": 1,
+        "ready": true,
+        "w": 800,
+        "h": 800
+      },
+      "warm": {
+        "id": 1,
+        "ready": true,
+        "w": 800,
+        "h": 800
+      },
+      "warm_used": {
+        "id": 1,
+        "ready": true,
+        "w": 800,
+        "h": 800
+      },
+      "active_after_timer": {
+        "id": 1,
+        "ready": true,
+        "w": 800,
+        "h": 800
+      },
+      "at_idle": null,
+      "cold_before": null,
+      "cold": {
+        "id": 2,
+        "ready": true,
+        "w": 800,
+        "h": 800
+      },
+      "frames": [
+        {
+          "sourceUnchanged": true,
+          "drawn": true
+        },
+        {
+          "sourceUnchanged": true,
+          "drawn": true
+        },
+        {
+          "sourceUnchanged": true,
+          "drawn": true
+        }
+      ],
+      "errors": [],
+      "test": "new-740",
+      "exit": 0,
+      "cast3_sha256": "36ec685b10543b8227ab8cb68ae7454f10bbc20aa18dd7232fb9173dad2a5ae8"
+    }
+  ]
+}
