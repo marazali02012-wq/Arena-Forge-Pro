@@ -1,0 +1,65 @@
+name: Arena V317 API30 WebView provider preflight
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-api30-provider-preflight.yml', 'qa/v317-full-audit/android-api30-provider/*']
+permissions:
+  contents: read
+jobs:
+  check-provider:
+    if: github.repository == 'marazali02012-wq/Arena-Forge-Pro' && github.ref == 'refs/heads/recovery/v317-full-audit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Prepare disposable SDK runner
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/arena-provider-private" provider-evidence
+          test -c /dev/kvm
+          sudo chown "$(id -u):$(id -g)" /dev/kvm
+          sudo chmod u+rw /dev/kvm
+          apksigner="$(find "$ANDROID_HOME/build-tools" -type f -name apksigner | sort -V | tail -n 1)"
+          apkanalyzer="$(find "$ANDROID_HOME/cmdline-tools" -type f -name apkanalyzer | sort -V | tail -n 1)"
+          test -x "$apksigner"
+          test -x "$apkanalyzer"
+          printf '%s\n' "$(dirname "$apksigner")" "$(dirname "$apkanalyzer")" >> "$GITHUB_PATH"
+      - name: Read provider from official donor image without launching Arena
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 32
+          arch: x86_64
+          target: google_apis
+          avd-name: arena-provider-donor-clean
+          emulator-boot-timeout: 360
+          script: bash -o pipefail -c 'bash qa/v317-full-audit/android-api30-provider/preflight.sh donor emulator-5554 "$RUNNER_TEMP/arena-provider-private" 2>&1 | tee provider-evidence/donor.log'
+      - name: Confirm original signatures and provider selection on clean API30
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          arch: x86_64
+          target: google_apis
+          avd-name: arena-provider-target-clean
+          emulator-boot-timeout: 360
+          script: bash -o pipefail -c 'bash qa/v317-full-audit/android-api30-provider/preflight.sh target emulator-5554 "$RUNNER_TEMP/arena-provider-private" 2>&1 | tee provider-evidence/target.log'
+      - name: Remove private stock packages and retain only selected test logs
+        if: always()
+        shell: bash
+        run: |
+          p="$RUNNER_TEMP/arena-provider-private"
+          if [[ -d "$p" ]]; then
+            for f in donor-provider.txt target-provider.txt game-path-donor.txt game-path-target.txt donor.sha256; do
+              if [[ -f "$p/$f" ]]; then cp "$p/$f" provider-evidence/; fi
+            done
+            rm -rf -- "$p"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-api30-provider-preflight-text-only
+          path: provider-evidence/
+          if-no-files-found: warn
+          retention-days: 14
