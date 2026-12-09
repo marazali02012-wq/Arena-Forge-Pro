@@ -1,0 +1,95 @@
+--- a/kolosus-integrated/client.cjs
++++ b/kolosus-integrated/client.cjs
+@@ -9,17 +9,17 @@
+ if(typeof document!=='undefined'){
+  const screen=document.querySelector('canvas'),ctx=screen.getContext('2d'),own=document.querySelector('output'),title=document.querySelector('strong'),link=document.querySelector('#link');
+  const state={revision:0},cards=document.querySelector('#cards'),lanes=document.querySelector('#lanes'),intent=document.querySelector('#intent');
+- let selected=null,pending=false,queuedOrder=null;
++ let selected=null,pending=false,queuedOrder=null,synced=false;
+  function controls(){
+   const hand=state.cardLabels??[];
+   const picked=hand.find(c=>c.id===selected);
+   if(!picked||picked.cost>state.player.energy)selected=null;
+   cards.replaceChildren(...hand.map(({id,name,cost})=>{
+    const b=document.createElement('button');b.dataset.card=id;b.textContent=name+' · '+cost;b.title=name+' · '+cost+' enerji';b.dataset.cost=cost;
+-   b.disabled=!!state.result||pending||cost>state.player.energy||socket?.readyState!==WebSocket.OPEN;b.setAttribute('aria-pressed',id===selected);
++   b.disabled=!synced||!!state.result||pending||cost>state.player.energy||socket?.readyState!==WebSocket.OPEN;b.setAttribute('aria-pressed',id===selected);
+    b.addEventListener('click',()=>{selected=id;controls();});return b;
+   }));
+-  for(const b of lanes.querySelectorAll('button'))b.disabled=!!state.result||pending||selected===null||socket?.readyState!==WebSocket.OPEN;
++  for(const b of lanes.querySelectorAll('button'))b.disabled=!synced||!!state.result||pending||selected===null||socket?.readyState!==WebSocket.OPEN;
+  }
+  lanes.addEventListener('click',e=>{
+   const b=e.target.closest('button[data-lane]');
+@@ -54,12 +54,25 @@
+   }
+   controls();
+  }
+- let socket;
++ let socket,retryTimer=null,attempts=0,hold=false;
++ const MAX_RETRIES=5;
++ function stopTimer(){if(retryTimer!==null){clearTimeout(retryTimer);retryTimer=null;}}
+  function connect(){
+-  socket=new WebSocket('ws://'+location.host+'/ws'+location.pathname);
+-  socket.onopen=()=>{link.textContent='Bağlı';controls();};
+-  socket.onclose=()=>{link.textContent='Bağlantı kesildi';controls();};
+-  socket.onmessage=e=>{
++  stopTimer();
++  if(hold||[WebSocket.OPEN,WebSocket.CONNECTING].includes(socket?.readyState))return;
++  const ws=new WebSocket('ws://'+location.host+'/ws'+location.pathname);
++  socket=ws;synced=false;controls();
++  ws.onopen=()=>{if(socket===ws){link.textContent='Bağlı';controls();}};
++  ws.onclose=()=>{
++   if(socket!==ws)return;
++   synced=false;link.textContent='Bağlantı kesildi';controls();
++   if(!hold&&attempts<MAX_RETRIES){
++    const delay=Math.min(3000,350*2**attempts++);
++    retryTimer=setTimeout(()=>{retryTimer=null;connect();},delay);
++   }
++  };
++  ws.onmessage=e=>{
++   if(socket!==ws||hold)return;
+    const next=JSON.parse(e.data);
+    if(next.kind==='queued'){
+     if(next.ok){queuedOrder=next.order;intent.textContent='Hamle sırada';}
+@@ -72,12 +85,22 @@
+     intent.textContent=next.ok?'Kart oynandı':'Motor kartı reddetti';controls();return;
+    }
+    if(next.revision<state.revision)return;
+-   if(next.pendingOrder!==null&&next.pendingOrder!==undefined){pending=true;queuedOrder=next.pendingOrder;}
++   const restored=!synced;
++   synced=true;attempts=0;
++   if(next.pendingOrder!==null&&next.pendingOrder!==undefined){
++    pending=true;queuedOrder=next.pendingOrder;
++   }else if(restored||next.result){
++    if(pending&&!next.result)intent.textContent='Hamle durumu güncellendi';
++    pending=false;queuedOrder=null;
++    if(restored)selected=null;
++   }
+    Object.assign(state,next);render();
+   };
+  }
+  window.addEventListener('resize',render);
+- window.qaDisconnect=()=>socket.close();
+- window.qaConnect=connect;
++ function pause(){hold=true;stopTimer();socket?.close();}
++ window.qaDisconnect=pause;
++ window.qaConnect=()=>{hold=false;attempts=0;connect();};
++ window.addEventListener('pagehide',pause);
+  connect();
+ }
+--- a/kolosus-integrated/relay.cjs
++++ b/kolosus-integrated/relay.cjs
+@@ -60,6 +60,12 @@
+    if(line==='check'){console.log(JSON.stringify([...active.keys()]));continue;}
+    if(line==='peek'){console.log(JSON.stringify(intake.peek()));continue;}
+    const f=JSON.parse(line),next=new Map();
++   if(f.op==='disconnect-fixture'){
++    const client=active.get(f.id);
++    console.log(JSON.stringify(Boolean(client)));
++    if(client)client.terminate();
++    continue;
++   }
+    if(f.op==='finish'){console.log(JSON.stringify(finish.read()));continue;}
+    if(f.op==='settle'){
+     const pending=intake.peek();

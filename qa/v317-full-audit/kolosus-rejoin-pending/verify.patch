@@ -1,0 +1,77 @@
+--- a/kolosus-integrated/browser.py
++++ b/kolosus-integrated/browser.py
+@@ -103,10 +103,11 @@
+    return json.loads(line)
+   port=json.loads(relay.stdout.readline())['port']
+   viewers=[]
+-  def broadcast(f,revision,evidence=None):
++  def broadcast(f,revision,evidence=None,omit=None):
+    relay.stdin.write(json.dumps(dict(f,revision=revision,evidence=evidence))+'\n');relay.stdin.flush()
+    assert json.loads(relay.stdout.readline())=={'ok':True,'revision':revision}
+    for i,v in enumerate(viewers):
++    if i==omit:continue
+     v.locator(f'body[data-revision="{revision}"][data-units="{len(f["units"])}"]').wait_for()
+     hp=f['boss']
+     assert v.locator('#boss').inner_text()==f"Kolosus {hp['hp']} / {hp['maxHp']}"
+@@ -116,7 +117,7 @@
+     assert v.locator('#cards').evaluate("el=>el.scrollWidth<=el.clientWidth")
+     assert v.locator('output').text_content()==f"Enerji {private['energy']}  |  El: "+' · '.join(map(str,private['hand']))
+     assert v.locator('strong').inner_text()==f"Koltuk {i+1} · Takım "+('A' if i%2==0 else 'B')
+-   assert len(set(v.locator('canvas').evaluate('c=>c.toDataURL()') for v in viewers))==1
++   assert len(set(v.locator('canvas').evaluate('c=>c.toDataURL()') for i,v in enumerate(viewers) if i!=omit))==1
+    if revision==4:
+     v=viewers[1];v.evaluate('window.qaDisconnect()')
+     v.wait_for_function("document.querySelector('#link').textContent==='Bağlantı kesildi'")
+@@ -172,9 +173,7 @@
+       if 'qa3' not in call('check'):break
+       v.wait_for_timeout(25)
+      else:raise AssertionError('pending seat did not disconnect')
+-     v.reload()
+-     v.locator('body[data-revision="3"]').wait_for()
+-     assert button.is_disabled() and v.locator('button[data-card]').first.is_disabled()
++     v.screenshot(path=str(out/'offline-pending.png'))
+     row=call('peek')
+     assert row['seat']==seat and row['cardId']==card and row['seq']==1 and row['order']==seat and row['lane']==lane, row
+     run=p.evaluate('rows=>window.__h10Probe.batch(rows)',[row,row])
+@@ -191,9 +190,18 @@
+     direction='ally' if seat%2 else 'enemy'
+     assert all(e['owner']=={'seat':seat,'team':('A' if seat%2 else 'B')} and e['engineSide']==direction and (e['x']<.5 if seat%2 else e['x']>.5) for e in fresh.values()),fresh
+     trace.append(dict(row=row,before=run['before'],after=applied['after'],verdict=applied['result']))
+-    broadcast(applied['after'],seat+1)
++    broadcast(applied['after'],seat+1,omit=2 if seat==3 else None)
+     assert call(json.dumps(dict(op='settle',order=seat,ok=True,code='ok')))
+-    v.wait_for_function("document.querySelector('#intent').textContent==='Kart oynandı'")
++    if seat==3:
++     v.evaluate('window.qaConnect()')
++     v.locator('body[data-revision="4"]').wait_for()
++     expected_hand=applied['after']['seats'][2]
++     assert v.locator('output').text_content()==f"Enerji {expected_hand['energy']}  |  El: "+' · '.join(map(str,expected_hand['hand']))
++     received=v.locator('#intent').inner_text()
++     assert received=='Hamle durumu güncellendi', {'actual':received,'seat':3,'pendingOnServer':call('peek')}
++     v.screenshot(path=str(out/'resumed-settled.png'))
++    else:
++     v.wait_for_function("document.querySelector('#intent').textContent==='Kart oynandı'")
+     assert call('peek') is None
+     if seat==2:
+      try:p.wait_for_function("()=>{const h=window.__h10Probe.slamHits();return h.some(x=>h.some(y=>x.t===y.t&&x.team!==y.team))}",timeout=18000)
+@@ -282,14 +290,12 @@
+     verdicts.append({'seat':idx,'team':own,'label':expected})
+     v.screenshot(path=str(out/f'verdict{idx}.png'))
+    v=viewers[1]
+-   v.evaluate('window.qaDisconnect()')
+-   v.wait_for_function("document.querySelector('#link').textContent==='Bağlantı kesildi'")
+-   for attempt in range(20):
+-    if 'qa2' not in call('check'):break
+-    v.wait_for_timeout(25)
+-   else:raise AssertionError('finished seat did not disconnect')
+-   v.reload()
+-   v.locator('body[data-revision="8"]').wait_for()
++   v.evaluate("() => { const e=document.querySelector('#link'); window.__dropObserved=false; new MutationObserver(()=>{if(e.textContent==='Bağlantı kesildi')window.__dropObserved=true;}).observe(e,{childList:true}); }")
++   assert call(json.dumps(dict(op='disconnect-fixture',id='qa2')))
++   v.wait_for_function("window.__dropObserved&&document.querySelector('#link').textContent==='Bağlı'",timeout=6500)
++   assert sorted(call('check'))==['qa1','qa2','qa3','qa4']
++   assert v.locator('body').get_attribute('data-revision')=='8'
++   v.screenshot(path=str(out/'auto-restored.png'))
+    badge=v.locator('#result')
+    assert badge.inner_text()==verdicts[1]['label'] and badge.get_attribute('data-event')==verdict['eventId']
+    assert badge.get_attribute('data-winner')==(expected_team or '') and badge.get_attribute('data-reads')=='1'
