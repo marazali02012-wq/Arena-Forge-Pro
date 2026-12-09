@@ -1,0 +1,1 @@
+{"parallelRetries": 12, "oneBatchPerMatch": true, "selectedTestSeats": [1, 3], "unselectedSeatsUnaffected": true, "wrongFinishRejected": true, "conflictingPlanRejected": true, "rollbackAndLostReplyPassed": true, "localTestMarks": 6, "actualRewards": 0}
