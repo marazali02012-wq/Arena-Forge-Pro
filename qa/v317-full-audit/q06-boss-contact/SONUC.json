@@ -1,0 +1,274 @@
+{
+  "base": "3d472ad5f2fcf6955e0eef09347b9f94d68bca3ab125042bd89613db85115b28",
+  "candidate": "982784706d8a45bef592af2bc5029d44ffa0e0fb1edb2a07ceacc150f9f2da3b",
+  "rows": [
+    {
+      "width": 740,
+      "mode": "arena",
+      "boss": null,
+      "draw_only_shift_px": 0,
+      "contact_samples": 0,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [],
+      "special_hp_loss": []
+    },
+    {
+      "width": 740,
+      "mode": "flag",
+      "boss": null,
+      "draw_only_shift_px": 0,
+      "contact_samples": 0,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [],
+      "special_hp_loss": []
+    },
+    {
+      "width": 740,
+      "mode": "colossus",
+      "boss": "colossus.stone_golem",
+      "draw_only_shift_px": 0,
+      "contact_samples": 0,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "special_hp_loss": [
+        21
+      ]
+    },
+    {
+      "width": 740,
+      "mode": "echo",
+      "boss": "af37_kizil_sovalye",
+      "draw_only_shift_px": 0,
+      "contact_samples": 0,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "special_hp_loss": [
+        18
+      ]
+    },
+    {
+      "width": 740,
+      "mode": "tower",
+      "boss": "boss.ancient_giant",
+      "draw_only_shift_px": 7.793,
+      "contact_samples": 26,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "special_hp_loss": [
+        19
+      ]
+    },
+    {
+      "width": 740,
+      "mode": "campaign",
+      "boss": "boss.ancient_giant",
+      "draw_only_shift_px": 7.239,
+      "contact_samples": 26,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "special_hp_loss": [
+        19
+      ]
+    },
+    {
+      "width": 740,
+      "mode": "sky",
+      "boss": "boss.storm_dragon",
+      "draw_only_shift_px": 7.793,
+      "contact_samples": 26,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "special_hp_loss": [
+        12
+      ]
+    },
+    {
+      "width": 740,
+      "mode": "dark",
+      "boss": "afp263:boss_kullerin_hukumdari",
+      "draw_only_shift_px": 7.196,
+      "contact_samples": 26,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [
+        15,
+        15
+      ],
+      "special_hp_loss": [
+        16
+      ]
+    },
+    {
+      "width": 740,
+      "mode": "secret",
+      "boss": null,
+      "draw_only_shift_px": 0,
+      "contact_samples": 0,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [],
+      "special_hp_loss": []
+    },
+    {
+      "width": 800,
+      "mode": "arena",
+      "boss": null,
+      "draw_only_shift_px": 0,
+      "contact_samples": 0,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [],
+      "special_hp_loss": []
+    },
+    {
+      "width": 800,
+      "mode": "flag",
+      "boss": null,
+      "draw_only_shift_px": 0,
+      "contact_samples": 0,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [],
+      "special_hp_loss": []
+    },
+    {
+      "width": 800,
+      "mode": "colossus",
+      "boss": "colossus.stone_golem",
+      "draw_only_shift_px": 0,
+      "contact_samples": 0,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [
+        18,
+        18,
+        18,
+        18,
+        18
+      ],
+      "special_hp_loss": [
+        21
+      ]
+    },
+    {
+      "width": 800,
+      "mode": "echo",
+      "boss": "af37_kizil_sovalye",
+      "draw_only_shift_px": 0,
+      "contact_samples": 0,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [
+        24,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "special_hp_loss": [
+        18
+      ]
+    },
+    {
+      "width": 800,
+      "mode": "tower",
+      "boss": "boss.ancient_giant",
+      "draw_only_shift_px": 7.793,
+      "contact_samples": 26,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "special_hp_loss": [
+        19
+      ]
+    },
+    {
+      "width": 800,
+      "mode": "campaign",
+      "boss": "boss.ancient_giant",
+      "draw_only_shift_px": 7.239,
+      "contact_samples": 26,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "special_hp_loss": [
+        19
+      ]
+    },
+    {
+      "width": 800,
+      "mode": "sky",
+      "boss": "boss.storm_dragon",
+      "draw_only_shift_px": 7.793,
+      "contact_samples": 26,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "special_hp_loss": [
+        12
+      ]
+    },
+    {
+      "width": 800,
+      "mode": "dark",
+      "boss": "afp263:boss_kullerin_hukumdari",
+      "draw_only_shift_px": 7.196,
+      "contact_samples": 26,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [
+        15,
+        15
+      ],
+      "special_hp_loss": [
+        16
+      ]
+    },
+    {
+      "width": 800,
+      "mode": "secret",
+      "boss": null,
+      "draw_only_shift_px": 0,
+      "contact_samples": 0,
+      "position_damage_results_equal": true,
+      "normal_hp_loss": [],
+      "special_hp_loss": []
+    }
+  ]
+}
