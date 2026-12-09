@@ -1,0 +1,1322 @@
+{
+  "base_sha": "920f72fba349517bcd3a05b316df27a75bfd439a63963397986788e96d02929c",
+  "candidate_sha": "3d472ad5f2fcf6955e0eef09347b9f94d68bca3ab125042bd89613db85115b28",
+  "equal_rows": 18,
+  "page_errors": [],
+  "rows": [
+    {
+      "width": 740,
+      "start": {
+        "mode": "arena",
+        "lv": 1,
+        "engine": "arena",
+        "spawned": 0,
+        "key": null,
+        "repeated": false,
+        "errors": 0
+      },
+      "expected": 0
+    },
+    {
+      "width": 740,
+      "start": {
+        "mode": "flag",
+        "lv": 1,
+        "engine": "flag",
+        "spawned": 0,
+        "key": null,
+        "repeated": false,
+        "errors": 0
+      },
+      "expected": 0
+    },
+    {
+      "width": 740,
+      "start": {
+        "mode": "colossus",
+        "lv": 1,
+        "engine": "boss",
+        "spawned": 1,
+        "key": "colossus.stone_golem",
+        "repeated": false,
+        "errors": 0,
+        "startX": 0.8375117999999999,
+        "speed": -0.047125,
+        "hp": 336
+      },
+      "expected": 1,
+      "travel": 0.0771342000000016,
+      "walkPeak": 0,
+      "poses": [
+        "walk",
+        "attack"
+      ],
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "drawBoss": true,
+      "normal": [
+        {
+          "t": 2.6799999999999984,
+          "kind": "normal",
+          "loss": 18,
+          "range": 0.155,
+          "dx": 0.1528657999999984
+        },
+        {
+          "t": 3.879999999999994,
+          "kind": "normal",
+          "loss": 18,
+          "range": 0.155,
+          "dx": 0.1528657999999984
+        },
+        {
+          "t": 5.12999999999999,
+          "kind": "normal",
+          "loss": 18,
+          "range": 0.155,
+          "dx": 0.1528657999999984
+        },
+        {
+          "t": 6.379999999999986,
+          "kind": "normal",
+          "loss": 18,
+          "range": 0.155,
+          "dx": 0.1528657999999984
+        },
+        {
+          "t": 7.629999999999981,
+          "kind": "normal",
+          "loss": 18,
+          "range": 0.155,
+          "dx": 0.1528657999999984
+        }
+      ],
+      "special": [
+        {
+          "t": 7.579999999999981,
+          "kind": "boss_slam",
+          "loss": 21
+        }
+      ],
+      "playerHit": [
+        {
+          "t": 7.87999999999998,
+          "kind": "player-hit",
+          "loss": 336,
+          "range": 0.066,
+          "dx": 0.040000000000000036
+        }
+      ],
+      "after": {
+        "elapsed": 7.92999999999998,
+        "playing": false,
+        "paused": false,
+        "x": 0.7603775999999983,
+        "hp": 0,
+        "walk": 0,
+        "pose": "attack",
+        "frame": 1,
+        "drawBoss": true,
+        "hpA": 11880,
+        "pulse": 0,
+        "portal": 0,
+        "err": 0
+      },
+      "results": [
+        {
+          "v": "win",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 8,
+          "gain": {
+            "cups": 0,
+            "credits": 200,
+            "tp": 100,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 0,
+            "kills": 1,
+            "damage": 336,
+            "towerDamage": 0,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 0
+          }
+        }
+      ]
+    },
+    {
+      "width": 740,
+      "start": {
+        "mode": "echo",
+        "lv": 1,
+        "engine": "echo",
+        "spawned": 1,
+        "key": "af37_kizil_sovalye",
+        "repeated": false,
+        "errors": 0,
+        "startX": 0.8872544,
+        "speed": -0.052,
+        "hp": 300
+      },
+      "expected": 1,
+      "travel": 0.11531520000000062,
+      "walkPeak": 1,
+      "poses": [
+        null
+      ],
+      "frames": [
+        null
+      ],
+      "drawBoss": true,
+      "normal": [
+        {
+          "t": 2.25,
+          "kind": "normal",
+          "loss": 24,
+          "range": 0.115,
+          "dx": 0.11468479999999937
+        },
+        {
+          "t": 3.4999999999999956,
+          "kind": "normal",
+          "loss": 24,
+          "range": 0.115,
+          "dx": 0.11468479999999937
+        },
+        {
+          "t": 4.799999999999991,
+          "kind": "normal",
+          "loss": 24,
+          "range": 0.115,
+          "dx": 0.11468479999999937
+        },
+        {
+          "t": 6.099999999999986,
+          "kind": "normal",
+          "loss": 24,
+          "range": 0.115,
+          "dx": 0.11468479999999937
+        },
+        {
+          "t": 7.399999999999982,
+          "kind": "normal",
+          "loss": 24,
+          "range": 0.115,
+          "dx": 0.11468479999999937
+        },
+        {
+          "t": 8.699999999999989,
+          "kind": "normal",
+          "loss": 24,
+          "range": 0.115,
+          "dx": 0.11468479999999937
+        },
+        {
+          "t": 10.000000000000007,
+          "kind": "normal",
+          "loss": 24,
+          "range": 0.115,
+          "dx": 0.11468479999999937
+        }
+      ],
+      "special": [
+        {
+          "t": 9.950000000000006,
+          "kind": "echo-boss",
+          "loss": 18
+        }
+      ],
+      "playerHit": [
+        {
+          "t": 10.100000000000009,
+          "kind": "player-hit",
+          "loss": 300,
+          "range": 0.066,
+          "dx": 0.040000000000000036
+        }
+      ],
+      "after": {
+        "elapsed": 10.15000000000001,
+        "playing": false,
+        "paused": false,
+        "x": 0.7719391999999994,
+        "hp": 0,
+        "walk": 0,
+        "pose": null,
+        "frame": null,
+        "drawBoss": true,
+        "hpA": 11814,
+        "pulse": 0.06999999999999998,
+        "portal": 0,
+        "err": 0
+      },
+      "results": [
+        {
+          "v": "win",
+          "mode": "echo",
+          "resultMode": "",
+          "kind": "echo",
+          "sec": 10,
+          "gain": {
+            "cups": 0,
+            "credits": 38,
+            "tp": 0,
+            "dust": 0,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 0,
+            "kills": 1,
+            "damage": 300,
+            "towerDamage": 0,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 0
+          }
+        }
+      ]
+    },
+    {
+      "width": 740,
+      "start": {
+        "mode": "tower",
+        "lv": 5,
+        "engine": "tower",
+        "spawned": 1,
+        "key": "boss.ancient_giant",
+        "repeated": false,
+        "errors": 0,
+        "startX": 0.895858896,
+        "speed": -0.07843,
+        "hp": 130
+      },
+      "expected": 1,
+      "travel": 0.16564416000000026,
+      "walkPeak": 1,
+      "poses": [
+        "mesh"
+      ],
+      "frames": [
+        null
+      ],
+      "drawBoss": true,
+      "normal": [
+        {
+          "t": 37.129999999999875,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06435583999999972
+        },
+        {
+          "t": 38.4299999999998,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06435583999999972
+        },
+        {
+          "t": 39.779999999999724,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06435583999999972
+        },
+        {
+          "t": 41.12999999999965,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06435583999999972
+        }
+      ],
+      "special": [
+        {
+          "t": 41.57999999999962,
+          "kind": "boss_slam",
+          "loss": 19
+        }
+      ],
+      "playerHit": [
+        {
+          "t": 41.879999999999605,
+          "kind": "player-hit",
+          "loss": 130,
+          "range": 0.066,
+          "dx": 0.040000000000000036
+        }
+      ],
+      "after": {
+        "elapsed": 43.629999999999505,
+        "playing": true,
+        "paused": false,
+        "x": 0.7302147359999998,
+        "hp": 0,
+        "walk": 0,
+        "pose": "mesh",
+        "frame": null,
+        "drawBoss": true,
+        "hpA": 11875,
+        "pulse": 0,
+        "portal": 39819,
+        "err": 0
+      },
+      "results": []
+    },
+    {
+      "width": 740,
+      "start": {
+        "mode": "campaign",
+        "lv": 10,
+        "engine": "campaign",
+        "spawned": 1,
+        "key": "boss.ancient_giant",
+        "repeated": false,
+        "errors": 0,
+        "startX": 0.89600436,
+        "speed": -0.07567499999999999,
+        "hp": 140
+      },
+      "expected": 1,
+      "travel": 0.16382123999999865,
+      "walkPeak": 1,
+      "poses": [
+        "mesh"
+      ],
+      "frames": [
+        null
+      ],
+      "drawBoss": true,
+      "normal": [
+        {
+          "t": 42.17999999999987,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06617876000000134
+        },
+        {
+          "t": 43.4299999999998,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06617876000000134
+        },
+        {
+          "t": 44.72999999999973,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06617876000000134
+        },
+        {
+          "t": 46.02999999999965,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06617876000000134
+        }
+      ],
+      "special": [
+        {
+          "t": 46.57999999999962,
+          "kind": "boss_slam",
+          "loss": 19
+        }
+      ],
+      "playerHit": [
+        {
+          "t": 46.879999999999605,
+          "kind": "player-hit",
+          "loss": 140,
+          "range": 0.066,
+          "dx": 0.040000000000000036
+        }
+      ],
+      "after": {
+        "elapsed": 46.9299999999996,
+        "playing": false,
+        "paused": false,
+        "x": 0.7321831200000014,
+        "hp": 0,
+        "walk": 0,
+        "pose": "mesh",
+        "frame": null,
+        "drawBoss": true,
+        "hpA": 11819,
+        "pulse": 0,
+        "portal": 39819,
+        "err": 0
+      },
+      "results": [
+        {
+          "v": "win",
+          "mode": "campaign",
+          "resultMode": "",
+          "kind": "campaign",
+          "sec": 47,
+          "gain": {
+            "cups": 0,
+            "credits": 200,
+            "tp": 100,
+            "dust": 3,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 0,
+            "kills": 1,
+            "damage": 140,
+            "towerDamage": 0,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 0
+          }
+        }
+      ]
+    },
+    {
+      "width": 740,
+      "start": {
+        "mode": "sky",
+        "lv": 5,
+        "engine": "sky",
+        "spawned": 1,
+        "key": "boss.storm_dragon",
+        "repeated": false,
+        "errors": 0,
+        "startX": 0.895858896,
+        "speed": -0.07843,
+        "hp": 132
+      },
+      "expected": 1,
+      "travel": 0.16564416000000026,
+      "walkPeak": 1,
+      "poses": [
+        "mesh"
+      ],
+      "frames": [
+        null
+      ],
+      "drawBoss": true,
+      "normal": [
+        {
+          "t": 32.130000000000024,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06435583999999972
+        },
+        {
+          "t": 33.42999999999995,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06435583999999972
+        },
+        {
+          "t": 34.77999999999987,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06435583999999972
+        },
+        {
+          "t": 36.1299999999998,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06435583999999972
+        }
+      ],
+      "special": [
+        {
+          "t": 36.57999999999977,
+          "kind": "boss_lightning",
+          "loss": 12
+        }
+      ],
+      "playerHit": [
+        {
+          "t": 36.879999999999754,
+          "kind": "player-hit",
+          "loss": 132,
+          "range": 0.066,
+          "dx": 0.040000000000000036
+        }
+      ],
+      "after": {
+        "elapsed": 38.629999999999654,
+        "playing": true,
+        "paused": false,
+        "x": 0.7302147359999998,
+        "hp": 0,
+        "walk": 0,
+        "pose": "mesh",
+        "frame": null,
+        "drawBoss": true,
+        "hpA": 11882,
+        "pulse": 0,
+        "portal": 39819,
+        "err": 0
+      },
+      "results": []
+    },
+    {
+      "width": 740,
+      "start": {
+        "mode": "dark",
+        "lv": 1,
+        "engine": "duel",
+        "spawned": 1,
+        "key": "afp263:boss_kullerin_hukumdari",
+        "repeated": false,
+        "errors": 0,
+        "startX": 0.895908,
+        "speed": -0.0775,
+        "hp": 118
+      },
+      "expected": 1,
+      "travel": 0.16674,
+      "walkPeak": 1,
+      "poses": [
+        "mesh",
+        "attack",
+        "idle"
+      ],
+      "frames": [
+        null
+      ],
+      "drawBoss": true,
+      "normal": [
+        {
+          "t": 47.129999999999875,
+          "kind": "normal",
+          "loss": 15,
+          "range": 0.067,
+          "dx": 0.0663200000000006
+        },
+        {
+          "t": 48.4299999999998,
+          "kind": "normal",
+          "loss": 15,
+          "range": 0.067,
+          "dx": 0.0663200000000006
+        }
+      ],
+      "special": [
+        {
+          "t": 51.57999999999962,
+          "kind": "boss_fire",
+          "loss": 16
+        }
+      ],
+      "playerHit": [
+        {
+          "t": 51.879999999999605,
+          "kind": "player-hit",
+          "loss": 118,
+          "range": 0.066,
+          "dx": 0.040000000000000036
+        }
+      ],
+      "after": {
+        "elapsed": 53.629999999999505,
+        "playing": true,
+        "paused": false,
+        "x": 0.729168,
+        "hp": 0,
+        "walk": 0,
+        "pose": "idle",
+        "frame": null,
+        "drawBoss": true,
+        "hpA": 11800,
+        "pulse": 0,
+        "portal": 39819,
+        "err": 0
+      },
+      "results": []
+    },
+    {
+      "width": 740,
+      "start": {
+        "mode": "secret",
+        "lv": 1,
+        "engine": "duel",
+        "spawned": 0,
+        "key": null,
+        "repeated": false,
+        "errors": 0
+      },
+      "expected": 0
+    },
+    {
+      "width": 800,
+      "start": {
+        "mode": "arena",
+        "lv": 1,
+        "engine": "arena",
+        "spawned": 0,
+        "key": null,
+        "repeated": false,
+        "errors": 0
+      },
+      "expected": 0
+    },
+    {
+      "width": 800,
+      "start": {
+        "mode": "flag",
+        "lv": 1,
+        "engine": "flag",
+        "spawned": 0,
+        "key": null,
+        "repeated": false,
+        "errors": 0
+      },
+      "expected": 0
+    },
+    {
+      "width": 800,
+      "start": {
+        "mode": "colossus",
+        "lv": 1,
+        "engine": "boss",
+        "spawned": 1,
+        "key": "colossus.stone_golem",
+        "repeated": false,
+        "errors": 0,
+        "startX": 0.8375117999999999,
+        "speed": -0.047125,
+        "hp": 336
+      },
+      "expected": 1,
+      "travel": 0.0771342000000016,
+      "walkPeak": 0,
+      "poses": [
+        "walk",
+        "attack"
+      ],
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "drawBoss": true,
+      "normal": [
+        {
+          "t": 2.6799999999999984,
+          "kind": "normal",
+          "loss": 18,
+          "range": 0.155,
+          "dx": 0.1528657999999984
+        },
+        {
+          "t": 3.879999999999994,
+          "kind": "normal",
+          "loss": 18,
+          "range": 0.155,
+          "dx": 0.1528657999999984
+        },
+        {
+          "t": 5.12999999999999,
+          "kind": "normal",
+          "loss": 18,
+          "range": 0.155,
+          "dx": 0.1528657999999984
+        },
+        {
+          "t": 6.379999999999986,
+          "kind": "normal",
+          "loss": 18,
+          "range": 0.155,
+          "dx": 0.1528657999999984
+        },
+        {
+          "t": 7.629999999999981,
+          "kind": "normal",
+          "loss": 18,
+          "range": 0.155,
+          "dx": 0.1528657999999984
+        }
+      ],
+      "special": [
+        {
+          "t": 7.579999999999981,
+          "kind": "boss_slam",
+          "loss": 21
+        }
+      ],
+      "playerHit": [
+        {
+          "t": 7.87999999999998,
+          "kind": "player-hit",
+          "loss": 336,
+          "range": 0.066,
+          "dx": 0.040000000000000036
+        }
+      ],
+      "after": {
+        "elapsed": 7.92999999999998,
+        "playing": false,
+        "paused": false,
+        "x": 0.7603775999999983,
+        "hp": 0,
+        "walk": 0,
+        "pose": "attack",
+        "frame": 1,
+        "drawBoss": true,
+        "hpA": 11880,
+        "pulse": 0,
+        "portal": 0,
+        "err": 0
+      },
+      "results": [
+        {
+          "v": "win",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 8,
+          "gain": {
+            "cups": 0,
+            "credits": 200,
+            "tp": 100,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 0,
+            "kills": 1,
+            "damage": 336,
+            "towerDamage": 0,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 0
+          }
+        }
+      ]
+    },
+    {
+      "width": 800,
+      "start": {
+        "mode": "echo",
+        "lv": 1,
+        "engine": "echo",
+        "spawned": 1,
+        "key": "af37_kizil_sovalye",
+        "repeated": false,
+        "errors": 0,
+        "startX": 0.8872544,
+        "speed": -0.052,
+        "hp": 300
+      },
+      "expected": 1,
+      "travel": 0.11531520000000062,
+      "walkPeak": 1,
+      "poses": [
+        null
+      ],
+      "frames": [
+        null
+      ],
+      "drawBoss": true,
+      "normal": [
+        {
+          "t": 2.25,
+          "kind": "normal",
+          "loss": 24,
+          "range": 0.115,
+          "dx": 0.11468479999999937
+        },
+        {
+          "t": 3.4999999999999956,
+          "kind": "normal",
+          "loss": 24,
+          "range": 0.115,
+          "dx": 0.11468479999999937
+        },
+        {
+          "t": 4.799999999999991,
+          "kind": "normal",
+          "loss": 24,
+          "range": 0.115,
+          "dx": 0.11468479999999937
+        },
+        {
+          "t": 6.099999999999986,
+          "kind": "normal",
+          "loss": 24,
+          "range": 0.115,
+          "dx": 0.11468479999999937
+        },
+        {
+          "t": 7.399999999999982,
+          "kind": "normal",
+          "loss": 24,
+          "range": 0.115,
+          "dx": 0.11468479999999937
+        },
+        {
+          "t": 8.699999999999989,
+          "kind": "normal",
+          "loss": 24,
+          "range": 0.115,
+          "dx": 0.11468479999999937
+        },
+        {
+          "t": 10.000000000000007,
+          "kind": "normal",
+          "loss": 24,
+          "range": 0.115,
+          "dx": 0.11468479999999937
+        }
+      ],
+      "special": [
+        {
+          "t": 9.950000000000006,
+          "kind": "echo-boss",
+          "loss": 18
+        }
+      ],
+      "playerHit": [
+        {
+          "t": 10.100000000000009,
+          "kind": "player-hit",
+          "loss": 300,
+          "range": 0.066,
+          "dx": 0.040000000000000036
+        }
+      ],
+      "after": {
+        "elapsed": 10.15000000000001,
+        "playing": false,
+        "paused": false,
+        "x": 0.7719391999999994,
+        "hp": 0,
+        "walk": 0,
+        "pose": null,
+        "frame": null,
+        "drawBoss": true,
+        "hpA": 11814,
+        "pulse": 0.06999999999999998,
+        "portal": 0,
+        "err": 0
+      },
+      "results": [
+        {
+          "v": "win",
+          "mode": "echo",
+          "resultMode": "",
+          "kind": "echo",
+          "sec": 10,
+          "gain": {
+            "cups": 0,
+            "credits": 38,
+            "tp": 0,
+            "dust": 0,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 0,
+            "kills": 1,
+            "damage": 300,
+            "towerDamage": 0,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 0
+          }
+        }
+      ]
+    },
+    {
+      "width": 800,
+      "start": {
+        "mode": "tower",
+        "lv": 5,
+        "engine": "tower",
+        "spawned": 1,
+        "key": "boss.ancient_giant",
+        "repeated": false,
+        "errors": 0,
+        "startX": 0.895858896,
+        "speed": -0.07843,
+        "hp": 130
+      },
+      "expected": 1,
+      "travel": 0.16564416000000026,
+      "walkPeak": 1,
+      "poses": [
+        "mesh"
+      ],
+      "frames": [
+        null
+      ],
+      "drawBoss": true,
+      "normal": [
+        {
+          "t": 37.129999999999875,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06435583999999972
+        },
+        {
+          "t": 38.4299999999998,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06435583999999972
+        },
+        {
+          "t": 39.779999999999724,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06435583999999972
+        },
+        {
+          "t": 41.12999999999965,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06435583999999972
+        }
+      ],
+      "special": [
+        {
+          "t": 41.57999999999962,
+          "kind": "boss_slam",
+          "loss": 19
+        }
+      ],
+      "playerHit": [
+        {
+          "t": 41.879999999999605,
+          "kind": "player-hit",
+          "loss": 130,
+          "range": 0.066,
+          "dx": 0.040000000000000036
+        }
+      ],
+      "after": {
+        "elapsed": 43.629999999999505,
+        "playing": true,
+        "paused": false,
+        "x": 0.7302147359999998,
+        "hp": 0,
+        "walk": 0,
+        "pose": "mesh",
+        "frame": null,
+        "drawBoss": true,
+        "hpA": 11875,
+        "pulse": 0,
+        "portal": 39819,
+        "err": 0
+      },
+      "results": []
+    },
+    {
+      "width": 800,
+      "start": {
+        "mode": "campaign",
+        "lv": 10,
+        "engine": "campaign",
+        "spawned": 1,
+        "key": "boss.ancient_giant",
+        "repeated": false,
+        "errors": 0,
+        "startX": 0.89600436,
+        "speed": -0.07567499999999999,
+        "hp": 140
+      },
+      "expected": 1,
+      "travel": 0.16382123999999865,
+      "walkPeak": 1,
+      "poses": [
+        "mesh"
+      ],
+      "frames": [
+        null
+      ],
+      "drawBoss": true,
+      "normal": [
+        {
+          "t": 42.17999999999987,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06617876000000134
+        },
+        {
+          "t": 43.4299999999998,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06617876000000134
+        },
+        {
+          "t": 44.72999999999973,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06617876000000134
+        },
+        {
+          "t": 46.02999999999965,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06617876000000134
+        }
+      ],
+      "special": [
+        {
+          "t": 46.57999999999962,
+          "kind": "boss_slam",
+          "loss": 19
+        }
+      ],
+      "playerHit": [
+        {
+          "t": 46.879999999999605,
+          "kind": "player-hit",
+          "loss": 140,
+          "range": 0.066,
+          "dx": 0.040000000000000036
+        }
+      ],
+      "after": {
+        "elapsed": 46.9299999999996,
+        "playing": false,
+        "paused": false,
+        "x": 0.7321831200000014,
+        "hp": 0,
+        "walk": 0,
+        "pose": "mesh",
+        "frame": null,
+        "drawBoss": true,
+        "hpA": 11819,
+        "pulse": 0,
+        "portal": 39819,
+        "err": 0
+      },
+      "results": [
+        {
+          "v": "win",
+          "mode": "campaign",
+          "resultMode": "",
+          "kind": "campaign",
+          "sec": 47,
+          "gain": {
+            "cups": 0,
+            "credits": 200,
+            "tp": 100,
+            "dust": 3,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 0,
+            "kills": 1,
+            "damage": 140,
+            "towerDamage": 0,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 0
+          }
+        }
+      ]
+    },
+    {
+      "width": 800,
+      "start": {
+        "mode": "sky",
+        "lv": 5,
+        "engine": "sky",
+        "spawned": 1,
+        "key": "boss.storm_dragon",
+        "repeated": false,
+        "errors": 0,
+        "startX": 0.895858896,
+        "speed": -0.07843,
+        "hp": 132
+      },
+      "expected": 1,
+      "travel": 0.16564416000000026,
+      "walkPeak": 1,
+      "poses": [
+        "mesh"
+      ],
+      "frames": [
+        null
+      ],
+      "drawBoss": true,
+      "normal": [
+        {
+          "t": 32.130000000000024,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06435583999999972
+        },
+        {
+          "t": 33.42999999999995,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06435583999999972
+        },
+        {
+          "t": 34.77999999999987,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06435583999999972
+        },
+        {
+          "t": 36.1299999999998,
+          "kind": "normal",
+          "loss": 16,
+          "range": 0.067,
+          "dx": 0.06435583999999972
+        }
+      ],
+      "special": [
+        {
+          "t": 36.57999999999977,
+          "kind": "boss_lightning",
+          "loss": 12
+        }
+      ],
+      "playerHit": [
+        {
+          "t": 36.879999999999754,
+          "kind": "player-hit",
+          "loss": 132,
+          "range": 0.066,
+          "dx": 0.040000000000000036
+        }
+      ],
+      "after": {
+        "elapsed": 38.629999999999654,
+        "playing": true,
+        "paused": false,
+        "x": 0.7302147359999998,
+        "hp": 0,
+        "walk": 0,
+        "pose": "mesh",
+        "frame": null,
+        "drawBoss": true,
+        "hpA": 11882,
+        "pulse": 0,
+        "portal": 39819,
+        "err": 0
+      },
+      "results": []
+    },
+    {
+      "width": 800,
+      "start": {
+        "mode": "dark",
+        "lv": 1,
+        "engine": "duel",
+        "spawned": 1,
+        "key": "afp263:boss_kullerin_hukumdari",
+        "repeated": false,
+        "errors": 0,
+        "startX": 0.895908,
+        "speed": -0.0775,
+        "hp": 118
+      },
+      "expected": 1,
+      "travel": 0.16674,
+      "walkPeak": 1,
+      "poses": [
+        "mesh",
+        "attack",
+        "idle"
+      ],
+      "frames": [
+        null
+      ],
+      "drawBoss": true,
+      "normal": [
+        {
+          "t": 47.129999999999875,
+          "kind": "normal",
+          "loss": 15,
+          "range": 0.067,
+          "dx": 0.0663200000000006
+        },
+        {
+          "t": 48.4299999999998,
+          "kind": "normal",
+          "loss": 15,
+          "range": 0.067,
+          "dx": 0.0663200000000006
+        }
+      ],
+      "special": [
+        {
+          "t": 51.57999999999962,
+          "kind": "boss_fire",
+          "loss": 16
+        }
+      ],
+      "playerHit": [
+        {
+          "t": 51.879999999999605,
+          "kind": "player-hit",
+          "loss": 118,
+          "range": 0.066,
+          "dx": 0.040000000000000036
+        }
+      ],
+      "after": {
+        "elapsed": 53.629999999999505,
+        "playing": true,
+        "paused": false,
+        "x": 0.729168,
+        "hp": 0,
+        "walk": 0,
+        "pose": "idle",
+        "frame": null,
+        "drawBoss": true,
+        "hpA": 11800,
+        "pulse": 0,
+        "portal": 39819,
+        "err": 0
+      },
+      "results": []
+    },
+    {
+      "width": 800,
+      "start": {
+        "mode": "secret",
+        "lv": 1,
+        "engine": "duel",
+        "spawned": 0,
+        "key": null,
+        "repeated": false,
+        "errors": 0
+      },
+      "expected": 0
+    }
+  ]
+}
