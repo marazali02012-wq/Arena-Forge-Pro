@@ -67,7 +67,7 @@ boot() {
         cp "$f" "$out/$stage-intermediate.xml"
         if grep -Fqi 'AL VE SAVAŞA BAŞLA' "$f"; then
           adb exec-out screencap -p > "$out/$stage-training-replayed.png"
-          echo "RED: More than a new-account fixture: completed V316 match but V317 offered first tutorial" >&2
+          echo "RED: More than a new-account fixture: completed V317 match but V317 offered first tutorial" >&2
           return 43
         fi
         sleep 2
@@ -118,8 +118,8 @@ print(x,y)
 PICK
 )" || return 1
   read -r x y <<< "$point"
-  if [[ "$mode" == continue ]]; then adb exec-out screencap -p > "$out/v316-result-before-continue.png"; fi
-  echo "$mode $x $y" >> "$out/v316-touches.txt"
+  if [[ "$mode" == continue ]]; then adb exec-out screencap -p > "$out/v317-clean-result-before-continue.png"; fi
+  echo "$mode $x $y" >> "$out/v317-clean-touches.txt"
   adb shell input tap "$x" "$y"
 }
 natural_match() {
@@ -129,17 +129,17 @@ natural_match() {
     if capture_ui "$f" && click_ui start "$f"; then done=yes; break; fi
     sleep 2
   done
-  adb exec-out screencap -p > "$out/v316-match-start.png"
-  [[ "$done" == yes ]] || { echo "V316 visible first tutorial entry not found" >&2; return 41; }
+  adb exec-out screencap -p > "$out/v317-clean-match-start.png"
+  [[ "$done" == yes ]] || { echo "V317 visible first tutorial entry not found" >&2; return 41; }
   sleep 3
   adb shell input swipe 181 321 227 174 430
-  adb exec-out screencap -p > "$out/v316-first-card.png"
+  adb exec-out screencap -p > "$out/v317-clean-first-card.png"
   done=no
   # Play with normal touches only. The packaged engine, timers, decks and HP are unmodified.
   for ((batch=0;batch<25;batch++)); do
     if capture_ui "$f"; then
       if grep -Eqi 'Zafer|Kazandın|Kaybettin|Mağlubiyet|Yenilgi|Savaş Detayı|Tekrar Oyna' "$f" && click_ui continue "$f"; then
-        cp "$f" "$out/v316-match-result.xml"
+        cp "$f" "$out/v317-clean-match-result.xml"
         done=yes
         break
       fi
@@ -147,58 +147,63 @@ natural_match() {
     for x in 181 234 287 340 392; do
       adb shell input swipe "$x" 318 227 174 390
     done
-    if ((batch%5==0)); then adb exec-out screencap -p > "$out/v316-match-$(printf '%02d' "$batch").png"; fi
+    if ((batch%5==0)); then adb exec-out screencap -p > "$out/v317-clean-match-$(printf '%02d' "$batch").png"; fi
     sleep 1
   done
   sleep 10
   if [[ "$done" == yes ]]; then
-    echo visible-continue > "$out/v316-terminal-ui.txt"
+    echo visible-continue > "$out/v317-clean-terminal-ui.txt"
   else
-    echo no-visible-continue > "$out/v316-terminal-ui.txt"
-    echo "V316 end controls not visible; inspect the persisted match counter separately." >&2
+    echo no-visible-continue > "$out/v317-clean-terminal-ui.txt"
+    echo "V317 end controls not visible; inspect the persisted match counter separately." >&2
   fi
-  if capture_ui "$f"; then cp "$f" "$out/v316-after-match.xml"; fi
-  adb exec-out screencap -p > "$out/v316-after-match.png"
+  if capture_ui "$f"; then cp "$f" "$out/v317-clean-after-match.xml"; fi
+  adb exec-out screencap -p > "$out/v317-clean-after-match.png"
 }
-adb install "$staging/v316-universal.apk" | tee "$out/install-v316.txt"
-grep -Fxq Success "$out/install-v316.txt"
-appver | tee "$out/version-before.txt"
-grep -Eq 'versionCode=316([[:space:]]|$)' "$out/version-before.txt"
-boot before no
+# New Android 11 emulator at the start: prove no earlier install or copied save.
+if adb shell pm path "$pkg" | grep -q '^package:'; then
+  echo "Emulator is not clean for $pkg" >&2
+  exit 51
+fi
+adb install "$staging/v317-universal.apk" | tee "$out/clean-install-v317.txt"
+grep -Fxq Success "$out/clean-install-v317.txt"
+appver | tee "$out/clean-version.txt"
+grep -Eq 'versionCode=317([[:space:]]|$)' "$out/clean-version.txt"
+boot clean no
 adb shell am force-stop "$pkg"
-snapshot old-fresh
-boot old-match-ready yes
-natural_match
-adb shell am force-stop "$pkg"
-snapshot before
-python3 - "$out/old-fresh.json" "$out/before.json" <<'CHECK'
-import json,sys
-a,b=[json.load(open(f)) for f in sys.argv[1:]]
-assert b['identity_sha256']==a['identity_sha256'],'V316 guest changed before upgrade'
-assert b['battles']==a['battles']+1, f"no precisely one V316 battle saved: {a['battles']} → {b['battles']}; no upgrade verdict"
-print("V316 genuine pre-upgrade battle saved")
-CHECK
-adb install -r "$staging/v317-universal.apk" | tee "$out/install-v317.txt"
-grep -Fxq Success "$out/install-v317.txt"
-appver | tee "$out/version-after.txt"
-grep -Eq 'versionCode=317([[:space:]]|$)' "$out/version-after.txt"
-snapshot immediately-after-install
-cmp "$out/before.json" "$out/immediately-after-install.json"
-boot after yes home
-adb shell am force-stop "$pkg"
-snapshot after-reopen
-boot reopen yes home
-adb shell am force-stop "$pkg"
-snapshot second-reopen
-adb logcat -d -s AndroidRuntime:F > "$out/runtime.txt"
-if grep -Eq 'FATAL EXCEPTION|Process: com\.arenaforgepro\.game' "$out/runtime.txt"; then exit 1; fi
-python3 - "$out" <<'PY'
+snapshot clean-fresh
+python3 - "$out" <<'INITIAL'
 import json,sys
 from pathlib import Path
-d=Path(sys.argv[1])
-rows=[json.loads((d/(label+'.json')).read_text()) for label in ('before','immediately-after-install','after-reopen','second-reopen')]
-assert rows[0]==rows[1]
+o=Path(sys.argv[1]);a=json.loads((o/'clean-fresh.json').read_text())
+assert a['battles']==0 and a['wins']==0 and a['xp']==0 and a['level']==1,a
+(o/'clean-install-verdict.json').write_text(json.dumps({'fresh_v317_guest':True,'counters':a},indent=2))
+INITIAL
+boot clean-ready yes
+natural_match
+adb shell am force-stop "$pkg"
+snapshot clean-played
+python3 - "$out" <<'PLAYED'
+import json,sys
+from pathlib import Path
+o=Path(sys.argv[1]);a,b=[json.loads((o/(n+'.json')).read_text()) for n in ('clean-fresh','clean-played')]
+assert a['identity_sha256']==b['identity_sha256']
+assert a['battles']+1==b['battles'], 'no single authentic tutorial result saved'
+assert b['xp']>a['xp'] or b['credits']>a['credits'], 'played progress unchanged'
+PLAYED
+for label in clean-reopen-one clean-reopen-two; do
+  boot "$label" yes home
+  adb shell am force-stop "$pkg"
+  snapshot "$label"
+done
+adb logcat -d -s AndroidRuntime:F > "$out/runtime.txt"
+if grep -Eq 'FATAL EXCEPTION|Process: com\.arenaforgepro\.game' "$out/runtime.txt"; then exit 1; fi
+python3 - "$out" <<'FINAL'
+import json,sys
+from pathlib import Path
+o=Path(sys.argv[1]);rows=[json.loads((o/(n+'.json')).read_text()) for n in ('clean-played','clean-reopen-one','clean-reopen-two')]
 keys=('identity_sha256','level','xp','credits','wins','battles')
-assert all(all(row[k]==rows[0][k] for k in keys) for row in rows),rows
-print(json.dumps({'real_upgrade':'316->317','same_progressed_guest_and_counters_after_two_launches':True,'release_shape_test_signer_only':True,'scope':'offline Android KVM, completed V316 first tutorial match verified by saved battle counter independent of old result controls, persisted progression and directly reached home after guest authentication; not physical Play-signed migration'},indent=2))
-PY
+assert all(all(x[k]==rows[0][k] for k in keys) for x in rows)
+print(json.dumps({'clean_android_install':True,'first_tutorial_saved':True,'same_profile_after_two_reopens':True,
+  'scope':'Release-shape Android KVM test signer and genuinely clean install; not an old profile upgrade or physical Play-signed install'},indent=2))
+FINAL
