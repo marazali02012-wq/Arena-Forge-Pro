@@ -1,0 +1,15 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {createBossFinish}=require(process.env.QA_FINISH||'./finish.cjs');
+assert.equal(typeof createBossFinish,'function','no single retained boss finish');
+const result=createBossFinish();
+assert.equal(result.observe(1,{hp:0,maxHp:336}),null,'no result before a live boss was observed');
+assert.equal(result.observe(1,{hp:336,maxHp:336}),null);
+assert.equal(result.observe(2,{hp:14,maxHp:336}),null);
+assert.equal(result.observe(2,{hp:0,maxHp:336}),null,'stale frame does not settle');
+assert.equal(result.observe(3,{hp:0,maxHp:100}),null,'changed boss maximum does not settle');
+assert.deepEqual(result.observe(3,{hp:0,maxHp:336}),{eventId:'boss_defeated:3',kind:'boss_defeated',atRevision:3});
+assert.deepEqual(result.observe(4,{hp:0,maxHp:336}),null);
+assert.deepEqual(result.observe(5,{hp:20,maxHp:336}),null);
+const copy=result.read();copy.atRevision=99;assert.equal(result.read().atRevision,3);
+console.log('PASS single immutable boss-defeated fact; ignores stale and duplicate updates');
