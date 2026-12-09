@@ -46,12 +46,22 @@ test -n "$pos"
 shot login
 read -r x y <<<"$pos"
 a shell input tap "$x" "$y"
-landing=unknown
-for n in {1..20}; do
+phase=unknown
+gift_tapped=0
+probe=qa/v317-full-audit/android-current-kvm/onboarding.py
+for n in {1..30}; do
  if ui "$results/guest.xml"; then
-  if python3 "$helper" "$results/guest.xml" home; then landing=home; break; fi
-  if grep -iqE 'SAVAŞA BAŞLA|minyonunu yerleştir' "$results/guest.xml"; then landing=onboarding; break; fi
-  if pos="$(python3 "$helper" "$results/guest.xml" skip)"; then
+  state="$(python3 "$probe" "$results/guest.xml")"
+  if [[ "$state" == gift\ * && "$gift_tapped" == 0 ]]; then
+   shot gift
+   cp "$results/guest.xml" "$results/gift.xml"
+   read -r _ x y <<<"$state"
+   a shell input tap "$x" "$y"
+   gift_tapped=1
+  elif [[ "$gift_tapped" == 1 && "$state" == training ]]; then
+   phase=training
+   break
+  elif [[ "$gift_tapped" == 0 ]] && pos="$(python3 "$helper" "$results/guest.xml" skip)"; then
    shot story
    read -r x y <<<"$pos"; a shell input tap "$x" "$y"
   fi
@@ -59,7 +69,7 @@ for n in {1..20}; do
  sleep 2
 done
 shot guest
-printf '%s\n' "$landing" | tee "$results/guest-state.txt"
-[[ "$landing" != unknown ]]
+printf '%s\n' "$phase" | tee "$results/guest-state.txt"
+[[ "$phase" == training && "$gift_tapped" == 1 ]]
 a logcat -d -s AndroidRuntime:F >"$results/runtime.txt"
 ! grep -Eq 'FATAL EXCEPTION|Process: com\.arenaforgepro\.game\.v317test' "$results/runtime.txt"
