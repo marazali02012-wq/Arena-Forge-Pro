@@ -1,0 +1,426 @@
+{
+ "base": "b1c3643ca5db1d6d1568c8e49a3f48ea0e1c28f322098d2e02b8fc568509aeee",
+ "candidate": "824c48ecd167d017512ef5b58803db7b9d236a42f7ac1e5a08e5b4ca5d54dce5",
+ "visual": [
+  {
+   "width": 740,
+   "base_px": 64.8648,
+   "candidate_px": 78.62400000000001,
+   "neighbor_px": [
+    47.1744,
+    78.0086016
+   ],
+   "wrong_name_removed": true
+  },
+  {
+   "width": 800,
+   "base_px": 64.8648,
+   "candidate_px": 78.62400000000001,
+   "neighbor_px": [
+    47.1744,
+    78.0086016
+   ],
+   "wrong_name_removed": true
+  }
+ ],
+ "combat": [
+  {
+   "width": 740,
+   "mode": "echo",
+   "unchanged": true
+  },
+  {
+   "width": 740,
+   "mode": "tower",
+   "unchanged": true
+  },
+  {
+   "width": 740,
+   "mode": "arena",
+   "unchanged": true
+  },
+  {
+   "width": 800,
+   "mode": "echo",
+   "unchanged": true
+  },
+  {
+   "width": 800,
+   "mode": "tower",
+   "unchanged": true
+  },
+  {
+   "width": 800,
+   "mode": "arena",
+   "unchanged": true
+  }
+ ],
+ "matches": [
+  {
+   "case": "base-740",
+   "width": 740,
+   "before": {
+    "stage": 1,
+    "wins": 0,
+    "losses": 0,
+    "dust": 0,
+    "best": 0
+   },
+   "after": {
+    "stage": 1,
+    "wins": 0,
+    "losses": 1,
+    "dust": 0,
+    "best": 25
+   },
+   "results": [
+    {
+     "v": "loss",
+     "mode": "echo",
+     "resultMode": "",
+     "kind": "echo",
+     "sec": 79,
+     "gain": {
+      "cups": 0,
+      "credits": 0,
+      "tp": 0,
+      "dust": 0,
+      "levels": 0
+     },
+     "stats": {
+      "deployed": 19,
+      "kills": 25,
+      "damage": 1113,
+      "towerDamage": 0,
+      "portalTaken": 39819,
+      "spells": 0,
+      "lost": 8
+     }
+    }
+   ],
+   "errors": [],
+   "drags": 19,
+   "waves": [
+    {
+     "label": "1. DALGA TEMİZLENDİ",
+     "hp_before": 38524,
+     "units_before": 3,
+     "hp_after": 38524,
+     "units_after": 3
+    }
+   ],
+   "profile_fixture": "starter",
+   "boss": {
+    "samples": 0,
+    "first": null,
+    "min_hp": null,
+    "bigger_neighbors": 0,
+    "peak_pulse": null
+   }
+  },
+  {
+   "case": "base-800",
+   "width": 800,
+   "before": {
+    "stage": 1,
+    "wins": 0,
+    "losses": 0,
+    "dust": 0,
+    "best": 0
+   },
+   "after": {
+    "stage": 2,
+    "wins": 1,
+    "losses": 0,
+    "dust": 2,
+    "best": 67
+   },
+   "results": [
+    {
+     "v": "win",
+     "mode": "echo",
+     "resultMode": "",
+     "kind": "echo",
+     "sec": 118,
+     "gain": {
+      "cups": 0,
+      "credits": 38,
+      "tp": 0,
+      "dust": 0,
+      "levels": 0
+     },
+     "stats": {
+      "deployed": 30,
+      "kills": 67,
+      "damage": 2840,
+      "towerDamage": 0,
+      "portalTaken": 925,
+      "spells": 0,
+      "lost": 2
+     }
+    }
+   ],
+   "errors": [],
+   "drags": 30,
+   "waves": [
+    {
+     "label": "1. DALGA TEMİZLENDİ",
+     "hp_before": 39264,
+     "units_before": 5,
+     "hp_after": 39264,
+     "units_after": 5
+    },
+    {
+     "label": "2. DALGA TEMİZLENDİ",
+     "hp_before": 39264,
+     "units_before": 2,
+     "hp_after": 39264,
+     "units_after": 2
+    },
+    {
+     "label": "3. DALGA TEMİZLENDİ",
+     "hp_before": 38894,
+     "units_before": 6,
+     "hp_after": 38894,
+     "units_after": 6
+    }
+   ],
+   "profile_fixture": "level20",
+   "boss": {
+    "samples": 54,
+    "first": {
+     "t": 111.72940000000773,
+     "card": "af37_kizil_sovalye",
+     "hp": 300,
+     "atk": 24,
+     "x": 0.89,
+     "lane": 1,
+     "px": 64.8648,
+     "maxNear": 55.43999999999999,
+     "n": 5,
+     "pulse": 0
+    },
+    "min_hp": 1,
+    "bigger_neighbors": 0,
+    "peak_pulse": 0.22
+   }
+  },
+  {
+   "case": "candidate-800",
+   "width": 800,
+   "before": {
+    "stage": 1,
+    "wins": 0,
+    "losses": 0,
+    "dust": 0,
+    "best": 0
+   },
+   "after": {
+    "stage": 2,
+    "wins": 1,
+    "losses": 0,
+    "dust": 2,
+    "best": 67
+   },
+   "results": [
+    {
+     "v": "win",
+     "mode": "echo",
+     "resultMode": "",
+     "kind": "echo",
+     "sec": 125,
+     "gain": {
+      "cups": 0,
+      "credits": 38,
+      "tp": 0,
+      "dust": 0,
+      "levels": 0
+     },
+     "stats": {
+      "deployed": 31,
+      "kills": 67,
+      "damage": 2832,
+      "towerDamage": 0,
+      "portalTaken": 10621,
+      "spells": 0,
+      "lost": 3
+     }
+    }
+   ],
+   "errors": [],
+   "drags": 32,
+   "waves": [
+    {
+     "label": "1. DALGA TEMİZLENDİ",
+     "hp_before": 39264,
+     "units_before": 3,
+     "hp_after": 39264,
+     "units_after": 3
+    },
+    {
+     "label": "2. DALGA TEMİZLENDİ",
+     "hp_before": 36765,
+     "units_before": 4,
+     "hp_after": 36765,
+     "units_after": 4
+    },
+    {
+     "label": "3. DALGA TEMİZLENDİ",
+     "hp_before": 29198,
+     "units_before": 6,
+     "hp_after": 29198,
+     "units_after": 6
+    }
+   ],
+   "profile_fixture": "level20",
+   "boss": {
+    "samples": 34,
+    "first": {
+     "t": 120.82070000000765,
+     "card": "af37_kizil_sovalye",
+     "hp": 300,
+     "atk": 24,
+     "x": 0.89,
+     "lane": 1,
+     "px": 78.62400000000001,
+     "maxNear": 55.43999999999999,
+     "n": 6,
+     "pulse": 0
+    },
+    "min_hp": 33,
+    "bigger_neighbors": 0,
+    "peak_pulse": 0.20329999999998835
+   }
+  },
+  {
+   "case": "final-wave/740",
+   "width": 740,
+   "before": {
+    "stage": 1,
+    "wins": 0,
+    "losses": 0,
+    "dust": 0,
+    "best": 0
+   },
+   "after": {
+    "stage": 2,
+    "wins": 1,
+    "losses": 0,
+    "dust": 2,
+    "best": 12
+   },
+   "results": [
+    {
+     "v": "win",
+     "mode": "echo",
+     "resultMode": "",
+     "kind": "echo",
+     "sec": 28,
+     "gain": {
+      "cups": 0,
+      "credits": 38,
+      "tp": 0,
+      "dust": 0,
+      "levels": 0
+     },
+     "stats": {
+      "deployed": 6,
+      "kills": 12,
+      "damage": 902,
+      "towerDamage": 0,
+      "portalTaken": 4998,
+      "spells": 0,
+      "lost": 0
+     }
+    }
+   ],
+   "errors": [],
+   "drags": 7,
+   "waves": [],
+   "profile_fixture": "final-wave",
+   "boss": {
+    "samples": 94,
+    "first": {
+     "t": 16.984199999999895,
+     "card": "af37_kizil_sovalye",
+     "hp": 300,
+     "atk": 24,
+     "x": 0.89,
+     "lane": 1,
+     "px": 78.62400000000001,
+     "maxNear": 50.029056,
+     "n": 6,
+     "pulse": 0
+    },
+    "min_hp": 20,
+    "bigger_neighbors": 0,
+    "peak_pulse": 0.22
+   }
+  },
+  {
+   "case": "final-wave/v2-740",
+   "width": 740,
+   "before": {
+    "stage": 1,
+    "wins": 0,
+    "losses": 0,
+    "dust": 0,
+    "best": 0
+   },
+   "after": {
+    "stage": 2,
+    "wins": 1,
+    "losses": 0,
+    "dust": 2,
+    "best": 13
+   },
+   "results": [
+    {
+     "v": "win",
+     "mode": "echo",
+     "resultMode": "",
+     "kind": "echo",
+     "sec": 31,
+     "gain": {
+      "cups": 0,
+      "credits": 38,
+      "tp": 0,
+      "dust": 0,
+      "levels": 0
+     },
+     "stats": {
+      "deployed": 8,
+      "kills": 13,
+      "damage": 912,
+      "towerDamage": 0,
+      "portalTaken": 0,
+      "spells": 0,
+      "lost": 2
+     }
+    }
+   ],
+   "errors": [],
+   "drags": 8,
+   "waves": [],
+   "profile_fixture": "final-wave",
+   "boss": {
+    "samples": 115,
+    "first": {
+     "t": 17.031699999999773,
+     "card": "af37_kizil_sovalye",
+     "hp": 300,
+     "atk": 24,
+     "x": 0.89,
+     "lane": 1,
+     "px": 78.62400000000001,
+     "maxNear": 52.1136,
+     "n": 8,
+     "pulse": 0
+    },
+    "min_hp": 10,
+    "bigger_neighbors": 0,
+    "peak_pulse": 0.22
+   }
+  }
+ ]
+}
