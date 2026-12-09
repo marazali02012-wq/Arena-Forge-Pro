@@ -1,0 +1,25 @@
+{
+  "sha256": "062050b4000508e7c4c70ec2810befee77bd2f858d78136fafa43d203092700a",
+  "cases": [
+    {
+      "width": 740,
+      "bad_field": true,
+      "energy_notice": "energy",
+      "cancel_consumed": false,
+      "paid": 1,
+      "energy_before": 2,
+      "energy_after": 0,
+      "new_units": 2
+    },
+    {
+      "width": 800,
+      "bad_field": true,
+      "energy_notice": "energy",
+      "cancel_consumed": false,
+      "paid": 1,
+      "energy_before": 2,
+      "energy_after": 0,
+      "new_units": 2
+    }
+  ]
+}
