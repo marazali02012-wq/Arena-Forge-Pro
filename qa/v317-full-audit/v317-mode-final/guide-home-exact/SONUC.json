@@ -1,0 +1,56 @@
+{
+  "source": "db3b4826f1ea66847477193b6438aee09e2e119d9923faa8cfca38e5d632d5ce",
+  "seconds": 57.25,
+  "matches": [
+    {
+      "seat": 1,
+      "consensus": "loss",
+      "trophies": 80,
+      "settled": 1,
+      "reason": "flags"
+    },
+    {
+      "seat": 2,
+      "consensus": "win",
+      "trophies": 125,
+      "settled": 1,
+      "reason": "flags"
+    }
+  ],
+  "paid": [
+    11,
+    12
+  ],
+  "guide": {
+    "result_guides_visible": [
+      false,
+      false
+    ],
+    "winner_home_guide": "1/4 · SANDIK AÇ\nADIMI ATLA\nKAPAT\n\nPortalı yıktın, ilk zaferin! İlk sandığın hazır: SANDIKLAR'a gir ve aç.",
+    "before": {
+      "started": false,
+      "step": 0,
+      "done": false,
+      "off": false,
+      "ok": [],
+      "skip": [],
+      "bonus": false
+    },
+    "home": {
+      "started": true,
+      "step": 1,
+      "done": false,
+      "off": false,
+      "ok": [],
+      "skip": [],
+      "bonus": false
+    },
+    "source": "db3b4826f1ea66847477193b6438aee09e2e119d9923faa8cfca38e5d632d5ce",
+    "errors": []
+  },
+  "images": {
+    "A-NORMAL-RESULT.png": "c598dd94f530991e5205167fb0865f4f347cbabc1d9033f6276f8714fd674ab6",
+    "B-NORMAL-RESULT.png": "253f522c1dfc9933678369af04deac8a75e6d0353b1f0259a141bad82a124c61",
+    "WINNER-HOME-GUIDE.png": "3f8dd364a570c23478d48325274674c02c28a5fa497a6e65890067bf6ad417ad"
+  }
+}
