@@ -1,0 +1,593 @@
+{
+  "width": 740,
+  "sha256": "1f422eaca8033a59f7fcd5c8632d0110d4acd091fde3580c7fb80e6aa5353dd2",
+  "initial": {
+    "hand": [
+      9,
+      1,
+      11,
+      10,
+      5
+    ],
+    "card": 1,
+    "energy": 2
+  },
+  "trace": [
+    {
+      "row": {
+        "order": 1,
+        "seat": 1,
+        "team": "A",
+        "seq": 1,
+        "cardId": 1,
+        "lane": 0,
+        "x": 0.18
+      },
+      "before": {
+        "deployed": 0,
+        "units": [],
+        "seats": [
+          {
+            "energy": 2,
+            "hand": [
+              9,
+              1,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              9,
+              1,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              9,
+              1,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              9,
+              1,
+              11,
+              10,
+              5
+            ]
+          }
+        ]
+      },
+      "after": {
+        "deployed": 1,
+        "units": [
+          {
+            "id": 2,
+            "lane": 0
+          },
+          {
+            "id": 3,
+            "lane": 0
+          }
+        ],
+        "seats": [
+          {
+            "energy": 0,
+            "hand": [
+              9,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              9,
+              1,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              9,
+              1,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              9,
+              1,
+              11,
+              10,
+              5
+            ]
+          }
+        ]
+      },
+      "verdict": {
+        "ok": true,
+        "result": {
+          "ok": true,
+          "code": "ok",
+          "type": "af37_kilicli_asker",
+          "cost": 2,
+          "unit": 2,
+          "spawnedCount": 2
+        }
+      }
+    },
+    {
+      "row": {
+        "order": 2,
+        "seat": 2,
+        "team": "B",
+        "seq": 1,
+        "cardId": 1,
+        "lane": 1,
+        "x": 0.39
+      },
+      "before": {
+        "deployed": 1,
+        "units": [
+          {
+            "id": 3,
+            "lane": 0
+          },
+          {
+            "id": 2,
+            "lane": 0
+          }
+        ],
+        "seats": [
+          {
+            "energy": 0,
+            "hand": [
+              9,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              9,
+              1,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              9,
+              1,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              9,
+              1,
+              11,
+              10,
+              5
+            ]
+          }
+        ]
+      },
+      "after": {
+        "deployed": 2,
+        "units": [
+          {
+            "id": 3,
+            "lane": 0
+          },
+          {
+            "id": 2,
+            "lane": 0
+          },
+          {
+            "id": 5,
+            "lane": 1
+          },
+          {
+            "id": 6,
+            "lane": 1
+          }
+        ],
+        "seats": [
+          {
+            "energy": 0,
+            "hand": [
+              9,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              9,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              9,
+              1,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              9,
+              1,
+              11,
+              10,
+              5
+            ]
+          }
+        ]
+      },
+      "verdict": {
+        "ok": true,
+        "result": {
+          "ok": true,
+          "code": "ok",
+          "type": "af37_kilicli_asker",
+          "cost": 2,
+          "unit": 5,
+          "spawnedCount": 2
+        }
+      }
+    },
+    {
+      "row": {
+        "order": 3,
+        "seat": 3,
+        "team": "A",
+        "seq": 1,
+        "cardId": 1,
+        "lane": 2,
+        "x": 0.39
+      },
+      "before": {
+        "deployed": 2,
+        "units": [
+          {
+            "id": 3,
+            "lane": 0
+          },
+          {
+            "id": 2,
+            "lane": 0
+          },
+          {
+            "id": 6,
+            "lane": 1
+          },
+          {
+            "id": 5,
+            "lane": 1
+          }
+        ],
+        "seats": [
+          {
+            "energy": 0,
+            "hand": [
+              9,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              9,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              9,
+              1,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              9,
+              1,
+              11,
+              10,
+              5
+            ]
+          }
+        ]
+      },
+      "after": {
+        "deployed": 3,
+        "units": [
+          {
+            "id": 3,
+            "lane": 0
+          },
+          {
+            "id": 2,
+            "lane": 0
+          },
+          {
+            "id": 6,
+            "lane": 1
+          },
+          {
+            "id": 5,
+            "lane": 1
+          },
+          {
+            "id": 8,
+            "lane": 2
+          },
+          {
+            "id": 9,
+            "lane": 2
+          }
+        ],
+        "seats": [
+          {
+            "energy": 0,
+            "hand": [
+              9,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              9,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              9,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              9,
+              1,
+              11,
+              10,
+              5
+            ]
+          }
+        ]
+      },
+      "verdict": {
+        "ok": true,
+        "result": {
+          "ok": true,
+          "code": "ok",
+          "type": "af37_kilicli_asker",
+          "cost": 2,
+          "unit": 8,
+          "spawnedCount": 2
+        }
+      }
+    },
+    {
+      "row": {
+        "order": 4,
+        "seat": 4,
+        "team": "B",
+        "seq": 1,
+        "cardId": 1,
+        "lane": 0,
+        "x": 0.39
+      },
+      "before": {
+        "deployed": 3,
+        "units": [
+          {
+            "id": 3,
+            "lane": 0
+          },
+          {
+            "id": 2,
+            "lane": 0
+          },
+          {
+            "id": 9,
+            "lane": 2
+          },
+          {
+            "id": 6,
+            "lane": 1
+          },
+          {
+            "id": 8,
+            "lane": 2
+          },
+          {
+            "id": 5,
+            "lane": 1
+          }
+        ],
+        "seats": [
+          {
+            "energy": 0,
+            "hand": [
+              9,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              9,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              9,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              9,
+              1,
+              11,
+              10,
+              5
+            ]
+          }
+        ]
+      },
+      "after": {
+        "deployed": 4,
+        "units": [
+          {
+            "id": 3,
+            "lane": 0
+          },
+          {
+            "id": 2,
+            "lane": 0
+          },
+          {
+            "id": 9,
+            "lane": 2
+          },
+          {
+            "id": 6,
+            "lane": 1
+          },
+          {
+            "id": 8,
+            "lane": 2
+          },
+          {
+            "id": 5,
+            "lane": 1
+          },
+          {
+            "id": 11,
+            "lane": 0
+          },
+          {
+            "id": 12,
+            "lane": 0
+          }
+        ],
+        "seats": [
+          {
+            "energy": 0,
+            "hand": [
+              9,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              9,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              9,
+              11,
+              10,
+              5
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              9,
+              11,
+              10,
+              5
+            ]
+          }
+        ]
+      },
+      "verdict": {
+        "ok": true,
+        "result": {
+          "ok": true,
+          "code": "ok",
+          "type": "af37_kilicli_asker",
+          "cost": 2,
+          "unit": 11,
+          "spawnedCount": 2
+        }
+      }
+    }
+  ],
+  "pageErrors": []
+}
