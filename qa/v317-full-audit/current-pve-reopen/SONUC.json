@@ -1,0 +1,82 @@
+[
+  {
+    "mode": "tower",
+    "width": 740,
+    "seconds": 39,
+    "coins": 244,
+    "medals": 1,
+    "stage": 2,
+    "resultChests": [
+      {
+        "id": "af40-1796815565822-0",
+        "type": "small"
+      }
+    ],
+    "reopenChests": [
+      {
+        "id": "af40-1796815565822-0",
+        "type": "small"
+      }
+    ]
+  },
+  {
+    "mode": "tower",
+    "width": 800,
+    "seconds": 35,
+    "coins": 244,
+    "medals": 1,
+    "stage": 2,
+    "resultChests": [
+      {
+        "id": "af40-1796815546718-0",
+        "type": "small"
+      }
+    ],
+    "reopenChests": [
+      {
+        "id": "af40-1796815546718-0",
+        "type": "small"
+      }
+    ]
+  },
+  {
+    "mode": "campaign",
+    "width": 740,
+    "seconds": 38,
+    "coins": 282,
+    "medals": 1,
+    "stage": 2,
+    "resultChests": [
+      {
+        "id": "af40-1796815540017-0",
+        "type": "small"
+      }
+    ],
+    "reopenChests": [
+      {
+        "id": "af40-1796815540017-0",
+        "type": "small"
+      }
+    ]
+  },
+  {
+    "mode": "campaign",
+    "width": 800,
+    "seconds": 42,
+    "coins": 282,
+    "medals": 1,
+    "stage": 2,
+    "resultChests": [
+      {
+        "id": "af40-1796815542302-0",
+        "type": "small"
+      }
+    ],
+    "reopenChests": [
+      {
+        "id": "af40-1796815542302-0",
+        "type": "small"
+      }
+    ]
+  }
+]
