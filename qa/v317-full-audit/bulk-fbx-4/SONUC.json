@@ -1,0 +1,172 @@
+{
+  "base": "b5faaf9f094b4bb0be45694809df02f59f2e47e6642cc622bcf4eb93a6daa36a",
+  "candidate": "062050b4000508e7c4c70ec2810befee77bd2f858d78136fafa43d203092700a",
+  "cases": 18,
+  "paired_ticks": 2160,
+  "results": [
+    {
+      "width": 740,
+      "team": "ally",
+      "id": "afn_firtina_baglayici",
+      "ticks": 120,
+      "draws": {
+        "afM49Travel": 8,
+        "afM49RootDraw": 16
+      }
+    },
+    {
+      "width": 740,
+      "team": "ally",
+      "id": "afn_buz_zurnacisi",
+      "ticks": 120,
+      "draws": {
+        "afM50Draw": 66
+      }
+    },
+    {
+      "width": 740,
+      "team": "ally",
+      "id": "afn_kar_fenercisi",
+      "ticks": 120,
+      "draws": {
+        "afM51Draw": 35
+      }
+    },
+    {
+      "width": 740,
+      "team": "ally",
+      "id": "afn_kapi_ustasi",
+      "ticks": 120,
+      "draws": {
+        "afM52Draw": 37
+      }
+    },
+    {
+      "width": 740,
+      "team": "ally",
+      "id": "afn_kiragi_dokuyucusu",
+      "ticks": 120,
+      "draws": {
+        "afM53Draw": 36
+      }
+    },
+    {
+      "width": 740,
+      "team": "ally",
+      "id": "afn_kirik_kuklaci",
+      "ticks": 120,
+      "draws": {
+        "afM54Fly": 17
+      }
+    },
+    {
+      "width": 740,
+      "team": "ally",
+      "id": "afn_kirik_saat_efendisi",
+      "ticks": 120,
+      "draws": {
+        "afM55Draw": 140
+      }
+    },
+    {
+      "width": 740,
+      "team": "ally",
+      "id": "afn_gece_yirticisi",
+      "ticks": 120,
+      "draws": {
+        "afM58Draw": 49
+      }
+    },
+    {
+      "width": 740,
+      "team": "ally",
+      "id": "afn_zincir_kiran",
+      "ticks": 120,
+      "draws": {
+        "afM59Draw": 23
+      }
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "id": "afn_firtina_baglayici",
+      "ticks": 120,
+      "draws": {
+        "afM49Travel": 8,
+        "afM49RootDraw": 16
+      }
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "id": "afn_buz_zurnacisi",
+      "ticks": 120,
+      "draws": {
+        "afM50Draw": 66
+      }
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "id": "afn_kar_fenercisi",
+      "ticks": 120,
+      "draws": {
+        "afM51Draw": 35
+      }
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "id": "afn_kapi_ustasi",
+      "ticks": 120,
+      "draws": {
+        "afM52Draw": 37
+      }
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "id": "afn_kiragi_dokuyucusu",
+      "ticks": 120,
+      "draws": {
+        "afM53Draw": 36
+      }
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "id": "afn_kirik_kuklaci",
+      "ticks": 120,
+      "draws": {
+        "afM54Fly": 17
+      }
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "id": "afn_kirik_saat_efendisi",
+      "ticks": 120,
+      "draws": {
+        "afM55Draw": 140
+      }
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "id": "afn_gece_yirticisi",
+      "ticks": 120,
+      "draws": {
+        "afM58Draw": 49
+      }
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "id": "afn_zincir_kiran",
+      "ticks": 120,
+      "draws": {
+        "afM59Draw": 23
+      }
+    }
+  ]
+}
