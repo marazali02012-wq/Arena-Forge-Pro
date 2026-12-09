@@ -1,0 +1,1 @@
+Exact son aday, Doruk/Hikâye × 740/800 çevrimdışı Chromium. Önceden kullanılan yerel mod başlatıcısı, 1× gerçek maç ve gerçek sürükleme, tek zafer ve ödül, iki yeni sayfa. İlk maç rehberi için yalnız kanıtlanmış afguide-* kimliği ayrı sayılır; diğer kalıcılık eşitlikleri ve ödül tutarları aynen korunur. QA, fiziksel Android veya canlı oyun değil.
