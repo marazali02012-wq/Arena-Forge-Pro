@@ -1,0 +1,68 @@
+name: V317 Kolosus HUD and ground marker visual acceptance
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-kolosus-objective-hud.yml','qa/v317-full-audit/kolosus-objective-hud/**']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  visual:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Apply exact reversible visual patch and verify previous mechanics
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          q="$RUNNER_TEMP/afp-hud"
+          mkdir -p "$q" candidate evidence
+          gh run download 48425262560 -R "$GITHUB_REPOSITORY" -n v317-kolosus-objective-core-source-not-release --dir "$q"
+          printf '394c5a148f8d7cd86789ad94051a8341f3fdd47c1e47212079c1a1ff51de7f6e  %s\n' "$q/index.html" | sha256sum -c -
+          qa=qa/v317-full-audit/kolosus-objective-hud
+          if AFP_HTML="$q/index.html" node --test "$qa/check.cjs" > evidence/red.txt 2>&1; then exit 1; fi
+          grep -Fx '# fail 2' evidence/red.txt
+          python3 "$qa/patch.py" "$q/index.html" candidate/index.html
+          printf '2c34f00eead11d8d336989edd51d495b4e16d5e59dde19dff7f1893d9774d3b5  %s\n' candidate/index.html | sha256sum -c -
+          AFP_HTML="$PWD/candidate/index.html" node --test "$qa/check.cjs" | tee evidence/green.txt
+          grep -Fx '# pass 3' evidence/green.txt
+          AFP_BASE="$q/index.html" AFP_HTML="$PWD/candidate/index.html" node --test qa/v317-full-audit/kolosus-objective-core/check.cjs | tee evidence/core.txt
+          grep -Fx '# pass 4' evidence/core.txt
+      - name: Actual game screen and objective label in two viewports
+        run: |
+          set -euo pipefail
+          python3 -m pip install playwright==1.56.0
+          python3 -m playwright install --with-deps chromium
+          export CHROME="$(python3 -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('qa/v317-full-audit/b04-kolosus-visibility/check.py').read_text()
+          a="        p.screenshot(path=out/f'{width}.png')"
+          b="""        p.wait_for_function("document.querySelector('#afpObjectiveCaption')?.textContent==='KOLOSUS · KONTROL ' && document.querySelector('#wave')?.textContent==='0 : 0 / 100'")
+                  label=p.locator('#afpObjectiveCaption')
+                  assert label.is_visible()
+                  assert p.locator('#wave').is_visible()
+                  p.screenshot(path=out/f'{width}.png')"""
+          assert p.count(a)==1
+          Path('/tmp/kolosus-hud-visual.py').write_text(p.replace(a,b,1))
+          PY
+          python3 /tmp/kolosus-hud-visual.py candidate/index.html evidence/visual visible
+          (cd candidate && sha256sum index.html > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v317-kolosus-objective-hud-source-not-release
+          path: candidate/
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-kolosus-objective-hud-evidence
+          path: evidence/
+          retention-days: 14
