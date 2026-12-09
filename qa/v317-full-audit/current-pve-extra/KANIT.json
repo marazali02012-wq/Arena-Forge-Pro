@@ -1,0 +1,106 @@
+[
+  {
+    "mode": "solo",
+    "width": 740,
+    "coins": 200,
+    "tokens": 1,
+    "chests": [
+      {
+        "id": "af40-1796815748333-0",
+        "type": "small"
+      }
+    ],
+    "boss": true
+  },
+  {
+    "mode": "solo",
+    "width": 800,
+    "coins": 200,
+    "tokens": 1,
+    "chests": [
+      {
+        "id": "af40-1796815748724-0",
+        "type": "small"
+      }
+    ],
+    "boss": true
+  },
+  {
+    "mode": "sky",
+    "width": 740,
+    "coins": 265,
+    "tokens": 2,
+    "chests": [
+      {
+        "id": "afguide-1796815757823",
+        "type": "small"
+      }
+    ],
+    "boss": false
+  },
+  {
+    "mode": "sky",
+    "width": 800,
+    "coins": 265,
+    "tokens": 2,
+    "chests": [
+      {
+        "id": "afguide-1796815731400",
+        "type": "small"
+      }
+    ],
+    "boss": false
+  },
+  {
+    "mode": "dark",
+    "width": 740,
+    "coins": 550,
+    "tokens": 2,
+    "chests": [
+      {
+        "id": "af40-1796815739911-0",
+        "type": "battle"
+      }
+    ],
+    "boss": false
+  },
+  {
+    "mode": "dark",
+    "width": 800,
+    "coins": 550,
+    "tokens": 2,
+    "chests": [
+      {
+        "id": "af40-1796815759231-0",
+        "type": "battle"
+      }
+    ],
+    "boss": false
+  },
+  {
+    "mode": "secret",
+    "width": 740,
+    "coins": 550,
+    "tokens": 1,
+    "chests": [
+      {
+        "id": "af40-1796815758459-0",
+        "type": "battle"
+      }
+    ],
+    "boss": false
+  },
+  {
+    "mode": "secret",
+    "width": 800,
+    "coins": 550,
+    "tokens": 1,
+    "chests": [
+      {
+        "id": "af40-1796815732941-0",
+        "type": "battle"
+      }
+    ],
+    "boss": false
+  }
+]
