@@ -121,6 +121,10 @@ jobs:
             echo 'KVM_EACCES: runner cannot use /dev/kvm after setup' >&2
             exit 80
           fi
+      - name: Verify actual V316 navigation labels before boot
+        run: |
+          python3 qa/v317-full-audit/android-played-upgrade/test-point.py
+          bash -n qa/v317-full-audit/android-played-upgrade/verify.sh
       - uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 30

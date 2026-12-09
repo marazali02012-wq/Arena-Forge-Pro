@@ -91,35 +91,7 @@ snapshot() {
 }
 click_ui() {
   local mode="$1" xml="$2" point x y
-  point="$(python3 - "$mode" "$xml" <<'PICK'
-import re,sys,unicodedata
-import xml.etree.ElementTree as E
-
-def norm(s):
-    return " ".join("".join(c for c in unicodedata.normalize("NFKD",s.casefold().replace("ı","i")) if not unicodedata.combining(c)).split())
-
-mode,path=sys.argv[1:]
-patterns={
-  "start":r"^al ve savasa basla$",
-  "arena":r"^arena$",
-  "battle":r"^(⚔\\s*)?savas$",
-  "deck-start":r"^(⚔\\s*)?savasa basla$",
-  "continue":r"^devam\s*[»›>]*$",
-}
-pts=[]
-for n in E.parse(path).iter("node"):
-    if n.get("clickable")!="true": continue
-    p=list(map(int,re.findall(r"[0-9]+",n.get("bounds",""))))
-    if len(p)!=4 or p[2]<=p[0] or p[3]<=p[1]: continue
-    labels=(norm(n.get("text","")),norm(n.get("content-desc","")))
-    if any(re.fullmatch(patterns[mode],s) for s in labels):
-        x,y,X,Y=p
-        pts.append(((X-x)*(Y-y),(x+X)//2,(y+Y)//2))
-if not pts: sys.exit(1)
-_,x,y=min(pts)
-print(x,y)
-PICK
-)" || return 1
+  point="$(python3 qa/v317-full-audit/android-played-upgrade/point.py "$mode" "$xml")" || return 1
   read -r x y <<< "$point"
   if [[ "$mode" == continue ]]; then adb exec-out screencap -p > "$out/v316-played-result-before-continue.png"; fi
   echo "$mode $x $y" >> "$out/v316-played-touches.txt"
@@ -158,7 +130,12 @@ natural_match() {
         sleep 2
       done
       [[ "$live" == yes ]] && break
-      [[ "$clicked" == yes ]] || { echo "Cannot reach visible Arena step: $step" >&2; return 44; }
+      if [[ "$clicked" != yes ]]; then
+        if [[ -f "$f" ]]; then cp "$f" "$out/v316-arena-fallback-$step.xml"; fi
+        adb exec-out screencap -p > "$out/v316-arena-fallback-$step.png" || true
+        echo "Cannot reach visible Arena step: $step" >&2
+        return 44
+      fi
       sleep 3
     done
     for attempt in {1..20}; do
