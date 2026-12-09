@@ -1,0 +1,22 @@
+#afxRoadInfo .af317-reveal[data-reward-type="coins"] .af317-claim-stage{
+ border-color:#ae884e;background:radial-gradient(ellipse at 50% 45%,#936d43,#403442 53%,#151d2d 86%)
+}
+#afxRoadInfo .af317-reveal[data-reward-type="parts"] .af317-claim-stage{
+ border-color:#77b8b8;background:radial-gradient(ellipse at 50% 45%,#568f8c,#243c56 56%,#141e31 86%)
+}
+#afxRoadInfo .af317-shard-token{
+ z-index:1;position:absolute;right:8px;bottom:6px;width:42px;height:42px;padding:2px;border-radius:8px;border:1px solid #92c2cb;
+ background:radial-gradient(at 25% 25%,#537384,#122534);box-shadow:0 3px 8px #0b192db0;
+ animation:af317-shard-seat .65s cubic-bezier(.18,.75,.4,1) .11s 1 both
+}
+#afxRoadInfo .af317-shard-token img{display:block;width:100%;height:100%;object-fit:contain}
+#afxRoadInfo .af317-reward-totals{display:grid;width:100%;gap:4px}
+#afxRoadInfo .af317-reward-line{
+ min-width:0;display:flex;flex-wrap:wrap;align-items:center;gap:3px 4px;padding:3px 5px;
+ color:#fff1cf;background:#121d2b;border:1px solid #99aeaf35;border-radius:4px
+}
+#afxRoadInfo .af317-reward-line svg{width:13px;height:13px;color:#f6e6b4;flex:none}
+#afxRoadInfo .af317-reward-line b{font:800 10px/1.2 system-ui;white-space:nowrap}
+#afxRoadInfo .af317-reward-line small{font:650 9px/1.15 system-ui;color:#c9e5e6;overflow-wrap:anywhere}
+@keyframes af317-shard-seat{0%{opacity:0;transform:translate(-12px,8px) scale(.64)}100%{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){#afxRoadInfo .af317-shard-token{animation:none!important}}

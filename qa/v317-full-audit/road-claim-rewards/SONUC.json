@@ -1,0 +1,84 @@
+{
+  "before": {
+    "sha256": "09e2b12264a20c604a6878ea41f7d4123930a37bcdd12a5992b2a2a924e7fd47",
+    "runs": [
+      {
+        "width": 740,
+        "target": 25,
+        "credits": 75,
+        "shards": {
+          "afn_kehribar_sovalye": 3
+        },
+        "base": [
+          25
+        ],
+        "parts": [
+          25
+        ],
+        "text": "25 KUPA ÖDÜLÜ\nKEHRİBAR ŞÖVALYE\nÖDÜL KAYDEDİLDİ\n+75 kredi",
+        "errors": []
+      },
+      {
+        "width": 800,
+        "target": 250,
+        "credits": 325,
+        "shards": {
+          "afn_kehribar_sovalye": 3,
+          "af37_golge_avcisi": 3
+        },
+        "base": [
+          25,
+          100,
+          250
+        ],
+        "parts": [
+          25,
+          100
+        ],
+        "text": "250 KUPA ÖDÜLÜ\nKREDİ ÖDÜLÜ\nÖDÜL KAYDEDİLDİ\n+325 kredi · 3 ödül alındı",
+        "errors": []
+      }
+    ]
+  },
+  "after": {
+    "sha256": "920f72fba349517bcd3a05b316df27a75bfd439a63963397986788e96d02929c",
+    "runs": [
+      {
+        "width": 740,
+        "target": 25,
+        "credits": 75,
+        "shards": {
+          "afn_kehribar_sovalye": 3
+        },
+        "base": [
+          25
+        ],
+        "parts": [
+          25
+        ],
+        "text": "25 KUPA ÖDÜLÜ\nKEHRİBAR ŞÖVALYE\nMİNYON PARÇASI ALINDI\n+75 KREDİ\n+3 PARÇA\nKEHRİBAR ŞÖVALYE",
+        "errors": []
+      },
+      {
+        "width": 800,
+        "target": 250,
+        "credits": 325,
+        "shards": {
+          "afn_kehribar_sovalye": 3,
+          "af37_golge_avcisi": 3
+        },
+        "base": [
+          25,
+          100,
+          250
+        ],
+        "parts": [
+          25,
+          100
+        ],
+        "text": "250 KUPA ÖDÜLÜ\nKREDİ ÖDÜLÜ\n3 ÖDÜL KAYDEDİLDİ\n+325 KREDİ\n+3 PARÇA\nKEHRİBAR ŞÖVALYE\n+3 PARÇA\nGÖLGE AVCI",
+        "errors": []
+      }
+    ]
+  }
+}
