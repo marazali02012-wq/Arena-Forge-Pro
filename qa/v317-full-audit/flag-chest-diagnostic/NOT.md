@@ -1,0 +1,1 @@
+Actual original failure: 0 chests on results, 1 after reopen. Hypothesis only: the first-match guide creates an independent afguide-* starter chest at Home. Measure no-match reopen, victory screen, real Continue, guide ID and disk, and two reopens. Scope: exact current candidate, 740/800 isolated Chromium, no release or economy edits.
