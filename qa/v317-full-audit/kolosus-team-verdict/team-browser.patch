@@ -1,0 +1,46 @@
+--- a/kolosus-integrated/browser.py
++++ b/kolosus-integrated/browser.py
+@@ -266,11 +266,21 @@
+     assert con.execute('SELECT count(*) FROM results').fetchone()==(1,)
+     assert con.execute('SELECT count(*) FROM seat_receipts').fetchone()==(4,)
+    broadcast(final,8) # Retransmission with a new frame number cannot produce a new outcome.
+-   for v in viewers:
++   expected_winner=max(tally['A'],tally['B'])
++   expected_team='A' if tally['A']==expected_winner else 'B'
++   if abs(tally['A']-tally['B'])<=1e-7:
++    expected_team=None
++   verdicts=[]
++   for idx,v in enumerate(viewers,1):
++    own='A' if idx%2 else 'B'
++    expected='Beraberlik' if expected_team is None else 'Zafer' if own==expected_team else 'Mağlubiyet'
+     badge=v.locator('#result')
+-    assert badge.inner_text()=='Kolosus yenildi' and badge.get_attribute('data-event')==verdict['eventId']
+-    assert badge.get_attribute('data-reads')=='1'
++    assert badge.inner_text()==expected,{'seat':idx,'expected':expected,'actual':badge.inner_text()}
++    assert badge.get_attribute('data-event')==verdict['eventId']
++    assert badge.get_attribute('data-reads')=='1' and badge.get_attribute('data-winner')==(expected_team or '')
+     assert v.locator('button[data-card]:enabled,button[data-lane]:enabled').count()==0
++    verdicts.append({'seat':idx,'team':own,'label':expected})
++    v.screenshot(path=str(out/f'verdict{idx}.png'))
+    v=viewers[1]
+    v.evaluate('window.qaDisconnect()')
+    v.wait_for_function("document.querySelector('#link').textContent==='Bağlantı kesildi'")
+@@ -281,7 +291,8 @@
+    v.reload()
+    v.locator('body[data-revision="8"]').wait_for()
+    badge=v.locator('#result')
+-   assert badge.inner_text()=='Kolosus yenildi' and badge.get_attribute('data-event')==verdict['eventId']
++   assert badge.inner_text()==verdicts[1]['label'] and badge.get_attribute('data-event')==verdict['eventId']
++   assert badge.get_attribute('data-winner')==(expected_team or '') and badge.get_attribute('data-reads')=='1'
+    assert v.locator('button[data-card]:enabled,button[data-lane]:enabled').count()==0
+    assert call('peek') is None and call(json.dumps(dict(op='finish')))==verdict
+    p.screenshot(path=str(out/'after.png'))
+@@ -295,7 +306,7 @@
+     assert con.execute('SELECT count(*) FROM results').fetchone()==(1,)
+     assert con.execute('SELECT count(*) FROM seat_receipts').fetchone()==(4,)
+ 
+-   coverage=dict(width=width,sha256=sha,views=4,sharedFieldRevisions=8,reconnectRevision=4,reconnectWhilePending=True,privateHUD=True,namedPrivateHands=initial['hands'],privateArcherIds=initial['cards'],uiPlays=4,finish=verdict,allDisplayedOnce=True,finishedReconnect=True,finalHP=final['boss']['hp'],tally=tally,unowned=unowned,ruulBurn=burns,heals=heals,controlledHeal=os.environ.get("QA_HEAL")=="1",committedRows=1,seatReceipts=4,reopenedReceipt=True,bossBefore=first['boss'],bossAfter=shared['boss'],hits=hits,slam=slam,units=len(trace[-1]['after']['units']),pageErrors=errors)
++   coverage=dict(teamVerdicts=verdicts,highestDamageTeam=expected_team,width=width,sha256=sha,views=4,sharedFieldRevisions=8,reconnectRevision=4,reconnectWhilePending=True,privateHUD=True,namedPrivateHands=initial['hands'],privateArcherIds=initial['cards'],uiPlays=4,finish=verdict,allDisplayedOnce=True,finishedReconnect=True,finalHP=final['boss']['hp'],tally=tally,unowned=unowned,ruulBurn=burns,heals=heals,controlledHeal=os.environ.get("QA_HEAL")=="1",committedRows=1,seatReceipts=4,reopenedReceipt=True,bossBefore=first['boss'],bossAfter=shared['boss'],hits=hits,slam=slam,units=len(trace[-1]['after']['units']),pageErrors=errors)
+    (out/'coverage.json').write_text(json.dumps(coverage)+'\n')
+    (out/'result.json').write_text(json.dumps(dict(width=width,sha256=sha,initial=initial,trace=trace,pageErrors=errors),ensure_ascii=False,indent=2)+'\n')
+    print(width,'PASS',initial,'four different named hands entered real boss, slam, one durable finish',flush=True)

@@ -1,0 +1,1137 @@
+{
+  "red": "ATTRIBUTION {'A': 198, 'B': 270.81664, 'unattributed': 0, 'bySeat': [124, 201.81664, 74, 69], 'total': 468.81664} BURNS [{'seat': 1, 'team': 'A', 't': 4.414200000000024, 'hp': 238, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 4.914200000000031, 'hp': 225, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 5.4142000000000365, 'hp': 190, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 5.914200000000041, 'hp': 177, 'amount': 1}] HEALS [{'before': 131, 'after': 143, 'amount': 12, 't': 6.580700000000047}, {'before': 109, 'after': 121, 'amount': 12, 't': 7.464000000000057}, {'before': 109, 'after': 129.40832, 'amount': 20.408320000000003, 't': 7.630700000000058}, {'before': 117.40832, 'after': 205.81664, 'amount': 88.40832, 't': 8.64740000000005}] UNOWNED []\n[frame commit rejected] receipt store did not commit\nROLLBACK PASS: four live clients, prior frame, zero partial rows\nTraceback (most recent call last):\n  File \"/workspace/shared/afp-b04/v317-final-kolosus-qa/team-red/kolosus-integrated/browser-team.py\", line 278, in <module>\n    assert badge.inner_text()==expected,{'seat':idx,'expected':expected,'actual':badge.inner_text()}\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'seat': 1, 'expected': 'Mağlubiyet', 'actual': 'Kolosus yenildi'}\n",
+  "green": {
+    "teamGreen740": {
+      "teamVerdicts": [
+        {
+          "seat": 1,
+          "team": "A",
+          "label": "Zafer"
+        },
+        {
+          "seat": 2,
+          "team": "B",
+          "label": "Mağlubiyet"
+        },
+        {
+          "seat": 3,
+          "team": "A",
+          "label": "Zafer"
+        },
+        {
+          "seat": 4,
+          "team": "B",
+          "label": "Mağlubiyet"
+        }
+      ],
+      "highestDamageTeam": "A",
+      "width": 740,
+      "sha256": "591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b",
+      "views": 4,
+      "sharedFieldRevisions": 8,
+      "reconnectRevision": 4,
+      "reconnectWhilePending": true,
+      "privateHUD": true,
+      "namedPrivateHands": [
+        [
+          2,
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          12,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          11,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "privateArcherIds": [
+        2,
+        1,
+        12,
+        11
+      ],
+      "uiPlays": 4,
+      "finish": {
+        "eventId": "boss_defeated:7",
+        "kind": "boss_defeated",
+        "atRevision": 7,
+        "receipt": {
+          "match": "qa-browser-740",
+          "event_id": "boss_defeated:7",
+          "revision": 7,
+          "engine_sha256": "591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b",
+          "boss_initial_hp": 336,
+          "boss_healed": 20.408320000000003,
+          "unattributed": 0,
+          "team_damage": {
+            "A": 183,
+            "B": 173.40832
+          },
+          "seats": [
+            {
+              "seat": 1,
+              "team": "A",
+              "damage": 131
+            },
+            {
+              "seat": 2,
+              "team": "B",
+              "damage": 161
+            },
+            {
+              "seat": 3,
+              "team": "A",
+              "damage": 52
+            },
+            {
+              "seat": 4,
+              "team": "B",
+              "damage": 12.408320000000003
+            }
+          ]
+        }
+      },
+      "allDisplayedOnce": true,
+      "finishedReconnect": true,
+      "finalHP": 0,
+      "tally": {
+        "A": 183,
+        "B": 173.40832,
+        "unattributed": 0,
+        "bySeat": [
+          131,
+          161,
+          52,
+          12.408320000000003
+        ],
+        "total": 356.40832
+      },
+      "unowned": [],
+      "ruulBurn": [
+        {
+          "seat": 1,
+          "team": "A",
+          "t": 2.7215999999999965,
+          "hp": 311,
+          "amount": 1
+        },
+        {
+          "seat": 1,
+          "team": "A",
+          "t": 3.2215999999999947,
+          "hp": 310,
+          "amount": 1
+        },
+        {
+          "seat": 1,
+          "team": "A",
+          "t": 3.721599999999993,
+          "hp": 270,
+          "amount": 1
+        },
+        {
+          "seat": 1,
+          "team": "A",
+          "t": 4.2382999999999935,
+          "hp": 246,
+          "amount": 1
+        },
+        {
+          "seat": 1,
+          "team": "A",
+          "t": 5.538200000000011,
+          "hp": 188,
+          "amount": 1
+        },
+        {
+          "seat": 1,
+          "team": "A",
+          "t": 6.054800000000015,
+          "hp": 175,
+          "amount": 1
+        },
+        {
+          "seat": 1,
+          "team": "A",
+          "t": 6.554800000000019,
+          "hp": 140,
+          "amount": 1
+        },
+        {
+          "seat": 1,
+          "team": "A",
+          "t": 7.121500000000024,
+          "hp": 127,
+          "amount": 1
+        },
+        {
+          "seat": 1,
+          "team": "A",
+          "t": 7.638100000000028,
+          "hp": 91,
+          "amount": 2
+        },
+        {
+          "seat": 1,
+          "team": "A",
+          "t": 8.121400000000028,
+          "hp": 110.40832,
+          "amount": 1
+        },
+        {
+          "seat": 3,
+          "team": "A",
+          "t": 10.987999999999985,
+          "hp": 1.4083200000000033,
+          "amount": 1
+        }
+      ],
+      "heals": [
+        {
+          "before": 91,
+          "after": 111.40832,
+          "amount": 20.408320000000003,
+          "t": 7.721500000000029
+        }
+      ],
+      "controlledHeal": true,
+      "committedRows": 1,
+      "seatReceipts": 4,
+      "reopenedReceipt": true,
+      "bossBefore": {
+        "hp": 336,
+        "maxHp": 336
+      },
+      "bossAfter": {
+        "hp": 110.40832,
+        "maxHp": 336
+      },
+      "hits": [
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 336,
+          "hp": 324,
+          "loss": 12
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 324,
+          "hp": 312,
+          "loss": 12
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 310,
+          "hp": 299,
+          "loss": 11
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 283,
+          "hp": 271,
+          "loss": 12
+        },
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 270,
+          "hp": 258,
+          "loss": 12
+        },
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 258,
+          "hp": 247,
+          "loss": 11
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 246,
+          "hp": 235,
+          "loss": 11
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 235,
+          "hp": 223,
+          "loss": 12
+        },
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 223,
+          "hp": 211,
+          "loss": 12
+        },
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 211,
+          "hp": 200,
+          "loss": 11
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 200,
+          "hp": 189,
+          "loss": 11
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 188,
+          "hp": 176,
+          "loss": 12
+        },
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 175,
+          "hp": 163,
+          "loss": 12
+        },
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 163,
+          "hp": 152,
+          "loss": 11
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 152,
+          "hp": 141,
+          "loss": 11
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 140,
+          "hp": 128,
+          "loss": 12
+        },
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 127,
+          "hp": 115,
+          "loss": 12
+        },
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 115,
+          "hp": 104,
+          "loss": 11
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 104,
+          "hp": 93,
+          "loss": 11
+        }
+      ],
+      "slam": [
+        {
+          "t": 7.5214000000000265,
+          "team": "B",
+          "seat": 2,
+          "lane": 1,
+          "before": 40,
+          "after": 14,
+          "damage": 26,
+          "visibleAttack": true
+        },
+        {
+          "t": 7.5214000000000265,
+          "team": "A",
+          "seat": 1,
+          "lane": 1,
+          "before": 40,
+          "after": 14,
+          "damage": 26,
+          "visibleAttack": true
+        },
+        {
+          "t": 7.5214000000000265,
+          "team": "B",
+          "seat": 2,
+          "lane": 1,
+          "before": 41,
+          "after": 15,
+          "damage": 26,
+          "visibleAttack": true
+        },
+        {
+          "t": 7.5214000000000265,
+          "team": "A",
+          "seat": 1,
+          "lane": 1,
+          "before": 41,
+          "after": 15,
+          "damage": 26,
+          "visibleAttack": true
+        }
+      ],
+      "units": 6,
+      "pageErrors": []
+    },
+    "teamGreen800": {
+      "teamVerdicts": [
+        {
+          "seat": 1,
+          "team": "A",
+          "label": "Mağlubiyet"
+        },
+        {
+          "seat": 2,
+          "team": "B",
+          "label": "Zafer"
+        },
+        {
+          "seat": 3,
+          "team": "A",
+          "label": "Mağlubiyet"
+        },
+        {
+          "seat": 4,
+          "team": "B",
+          "label": "Zafer"
+        }
+      ],
+      "highestDamageTeam": "B",
+      "width": 800,
+      "sha256": "591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b",
+      "views": 4,
+      "sharedFieldRevisions": 8,
+      "reconnectRevision": 4,
+      "reconnectWhilePending": true,
+      "privateHUD": true,
+      "namedPrivateHands": [
+        [
+          2,
+          1,
+          3,
+          4,
+          5
+        ],
+        [
+          1,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          12,
+          3,
+          4,
+          5,
+          6
+        ],
+        [
+          11,
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "privateArcherIds": [
+        2,
+        1,
+        12,
+        11
+      ],
+      "uiPlays": 4,
+      "finish": {
+        "eventId": "boss_defeated:7",
+        "kind": "boss_defeated",
+        "atRevision": 7,
+        "receipt": {
+          "match": "qa-browser-800",
+          "event_id": "boss_defeated:7",
+          "revision": 7,
+          "engine_sha256": "591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b",
+          "boss_initial_hp": 336,
+          "boss_healed": 20.408320000000003,
+          "unattributed": 0,
+          "team_damage": {
+            "A": 172.40832,
+            "B": 184
+          },
+          "seats": [
+            {
+              "seat": 1,
+              "team": "A",
+              "damage": 143
+            },
+            {
+              "seat": 2,
+              "team": "B",
+              "damage": 173
+            },
+            {
+              "seat": 3,
+              "team": "A",
+              "damage": 29.408320000000003
+            },
+            {
+              "seat": 4,
+              "team": "B",
+              "damage": 11
+            }
+          ]
+        }
+      },
+      "allDisplayedOnce": true,
+      "finishedReconnect": true,
+      "finalHP": 0,
+      "tally": {
+        "A": 172.40832,
+        "B": 184,
+        "unattributed": 0,
+        "bySeat": [
+          143,
+          173,
+          29.408320000000003,
+          11
+        ],
+        "total": 356.40832
+      },
+      "unowned": [],
+      "ruulBurn": [
+        {
+          "seat": 1,
+          "team": "A",
+          "t": 6.590200000000074,
+          "hp": 146,
+          "amount": 1
+        },
+        {
+          "seat": 1,
+          "team": "A",
+          "t": 7.123500000000078,
+          "hp": 133,
+          "amount": 1
+        },
+        {
+          "seat": 1,
+          "team": "A",
+          "t": 7.623500000000082,
+          "hp": 98,
+          "amount": 1
+        },
+        {
+          "seat": 1,
+          "team": "A",
+          "t": 8.106800000000083,
+          "hp": 105.40832,
+          "amount": 1
+        }
+      ],
+      "heals": [
+        {
+          "before": 86,
+          "after": 106.40832,
+          "amount": 20.408320000000003,
+          "t": 7.706800000000081
+        }
+      ],
+      "controlledHeal": true,
+      "committedRows": 1,
+      "seatReceipts": 4,
+      "reopenedReceipt": true,
+      "bossBefore": {
+        "hp": 336,
+        "maxHp": 336
+      },
+      "bossAfter": {
+        "hp": 105.40832,
+        "maxHp": 336
+      },
+      "hits": [
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 336,
+          "hp": 324,
+          "loss": 12
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 324,
+          "hp": 312,
+          "loss": 12
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 312,
+          "hp": 301,
+          "loss": 11
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 285,
+          "hp": 273,
+          "loss": 12
+        },
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 273,
+          "hp": 261,
+          "loss": 12
+        },
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 261,
+          "hp": 250,
+          "loss": 11
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 250,
+          "hp": 239,
+          "loss": 11
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 239,
+          "hp": 227,
+          "loss": 12
+        },
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 227,
+          "hp": 215,
+          "loss": 12
+        },
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 215,
+          "hp": 204,
+          "loss": 11
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 204,
+          "hp": 193,
+          "loss": 11
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 193,
+          "hp": 181,
+          "loss": 12
+        },
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 181,
+          "hp": 169,
+          "loss": 12
+        },
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 169,
+          "hp": 158,
+          "loss": 11
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 158,
+          "hp": 147,
+          "loss": 11
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 146,
+          "hp": 134,
+          "loss": 12
+        },
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 133,
+          "hp": 121,
+          "loss": 12
+        },
+        {
+          "team": "A",
+          "seat": 1,
+          "before": 121,
+          "hp": 110,
+          "loss": 11
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 110,
+          "hp": 99,
+          "loss": 11
+        },
+        {
+          "team": "B",
+          "seat": 2,
+          "before": 98,
+          "hp": 86,
+          "loss": 12
+        }
+      ],
+      "slam": [
+        {
+          "t": 7.523400000000081,
+          "team": "A",
+          "seat": 1,
+          "lane": 1,
+          "before": 40,
+          "after": 14,
+          "damage": 26,
+          "visibleAttack": true
+        },
+        {
+          "t": 7.523400000000081,
+          "team": "B",
+          "seat": 2,
+          "lane": 1,
+          "before": 40,
+          "after": 14,
+          "damage": 26,
+          "visibleAttack": true
+        },
+        {
+          "t": 7.523400000000081,
+          "team": "B",
+          "seat": 2,
+          "lane": 1,
+          "before": 41,
+          "after": 15,
+          "damage": 26,
+          "visibleAttack": true
+        }
+      ],
+      "units": 7,
+      "pageErrors": []
+    },
+    "teamNatural740-317": {
+      "seed": 317,
+      "width": 740,
+      "openingHands": [
+        [
+          "af37_kilicli_asker",
+          "af37_orman_okcu",
+          "af37_isik_sifacisi",
+          "mage",
+          "afn_el_arabali_topcu"
+        ],
+        [
+          "af37_orman_okcu",
+          "af37_isik_sifacisi",
+          "af37_cuce_savasci",
+          "afn_alize_bicakli",
+          "af37_kilicli_asker"
+        ],
+        [
+          "af37_isik_sifacisi",
+          "af37_cuce_savasci",
+          "af37_dovus_ustasi",
+          "afn_donuk_mizrakci",
+          "af37_orman_okcu"
+        ],
+        [
+          "af37_cuce_savasci",
+          "af37_dovus_ustasi",
+          "af37_zehirci",
+          "afn_el_arabali_topcu",
+          "af37_isik_sifacisi"
+        ]
+      ],
+      "clock": 10.157099999999929,
+      "finalHp": 0,
+      "trace": [
+        {
+          "seat": 1,
+          "name": "Kılıçlı Asker",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 2,
+          "name": "Orman Okçusu",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 3,
+          "name": "Cüce Savaşçı",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 4,
+          "name": "Cüce Savaşçı",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 1,
+          "name": "Orman Okçusu",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 2,
+          "name": "Cüce Savaşçı",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 3,
+          "name": "Dövüş Ustası",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 4,
+          "name": "Dövüş Ustası",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 2,
+          "name": "Kılıçlı Asker",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 3,
+          "name": "Orman Okçusu",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 4,
+          "name": "Orman Okçusu",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 2,
+          "name": "İskelet Savaşçı",
+          "energy": 1,
+          "ok": false,
+          "reason": "not_running"
+        }
+      ],
+      "tally": {
+        "A": 198,
+        "B": 138,
+        "unattributed": 0,
+        "bySeat": [
+          173,
+          138,
+          25,
+          0
+        ],
+        "total": 336
+      },
+      "heals": [],
+      "slamTeams": [
+        "A",
+        "B"
+      ],
+      "reconciled": true,
+      "pageErrors": [],
+      "finished": true,
+      "winner": "A",
+      "teamOutcomes": [
+        [
+          1,
+          "A",
+          "Zafer"
+        ],
+        [
+          2,
+          "B",
+          "Mağlubiyet"
+        ],
+        [
+          3,
+          "A",
+          "Zafer"
+        ],
+        [
+          4,
+          "B",
+          "Mağlubiyet"
+        ]
+      ],
+      "finish": "boss_defeated:27"
+    },
+    "teamNatural800-811": {
+      "seed": 811,
+      "width": 800,
+      "openingHands": [
+        [
+          "af37_cuce_savasci",
+          "af37_zehirci",
+          "af37_kilicli_asker",
+          "afn_alize_bicakli",
+          "af37_isik_sifacisi"
+        ],
+        [
+          "af37_dovus_ustasi",
+          "af37_iskelet_kalkanli",
+          "af37_orman_okcu",
+          "afn_donuk_mizrakci",
+          "af37_cuce_savasci"
+        ],
+        [
+          "af37_zehirci",
+          "af37_iskelet_savasci",
+          "af37_isik_sifacisi",
+          "afn_el_arabali_topcu",
+          "af37_dovus_ustasi"
+        ],
+        [
+          "af37_iskelet_kalkanli",
+          "mage",
+          "af37_cuce_savasci",
+          "af37_kilicli_asker",
+          "af37_zehirci"
+        ]
+      ],
+      "clock": 15.050399999999954,
+      "finalHp": 0,
+      "trace": [
+        {
+          "seat": 1,
+          "name": "Cüce Savaşçı",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 2,
+          "name": "Dövüş Ustası",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 3,
+          "name": "İskelet Savaşçı",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 4,
+          "name": "Cüce Savaşçı",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 3,
+          "name": "Dövüş Ustası",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 4,
+          "name": "Kılıçlı Asker",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 1,
+          "name": "Kılıçlı Asker",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 2,
+          "name": "Orman Okçusu",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 2,
+          "name": "Cüce Savaşçı",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 4,
+          "name": "İskelet Savaşçı",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 1,
+          "name": "Dövüş Ustası",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 2,
+          "name": "Kılıçlı Asker",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 3,
+          "name": "Zehirci",
+          "energy": 3,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 4,
+          "name": "Büyücü",
+          "energy": 3,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 1,
+          "name": "Zehirci",
+          "energy": 3,
+          "ok": true,
+          "reason": "ok"
+        }
+      ],
+      "tally": {
+        "A": 254,
+        "B": 206.40832,
+        "unattributed": 0,
+        "bySeat": [
+          186,
+          206.40832,
+          68,
+          0
+        ],
+        "total": 460.40832
+      },
+      "heals": [
+        {
+          "before": 222,
+          "after": 310.40832,
+          "amount": 88.40832,
+          "t": 8.667300000000045
+        },
+        {
+          "before": 253.40832,
+          "after": 265.40832,
+          "amount": 12,
+          "t": 9.750600000000036
+        },
+        {
+          "before": 236.40832,
+          "after": 248.40832,
+          "amount": 12,
+          "t": 10.783900000000019
+        },
+        {
+          "before": 98.40832,
+          "after": 110.40832,
+          "amount": 12,
+          "t": 13.933799999999968
+        }
+      ],
+      "slamTeams": [
+        "A",
+        "B"
+      ],
+      "reconciled": true,
+      "pageErrors": [],
+      "finished": true,
+      "winner": "A",
+      "teamOutcomes": [
+        [
+          1,
+          "A",
+          "Zafer"
+        ],
+        [
+          2,
+          "B",
+          "Mağlubiyet"
+        ],
+        [
+          3,
+          "A",
+          "Zafer"
+        ],
+        [
+          4,
+          "B",
+          "Mağlubiyet"
+        ]
+      ],
+      "finish": "boss_defeated:41"
+    }
+  }
+}

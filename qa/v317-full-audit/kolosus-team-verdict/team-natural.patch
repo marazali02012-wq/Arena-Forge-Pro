@@ -1,0 +1,25 @@
+--- a/kolosus-natural-sweep/browser.py
++++ b/kolosus-natural-sweep/browser.py
+@@ -206,9 +206,20 @@
+    if final['boss']['hp']==0 and reconciliation:
+     rev+=1;broadcast(final,rev,dict(views=4,sha256=sha,bossBefore=first['boss'],heals=heals,tally=tally))
+     outcome=call(json.dumps(dict(op='finish')))
+-    for v in viewers:
+-     assert v.locator('#result').inner_text()=='Kolosus yenildi'
++    spread=tally['A']-tally['B']
++    winner=None if abs(spread)<=1e-7 else 'A' if spread>0 else 'B'
++    assert tally['unattributed']==0
++    report['winner']=winner
++    report['teamOutcomes']=[]
++    for seat,v in enumerate(viewers,1):
++     team='A' if seat%2 else 'B'
++     label='Beraberlik' if winner is None else 'Zafer' if winner==team else 'Mağlubiyet'
++     assert v.locator('#result').inner_text()==label
++     assert v.locator('#result').get_attribute('data-winner')==(winner or '')
+      assert v.locator('#result').get_attribute('data-event')==outcome['eventId']
++     assert v.locator('#result').get_attribute('data-reads')=='1'
++     report['teamOutcomes'].append([seat,team,label])
++     v.screenshot(path=str(out/f'verdict{seat}.png'))
+     with sqlite3.connect(Path(tmp)/'result.sqlite') as con:
+      assert con.execute('SELECT count(*) FROM results').fetchone()==(1,)
+     report['finished']=True

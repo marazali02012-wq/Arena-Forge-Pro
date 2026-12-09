@@ -1,0 +1,33 @@
+--- a/kolosus-integrated/relay.cjs
++++ b/kolosus-integrated/relay.cjs
+@@ -19,12 +19,15 @@
+ const {validateCardLabels,forSeat}=require('../kolosus-card-labels/labels.cjs');
+ const {validateBossView}=require('../kolosus-shared-boss/boss.cjs');
+ const finish=require('../kolosus-result-flow/flow.cjs').createResultFlow(process.argv[2],process.argv[3]);
++const {teamVerdict}=require('./verdict.cjs');
+ function write(ws,packet){if(ws?.readyState===WebSocket.OPEN)ws.send(JSON.stringify(packet));}
+ function deliver(id,ws){
+  const packet=views.read(id,sessions.get(id).generation);
+  if(packet.ok&&ws.readyState===WebSocket.OPEN){
+   const v=packet.view;v.field.units=v.field.units.map(u=>({...u,x:coords.get(u.id)}));
+-  write(ws,{...v,boss:bossInfo,result:finish.read(),cardLabels:forSeat(privateLabels,v.player.seat),nextSeq:(seqs.get(v.player.seat)??0)+1,pendingOrder:outstanding.get(v.player.seat)??null});
++  const committed=finish.read();
++  const result=committed?{...committed,teamVerdict:teamVerdict(committed.receipt,v.player.team)}:null;
++  write(ws,{...v,boss:bossInfo,result,cardLabels:forSeat(privateLabels,v.player.seat),nextSeq:(seqs.get(v.player.seat)??0)+1,pendingOrder:outstanding.get(v.player.seat)??null});
+  }
+ }
+ wss.on('connection',(ws,req)=>{
+--- a/kolosus-integrated/client.cjs
++++ b/kolosus-integrated/client.cjs
+@@ -47,7 +47,10 @@
+   document.querySelector('#boss').textContent=state.boss?'Kolosus '+state.boss.hp+' / '+state.boss.maxHp:'Kolosus bekleniyor';
+   const badge=document.querySelector('#result');
+   if(state.result&&badge.dataset.event!==state.result.eventId){
+-   badge.dataset.event=state.result.eventId;badge.dataset.reads=String(Number(badge.dataset.reads||'0')+1);badge.textContent='Kolosus yenildi';
++   badge.dataset.event=state.result.eventId;badge.dataset.reads=String(Number(badge.dataset.reads||'0')+1);
++   const decision=state.result.teamVerdict,labels={win:'Zafer',loss:'Mağlubiyet',draw:'Beraberlik',unresolved:'Takım sonucu doğrulanamadı'};
++   badge.dataset.winner=decision?.winner??'';
++   badge.textContent=labels[decision?.outcome]||'Kolosus yenildi';
+   }
+   controls();
+  }
