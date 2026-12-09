@@ -44,7 +44,7 @@ jobs:
           raw=Path(sys.argv[1]).read_bytes()
           assert raw.count(b'const AUTO_MODES={arena:1,flag:1},SEARCH_MS=10000,AUTO_SEARCH_MS=SEARCH_MS;')==1
           assert raw.count("b.disabled=true;b.textContent='RAKİP BULUNDU';}\n  const clk=".encode())==1
-          assert raw.count("setStatus('Rakip bulundu.','Karşılaşma bulundu','matched');".encode())==1
+          assert raw.count("setStatus('Rakip bulundu.','Karşılaşma bulundu','matched');\n  const prepAt=".encode())==1
           print('Protected 10-second queue and existing opponent presentation retained')
           PY
           cp --remove-destination "$staging/index.html" app/src/main/assets/www/index.html
