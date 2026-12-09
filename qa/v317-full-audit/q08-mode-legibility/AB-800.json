@@ -1,0 +1,86 @@
+{
+  "before": [
+    {
+      "arena": "afboss0",
+      "view": 800,
+      "estimate": 1.42,
+      "label": {
+        "text": "⚔ ARENA · BRONZ",
+        "fg": "rgb(255, 244, 223)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "x": 355.0078125,
+        "y": 48.390625,
+        "width": 89.984375,
+        "height": 12,
+        "font": "700 8px / 10px system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "pointer": "none",
+        "textWidth": 90,
+        "clientWidth": 90,
+        "overlap": false
+      },
+      "source": "45f824e0e40fb1a5378c7d5354802aa5c9f39be9090f4c563897a825df8a984f"
+    },
+    {
+      "arena": "afboss1",
+      "view": 800,
+      "estimate": 3.42,
+      "label": {
+        "text": "⚔ ARENA · BRONZ",
+        "fg": "rgb(255, 244, 223)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "x": 355.0078125,
+        "y": 48.390625,
+        "width": 89.984375,
+        "height": 12,
+        "font": "700 8px / 10px system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "pointer": "none",
+        "textWidth": 90,
+        "clientWidth": 90,
+        "overlap": false
+      },
+      "source": "45f824e0e40fb1a5378c7d5354802aa5c9f39be9090f4c563897a825df8a984f"
+    }
+  ],
+  "after": [
+    {
+      "arena": "afboss0",
+      "view": 800,
+      "estimate": 12.36,
+      "label": {
+        "text": "⚔ ARENA · BRONZ",
+        "fg": "rgb(255, 244, 223)",
+        "bg": "rgba(12, 16, 27, 0.84)",
+        "x": 355.0078125,
+        "y": 48.390625,
+        "width": 89.984375,
+        "height": 12,
+        "font": "700 8px / 10px system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "pointer": "none",
+        "textWidth": 90,
+        "clientWidth": 90,
+        "overlap": false
+      },
+      "source": "0ba71ffa9a4f31bfff3432a232a51a794c920d8c2d21fc9e3250d6ee68693faa"
+    },
+    {
+      "arena": "afboss1",
+      "view": 800,
+      "estimate": 14.47,
+      "label": {
+        "text": "⚔ ARENA · BRONZ",
+        "fg": "rgb(255, 244, 223)",
+        "bg": "rgba(12, 16, 27, 0.84)",
+        "x": 355.0078125,
+        "y": 48.390625,
+        "width": 89.984375,
+        "height": 12,
+        "font": "700 8px / 10px system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "pointer": "none",
+        "textWidth": 90,
+        "clientWidth": 90,
+        "overlap": false
+      },
+      "source": "0ba71ffa9a4f31bfff3432a232a51a794c920d8c2d21fc9e3250d6ee68693faa"
+    }
+  ]
+}
