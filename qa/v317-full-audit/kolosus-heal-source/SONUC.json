@@ -1,0 +1,347 @@
+{
+  "red-800": {
+    "bossStart": 311,
+    "bossAfter": 319,
+    "memberStart": 118,
+    "memberAfter": 121,
+    "hitStart": 1000,
+    "afterBoss": 988,
+    "hitHp": [
+      997,
+      994,
+      991,
+      988
+    ],
+    "afterMember": 976,
+    "bossProc": 4,
+    "memberProc": 4,
+    "commander": "alayna",
+    "marked": true,
+    "heals": [
+      {
+        "before": 311,
+        "after": 319,
+        "amount": 8,
+        "t": 1.3582000000007441,
+        "source": {
+          "type": "boss",
+          "side": "enemy",
+          "owner": null,
+          "bossSelf": true,
+          "amount": 8
+        },
+        "stack": [
+          "    at Object.set [as hp] (QA HTML:36317:130)",
+          "    at af327HealUnit (QA HTML:22591:24)",
+          "    at af327HealUnit (QA HTML:36387:26)",
+          "    at af327OnHit (QA HTML:30662:35)",
+          "    at af327OnHit (QA HTML:31116:24)",
+          "    at af323ApplyHit (QA HTML:21267:363)",
+          "    at af323ApplyHit (QA HTML:36239:23)",
+          "    at Object.qaCommanderProbe [as commanderProbe] (QA HTML:36411:24)"
+        ]
+      }
+    ],
+    "width": 800,
+    "pageErrors": []
+  },
+  "fixed-740": {
+    "bossStart": 311,
+    "bossAfter": 311,
+    "memberStart": 118,
+    "memberAfter": 121,
+    "hitStart": 1000,
+    "afterBoss": 988,
+    "hitHp": [
+      997,
+      994,
+      991,
+      988
+    ],
+    "afterMember": 976,
+    "bossProc": 0,
+    "memberProc": 4,
+    "commander": "alayna",
+    "marked": true,
+    "heals": [],
+    "width": 740,
+    "pageErrors": []
+  },
+  "fixed-800": {
+    "bossStart": 311,
+    "bossAfter": 311,
+    "memberStart": 118,
+    "memberAfter": 121,
+    "hitStart": 1000,
+    "afterBoss": 988,
+    "hitHp": [
+      997,
+      994,
+      991,
+      988
+    ],
+    "afterMember": 976,
+    "bossProc": 0,
+    "memberProc": 4,
+    "commander": "alayna",
+    "marked": true,
+    "heals": [],
+    "width": 800,
+    "pageErrors": []
+  },
+  "solo-800": {
+    "bossStart": 311,
+    "bossAfter": 319,
+    "memberStart": 118,
+    "memberAfter": 121,
+    "hitStart": 1000,
+    "afterBoss": 988,
+    "hitHp": [
+      997,
+      994,
+      991,
+      988
+    ],
+    "afterMember": 976,
+    "bossProc": 4,
+    "memberProc": 4,
+    "commander": "alayna",
+    "marked": false,
+    "heals": [
+      {
+        "before": 311,
+        "after": 319,
+        "amount": 8,
+        "t": 1.4286000000000012,
+        "source": {
+          "type": "boss",
+          "side": "enemy",
+          "owner": null,
+          "bossSelf": true,
+          "amount": 8
+        },
+        "stack": [
+          "    at Object.set [as hp] (QA HTML:36317:130)",
+          "    at af327HealUnit (QA HTML:22591:24)",
+          "    at af327HealUnit (QA HTML:36387:26)",
+          "    at af327OnHit (QA HTML:30662:35)",
+          "    at af327OnHit (QA HTML:31116:24)",
+          "    at af323ApplyHit (QA HTML:21267:363)",
+          "    at af323ApplyHit (QA HTML:36239:23)",
+          "    at Object.qaCommanderProbe [as commanderProbe] (QA HTML:36411:24)"
+        ]
+      }
+    ],
+    "width": 800,
+    "pageErrors": []
+  },
+  "naturalAlayna": [
+    {
+      "before": 311,
+      "after": 319,
+      "amount": 8,
+      "t": 5.169500000000753,
+      "source": {
+        "type": "boss",
+        "side": "enemy",
+        "owner": null,
+        "bossSelf": true,
+        "amount": 8
+      },
+      "stack": [
+        "    at Object.set [as hp] (QA HTML:36317:130)",
+        "    at af327HealUnit (QA HTML:22591:24)",
+        "    at af327HealUnit (QA HTML:36387:26)",
+        "    at af327OnHit (QA HTML:30662:35)",
+        "    at af327OnHit (QA HTML:31116:24)",
+        "    at tick (QA HTML:21643:66)",
+        "    at tick (QA HTML:30922:40)",
+        "    at tick (QA HTML:31126:57)"
+      ]
+    }
+  ],
+  "naturalTerrin": [
+    {
+      "before": 145,
+      "after": 157,
+      "amount": 12,
+      "t": 33.28379999999965,
+      "source": {
+        "type": "boss",
+        "side": "enemy",
+        "owner": null,
+        "bossSelf": true,
+        "amount": 12
+      },
+      "stack": [
+        "    at Object.set [as hp] (QA HTML:36317:130)",
+        "    at af327HealUnit (QA HTML:22591:24)",
+        "    at af327HealUnit (QA HTML:36387:26)",
+        "    at af327OnHit (QA HTML:30658:196)",
+        "    at af327OnHit (QA HTML:31116:24)",
+        "    at tick (QA HTML:21643:66)",
+        "    at tick (QA HTML:30922:40)",
+        "    at tick (QA HTML:31126:57)"
+      ]
+    }
+  ],
+  "poison-fixed": {
+    "width": 800,
+    "final": {
+      "at": 6.207400000000389,
+      "stage": 0,
+      "casts": 1,
+      "selected": false,
+      "hp": 311,
+      "dx": 0,
+      "dot": false,
+      "tally": {
+        "A": 25,
+        "B": 0,
+        "unattributed": 0,
+        "bySeat": [
+          25,
+          0,
+          0,
+          0
+        ],
+        "total": 25
+      },
+      "ticks": [
+        {
+          "at": 3.674100000000374,
+          "applied": 4,
+          "owner": {
+            "seat": 1,
+            "team": "A"
+          },
+          "credited": {
+            "seat": 1,
+            "team": "A"
+          },
+          "key": "af37_zehirci",
+          "nativeSource": false
+        },
+        {
+          "at": 4.1908000000003724,
+          "applied": 4,
+          "owner": {
+            "seat": 1,
+            "team": "A"
+          },
+          "credited": {
+            "seat": 1,
+            "team": "A"
+          },
+          "key": "af37_zehirci",
+          "nativeSource": false
+        },
+        {
+          "at": 4.607500000000373,
+          "applied": 3,
+          "owner": {
+            "seat": 1,
+            "team": "A"
+          },
+          "credited": {
+            "seat": 1,
+            "team": "A"
+          },
+          "key": "af37_zehirci",
+          "nativeSource": false
+        },
+        {
+          "at": 4.924100000000377,
+          "applied": 3,
+          "owner": {
+            "seat": 1,
+            "team": "A"
+          },
+          "credited": {
+            "seat": 1,
+            "team": "A"
+          },
+          "key": "af37_zehirci",
+          "nativeSource": false
+        }
+      ],
+      "sourceSide": "ally"
+    },
+    "heals": [],
+    "pageErrors": []
+  },
+  "fullfixed740": {
+    "width": 740,
+    "clock": 39.11129999999921,
+    "finish": "boss_defeated:113",
+    "tally": {
+      "A": 244,
+      "B": 164.48,
+      "unattributed": 0,
+      "bySeat": [
+        162,
+        142.48,
+        82,
+        22
+      ],
+      "total": 408.48
+    },
+    "heals": [
+      {
+        "before": 186,
+        "after": 246.48,
+        "amount": 60.47999999999999,
+        "t": 33.84489999999887,
+        "source": {
+          "type": "af37_isik_sifacisi",
+          "side": "enemy",
+          "owner": {
+            "seat": 2,
+            "team": "B"
+          },
+          "bossSelf": false,
+          "amount": 60.48
+        },
+        "stack": [
+          "    at Object.set [as hp] (QA HTML:36317:130)",
+          "    at af327HealUnit (QA HTML:22591:24)",
+          "    at af327HealUnit (QA HTML:36387:26)",
+          "    at Object.impact (QA HTML:34746:5)",
+          "    at QA HTML:32330:30",
+          "    at af291Observe (QA HTML:32247:14)",
+          "    at af285Impact (QA HTML:32330:7)",
+          "    at af285Impact (QA HTML:36153:100)"
+        ]
+      },
+      {
+        "before": 219.48,
+        "after": 231.48,
+        "amount": 12,
+        "t": 34.56149999999892,
+        "source": {
+          "type": "af37_isik_sifacisi",
+          "side": "enemy",
+          "owner": {
+            "seat": 2,
+            "team": "B"
+          },
+          "bossSelf": false,
+          "amount": 12
+        },
+        "stack": [
+          "    at Object.set [as hp] (QA HTML:36317:130)",
+          "    at af327HealUnit (QA HTML:22591:24)",
+          "    at af327HealUnit (QA HTML:36387:26)",
+          "    at af327OnHit (QA HTML:30658:196)",
+          "    at af327OnHit (QA HTML:31116:24)",
+          "    at af323ApplyHit (QA HTML:21267:363)",
+          "    at af323ApplyHit (QA HTML:36239:23)",
+          "    at af323UpdateShots (QA HTML:20175:64)"
+        ]
+      }
+    ],
+    "finished": true,
+    "pageErrors": [],
+    "plays": 36
+  }
+}
