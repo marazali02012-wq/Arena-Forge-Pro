@@ -1,0 +1,84 @@
+{
+  "base": {
+    "mode": "original",
+    "selected": 3993,
+    "clips": {
+      "Ork_Strike": {
+        "p99": 3.547994604743487,
+        "double": 907
+      },
+      "Ork_Walk": {
+        "p99": 1.539668106059107,
+        "double": 79
+      },
+      "Ork_Idle": {
+        "p99": 1.0542462813121358,
+        "double": 20
+      },
+      "Ork_Hurt": {
+        "p99": 1.5153936394914855,
+        "double": 68
+      },
+      "Ork_Block": {
+        "p99": 1.8697325496841177,
+        "double": 197
+      }
+    }
+  },
+  "rows": [
+    {
+      "scale": 0.35,
+      "metric": {
+        "p99": 2.6406374503941494,
+        "double": 564
+      },
+      "grip_drift": 1.341104507446289e-07,
+      "upper_arm_local_offset": 0.0
+    },
+    {
+      "scale": 0.55,
+      "metric": {
+        "p99": 2.46139826948082,
+        "double": 474
+      },
+      "grip_drift": 1.011332270540165e-07,
+      "upper_arm_local_offset": 0.0
+    },
+    {
+      "scale": 0.75,
+      "metric": {
+        "p99": 2.4199257953369457,
+        "double": 412
+      },
+      "grip_drift": 1.210576058124894e-07,
+      "upper_arm_local_offset": 0.0
+    }
+  ],
+  "best": {
+    "scale": 0.75,
+    "metric": {
+      "p99": 2.4199257953369457,
+      "double": 412
+    },
+    "grip_drift": 1.210576058124894e-07,
+    "upper_arm_local_offset": 0.0
+  },
+  "other": {
+    "Ork_Walk": {
+      "p99": 1.50665052856886,
+      "double": 71
+    },
+    "Ork_Idle": {
+      "p99": 1.051960605934743,
+      "double": 20
+    },
+    "Ork_Hurt": {
+      "p99": 1.5015885149409975,
+      "double": 65
+    },
+    "Ork_Block": {
+      "p99": 1.7535704488022803,
+      "double": 151
+    }
+  }
+}

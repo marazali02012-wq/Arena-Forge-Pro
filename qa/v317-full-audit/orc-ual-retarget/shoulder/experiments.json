@@ -1,0 +1,136 @@
+{
+  "original_preserve_volume": true,
+  "values": [
+    {
+      "mode": "original",
+      "selected": 3993,
+      "clips": {
+        "Ork_Strike": {
+          "p99": 3.547994604743487,
+          "double": 907
+        },
+        "Ork_Walk": {
+          "p99": 1.539668106059107,
+          "double": 79
+        },
+        "Ork_Idle": {
+          "p99": 1.0542462813121358,
+          "double": 20
+        },
+        "Ork_Hurt": {
+          "p99": 1.5153936394914855,
+          "double": 68
+        },
+        "Ork_Block": {
+          "p99": 1.8697325496841177,
+          "double": 197
+        }
+      }
+    },
+    {
+      "mode": "volume_flip",
+      "selected": 3993,
+      "clips": {
+        "Ork_Strike": {
+          "p99": 3.2422834200945916,
+          "double": 795
+        },
+        "Ork_Walk": {
+          "p99": 1.5703854478856214,
+          "double": 90
+        },
+        "Ork_Idle": {
+          "p99": 1.0570787925925509,
+          "double": 0
+        },
+        "Ork_Hurt": {
+          "p99": 1.5587893577284206,
+          "double": 84
+        },
+        "Ork_Block": {
+          "p99": 1.8725554502372868,
+          "double": 207
+        }
+      }
+    },
+    {
+      "mode": "smooth_4",
+      "selected": 3993,
+      "clips": {
+        "Ork_Strike": {
+          "p99": 3.253885023858825,
+          "double": 842
+        },
+        "Ork_Walk": {
+          "p99": 1.5266186596956566,
+          "double": 75
+        },
+        "Ork_Idle": {
+          "p99": 1.0535468580778289,
+          "double": 20
+        },
+        "Ork_Hurt": {
+          "p99": 1.5147970471342447,
+          "double": 73
+        },
+        "Ork_Block": {
+          "p99": 1.8265049318182405,
+          "double": 175
+        }
+      }
+    },
+    {
+      "mode": "smooth_10",
+      "selected": 3993,
+      "clips": {
+        "Ork_Strike": {
+          "p99": 3.0959695068781574,
+          "double": 780
+        },
+        "Ork_Walk": {
+          "p99": 1.50665052856886,
+          "double": 71
+        },
+        "Ork_Idle": {
+          "p99": 1.051960605934743,
+          "double": 20
+        },
+        "Ork_Hurt": {
+          "p99": 1.5015885149409975,
+          "double": 65
+        },
+        "Ork_Block": {
+          "p99": 1.7535704488022803,
+          "double": 151
+        }
+      }
+    },
+    {
+      "mode": "smooth_18",
+      "selected": 3993,
+      "clips": {
+        "Ork_Strike": {
+          "p99": 2.947561574885358,
+          "double": 739
+        },
+        "Ork_Walk": {
+          "p99": 1.4946382663744362,
+          "double": 70
+        },
+        "Ork_Idle": {
+          "p99": 1.0510427983939485,
+          "double": 20
+        },
+        "Ork_Hurt": {
+          "p99": 1.493682473405497,
+          "double": 63
+        },
+        "Ork_Block": {
+          "p99": 1.7022546751262522,
+          "double": 130
+        }
+      }
+    }
+  ],
+  "selected": null
+}

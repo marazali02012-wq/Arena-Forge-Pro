@@ -1,0 +1,30 @@
+[
+  {
+    "width": 740,
+    "team": "ally",
+    "exact_trace": true,
+    "damage": 19,
+    "hit": 217
+  },
+  {
+    "width": 800,
+    "team": "ally",
+    "exact_trace": true,
+    "damage": 19,
+    "hit": 217
+  },
+  {
+    "width": 740,
+    "team": "enemy",
+    "exact_trace": true,
+    "damage": 19,
+    "hit": 217
+  },
+  {
+    "width": 800,
+    "team": "enemy",
+    "exact_trace": true,
+    "damage": 19,
+    "hit": 217
+  }
+]
