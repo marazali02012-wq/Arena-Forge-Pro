@@ -1,0 +1,6 @@
+KVM requires a CPU that supports vmx or svm
+[   20.822643] e2fsck: /dev/block/vdc has unsupported feature(s): FEATURE_C12
+[   27.286298] init: Exec service failed, status 25: Rebooting into recovery, reason: init_user0_failed
+[   29.863836] init: Service 'exec 7 (/system/bin/vdc --wait cryptfs init_user0)' (pid 255) exited with status 0 waiting took 0.515000 seconds
+[   50.816868] init: starting service 'adbd'...
+emulator-5558          device product:sdk_phone_x86_64 model:Android_SDK_built_for_x86_64 device:generic_x86_64 transport_id:1
