@@ -1,0 +1,73 @@
+{
+  "legacy740": {
+    "pre": {
+      "portal": 27076,
+      "boss": 336
+    },
+    "after": {
+      "hp": 228,
+      "maxHp": 336
+    }
+  },
+  "fixed740": {
+    "pre": {
+      "portal": 27076,
+      "boss": 336
+    },
+    "after": {
+      "hp": 336,
+      "maxHp": 336
+    },
+    "clock": 36.67,
+    "finished": true,
+    "damage": {
+      "A": 202,
+      "B": 134,
+      "unattributed": 0,
+      "bySeat": [
+        101,
+        111,
+        101,
+        23
+      ],
+      "total": 336
+    },
+    "heals": [],
+    "plays": 36,
+    "pageErrors": []
+  },
+  "fixed800": {
+    "pre": {
+      "portal": 27076,
+      "boss": 336
+    },
+    "after": {
+      "hp": 336,
+      "maxHp": 336
+    },
+    "clock": 35.74,
+    "finished": true,
+    "damage": {
+      "A": 155,
+      "B": 178,
+      "unattributed": 11,
+      "bySeat": [
+        70,
+        154,
+        85,
+        24
+      ],
+      "total": 344
+    },
+    "heals": [
+      {
+        "before": 199,
+        "after": 207,
+        "amount": 8,
+        "t": 31.637199999998913
+      }
+    ],
+    "plays": 33,
+    "pageErrors": []
+  }
+}
