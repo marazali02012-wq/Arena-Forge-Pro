@@ -1,0 +1,16 @@
+'use strict';
+const assert=require('node:assert/strict'), vm=require('node:vm'), fs=require('node:fs');
+const context=vm.createContext({});
+vm.runInContext(fs.readFileSync(process.env.QA_BRIDGE||'v317-bridge.js','utf8'),context);
+assert.equal(typeof context.createKolosusV317Probe,'function','queued commands have no V317 engine bridge');
+const sent=[];
+const probe=context.createKolosusV317Probe({send(cmd){sent.push(cmd);return {ok:true,cost:2};}},{seat:1,team:'A'});
+const row={order:1,seat:1,team:'A',seq:1,cardId:2,lane:1,x:.39};
+assert.equal(probe.apply({...row,seat:2,team:'B'}).code,'wrong_seat');
+assert.equal(probe.apply({...row,order:2,seq:2}).code,'sequence_gap');
+assert.equal(probe.apply(row).result.cost,2);
+assert.equal(probe.apply(row).duplicate,true);
+assert.equal(probe.apply({...row,lane:2}).code,'sequence_conflict');
+assert.equal(sent.length,1);
+assert.equal(JSON.stringify(sent[0]),JSON.stringify({type:'playCard',side:'ally',cardId:2,lane:1,x:.39}));
+console.log('PASS isolated one-seat bridge mapping and one invocation for a retry');

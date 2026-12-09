@@ -1,0 +1,147 @@
+{
+  "width": 740,
+  "sha256": "1f422eaca8033a59f7fcd5c8632d0110d4acd091fde3580c7fb80e6aa5353dd2",
+  "rejected": {
+    "before": {
+      "energy": 2,
+      "deployed": 0,
+      "hand": [
+        2,
+        3,
+        9,
+        8,
+        10
+      ],
+      "allies": []
+    },
+    "answer": {
+      "ok": true,
+      "result": {
+        "ok": false,
+        "code": "no_card",
+        "cost": null,
+        "type": null,
+        "spawnedCount": null,
+        "unit": null
+      }
+    },
+    "after": {
+      "energy": 2,
+      "deployed": 0,
+      "hand": [
+        2,
+        3,
+        9,
+        8,
+        10
+      ],
+      "allies": []
+    }
+  },
+  "played": {
+    "before": {
+      "energy": 2,
+      "deployed": 0,
+      "hand": [
+        2,
+        3,
+        9,
+        8,
+        10
+      ],
+      "allies": []
+    },
+    "answer": {
+      "ok": true,
+      "result": {
+        "ok": true,
+        "code": "ok",
+        "cost": 2,
+        "type": "af37_orman_okcu",
+        "spawnedCount": 2,
+        "unit": 2
+      }
+    },
+    "after": {
+      "energy": 0,
+      "deployed": 1,
+      "hand": [
+        3,
+        9,
+        8,
+        10
+      ],
+      "allies": [
+        {
+          "id": 2,
+          "lane": 1,
+          "type": "af37_orman_okcu"
+        },
+        {
+          "id": 3,
+          "lane": 1,
+          "type": "af37_orman_okcu"
+        }
+      ]
+    }
+  },
+  "retry": {
+    "before": {
+      "energy": 0,
+      "deployed": 1,
+      "hand": [
+        3,
+        9,
+        8,
+        10
+      ],
+      "allies": [
+        {
+          "id": 2,
+          "lane": 1,
+          "type": "af37_orman_okcu"
+        },
+        {
+          "id": 3,
+          "lane": 1,
+          "type": "af37_orman_okcu"
+        }
+      ]
+    },
+    "answer": {
+      "ok": true,
+      "duplicate": true,
+      "result": {
+        "ok": true,
+        "code": "ok",
+        "cost": 2,
+        "type": "af37_orman_okcu",
+        "spawnedCount": 2,
+        "unit": 2
+      }
+    },
+    "after": {
+      "energy": 0,
+      "deployed": 1,
+      "hand": [
+        3,
+        9,
+        8,
+        10
+      ],
+      "allies": [
+        {
+          "id": 2,
+          "lane": 1,
+          "type": "af37_orman_okcu"
+        },
+        {
+          "id": 3,
+          "lane": 1,
+          "type": "af37_orman_okcu"
+        }
+      ]
+    }
+  },
+  "pageErrors": []
+}

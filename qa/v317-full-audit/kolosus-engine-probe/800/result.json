@@ -1,0 +1,132 @@
+{
+  "width": 800,
+  "sha256": "1f422eaca8033a59f7fcd5c8632d0110d4acd091fde3580c7fb80e6aa5353dd2",
+  "rejected": {
+    "before": {
+      "energy": 2,
+      "deployed": 0,
+      "hand": [
+        5,
+        8,
+        10,
+        3,
+        9
+      ],
+      "allies": []
+    },
+    "answer": {
+      "ok": true,
+      "result": {
+        "ok": false,
+        "code": "no_card",
+        "cost": null,
+        "type": null,
+        "spawnedCount": null,
+        "unit": null
+      }
+    },
+    "after": {
+      "energy": 2,
+      "deployed": 0,
+      "hand": [
+        5,
+        8,
+        10,
+        3,
+        9
+      ],
+      "allies": []
+    }
+  },
+  "played": {
+    "before": {
+      "energy": 2,
+      "deployed": 0,
+      "hand": [
+        5,
+        8,
+        10,
+        3,
+        9
+      ],
+      "allies": []
+    },
+    "answer": {
+      "ok": true,
+      "result": {
+        "ok": true,
+        "code": "ok",
+        "cost": 2,
+        "type": "af37_dovus_ustasi",
+        "spawnedCount": null,
+        "unit": 1
+      }
+    },
+    "after": {
+      "energy": 0,
+      "deployed": 1,
+      "hand": [
+        8,
+        10,
+        3,
+        9
+      ],
+      "allies": [
+        {
+          "id": 1,
+          "lane": 1,
+          "type": "af37_dovus_ustasi"
+        }
+      ]
+    }
+  },
+  "retry": {
+    "before": {
+      "energy": 0,
+      "deployed": 1,
+      "hand": [
+        8,
+        10,
+        3,
+        9
+      ],
+      "allies": [
+        {
+          "id": 1,
+          "lane": 1,
+          "type": "af37_dovus_ustasi"
+        }
+      ]
+    },
+    "answer": {
+      "ok": true,
+      "duplicate": true,
+      "result": {
+        "ok": true,
+        "code": "ok",
+        "cost": 2,
+        "type": "af37_dovus_ustasi",
+        "spawnedCount": null,
+        "unit": 1
+      }
+    },
+    "after": {
+      "energy": 0,
+      "deployed": 1,
+      "hand": [
+        8,
+        10,
+        3,
+        9
+      ],
+      "allies": [
+        {
+          "id": 1,
+          "lane": 1,
+          "type": "af37_dovus_ustasi"
+        }
+      ]
+    }
+  },
+  "pageErrors": []
+}
