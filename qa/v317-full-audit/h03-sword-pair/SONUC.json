@@ -1,0 +1,83 @@
+[
+  {
+    "lane": "Üst",
+    "meleeHPEvents": 15,
+    "matchingNumbersDuringHit": 15,
+    "attackers": 4,
+    "remoteDisplayIDs": 25,
+    "screens": [
+      {
+        "width": 740,
+        "seat": 1,
+        "counts": {
+          "ally": 2,
+          "enemy": 2
+        },
+        "numbers": 25
+      },
+      {
+        "width": 800,
+        "seat": 2,
+        "counts": {
+          "ally": 2,
+          "enemy": 2
+        },
+        "numbers": 25
+      }
+    ]
+  },
+  {
+    "lane": "Orta",
+    "meleeHPEvents": 14,
+    "matchingNumbersDuringHit": 14,
+    "attackers": 4,
+    "remoteDisplayIDs": 24,
+    "screens": [
+      {
+        "width": 740,
+        "seat": 1,
+        "counts": {
+          "ally": 2,
+          "enemy": 2
+        },
+        "numbers": 24
+      },
+      {
+        "width": 800,
+        "seat": 2,
+        "counts": {
+          "ally": 2,
+          "enemy": 2
+        },
+        "numbers": 24
+      }
+    ]
+  },
+  {
+    "lane": "Alt",
+    "meleeHPEvents": 15,
+    "matchingNumbersDuringHit": 15,
+    "attackers": 4,
+    "remoteDisplayIDs": 31,
+    "screens": [
+      {
+        "width": 740,
+        "seat": 1,
+        "counts": {
+          "ally": 2,
+          "enemy": 2
+        },
+        "numbers": 31
+      },
+      {
+        "width": 800,
+        "seat": 2,
+        "counts": {
+          "ally": 2,
+          "enemy": 2
+        },
+        "numbers": 31
+      }
+    ]
+  }
+]
