@@ -1,0 +1,42 @@
+[
+  {
+    "team": "ally",
+    "width": 740,
+    "steps": 238,
+    "hit_frame": 217,
+    "strike_cell": 4,
+    "damage": 19,
+    "trace_same": true,
+    "prior_archive_mechanics_equal": true
+  },
+  {
+    "team": "ally",
+    "width": 800,
+    "steps": 238,
+    "hit_frame": 217,
+    "strike_cell": 4,
+    "damage": 19,
+    "trace_same": true,
+    "prior_archive_mechanics_equal": true
+  },
+  {
+    "team": "enemy",
+    "width": 740,
+    "steps": 238,
+    "hit_frame": 217,
+    "strike_cell": 4,
+    "damage": 19,
+    "trace_same": true,
+    "prior_archive_mechanics_equal": false
+  },
+  {
+    "team": "enemy",
+    "width": 800,
+    "steps": 238,
+    "hit_frame": 217,
+    "strike_cell": 4,
+    "damage": 19,
+    "trace_same": true,
+    "prior_archive_mechanics_equal": false
+  }
+]
