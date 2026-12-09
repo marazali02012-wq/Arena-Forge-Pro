@@ -10,7 +10,7 @@ jobs:
   audit:
     if: github.repository == 'marazali02012-wq/Arena-Forge-Pro' && github.ref == 'refs/heads/recovery/v317-full-audit'
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:
@@ -42,6 +42,19 @@ jobs:
             "$q/clock.html=591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b" \
             "$q/title.html=8ab9a46be3ffccbc6dfd37722615e394261fc040514dbc74e58a2369b30ae7bd" | tee social-evidence/drift.json
           printf '%s\n' "$GITHUB_SHA" > social-evidence/git-head.txt
+      - name: Run exact archived UI fixture against V316 and latest V317
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          q="$RUNNER_TEMP/arena-source-audit"
+          gh api "repos/$GITHUB_REPOSITORY/contents/test/v310-social-ui.cjs?ref=ad6dadbf4a2e1614b60c45c923192b9dedf463ed" --jq .content | base64 -d > "$q/social-ui.cjs"
+          printf '74668bb11ff029fdb6d650a4f8d9a31da8ccad6bf752a0f753baf81165cb2096  %s\n' "$q/social-ui.cjs" | sha256sum -c -
+          npm install --prefix "$q" --no-audit --no-fund --save-exact playwright@1.56.1
+          "$q/node_modules/.bin/playwright" install --with-deps chromium
+          node "$q/social-ui.cjs" "$q/v316.html" social-evidence/red before | tee social-evidence/red.json
+          node "$q/social-ui.cjs" "$q/title.html" social-evidence/fixed fixed | tee social-evidence/fixed.json
       - uses: actions/upload-artifact@v4
         if: always()
         with:
