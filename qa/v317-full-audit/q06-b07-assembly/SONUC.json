@@ -1,0 +1,176 @@
+{
+  "sha256": "488f27a7c6956699b9785b4e1b90e04a7076f62c101736207859954965336602",
+  "replay": [
+    {
+      "width": 740,
+      "drags": 11,
+      "result": {
+        "v": "win",
+        "mode": "tower",
+        "resultMode": "",
+        "kind": "tower",
+        "sec": 43,
+        "gain": {
+          "cups": 0,
+          "credits": 244,
+          "tp": 100,
+          "dust": 0,
+          "levels": 1
+        },
+        "stats": {
+          "deployed": 10,
+          "kills": 4,
+          "damage": 391,
+          "towerDamage": 39819,
+          "portalTaken": 23787,
+          "spells": 0,
+          "lost": 5
+        }
+      },
+      "bytes_before": 5982912,
+      "bytes_after": 0,
+      "once_profile": {
+        "floor": 2,
+        "best": 1,
+        "credits": 494,
+        "cups": 0
+      }
+    },
+    {
+      "width": 800,
+      "drags": 11,
+      "result": {
+        "v": "win",
+        "mode": "tower",
+        "resultMode": "",
+        "kind": "tower",
+        "sec": 45,
+        "gain": {
+          "cups": 0,
+          "credits": 244,
+          "tp": 100,
+          "dust": 0,
+          "levels": 1
+        },
+        "stats": {
+          "deployed": 11,
+          "kills": 8,
+          "damage": 407,
+          "towerDamage": 39819,
+          "portalTaken": 28322,
+          "spells": 0,
+          "lost": 2
+        }
+      },
+      "bytes_before": 4903488,
+      "bytes_after": 0,
+      "once_profile": {
+        "floor": 2,
+        "best": 1,
+        "credits": 494,
+        "cups": 0
+      }
+    }
+  ],
+  "hit_cases": 24,
+  "boss_cases": 18,
+  "visual_walk_blend_differences": [
+    [
+      740,
+      "sky",
+      3
+    ]
+  ],
+  "boss_visual_peaks": [
+    [
+      740,
+      "arena",
+      0
+    ],
+    [
+      740,
+      "flag",
+      0
+    ],
+    [
+      740,
+      "colossus",
+      0
+    ],
+    [
+      740,
+      "echo",
+      0
+    ],
+    [
+      740,
+      "tower",
+      4.522
+    ],
+    [
+      740,
+      "campaign",
+      4.2
+    ],
+    [
+      740,
+      "sky",
+      4.522
+    ],
+    [
+      740,
+      "dark",
+      4.175
+    ],
+    [
+      740,
+      "secret",
+      0
+    ],
+    [
+      800,
+      "arena",
+      0
+    ],
+    [
+      800,
+      "flag",
+      0
+    ],
+    [
+      800,
+      "colossus",
+      0
+    ],
+    [
+      800,
+      "echo",
+      0
+    ],
+    [
+      800,
+      "tower",
+      4.522
+    ],
+    [
+      800,
+      "campaign",
+      4.2
+    ],
+    [
+      800,
+      "sky",
+      4.522
+    ],
+    [
+      800,
+      "dark",
+      4.175
+    ],
+    [
+      800,
+      "secret",
+      0
+    ]
+  ]
+}
