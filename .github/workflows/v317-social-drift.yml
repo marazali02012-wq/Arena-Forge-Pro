@@ -1,0 +1,51 @@
+name: Arena V317 source and private message drift audit
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-social-drift.yml', 'qa/v317-full-audit/b06-social-drift/**']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  audit:
+    if: github.repository == 'marazali02012-wq/Arena-Forge-Pro' && github.ref == 'refs/heads/recovery/v317-full-audit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Rebuild exact source and check archived social anchors
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          q="$RUNNER_TEMP/arena-source-audit"
+          mkdir -p "$q" social-evidence
+          gh run download 47939475564 -R "$GITHUB_REPOSITORY" -n ArenaForgePro-V316-grave-hit-unsigned-AAB --dir "$q"
+          mapfile -d '' bundles < <(find "$q" -type f -iname '*.aab' -print0)
+          test "${#bundles[@]}" -eq 1
+          unzip -p "${bundles[0]}" base/assets/www/index.html > "$q/v316.html"
+          bash qa/v317-full-audit/v317-reconstruction/rebuild.sh "$q/v316.html" "$q/v317.html"
+          python3 qa/v317-full-audit/android-current-kvm/bridge.py "$q/v317.html" "$q/bridge.html" qa/v317-full-audit
+          python3 qa/v317-full-audit/android-current-kvm/rebuild.py "$q/bridge.html" "$q/current.html" qa/v317-full-audit
+          python3 qa/v317-full-audit/android-card-fit/fit.py "$q/current.html" "$q/fit.html"
+          python3 qa/v317-full-audit/android-tutorial-clock/patch.py "$q/fit.html" "$q/clock.html"
+          python3 qa/v317-full-audit/h02-exact-reconnect/apply.py "$q/clock.html" "$q/reconnect.html"
+          python3 qa/v317-full-audit/h02-draw-title/result-title.py "$q/reconnect.html" "$q/title.html"
+          gh api "repos/$GITHUB_REPOSITORY/contents/onarim-v310/patch-social-dm-selection.py?ref=ad6dadbf4a2e1614b60c45c923192b9dedf463ed" --jq .content | base64 -d > "$q/archived.py"
+          python3 qa/v317-full-audit/b06-social-drift/audit.py "$q/archived.py" \
+            "$q/v316.html=28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687" \
+            "$q/v317.html=12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc" \
+            "$q/current.html=1f422eaca8033a59f7fcd5c8632d0110d4acd091fde3580c7fb80e6aa5353dd2" \
+            "$q/clock.html=591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b" \
+            "$q/title.html=8ab9a46be3ffccbc6dfd37722615e394261fc040514dbc74e58a2369b30ae7bd" | tee social-evidence/drift.json
+          printf '%s\n' "$GITHUB_SHA" > social-evidence/git-head.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-social-drift-evidence
+          path: social-evidence/
+          if-no-files-found: warn
+          retention-days: 14
