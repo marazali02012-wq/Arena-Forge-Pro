@@ -1,0 +1,14 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {bossFoe,validateBossView}=require('./boss.cjs');
+const a={team:'ally'},b={team:'enemy'},boss={team:'enemy'},same={team:'enemy'},owners=new WeakMap([[a,1],[b,2],[same,4]]);
+const foe=process.env.QA_ORIGINAL?((u,v)=>u.team!==v.team):bossFoe;
+assert.equal(foe(a,boss,boss,owners),true);
+assert.equal(foe(b,boss,boss,owners),true,'B-side formerly cannot target the legacy enemy boss');
+assert.equal(foe(b,same,boss,owners),false);
+assert.equal(foe(boss,boss,boss,owners),false);
+assert.equal(foe({team:'enemy'},boss,boss,owners),false);
+assert.deepEqual(validateBossView({hp:8,maxHp:10,ignored:2}),{hp:8,maxHp:10});
+assert.equal(validateBossView({hp:11,maxHp:10}),undefined);
+assert.equal(validateBossView(null),null);
+console.log('PASS only scoped boss opens to both teams; validates shared HP');
