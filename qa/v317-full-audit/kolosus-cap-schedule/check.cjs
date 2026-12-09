@@ -1,0 +1,16 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {advanceResources}=require(process.env.QA_OLD||'./clock.cjs');
+const capAt=t=>Math.min(12,2+Math.floor(t/12));
+const s={energy:2,cap:2,nextEnergy:11.9,clock:11,draws:[]};
+advanceResources(s,11.99,1.7,()=>{},capAt);
+assert.deepEqual([s.cap,s.energy],[2,2]);
+advanceResources(s,12,1.7,()=>{},capAt);
+assert.deepEqual([s.cap,s.energy],[3,2],'cap must increase from normal match time independently of draw');
+advanceResources(s,13.61,1.7,()=>{},capAt);
+assert.deepEqual([s.cap,s.energy],[3,3]);
+advanceResources(s,24,1.7,()=>{},capAt);
+assert.deepEqual([s.cap,s.energy],[4,3]);
+advanceResources(s,180,1.7,()=>{},capAt);
+assert.deepEqual([s.cap,s.energy],[12,12]);
+console.log('PASS 12s cap schedule, same energy tick, maximum cap 12');

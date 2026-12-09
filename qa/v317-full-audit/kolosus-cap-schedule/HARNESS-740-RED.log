@@ -1,0 +1,6 @@
+740 PASS {'hand': [3, 7, 10, 2, 4], 'card': 3, 'type': 'af37_isik_sifacisi', 'energy': 2, 'cap': 2, 'step': 12, 'regen': 1.7} four 3-energy commands rejected before cap, four played after cap and refill
+Traceback (most recent call last):
+  File "/workspace/shared/afp-b04/kolosus-cap-schedule/browser.py", line 195, in <module>
+    b.close()
+    ^^^^^^^
+AttributeError: 'dict' object has no attribute 'close'
