@@ -1,0 +1,166 @@
+{
+  "sha256": "39fd2be8a58f41a94e78d686ef32d0a2a94a49af216c6f592ca810e9083b6145",
+  "width": 740,
+  "rows": [
+    {
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "name": "menu-cold",
+      "collect_garbage": true,
+      "heap": {
+        "usedSize": 65338672,
+        "totalSize": 67964928,
+        "embedderHeapUsedSize": 18779304,
+        "backingStorageSize": 144218564
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 8237,
+        "jsEventListeners": 691
+      },
+      "browser_processes_rss_kib": {
+        "browser": 87444,
+        "renderer": 526656,
+        "GPU": 69120,
+        "network.mojom.NetworkService": 60012,
+        "audio.mojom.AudioService": 51804
+      },
+      "playing": false
+    },
+    {
+      "pool": {
+        "bytes": 3820160,
+        "peak": 3820160,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 3,
+        "limit": 6000000
+      },
+      "name": "match-1-mid",
+      "collect_garbage": false,
+      "heap": {
+        "usedSize": 71196740,
+        "totalSize": 80404480,
+        "embedderHeapUsedSize": 28196688,
+        "backingStorageSize": 150643495
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8469,
+        "jsEventListeners": 833
+      },
+      "browser_processes_rss_kib": {
+        "browser": 88724,
+        "renderer": 648140,
+        "GPU": 73020,
+        "network.mojom.NetworkService": 60012,
+        "audio.mojom.AudioService": 51804
+      },
+      "playing": true
+    },
+    {
+      "pool": {
+        "bytes": 3820160,
+        "peak": 3820160,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 3,
+        "limit": 6000000
+      },
+      "name": "match-1-end",
+      "collect_garbage": false,
+      "heap": {
+        "usedSize": 71891084,
+        "totalSize": 80461824,
+        "embedderHeapUsedSize": 38073104,
+        "backingStorageSize": 149713677
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8512,
+        "jsEventListeners": 838
+      },
+      "browser_processes_rss_kib": {
+        "browser": 88064,
+        "renderer": 683676,
+        "GPU": 72444,
+        "network.mojom.NetworkService": 60012,
+        "audio.mojom.AudioService": 52068
+      },
+      "playing": true,
+      "drags": 4,
+      "peak_units": 9,
+      "seconds": 12.07,
+      "wave_transitions": 0
+    },
+    {
+      "pool": {
+        "bytes": 0,
+        "peak": 3820160,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "name": "menu-1-natural",
+      "collect_garbage": false,
+      "heap": {
+        "usedSize": 69053876,
+        "totalSize": 73646080,
+        "embedderHeapUsedSize": 20220168,
+        "backingStorageSize": 263645599
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8603,
+        "jsEventListeners": 795
+      },
+      "browser_processes_rss_kib": {
+        "browser": 89596,
+        "renderer": 639780,
+        "GPU": 78916,
+        "network.mojom.NetworkService": 60012,
+        "audio.mojom.AudioService": 52076
+      },
+      "playing": false
+    },
+    {
+      "pool": {
+        "bytes": 0,
+        "peak": 3820160,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "name": "menu-1-after-gc",
+      "collect_garbage": true,
+      "heap": {
+        "usedSize": 68842440,
+        "totalSize": 70500352,
+        "embedderHeapUsedSize": 19378944,
+        "backingStorageSize": 149340746
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8593,
+        "jsEventListeners": 795
+      },
+      "browser_processes_rss_kib": {
+        "browser": 89596,
+        "renderer": 603940,
+        "GPU": 78916,
+        "network.mojom.NetworkService": 60012,
+        "audio.mojom.AudioService": 52076
+      },
+      "playing": false
+    }
+  ],
+  "page_errors": []
+}

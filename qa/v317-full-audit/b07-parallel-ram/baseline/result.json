@@ -1,0 +1,422 @@
+{
+  "sha256": "920f72fba349517bcd3a05b316df27a75bfd439a63963397986788e96d02929c",
+  "width": 800,
+  "rows": [
+    {
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "name": "menu-cold",
+      "collect_garbage": true,
+      "heap": {
+        "usedSize": 65251740,
+        "totalSize": 68227072,
+        "embedderHeapUsedSize": 18311704,
+        "backingStorageSize": 144217930
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 8237,
+        "jsEventListeners": 691
+      },
+      "browser_processes_rss_kib": {
+        "browser": 88056,
+        "renderer": 529080,
+        "GPU": 70944,
+        "network.mojom.NetworkService": 60080,
+        "audio.mojom.AudioService": 51888
+      },
+      "playing": false
+    },
+    {
+      "pool": {
+        "bytes": 3820160,
+        "peak": 3820160,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 3,
+        "limit": 6000000
+      },
+      "name": "match-1-mid",
+      "collect_garbage": false,
+      "heap": {
+        "usedSize": 71713908,
+        "totalSize": 78970880,
+        "embedderHeapUsedSize": 24091560,
+        "backingStorageSize": 150227231
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8352,
+        "jsEventListeners": 792
+      },
+      "browser_processes_rss_kib": {
+        "browser": 88744,
+        "renderer": 634140,
+        "GPU": 73132,
+        "network.mojom.NetworkService": 60080,
+        "audio.mojom.AudioService": 52080
+      },
+      "playing": true
+    },
+    {
+      "pool": {
+        "bytes": 3820160,
+        "peak": 3820160,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 3,
+        "limit": 6000000
+      },
+      "name": "match-1-end",
+      "collect_garbage": false,
+      "heap": {
+        "usedSize": 71137616,
+        "totalSize": 80543744,
+        "embedderHeapUsedSize": 33629432,
+        "backingStorageSize": 149753920
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8436,
+        "jsEventListeners": 831
+      },
+      "browser_processes_rss_kib": {
+        "browser": 88844,
+        "renderer": 675528,
+        "GPU": 72460,
+        "network.mojom.NetworkService": 60080,
+        "audio.mojom.AudioService": 52172
+      },
+      "playing": true,
+      "drags": 3,
+      "peak_units": 9,
+      "seconds": 12.33,
+      "wave_transitions": 0
+    },
+    {
+      "pool": {
+        "bytes": 3820160,
+        "peak": 3820160,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 3,
+        "limit": 6000000
+      },
+      "name": "menu-1-natural",
+      "collect_garbage": false,
+      "heap": {
+        "usedSize": 68841860,
+        "totalSize": 72679424,
+        "embedderHeapUsedSize": 20155760,
+        "backingStorageSize": 265499782
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8603,
+        "jsEventListeners": 795
+      },
+      "browser_processes_rss_kib": {
+        "browser": 90052,
+        "renderer": 639612,
+        "GPU": 80956,
+        "network.mojom.NetworkService": 60080,
+        "audio.mojom.AudioService": 52172
+      },
+      "playing": false
+    },
+    {
+      "pool": {
+        "bytes": 3820160,
+        "peak": 3820160,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 3,
+        "limit": 6000000
+      },
+      "name": "menu-1-after-gc",
+      "collect_garbage": true,
+      "heap": {
+        "usedSize": 68539200,
+        "totalSize": 70844416,
+        "embedderHeapUsedSize": 19376184,
+        "backingStorageSize": 149781537
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8593,
+        "jsEventListeners": 795
+      },
+      "browser_processes_rss_kib": {
+        "browser": 90052,
+        "renderer": 608728,
+        "GPU": 80956,
+        "network.mojom.NetworkService": 60080,
+        "audio.mojom.AudioService": 52172
+      },
+      "playing": false
+    },
+    {
+      "pool": {
+        "bytes": 3820160,
+        "peak": 3820160,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 3,
+        "limit": 6000000
+      },
+      "name": "match-2-mid",
+      "collect_garbage": false,
+      "heap": {
+        "usedSize": 69617460,
+        "totalSize": 75300864,
+        "embedderHeapUsedSize": 28805088,
+        "backingStorageSize": 150826319
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8767,
+        "jsEventListeners": 841
+      },
+      "browser_processes_rss_kib": {
+        "browser": 90012,
+        "renderer": 679304,
+        "GPU": 74496,
+        "network.mojom.NetworkService": 60080,
+        "audio.mojom.AudioService": 52172
+      },
+      "playing": true
+    },
+    {
+      "pool": {
+        "bytes": 3820160,
+        "peak": 3820160,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 3,
+        "limit": 6000000
+      },
+      "name": "match-2-end",
+      "collect_garbage": false,
+      "heap": {
+        "usedSize": 70551868,
+        "totalSize": 75169792,
+        "embedderHeapUsedSize": 34657360,
+        "backingStorageSize": 150285772
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8689,
+        "jsEventListeners": 814
+      },
+      "browser_processes_rss_kib": {
+        "browser": 90016,
+        "renderer": 692888,
+        "GPU": 73876,
+        "network.mojom.NetworkService": 60144,
+        "audio.mojom.AudioService": 52172
+      },
+      "playing": true,
+      "drags": 2,
+      "peak_units": 5,
+      "seconds": 12.16,
+      "wave_transitions": 0
+    },
+    {
+      "pool": {
+        "bytes": 3820160,
+        "peak": 3820160,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 3,
+        "limit": 6000000
+      },
+      "name": "menu-2-natural",
+      "collect_garbage": false,
+      "heap": {
+        "usedSize": 69153796,
+        "totalSize": 75169792,
+        "embedderHeapUsedSize": 47529968,
+        "backingStorageSize": 153085223
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 11663,
+        "jsEventListeners": 839
+      },
+      "browser_processes_rss_kib": {
+        "browser": 90236,
+        "renderer": 718916,
+        "GPU": 81052,
+        "network.mojom.NetworkService": 60144,
+        "audio.mojom.AudioService": 52316
+      },
+      "playing": false
+    },
+    {
+      "pool": {
+        "bytes": 3820160,
+        "peak": 3820160,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 3,
+        "limit": 6000000
+      },
+      "name": "menu-2-after-gc",
+      "collect_garbage": true,
+      "heap": {
+        "usedSize": 68464556,
+        "totalSize": 70713344,
+        "embedderHeapUsedSize": 19364696,
+        "backingStorageSize": 150178411
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8614,
+        "jsEventListeners": 801
+      },
+      "browser_processes_rss_kib": {
+        "browser": 90236,
+        "renderer": 617144,
+        "GPU": 81052,
+        "network.mojom.NetworkService": 60144,
+        "audio.mojom.AudioService": 52316
+      },
+      "playing": false
+    },
+    {
+      "pool": {
+        "bytes": 4941056,
+        "peak": 4941056,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      },
+      "name": "match-3-mid",
+      "collect_garbage": false,
+      "heap": {
+        "usedSize": 70048604,
+        "totalSize": 75431936,
+        "embedderHeapUsedSize": 20366776,
+        "backingStorageSize": 150715788
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8542,
+        "jsEventListeners": 807
+      },
+      "browser_processes_rss_kib": {
+        "browser": 90048,
+        "renderer": 643696,
+        "GPU": 74604,
+        "network.mojom.NetworkService": 60144,
+        "audio.mojom.AudioService": 52316
+      },
+      "playing": true
+    },
+    {
+      "pool": {
+        "bytes": 4941056,
+        "peak": 4941056,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      },
+      "name": "match-3-end",
+      "collect_garbage": false,
+      "heap": {
+        "usedSize": 69458196,
+        "totalSize": 75694080,
+        "embedderHeapUsedSize": 40505616,
+        "backingStorageSize": 150470348
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8802,
+        "jsEventListeners": 857
+      },
+      "browser_processes_rss_kib": {
+        "browser": 90148,
+        "renderer": 714288,
+        "GPU": 74180,
+        "network.mojom.NetworkService": 60144,
+        "audio.mojom.AudioService": 52316
+      },
+      "playing": true,
+      "drags": 3,
+      "peak_units": 7,
+      "seconds": 12.32,
+      "wave_transitions": 0
+    },
+    {
+      "pool": {
+        "bytes": 4941056,
+        "peak": 4941056,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      },
+      "name": "menu-3-natural",
+      "collect_garbage": false,
+      "heap": {
+        "usedSize": 69568928,
+        "totalSize": 75956224,
+        "embedderHeapUsedSize": 53192288,
+        "backingStorageSize": 153269734
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 11775,
+        "jsEventListeners": 882
+      },
+      "browser_processes_rss_kib": {
+        "browser": 90132,
+        "renderer": 743032,
+        "GPU": 81272,
+        "network.mojom.NetworkService": 60144,
+        "audio.mojom.AudioService": 52316
+      },
+      "playing": false
+    },
+    {
+      "pool": {
+        "bytes": 4941056,
+        "peak": 4941056,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 4,
+        "limit": 6000000
+      },
+      "name": "menu-3-after-gc",
+      "collect_garbage": true,
+      "heap": {
+        "usedSize": 68709068,
+        "totalSize": 70713344,
+        "embedderHeapUsedSize": 19167672,
+        "backingStorageSize": 150302180
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8612,
+        "jsEventListeners": 807
+      },
+      "browser_processes_rss_kib": {
+        "browser": 90132,
+        "renderer": 636228,
+        "GPU": 81272,
+        "network.mojom.NetworkService": 60144,
+        "audio.mojom.AudioService": 52316
+      },
+      "playing": false
+    }
+  ],
+  "page_errors": []
+}
