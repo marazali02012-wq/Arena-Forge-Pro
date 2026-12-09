@@ -1,0 +1,7 @@
+# Q06 · Taş Devi, üst koridorun önünden geçerken (V317)
+
+- Exact aday SHA256: `920f72fba349517bcd3a05b316df27a75bfd439a63963397986788e96d02929c`. 740×360 ve 800×360 yalıtılmış Chromium; iki ayrı istemci ve yerel WebSocket, yazılım WebGL. Test destesinde kartlar hazır, enerji motorun kendi süresinde birikti. İki kart normal sürüklemeyle oynandı. HP, dünya konumu ve oyun saati enjekte edilmedi. 56.6 saniyede ölçüm bitti; bu tam maç değil.
+- İlk koşu yalnız özel çizim maskesini saydı; iki kart sahaya çıktı ama sayaç 0 ve kabul testi başarısız oldu. Üst koridordaki atlas arkadayken özel maske gerekmez. İkinci koşu ekran geometrisi ve gerçekleşen çizim sırasını birlikte izledi.
+- **Çizim sırası geçti:** İki istemcide 23'er örtüşme örneği; üst koridor Zincir Kıran atlası önce, orta koridor Taş Devi WebGL gövdesi sonra. Hata olayı yok. Gözlenen HP 169/303 değişmedi.
+- **Görsel kabul açık:** [İki gerçek anın yakın planı](YAKIN.webp) üstteki birimin gövdesinin önemli kısmını Taş Devi'nin sakladığını gösteriyor. Bu yanlış çizim sırası değil; minyonun nerede olduğunun okunabilirliği hâlâ yetersiz. `../P0-DEV-ARKA.md` içindeki reddedilmiş baş üstü barı geri getirme. Oyun kaynağı, denge, Play ve canlı değişmedi.
+- [Ham ölçüm](SONUC.json). Tekrar koşum: `verify-paint.py` + `paint.js`, gerçek yerel WebSocket/QA hesabı, `QA_NEIGHBOR=0 CHROMIUM=… python verify-paint.py V317.html`, port 27862. Ölçüm tasarımı yalnız test çıktısıdır.
