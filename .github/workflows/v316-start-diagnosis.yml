@@ -1,0 +1,107 @@
+name: Arena V316 exact startup diagnosis
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v316-start-diagnosis.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  old-start-diagnosis:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Retrieve and verify the original V316 HTML
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p old-build old-start-proof
+          gh run download 47939475564 -R "$GITHUB_REPOSITORY" -n ArenaForgePro-V316-grave-hit-unsigned-AAB --dir old-build
+          mapfile -d '' files < <(find old-build -type f -iname '*.aab' -print0)
+          [[ "${#files[@]}" -eq 1 ]]
+          unzip -p "${files[0]}" base/assets/www/index.html > old-build/v316.html
+          echo '28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687  old-build/v316.html' | sha256sum -c - | tee old-start-proof/source-check.txt
+      - name: Start the exact legacy game in an isolated Chromium
+        shell: bash
+        run: |
+          set -euo pipefail
+          pip install --disable-pip-version-check playwright==1.51.0
+          python -m playwright install --with-deps chromium
+          python -u - <<'PY' | tee old-start-proof/trace.log
+          import json, re, time
+          from pathlib import Path
+          from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+          from functools import partial
+          from threading import Thread
+          from playwright.sync_api import sync_playwright
+          srv=ThreadingHTTPServer(('127.0.0.1',0),partial(SimpleHTTPRequestHandler,directory='old-build'))
+          Thread(target=srv.serve_forever,daemon=True).start()
+          origin='http://127.0.0.1:'+str(srv.server_port)
+          out=Path('old-start-proof')
+          view=r"""() => {
+            const norm=t=>t.trim().replace(/\s+/g,' ').slice(0,110);
+            const sel=[...document.querySelectorAll('button,[role="button"],[data-act="guest"]')];
+            const hits=sel.map(e=>{const r=e.getBoundingClientRect(), s=getComputedStyle(e), x=r.left+r.width/2,y=r.top+r.height/2;
+              if(!r.width||!r.height||s.visibility==='hidden'||s.display==='none'||x<0||y<0||x>=innerWidth||y>=innerHeight)return null;
+              const d=document.elementFromPoint(x,y);
+              const label=norm(e.getAttribute('aria-label')||e.innerText||'');
+              if(!/Doruk|KAT 1.*SAVAŞ|SAVAŞA BAŞLA|Sonraki mod|ATLA|Misafir/i.test(label))return null;
+              return {label, center:[Math.round(x),Math.round(y)],onTop:!!d&&(e===d||e.contains(d)),blocker:d?.closest('[id]')?.id??null};
+            }).filter(Boolean);
+            const p=window.__AFP171Bridge?.getProfile?.();
+            return {hits,ftue:!!document.querySelector('#afpFtue'),mode:window.__AF39?.mode?.()??null,
+              playing:window.__AF39?.playing?.()===true, battles:p?.battles??null};
+          }"""
+          with sync_playwright() as pw:
+            browser=pw.chromium.launch(args=['--no-sandbox','--disable-dev-shm-usage'])
+            rows={}
+            for case in ('fresh-observe','tower-native-positions'):
+              errors=[]; trace=[]
+              ctx=browser.new_context(viewport={'width':800,'height':360},has_touch=True)
+              ctx.route('**/*',lambda r:r.continue_() if r.request.url.startswith(origin+'/') else r.abort())
+              p=ctx.new_page();p.on('pageerror',lambda e:errors.append(str(e)[:400]))
+              def frame(label):
+                obs=p.evaluate(view);trace.append({'stage':label,**obs})
+                p.screenshot(path=str(out/f'{case}-{label}.png'),timeout=10000)
+                return obs
+              try:
+                p.goto(origin+'/v316.html',wait_until='load',timeout=80000)
+                p.locator('button[data-act=guest]').first.tap(timeout=26000)
+                p.wait_for_timeout(2300)
+                frame('guest')
+                if case=='fresh-observe':
+                  p.wait_for_timeout(18000)
+                  obs=frame('delayed')
+                  start=next((n for n in obs['hits'] if n['onTop'] and 'AL VE SAVAŞA BAŞLA' in n['label'].upper()),None)
+                  if start:
+                    p.touchscreen.tap(*start['center'])
+                    p.wait_for_timeout(2200)
+                    frame('visible-tutorial-tap')
+                else:
+                  for index, xy in enumerate(((765,270),(260,270),(73,126)),1):
+                    p.touchscreen.tap(*xy)
+                    p.wait_for_timeout(2200)
+                    frame(f'tower-{index}')
+                  p.wait_for_timeout(13000)
+                  frame('tower-delayed')
+              except Exception as e:
+                errors.append(str(e)[:650])
+              finally:
+                rows[case]={'trace':trace,'errors':errors}
+                (out/'states.json').write_text(json.dumps(rows,ensure_ascii=False,indent=2))
+                ctx.close()
+            print(json.dumps(rows,ensure_ascii=False,indent=2))
+            assert all(x['trace'] for x in rows.values()),'No old game UI state captured'
+            browser.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v316-old-start-diagnosis
+          path: old-start-proof/
+          retention-days: 14
