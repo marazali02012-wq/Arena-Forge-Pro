@@ -1,0 +1,780 @@
+{
+  "740": {
+    "deck": {
+      "#hmdDeckSlots": {
+        "cls": "hmdDeckSlots",
+        "shape": {
+          "x": 307.1875,
+          "y": 108,
+          "w": 420.8125,
+          "h": 109
+        },
+        "style": {
+          "width": "420.812px",
+          "height": "109px",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "6px 3px 1px 12px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "56.7969px 56.7969px 56.7969px 56.8125px 56.7969px 56.7969px"
+        },
+        "tag": "DIV",
+        "alt": null,
+        "src": null,
+        "text": "2\nLVL\n1\n2\nLVL\n1\n3\nLVL\n1\n2\nLVL\n1\n2\nLVL\n1\n3\nLVL\n1\n5\nLVL\n1\n1\nLVL\n1\n3\nLVL\n1\n3\nLVL\n1\n3\nLVL\n1\n5\nLVL\n1"
+      },
+      "#battlePrepOverlay .hmdDeckSlot.filled": {
+        "cls": "hmdDeckSlot filled",
+        "shape": {
+          "x": 328.984375,
+          "y": 114,
+          "w": 37.1875,
+          "h": 46.5
+        },
+        "style": {
+          "width": "37.1875px",
+          "height": "46.5px",
+          "aspectRatio": "4 / 5",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "0px",
+          "maxWidth": "100%",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "BUTTON",
+        "alt": null,
+        "src": null,
+        "text": "2\nLVL\n1"
+      },
+      "#battlePrepOverlay .hmdDeckSlot.filled .af-minion-art": {
+        "cls": "af-minion-art af215-group-art",
+        "shape": {
+          "x": 330.984375,
+          "y": 116,
+          "w": 33.1875,
+          "h": 42.5
+        },
+        "style": {
+          "width": "33.1875px",
+          "height": "42.5px",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "0px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "SPAN",
+        "alt": null,
+        "src": null,
+        "text": ""
+      },
+      "#battlePrepOverlay .hmdDeckSlot.filled img": {
+        "cls": "",
+        "shape": {
+          "x": 469.921875,
+          "y": 119.5625,
+          "w": 34.5,
+          "h": 34.5
+        },
+        "style": {
+          "width": "34.5px",
+          "height": "34.5px",
+          "aspectRatio": "1 / 1",
+          "objectFit": "contain",
+          "objectPosition": "50% 22%",
+          "clipPath": "none",
+          "transform": "matrix(1, 0, 0, 1, -17.25, -17.25)",
+          "opacity": "1",
+          "padding": "0px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "IMG",
+        "alt": "",
+        "src": {
+          "w": 512,
+          "h": 512
+        },
+        "text": ""
+      },
+      "#battlePrepOverlay .hmdDeckSlot.filled strong": {
+        "cls": "",
+        "shape": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "style": {
+          "width": "auto",
+          "height": "auto",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "0",
+          "padding": "1.68px 2px 3px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "STRONG",
+        "alt": null,
+        "src": null,
+        "text": ""
+      },
+      "#battlePrepOverlay .hmdPoolCard": {
+        "cls": "hmdPoolCard inDeck af-deck-pool-card-align-start",
+        "shape": {
+          "x": 39,
+          "y": 254,
+          "w": 46.796875,
+          "h": 57
+        },
+        "style": {
+          "width": "46.7969px",
+          "height": "57px",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "0px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "DIV",
+        "alt": null,
+        "src": null,
+        "text": "1\nLVL\n1"
+      },
+      "#battlePrepOverlay .hmdPoolCard img": {
+        "cls": "",
+        "shape": {
+          "x": 101.8984375,
+          "y": 258.6484375,
+          "w": 46.578125,
+          "h": 46.578125
+        },
+        "style": {
+          "width": "46.5781px",
+          "height": "46.5781px",
+          "aspectRatio": "1 / 1",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "matrix(1, 0, 0, 1, -23.2891, -23.2891)",
+          "opacity": "1",
+          "padding": "0px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "IMG",
+        "alt": "",
+        "src": {
+          "w": 512,
+          "h": 512
+        },
+        "text": ""
+      }
+    },
+    "detail": {
+      "#hmdHeroDetailOverlay.open": {
+        "cls": "hmdHeroDetailOverlay afp93-detail open af-window-top",
+        "shape": {
+          "x": 0,
+          "y": 0,
+          "w": 740,
+          "h": 360
+        },
+        "style": {
+          "width": "740px",
+          "height": "360px",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "0px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "DIV",
+        "alt": null,
+        "src": null,
+        "text": "ARENA FORGE PRO\nMİNYON BİLGİSİ\n✕\n2\nSV 1\nKılıçlı Asker\nSıradan\nGRUP TOPLAMI\n⚔ SALDIRI\n23\n♥ CAN\n112\n✦ GÜÇ\n22\nEnerji 2 · 2 birlik · Saldırı aralığı 1 sn · Hız 0,08"
+      },
+      "#hmdHeroDetailOverlay .afp93-detail-portrait": {
+        "cls": "afp93-detail-portrait",
+        "shape": {
+          "x": 0,
+          "y": 36,
+          "w": 266.390625,
+          "h": 292
+        },
+        "style": {
+          "width": "266.391px",
+          "height": "292px",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "6px 9px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "DIV",
+        "alt": null,
+        "src": null,
+        "text": "2\nSV 1\nKılıçlı Asker\nSıradan"
+      },
+      "#hmdHeroDetailOverlay .afp93-artbox": {
+        "cls": "afp93-artbox",
+        "shape": {
+          "x": 9,
+          "y": 42,
+          "w": 247.390625,
+          "h": 238.765625
+        },
+        "style": {
+          "width": "247.391px",
+          "height": "238.766px",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "0px",
+          "maxWidth": "440px",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "DIV",
+        "alt": null,
+        "src": null,
+        "text": "2\nSV 1"
+      },
+      "#hmdHeroDetailOverlay .afp93-artbox img": null,
+      "#hmdHeroDetailOverlay .afp93-upgrade": {
+        "cls": "afp93-upgrade",
+        "shape": {
+          "x": 495.78125,
+          "y": 36,
+          "w": 244.1875,
+          "h": 292
+        },
+        "style": {
+          "width": "244.188px",
+          "height": "292px",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "6px 9px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "ASIDE",
+        "alt": null,
+        "src": null,
+        "text": "GELİŞTİRME\nŞİMDİ\nSV 1\n➜\nSONRA\nSV 2\n◆ MEVCUT PARÇA\n0\n◉ KREDİ\n250\nGerekli parça\n3\nGerekli kredi\n50\nSIRADAN\nGüç aşaması 0/5 · 3 Sıradan Rünü (60)\n✦ GÜÇLENDİR · 3 r"
+      },
+      "#afp93Upgrade": {
+        "cls": "afp93-upgrade-button",
+        "shape": {
+          "x": 504.78125,
+          "y": 283.4375,
+          "w": 225.1875,
+          "h": 30
+        },
+        "style": {
+          "width": "225.188px",
+          "height": "30px",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "1px 6px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "BUTTON",
+        "alt": null,
+        "src": null,
+        "text": "⬆ GELİŞTİR"
+      }
+    },
+    "card": "af37_kilicli_asker",
+    "slots": [
+      {
+        "name": "",
+        "slot": "0",
+        "art": null
+      },
+      {
+        "name": "",
+        "slot": "1",
+        "art": null
+      },
+      {
+        "name": "",
+        "slot": "2",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      },
+      {
+        "name": "",
+        "slot": "3",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      },
+      {
+        "name": "",
+        "slot": "4",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      },
+      {
+        "name": "",
+        "slot": "5",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      },
+      {
+        "name": "",
+        "slot": "6",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      },
+      {
+        "name": "",
+        "slot": "7",
+        "art": null
+      },
+      {
+        "name": "",
+        "slot": "8",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      },
+      {
+        "name": "",
+        "slot": "9",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      },
+      {
+        "name": "",
+        "slot": "10",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      },
+      {
+        "name": "",
+        "slot": "11",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      }
+    ],
+    "issues": []
+  },
+  "800": {
+    "deck": {
+      "#hmdDeckSlots": {
+        "cls": "hmdDeckSlots",
+        "shape": {
+          "x": 331.1875,
+          "y": 108,
+          "w": 456.8125,
+          "h": 109
+        },
+        "style": {
+          "width": "456.812px",
+          "height": "109px",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "6px 3px 1px 12px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "62.7969px 62.7969px 62.7969px 62.8125px 62.7969px 62.7969px"
+        },
+        "tag": "DIV",
+        "alt": null,
+        "src": null,
+        "text": "2\nLVL\n1\n2\nLVL\n1\n3\nLVL\n1\n2\nLVL\n1\n2\nLVL\n1\n3\nLVL\n1\n5\nLVL\n1\n1\nLVL\n1\n3\nLVL\n1\n3\nLVL\n1\n3\nLVL\n1\n5\nLVL\n1"
+      },
+      "#battlePrepOverlay .hmdDeckSlot.filled": {
+        "cls": "hmdDeckSlot filled",
+        "shape": {
+          "x": 355.984375,
+          "y": 114,
+          "w": 37.1875,
+          "h": 46.5
+        },
+        "style": {
+          "width": "37.1875px",
+          "height": "46.5px",
+          "aspectRatio": "4 / 5",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "0px",
+          "maxWidth": "100%",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "BUTTON",
+        "alt": null,
+        "src": null,
+        "text": "2\nLVL\n1"
+      },
+      "#battlePrepOverlay .hmdDeckSlot.filled .af-minion-art": {
+        "cls": "af-minion-art af215-group-art",
+        "shape": {
+          "x": 357.984375,
+          "y": 116,
+          "w": 33.1875,
+          "h": 42.5
+        },
+        "style": {
+          "width": "33.1875px",
+          "height": "42.5px",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "0px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "SPAN",
+        "alt": null,
+        "src": null,
+        "text": ""
+      },
+      "#battlePrepOverlay .hmdDeckSlot.filled img": {
+        "cls": "",
+        "shape": {
+          "x": 508.921875,
+          "y": 119.5625,
+          "w": 34.5,
+          "h": 34.5
+        },
+        "style": {
+          "width": "34.5px",
+          "height": "34.5px",
+          "aspectRatio": "1 / 1",
+          "objectFit": "contain",
+          "objectPosition": "50% 22%",
+          "clipPath": "none",
+          "transform": "matrix(1, 0, 0, 1, -17.25, -17.25)",
+          "opacity": "1",
+          "padding": "0px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "IMG",
+        "alt": "",
+        "src": {
+          "w": 512,
+          "h": 512
+        },
+        "text": ""
+      },
+      "#battlePrepOverlay .hmdDeckSlot.filled strong": {
+        "cls": "",
+        "shape": {
+          "x": 0,
+          "y": 0,
+          "w": 0,
+          "h": 0
+        },
+        "style": {
+          "width": "auto",
+          "height": "auto",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "0",
+          "padding": "1.68px 2px 3px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "STRONG",
+        "alt": null,
+        "src": null,
+        "text": ""
+      },
+      "#battlePrepOverlay .hmdPoolCard": {
+        "cls": "hmdPoolCard inDeck af-deck-pool-card-align-start",
+        "shape": {
+          "x": 39,
+          "y": 254,
+          "w": 46.796875,
+          "h": 57
+        },
+        "style": {
+          "width": "46.7969px",
+          "height": "57px",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "0px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "DIV",
+        "alt": null,
+        "src": null,
+        "text": "1\nLVL\n1"
+      },
+      "#battlePrepOverlay .hmdPoolCard img": {
+        "cls": "",
+        "shape": {
+          "x": 101.8984375,
+          "y": 258.6484375,
+          "w": 46.578125,
+          "h": 46.578125
+        },
+        "style": {
+          "width": "46.5781px",
+          "height": "46.5781px",
+          "aspectRatio": "1 / 1",
+          "objectFit": "contain",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "matrix(1, 0, 0, 1, -23.2891, -23.2891)",
+          "opacity": "1",
+          "padding": "0px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "IMG",
+        "alt": "",
+        "src": {
+          "w": 512,
+          "h": 512
+        },
+        "text": ""
+      }
+    },
+    "detail": {
+      "#hmdHeroDetailOverlay.open": {
+        "cls": "hmdHeroDetailOverlay afp93-detail open af-window-top",
+        "shape": {
+          "x": 0,
+          "y": 0,
+          "w": 800,
+          "h": 360
+        },
+        "style": {
+          "width": "800px",
+          "height": "360px",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "0px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "DIV",
+        "alt": null,
+        "src": null,
+        "text": "ARENA FORGE PRO\nMİNYON BİLGİSİ\n✕\n2\nSV 1\nKılıçlı Asker\nSıradan\nGRUP TOPLAMI\n⚔ SALDIRI\n23\n♥ CAN\n112\n✦ GÜÇ\n22\nEnerji 2 · 2 birlik · Saldırı aralığı 1 sn · Hız 0,08"
+      },
+      "#hmdHeroDetailOverlay .afp93-detail-portrait": {
+        "cls": "afp93-detail-portrait",
+        "shape": {
+          "x": 0,
+          "y": 36,
+          "w": 288,
+          "h": 292
+        },
+        "style": {
+          "width": "288px",
+          "height": "292px",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "6px 9px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "DIV",
+        "alt": null,
+        "src": null,
+        "text": "2\nSV 1\nKılıçlı Asker\nSıradan"
+      },
+      "#hmdHeroDetailOverlay .afp93-artbox": {
+        "cls": "afp93-artbox",
+        "shape": {
+          "x": 9,
+          "y": 42,
+          "w": 269,
+          "h": 237.296875
+        },
+        "style": {
+          "width": "269px",
+          "height": "237.297px",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "0px",
+          "maxWidth": "440px",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "DIV",
+        "alt": null,
+        "src": null,
+        "text": "2\nSV 1"
+      },
+      "#hmdHeroDetailOverlay .afp93-artbox img": null,
+      "#hmdHeroDetailOverlay .afp93-upgrade": {
+        "cls": "afp93-upgrade",
+        "shape": {
+          "x": 536,
+          "y": 36,
+          "w": 264,
+          "h": 292
+        },
+        "style": {
+          "width": "264px",
+          "height": "292px",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "6px 9px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "ASIDE",
+        "alt": null,
+        "src": null,
+        "text": "GELİŞTİRME\nŞİMDİ\nSV 1\n➜\nSONRA\nSV 2\n◆ MEVCUT PARÇA\n0\n◉ KREDİ\n250\nGerekli parça\n3\nGerekli kredi\n50\nSIRADAN\nGüç aşaması 0/5 · 3 Sıradan Rünü (60)\n✦ GÜÇLENDİR · 3 r"
+      },
+      "#afp93Upgrade": {
+        "cls": "afp93-upgrade-button",
+        "shape": {
+          "x": 545,
+          "y": 283.4375,
+          "w": 245,
+          "h": 30
+        },
+        "style": {
+          "width": "245px",
+          "height": "30px",
+          "aspectRatio": "auto",
+          "objectFit": "fill",
+          "objectPosition": "50% 50%",
+          "clipPath": "none",
+          "transform": "none",
+          "opacity": "1",
+          "padding": "1px 6px",
+          "maxWidth": "none",
+          "gridTemplateColumns": "none"
+        },
+        "tag": "BUTTON",
+        "alt": null,
+        "src": null,
+        "text": "⬆ GELİŞTİR"
+      }
+    },
+    "card": "af37_kilicli_asker",
+    "slots": [
+      {
+        "name": "",
+        "slot": "0",
+        "art": null
+      },
+      {
+        "name": "",
+        "slot": "1",
+        "art": null
+      },
+      {
+        "name": "",
+        "slot": "2",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      },
+      {
+        "name": "",
+        "slot": "3",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      },
+      {
+        "name": "",
+        "slot": "4",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      },
+      {
+        "name": "",
+        "slot": "5",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      },
+      {
+        "name": "",
+        "slot": "6",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      },
+      {
+        "name": "",
+        "slot": "7",
+        "art": null
+      },
+      {
+        "name": "",
+        "slot": "8",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      },
+      {
+        "name": "",
+        "slot": "9",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      },
+      {
+        "name": "",
+        "slot": "10",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      },
+      {
+        "name": "",
+        "slot": "11",
+        "art": "<img  alt=\"\" draggable=\"false\" loading=\"eager\" decoding=\"async\">"
+      }
+    ],
+    "issues": []
+  }
+}
