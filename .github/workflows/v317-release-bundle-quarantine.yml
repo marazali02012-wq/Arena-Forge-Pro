@@ -1,0 +1,126 @@
+name: Arena V317 release-shape bundle quarantine
+
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-release-bundle-quarantine.yml']
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  quarantine:
+    if: github.repository == 'marazali02012-wq/Arena-Forge-Pro' && github.ref == 'refs/heads/recovery/v317-full-audit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Reconstruct the byte-exact V317 game HTML
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          staging="$RUNNER_TEMP/v316-verified"
+          mkdir -p "$staging"
+          gh run download 47939475564 -R "$GITHUB_REPOSITORY" -n ArenaForgePro-V316-grave-hit-unsigned-AAB --dir "$staging"
+          mapfile -d '' bundles < <(find "$staging" -type f -iname '*.aab' -print0)
+          test "${#bundles[@]}" -eq 1
+          unzip -p "${bundles[0]}" base/assets/www/index.html > "$staging/v316.html"
+          bash qa/v317-full-audit/v317-reconstruction/rebuild.sh "$staging/v316.html" "$staging/v317.html"
+          printf '12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc  %s\n' "$staging/v317.html" | sha256sum -c -
+          python3 qa/v317-full-audit/android-current-kvm/bridge.py "$staging/v317.html" "$staging/bridge.html" qa/v317-full-audit
+          python3 qa/v317-full-audit/android-current-kvm/rebuild.py "$staging/bridge.html" "$staging/current.html" qa/v317-full-audit
+          python3 qa/v317-full-audit/android-card-fit/fit.py "$staging/current.html" "$staging/fit.html" | tee expected-fit-html.txt
+          printf '50d19f03fdf0bf6c7871ffc0eb9d38e2ae8f64da45fbf871a65d7e9d76a1478d  %s\n' "$staging/fit.html" | sha256sum -c -
+          if node qa/v317-full-audit/android-tutorial-clock/test-clock.mjs "$staging/fit.html" > clock-red.txt 2>&1; then exit 1; fi
+          grep -Fq 'first tutorial awaiting card' clock-red.txt
+          if node qa/v317-full-audit/android-tutorial-clock/test-hud.mjs "$staging/fit.html" > hud-red.txt 2>&1; then exit 1; fi
+          grep -Fq 'HUD must display the initialized training portal' hud-red.txt
+          python3 qa/v317-full-audit/android-tutorial-clock/patch.py "$staging/fit.html" "$staging/clock.html" | tee expected-fit-html.txt
+          node qa/v317-full-audit/android-tutorial-clock/test-clock.mjs "$staging/clock.html" | tee clock-green.txt
+          node qa/v317-full-audit/android-tutorial-clock/test-hud.mjs "$staging/clock.html" | tee hud-green.txt
+          printf '591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b  %s\n' "$staging/clock.html" | sha256sum -c -
+          cp --remove-destination "$staging/clock.html" app/src/main/assets/www/index.html
+          printf 'versionCode=317\n' > version.properties
+      - name: Compile an unsigned release-shape candidate locally on runner
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$(git show HEAD:version.properties)" == 'versionCode=309' ]]
+          marker="    implementation 'com.google.android.play:app-update:2.1.0'"
+          test "$(grep -Fxc "$marker" app/build.gradle)" -eq 1
+          sed -i "/app-update:2.1.0/a\    implementation 'androidx.fragment:fragment:1.2.1'" app/build.gradle
+          if grep -Eq 'setWebContentsDebuggingEnabled\(true\)|android:debuggable="true"' app/src/main/AndroidManifest.xml app/src/main/java/com/arenaforgepro/game/GameActivity.java; then exit 1; fi
+          if [[ ! -f "$ANDROID_HOME/platforms/android-36/android.jar" || ! -x "$ANDROID_HOME/build-tools/36.0.0/aapt2" ]]; then
+            sdkmanager 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools'
+          fi
+          mkdir -p release-evidence
+          printf '%s\n' "$GITHUB_SHA" > release-evidence/git-head.txt
+          git diff -- app/build.gradle version.properties > release-evidence/runner-only-inputs.diff
+          bash gradlew --no-daemon :app:dependencyInsight --dependency androidx.fragment:fragment --configuration releaseRuntimeClasspath | tee release-evidence/release-fragment.txt
+          grep -Eq '^androidx\.fragment:fragment:1\.2\.1([[:space:]]|$)' release-evidence/release-fragment.txt
+          if grep -Eq 'FAILED|Could not resolve' release-evidence/release-fragment.txt; then exit 1; fi
+          bash gradlew --no-daemon :app:bundleRelease | tee release-evidence/gradle.txt
+          test -s app/build/outputs/bundle/release/app-release.aab
+      - name: Prove bundle content with official bundletool; retain evidence only
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          export LC_ALL=C
+          apk_bundle=app/build/outputs/bundle/release/app-release.aab
+          q="$RUNNER_TEMP/bundletool"
+          mkdir -p "$q"
+          gh release download 1.18.1 -R google/bundletool -p bundletool-all-1.18.1.jar --dir "$q"
+          jar="$q/bundletool-all-1.18.1.jar"
+          gh api repos/google/bundletool/releases/tags/1.18.1 --jq '.assets[]|select(.name=="bundletool-all-1.18.1.jar").digest // empty' > "$q/digest"
+          if [[ -s "$q/digest" ]]; then read -r digest < "$q/digest"; [[ "$digest" =~ ^sha256:[abcdef0-9]{64}$ ]]; printf '%s  %s\n' "${digest#sha256:}" "$jar" | sha256sum -c -; fi
+          sha256sum "$jar" > release-evidence/bundletool.sha256
+          java -jar "$jar" validate --bundle="$apk_bundle" | tee release-evidence/bundletool-validate.txt
+          java -jar "$jar" dump manifest --bundle="$apk_bundle" --module=base > release-evidence/manifest.xml
+          jarsigner -verify "$apk_bundle" > release-evidence/signature.txt 2>&1
+          grep -qi 'jar is unsigned' release-evidence/signature.txt
+          python3 - "$apk_bundle" <<'PY'
+          import hashlib, json, pathlib, re, sys, xml.etree.ElementTree as ET, zipfile
+          out=pathlib.Path('release-evidence')
+          bundle=pathlib.Path(sys.argv[1]); sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+          ns='{http://schemas.android.com/apk/res/android}'
+          m=ET.parse(out/'manifest.xml').getroot()
+          assert m.get('package')=='com.arenaforgepro.game'
+          assert m.get(ns+'versionCode')=='317' and m.get(ns+'versionName')=='3.60.317'
+          sdk=m.find('uses-sdk')
+          assert sdk is not None and sdk.get(ns+'minSdkVersion')=='24' and sdk.get(ns+'targetSdkVersion')=='36'
+          assert m.find('application').get(ns+'debuggable','false')=='false'
+          path='base/assets/www/index.html'
+          with zipfile.ZipFile(bundle) as z:
+              names=z.namelist()
+              assert names.count(path)==1 and z.testzip() is None
+              assert not any(re.match(r'^META-INF/(?:[^/]+\.(?:SF|RSA|DSA|EC)|SIG-.*)$',n,re.I) for n in names)
+              libs=[n for n in names if re.search(r'/(?:lib|jni)/.*\.so$',n)]
+              html=hashlib.sha256(z.read(path)).hexdigest()
+              assert html==sha(pathlib.Path('app/src/main/assets/www/index.html'))=='591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b'
+          report={'candidate_only':True,'version_code_reservation':'not checked in Play','aab_sha256':sha(bundle),'bytes':bundle.stat().st_size,'html_sha256':html,'package':m.get('package'),'version_code':317,'min_sdk':24,'target_sdk':36,'unsigned':True,'native_libs':libs,'play_upload':False}
+          (out/'package.json').write_text(json.dumps(report,indent=2)+'\n')
+          print(json.dumps(report))
+          PY
+      - name: Upload validation evidence, never the release bundle
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v317-quarantine-release-evidence
+          path: release-evidence/
+          if-no-files-found: warn
+          retention-days: 14
