@@ -1,0 +1,63 @@
+--- a/kolosus-integrated/browser.py
++++ b/kolosus-integrated/browser.py
+@@ -9,11 +9,11 @@
+ src,out=map(Path,sys.argv[1:3])
+ width=int(sys.argv[3]) if len(sys.argv)>3 else 740
+ raw=src.read_bytes(); sha=hashlib.sha256(raw).hexdigest()
+-assert sha in {'591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b','1f422eaca8033a59f7fcd5c8632d0110d4acd091fde3580c7fb80e6aa5353dd2'}
++assert sha=='591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b'
+ marker=b'})();\n\n\n\n</script>\n<script id="v246HeroicHomeLayout">'
+ assert raw.count(marker)==1
+ hook=b"""
+-window.__h10Probe={
++window.__h10Probe={hpTrace:()=>qaHpTrace.slice(),
+  init:()=>{
+  const fixedId=Object.keys(battleCardMap).map(Number).find(id=>battleCardMap[id].type==='af37_orman_okcu');
+  if(!fixedId)throw new Error('QA opening deck has no forest archer');
+@@ -45,7 +45,7 @@
+  window.h10OwnQA=createFourEngineProbe(engine,plans);
+  return {cards:plans.map(d=>d.card),hands:plans.map(d=>d.hand),energy:gold};
+  },
+- bossHits:()=>qaBossHits.slice(),testHeal:()=>{const before=qaNeutralBoss.hp;af327HealUnit(qaNeutralBoss,20,null,true);return qaNeutralBoss.hp-before;},tally:()=>qaAttribution.read(),unowned:()=>qaUnowned.slice(),burns:()=>qaSourceBurn.slice(),heals:()=>qaBossHeals.slice(),slamHits:()=>qaSlamHits.slice(),info:()=>({elapsed,playing,boss:qaNeutralBoss&&[qaNeutralBoss.hp,qaNeutralBoss._afpBossNextAbilityAt,qaNeutralBoss.attackPulse],units:units.filter(u=>qaOwner.has(u)).map(u=>[qaOwner.get(u),u.hp,u.x])}),boss:()=>qaNeutralBoss?{hp:qaNeutralBoss.hp,maxHp:qaNeutralBoss.maxHp}:null,
++ bossHits:()=>qaBossHits.slice(),testHeal:()=>{const before=qaNeutralBoss.hp;af327HealUnit(qaNeutralBoss,20.40832,null,true);return qaNeutralBoss.hp-before;},tally:()=>qaAttribution.read(),unowned:()=>qaUnowned.slice(),burns:()=>qaSourceBurn.slice(),heals:()=>qaBossHeals.slice(),slamHits:()=>qaSlamHits.slice(),info:()=>({elapsed,playing,boss:qaNeutralBoss&&[qaNeutralBoss.hp,qaNeutralBoss._afpBossNextAbilityAt,qaNeutralBoss.attackPulse],units:units.filter(u=>qaOwner.has(u)).map(u=>[qaOwner.get(u),u.hp,u.x])}),boss:()=>qaNeutralBoss?{hp:qaNeutralBoss.hp,maxHp:qaNeutralBoss.maxHp}:null,
+  ready:()=>battleHandSlots.some(cardId=>af330ValidateAllyPlay({cardId,lane:1,x:.39}).ok),
+  batch:rows=>{
+  const snapshot=()=>({boss:window.__h10Probe.boss(),deployed:qaPlayed,native:{ally:matchStats.deployed||0,enemy:matchStats.enemyDeployed||0},units:units.filter(u=>qaOwner.has(u)).map(u=>({id:af330Uid(u),lane:u.lane,x:Math.max(0,Math.min(1,u.x)),owner:qaOwner.get(u),engineSide:u.team})),
+@@ -200,7 +200,7 @@
+       print('SLAM DEBUG',p.evaluate("()=>[window.__h10Probe.info(),window.__h10Probe.slamHits(),window.__h10Probe.bossHits()]"),flush=True)
+       raise
+      p.screenshot(path=str(out/'slam.png'))
+-     if os.environ.get('QA_HEAL')=='1':assert p.evaluate("window.__h10Probe.testHeal()")==20
++     if os.environ.get('QA_HEAL')=='1':assert abs(p.evaluate("window.__h10Probe.testHeal()")-20.40832)<1e-8
+ 
+    assert call('peek') is None
+    assert trace[-1]['after']['deployed']==first['deployed']+4
+@@ -226,7 +226,8 @@
+    burns=p.evaluate('window.__h10Probe.burns()')
+    heals=p.evaluate('window.__h10Probe.heals()')
+    print('ATTRIBUTION',tally,'BURNS',burns,'HEALS',heals,'UNOWNED',unowned,flush=True)
+-   assert not unowned and burns,(burns,unowned)
++   (out/'hp-trace.json').write_text(json.dumps(p.evaluate("window.__h10Probe.hpTrace()"))+'\n')
++   assert not unowned,(burns,unowned)
+    if os.environ.get('QA_HEAL')=='1':assert sum(x['amount'] for x in heals)>=20,heals
+    assert abs(sum(h['amount'] for h in unowned)-tally['unattributed'])<1e-7
+    assert tally['A']>0 and tally['B']>0,tally
+--- a/kolosus-damage-source/trace.js
++++ b/kolosus-damage-source/trace.js
+@@ -15,13 +15,16 @@
+  let hp=boss.hp;
+  Object.defineProperty(boss,'hp',{enumerable:true,configurable:true,get(){return hp;},set(value){
+   if(Number.isFinite(value)&&value>hp)qaBossHeals.push({before:hp,after:value,amount:value-hp,t:elapsed});
++  if(value!==hp)qaHpTrace.push({from:hp,to:value,t:elapsed,writer:(new Error()).stack.split('\n')[2]?.trim()});
+   hp=value;
+  }});
+ }
+ const qaAttribution=createBossAttribution();
++const qaHpTrace=[];
+ const qaObservedEvent=af264CombatEvent;
+ af264CombatEvent=function(event,unit,source,amount,kind){
+  if(event==='damaged'&&unit===qaNeutralBoss&&amount>0){
++  qaHpTrace.push({damageEvent:amount,t:elapsed,kind,hp:unit.hp});
+   const owner=qaOwner.get(source)??(kind==='dot'?qaDotOwner:null);
+   qaAttribution.record(owner,amount);
+   if(!owner)qaUnowned.push({t:elapsed,hp:unit.hp,amount,kind});

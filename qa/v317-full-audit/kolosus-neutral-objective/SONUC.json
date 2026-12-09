@@ -1,0 +1,2148 @@
+{
+  "red": {
+    "log": "ATTRIBUTION {'A': 176, 'B': 180, 'unattributed': 0, 'bySeat': [125, 169, 51, 11], 'total': 356} BURNS [{'seat': 1, 'team': 'A', 't': 7.53020000000008, 'hp': 100, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 8.030300000000084, 'hp': 107, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 8.546900000000079, 'hp': 106, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 9.063500000000072, 'hp': 93, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 9.14690000000007, 'hp': 81, 'amount': 1}] HEALS [{'before': 88, 'after': 108.40832, 'amount': 20.408320000000003, 't': 7.730200000000081}] UNOWNED []\nTraceback (most recent call last):\n  File \"/workspace/shared/afp-b04/v317-final-kolosus-qa/trace/kolosus-integrated/browser-fraction.py\", line 234, in <module>\n    assert abs(tally['total']-first['boss']['hp']-sum(h['amount'] for h in heals))<1e-7,(tally,first['boss'])\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ({'A': 176, 'B': 180, 'unattributed': 0, 'bySeat': [125, 169, 51, 11], 'total': 356}, {'hp': 336, 'maxHp': 336})\n",
+    "hp": [
+      {
+        "from": 336,
+        "to": 324,
+        "t": 2.213800000000044,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 2.213800000000044,
+        "kind": "hit",
+        "hp": 324
+      },
+      {
+        "from": 324,
+        "to": 312,
+        "t": 2.4471000000000442,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 2.4471000000000442,
+        "kind": "hit",
+        "hp": 312
+      },
+      {
+        "from": 312,
+        "to": 301,
+        "t": 3.2804000000000424,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 3.2804000000000424,
+        "kind": "hit",
+        "hp": 301
+      },
+      {
+        "from": 301,
+        "to": 293,
+        "t": 3.363800000000042,
+        "writer": "at af327DealDamage (http://127.0.0.1:42373/:22582:28)"
+      },
+      {
+        "damageEvent": 8,
+        "t": 3.363800000000042,
+        "kind": "af285Physical",
+        "hp": 293
+      },
+      {
+        "from": 293,
+        "to": 285,
+        "t": 3.363800000000042,
+        "writer": "at af327DealDamage (http://127.0.0.1:42373/:22582:28)"
+      },
+      {
+        "damageEvent": 8,
+        "t": 3.363800000000042,
+        "kind": "af285Physical",
+        "hp": 285
+      },
+      {
+        "from": 285,
+        "to": 273,
+        "t": 3.447100000000041,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 3.447100000000041,
+        "kind": "hit",
+        "hp": 273
+      },
+      {
+        "from": 273,
+        "to": 261,
+        "t": 3.9138000000000415,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 3.9138000000000415,
+        "kind": "hit",
+        "hp": 261
+      },
+      {
+        "from": 261,
+        "to": 250,
+        "t": 3.9470000000000423,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 3.9470000000000423,
+        "kind": "hit",
+        "hp": 250
+      },
+      {
+        "from": 250,
+        "to": 239,
+        "t": 4.330400000000045,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 4.330400000000045,
+        "kind": "hit",
+        "hp": 239
+      },
+      {
+        "from": 239,
+        "to": 227,
+        "t": 4.497100000000046,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 4.497100000000046,
+        "kind": "hit",
+        "hp": 227
+      },
+      {
+        "from": 227,
+        "to": 215,
+        "t": 4.963600000000052,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 4.963600000000052,
+        "kind": "hit",
+        "hp": 215
+      },
+      {
+        "from": 215,
+        "to": 204,
+        "t": 4.997000000000054,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 4.997000000000054,
+        "kind": "hit",
+        "hp": 204
+      },
+      {
+        "from": 204,
+        "to": 193,
+        "t": 5.380300000000058,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 5.380300000000058,
+        "kind": "hit",
+        "hp": 193
+      },
+      {
+        "from": 193,
+        "to": 181,
+        "t": 5.5469000000000594,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 5.5469000000000594,
+        "kind": "hit",
+        "hp": 181
+      },
+      {
+        "from": 181,
+        "to": 169,
+        "t": 6.013600000000064,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 6.013600000000064,
+        "kind": "hit",
+        "hp": 169
+      },
+      {
+        "from": 169,
+        "to": 158,
+        "t": 6.046900000000066,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 6.046900000000066,
+        "kind": "hit",
+        "hp": 158
+      },
+      {
+        "from": 158,
+        "to": 147,
+        "t": 6.430300000000071,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 6.430300000000071,
+        "kind": "hit",
+        "hp": 147
+      },
+      {
+        "from": 147,
+        "to": 135,
+        "t": 6.5969000000000735,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 6.5969000000000735,
+        "kind": "hit",
+        "hp": 135
+      },
+      {
+        "from": 135,
+        "to": 123,
+        "t": 7.130200000000077,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 7.130200000000077,
+        "kind": "hit",
+        "hp": 123
+      },
+      {
+        "from": 123,
+        "to": 112,
+        "t": 7.130200000000077,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 7.130200000000077,
+        "kind": "hit",
+        "hp": 112
+      },
+      {
+        "from": 112,
+        "to": 101,
+        "t": 7.49690000000008,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 7.49690000000008,
+        "kind": "hit",
+        "hp": 101
+      },
+      {
+        "from": 101,
+        "to": 100,
+        "t": 7.53020000000008,
+        "writer": "at af327DealDamage (http://127.0.0.1:42373/:22582:28)"
+      },
+      {
+        "damageEvent": 1,
+        "t": 7.53020000000008,
+        "kind": "dot",
+        "hp": 100
+      },
+      {
+        "from": 100,
+        "to": 88,
+        "t": 7.64690000000008,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 7.64690000000008,
+        "kind": "hit",
+        "hp": 88
+      },
+      {
+        "from": 88,
+        "to": 108.40832,
+        "t": 7.730200000000081,
+        "writer": "at af327HealUnit (http://127.0.0.1:42373/:22605:24)"
+      },
+      {
+        "from": 108.40832,
+        "to": 108,
+        "t": 7.746900000000082,
+        "writer": "at syncLinkedObjective (http://127.0.0.1:42373/:47193:17)"
+      },
+      {
+        "from": 108,
+        "to": 107,
+        "t": 8.030300000000084,
+        "writer": "at af327DealDamage (http://127.0.0.1:42373/:22582:28)"
+      },
+      {
+        "damageEvent": 1,
+        "t": 8.030300000000084,
+        "kind": "dot",
+        "hp": 107
+      },
+      {
+        "from": 107,
+        "to": 106,
+        "t": 8.546900000000079,
+        "writer": "at af327DealDamage (http://127.0.0.1:42373/:22582:28)"
+      },
+      {
+        "damageEvent": 1,
+        "t": 8.546900000000079,
+        "kind": "dot",
+        "hp": 106
+      },
+      {
+        "from": 106,
+        "to": 94,
+        "t": 8.846800000000075,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 8.846800000000075,
+        "kind": "hit",
+        "hp": 94
+      },
+      {
+        "from": 94,
+        "to": 93,
+        "t": 9.063500000000072,
+        "writer": "at af327DealDamage (http://127.0.0.1:42373/:22582:28)"
+      },
+      {
+        "damageEvent": 1,
+        "t": 9.063500000000072,
+        "kind": "dot",
+        "hp": 93
+      },
+      {
+        "from": 93,
+        "to": 82,
+        "t": 9.13020000000007,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 9.13020000000007,
+        "kind": "hit",
+        "hp": 82
+      },
+      {
+        "from": 82,
+        "to": 81,
+        "t": 9.14690000000007,
+        "writer": "at af327DealDamage (http://127.0.0.1:42373/:22582:28)"
+      },
+      {
+        "damageEvent": 1,
+        "t": 9.14690000000007,
+        "kind": "dot",
+        "hp": 81
+      },
+      {
+        "from": 81,
+        "to": 69,
+        "t": 9.463500000000066,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 9.463500000000066,
+        "kind": "hit",
+        "hp": 69
+      },
+      {
+        "from": 69,
+        "to": 61,
+        "t": 9.930200000000058,
+        "writer": "at af327DealDamage (http://127.0.0.1:42373/:22582:28)"
+      },
+      {
+        "damageEvent": 8,
+        "t": 9.930200000000058,
+        "kind": "af285Physical",
+        "hp": 61
+      },
+      {
+        "from": 61,
+        "to": 53,
+        "t": 9.930200000000058,
+        "writer": "at af327DealDamage (http://127.0.0.1:42373/:22582:28)"
+      },
+      {
+        "damageEvent": 8,
+        "t": 9.930200000000058,
+        "kind": "af285Physical",
+        "hp": 53
+      },
+      {
+        "from": 53,
+        "to": 42,
+        "t": 10.113400000000057,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 10.113400000000057,
+        "kind": "hit",
+        "hp": 42
+      },
+      {
+        "from": 42,
+        "to": 31,
+        "t": 10.180100000000055,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 10.180100000000055,
+        "kind": "hit",
+        "hp": 31
+      },
+      {
+        "from": 31,
+        "to": 19,
+        "t": 10.480100000000048,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 10.480100000000048,
+        "kind": "hit",
+        "hp": 19
+      },
+      {
+        "from": 19,
+        "to": 8,
+        "t": 10.480100000000048,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 10.480100000000048,
+        "kind": "hit",
+        "hp": 8
+      },
+      {
+        "from": 8,
+        "to": 0,
+        "t": 10.513400000000049,
+        "writer": "at af323ApplyHit (http://127.0.0.1:42373/:21279:12)"
+      },
+      {
+        "damageEvent": 8,
+        "t": 10.513400000000049,
+        "kind": "hit",
+        "hp": 0
+      }
+    ]
+  },
+  "green": {
+    "740": {
+      "health": [
+        {
+          "from": 336,
+          "to": 324,
+          "t": 2.348000000000046,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 2.348000000000046,
+          "kind": "hit",
+          "hp": 324
+        },
+        {
+          "from": 324,
+          "to": 312,
+          "t": 2.5980000000000456,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 2.5980000000000456,
+          "kind": "hit",
+          "hp": 312
+        },
+        {
+          "from": 312,
+          "to": 311,
+          "t": 2.8313000000000454,
+          "writer": "at af327DealDamage (http://127.0.0.1:46025/:22582:28)"
+        },
+        {
+          "damageEvent": 1,
+          "t": 2.8313000000000454,
+          "kind": "dot",
+          "hp": 311
+        },
+        {
+          "from": 311,
+          "to": 310,
+          "t": 3.331300000000044,
+          "writer": "at af327DealDamage (http://127.0.0.1:46025/:22582:28)"
+        },
+        {
+          "damageEvent": 1,
+          "t": 3.331300000000044,
+          "kind": "dot",
+          "hp": 310
+        },
+        {
+          "from": 310,
+          "to": 299,
+          "t": 3.4813000000000436,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 3.4813000000000436,
+          "kind": "hit",
+          "hp": 299
+        },
+        {
+          "from": 299,
+          "to": 291,
+          "t": 3.564700000000043,
+          "writer": "at af327DealDamage (http://127.0.0.1:46025/:22582:28)"
+        },
+        {
+          "damageEvent": 8,
+          "t": 3.564700000000043,
+          "kind": "af285Physical",
+          "hp": 291
+        },
+        {
+          "from": 291,
+          "to": 283,
+          "t": 3.564700000000043,
+          "writer": "at af327DealDamage (http://127.0.0.1:46025/:22582:28)"
+        },
+        {
+          "damageEvent": 8,
+          "t": 3.564700000000043,
+          "kind": "af285Physical",
+          "hp": 283
+        },
+        {
+          "from": 283,
+          "to": 271,
+          "t": 3.6480000000000437,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 3.6480000000000437,
+          "kind": "hit",
+          "hp": 271
+        },
+        {
+          "from": 271,
+          "to": 270,
+          "t": 3.8313000000000423,
+          "writer": "at af327DealDamage (http://127.0.0.1:46025/:22582:28)"
+        },
+        {
+          "damageEvent": 1,
+          "t": 3.8313000000000423,
+          "kind": "dot",
+          "hp": 270
+        },
+        {
+          "from": 270,
+          "to": 258,
+          "t": 4.114600000000042,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 4.114600000000042,
+          "kind": "hit",
+          "hp": 258
+        },
+        {
+          "from": 258,
+          "to": 247,
+          "t": 4.114600000000042,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 4.114600000000042,
+          "kind": "hit",
+          "hp": 247
+        },
+        {
+          "from": 247,
+          "to": 246,
+          "t": 4.331300000000045,
+          "writer": "at af327DealDamage (http://127.0.0.1:46025/:22582:28)"
+        },
+        {
+          "damageEvent": 1,
+          "t": 4.331300000000045,
+          "kind": "dot",
+          "hp": 246
+        },
+        {
+          "from": 246,
+          "to": 235,
+          "t": 4.531300000000046,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 4.531300000000046,
+          "kind": "hit",
+          "hp": 235
+        },
+        {
+          "from": 235,
+          "to": 223,
+          "t": 4.698000000000048,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 4.698000000000048,
+          "kind": "hit",
+          "hp": 223
+        },
+        {
+          "from": 223,
+          "to": 211,
+          "t": 5.16460000000005,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 5.16460000000005,
+          "kind": "hit",
+          "hp": 211
+        },
+        {
+          "from": 211,
+          "to": 200,
+          "t": 5.16460000000005,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 5.16460000000005,
+          "kind": "hit",
+          "hp": 200
+        },
+        {
+          "from": 200,
+          "to": 189,
+          "t": 5.581200000000054,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 5.581200000000054,
+          "kind": "hit",
+          "hp": 189
+        },
+        {
+          "from": 189,
+          "to": 177,
+          "t": 5.747900000000056,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 5.747900000000056,
+          "kind": "hit",
+          "hp": 177
+        },
+        {
+          "from": 177,
+          "to": 165,
+          "t": 6.214500000000061,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 6.214500000000061,
+          "kind": "hit",
+          "hp": 165
+        },
+        {
+          "from": 165,
+          "to": 154,
+          "t": 6.214500000000061,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 6.214500000000061,
+          "kind": "hit",
+          "hp": 154
+        },
+        {
+          "from": 154,
+          "to": 143,
+          "t": 6.6312000000000655,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 6.6312000000000655,
+          "kind": "hit",
+          "hp": 143
+        },
+        {
+          "from": 143,
+          "to": 142,
+          "t": 6.697900000000067,
+          "writer": "at af327DealDamage (http://127.0.0.1:46025/:22582:28)"
+        },
+        {
+          "damageEvent": 1,
+          "t": 6.697900000000067,
+          "kind": "dot",
+          "hp": 142
+        },
+        {
+          "from": 142,
+          "to": 130,
+          "t": 6.814600000000066,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 6.814600000000066,
+          "kind": "hit",
+          "hp": 130
+        },
+        {
+          "from": 130,
+          "to": 129,
+          "t": 7.214500000000071,
+          "writer": "at af327DealDamage (http://127.0.0.1:46025/:22582:28)"
+        },
+        {
+          "damageEvent": 1,
+          "t": 7.214500000000071,
+          "kind": "dot",
+          "hp": 129
+        },
+        {
+          "from": 129,
+          "to": 118,
+          "t": 7.264500000000072,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 7.264500000000072,
+          "kind": "hit",
+          "hp": 118
+        },
+        {
+          "from": 118,
+          "to": 138.40832,
+          "t": 7.664500000000076,
+          "writer": "at af327HealUnit (http://127.0.0.1:46025/:22605:24)"
+        },
+        {
+          "from": 138.40832,
+          "to": 127.40832,
+          "t": 7.681200000000075,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 7.681200000000075,
+          "kind": "hit",
+          "hp": 127.40832
+        },
+        {
+          "from": 127.40832,
+          "to": 126.40832,
+          "t": 7.7145000000000765,
+          "writer": "at af327DealDamage (http://127.0.0.1:46025/:22582:28)"
+        },
+        {
+          "damageEvent": 1,
+          "t": 7.7145000000000765,
+          "kind": "dot",
+          "hp": 126.40832
+        },
+        {
+          "from": 126.40832,
+          "to": 125.40832,
+          "t": 8.214500000000077,
+          "writer": "at af327DealDamage (http://127.0.0.1:46025/:22582:28)"
+        },
+        {
+          "damageEvent": 1,
+          "t": 8.214500000000077,
+          "kind": "dot",
+          "hp": 125.40832
+        },
+        {
+          "from": 125.40832,
+          "to": 113.40832,
+          "t": 8.931100000000065,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 8.931100000000065,
+          "kind": "hit",
+          "hp": 113.40832
+        },
+        {
+          "from": 113.40832,
+          "to": 102.40832,
+          "t": 9.13110000000006,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 9.13110000000006,
+          "kind": "hit",
+          "hp": 102.40832
+        },
+        {
+          "from": 102.40832,
+          "to": 90.40832,
+          "t": 9.297700000000058,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 9.297700000000058,
+          "kind": "hit",
+          "hp": 90.40832
+        },
+        {
+          "from": 90.40832,
+          "to": 82.40832,
+          "t": 9.447700000000054,
+          "writer": "at af327DealDamage (http://127.0.0.1:46025/:22582:28)"
+        },
+        {
+          "damageEvent": 8,
+          "t": 9.447700000000054,
+          "kind": "af285Physical",
+          "hp": 82.40832
+        },
+        {
+          "from": 82.40832,
+          "to": 70.40832,
+          "t": 9.481100000000053,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 9.481100000000053,
+          "kind": "hit",
+          "hp": 70.40832
+        },
+        {
+          "from": 70.40832,
+          "to": 62.40832,
+          "t": 9.847700000000046,
+          "writer": "at af327DealDamage (http://127.0.0.1:46025/:22582:28)"
+        },
+        {
+          "damageEvent": 8,
+          "t": 9.847700000000046,
+          "kind": "af285Physical",
+          "hp": 62.40832
+        },
+        {
+          "from": 62.40832,
+          "to": 54.40832,
+          "t": 9.847700000000046,
+          "writer": "at af327DealDamage (http://127.0.0.1:46025/:22582:28)"
+        },
+        {
+          "damageEvent": 8,
+          "t": 9.847700000000046,
+          "kind": "af285Physical",
+          "hp": 54.40832
+        },
+        {
+          "from": 54.40832,
+          "to": 43.40832,
+          "t": 9.981100000000042,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 9.981100000000042,
+          "kind": "hit",
+          "hp": 43.40832
+        },
+        {
+          "from": 43.40832,
+          "to": 32.40832,
+          "t": 10.097700000000042,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 10.097700000000042,
+          "kind": "hit",
+          "hp": 32.40832
+        },
+        {
+          "from": 32.40832,
+          "to": 21.408320000000003,
+          "t": 10.181000000000044,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 10.181000000000044,
+          "kind": "hit",
+          "hp": 21.408320000000003
+        },
+        {
+          "from": 21.408320000000003,
+          "to": 9.408320000000003,
+          "t": 10.34770000000004,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 10.34770000000004,
+          "kind": "hit",
+          "hp": 9.408320000000003
+        },
+        {
+          "from": 9.408320000000003,
+          "to": 0,
+          "t": 10.381000000000041,
+          "writer": "at af323ApplyHit (http://127.0.0.1:46025/:21279:12)"
+        },
+        {
+          "damageEvent": 9.408320000000003,
+          "t": 10.381000000000041,
+          "kind": "hit",
+          "hp": 0
+        }
+      ],
+      "coverage": {
+        "width": 740,
+        "sha256": "591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b",
+        "views": 4,
+        "sharedFieldRevisions": 8,
+        "reconnectRevision": 4,
+        "reconnectWhilePending": true,
+        "privateHUD": true,
+        "namedPrivateHands": [
+          [
+            2,
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            12,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            11,
+            4,
+            5,
+            6,
+            7
+          ]
+        ],
+        "privateArcherIds": [
+          2,
+          1,
+          12,
+          11
+        ],
+        "uiPlays": 4,
+        "finish": {
+          "eventId": "boss_defeated:7",
+          "kind": "boss_defeated",
+          "atRevision": 7,
+          "receipt": {
+            "match": "qa-browser-740",
+            "event_id": "boss_defeated:7",
+            "revision": 7,
+            "engine_sha256": "591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b",
+            "boss_initial_hp": 336,
+            "boss_healed": 20.408320000000003,
+            "unattributed": 0,
+            "team_damage": {
+              "A": 172.40832,
+              "B": 184
+            },
+            "seats": [
+              {
+                "seat": 1,
+                "team": "A",
+                "damage": 135
+              },
+              {
+                "seat": 2,
+                "team": "B",
+                "damage": 149
+              },
+              {
+                "seat": 3,
+                "team": "A",
+                "damage": 37.40832
+              },
+              {
+                "seat": 4,
+                "team": "B",
+                "damage": 35
+              }
+            ]
+          }
+        },
+        "allDisplayedOnce": true,
+        "finishedReconnect": true,
+        "finalHP": 0,
+        "tally": {
+          "A": 172.40832,
+          "B": 184,
+          "unattributed": 0,
+          "bySeat": [
+            135,
+            149,
+            37.40832,
+            35
+          ],
+          "total": 356.40832
+        },
+        "unowned": [],
+        "ruulBurn": [
+          {
+            "seat": 1,
+            "team": "A",
+            "t": 2.8313000000000454,
+            "hp": 311,
+            "amount": 1
+          },
+          {
+            "seat": 1,
+            "team": "A",
+            "t": 3.331300000000044,
+            "hp": 310,
+            "amount": 1
+          },
+          {
+            "seat": 1,
+            "team": "A",
+            "t": 3.8313000000000423,
+            "hp": 270,
+            "amount": 1
+          },
+          {
+            "seat": 1,
+            "team": "A",
+            "t": 4.331300000000045,
+            "hp": 246,
+            "amount": 1
+          },
+          {
+            "seat": 1,
+            "team": "A",
+            "t": 6.697900000000067,
+            "hp": 142,
+            "amount": 1
+          },
+          {
+            "seat": 1,
+            "team": "A",
+            "t": 7.214500000000071,
+            "hp": 129,
+            "amount": 1
+          },
+          {
+            "seat": 1,
+            "team": "A",
+            "t": 7.7145000000000765,
+            "hp": 126.40832,
+            "amount": 1
+          },
+          {
+            "seat": 1,
+            "team": "A",
+            "t": 8.214500000000077,
+            "hp": 125.40832,
+            "amount": 1
+          }
+        ],
+        "heals": [
+          {
+            "before": 118,
+            "after": 138.40832,
+            "amount": 20.408320000000003,
+            "t": 7.664500000000076
+          }
+        ],
+        "controlledHeal": true,
+        "committedRows": 1,
+        "seatReceipts": 4,
+        "reopenedReceipt": true,
+        "bossBefore": {
+          "hp": 336,
+          "maxHp": 336
+        },
+        "bossAfter": {
+          "hp": 125.40832,
+          "maxHp": 336
+        },
+        "hits": [
+          {
+            "team": "A",
+            "seat": 1,
+            "before": 336,
+            "hp": 324,
+            "loss": 12
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 324,
+            "hp": 312,
+            "loss": 12
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 310,
+            "hp": 299,
+            "loss": 11
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 283,
+            "hp": 271,
+            "loss": 12
+          },
+          {
+            "team": "A",
+            "seat": 1,
+            "before": 270,
+            "hp": 258,
+            "loss": 12
+          },
+          {
+            "team": "A",
+            "seat": 1,
+            "before": 258,
+            "hp": 247,
+            "loss": 11
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 246,
+            "hp": 235,
+            "loss": 11
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 235,
+            "hp": 223,
+            "loss": 12
+          },
+          {
+            "team": "A",
+            "seat": 1,
+            "before": 223,
+            "hp": 211,
+            "loss": 12
+          },
+          {
+            "team": "A",
+            "seat": 1,
+            "before": 211,
+            "hp": 200,
+            "loss": 11
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 200,
+            "hp": 189,
+            "loss": 11
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 189,
+            "hp": 177,
+            "loss": 12
+          },
+          {
+            "team": "A",
+            "seat": 1,
+            "before": 177,
+            "hp": 165,
+            "loss": 12
+          },
+          {
+            "team": "A",
+            "seat": 1,
+            "before": 165,
+            "hp": 154,
+            "loss": 11
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 154,
+            "hp": 143,
+            "loss": 11
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 142,
+            "hp": 130,
+            "loss": 12
+          },
+          {
+            "team": "A",
+            "seat": 1,
+            "before": 129,
+            "hp": 118,
+            "loss": 11
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 138.40832,
+            "hp": 127.40832,
+            "loss": 11
+          }
+        ],
+        "slam": [
+          {
+            "t": 7.531100000000073,
+            "team": "A",
+            "seat": 1,
+            "lane": 1,
+            "before": 40,
+            "after": 14,
+            "damage": 26,
+            "visibleAttack": true
+          },
+          {
+            "t": 7.531100000000073,
+            "team": "B",
+            "seat": 2,
+            "lane": 1,
+            "before": 40,
+            "after": 14,
+            "damage": 26,
+            "visibleAttack": true
+          },
+          {
+            "t": 7.531100000000073,
+            "team": "B",
+            "seat": 2,
+            "lane": 1,
+            "before": 41,
+            "after": 15,
+            "damage": 26,
+            "visibleAttack": true
+          }
+        ],
+        "units": 7,
+        "pageErrors": []
+      },
+      "log": "ATTRIBUTION {'A': 172.40832, 'B': 184, 'unattributed': 0, 'bySeat': [135, 149, 37.40832, 35], 'total': 356.40832} BURNS [{'seat': 1, 'team': 'A', 't': 2.8313000000000454, 'hp': 311, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 3.331300000000044, 'hp': 310, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 3.8313000000000423, 'hp': 270, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 4.331300000000045, 'hp': 246, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 6.697900000000067, 'hp': 142, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 7.214500000000071, 'hp': 129, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 7.7145000000000765, 'hp': 126.40832, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 8.214500000000077, 'hp': 125.40832, 'amount': 1}] HEALS [{'before': 118, 'after': 138.40832, 'amount': 20.408320000000003, 't': 7.664500000000076}] UNOWNED []\n[frame commit rejected] receipt store did not commit\nROLLBACK PASS: four live clients, prior frame, zero partial rows\n740 PASS {'cards': [2, 1, 12, 11], 'hands': [[2, 1, 3, 4, 5], [1, 3, 4, 5, 6], [12, 3, 4, 5, 6], [11, 4, 5, 6, 7]], 'energy': 2} four different named hands entered real boss, slam, one durable finish\n"
+    },
+    "800": {
+      "health": [
+        {
+          "from": 336,
+          "to": 324,
+          "t": 2.313000000000046,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 2.313000000000046,
+          "kind": "hit",
+          "hp": 324
+        },
+        {
+          "from": 324,
+          "to": 312,
+          "t": 2.563000000000045,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 2.563000000000045,
+          "kind": "hit",
+          "hp": 312
+        },
+        {
+          "from": 312,
+          "to": 301,
+          "t": 3.4463000000000426,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 3.4463000000000426,
+          "kind": "hit",
+          "hp": 301
+        },
+        {
+          "from": 301,
+          "to": 293,
+          "t": 3.563000000000043,
+          "writer": "at af327DealDamage (http://127.0.0.1:43741/:22582:28)"
+        },
+        {
+          "damageEvent": 8,
+          "t": 3.563000000000043,
+          "kind": "af285Physical",
+          "hp": 293
+        },
+        {
+          "from": 293,
+          "to": 285,
+          "t": 3.563000000000043,
+          "writer": "at af327DealDamage (http://127.0.0.1:43741/:22582:28)"
+        },
+        {
+          "damageEvent": 8,
+          "t": 3.563000000000043,
+          "kind": "af285Physical",
+          "hp": 285
+        },
+        {
+          "from": 285,
+          "to": 273,
+          "t": 3.6130000000000426,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 3.6130000000000426,
+          "kind": "hit",
+          "hp": 273
+        },
+        {
+          "from": 273,
+          "to": 261,
+          "t": 4.113000000000043,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 4.113000000000043,
+          "kind": "hit",
+          "hp": 261
+        },
+        {
+          "from": 261,
+          "to": 250,
+          "t": 4.113000000000043,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 4.113000000000043,
+          "kind": "hit",
+          "hp": 250
+        },
+        {
+          "from": 250,
+          "to": 239,
+          "t": 4.496300000000047,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 4.496300000000047,
+          "kind": "hit",
+          "hp": 239
+        },
+        {
+          "from": 239,
+          "to": 238,
+          "t": 4.596300000000048,
+          "writer": "at af327DealDamage (http://127.0.0.1:43741/:22582:28)"
+        },
+        {
+          "damageEvent": 1,
+          "t": 4.596300000000048,
+          "kind": "dot",
+          "hp": 238
+        },
+        {
+          "from": 238,
+          "to": 226,
+          "t": 4.662900000000049,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 4.662900000000049,
+          "kind": "hit",
+          "hp": 226
+        },
+        {
+          "from": 226,
+          "to": 225,
+          "t": 5.096300000000054,
+          "writer": "at af327DealDamage (http://127.0.0.1:43741/:22582:28)"
+        },
+        {
+          "damageEvent": 1,
+          "t": 5.096300000000054,
+          "kind": "dot",
+          "hp": 225
+        },
+        {
+          "from": 225,
+          "to": 213,
+          "t": 5.162900000000055,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 5.162900000000055,
+          "kind": "hit",
+          "hp": 213
+        },
+        {
+          "from": 213,
+          "to": 202,
+          "t": 5.162900000000055,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 5.162900000000055,
+          "kind": "hit",
+          "hp": 202
+        },
+        {
+          "from": 202,
+          "to": 191,
+          "t": 5.546300000000058,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 5.546300000000058,
+          "kind": "hit",
+          "hp": 191
+        },
+        {
+          "from": 191,
+          "to": 190,
+          "t": 5.612900000000059,
+          "writer": "at af327DealDamage (http://127.0.0.1:43741/:22582:28)"
+        },
+        {
+          "damageEvent": 1,
+          "t": 5.612900000000059,
+          "kind": "dot",
+          "hp": 190
+        },
+        {
+          "from": 190,
+          "to": 178,
+          "t": 5.712900000000061,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 5.712900000000061,
+          "kind": "hit",
+          "hp": 178
+        },
+        {
+          "from": 178,
+          "to": 177,
+          "t": 6.112900000000066,
+          "writer": "at af327DealDamage (http://127.0.0.1:43741/:22582:28)"
+        },
+        {
+          "damageEvent": 1,
+          "t": 6.112900000000066,
+          "kind": "dot",
+          "hp": 177
+        },
+        {
+          "from": 177,
+          "to": 165,
+          "t": 6.212900000000067,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 6.212900000000067,
+          "kind": "hit",
+          "hp": 165
+        },
+        {
+          "from": 165,
+          "to": 154,
+          "t": 6.212900000000067,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 6.212900000000067,
+          "kind": "hit",
+          "hp": 154
+        },
+        {
+          "from": 154,
+          "to": 143,
+          "t": 6.596200000000072,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 6.596200000000072,
+          "kind": "hit",
+          "hp": 143
+        },
+        {
+          "from": 143,
+          "to": 142,
+          "t": 6.712900000000074,
+          "writer": "at af327DealDamage (http://127.0.0.1:43741/:22582:28)"
+        },
+        {
+          "damageEvent": 1,
+          "t": 6.712900000000074,
+          "kind": "dot",
+          "hp": 142
+        },
+        {
+          "from": 142,
+          "to": 130,
+          "t": 6.762800000000074,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 6.762800000000074,
+          "kind": "hit",
+          "hp": 130
+        },
+        {
+          "from": 130,
+          "to": 129,
+          "t": 7.22950000000008,
+          "writer": "at af327DealDamage (http://127.0.0.1:43741/:22582:28)"
+        },
+        {
+          "damageEvent": 1,
+          "t": 7.22950000000008,
+          "kind": "dot",
+          "hp": 129
+        },
+        {
+          "from": 129,
+          "to": 117,
+          "t": 7.262800000000079,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 7.262800000000079,
+          "kind": "hit",
+          "hp": 117
+        },
+        {
+          "from": 117,
+          "to": 106,
+          "t": 7.262800000000079,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 7.262800000000079,
+          "kind": "hit",
+          "hp": 106
+        },
+        {
+          "from": 106,
+          "to": 95,
+          "t": 7.646200000000085,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 7.646200000000085,
+          "kind": "hit",
+          "hp": 95
+        },
+        {
+          "from": 95,
+          "to": 115.40832,
+          "t": 7.646200000000085,
+          "writer": "at af327HealUnit (http://127.0.0.1:43741/:22605:24)"
+        },
+        {
+          "from": 115.40832,
+          "to": 114.40832,
+          "t": 7.729500000000087,
+          "writer": "at af327DealDamage (http://127.0.0.1:43741/:22582:28)"
+        },
+        {
+          "damageEvent": 1,
+          "t": 7.729500000000087,
+          "kind": "dot",
+          "hp": 114.40832
+        },
+        {
+          "from": 114.40832,
+          "to": 113.40832,
+          "t": 8.229400000000085,
+          "writer": "at af327DealDamage (http://127.0.0.1:43741/:22582:28)"
+        },
+        {
+          "damageEvent": 1,
+          "t": 8.229400000000085,
+          "kind": "dot",
+          "hp": 113.40832
+        },
+        {
+          "from": 113.40832,
+          "to": 101.40832,
+          "t": 8.91270000000008,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 8.91270000000008,
+          "kind": "hit",
+          "hp": 101.40832
+        },
+        {
+          "from": 101.40832,
+          "to": 87.40832,
+          "t": 9.129400000000075,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 14,
+          "t": 9.129400000000075,
+          "kind": "hit",
+          "hp": 87.40832
+        },
+        {
+          "from": 87.40832,
+          "to": 71.40832,
+          "t": 9.312700000000072,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 16,
+          "t": 9.312700000000072,
+          "kind": "hit",
+          "hp": 71.40832
+        },
+        {
+          "from": 71.40832,
+          "to": 55.40832,
+          "t": 9.479400000000071,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 16,
+          "t": 9.479400000000071,
+          "kind": "hit",
+          "hp": 55.40832
+        },
+        {
+          "from": 55.40832,
+          "to": 47.40832,
+          "t": 9.496000000000071,
+          "writer": "at af327DealDamage (http://127.0.0.1:43741/:22582:28)"
+        },
+        {
+          "damageEvent": 8,
+          "t": 9.496000000000071,
+          "kind": "af285Physical",
+          "hp": 47.40832
+        },
+        {
+          "from": 47.40832,
+          "to": 39.40832,
+          "t": 9.496000000000071,
+          "writer": "at af327DealDamage (http://127.0.0.1:43741/:22582:28)"
+        },
+        {
+          "damageEvent": 8,
+          "t": 9.496000000000071,
+          "kind": "af285Physical",
+          "hp": 39.40832
+        },
+        {
+          "from": 39.40832,
+          "to": 31.408320000000003,
+          "t": 9.796100000000065,
+          "writer": "at af327DealDamage (http://127.0.0.1:43741/:22582:28)"
+        },
+        {
+          "damageEvent": 8,
+          "t": 9.796100000000065,
+          "kind": "af285Physical",
+          "hp": 31.408320000000003
+        },
+        {
+          "from": 31.408320000000003,
+          "to": 23.408320000000003,
+          "t": 9.796100000000065,
+          "writer": "at af327DealDamage (http://127.0.0.1:43741/:22582:28)"
+        },
+        {
+          "damageEvent": 8,
+          "t": 9.796100000000065,
+          "kind": "af285Physical",
+          "hp": 23.408320000000003
+        },
+        {
+          "from": 23.408320000000003,
+          "to": 11.408320000000003,
+          "t": 10.029400000000061,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 12,
+          "t": 10.029400000000061,
+          "kind": "hit",
+          "hp": 11.408320000000003
+        },
+        {
+          "from": 11.408320000000003,
+          "to": 0.40832000000000335,
+          "t": 10.029400000000061,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 11,
+          "t": 10.029400000000061,
+          "kind": "hit",
+          "hp": 0.40832000000000335
+        },
+        {
+          "from": 0.40832000000000335,
+          "to": 0,
+          "t": 10.096100000000058,
+          "writer": "at af323ApplyHit (http://127.0.0.1:43741/:21279:12)"
+        },
+        {
+          "damageEvent": 0.40832000000000335,
+          "t": 10.096100000000058,
+          "kind": "hit",
+          "hp": 0
+        }
+      ],
+      "coverage": {
+        "width": 800,
+        "sha256": "591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b",
+        "views": 4,
+        "sharedFieldRevisions": 8,
+        "reconnectRevision": 4,
+        "reconnectWhilePending": true,
+        "privateHUD": true,
+        "namedPrivateHands": [
+          [
+            2,
+            1,
+            3,
+            4,
+            5
+          ],
+          [
+            1,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            12,
+            3,
+            4,
+            5,
+            6
+          ],
+          [
+            11,
+            4,
+            5,
+            6,
+            7
+          ]
+        ],
+        "privateArcherIds": [
+          2,
+          1,
+          12,
+          11
+        ],
+        "uiPlays": 4,
+        "finish": {
+          "eventId": "boss_defeated:7",
+          "kind": "boss_defeated",
+          "atRevision": 7,
+          "receipt": {
+            "match": "qa-browser-800",
+            "event_id": "boss_defeated:7",
+            "revision": 7,
+            "engine_sha256": "591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b",
+            "boss_initial_hp": 336,
+            "boss_healed": 20.408320000000003,
+            "unattributed": 0,
+            "team_damage": {
+              "A": 195,
+              "B": 161.40832
+            },
+            "seats": [
+              {
+                "seat": 1,
+                "team": "A",
+                "damage": 167
+              },
+              {
+                "seat": 2,
+                "team": "B",
+                "damage": 145
+              },
+              {
+                "seat": 3,
+                "team": "A",
+                "damage": 28
+              },
+              {
+                "seat": 4,
+                "team": "B",
+                "damage": 16.408320000000003
+              }
+            ]
+          }
+        },
+        "allDisplayedOnce": true,
+        "finishedReconnect": true,
+        "finalHP": 0,
+        "tally": {
+          "A": 195,
+          "B": 161.40832,
+          "unattributed": 0,
+          "bySeat": [
+            167,
+            145,
+            28,
+            16.408320000000003
+          ],
+          "total": 356.40832
+        },
+        "unowned": [],
+        "ruulBurn": [
+          {
+            "seat": 1,
+            "team": "A",
+            "t": 4.596300000000048,
+            "hp": 238,
+            "amount": 1
+          },
+          {
+            "seat": 1,
+            "team": "A",
+            "t": 5.096300000000054,
+            "hp": 225,
+            "amount": 1
+          },
+          {
+            "seat": 1,
+            "team": "A",
+            "t": 5.612900000000059,
+            "hp": 190,
+            "amount": 1
+          },
+          {
+            "seat": 1,
+            "team": "A",
+            "t": 6.112900000000066,
+            "hp": 177,
+            "amount": 1
+          },
+          {
+            "seat": 1,
+            "team": "A",
+            "t": 6.712900000000074,
+            "hp": 142,
+            "amount": 1
+          },
+          {
+            "seat": 1,
+            "team": "A",
+            "t": 7.22950000000008,
+            "hp": 129,
+            "amount": 1
+          },
+          {
+            "seat": 1,
+            "team": "A",
+            "t": 7.729500000000087,
+            "hp": 114.40832,
+            "amount": 1
+          },
+          {
+            "seat": 1,
+            "team": "A",
+            "t": 8.229400000000085,
+            "hp": 113.40832,
+            "amount": 1
+          }
+        ],
+        "heals": [
+          {
+            "before": 95,
+            "after": 115.40832,
+            "amount": 20.408320000000003,
+            "t": 7.646200000000085
+          }
+        ],
+        "controlledHeal": true,
+        "committedRows": 1,
+        "seatReceipts": 4,
+        "reopenedReceipt": true,
+        "bossBefore": {
+          "hp": 336,
+          "maxHp": 336
+        },
+        "bossAfter": {
+          "hp": 113.40832,
+          "maxHp": 336
+        },
+        "hits": [
+          {
+            "team": "A",
+            "seat": 1,
+            "before": 336,
+            "hp": 324,
+            "loss": 12
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 324,
+            "hp": 312,
+            "loss": 12
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 312,
+            "hp": 301,
+            "loss": 11
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 285,
+            "hp": 273,
+            "loss": 12
+          },
+          {
+            "team": "A",
+            "seat": 1,
+            "before": 273,
+            "hp": 261,
+            "loss": 12
+          },
+          {
+            "team": "A",
+            "seat": 1,
+            "before": 261,
+            "hp": 250,
+            "loss": 11
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 250,
+            "hp": 239,
+            "loss": 11
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 238,
+            "hp": 226,
+            "loss": 12
+          },
+          {
+            "team": "A",
+            "seat": 1,
+            "before": 225,
+            "hp": 213,
+            "loss": 12
+          },
+          {
+            "team": "A",
+            "seat": 1,
+            "before": 213,
+            "hp": 202,
+            "loss": 11
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 202,
+            "hp": 191,
+            "loss": 11
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 190,
+            "hp": 178,
+            "loss": 12
+          },
+          {
+            "team": "A",
+            "seat": 1,
+            "before": 177,
+            "hp": 165,
+            "loss": 12
+          },
+          {
+            "team": "A",
+            "seat": 1,
+            "before": 165,
+            "hp": 154,
+            "loss": 11
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 154,
+            "hp": 143,
+            "loss": 11
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 142,
+            "hp": 130,
+            "loss": 12
+          },
+          {
+            "team": "A",
+            "seat": 1,
+            "before": 129,
+            "hp": 117,
+            "loss": 12
+          },
+          {
+            "team": "A",
+            "seat": 1,
+            "before": 117,
+            "hp": 106,
+            "loss": 11
+          },
+          {
+            "team": "B",
+            "seat": 2,
+            "before": 106,
+            "hp": 95,
+            "loss": 11
+          }
+        ],
+        "slam": [
+          {
+            "t": 7.529500000000084,
+            "team": "B",
+            "seat": 2,
+            "lane": 1,
+            "before": 40,
+            "after": 14,
+            "damage": 26,
+            "visibleAttack": true
+          },
+          {
+            "t": 7.529500000000084,
+            "team": "A",
+            "seat": 1,
+            "lane": 1,
+            "before": 40,
+            "after": 14,
+            "damage": 26,
+            "visibleAttack": true
+          },
+          {
+            "t": 7.529500000000084,
+            "team": "B",
+            "seat": 2,
+            "lane": 1,
+            "before": 41,
+            "after": 15,
+            "damage": 26,
+            "visibleAttack": true
+          },
+          {
+            "t": 7.529500000000084,
+            "team": "A",
+            "seat": 1,
+            "lane": 1,
+            "before": 41,
+            "after": 15,
+            "damage": 26,
+            "visibleAttack": true
+          }
+        ],
+        "units": 8,
+        "pageErrors": []
+      },
+      "log": "ATTRIBUTION {'A': 195, 'B': 161.40832, 'unattributed': 0, 'bySeat': [167, 145, 28, 16.408320000000003], 'total': 356.40832} BURNS [{'seat': 1, 'team': 'A', 't': 4.596300000000048, 'hp': 238, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 5.096300000000054, 'hp': 225, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 5.612900000000059, 'hp': 190, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 6.112900000000066, 'hp': 177, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 6.712900000000074, 'hp': 142, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 7.22950000000008, 'hp': 129, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 7.729500000000087, 'hp': 114.40832, 'amount': 1}, {'seat': 1, 'team': 'A', 't': 8.229400000000085, 'hp': 113.40832, 'amount': 1}] HEALS [{'before': 95, 'after': 115.40832, 'amount': 20.408320000000003, 't': 7.646200000000085}] UNOWNED []\n[frame commit rejected] receipt store did not commit\nROLLBACK PASS: four live clients, prior frame, zero partial rows\n800 PASS {'cards': [2, 1, 12, 11], 'hands': [[2, 1, 3, 4, 5], [1, 3, 4, 5, 6], [12, 3, 4, 5, 6], [11, 4, 5, 6, 7]], 'energy': 2} four different named hands entered real boss, slam, one durable finish\n"
+    }
+  }
+}

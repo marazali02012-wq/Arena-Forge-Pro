@@ -1,0 +1,27 @@
+--- a/kolosus-integrated/browser.py
++++ b/kolosus-integrated/browser.py
+@@ -13,7 +13,7 @@
+ marker=b'})();\n\n\n\n</script>\n<script id="v246HeroicHomeLayout">'
+ assert raw.count(marker)==1
+ hook=b"""
+-window.__h10Probe={hpTrace:()=>qaHpTrace.slice(),
++window.__h10Probe={ownsNeutralObjective:unit=>Boolean(unit&&unit===qaNeutralBoss),hpTrace:()=>qaHpTrace.slice(),
+  init:()=>{
+  const fixedId=Object.keys(battleCardMap).map(Number).find(id=>battleCardMap[id].type==='af37_orman_okcu');
+  if(!fixedId)throw new Error('QA opening deck has no forest archer');
+@@ -75,6 +75,7 @@
+  b"const hit=pool.filter(u=>Math.abs(u.lane-boss.lane)<=1).slice(0,5);":b"const eligible=pool.filter(u=>Math.abs(u.lane-boss.lane)<=1);const hit=boss===qaNeutralBoss?selectSlamTargets(eligible,5):eligible.slice(0,5);",
+ 
+  b"bossUnit._afpBossBaseSpeed=-sp;units.push(bossUnit);":b"bossUnit._afpBossBaseSpeed=-sp;units.push(bossUnit);if(colGolem){qaNeutralBoss=bossUnit;bossUnit.x=.5;bossUnit.lane=1;bossUnit.speed=0;bossUnit._afpBossBaseSpeed=0;qaWatchBossHp(bossUnit);}",
++ b"      if(queen&&objectiveQueen&&syncLinkedObjective(objectiveQueen,b))":b"      if(window.__h10Probe?.ownsNeutralObjective(objectiveQueen))return;\n      if(queen&&objectiveQueen&&syncLinkedObjective(objectiveQueen,b))",
+  b"if(e.team===u.team||e.hp<=0||e._afp177CaptiveBy":b"if(!bossFoe(u,e,qaNeutralBoss,qaOwner)||e.hp<=0||e._afp177CaptiveBy",
+  b"target.hp<=0||target.team===u.team||target._afp177CaptiveBy":b"target.hp<=0||!bossFoe(u,target,qaNeutralBoss,qaOwner)||target._afp177CaptiveBy",
+ }
+@@ -228,6 +229,7 @@
+    print('ATTRIBUTION',tally,'BURNS',burns,'HEALS',heals,'UNOWNED',unowned,flush=True)
+    (out/'hp-trace.json').write_text(json.dumps(p.evaluate("window.__h10Probe.hpTrace()"))+'\n')
+    assert not unowned,(burns,unowned)
++   assert not any('syncLinkedObjective' in row.get('writer','') for row in p.evaluate("window.__h10Probe.hpTrace()"))
+    if os.environ.get('QA_HEAL')=='1':assert sum(x['amount'] for x in heals)>=20,heals
+    assert abs(sum(h['amount'] for h in unowned)-tally['unattributed'])<1e-7
+    assert tally['A']>0 and tally['B']>0,tally

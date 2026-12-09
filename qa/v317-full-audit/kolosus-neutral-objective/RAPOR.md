@@ -1,0 +1,9 @@
+# H10 · Tarafsız Kolosus canını solo portal hesabından ayır
+
+**Kök neden, önce / 800×360:** Exact V317 motorunda `af327HealUnit` +20,40832 uyguladı (88 → 108,40832). Bir sonraki oyun adımında PvE Kraliçe/portal eşlemesi `syncLinkedObjective`, 108,40832 → 108 yazdı; bu hasar değildi ve hasar olayı üretmedi. Bu yüzden boss 0'a indiğinde gerçek hasar toplamı 356, beklenen 356,40832 idi. Başarısız kanıtı sonuç defteri kabul etmedi. İlgili iz [SONUC.json](SONUC.json) içinde.
+
+**Aday:** Yalnız yalıtılmış dört koltuk denemesinin tarafsız boss nesnesi eski solo portal/zafer dalından ayrıldı; diğer boss/solo/Örümcek Akını ve 1v1 kaynakları değiştirilmedi. Hasar ve iyileşme değerleri değiştirilmedi, kayıt toleransı yükseltilmedi. Bu QA yaması yayın HTML'sini değiştirmez.
+
+**Sonra:** 740×360 ve 800×360 gerçek oyun motorunda dörder kart girişi, iki takıma Yer Sarsıntısı, +20,40832 kontrollü iyileşme ve 336 → 0 gerçek isabet toplamı 356,40832. Kaynağı belirsiz hasar 0; SQLite arıza ve düzeltme sonrası dört oturum, bir kalıcı sonuç ve dört koltuk satırı; tekrar yayın ve kapanış sonrası okuma aynı. [Motor ve istemci ekranları](KANIT.webp), [ham izler](SONUC.json). Kontrollü iyileşme, doğal tetikleme ve dört insan kabulü yerine geçmez. Kazanan takım/gerçek ödül, uzun doğal maç/yeniden giriş ve fiziksel cihaz açık. Ana dal, canlı, Play ve AAB değişmedi.
+
+**Tekrar ve geri dönüş:** `ef24d5e2cb795df0ca5e8b72d2b75b1ccda400c6` QA klasörünün kopyasında, klasör kökünde `patch -p1 --fuzz=0 < diagnostic.patch` (yama dosyasının doğrulanmış yolunu verin). Exact 591a4bb8… V317 ile `QA_HEAL=1 QA_TERMINAL_RETRY=1 QA_WS_MODULE=<ws> CHROME=<chromium> python kolosus-integrated/browser.py <v317.html> <yeni-çıktı> 800`: RED. Ardından `neutral-objective.patch` aynı şekilde uygula; 740 ve 800: GREEN. Yalnız kopya kullanılır; geri dönüş onu silmektir.
