@@ -1,0 +1,137 @@
+[
+  {
+    "test": "base2-800",
+    "exit": 1,
+    "sha256": "dd8e57f51ae3c1c8382a39a6f864681f5ca02d0e711aa85e1efd1b6c1806e348",
+    "width": 800,
+    "types_considered": 36,
+    "accepted": 36,
+    "groups": [
+      {
+        "size": 6,
+        "rgba": 1572864
+      },
+      {
+        "size": 12,
+        "rgba": 3145728
+      },
+      {
+        "size": 18,
+        "rgba": 4718592
+      },
+      {
+        "size": 24,
+        "rgba": 6291456
+      },
+      {
+        "size": 30,
+        "rgba": 7864320
+      },
+      {
+        "size": 36,
+        "rgba": 9437184
+      }
+    ],
+    "recent_card": {
+      "type": "af37_savas_muhendisi",
+      "wasReady": true,
+      "reloaded": true,
+      "has": true
+    },
+    "errors": []
+  },
+  {
+    "test": "fixed2-800",
+    "exit": 0,
+    "sha256": "8fa46e14eca36bd5bffafd8bea577c6386ee84b8ccc8acf77aa5adae75b99d5a",
+    "width": 800,
+    "types_considered": 36,
+    "accepted": 36,
+    "groups": [
+      {
+        "size": 6,
+        "rgba": 1572864
+      },
+      {
+        "size": 12,
+        "rgba": 3145728
+      },
+      {
+        "size": 12,
+        "rgba": 3145728
+      },
+      {
+        "size": 12,
+        "rgba": 3145728
+      },
+      {
+        "size": 12,
+        "rgba": 3145728
+      },
+      {
+        "size": 12,
+        "rgba": 3145728
+      }
+    ],
+    "recent_card": {
+      "type": "af37_savas_muhendisi",
+      "wasReady": true,
+      "reloaded": true,
+      "has": true
+    },
+    "errors": [],
+    "drag": {
+      "type": "af37_cuce_savasci",
+      "valid": true,
+      "parts": 1
+    },
+    "invalid_drop_deployed_delta": 0
+  },
+  {
+    "test": "fixed2-740",
+    "exit": 0,
+    "sha256": "8fa46e14eca36bd5bffafd8bea577c6386ee84b8ccc8acf77aa5adae75b99d5a",
+    "width": 740,
+    "types_considered": 36,
+    "accepted": 36,
+    "groups": [
+      {
+        "size": 6,
+        "rgba": 1572864
+      },
+      {
+        "size": 12,
+        "rgba": 3145728
+      },
+      {
+        "size": 12,
+        "rgba": 3145728
+      },
+      {
+        "size": 12,
+        "rgba": 3145728
+      },
+      {
+        "size": 12,
+        "rgba": 3145728
+      },
+      {
+        "size": 12,
+        "rgba": 3145728
+      }
+    ],
+    "recent_card": {
+      "type": "af37_savas_muhendisi",
+      "wasReady": true,
+      "reloaded": true,
+      "has": true
+    },
+    "errors": [],
+    "drag": {
+      "type": "af37_orman_okcu",
+      "valid": true,
+      "parts": 2
+    },
+    "invalid_drop_deployed_delta": 0
+  }
+]
