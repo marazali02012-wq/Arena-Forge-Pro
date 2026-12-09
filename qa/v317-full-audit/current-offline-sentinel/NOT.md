@@ -1,0 +1,3 @@
+# Güncel eğitim sonrası iki normal mod regresyonu
+
+Son Android'de doğrulanan exact `591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b` kaynak girişinde. Arena yerel yedek botu (daha önceki Sv20 test destesi, yalnız test sayfası eklentisi), Bayrak eski yerel başlatıcı. İkisi birbirinden ayrı; canlı PvP ve Android cihaz oturumu değil. 740 ve 800 Chromium, 1× saat, eski doğal dokunma/sürükleme modeli, tek sonuç/ödül ve iki sayfa yeniden açılışı. Bu iki mod 9 mod veya yeni eşleşme kapsamı sayılmaz. Kalan modları bu adaya göre ayrı kapsa. Sadece eski testin çok kısa bekleme tavanı uzatıldı; oyun koduna dokunulmadı.

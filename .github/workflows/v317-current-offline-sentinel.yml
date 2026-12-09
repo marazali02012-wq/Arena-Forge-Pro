@@ -1,0 +1,59 @@
+name: Arena V317 post-tutorial offline regression
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-current-offline-sentinel.yml', 'qa/v317-full-audit/current-offline-sentinel/**']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  matches:
+    if: github.repository == 'marazali02012-wq/Arena-Forge-Pro' && github.ref == 'refs/heads/recovery/v317-full-audit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [740, 800]
+        mode: [arena, flag]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Reconstruct the byte-exact V317 game HTML
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          staging="$RUNNER_TEMP/v316-verified"
+          mkdir -p "$staging"
+          gh run download 47939475564 -R "$GITHUB_REPOSITORY" -n ArenaForgePro-V316-grave-hit-unsigned-AAB --dir "$staging"
+          mapfile -d '' bundles < <(find "$staging" -type f -iname '*.aab' -print0)
+          test "${#bundles[@]}" -eq 1
+          unzip -p "${bundles[0]}" base/assets/www/index.html > "$staging/v316.html"
+          bash qa/v317-full-audit/v317-reconstruction/rebuild.sh "$staging/v316.html" "$staging/v317.html"
+          printf '12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc  %s\n' "$staging/v317.html" | sha256sum -c -
+          python3 qa/v317-full-audit/android-current-kvm/bridge.py "$staging/v317.html" "$staging/bridge.html" qa/v317-full-audit
+          python3 qa/v317-full-audit/android-current-kvm/rebuild.py "$staging/bridge.html" "$staging/current.html" qa/v317-full-audit
+          python3 qa/v317-full-audit/android-card-fit/fit.py "$staging/current.html" "$staging/fit.html" | tee expected-fit-html.txt
+          printf '50d19f03fdf0bf6c7871ffc0eb9d38e2ae8f64da45fbf871a65d7e9d76a1478d  %s\n' "$staging/fit.html" | sha256sum -c -
+          python3 qa/v317-full-audit/android-tutorial-clock/patch.py "$staging/fit.html" "$staging/clock.html"
+          mkdir -p evidence
+          printf '591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b  %s\n' "$staging/clock.html" | sha256sum -c - | tee evidence/source-check.txt
+      - name: Install Chromium
+        run: |
+          python3 -m pip install --user playwright
+          python3 -m playwright install --with-deps chromium
+          echo "CHROME=$(python3 -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')" >> "$GITHUB_ENV"
+      - name: Verify natural finish and two reopens in offline mode
+        shell: bash
+        run: |
+          set -euo pipefail
+          bash qa/v317-full-audit/current-offline-sentinel/run.sh "${{ matrix.mode }}" "${{ matrix.width }}" "$RUNNER_TEMP/v316-verified/clock.html" evidence
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: V317-current-offline-${{ matrix.mode }}-${{ matrix.width }}
+          path: evidence/
+          retention-days: 14
