@@ -1,0 +1,5 @@
+# Çift el ork: güncel V317, iki takım uyumu
+- Kaynak: önce doğrulanmış V317 + pinned bridge + 19 SHA denetimli yama + kart hizası + eğitim saat/HUD yaması. Tam HTML SHA256: 591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b. Değişmeyen çift el atlası SHA256 bd30b499d1373b47a66d643a2278570c4743b1187320c742a254c3d74deedf32. Ork yalnız yerel fixture'a bağlandı.
+- 4 çift karşılaştırma: 740×360 ve 800×360, mavi sağa ve kırmızı sola. Her koşulda 238 gerçek Arena motor adımı. Tüm görünen orklarda beklenen takım yönü, dört animasyon durumu ve isabet anında 4. vuruş karesi. Her koşulda tek ölçülen pozitif giden hasar ve tek yeni efekt; aday ve referans can/konum/atak değeri her adımda aynı. Sayfa/çizim hatası yok.
+- Her iki takımın gerçek savaş karesi incelendi. Zırhlı temel birimin mevcut kalkan tepkisi isabette kısa süre ellerin önüne geliyor; oyun işlevi korunuyor, bu uyum turunda değiştirilmedi.
+- Kontrollü çevrimdışı Chromium testi. Fiziksel Android, gerçek çevrimiçi iki takım veya dokuz doğal maç kabulü değil. Ana dal, canlı, Play ve AAB değişmedi.
