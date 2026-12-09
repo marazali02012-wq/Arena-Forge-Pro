@@ -20,4 +20,9 @@ q=m.analyze([{**d,'phase':aliases.get(d['phase'],d['phase'])} for d in raw])
 names={'early_home_median':'early_result_median','late_home_median':'late_result_median','home_10':'result_10','home_10_idle':'result_10_idle','idle_minus_home_10':'idle_minus_result_10'}
 q['metrics']={k:{names.get(f,f):v for f,v in d.items()} if d else None for k,d in q['metrics'].items()}
 q['protocol']='cold-home boot then ten result screens, not home-return'
+from renderer import aggregate
+renderers=[x.get('renderer') for x in r['metrics']]
+q['renderer_pair']=aggregate(raw,[x if x and x.get('pid') else None for x in renderers])
 print(json.dumps(q,indent=2))
+if not q['renderer_pair']['comparable']:
+  sys.exit('measurement incomplete: exact renderer not attributed at every point')

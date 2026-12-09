@@ -1,4 +1,4 @@
-name: Arena V317 B07 Android ten-match app memory
+name: Arena V317 B07 Android paired app and WebView memory
 
 on:
   push:
@@ -30,6 +30,8 @@ jobs:
         with:
           node-version: '22'
       - uses: gradle/actions/setup-gradle@v4
+      - name: Verify renderer attribution fixtures
+        run: python3 -m unittest discover -s qa/v317-full-audit/b07-current-android -p 'test_renderer.py'
       - name: Reconstruct the byte-exact V317 game HTML
         shell: bash
         env:

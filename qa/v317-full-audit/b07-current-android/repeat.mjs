@@ -104,11 +104,17 @@ try{
     const path=raw.replace(/\.sampler-tmp$/,'.json');
     writeFileSync(path,JSON.stringify(data,null,2)+'\n',{flag:'wx'});
     unlinkSync(raw);
-    return {path,phase,n};
+    const source='qa/v317-full-audit/b07-current-android/renderer.py';
+    const r=JSON.parse(execFileSync('python3',[source,pid,pkg],{timeout:32000,encoding:'utf8'}));
+    equalPid();
+    const gap=Date.parse(r.observed_utc??'')-Date.parse(data.utc);
+    const renderer=r.pid&&gap>=0&&gap<=8000?{...r,app_to_renderer_ms:gap}:
+      {reason:r.reason??'renderer sample more than 8 seconds after app sample'};
+    return {path,phase,n,renderer};
   };
   const initial=await wait('post-boot stable profile',12000,s=>!s.playing&&Number.isInteger(s.battles)&&Number.isInteger(s.floor));
   const rows=[], metrics=[mem('home-cold',0)];
-  const save=()=>writeFile(join(out,'MATCHES.json'),JSON.stringify({scope:'Android KVM app-process only',width:Number(width),initial,rows,metrics},null,2)+'\n');
+  const save=()=>writeFile(join(out,'MATCHES.json'),JSON.stringify({scope:'Android KVM app process plus separately attributed WebView renderer if proven',width:Number(width),initial,rows,metrics},null,2)+'\n');
   await save();
   // QA only initial mode-selection fixture, not gameplay; all later replays
   // and all placements use native ADB input. No clock/health/deck changes.
