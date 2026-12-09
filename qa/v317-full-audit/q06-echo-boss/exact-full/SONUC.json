@@ -1,0 +1,176 @@
+{
+ "sha256": "824c48ecd167d017512ef5b58803db7b9d236a42f7ac1e5a08e5b4ca5d54dce5",
+ "scenario": "guest with level 20 deck; all four waves were played by dragging cards",
+ "rows": [
+  {
+   "width": 740,
+   "before": {
+    "stage": 1,
+    "wins": 0,
+    "losses": 0,
+    "dust": 0,
+    "best": 0
+   },
+   "after": {
+    "stage": 2,
+    "wins": 1,
+    "losses": 0,
+    "dust": 2,
+    "best": 68
+   },
+   "results": [
+    {
+     "v": "win",
+     "mode": "echo",
+     "resultMode": "",
+     "kind": "echo",
+     "sec": 122,
+     "gain": {
+      "cups": 0,
+      "credits": 38,
+      "tp": 0,
+      "dust": 0,
+      "levels": 0
+     },
+     "stats": {
+      "deployed": 32,
+      "kills": 68,
+      "damage": 2921,
+      "towerDamage": 0,
+      "portalTaken": 15178,
+      "spells": 0,
+      "lost": 1
+     }
+    }
+   ],
+   "errors": [],
+   "drags": 32,
+   "waves": [
+    {
+     "label": "1. DALGA TEMİZLENDİ",
+     "hp_before": 39819,
+     "units_before": 3,
+     "hp_after": 39819,
+     "units_after": 3
+    },
+    {
+     "label": "2. DALGA TEMİZLENDİ",
+     "hp_before": 26491,
+     "units_before": 5,
+     "hp_after": 26491,
+     "units_after": 5
+    },
+    {
+     "label": "3. DALGA TEMİZLENDİ",
+     "hp_before": 24641,
+     "units_before": 7,
+     "hp_after": 24641,
+     "units_after": 7
+    }
+   ],
+   "profile_fixture": "level20",
+   "boss": {
+    "frames": 64,
+    "first": {
+     "t": 114.55730000000925,
+     "card": "af37_kizil_sovalye",
+     "hp": 300,
+     "atk": 24,
+     "x": 0.89,
+     "lane": 1,
+     "px": 78.62400000000001,
+     "maxNear": 51.559200000000004,
+     "n": 9,
+     "pulse": 0
+    },
+    "min_hp": 26,
+    "peak_pulse": 0.22
+   }
+  },
+  {
+   "width": 800,
+   "before": {
+    "stage": 1,
+    "wins": 0,
+    "losses": 0,
+    "dust": 0,
+    "best": 0
+   },
+   "after": {
+    "stage": 2,
+    "wins": 1,
+    "losses": 0,
+    "dust": 2,
+    "best": 65
+   },
+   "results": [
+    {
+     "v": "win",
+     "mode": "echo",
+     "resultMode": "",
+     "kind": "echo",
+     "sec": 141,
+     "gain": {
+      "cups": 0,
+      "credits": 38,
+      "tp": 0,
+      "dust": 0,
+      "levels": 0
+     },
+     "stats": {
+      "deployed": 35,
+      "kills": 65,
+      "damage": 2925,
+      "towerDamage": 0,
+      "portalTaken": 19891,
+      "spells": 0,
+      "lost": 3
+     }
+    }
+   ],
+   "errors": [],
+   "drags": 35,
+   "waves": [
+    {
+     "label": "1. DALGA TEMİZLENDİ",
+     "hp_before": 39634,
+     "units_before": 2,
+     "hp_after": 39634,
+     "units_after": 2
+    },
+    {
+     "label": "2. DALGA TEMİZLENDİ",
+     "hp_before": 33803,
+     "units_before": 7,
+     "hp_after": 33803,
+     "units_after": 7
+    },
+    {
+     "label": "3. DALGA TEMİZLENDİ",
+     "hp_before": 19928,
+     "units_before": 4,
+     "hp_after": 19928,
+     "units_after": 4
+    }
+   ],
+   "profile_fixture": "level20",
+   "boss": {
+    "frames": 43,
+    "first": {
+     "t": 135.41640000001348,
+     "card": "af37_kizil_sovalye",
+     "hp": 300,
+     "atk": 24,
+     "x": 0.89,
+     "lane": 1,
+     "px": 78.62400000000001,
+     "maxNear": 49.895999999999994,
+     "n": 11,
+     "pulse": 0
+    },
+    "min_hp": 23,
+    "peak_pulse": 0.16999999999999998
+   }
+  }
+ ]
+}
