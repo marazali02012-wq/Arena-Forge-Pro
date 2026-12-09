@@ -1,0 +1,100 @@
+{
+  "base": "0b3bc33d94dbcb749070bba11bacf2922ee515d60afbb48d057b5cd6e2d204b1",
+  "candidate": "d5e826e145796714862e0394daa26ca689d5ac7ef312982ac590869685f4be52",
+  "pack_sha": "a485e43d8368c0a5dc9bd507e2ef72ba72ded4f286b83b38173bbb55984c17dd",
+  "archived": 59,
+  "configured_new": 40,
+  "existing": "af37_orman_okcu",
+  "runs": [
+    {
+      "width": 740,
+      "team": "ally",
+      "roster_scanned": 59,
+      "new_render_routes": 40,
+      "mechanical_steps": 600,
+      "real": [
+        {
+          "id": "afn_sicrayan_kocbasi",
+          "hits": 2,
+          "hp_loss": 60,
+          "painted_frames": 69
+        },
+        {
+          "id": "af37_cuce_savasci",
+          "hits": 2,
+          "hp_loss": 35,
+          "painted_frames": 50
+        },
+        {
+          "id": "af37_kizil_duellocu",
+          "hits": 4,
+          "hp_loss": 62,
+          "painted_frames": 52
+        },
+        {
+          "id": "af37_buz_muhafizi",
+          "hits": 2,
+          "hp_loss": 43,
+          "painted_frames": 49
+        },
+        {
+          "id": "af37_orman_okcu",
+          "hits": 4,
+          "hp_loss": 63,
+          "painted_frames": 0
+        },
+        {
+          "id": "af37_mavi_buyucu",
+          "hits": 2,
+          "hp_loss": 60,
+          "painted_frames": 25
+        }
+      ]
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "roster_scanned": 59,
+      "new_render_routes": 40,
+      "mechanical_steps": 600,
+      "real": [
+        {
+          "id": "afn_sicrayan_kocbasi",
+          "hits": 2,
+          "hp_loss": 60,
+          "painted_frames": 69
+        },
+        {
+          "id": "af37_cuce_savasci",
+          "hits": 2,
+          "hp_loss": 35,
+          "painted_frames": 57
+        },
+        {
+          "id": "af37_kizil_duellocu",
+          "hits": 4,
+          "hp_loss": 62,
+          "painted_frames": 52
+        },
+        {
+          "id": "af37_buz_muhafizi",
+          "hits": 2,
+          "hp_loss": 43,
+          "painted_frames": 49
+        },
+        {
+          "id": "af37_orman_okcu",
+          "hits": 4,
+          "hp_loss": 63,
+          "painted_frames": 0
+        },
+        {
+          "id": "af37_mavi_buyucu",
+          "hits": 2,
+          "hp_loss": 60,
+          "painted_frames": 25
+        }
+      ]
+    }
+  ]
+}
