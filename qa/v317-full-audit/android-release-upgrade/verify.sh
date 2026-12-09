@@ -100,9 +100,7 @@ def norm(s):
 
 mode,path=sys.argv[1:]
 patterns={
-  "next":r"^sonraki mod sayfasi$",
-  "tower":r"^doruk kulesi(?:\s*·.*| ekranini ac)?$",
-  "start":r"^(?:kat\s+1\s*[—–-]?\s*savas(?:\s*100 katli kule)?|(?:🗼\s*)?kuleye tirman|(?:⚔[️]?\s*)?savasa basla)$",
+  "start":r"^al ve savasa basla$",
   "continue":r"^devam\s*[»›>]*$",
 }
 pts=[]
@@ -127,32 +125,27 @@ PICK
 natural_match() {
   local f="$private/old-match.xml" done=no x
   capture_ui "$f"
-  click_ui next "$f"
-  for attempt in {1..10}; do
-    if capture_ui "$f" && click_ui tower "$f"; then done=yes; break; fi
-    sleep 1
-  done
-  adb exec-out screencap -p > "$out/v316-doruk-entry.png"
-  [[ "$done" == yes ]] || { echo "Doruk tile not reached via UI" >&2; return 41; }
-  done=no
-  for attempt in {1..12}; do
+  for attempt in {1..16}; do
     if capture_ui "$f" && click_ui start "$f"; then done=yes; break; fi
     sleep 2
   done
   adb exec-out screencap -p > "$out/v316-match-start.png"
-  [[ "$done" == yes ]]
+  [[ "$done" == yes ]] || { echo "V316 visible first tutorial entry not found" >&2; return 41; }
+  sleep 3
+  adb shell input swipe 181 321 227 174 430
+  adb exec-out screencap -p > "$out/v316-first-card.png"
   done=no
   # Play with normal touches only. The packaged engine, timers, decks and HP are unmodified.
   for ((batch=0;batch<25;batch++)); do
     if capture_ui "$f"; then
-      if grep -Eqi 'Zafer|Mağlubiyet|Yenilgi|Savaş Detayı|Tekrar Oyna' "$f" && click_ui continue "$f"; then
+      if grep -Eqi 'Zafer|Kazandın|Kaybettin|Mağlubiyet|Yenilgi|Savaş Detayı|Tekrar Oyna' "$f" && click_ui continue "$f"; then
         cp "$f" "$out/v316-match-result.xml"
         done=yes
         break
       fi
     fi
-    for x in 220 263 307 350 395; do
-      adb shell input swipe "$x" 318 235 "$((90+45*(batch%3)))" 390
+    for x in 181 234 287 340 392; do
+      adb shell input swipe "$x" 318 227 174 390
     done
     if ((batch%5==0)); then adb exec-out screencap -p > "$out/v316-match-$(printf '%02d' "$batch").png"; fi
     sleep 1
@@ -171,10 +164,10 @@ adb install "$staging/v316-universal.apk" | tee "$out/install-v316.txt"
 grep -Fxq Success "$out/install-v316.txt"
 appver | tee "$out/version-before.txt"
 grep -Eq 'versionCode=316([[:space:]]|$)' "$out/version-before.txt"
-boot before no home
+boot before no
 adb shell am force-stop "$pkg"
 snapshot old-fresh
-boot old-match-ready yes home
+boot old-match-ready yes
 natural_match
 adb shell am force-stop "$pkg"
 snapshot before
@@ -207,5 +200,5 @@ rows=[json.loads((d/(label+'.json')).read_text()) for label in ('before','immedi
 assert rows[0]==rows[1]
 keys=('identity_sha256','level','xp','credits','wins','battles')
 assert all(all(row[k]==rows[0][k] for k in keys) for row in rows),rows
-print(json.dumps({'real_upgrade':'316->317','same_progressed_guest_and_counters_after_two_launches':True,'release_shape_test_signer_only':True,'scope':'offline Android KVM, completed V316 Doruk match verified by saved battle counter independent of old result controls, persisted progression and directly reached home after guest authentication; not physical Play-signed migration'},indent=2))
+print(json.dumps({'real_upgrade':'316->317','same_progressed_guest_and_counters_after_two_launches':True,'release_shape_test_signer_only':True,'scope':'offline Android KVM, completed V316 first tutorial match verified by saved battle counter independent of old result controls, persisted progression and directly reached home after guest authentication; not physical Play-signed migration'},indent=2))
 PY
