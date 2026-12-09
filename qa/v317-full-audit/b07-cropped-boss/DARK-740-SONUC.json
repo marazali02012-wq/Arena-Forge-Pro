@@ -1,0 +1,73 @@
+{
+  "sha256": "7c745e69a7650d01670fe2d558de4fe95a6875a4afdf36e101227e2b539d1b89",
+  "width": 740,
+  "height": 360,
+  "test": "Local Chromium, prepared guest progression gate; natural full offline Karanlik Gecit",
+  "award": {
+    "cups": 32,
+    "credits": 550,
+    "tp": 125,
+    "dust": 0,
+    "levels": 1
+  },
+  "before": {
+    "floor": 0,
+    "darkWins": 2,
+    "credits": 250,
+    "cups": 400
+  },
+  "after": {
+    "floor": 0,
+    "darkWins": 3,
+    "credits": 800,
+    "cups": 432
+  },
+  "card_drags": 14,
+  "frames_correct_first_12": 12,
+  "frames_sampled": 12,
+  "start_time_game_s": 45.018200000000014,
+  "first_sample": {
+    "t": 45.018200000000014,
+    "before": {
+      "hasNorm": true,
+      "building": false,
+      "hasSrc": true,
+      "cache": true,
+      "decoded": true
+    },
+    "returned": true,
+    "type": "atlas",
+    "ownFallback": "boss_bosluk_imparatoru",
+    "after": {
+      "hasNorm": true,
+      "building": false,
+      "hasSrc": true,
+      "cache": true,
+      "decoded": true
+    }
+  },
+  "page_errors": [],
+  "result": {
+    "v": "win",
+    "mode": "duel",
+    "resultMode": "",
+    "kind": "dark",
+    "sec": 52,
+    "gain": {
+      "cups": 32,
+      "credits": 550,
+      "tp": 125,
+      "dust": 0,
+      "levels": 1
+    },
+    "stats": {
+      "deployed": 14,
+      "kills": 10,
+      "damage": 730,
+      "towerDamage": 39819,
+      "portalTaken": 22940,
+      "spells": 0,
+      "lost": 13
+    }
+  }
+}
