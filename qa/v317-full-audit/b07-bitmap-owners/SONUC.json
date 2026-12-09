@@ -1,0 +1,142 @@
+{
+  "before": {
+    "sha256": "7c745e69a7650d01670fe2d558de4fe95a6875a4afdf36e101227e2b539d1b89",
+    "viewport": [
+      800,
+      360
+    ],
+    "matches": [
+      {
+        "match": 1,
+        "before": {
+          "floor": 1,
+          "cups": 0,
+          "credits": 250
+        },
+        "after": {
+          "floor": 2,
+          "cups": 0,
+          "credits": 494
+        },
+        "result": "win"
+      },
+      {
+        "match": 2,
+        "before": {
+          "floor": 2,
+          "cups": 0,
+          "credits": 494
+        },
+        "after": {
+          "floor": 3,
+          "cups": 0,
+          "credits": 642
+        },
+        "result": "win"
+      }
+    ],
+    "high_resolution_before_continue": {
+      "requests": 12,
+      "ready": 12,
+      "closed": 6,
+      "pending": 0,
+      "failed": 0,
+      "bytesCreated": 25165824,
+      "bytesExplicitlyClosed": 12582912,
+      "highOutstanding": 14680064
+    },
+    "high_resolution_after_continue": {
+      "requests": 12,
+      "ready": 12,
+      "closed": 6,
+      "pending": 0,
+      "failed": 0,
+      "bytesCreated": 25165824,
+      "bytesExplicitlyClosed": 12582912,
+      "highOutstanding": 14680064
+    },
+    "outstanding_bytes": 12582912,
+    "exit": 1,
+    "expected_failure": "HD bitmaps kept on result to mode",
+    "errors": []
+  },
+  "after": [
+    {
+      "width": 740,
+      "sha256": "e09696b8f13dd21fc988f95f2b78128d2203014111552c652ff2c88c51eb1513",
+      "first_two_results": [
+        "win",
+        "win"
+      ],
+      "hd_bytes_before_continue": 14680064,
+      "hd_bytes_at_mode_menu": 0,
+      "reentry": "reentered; no HD strip observed in short window, confirmed exit not reached in this run"
+    },
+    {
+      "width": 800,
+      "sha256": "e09696b8f13dd21fc988f95f2b78128d2203014111552c652ff2c88c51eb1513",
+      "floors": [
+        1,
+        2,
+        3
+      ],
+      "same_renderer": true,
+      "errors": [],
+      "replay_attack_bytes": 0,
+      "replay_hd_bytes": 16777216,
+      "hd_bytes_before_continue": 16777216,
+      "hd_bytes_at_mode_menu": 0,
+      "hd_bytes_on_third_start": 4194304,
+      "hd_bytes_after_confirmed_exit": 0,
+      "renderer_rss_mib_at_points": {
+        "before": 765.3,
+        "menu": 759.12,
+        "third": 824.16,
+        "quit": 773.93
+      },
+      "recreated_strips": 2,
+      "four_points": {
+        "before": {
+          "requests": 15,
+          "ready": 15,
+          "closed": 7,
+          "pending": 0,
+          "failed": 0,
+          "bytesCreated": 31457280,
+          "bytesExplicitlyClosed": 14680064,
+          "highOutstanding": 16777216
+        },
+        "menu": {
+          "requests": 15,
+          "ready": 15,
+          "closed": 15,
+          "pending": 0,
+          "failed": 0,
+          "bytesCreated": 31457280,
+          "bytesExplicitlyClosed": 31457280,
+          "highOutstanding": 16777216
+        },
+        "third": {
+          "requests": 17,
+          "ready": 17,
+          "closed": 15,
+          "pending": 0,
+          "failed": 0,
+          "bytesCreated": 35651584,
+          "bytesExplicitlyClosed": 31457280,
+          "highOutstanding": 16777216
+        },
+        "quit": {
+          "requests": 17,
+          "ready": 17,
+          "closed": 17,
+          "pending": 0,
+          "failed": 0,
+          "bytesCreated": 35651584,
+          "bytesExplicitlyClosed": 35651584,
+          "highOutstanding": 16777216
+        }
+      }
+    }
+  ]
+}

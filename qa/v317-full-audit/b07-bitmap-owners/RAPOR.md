@@ -1,0 +1,7 @@
+# V317 B07 · Doruk menüsünde HD şerit temizliği
+
+- **Neden:** ayrı HD şerit önbelleği yalnız sonraki HD çizimi sırasında yaş kontrolü yapıyordu. Sonuçtan DEVAM ile mod ekranına gidildiğinde eski 800 testinde 12 MiB (6 şerit) kapatılmadı. Saldırı bitmap havuzu bundan ayrı.
+- **Düzeltme:** normal sonuç → DEVAM ve maç → Çıkış → Evet sırasında HD şerit kapanışı. Bekleyen her decode benzersiz kimlikle korunuyor; eski decode, aynı ölçüde tekrar girilmiş olsa dahi yeni görseli değiştiremez ve bitince kapanır. Doğrudan Tekrar Oyna HD'yi yeniden kullanmaya devam eder. Çizim, atlas ölçüsü ve yüksek kalite parametreleri değişmedi.
+- **Yerel maçlar:** 740×360 ve 800×360, iki doğal tam Doruk maçı 1→2→3, aynı işleyici; görünen Tekrar Oyna ve DEVAM. Doğrudan tekrarda saldırı havuzu kapanır ama HD korunur. DEVAM ile elde tutulan HD atlas sırasıyla 14 MiB→0 ve 16 MiB→0. 800’de gerçek yeniden girişte iki HD şeridi (4 MiB) yeniden üretildi ve onaylı çıkışta kapandı. 740’ta moddan yeni maç açıldı ancak kısa örnekte HD üretimi yakalanmadı; çıkış kabulü yok, daha uzun takip başlatıldı. Aynı boyutta eski iş, eski başarısızlık ve çift kapatma kontrolleri Node'da ayrı geçti.
+- Bu birikim şerit byte hesabıdır; toplam RAM aynı oranda düşmez. Chromium sürecinin RSS'si ayrıca saklandı, maç içerikleri aynı olmadığından A/B tasarruf iddiası çıkarılmaz. C55, WebGL sahipliği, özel mod menüleri, gerçek çevrim içi ve arka plan ayrı. B07/H16 açık.
+- Bu yama 7c745e69…→e09696b8…; geri dönüş yalnız bu adımı atlayıp önceki SHA'yı kullanmaktır. Canlı/ana dal/Play/AAB değişmedi.
