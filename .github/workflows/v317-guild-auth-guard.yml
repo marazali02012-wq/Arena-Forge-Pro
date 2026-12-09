@@ -1,0 +1,46 @@
+name: V317 shared refresh and guild auth guard
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-guild-auth-guard.yml','qa/v317-full-audit/guild-auth-guard/**']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  guard:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify exact client before and after patch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          q="$RUNNER_TEMP/afp-guild"
+          mkdir -p "$q" evidence candidate
+          gh run download 48419480323 -R "$GITHUB_REPOSITORY" -n v317-auth-session-guard-source-not-release --dir "$q"
+          printf '2ca5562d8f7bfb1267ef8dd1e0679f8030b6b09a424deb68c19b9d4c0dd08eac  %s\n' "$q/index.html" | sha256sum -c -
+          qa=qa/v317-full-audit/guild-auth-guard
+          if AFP_HTML="$q/index.html" node --test "$qa/check.cjs" > evidence/red.txt 2>&1; then exit 1; fi
+          grep -Fx '# fail 4' evidence/red.txt
+          python3 "$qa/patch.py" "$q/index.html" candidate/index.html
+          printf '7923f4fc81b403ca9c4ff3919cd4cce167cc4bad717ccbca5a1e766469909556  %s\n' candidate/index.html | sha256sum -c -
+          AFP_HTML="$PWD/candidate/index.html" node --test "$qa/check.cjs" | tee evidence/green.txt
+          grep -Fx '# pass 6' evidence/green.txt
+          AFP_HTML="$PWD/candidate/index.html" node --test qa/v317-full-audit/auth-body-timeout/check.cjs qa/v317-full-audit/auth-session-guard/check.cjs | tee evidence/regression.txt
+          grep -Fx '# pass 13' evidence/regression.txt
+          (cd candidate && sha256sum index.html > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v317-guild-auth-guard-source-not-release
+          path: candidate/
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-guild-auth-guard-evidence
+          path: evidence/
+          retention-days: 14
