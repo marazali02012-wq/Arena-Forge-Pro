@@ -6,7 +6,11 @@ from threading import Thread
 from playwright.sync_api import sync_playwright
 raw=Path(sys.argv[1]).read_bytes()
 sha=hashlib.sha256(raw).hexdigest()
-assert sha=='3757dd8d602c097695e09a09219d169829a89a05665a2f6109e5ecd248ad1028'
+expected_sha=sys.argv[3] if len(sys.argv)>3 else '3757dd8d602c097695e09a09219d169829a89a05665a2f6109e5ecd248ad1028'
+assert sha==expected_sha
+patched=sha=='a7fdae97556be7ac9c592bb3980f68471e61dc9d9b082de16b1eb7a6664c987f'
+palette={'common':'rgb(195, 206, 221)','rare':'rgb(85, 174, 255)','epic':'rgb(189, 132, 255)','legend':'rgb(255, 182, 72)','platinum':'rgb(98, 242, 226)'}
+marks={'common':'●','rare':'▲','epic':'■','legend':'◆','platinum':'✦'}
 out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
 class Handler(BaseHTTPRequestHandler):
  def log_message(self,*a):pass
@@ -51,17 +55,35 @@ with sync_playwright() as pw:
    p.wait_for_timeout(500)
    row['deck']=p.evaluate("""()=>{const slots=[...document.querySelectorAll('#battlePrepOverlay .hmdDeckSlot.filled')],d=window.__AF39.deck();return slots.map((e,i)=>({id:d[i]?.t,rarity:d[i]?.rarity,cls:e.className,style:getComputedStyle(e).borderColor,shadow:getComputedStyle(e).boxShadow}));}""")
    assert len(row['deck'])==12
+   if patched:
+    groups={x['id']:x['group'] for x in row['catalog']}
+    for card in row['deck']:assert card['style']==palette[groups[card['id']]],card
+    assert p.locator('#battlePrepOverlay .hmdDeckSlot.filled .afp-rarity-mark').count()==12
    snap('deck-original')
    for group,id in examples.items():
     q=p.locator('#battlePrepOverlay .hmdPoolCard[data-deck-type="'+id+'"]')
     q.scroll_into_view_if_needed();q.wait_for(state='visible')
     row['examples'][group]={'id':id,'pool':q.evaluate(style)}
+    if patched:
+     assert q.get_attribute('data-afp-rarity')==group
+     assert row['examples'][group]['pool']['border']==palette[group]
+     marker=q.locator('.afp-rarity-mark')
+     assert marker.count()==1 and marker.inner_text()==marks[group] and marker.is_visible()
+     geometry=q.evaluate("""e=>{
+      const m=e.querySelector('.afp-rarity-mark').getBoundingClientRect(),r=e.getBoundingClientRect();
+      const overlap=(a,b)=>Math.min(a.right,b.right)>Math.max(a.left,b.left)&&Math.min(a.bottom,b.bottom)>Math.max(a.top,b.top);
+      const badges=[...e.querySelectorAll('.hmdCostBadge,small,.afp99-lock')].map(n=>n.getBoundingClientRect());
+      return {fits:m.left>=r.left&&m.right<=r.right&&m.top>=r.top&&m.bottom<=r.bottom,noBadgeOverlap:badges.every(b=>!overlap(m,b)),size:[m.width,m.height]};
+     }""")
+     row['examples'][group]['markGeometry']=geometry
+     assert geometry['fits'] and geometry['noBadgeOverlap'],geometry
     snap(group+'-pool')
     q.tap()
     detail=p.locator('#hmdHeroDetailOverlay.open');detail.wait_for(state='visible')
     assert detail.get_attribute('data-hero-type')==id
     row['examples'][group]['detailLabel']=detail.locator('[data-afp93="rarity"]').inner_text()
     row['examples'][group]['detailText']=detail.inner_text()
+    if patched:assert row['examples'][group]['detailLabel']=={'common':'Sıradan','rare':'Nadir','epic':'Epik','legend':'Efsanevi','platinum':'Platin'}[group]
     snap(group+'-detail')
     detail.locator('.hmdHeroDetailClose').tap();detail.wait_for(state='hidden')
    # Real touch drag of a common starter toward a different slot; cancel without changing the save.
@@ -80,6 +102,9 @@ with sync_playwright() as pw:
     touch('touchMove',[start[j]+(dest[j]-start[j])*i/6 for j in (0,1)]);p.wait_for_timeout(60)
    p.wait_for_timeout(180)
    row['selection'].update(commonDuring=slot.evaluate(style),legendDuring=target.evaluate(style),ghostCount=p.locator('.af334136DragGhost').count(),targetCount=p.locator('.af334136DropTarget').count())
+   if patched:
+    assert row['selection']['legendDuring']['border']==palette['legend']
+    assert row['selection']['legendDuring']['outlineStyle']=='dashed'
    snap('actual-drag-selection')
    touch('touchCancel');p.wait_for_timeout(600)
    assert p.evaluate('window.__AF39.deck().map(x=>x.t)')==deck0
@@ -87,11 +112,21 @@ with sync_playwright() as pw:
    # Active minion collection uses the actual grouping UI, not the legacy DB.
    p.locator('#hmdDeckClose:visible').first.tap()
    p.get_by_role('button',name='Minyonlar',exact=True).first.tap()
-   for group in ('rare','platinum','boss'):
+   for group in ('rare','platinum','boss','common','epic','legend'):
     tab=p.locator('[data-act="mgroup:'+group+'"]:visible').first
     tab.wait_for(state='visible');tab.tap();p.wait_for_timeout(300)
     row.setdefault('filters',{})[group]=p.locator('#af324Shell').inner_text()[:5000]
     snap('collection-'+group)
+    if patched and group!='boss':
+     q=p.locator('#af4Screen .afp134-card[data-act="hero:'+examples[group]+'"]').first
+     q.scroll_into_view_if_needed();q.tap();p.wait_for_timeout(250)
+     q=p.locator('#af4Screen .afp134-card[data-act="hero:'+examples[group]+'"]').first
+     assert q.get_attribute('data-afp-rarity')==group
+     assert q.locator('.afp-rarity-mark').inner_text()==marks[group]
+     selected=q.evaluate(style)
+     row.setdefault('collectionSelected',{})[group]=selected
+     assert selected['border']==palette[group] and selected['outlineStyle']=='dashed',selected
+     snap('collection-selected-'+group)
    row['complete']=True
   except Exception as e:
    row['complete']=False;row['failure']=str(e);row['trace']=traceback.format_exc()
