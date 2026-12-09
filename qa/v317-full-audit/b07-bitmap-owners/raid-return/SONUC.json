@@ -1,0 +1,101 @@
+{
+  "spider_800": [
+    {
+      "label": "base",
+      "sha256": "e09696b8f13dd21fc988f95f2b78128d2203014111552c652ff2c88c51eb1513",
+      "before": {
+        "level": 5,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0,
+        "activeLevel": 5,
+        "lastResult": "",
+        "credits": 250,
+        "trophies": 0,
+        "relicDust": 0
+      },
+      "after": {
+        "level": 6,
+        "highest": 5,
+        "wins": 1,
+        "losses": 0,
+        "activeLevel": 0,
+        "lastResult": "win",
+        "credits": 636,
+        "trophies": 0,
+        "relicDust": 8
+      },
+      "result": "win",
+      "drags": 9,
+      "errors": [],
+      "return_is_real_raid_lobby": true,
+      "bytes_before": {
+        "attack-blob": 5077568,
+        "hd-image": 16777216
+      },
+      "bytes_after": {
+        "attack-blob": 5077568,
+        "hd-image": 16777216
+      }
+    },
+    {
+      "label": "fixed",
+      "sha256": "7f5df7255ff7042a404fe3d3081e886e9acee9221605281116e1fd574cb6baac",
+      "before": {
+        "level": 5,
+        "highest": 0,
+        "wins": 0,
+        "losses": 0,
+        "activeLevel": 5,
+        "lastResult": "",
+        "credits": 250,
+        "trophies": 0,
+        "relicDust": 0
+      },
+      "after": {
+        "level": 6,
+        "highest": 5,
+        "wins": 1,
+        "losses": 0,
+        "activeLevel": 0,
+        "lastResult": "win",
+        "credits": 636,
+        "trophies": 0,
+        "relicDust": 8
+      },
+      "result": "win",
+      "drags": 7,
+      "errors": [],
+      "return_is_real_raid_lobby": true,
+      "bytes_before": {
+        "attack-blob": 4630144,
+        "hd-image": 6291456
+      },
+      "bytes_after": {
+        "attack-blob": 0,
+        "hd-image": 0
+      }
+    }
+  ],
+  "doruk_740_retest": {
+    "sha256": "e09696b8f13dd21fc988f95f2b78128d2203014111552c652ff2c88c51eb1513",
+    "stages": {
+      "old_end": {
+        "attack-blob": 5950912,
+        "hd-image": 4194304
+      },
+      "after_continue": {
+        "attack-blob": 0,
+        "hd-image": 0
+      },
+      "active_after_reentry": {
+        "attack-blob": 4941056,
+        "hd-image": 4194304
+      },
+      "after_confirmed_quit": {
+        "attack-blob": 0,
+        "hd-image": 0
+      }
+    }
+  }
+}

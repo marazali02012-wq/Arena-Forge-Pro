@@ -1,0 +1,15 @@
+const vm=require('node:vm'),fs=require('node:fs'),assert=require('node:assert/strict');
+const s=fs.readFileSync(process.argv[2],'utf8');
+const m=s.match(/releaseResultBattleArt:\(\)=>\{[^\n]+?\},/g);
+assert.equal(m.length,1);assert.equal(s.split('root.__AFP171Bridge?.releaseResultBattleArt?.();').length-1,2);
+let attack=0,hd=0;
+const g={playing:true,afBatchBitmapPool:{releaseReady:()=>attack++},window:{AFNewMinions:{releaseHD:()=>hd++}}};
+const api=vm.runInNewContext('({'+m[0]+'})',g);
+assert.equal(api.releaseResultBattleArt(),false);
+assert.equal(attack,0);assert.equal(hd,0);
+g.playing=false;
+assert.equal(api.releaseResultBattleArt(),true);
+assert.equal(attack,1);assert.equal(hd,1);
+g.window.AFNewMinions=null;g.afBatchBitmapPool=null;
+assert.equal(api.releaseResultBattleArt(),true);
+console.log('PASS: active battle untouched; completed battle clears both pools; optional fallbacks safe');

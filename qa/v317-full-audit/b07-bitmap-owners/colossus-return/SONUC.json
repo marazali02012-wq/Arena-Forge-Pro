@@ -1,0 +1,46 @@
+{
+  "sha256": "7f5df7255ff7042a404fe3d3081e886e9acee9221605281116e1fd574cb6baac",
+  "viewport": [
+    800,
+    360
+  ],
+  "mode": "solo Colossus; local Chromium",
+  "before": {
+    "level": 1,
+    "highest": 0,
+    "wins": 0,
+    "losses": 0,
+    "activeLevel": 1,
+    "lastResult": "",
+    "history": []
+  },
+  "after": {
+    "level": 2,
+    "highest": 1,
+    "wins": 1,
+    "losses": 0,
+    "activeLevel": 0,
+    "lastResult": "win"
+  },
+  "victories_emitted": 1,
+  "boss_visible": true,
+  "attack_visible": true,
+  "result_grants": {
+    "cups": 0,
+    "credits": 200,
+    "tp": 100,
+    "dust": 0,
+    "levels": 1
+  },
+  "return_label": "DEVAM\u00a0\u00bb",
+  "legacy_button_visible": false,
+  "bitmap_bytes_before": {
+    "attack-blob": 3530496,
+    "hd-image": 10485760
+  },
+  "bitmap_bytes_after": {
+    "attack-blob": 0,
+    "hd-image": 0
+  },
+  "page_errors": []
+}
