@@ -1,0 +1,76 @@
+[
+  {
+    "from": "boot",
+    "to": "home",
+    "records": [
+      {
+        "api": "getImageData",
+        "site": "    at build (<local>/:11166:13) |     at K.img.onload (<local>/:11093:53)",
+        "detail": "512\u00d7256",
+        "calls": 77,
+        "bytes": 40370176,
+        "max": 524288
+      },
+      {
+        "api": "getImageData",
+        "site": "    at im.onload (<local>/:16946:17)",
+        "detail": "335\u00d7335",
+        "calls": 9,
+        "bytes": 5387884,
+        "max": 802272
+      }
+    ]
+  },
+  {
+    "from": "home",
+    "to": "match-1-end",
+    "records": [
+      {
+        "api": "ImageBitmap",
+        "site": "",
+        "detail": "608\u00d7580",
+        "calls": 13,
+        "bytes": 23149056,
+        "max": 2097152
+      },
+      {
+        "api": "getImageData",
+        "site": "    at af317BowMakeParts (<local>/:11282:13) |     at Object.af317BowCanvas [as bowCanvas] (<local>/:11311:26) |     at drawHero (<local>/:17922:32)",
+        "detail": "256\u00d7256",
+        "calls": 6,
+        "bytes": 1572864,
+        "max": 262144
+      },
+      {
+        "api": "getImageData",
+        "site": "    at af317BowMakeParts (<local>/:11282:13) |     at af317BowCanvas (<local>/:11311:26) |     at drawHero (<local>/:17925:9)",
+        "detail": "256\u00d7256",
+        "calls": 1,
+        "bytes": 262144,
+        "max": 262144
+      }
+    ]
+  },
+  {
+    "from": "match-1-end",
+    "to": "match-2-end",
+    "records": [
+      {
+        "api": "ImageBitmap",
+        "site": "",
+        "detail": "552\u00d7560",
+        "calls": 12,
+        "bytes": 21975936,
+        "max": 2097152
+      },
+      {
+        "api": "getImageData",
+        "site": "    at af317BowMakeParts (<local>/:11282:13) |     at Object.af317BowCanvas [as bowCanvas] (<local>/:11311:26) |     at drawHero (<local>/:17922:32)",
+        "detail": "256\u00d7256",
+        "calls": 1,
+        "bytes": 262144,
+        "max": 262144
+      }
+    ]
+  }
+]

@@ -1,0 +1,186 @@
+[
+  {
+    "viewport": [
+      740,
+      360
+    ],
+    "before_sha256": "12507864a9495000efebb4b96c3924af2e36dc51fd62e0639a4dafb5f13927fc",
+    "after_sha256": "78d8cf28007a33f536d733b094d6303f95ebdf803160624c2692886fc0b7fbd7",
+    "identical_meshes": 77,
+    "mesh_snapshot_sha256": "121551ac0374e4f7795a8ba757d20f4a8017666c478a87fd0b66749132aa1c1a",
+    "rgba_readback_bytes_before": 40370176,
+    "rgba_readback_bytes_after": 20185088,
+    "page_errors": 0,
+    "comparison_size": [
+      325,
+      170
+    ],
+    "rgb_pixels_changed": 0,
+    "compared_battle_crop_sha256": "ea345c48f79db7366a099f882a4dcc29079e32af053ae62b8955e9960fd4a85d",
+    "controlled_frame": {
+      "s": {
+        "x": 0.42,
+        "ground": 150.3982875,
+        "type": "hero-mesh",
+        "wW": 0,
+        "p": 0,
+        "flip": 1,
+        "fsv": 1,
+        "natF": 1,
+        "feet": [
+          [
+            312.22061258429744,
+            147.40549593981962
+          ],
+          [
+            358.7060902918302,
+            145.14814143860525
+          ]
+        ],
+        "low": 160.09136638110968,
+        "soles": [
+          152.53139795254194,
+          152.54421849735144
+        ],
+        "tau": 0.44445333333333303,
+        "stance": [
+          false,
+          true
+        ],
+        "limbX": [
+          312.22061258429744,
+          358.7060902918302
+        ],
+        "hurt": 0
+      },
+      "a": {
+        "x": 0.58,
+        "ground": 150.5710875,
+        "type": "hero-mesh",
+        "wW": 0,
+        "p": 0,
+        "flip": -1,
+        "fsv": -1,
+        "natF": 1,
+        "feet": [
+          [
+            431.1379093236976,
+            147.1612299650892
+          ],
+          [
+            408.3180899317279,
+            146.89893366187312
+          ]
+        ],
+        "low": 150.13329087348137,
+        "soles": [
+          150.13329087348137,
+          149.302501161483
+        ],
+        "tau": 0.44445333333333303,
+        "stance": [
+          false,
+          true
+        ],
+        "limbX": [
+          431.1379093236976,
+          408.3180899317279
+        ],
+        "hurt": 0
+      },
+      "d": false
+    }
+  },
+  {
+    "viewport": [
+      800,
+      360
+    ],
+    "before_sha256": "12507864a9495000efebb4b96c3924af2e36dc51fd62e0639a4dafb5f13927fc",
+    "after_sha256": "78d8cf28007a33f536d733b094d6303f95ebdf803160624c2692886fc0b7fbd7",
+    "identical_meshes": 79,
+    "mesh_snapshot_sha256": "f381ca196ebcaef3b08002ab3cc46319c7408da540def8dc856817df0c4582dd",
+    "rgba_readback_bytes_before": 41418752,
+    "rgba_readback_bytes_after": 20709376,
+    "page_errors": 0,
+    "comparison_size": [
+      352,
+      170
+    ],
+    "rgb_pixels_changed": 0,
+    "compared_battle_crop_sha256": "b3a1f41b94cfdfc2718f2e1ad74ab6f169ea4160d4fdc89a576fb20928ed2ec5",
+    "controlled_frame": {
+      "s": {
+        "x": 0.42,
+        "ground": 150.3982875,
+        "type": "hero-mesh",
+        "wW": 0,
+        "p": 0,
+        "flip": 1,
+        "fsv": 1,
+        "natF": 1,
+        "feet": [
+          [
+            338.1886125842975,
+            147.40549593981962
+          ],
+          [
+            384.6740902918302,
+            145.14814143860525
+          ]
+        ],
+        "low": 160.09136638110968,
+        "soles": [
+          152.53139795254194,
+          152.54421849735144
+        ],
+        "tau": 0.44445333333333303,
+        "stance": [
+          false,
+          true
+        ],
+        "limbX": [
+          338.1886125842975,
+          384.6740902918302
+        ],
+        "hurt": 0
+      },
+      "a": {
+        "x": 0.58,
+        "ground": 150.5710875,
+        "type": "hero-mesh",
+        "wW": 0,
+        "p": 0,
+        "flip": -1,
+        "fsv": -1,
+        "natF": 1,
+        "feet": [
+          [
+            465.16990932369765,
+            147.1612299650892
+          ],
+          [
+            442.35008993172795,
+            146.89893366187312
+          ]
+        ],
+        "low": 150.13329087348137,
+        "soles": [
+          150.13329087348137,
+          149.302501161483
+        ],
+        "tau": 0.44445333333333303,
+        "stance": [
+          false,
+          true
+        ],
+        "limbX": [
+          465.16990932369765,
+          442.35008993172795
+        ],
+        "hurt": 0
+      },
+      "d": false
+    }
+  }
+]

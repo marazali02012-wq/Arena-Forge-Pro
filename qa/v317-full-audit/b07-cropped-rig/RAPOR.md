@@ -1,0 +1,8 @@
+# V317 B07 · İskelet hazırlığında yalnız gereken pikseller
+
+- Kök neden: `AF321.build`, 512×256 atlasın tamamını CPU'ya okuyordu ve kullanılmayan birleşik alfa dizisini kuruyordu. Gövde geometrisi aslında yalnız soldaki 256×256 kareyi kullanır. Sağdaki kılıç/yay katmanı render sırasında hâlâ tam kaynak atlası ve mevcut UV'leriyle çizilir.
+- Tercih: 256×256 kırpılmış CPU tuvali. Tüm atlas dosyasını küçültmek veya kemikleri gecikmeli kurmak aynı iş değil; silahları/ilk saldırıyı riske atar. Oyun görselleri, çözünürlük ayarları, savaş kuralları ve 59 minyon kaydı değişmedi.
+- RED/GREEN: 740×360 eski 77 okuma 38,50 MiB, yeni 19,25 MiB. 800×360 eski 79 okuma 39,50 MiB, yeni 19,75 MiB. Tam şekil, verteks ve indeks SHA256'ları, yer teması ve silah koordinatları birebir. Altı boss rig'i ilk 800 koşusunda henüz hazırlanmadığı için eşsiz küme karşılaştırması reddedildi; son eşli koşuda iki taraf da 79.
+- İki kontrollü savaş çözünürlüğünde Ağır Zırhlı ve Orman Okçusu için hem aynı poz hem kırpılan oyun karelerinde 0 farklı RGB piksel. PNG'ler üzerinden ölçüldü; ONIZLEME.webp yalnız görsel sunum. Yerel Chromium çizimi, fiziksel cihaz veya tam maç kabulü değil.
+- Değerler toplam RGBA okuma **hacmi**; bu kadar anlık ya da kalıcı RAM tasarrufu iddia edilmez. İlk iki maçta ImageBitmap üretimi hacmi yaklaşık 22,08 ve 20,96 MiB, sahiplik/ömür henüz ayrı. Uzun ayrıntılı CDP izinde yedi GUID doğrulandı fakat aktarım olayı gelmedi; tahsis sonucu RED. B07/H16 ve Android ölçümü açık. İki doğal maç ve Tekrar Oyna regresyonu ayrıca başladı.
+- Bu dar yama exact 12507864… → 78d8cf28… . Önceki HTML'i kullanmak ve bu tek SHA-korumalı adımı atlamak geri dönüş yoludur. Canlı, ana dal, Play ve AAB yok.
