@@ -1,0 +1,5 @@
+# V317 · doğal Android ilk savaş iki çözünürlükte
+
+[GitHub Actions 48256343182](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48256343182): 740 (148138904025) ve 800 (148138904497) başarı. Artifact 16259959764 ve 16260782758 referans SHA256 ve ZIP CRC ile doğrulandı. Aynı gömülü HTML 1f422eaca8033a59f7fcd5c8632d0110d4acd091fde3580c7fb80e6aa5353dd2. Çevrimdışı Android 11 emülatöründe gerçek kart sürükleme (740: 171,324→200,175; 800: 196,324→216,175), normal zafer ve Devam hit-test. Maç ve zafer 0→1, kredi 250→300, TP 0→50. Force-stop ve tekrar misafir girişinden sonra profil kimliği özeti ve sayaçlar birebir aynı; ölümcül hata yok. 740'ta eğitim 1/2 ve 2/2, zafer ve ana üs kareleri gözle denetlendi; sandık 1/4 yeniden girişte ekranda.
+
+İki açık durum ayrı: (1) eylemsiz süre zaferi; (2) ilk savaşın 740 ve 800 gerçek Android karelerinde bazı kart portreleri boş veya dar, bulanık şeritler halinde. İşlevsel zafer bu kartların görsel kabulü değildir. Sonraki görsel tanı: gerçek img kaynak/ölçü ve atlas kesiti, CSS ve Android WebView yükleme yolunu ayır. Fiziksel cihaz, genel performans, AAB ve Play açık.
