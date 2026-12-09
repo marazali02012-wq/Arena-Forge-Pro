@@ -1,0 +1,45 @@
+{
+  "inputs": {
+    "kolosus-integrated/browser.py": "985ea237e3e3ff1bbb62dd1781acfafd8706b7743fa8060dce8b46c34965ef52",
+    "kolosus-integrated/relay.cjs": "7451c2e1aca8f18ec6001778199565c96b35d64466b08dce2eb594a4aaf49311",
+    "kolosus-integrated/client.cjs": "41d08663c263e589b7bcabc1de6b4a7c3b5e276e05dfd976eeaa64425513f757",
+    "kolosus-integrated/viewer.html": "c69625d1498f7969376b71ad3c5913cbc8b0ad3592268b2a534e0fc986e559b1",
+    "kolosus-views/views.cjs": "cf587a79f471e4c84609248f36103533c8e40e2feef37f5e1e2e265f487b852f",
+    "kolosus-result-flow/flow.cjs": "8090e15b0ff8d407b5a68c3fea4057689e40bb757f8e44582bb508112cb76236",
+    "kolosus-result-flow/store_cli.py": "fd29bd777f5e367d55d891b54e239ef6b25f8fd31ad973e20ac2dc42e74c2ab7",
+    "kolosus-result-store/receipt.py": "abf90ec28bad901ac74bbd5f3150aea16c51192978c6112b91e8620fbc8e3d8a",
+    "kolosus-roster-probe/room.cjs": "7e68c2e6dce7d5ff80efbd20506484ead27ef67779a0fd726f1653476ffa07ee",
+    "kolosus-match-state/match-state.cjs": "0c5be1e19a6264afcca4ced2f9e3bb3f8c05571605ae4bea5a5edae2f4338cbe",
+    "kolosus-match-state/card-intake.cjs": "38d53d1a5cda082d4da74c7b54b2e317498bbca78967b38174fc899e8b959f38",
+    "kolosus-card-labels/labels.cjs": "a221901739ecbd6706db4c7ca9ff59c74e4b8662b7ac43926ec01d910ba8664d",
+    "kolosus-shared-boss/boss.cjs": "2aa0ae5bbc05300f6b586c8c547dfa53e3c62c01604b5cb7f3d74625d6a75ba4",
+    "kolosus-four-engine/four.js": "312871597cf5aa265d5a0f2bec4e3b1525acf77663a5e9c668e598bd3d9a3443",
+    "kolosus-team-engine/team.cjs": "9881f0793606f825874b500da980593f0388c958ab4c6c03c41ae1de0510424e",
+    "kolosus-boss-slam/slam.cjs": "ebfb3cd75f9c89ca9f0e179f3c55f4970fbe0843e954c434a718266b04381f6d",
+    "kolosus-boss-slam/inject.js": "46190ca0d065ee8e143e1d5439e00a2da870fd03cab6499d754a51788130ef03",
+    "kolosus-attribution/attribution.cjs": "238a99e9f68c1e229611eba277fd24ce32c2d059e3b3d71196bf7f89033d9c4c",
+    "kolosus-damage-source/provenance.js": "920514c0817f07163daeb63eb363e99df505573223ddeb1a741809b643e5aa74",
+    "kolosus-damage-source/trace.js": "4d569634b8da738b601aa33c4779c2007764a227a9cc35677ab1d74ebd475b58",
+    "kolosus-neutral-objective/diagnostic.patch": "49459fb29f364a6fc1aaf8897debf6ac47c9f880d544fc079f1d868e4f86dd1d",
+    "kolosus-neutral-objective/neutral-objective.patch": "67b5064b8715251e76c4b1ff69178af43376c180c8de203bebc67effe2accfc6",
+    "kolosus-team-verdict/verdict.cjs": "c97f216644d3852b0d8c6c74b81d4c558c4c5f3947085370fb14ffd18ccef8aa",
+    "kolosus-team-verdict/check.cjs": "211f51ddb3f44c9d98d4706b6e94435b9f79abadd6c18bb5f7adb25735663ed7",
+    "kolosus-team-verdict/team-ui.patch": "44bc2677b0324c2b6d34c7e0d4373b01a5dd5cb147ea45543424b6d3ee577b31",
+    "kolosus-team-verdict/team-browser.patch": "431c5d0bbb7d816cbc61d1c3c2b94fb151d562acccff281b46c8bf382bf0b119",
+    "kolosus-rejoin-pending/check-rejoin-next.py": "06593e6d60a39f34a3db0888572820fdafc46965cb7a1f217fdd2555484c3f4c",
+    "kolosus-rejoin-pending/client-reconnect.patch": "c03dbb729d7b4657e43767d34b4b73c7c1c66b1cd57b00a3b3e5a54a8eb31539",
+    "kolosus-rejoin-pending/verify.patch": "b520ceb2c01cb71b1a36c21c7cf0d072ca76c209422dad3fdbcf43dbf71970e1"
+  },
+  "patches": [
+    "kolosus-neutral-objective/diagnostic.patch",
+    "kolosus-neutral-objective/neutral-objective.patch",
+    "kolosus-team-verdict/team-ui.patch",
+    "kolosus-team-verdict/team-browser.patch",
+    "kolosus-rejoin-pending/client-reconnect.patch",
+    "kolosus-rejoin-pending/verify.patch"
+  ],
+  "aliases": {
+    "kolosus-team-verdict/verdict.cjs": "kolosus-integrated/verdict.cjs",
+    "kolosus-rejoin-pending/check-rejoin-next.py": "kolosus-integrated/check-rejoin-next.py"
+  }
+}
