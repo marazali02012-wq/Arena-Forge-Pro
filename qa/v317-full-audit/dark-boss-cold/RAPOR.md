@@ -1,0 +1,6 @@
+# Karanlık Geçit · Boşluk İmparatoru'nun gerçek maçtaki ilk karesi
+
+- Önceki düzeltme, çözülmüş bekleme atlasını yeniden kullanmıştı. Gerçek 800×360 maçında bir açık daha bulundu: genel açılış önbelleği, sanat tablosu henüz yokken çalışmış. 43,165 oyun saniyesinde ilk boss çiziminde atlas hazır değildi ve özel çizici false döndü. Bir sonraki kare doğruydu; önceki doğal strict test bu yüzden ilk kareyi kabul etmemişti.
+- Yama yalnız gerçek Karanlık Geçit karşılaşmasında seçili boss'un mevcut atlasını oyun 2. saniyeyi geçince erkenden ister. Tüm bossları yeniden yüklemez. Kimin/ne zaman doğacağı, menzil, hasar, ek kaynak ve çevrim içi çalışma değişmedi. 128 izole uygunluk örneğinde true/false kararları aynı.
+- Aynı giriş ve yerel test profili (giriş koşulları + iki Karanlık zaferi) ile ayrı 800×360 gerçek fare maçında atlas 2,087 oyun saniyesinde çözülmüştü. Boss ilk görünür çizimde (41,719) kendi atlasındaydı; ilk 12 çizimde yanlış yol yok. Her iki maç tek zafer, +32 kupa, +550 kredi. Bu canlı hesap, fiziksel telefon, eşli hasar karşılaştırması veya bütün Karanlık bosslarının doğal testi değildir.
+- Exact yeni aday: `731240edabe68fce576dc0aec8abe9169eddb5556c50bf1f9f168fbfbbdb6b78`. `apply.py` ters yama ispatı, `guards.cjs` 128 kontrol, `test.py` + `observe.js` gerçek maç kaydı. Play/AAB değişmedi.

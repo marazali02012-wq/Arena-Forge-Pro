@@ -1,0 +1,220 @@
+[
+ {
+  "case": "800",
+  "sha256": "824c48ecd167d017512ef5b58803db7b9d236a42f7ac1e5a08e5b4ca5d54dce5",
+  "prewarm": [
+   {
+    "t": 0,
+    "hasNorm": false,
+    "building": false,
+    "hasSrc": false,
+    "cache": false,
+    "decoded": false
+   },
+   {
+    "t": 43.16540000000029,
+    "hasNorm": false,
+    "building": false,
+    "hasSrc": true,
+    "cache": false,
+    "decoded": false
+   },
+   {
+    "t": 43.18210000000029,
+    "hasNorm": true,
+    "building": false,
+    "hasSrc": true,
+    "cache": true,
+    "decoded": true
+   },
+   {
+    "t": 43.24870000000029,
+    "hasNorm": true,
+    "building": false,
+    "hasSrc": true,
+    "cache": true,
+    "decoded": true
+   }
+  ],
+  "first_two_draws": [
+   {
+    "t": 43.16540000000029,
+    "before": {
+     "hasNorm": false,
+     "building": false,
+     "hasSrc": true,
+     "cache": false,
+     "decoded": false
+    },
+    "returned": false,
+    "type": null,
+    "ownFallback": null,
+    "after": {
+     "hasNorm": false,
+     "building": true,
+     "hasSrc": true,
+     "cache": true,
+     "decoded": false
+    }
+   },
+   {
+    "t": 43.18210000000029,
+    "before": {
+     "hasNorm": true,
+     "building": false,
+     "hasSrc": true,
+     "cache": true,
+     "decoded": true
+    },
+    "returned": true,
+    "type": "atlas",
+    "ownFallback": "boss_bosluk_imparatoru",
+    "after": {
+     "hasNorm": true,
+     "building": false,
+     "hasSrc": true,
+     "cache": true,
+     "decoded": true
+    }
+   }
+  ],
+  "result": {
+   "v": "win",
+   "mode": "duel",
+   "resultMode": "",
+   "kind": "dark",
+   "sec": 47,
+   "gain": {
+    "cups": 32,
+    "credits": 550,
+    "tp": 125,
+    "dust": 0,
+    "levels": 1
+   },
+   "stats": {
+    "deployed": 11,
+    "kills": 11,
+    "damage": 673,
+    "towerDamage": 39828,
+    "portalTaken": 28512,
+    "spells": 0,
+    "lost": 7
+   }
+  },
+  "profile": {
+   "floor": 0,
+   "darkWins": 3,
+   "credits": 800,
+   "cups": 432
+  }
+ },
+ {
+  "case": "fixed-800",
+  "sha256": "731240edabe68fce576dc0aec8abe9169eddb5556c50bf1f9f168fbfbbdb6b78",
+  "prewarm": [
+   {
+    "t": 0,
+    "hasNorm": false,
+    "building": false,
+    "hasSrc": false,
+    "cache": false,
+    "decoded": false
+   },
+   {
+    "t": 2.036899999999626,
+    "hasNorm": false,
+    "building": false,
+    "hasSrc": true,
+    "cache": false,
+    "decoded": false
+   },
+   {
+    "t": 2.0868999999996256,
+    "hasNorm": true,
+    "building": false,
+    "hasSrc": true,
+    "cache": true,
+    "decoded": true
+   },
+   {
+    "t": 2.170299999999627,
+    "hasNorm": true,
+    "building": false,
+    "hasSrc": true,
+    "cache": true,
+    "decoded": true
+   }
+  ],
+  "first_two_draws": [
+   {
+    "t": 41.718699999999636,
+    "before": {
+     "hasNorm": true,
+     "building": false,
+     "hasSrc": true,
+     "cache": true,
+     "decoded": true
+    },
+    "returned": true,
+    "type": "atlas",
+    "ownFallback": "boss_bosluk_imparatoru",
+    "after": {
+     "hasNorm": true,
+     "building": false,
+     "hasSrc": true,
+     "cache": true,
+     "decoded": true
+    }
+   },
+   {
+    "t": 41.73529999999963,
+    "before": {
+     "hasNorm": true,
+     "building": false,
+     "hasSrc": true,
+     "cache": true,
+     "decoded": true
+    },
+    "returned": true,
+    "type": "atlas",
+    "ownFallback": "boss_bosluk_imparatoru",
+    "after": {
+     "hasNorm": true,
+     "building": false,
+     "hasSrc": true,
+     "cache": true,
+     "decoded": true
+    }
+   }
+  ],
+  "result": {
+   "v": "win",
+   "mode": "duel",
+   "resultMode": "",
+   "kind": "dark",
+   "sec": 51,
+   "gain": {
+    "cups": 32,
+    "credits": 550,
+    "tp": 125,
+    "dust": 0,
+    "levels": 1
+   },
+   "stats": {
+    "deployed": 13,
+    "kills": 12,
+    "damage": 883,
+    "towerDamage": 39851,
+    "portalTaken": 32950,
+    "spells": 0,
+    "lost": 11
+   }
+  },
+  "profile": {
+   "floor": 0,
+   "darkWins": 3,
+   "credits": 800,
+   "cups": 432
+  }
+ }
+]
