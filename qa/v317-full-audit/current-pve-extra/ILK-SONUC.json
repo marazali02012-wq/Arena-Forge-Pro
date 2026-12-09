@@ -1,0 +1,126 @@
+[
+  {
+    "job": "matches (800, dark)",
+    "pay": 550,
+    "medal": 2,
+    "raid": {
+      "darkWins": 1
+    },
+    "win": "win",
+    "stable": true,
+    "error": 0,
+    "spawn": false
+  },
+  {
+    "job": "matches (740, dark)",
+    "pay": 550,
+    "medal": 2,
+    "raid": {
+      "darkWins": 1
+    },
+    "win": "win",
+    "stable": true,
+    "error": 0,
+    "spawn": false
+  },
+  {
+    "job": "matches (740, sky)",
+    "pay": 265,
+    "medal": 2,
+    "raid": {
+      "level": 2,
+      "highest": 1
+    },
+    "win": "win",
+    "stable": true,
+    "error": 0,
+    "spawn": false
+  },
+  {
+    "job": "matches (800, solo)",
+    "pay": 200,
+    "medal": 1,
+    "raid": {
+      "level": 2,
+      "highest": 1,
+      "wins": 1,
+      "losses": 0,
+      "activeLevel": 0,
+      "lastResult": "win",
+      "history": [
+        {
+          "level": 1,
+          "result": "win",
+          "at": 1796815748757
+        }
+      ]
+    },
+    "win": "win",
+    "stable": true,
+    "error": 0,
+    "spawn": true
+  },
+  {
+    "job": "matches (800, sky)",
+    "pay": 265,
+    "medal": 2,
+    "raid": {
+      "level": 2,
+      "highest": 1
+    },
+    "win": "win",
+    "stable": true,
+    "error": 0,
+    "spawn": false
+  },
+  {
+    "job": "matches (800, secret)",
+    "pay": 550,
+    "medal": 1,
+    "raid": {
+      "level": 2,
+      "darkWins": 3
+    },
+    "win": "win",
+    "stable": true,
+    "error": 0,
+    "spawn": false
+  },
+  {
+    "job": "matches (740, solo)",
+    "pay": 200,
+    "medal": 1,
+    "raid": {
+      "level": 2,
+      "highest": 1,
+      "wins": 1,
+      "losses": 0,
+      "activeLevel": 0,
+      "lastResult": "win",
+      "history": [
+        {
+          "level": 1,
+          "result": "win",
+          "at": 1796815748365
+        }
+      ]
+    },
+    "win": "win",
+    "stable": true,
+    "error": 0,
+    "spawn": true
+  },
+  {
+    "job": "matches (740, secret)",
+    "pay": 550,
+    "medal": 1,
+    "raid": {
+      "level": 2,
+      "darkWins": 3
+    },
+    "win": "win",
+    "stable": true,
+    "error": 0,
+    "spawn": false
+  }
+]
