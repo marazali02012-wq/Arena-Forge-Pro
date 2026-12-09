@@ -1,0 +1,6 @@
+# V317 temiz Android kurulumu ve ilk maç doğrulaması
+
+- [CI 48339163101](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48339163101), commit `fb421ca5d4cd2e982c916414b3bb5694bda30643`. Önceden paket olmayan Android 11 KVM, çevrimdışı 800×360. Geçici test sertifikasıyla release biçimli ve debug olmayan `com.arenaforgepro.game`, sürüm 317, min24/target36. V316 kurulmadı, `install -r` kullanılmadı. İş akışının eski adı bu koşuyu sürüm yükseltmesi yapmaz.
+- Kaynak `591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b`. Temiz cihazda gerçek misafir ve Alize eğitim ekranı, doğal zafer, Devam, ana üs açılışı. Önce 0 TP, 250 kredi, 0 maç, 0 zafer; maç sonrası **50 TP, 300 kredi, 1 maç, 1 zafer**.
+- İki ayrı soğuk açılışta ana üs ve Sandık Aç rehberi görüldü, ilk savaş eğitimi dönmedi. Misafir kimliğinin özeti ve bütün sayılan değerler iki açılışta korundu. Fatal AndroidRuntime kaydı yok.
+- [Kanıt ZIP'i](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48339163101/artifacts/16302962267) SHA256 `b9b6830e8e8638ea88d0e0b5a39c3fdbe51275c0e99c31aabb63a822a9012c0b`. Tekrar indirildi; SHA, ZIP CRC, manifest, 4 JSON ve dört görüntü ayrı kontrol edildi. Fiziksel telefon, Play imzalı güncelleme, ilerlemiş V316 Android kaydının taşınması ve canlı kabul hâlâ ayrı. AAB teslimi veya Play yüklemesi yapılmadı.
