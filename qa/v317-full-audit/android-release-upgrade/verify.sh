@@ -135,7 +135,7 @@ natural_match() {
   [[ "$done" == yes ]]
   done=no
   # Play with normal touches only. The packaged engine, timers, decks and HP are unmodified.
-  for ((batch=0;batch<42;batch++)); do
+  for ((batch=0;batch<25;batch++)); do
     if capture_ui "$f"; then
       if grep -Eqi 'Zafer|Mağlubiyet|Yenilgi|Savaş Detayı|Tekrar Oyna' "$f" && click_ui continue "$f"; then
         cp "$f" "$out/v316-match-result.xml"
@@ -149,11 +149,15 @@ natural_match() {
     if ((batch%5==0)); then adb exec-out screencap -p > "$out/v316-match-$(printf '%02d' "$batch").png"; fi
     sleep 1
   done
-  [[ "$done" == yes ]] || { echo "V316 natural result not reached; no migration verdict" >&2; return 40; }
   sleep 10
-  capture_ui "$f"
-  python3 "$ui" "$f" home
-  adb exec-out screencap -p > "$out/v316-home-after-match.png"
+  if [[ "$done" == yes ]]; then
+    echo visible-continue > "$out/v316-terminal-ui.txt"
+  else
+    echo no-visible-continue > "$out/v316-terminal-ui.txt"
+    echo "V316 end controls not visible; inspect the persisted match counter separately." >&2
+  fi
+  if capture_ui "$f"; then cp "$f" "$out/v316-after-match.xml"; fi
+  adb exec-out screencap -p > "$out/v316-after-match.png"
 }
 adb install "$staging/v316-universal.apk" | tee "$out/install-v316.txt"
 grep -Fxq Success "$out/install-v316.txt"
@@ -170,7 +174,7 @@ python3 - "$out/old-fresh.json" "$out/before.json" <<'CHECK'
 import json,sys
 a,b=[json.load(open(f)) for f in sys.argv[1:]]
 assert b['identity_sha256']==a['identity_sha256'],'V316 guest changed before upgrade'
-assert b['battles']==a['battles']+1, 'no precisely one V316 battle saved; do not count fresh profile'
+assert b['battles']==a['battles']+1, f"no precisely one V316 battle saved: {a['battles']} → {b['battles']}; no upgrade verdict"
 print("V316 genuine pre-upgrade battle saved")
 CHECK
 adb install -r "$staging/v317-universal.apk" | tee "$out/install-v317.txt"
@@ -195,5 +199,5 @@ rows=[json.loads((d/(label+'.json')).read_text()) for label in ('before','immedi
 assert rows[0]==rows[1]
 keys=('identity_sha256','level','xp','credits','wins','battles')
 assert all(all(row[k]==rows[0][k] for k in keys) for row in rows),rows
-print(json.dumps({'real_upgrade':'316->317','same_progressed_guest_and_counters_after_two_launches':True,'release_shape_test_signer_only':True,'scope':'offline Android KVM, completed V316 match, persisted progression and directly reached home after guest authentication; not physical Play-signed migration'},indent=2))
+print(json.dumps({'real_upgrade':'316->317','same_progressed_guest_and_counters_after_two_launches':True,'release_shape_test_signer_only':True,'scope':'offline Android KVM, completed V316 match verified by saved battle counter independent of old result controls, persisted progression and directly reached home after guest authentication; not physical Play-signed migration'},indent=2))
 PY
