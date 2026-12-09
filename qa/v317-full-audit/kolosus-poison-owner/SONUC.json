@@ -1,0 +1,367 @@
+{
+  "control-red800": {
+    "width": 800,
+    "control": {
+      "remainingHp": 325,
+      "key": "af37_zehirci",
+      "sourceRemoved": true
+    },
+    "ticks": [
+      {
+        "at": 1.6536999999996278,
+        "applied": 3,
+        "owner": {
+          "seat": 1,
+          "team": "A"
+        },
+        "credited": null,
+        "key": "af37_zehirci",
+        "nativeSource": false
+      },
+      {
+        "at": 2.1702999999996266,
+        "applied": 4,
+        "owner": {
+          "seat": 1,
+          "team": "A"
+        },
+        "credited": null,
+        "key": "af37_zehirci",
+        "nativeSource": false
+      },
+      {
+        "at": 2.670299999999625,
+        "applied": 4,
+        "owner": {
+          "seat": 1,
+          "team": "A"
+        },
+        "credited": null,
+        "key": "af37_zehirci",
+        "nativeSource": false
+      },
+      {
+        "at": 2.9702999999996247,
+        "applied": 3,
+        "owner": {
+          "seat": 1,
+          "team": "A"
+        },
+        "credited": null,
+        "key": "af37_zehirci",
+        "nativeSource": false
+      }
+    ],
+    "tally": {
+      "A": 11,
+      "B": 0,
+      "unattributed": 14,
+      "bySeat": [
+        11,
+        0,
+        0,
+        0
+      ],
+      "total": 25
+    },
+    "unowned": [
+      {
+        "t": 1.6536999999996278,
+        "hp": 322,
+        "amount": 3,
+        "kind": "dot"
+      },
+      {
+        "t": 2.1702999999996266,
+        "hp": 318,
+        "amount": 4,
+        "kind": "dot"
+      },
+      {
+        "t": 2.670299999999625,
+        "hp": 314,
+        "amount": 4,
+        "kind": "dot"
+      },
+      {
+        "t": 2.9702999999996247,
+        "hp": 311,
+        "amount": 3,
+        "kind": "dot"
+      }
+    ],
+    "pageErrors": []
+  },
+  "control-fixed740": {
+    "width": 740,
+    "control": {
+      "remainingHp": 325,
+      "key": "af37_zehirci",
+      "sourceRemoved": true
+    },
+    "ticks": [
+      {
+        "at": 1.6738999999999993,
+        "applied": 4,
+        "owner": {
+          "seat": 1,
+          "team": "A"
+        },
+        "credited": {
+          "seat": 1,
+          "team": "A"
+        },
+        "key": "af37_zehirci",
+        "nativeSource": false
+      },
+      {
+        "at": 2.173899999999998,
+        "applied": 3,
+        "owner": {
+          "seat": 1,
+          "team": "A"
+        },
+        "credited": {
+          "seat": 1,
+          "team": "A"
+        },
+        "key": "af37_zehirci",
+        "nativeSource": false
+      },
+      {
+        "at": 2.673799999999996,
+        "applied": 4,
+        "owner": {
+          "seat": 1,
+          "team": "A"
+        },
+        "credited": {
+          "seat": 1,
+          "team": "A"
+        },
+        "key": "af37_zehirci",
+        "nativeSource": false
+      },
+      {
+        "at": 2.973799999999995,
+        "applied": 3,
+        "owner": {
+          "seat": 1,
+          "team": "A"
+        },
+        "credited": {
+          "seat": 1,
+          "team": "A"
+        },
+        "key": "af37_zehirci",
+        "nativeSource": false
+      }
+    ],
+    "tally": {
+      "A": 25,
+      "B": 0,
+      "unattributed": 0,
+      "bySeat": [
+        25,
+        0,
+        0,
+        0
+      ],
+      "total": 25
+    },
+    "unowned": [],
+    "pageErrors": []
+  },
+  "control-fixed800": {
+    "width": 800,
+    "control": {
+      "remainingHp": 325,
+      "key": "af37_zehirci",
+      "sourceRemoved": true
+    },
+    "ticks": [
+      {
+        "at": 1.6993000000003704,
+        "applied": 4,
+        "owner": {
+          "seat": 1,
+          "team": "A"
+        },
+        "credited": {
+          "seat": 1,
+          "team": "A"
+        },
+        "key": "af37_zehirci",
+        "nativeSource": false
+      },
+      {
+        "at": 2.199200000000369,
+        "applied": 3,
+        "owner": {
+          "seat": 1,
+          "team": "A"
+        },
+        "credited": {
+          "seat": 1,
+          "team": "A"
+        },
+        "key": "af37_zehirci",
+        "nativeSource": false
+      },
+      {
+        "at": 2.6992000000003675,
+        "applied": 4,
+        "owner": {
+          "seat": 1,
+          "team": "A"
+        },
+        "credited": {
+          "seat": 1,
+          "team": "A"
+        },
+        "key": "af37_zehirci",
+        "nativeSource": false
+      },
+      {
+        "at": 2.9992000000003673,
+        "applied": 3,
+        "owner": {
+          "seat": 1,
+          "team": "A"
+        },
+        "credited": {
+          "seat": 1,
+          "team": "A"
+        },
+        "key": "af37_zehirci",
+        "nativeSource": false
+      }
+    ],
+    "tally": {
+      "A": 25,
+      "B": 0,
+      "unattributed": 0,
+      "bySeat": [
+        25,
+        0,
+        0,
+        0
+      ],
+      "total": 25
+    },
+    "unowned": [],
+    "pageErrors": []
+  },
+  "fixed740": {
+    "seed": 317,
+    "width": 740,
+    "clock": 35.49679999999865,
+    "finalHp": 0,
+    "tally": {
+      "A": 148,
+      "B": 188,
+      "unattributed": 0,
+      "bySeat": [
+        63,
+        96,
+        85,
+        92
+      ],
+      "total": 336
+    },
+    "heals": [],
+    "slamTeams": [
+      "A",
+      "B"
+    ],
+    "pageErrors": [],
+    "finished": true,
+    "sameLanePassed": true,
+    "usedLanes": [
+      0,
+      1,
+      2
+    ],
+    "poisonTicks": [],
+    "plays": 36
+  },
+  "fixed800": {
+    "seed": 811,
+    "width": 800,
+    "clock": 39.03090000000036,
+    "finalHp": 0,
+    "tally": {
+      "A": 73,
+      "B": 279,
+      "unattributed": 0,
+      "bySeat": [
+        51,
+        99,
+        22,
+        180
+      ],
+      "total": 352
+    },
+    "heals": [
+      {
+        "before": 260,
+        "after": 268,
+        "amount": 8,
+        "t": 30.814600000000002
+      },
+      {
+        "before": 102,
+        "after": 110,
+        "amount": 8,
+        "t": 35.81430000000014
+      }
+    ],
+    "slamTeams": [
+      "A",
+      "B"
+    ],
+    "pageErrors": [],
+    "finished": true,
+    "sameLanePassed": true,
+    "usedLanes": [
+      0,
+      1,
+      2
+    ],
+    "poisonTicks": [],
+    "plays": 38
+  },
+  "red800": {
+    "seed": 811,
+    "width": 800,
+    "clock": 34.049899999999205,
+    "finalHp": 0,
+    "tally": {
+      "A": 136,
+      "B": 200,
+      "unattributed": 0,
+      "bySeat": [
+        66,
+        36,
+        70,
+        164
+      ],
+      "total": 336
+    },
+    "heals": [],
+    "slamTeams": [
+      "A",
+      "B"
+    ],
+    "pageErrors": [],
+    "finished": true,
+    "sameLanePassed": true,
+    "usedLanes": [
+      0,
+      1,
+      2
+    ],
+    "poisonTicks": [],
+    "plays": 31
+  }
+}
