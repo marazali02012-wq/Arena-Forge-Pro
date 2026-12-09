@@ -1,10 +1,13 @@
 'use strict';
-// Loopback fixture, read-only browser views. New frames enter only via stdio.
+// Loopback fixture, browser view and intents. Trusted engine frames enter only via stdio.
 const fs=require('node:fs'),path=require('node:path'),http=require('node:http'),{once}=require('node:events'),{createInterface}=require('node:readline');
 const {WebSocketServer,WebSocket}=require(process.env.QA_WS_MODULE||'ws');
 const {createFourSeatRoom}=require('../kolosus-roster-probe/room.cjs');
 const {createSeatViews}=require('../kolosus-views/views.cjs');
+const {createMatchState}=require('../kolosus-match-state/match-state.cjs');
+const {createCardIntake}=require('../kolosus-match-state/card-intake.cjs');
 const room=createFourSeatRoom(),views=createSeatViews(room),sessions=new Map(),active=new Map();
+const match=createMatchState(room,{maxHp:100}),intake=createCardIntake(room,match),seqs=new Map(),outstanding=new Map();
 const idOK=id=>/^qa[1-4]$/.test(id);
 const server=http.createServer((req,res)=>{
  const dest=req.url;
@@ -12,12 +15,13 @@ const server=http.createServer((req,res)=>{
  if(!idOK(dest.slice(1))){res.statusCode=404;return res.end();}
  res.setHeader('Content-Type','text/html; charset=utf-8');res.end(fs.readFileSync(path.join(__dirname,'viewer.html')));
 });
-const wss=new WebSocketServer({server});let coords=new Map();
+const wss=new WebSocketServer({server,maxPayload:1024});let coords=new Map();
+function write(ws,packet){if(ws?.readyState===WebSocket.OPEN)ws.send(JSON.stringify(packet));}
 function deliver(id,ws){
  const packet=views.read(id,sessions.get(id).generation);
  if(packet.ok&&ws.readyState===WebSocket.OPEN){
   const v=packet.view;v.field.units=v.field.units.map(u=>({...u,x:coords.get(u.id)}));
-  ws.send(JSON.stringify(v));
+  write(ws,{...v,nextSeq:(seqs.get(v.player.seat)??0)+1,pendingOrder:outstanding.get(v.player.seat)??null});
  }
 }
 wss.on('connection',(ws,req)=>{
@@ -27,6 +31,15 @@ wss.on('connection',(ws,req)=>{
  if(!p.ok){ws.close();return;}
  sessions.set(id,p);active.set(id,ws);
  if(!prev)room.ready(id,p.generation);
+ if(match.read().phase==='waiting'&&room.snapshot().phase==='started')match.start();
+ ws.on('message',b=>{
+  let raw;
+  try{raw=JSON.parse(String(b));}catch{return;}
+  if(outstanding.has(p.seat)&&raw?.seq!==seqs.get(p.seat)){write(ws,{kind:'queued',ok:false,code:'pending'});return;}
+  const receipt=intake.submit(id,p.generation,raw);
+  if(receipt.ok&&!receipt.duplicate){seqs.set(p.seat,raw.seq);outstanding.set(p.seat,receipt.order);}
+  write(ws,{kind:'queued',...receipt});
+ });
  deliver(id,ws);
  ws.on('close',()=>{active.delete(id);room.disconnect(id,p.generation);});
 });
@@ -38,7 +51,16 @@ wss.on('connection',(ws,req)=>{
   for await(const line of r){
    if(line==='end')break;
    if(line==='check'){console.log(JSON.stringify([...active.keys()]));continue;}
+   if(line==='peek'){console.log(JSON.stringify(intake.peek()));continue;}
    const f=JSON.parse(line),next=new Map();
+   if(f.op==='settle'){
+    const pending=intake.peek();
+    if(!pending||pending.order!==f.order||typeof f.ok!=='boolean'||!intake.ack(f.order))throw Error('wrong settlement');
+    outstanding.delete(pending.seat);
+    const id=[...sessions].find(([,p])=>p.seat===pending.seat)?.[0];
+    write(active.get(id),{kind:'settled',order:pending.order,ok:f.ok,code:f.code});
+    console.log('true');continue;
+   }
    for(const u of f.units){
     if(!Number.isFinite(u.x)||u.x<0||u.x>1)throw Error('invalid x');
     next.set(u.id,u.x);

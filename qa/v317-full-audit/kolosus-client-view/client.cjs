@@ -8,7 +8,24 @@ function scaleField(units,w,h){
 if(typeof module!=='undefined')module.exports={scaleField};
 if(typeof document!=='undefined'){
  const screen=document.querySelector('canvas'),ctx=screen.getContext('2d'),own=document.querySelector('output'),title=document.querySelector('strong'),link=document.querySelector('#link');
- const state={revision:0};
+ const state={revision:0},cards=document.querySelector('#cards'),lanes=document.querySelector('#lanes'),intent=document.querySelector('#intent');
+ let selected=null,pending=false,queuedOrder=null;
+ function controls(){
+  const hand=state.player?.hand??[];
+  if(!hand.includes(selected))selected=null;
+  cards.replaceChildren(...hand.map(id=>{
+   const b=document.createElement('button');b.dataset.card=id;b.textContent='Kart '+id;
+   b.disabled=pending||socket?.readyState!==WebSocket.OPEN;b.setAttribute('aria-pressed',id===selected);
+   b.addEventListener('click',()=>{selected=id;controls();});return b;
+  }));
+  for(const b of lanes.querySelectorAll('button'))b.disabled=pending||selected===null||socket?.readyState!==WebSocket.OPEN;
+ }
+ lanes.addEventListener('click',e=>{
+  const b=e.target.closest('button[data-lane]');
+  if(!b||b.disabled||pending||selected===null)return;
+  pending=true;queuedOrder=null;intent.textContent='Hamle gönderildi';controls();
+  socket.send(JSON.stringify({type:'playCard',seq:state.nextSeq,cardId:selected,lane:+b.dataset.lane,x:.39}));
+ });
  function render(){
   const {field,player,revision}=state;
   if(!field)return;
@@ -25,16 +42,27 @@ if(typeof document!=='undefined'){
   title.textContent='Koltuk '+player.seat+' · Takım '+player.team;
   own.textContent='Enerji '+player.energy+'  |  El: '+player.hand.join(' · ');
   document.body.dataset.revision=revision;
-  document.body.dataset.units=field.units.length;
+  document.body.dataset.units=field.units.length;controls();
  }
  let socket;
  function connect(){
   socket=new WebSocket('ws://'+location.host+'/ws'+location.pathname);
-  socket.onopen=()=>{link.textContent='Bağlı';};
-  socket.onclose=()=>{link.textContent='Bağlantı kesildi';};
+  socket.onopen=()=>{link.textContent='Bağlı';controls();};
+  socket.onclose=()=>{link.textContent='Bağlantı kesildi';controls();};
   socket.onmessage=e=>{
    const next=JSON.parse(e.data);
+   if(next.kind==='queued'){
+    if(next.ok){queuedOrder=next.order;intent.textContent='Hamle sırada';}
+    else{pending=false;intent.textContent='Hamle alınmadı';controls();}
+    return;
+   }
+   if(next.kind==='settled'){
+    if(queuedOrder!==next.order)return;
+    pending=false;queuedOrder=null;selected=null;
+    intent.textContent=next.ok?'Kart oynandı':'Motor kartı reddetti';controls();return;
+   }
    if(next.revision<state.revision)return;
+   if(next.pendingOrder!==null&&next.pendingOrder!==undefined){pending=true;queuedOrder=next.pendingOrder;}
    Object.assign(state,next);render();
   };
  }
