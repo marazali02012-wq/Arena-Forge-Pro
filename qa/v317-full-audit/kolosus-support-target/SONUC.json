@@ -1,0 +1,332 @@
+{
+  "fixed-spell-A-740": {
+    "side": "A",
+    "method": "spell",
+    "width": 740,
+    "setup": {
+      "boss": 140,
+      "friend": 61.60000000000001,
+      "opponent": 61.60000000000001,
+      "friendMax": 112,
+      "t": 1.1858000000000006,
+      "accepted": true
+    },
+    "end": {
+      "t": 2.3357,
+      "boss": 140,
+      "friend": 86.24000000000001,
+      "opponent": 61.60000000000001,
+      "casts": null,
+      "heals": []
+    },
+    "pageErrors": []
+  },
+  "fixed-spell-B-800": {
+    "side": "B",
+    "method": "spell",
+    "width": 800,
+    "setup": {
+      "boss": 140,
+      "friend": 61.60000000000001,
+      "opponent": 61.60000000000001,
+      "friendMax": 112,
+      "t": 1.3208999999999997,
+      "accepted": true
+    },
+    "end": {
+      "t": 2.5875999999999997,
+      "boss": 140,
+      "friend": 87.22560000000001,
+      "opponent": 61.60000000000001,
+      "casts": null,
+      "heals": []
+    },
+    "pageErrors": []
+  },
+  "fixed-card-B-740": {
+    "side": "B",
+    "method": "card",
+    "width": 740,
+    "setup": {
+      "boss": 140,
+      "friend": 61.60000000000001,
+      "opponent": 61.60000000000001,
+      "friendMax": 112,
+      "t": 1.3797999999992547,
+      "target": "friend"
+    },
+    "end": {
+      "t": 5.19639999999925,
+      "boss": 140,
+      "friend": 81.76,
+      "opponent": 61.60000000000001,
+      "casts": 1,
+      "heals": []
+    },
+    "pageErrors": []
+  },
+  "solo-card-B-800": {
+    "side": "B",
+    "method": "card",
+    "width": 800,
+    "setup": {
+      "boss": 140,
+      "friend": 61.60000000000001,
+      "opponent": 61.60000000000001,
+      "friendMax": 112,
+      "t": 1.3330999999996267,
+      "target": "boss"
+    },
+    "end": {
+      "t": 5.299699999999621,
+      "boss": 200,
+      "friend": 61.60000000000001,
+      "opponent": 61.60000000000001,
+      "casts": 1,
+      "heals": [
+        {
+          "before": 140,
+          "after": 200.48,
+          "amount": 60.47999999999999,
+          "t": 3.632999999999622,
+          "source": {
+            "type": "af37_isik_sifacisi",
+            "side": "enemy",
+            "owner": {
+              "team": "B",
+              "seat": 2
+            },
+            "bossSelf": false,
+            "amount": 60.48
+          },
+          "stack": [
+            "    at Object.set [as hp] (QA HTML:36317:130)",
+            "    at af327HealUnit (QA HTML:22591:24)",
+            "    at af327HealUnit (QA HTML:36387:26)",
+            "    at Object.impact (QA HTML:34746:5)",
+            "    at QA HTML:32330:30",
+            "    at af291Observe (QA HTML:32247:14)",
+            "    at af285Impact (QA HTML:32330:7)",
+            "    at af285Impact (QA HTML:36153:100)"
+          ]
+        }
+      ]
+    },
+    "pageErrors": []
+  },
+  "red-card-B-740": {
+    "side": "B",
+    "method": "card",
+    "width": 740,
+    "setup": {
+      "boss": 140,
+      "friend": 61.60000000000001,
+      "opponent": 61.60000000000001,
+      "friendMax": 112,
+      "t": 1.3042,
+      "target": "boss"
+    },
+    "end": {
+      "t": 5.320799999999994,
+      "boss": 200.48,
+      "friend": 61.60000000000001,
+      "opponent": 61.60000000000001,
+      "casts": 1,
+      "heals": [
+        {
+          "before": 140,
+          "after": 200.48,
+          "amount": 60.47999999999999,
+          "t": 3.5706999999999964,
+          "source": {
+            "type": "af37_isik_sifacisi",
+            "side": "enemy",
+            "owner": {
+              "team": "B",
+              "seat": 2
+            },
+            "bossSelf": false,
+            "amount": 60.48
+          },
+          "stack": [
+            "    at Object.set [as hp] (QA HTML:36317:130)",
+            "    at af327HealUnit (QA HTML:22591:24)",
+            "    at af327HealUnit (QA HTML:36387:26)",
+            "    at Object.impact (QA HTML:34746:5)",
+            "    at QA HTML:32330:30",
+            "    at af291Observe (QA HTML:32247:14)",
+            "    at af285Impact (QA HTML:32330:7)",
+            "    at af285Impact (QA HTML:36153:100)"
+          ]
+        }
+      ]
+    },
+    "pageErrors": []
+  },
+  "fixed-spell-B-740": {
+    "side": "B",
+    "method": "spell",
+    "width": 740,
+    "setup": {
+      "boss": 140,
+      "friend": 61.60000000000001,
+      "opponent": 61.60000000000001,
+      "friendMax": 112,
+      "t": 1.2235000000003737,
+      "accepted": true
+    },
+    "end": {
+      "t": 2.356800000000372,
+      "boss": 140,
+      "friend": 91.06944000000001,
+      "opponent": 61.60000000000001,
+      "casts": null,
+      "heals": []
+    },
+    "pageErrors": []
+  },
+  "fixed-card-A-800": {
+    "side": "A",
+    "method": "card",
+    "width": 800,
+    "setup": {
+      "boss": 140,
+      "friend": 61.60000000000001,
+      "opponent": 61.60000000000001,
+      "friendMax": 112,
+      "t": 1.3775000000014896,
+      "target": "friend"
+    },
+    "end": {
+      "t": 5.160700000001484,
+      "boss": 140,
+      "friend": 81.76,
+      "opponent": 61.60000000000001,
+      "casts": 1,
+      "heals": []
+    },
+    "pageErrors": []
+  },
+  "red-spell-B-800": {
+    "side": "B",
+    "method": "spell",
+    "width": 800,
+    "setup": {
+      "boss": 140,
+      "friend": 61.60000000000001,
+      "opponent": 61.60000000000001,
+      "friendMax": 112,
+      "t": 1.3400000000003727,
+      "accepted": true
+    },
+    "end": {
+      "t": 2.6400000000003727,
+      "boss": 216.8768,
+      "friend": 87.22560000000001,
+      "opponent": 61.60000000000001,
+      "casts": null,
+      "heals": [
+        {
+          "before": 140,
+          "after": 216.8768,
+          "amount": 76.8768,
+          "t": 1.590100000000373,
+          "source": {
+            "type": null,
+            "side": null,
+            "owner": null,
+            "bossSelf": false,
+            "amount": 76.8768
+          },
+          "stack": [
+            "    at Object.set [as hp] (QA HTML:36317:130)",
+            "    at af327HealUnit (QA HTML:22591:24)",
+            "    at af327HealUnit (QA HTML:36387:26)",
+            "    at af327Resolve (QA HTML:27527:56)",
+            "    at af327TickSide (QA HTML:27675:347)",
+            "    at af327Tick (QA HTML:27692:27)",
+            "    at tick (QA HTML:21648:22)",
+            "    at tick (QA HTML:30922:40)"
+          ]
+        }
+      ]
+    },
+    "pageErrors": []
+  },
+  "fixed-card-B-800": {
+    "side": "B",
+    "method": "card",
+    "width": 800,
+    "setup": {
+      "boss": 140,
+      "friend": 61.60000000000001,
+      "opponent": 61.60000000000001,
+      "friendMax": 112,
+      "t": 1.2540000000011178,
+      "target": "friend"
+    },
+    "end": {
+      "t": 4.787200000001112,
+      "boss": 140,
+      "friend": 81.76,
+      "opponent": 61.60000000000001,
+      "casts": 1,
+      "heals": []
+    },
+    "pageErrors": []
+  },
+  "full-740": {
+    "width": 740,
+    "clock": 34.35309999999816,
+    "finalHp": 0,
+    "finish": "boss_defeated:85",
+    "finished": true,
+    "tally": {
+      "A": 92,
+      "B": 244,
+      "unattributed": 0,
+      "bySeat": [
+        45,
+        94,
+        47,
+        150
+      ],
+      "total": 336
+    },
+    "usedLanes": [
+      0,
+      1,
+      2
+    ],
+    "heals": [],
+    "pageErrors": [],
+    "plays": 33
+  },
+  "full-800": {
+    "width": 800,
+    "clock": 38.10699999999871,
+    "finalHp": 0,
+    "finish": "boss_defeated:96",
+    "finished": true,
+    "tally": {
+      "A": 257,
+      "B": 79,
+      "unattributed": 0,
+      "bySeat": [
+        96,
+        79,
+        161,
+        0
+      ],
+      "total": 336
+    },
+    "usedLanes": [
+      0,
+      1,
+      2
+    ],
+    "heals": [],
+    "pageErrors": [],
+    "plays": 36
+  }
+}
