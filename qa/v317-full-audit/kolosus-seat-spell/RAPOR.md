@@ -1,0 +1,7 @@
+# H10 · Dört koltuk için ilk yerel büyü
+
+Önceki 4 koltuk test arayüzü yalnız kart hamlesi gönderiyordu. Küçük yerel aday şimdi her oyuncuya bir Yeşil Şifa düğmesi verir. Hamle, kartlarla aynı sıradan geçer; takım ve koltuk bağlantı kaydından gelir. Her koltuk ayrı yerel Terrin büyü durumu ve oyunun kendi bekleme sayacıyla çalışır. İstemci şifa miktarı, takım veya sonuç göndermiyor. Oyunun mevcut Terrin değerleri, ortak boss'un tarafsız dost filtresi ve asıl kart sistemi korunuyor.
+
+740×360 ve 800×360'ta dört ayrı tarayıcı komut verdi: kart→büyüler→kart sırası, yerli motor şifası, doğru takım/koridor, çatışan hamle yerine tek tekrar kaydı, yalnız kendi düğmesinde bekleme ve yeniden bağlanınca bekleme durumu. İkinci yerel motor çağrısı hazır değilken şifa vermedi; mevcut komutun tekrar okunması aynı sonucu döndürdü. Boss, rakip ve o anda büyünün dışında kalan minyonlar yanlış şifa almadı. Kart komutları enerji düşürdü; büyü kart tüketmez. Saf kartlı tam maç ayrı tekrar edildi. Yerel kontrol arayüzünün görüntüsü görsel kanıtta; final sanat veya gerçek canlı oyun istemcisi değil.
+
+Tek büyü (Yeşil Şifa); tüm kahramanlar, ayrı ekipman/hesaplar, diğer büyülerin hedefleri, gerçek dört telefon ve canlı entegrasyon açık. Dört koltuk için kazanan ve ödül kuralı hâlâ ayrı. Geri dönüş: bu yerel katmanı kullanmadan kolosus-auto-cast ve önceki kart arayüzünü çalıştır. make.py önceki QA jeneratörlerinden türetir; ardından node check.cjs sıra denetimini, browser.py ve QA_SEAT_SPELL=1 ise tarayıcı akışını çalıştırır.

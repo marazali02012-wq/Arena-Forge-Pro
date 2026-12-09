@@ -1,0 +1,23 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {createCardIntake}=require('./intake.cjs');
+const room={checkConnection:(id,g)=>g===1&&['A1','B2'].includes(id)?
+ {ok:true,seat:id==='A1'?1:2,team:id[0]}:{ok:false,code:'disconnected'}};
+let phase='waiting';
+const q=createCardIntake(room,{read:()=>({phase})});
+const s={type:'castSpell',seq:1,lane:1};
+assert.equal(q.submit('A1',1,s).code,'not_active');
+phase='active';
+const z=q.submit('A1',1,s);
+assert.deepEqual(z,{ok:true,order:1});
+assert.deepEqual(q.submit('A1',1,s),{ok:true,order:1,duplicate:true});
+assert.equal(q.submit('A1',1,{type:'playCard',seq:1,cardId:1,lane:1}).code,'sequence_conflict');
+assert.equal(q.submit('A1',1,{...s,seq:2,lane:3}).ok,false);
+assert.deepEqual(q.submit('B2',1,{...s,lane:2}),{ok:true,order:2});
+assert.equal(q.peek().team,'A');assert.equal(q.peek().seat,1);assert.equal(q.peek().type,'castSpell');
+assert.equal(q.ack(1),true);assert.equal(q.peek().seat,2);assert.equal(q.peek().team,'B');
+assert.equal(q.ack(2),true);
+assert.deepEqual(q.submit('A1',1,{type:'playCard',seq:2,cardId:1,lane:1}),{ok:true,order:3});
+assert.equal(q.peek().type,'playCard');assert.equal(q.ack(3),true);assert.equal(q.peek(),null);
+phase='finished';assert.equal(q.submit('A1',1,{...s,seq:3}).code,'not_active');
+console.log('PASS: spell/card ordered together; repeat idempotent; per-seat ownership and terminal closure');
