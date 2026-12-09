@@ -100,8 +100,9 @@ def norm(s):
 
 mode,path=sys.argv[1:]
 patterns={
-  "echo":r"^yanki istilasi(?:\s*·.*)?$",
-  "start":r"^(?:⚔[️]?\s*)?savasa basla$",
+  "next":r"^sonraki mod sayfasi$",
+  "tower":r"^doruk kulesi(?:\s*·.*| ekranini ac)?$",
+  "start":r"^(?:kat\s+1\s*[—–-]?\s*savas(?:\s*100 katli kule)?|(?:🗼\s*)?kuleye tirman|(?:⚔[️]?\s*)?savasa basla)$",
   "continue":r"^devam\s*[»›>]*$",
 }
 pts=[]
@@ -126,7 +127,14 @@ PICK
 natural_match() {
   local f="$private/old-match.xml" done=no x
   capture_ui "$f"
-  click_ui echo "$f"
+  click_ui next "$f"
+  for attempt in {1..10}; do
+    if capture_ui "$f" && click_ui tower "$f"; then done=yes; break; fi
+    sleep 1
+  done
+  adb exec-out screencap -p > "$out/v316-doruk-entry.png"
+  [[ "$done" == yes ]] || { echo "Doruk tile not reached via UI" >&2; return 41; }
+  done=no
   for attempt in {1..12}; do
     if capture_ui "$f" && click_ui start "$f"; then done=yes; break; fi
     sleep 2
@@ -143,8 +151,8 @@ natural_match() {
         break
       fi
     fi
-    for x in 246 318 390 462 534; do
-      adb shell input swipe "$x" 318 235 "$((137+38*(batch%3)))" 390
+    for x in 220 263 307 350 395; do
+      adb shell input swipe "$x" 318 235 "$((90+45*(batch%3)))" 390
     done
     if ((batch%5==0)); then adb exec-out screencap -p > "$out/v316-match-$(printf '%02d' "$batch").png"; fi
     sleep 1
@@ -199,5 +207,5 @@ rows=[json.loads((d/(label+'.json')).read_text()) for label in ('before','immedi
 assert rows[0]==rows[1]
 keys=('identity_sha256','level','xp','credits','wins','battles')
 assert all(all(row[k]==rows[0][k] for k in keys) for row in rows),rows
-print(json.dumps({'real_upgrade':'316->317','same_progressed_guest_and_counters_after_two_launches':True,'release_shape_test_signer_only':True,'scope':'offline Android KVM, completed V316 match verified by saved battle counter independent of old result controls, persisted progression and directly reached home after guest authentication; not physical Play-signed migration'},indent=2))
+print(json.dumps({'real_upgrade':'316->317','same_progressed_guest_and_counters_after_two_launches':True,'release_shape_test_signer_only':True,'scope':'offline Android KVM, completed V316 Doruk match verified by saved battle counter independent of old result controls, persisted progression and directly reached home after guest authentication; not physical Play-signed migration'},indent=2))
 PY
