@@ -1,0 +1,73 @@
+{
+  "before": {
+    "source": "2ec02331548e7f81eacba81acfec81a8c1c616cea4b31dc1b15c13da85d44ad8",
+    "drags": 13,
+    "before": {
+      "playing": false,
+      "menuHidden": true,
+      "raidVisible": false,
+      "fx": [
+        8,
+        19,
+        20,
+        29,
+        32
+      ]
+    },
+    "after": {
+      "playing": false,
+      "menuHidden": true,
+      "raidVisible": true,
+      "fx": [
+        8,
+        19,
+        20,
+        29,
+        32
+      ]
+    },
+    "level": [
+      5,
+      6
+    ],
+    "gains": {
+      "wins": 1,
+      "credits": 386,
+      "relicDust": 8
+    },
+    "boss_sha256": "c9cb829f1f73711df7d07e2f48bc339ab7a036211af85f6ddc111cc4cd5a68f9",
+    "result_sha256": "6fb1886c5f749535e1e5dcedbd93816ce3ea06e9e206deb5a5af8f6c12883680",
+    "returned_sha256": "c9a7e711b192e1cfb1fb31e9b962d303d557075d264afc3316e5295a4742f3f9"
+  },
+  "after": {
+    "source": "c2e79fe3118f46d536a1376d5a6e9b08cd21422f1076ce49e9a7baadbd0e9f37",
+    "drags": 6,
+    "before": {
+      "playing": false,
+      "menuHidden": true,
+      "raidVisible": false,
+      "fx": [
+        8,
+        20
+      ]
+    },
+    "after": {
+      "playing": false,
+      "menuHidden": true,
+      "raidVisible": true,
+      "fx": []
+    },
+    "level": [
+      5,
+      6
+    ],
+    "gains": {
+      "wins": 1,
+      "credits": 386,
+      "relicDust": 8
+    },
+    "boss_sha256": "9c819a479930df3093603d7fbb0e34fb1f5bf18799282f193ce7708b96b375e7",
+    "result_sha256": "618041ee768e9ba15e7e40c82ee91957f5656cfc4a355d445ff718e2851bb1f6",
+    "returned_sha256": "c9a7e711b192e1cfb1fb31e9b962d303d557075d264afc3316e5295a4742f3f9"
+  }
+}
