@@ -1,0 +1,75 @@
+name: Arena V317 Doruk chest real countdown
+
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-doruk-chest-real.yml', 'qa/v317-full-audit/doruk-chest-real/**']
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  chest:
+    if: github.repository == 'marazali02012-wq/Arena-Forge-Pro' && github.ref == 'refs/heads/recovery/v317-full-audit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [740, 800]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reconstruct the byte-exact V317 game HTML
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          staging="$RUNNER_TEMP/v316-verified"
+          mkdir -p "$staging"
+          gh run download 47939475564 -R "$GITHUB_REPOSITORY" -n ArenaForgePro-V316-grave-hit-unsigned-AAB --dir "$staging"
+          mapfile -d '' bundles < <(find "$staging" -type f -iname '*.aab' -print0)
+          test "${#bundles[@]}" -eq 1
+          unzip -p "${bundles[0]}" base/assets/www/index.html > "$staging/v316.html"
+          bash qa/v317-full-audit/v317-reconstruction/rebuild.sh "$staging/v316.html" "$staging/v317.html"
+          printf '12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc  %s\n' "$staging/v317.html" | sha256sum -c -
+          python3 qa/v317-full-audit/android-current-kvm/bridge.py "$staging/v317.html" "$staging/bridge.html" qa/v317-full-audit
+          python3 qa/v317-full-audit/android-current-kvm/rebuild.py "$staging/bridge.html" "$staging/current.html" qa/v317-full-audit
+          python3 qa/v317-full-audit/android-card-fit/fit.py "$staging/current.html" "$staging/fit.html" | tee expected-fit-html.txt
+          printf '50d19f03fdf0bf6c7871ffc0eb9d38e2ae8f64da45fbf871a65d7e9d76a1478d  %s\n' "$staging/fit.html" | sha256sum -c -
+          if node qa/v317-full-audit/android-tutorial-clock/test-clock.mjs "$staging/fit.html" > clock-red.txt 2>&1; then exit 1; fi
+          grep -Fq 'first tutorial awaiting card' clock-red.txt
+          if node qa/v317-full-audit/android-tutorial-clock/test-hud.mjs "$staging/fit.html" > hud-red.txt 2>&1; then exit 1; fi
+          grep -Fq 'HUD must display the initialized training portal' hud-red.txt
+          python3 qa/v317-full-audit/android-tutorial-clock/patch.py "$staging/fit.html" "$staging/clock.html" | tee expected-fit-html.txt
+          node qa/v317-full-audit/android-tutorial-clock/test-clock.mjs "$staging/clock.html" | tee clock-green.txt
+          node qa/v317-full-audit/android-tutorial-clock/test-hud.mjs "$staging/clock.html" | tee hud-green.txt
+          printf '591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b  %s\n' "$staging/clock.html" | sha256sum -c -
+      - name: Install Chromium for offline replay
+        run: |
+          python -m pip install 'playwright==1.62.0'
+          python -m playwright install --with-deps chromium
+      - name: Earn, wait 30 minutes, and collect once
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="doruk-evidence"
+          mkdir -p "$out"
+          export CHROMIUM="$(python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          exec python qa/v317-full-audit/doruk-chest-real/verify.py "$RUNNER_TEMP/v316-verified/clock.html" "$out" "${{ matrix.width }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-doruk-real-chest-${{ matrix.width }}
+          path: doruk-evidence/
+          if-no-files-found: error
+          retention-days: 14
