@@ -1,0 +1,133 @@
+{
+  "sha256": "7f5df7255ff7042a404fe3d3081e886e9acee9221605281116e1fd574cb6baac",
+  "viewport": [
+    800,
+    360
+  ],
+  "hardware_webgl_acceptance": false,
+  "actual_path": "2D canvas by design under software driver",
+  "page_errors": [],
+  "end_of_matches": [
+    {
+      "match": 1,
+      "win": "win",
+      "gl_kinds": {
+        "generation": 0,
+        "ctx": false,
+        "glError": "software-webgl-canvas",
+        "drawCalls": 0,
+        "mode": "2d",
+        "kinds": [],
+        "bufferBytes": 0
+      },
+      "gl_calls": {},
+      "canvas_owners": {
+        "mode": "tower",
+        "playing": false,
+        "battlefieldBytes": 2592000,
+        "arenaLoadedKeys": [
+          "aftower0"
+        ],
+        "arenaDecodedRGBAEstimate": 3528000,
+        "bakedSpriteCanvasBytes": 0,
+        "bakedSpriteCanvasCount": 0,
+        "outline": {
+          "bytes": 0,
+          "peak": 0,
+          "limit": 4194304,
+          "hits": 0,
+          "misses": 0,
+          "evictions": 0,
+          "entries": 0
+        }
+      },
+      "rss_kib": {
+        "browser": 88652,
+        "renderer": 623712,
+        "GPU": 314796,
+        "network.mojom.NetworkService": 59448,
+        "audio.mojom.AudioService": 51840
+      }
+    },
+    {
+      "match": 2,
+      "win": "win",
+      "gl_kinds": {
+        "generation": 0,
+        "ctx": false,
+        "glError": "software-webgl-canvas",
+        "drawCalls": 0,
+        "mode": "2d",
+        "kinds": [],
+        "bufferBytes": 0
+      },
+      "gl_calls": {},
+      "canvas_owners": {
+        "mode": "tower",
+        "playing": false,
+        "battlefieldBytes": 2592000,
+        "arenaLoadedKeys": [
+          "aftower0"
+        ],
+        "arenaDecodedRGBAEstimate": 3528000,
+        "bakedSpriteCanvasBytes": 0,
+        "bakedSpriteCanvasCount": 0,
+        "outline": {
+          "bytes": 0,
+          "peak": 0,
+          "limit": 4194304,
+          "hits": 0,
+          "misses": 0,
+          "evictions": 0,
+          "entries": 0
+        }
+      },
+      "rss_kib": {
+        "browser": 88892,
+        "renderer": 633872,
+        "GPU": 353436,
+        "network.mojom.NetworkService": 59068,
+        "audio.mojom.AudioService": 51784
+      }
+    }
+  ],
+  "menu": {
+    "gl_kinds": {
+      "generation": 0,
+      "ctx": false,
+      "glError": "software-webgl-canvas",
+      "drawCalls": 0,
+      "mode": "2d",
+      "kinds": [],
+      "bufferBytes": 0
+    },
+    "gl_calls": {},
+    "canvas_owners": {
+      "mode": "tower",
+      "playing": false,
+      "battlefieldBytes": 2592000,
+      "arenaLoadedKeys": [
+        "aftower0"
+      ],
+      "arenaDecodedRGBAEstimate": 3528000,
+      "bakedSpriteCanvasBytes": 0,
+      "bakedSpriteCanvasCount": 0,
+      "outline": {
+        "bytes": 0,
+        "peak": 0,
+        "limit": 4194304,
+        "hits": 0,
+        "misses": 0,
+        "evictions": 0,
+        "entries": 0
+      }
+    },
+    "rss_kib": {
+      "browser": 89704,
+      "renderer": 614400,
+      "GPU": 344512,
+      "network.mojom.NetworkService": 59068,
+      "audio.mojom.AudioService": 51784
+    }
+  }
+}

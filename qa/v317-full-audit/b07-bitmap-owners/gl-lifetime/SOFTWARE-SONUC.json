@@ -1,0 +1,98 @@
+{
+  "sha256": "7f5df7255ff7042a404fe3d3081e886e9acee9221605281116e1fd574cb6baac",
+  "viewport": [
+    740,
+    360
+  ],
+  "test_only_software_gate_overridden": true,
+  "real_device": false,
+  "matches": [
+    {
+      "match": 1,
+      "drags": 3,
+      "retained_texture_count": 4,
+      "retained_buffer_count": 8,
+      "mip_rgba_upload_bytes": 2796208,
+      "vertex_and_index_bytes": 332368,
+      "draws_through_menu": 7506,
+      "mode_canvas": {
+        "mode": "tower",
+        "playing": false,
+        "battlefieldBytes": 2397600,
+        "arenaLoadedKeys": [
+          "aftower0"
+        ],
+        "arenaDecodedRGBAEstimate": 3528000,
+        "bakedSpriteCanvasBytes": 0,
+        "bakedSpriteCanvasCount": 0,
+        "outline": {
+          "bytes": 0,
+          "peak": 0,
+          "limit": 4194304,
+          "hits": 0,
+          "misses": 0,
+          "evictions": 0,
+          "entries": 0
+        }
+      },
+      "kinds": [
+        "af37_cuce_savasci",
+        "af37_dovus_ustasi",
+        "af37_iskelet_savasci",
+        "af37_orman_okcu"
+      ]
+    },
+    {
+      "match": 2,
+      "drags": 3,
+      "retained_texture_count": 5,
+      "retained_buffer_count": 10,
+      "mip_rgba_upload_bytes": 3495260,
+      "vertex_and_index_bytes": 420768,
+      "draws_through_menu": 13266,
+      "mode_canvas": {
+        "mode": "tower",
+        "playing": false,
+        "battlefieldBytes": 2397600,
+        "arenaLoadedKeys": [
+          "aftower0"
+        ],
+        "arenaDecodedRGBAEstimate": 3528000,
+        "bakedSpriteCanvasBytes": 0,
+        "bakedSpriteCanvasCount": 0,
+        "outline": {
+          "bytes": 0,
+          "peak": 0,
+          "limit": 4194304,
+          "hits": 0,
+          "misses": 0,
+          "evictions": 0,
+          "entries": 0
+        }
+      },
+      "kinds": [
+        "af37_cuce_savasci",
+        "af37_dovus_ustasi",
+        "af37_iskelet_savasci",
+        "af37_kilicli_asker",
+        "af37_orman_okcu"
+      ]
+    }
+  ],
+  "idle_after_2_5_seconds": {
+    "generation": 1,
+    "ctx": true,
+    "glError": "",
+    "drawCalls": 54,
+    "mode": "gl",
+    "kinds": [
+      "af37_cuce_savasci",
+      "af37_dovus_ustasi",
+      "af37_iskelet_savasci",
+      "af37_kilicli_asker",
+      "af37_orman_okcu"
+    ],
+    "bufferBytes": 420768
+  },
+  "page_errors": []
+}
