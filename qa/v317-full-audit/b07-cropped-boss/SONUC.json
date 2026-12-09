@@ -1,0 +1,418 @@
+[
+  {
+    "width": 740,
+    "height": 360,
+    "old_sha256": "78d8cf28007a33f536d733b094d6303f95ebdf803160624c2692886fc0b7fbd7",
+    "new_sha256": "7c745e69a7650d01670fe2d558de4fe95a6875a4afdf36e101227e2b539d1b89",
+    "same_norms_count": 12,
+    "identical_pixels_in_four_crops": true,
+    "same_grounded_pose_pairs": 4,
+    "precrop_atlas_read_bytes": 3538944,
+    "cropped_atlas_read_bytes": 442368,
+    "other_images_read_bytes": 5387884,
+    "normalization": {
+      "boss.ancient_giant": {
+        "s": 0.8106312292358804,
+        "bx": 17,
+        "by": 35,
+        "bw": 301,
+        "bh": 266,
+        "ox": 6,
+        "oy": 34,
+        "srcW": 335,
+        "srcH": 335,
+        "base": 300
+      },
+      "boss.death_lord": {
+        "s": 0.7327327327327328,
+        "bx": 1,
+        "by": 2,
+        "bw": 333,
+        "bh": 300,
+        "ox": 6,
+        "oy": 30,
+        "srcW": 335,
+        "srcH": 306,
+        "base": 294
+      },
+      "boss.forest_guardian": {
+        "s": 0.7349397590361446,
+        "bx": 2,
+        "by": 0,
+        "bw": 332,
+        "bh": 305,
+        "ox": 6,
+        "oy": 26,
+        "srcW": 335,
+        "srcH": 306,
+        "base": 303
+      },
+      "boss.infernal_behemoth": {
+        "s": 0.7327327327327328,
+        "bx": 2,
+        "by": 0,
+        "bw": 333,
+        "bh": 306,
+        "ox": 6,
+        "oy": 26,
+        "srcW": 335,
+        "srcH": 306,
+        "base": 301
+      },
+      "boss.shadow_stalker": {
+        "s": 0.4621212121212121,
+        "bx": 10,
+        "by": 2,
+        "bw": 528,
+        "bh": 363,
+        "ox": 6,
+        "oy": 82,
+        "srcW": 548,
+        "srcH": 365,
+        "base": 357
+      },
+      "boss.lava_dragon": {
+        "s": 0.4959349593495935,
+        "bx": 28,
+        "by": 19,
+        "bw": 492,
+        "bh": 327,
+        "ox": 6,
+        "oy": 88,
+        "srcW": 548,
+        "srcH": 366,
+        "base": 334
+      },
+      "boss.storm_dragon": {
+        "s": 0.4756335282651072,
+        "bx": 18,
+        "by": 2,
+        "bw": 513,
+        "bh": 280,
+        "ox": 6,
+        "oy": 117,
+        "srcW": 548,
+        "srcH": 283,
+        "base": 273
+      },
+      "boss.venom_hydra": {
+        "s": 0.4543761638733706,
+        "bx": 7,
+        "by": 0,
+        "bw": 537,
+        "bh": 365,
+        "ox": 6,
+        "oy": 84,
+        "srcW": 548,
+        "srcH": 365,
+        "base": 358
+      },
+      "boss.spider_queen": {
+        "s": 0.46564885496183206,
+        "bx": 12,
+        "by": 19,
+        "bw": 524,
+        "bh": 274,
+        "ox": 6,
+        "oy": 122,
+        "srcW": 548,
+        "srcH": 313,
+        "base": 281
+      },
+      "afp263:boss_kullerin_hukumdari": {
+        "s": 1.3480662983425415,
+        "bx": 15,
+        "by": 8,
+        "bw": 169,
+        "bh": 181,
+        "ox": 14,
+        "oy": 6,
+        "srcW": 192,
+        "srcH": 192,
+        "base": 186
+      },
+      "afp263:boss_ucurum_ejderi": {
+        "s": 1.4104046242774566,
+        "bx": 3,
+        "by": 10,
+        "bw": 173,
+        "bh": 166,
+        "ox": 6,
+        "oy": 16,
+        "srcW": 192,
+        "srcH": 192,
+        "base": 174
+      },
+      "afp263:boss_bosluk_imparatoru": {
+        "s": 1.3333333333333333,
+        "bx": 13,
+        "by": 5,
+        "bw": 163,
+        "bh": 183,
+        "ox": 20,
+        "oy": 6,
+        "srcW": 192,
+        "srcH": 192,
+        "base": 187
+      }
+    },
+    "new_boss_samples": {
+      "boss.ancient_giant": [
+        335,
+        335
+      ],
+      "boss.death_lord": [
+        335,
+        306
+      ],
+      "boss.forest_guardian": [
+        335,
+        306
+      ],
+      "boss.infernal_behemoth": [
+        335,
+        306
+      ],
+      "boss.shadow_stalker": [
+        548,
+        365
+      ],
+      "boss.lava_dragon": [
+        548,
+        366
+      ],
+      "boss.storm_dragon": [
+        548,
+        283
+      ],
+      "boss.venom_hydra": [
+        548,
+        365
+      ],
+      "boss.spider_queen": [
+        548,
+        313
+      ],
+      "afp263:boss_kullerin_hukumdari": [
+        192,
+        192
+      ],
+      "afp263:boss_ucurum_ejderi": [
+        192,
+        192
+      ],
+      "afp263:boss_bosluk_imparatoru": [
+        192,
+        192
+      ]
+    }
+  },
+  {
+    "width": 800,
+    "height": 360,
+    "old_sha256": "78d8cf28007a33f536d733b094d6303f95ebdf803160624c2692886fc0b7fbd7",
+    "new_sha256": "7c745e69a7650d01670fe2d558de4fe95a6875a4afdf36e101227e2b539d1b89",
+    "same_norms_count": 12,
+    "identical_pixels_in_four_crops": true,
+    "same_grounded_pose_pairs": 4,
+    "precrop_atlas_read_bytes": 3538944,
+    "cropped_atlas_read_bytes": 442368,
+    "other_images_read_bytes": 5387884,
+    "normalization": {
+      "boss.ancient_giant": {
+        "s": 0.8106312292358804,
+        "bx": 17,
+        "by": 35,
+        "bw": 301,
+        "bh": 266,
+        "ox": 6,
+        "oy": 34,
+        "srcW": 335,
+        "srcH": 335,
+        "base": 300
+      },
+      "boss.death_lord": {
+        "s": 0.7327327327327328,
+        "bx": 1,
+        "by": 2,
+        "bw": 333,
+        "bh": 300,
+        "ox": 6,
+        "oy": 30,
+        "srcW": 335,
+        "srcH": 306,
+        "base": 294
+      },
+      "boss.forest_guardian": {
+        "s": 0.7349397590361446,
+        "bx": 2,
+        "by": 0,
+        "bw": 332,
+        "bh": 305,
+        "ox": 6,
+        "oy": 26,
+        "srcW": 335,
+        "srcH": 306,
+        "base": 303
+      },
+      "boss.infernal_behemoth": {
+        "s": 0.7327327327327328,
+        "bx": 2,
+        "by": 0,
+        "bw": 333,
+        "bh": 306,
+        "ox": 6,
+        "oy": 26,
+        "srcW": 335,
+        "srcH": 306,
+        "base": 301
+      },
+      "boss.shadow_stalker": {
+        "s": 0.4621212121212121,
+        "bx": 10,
+        "by": 2,
+        "bw": 528,
+        "bh": 363,
+        "ox": 6,
+        "oy": 82,
+        "srcW": 548,
+        "srcH": 365,
+        "base": 357
+      },
+      "boss.lava_dragon": {
+        "s": 0.4959349593495935,
+        "bx": 28,
+        "by": 19,
+        "bw": 492,
+        "bh": 327,
+        "ox": 6,
+        "oy": 88,
+        "srcW": 548,
+        "srcH": 366,
+        "base": 334
+      },
+      "boss.storm_dragon": {
+        "s": 0.4756335282651072,
+        "bx": 18,
+        "by": 2,
+        "bw": 513,
+        "bh": 280,
+        "ox": 6,
+        "oy": 117,
+        "srcW": 548,
+        "srcH": 283,
+        "base": 273
+      },
+      "boss.venom_hydra": {
+        "s": 0.4543761638733706,
+        "bx": 7,
+        "by": 0,
+        "bw": 537,
+        "bh": 365,
+        "ox": 6,
+        "oy": 84,
+        "srcW": 548,
+        "srcH": 365,
+        "base": 358
+      },
+      "boss.spider_queen": {
+        "s": 0.46564885496183206,
+        "bx": 12,
+        "by": 19,
+        "bw": 524,
+        "bh": 274,
+        "ox": 6,
+        "oy": 122,
+        "srcW": 548,
+        "srcH": 313,
+        "base": 281
+      },
+      "afp263:boss_kullerin_hukumdari": {
+        "s": 1.3480662983425415,
+        "bx": 15,
+        "by": 8,
+        "bw": 169,
+        "bh": 181,
+        "ox": 14,
+        "oy": 6,
+        "srcW": 192,
+        "srcH": 192,
+        "base": 186
+      },
+      "afp263:boss_ucurum_ejderi": {
+        "s": 1.4104046242774566,
+        "bx": 3,
+        "by": 10,
+        "bw": 173,
+        "bh": 166,
+        "ox": 6,
+        "oy": 16,
+        "srcW": 192,
+        "srcH": 192,
+        "base": 174
+      },
+      "afp263:boss_bosluk_imparatoru": {
+        "s": 1.3333333333333333,
+        "bx": 13,
+        "by": 5,
+        "bw": 163,
+        "bh": 183,
+        "ox": 20,
+        "oy": 6,
+        "srcW": 192,
+        "srcH": 192,
+        "base": 187
+      }
+    },
+    "new_boss_samples": {
+      "boss.ancient_giant": [
+        335,
+        335
+      ],
+      "boss.death_lord": [
+        335,
+        306
+      ],
+      "boss.forest_guardian": [
+        335,
+        306
+      ],
+      "boss.infernal_behemoth": [
+        335,
+        306
+      ],
+      "boss.shadow_stalker": [
+        548,
+        365
+      ],
+      "boss.lava_dragon": [
+        548,
+        366
+      ],
+      "boss.storm_dragon": [
+        548,
+        283
+      ],
+      "boss.venom_hydra": [
+        548,
+        365
+      ],
+      "boss.spider_queen": [
+        548,
+        313
+      ],
+      "afp263:boss_kullerin_hukumdari": [
+        192,
+        192
+      ],
+      "afp263:boss_ucurum_ejderi": [
+        192,
+        192
+      ],
+      "afp263:boss_bosluk_imparatoru": [
+        192,
+        192
+      ]
+    }
+  }
+]

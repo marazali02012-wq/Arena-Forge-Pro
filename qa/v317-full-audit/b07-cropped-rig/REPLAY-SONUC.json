@@ -1,0 +1,62 @@
+{
+  "sha256": "78d8cf28007a33f536d733b094d6303f95ebdf803160624c2692886fc0b7fbd7",
+  "viewport": [
+    800,
+    360
+  ],
+  "result": "two local Chromium Doruk wins",
+  "renderer_same_pid": true,
+  "page_errors": [],
+  "replay_before_bytes": 5004096,
+  "replay_after_bytes": 0,
+  "matches": [
+    {
+      "before": {
+        "floor": 1,
+        "cups": 0,
+        "credits": 250
+      },
+      "after": {
+        "floor": 2,
+        "cups": 0,
+        "credits": 494
+      },
+      "drags": 9,
+      "frames": {
+        "n": 2344,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 50,
+        "over_50ms": 11,
+        "over_250ms": 0,
+        "over_1000ms": 0
+      },
+      "browser_renderer_rss_mib": 728.88,
+      "result": "win"
+    },
+    {
+      "before": {
+        "floor": 2,
+        "cups": 0,
+        "credits": 494
+      },
+      "after": {
+        "floor": 3,
+        "cups": 0,
+        "credits": 642
+      },
+      "drags": 10,
+      "frames": {
+        "n": 2174,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 33.4,
+        "over_50ms": 3,
+        "over_250ms": 0,
+        "over_1000ms": 0
+      },
+      "browser_renderer_rss_mib": 746.55,
+      "result": "win"
+    }
+  ]
+}
