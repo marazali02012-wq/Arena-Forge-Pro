@@ -87,6 +87,26 @@ def canonical_json(value):
         return v
     return json.dumps(stable(value),sort_keys=True,separators=(",",":"),allow_nan=False)
 
+def verify_stored(con, match_id, previous):
+    digest, body = previous
+    try:
+        if hashlib.sha256(body.encode()).hexdigest()!=digest:
+            raise ValueError("result digest mismatch")
+        stored=json.loads(body)
+        seats=stored["seats"]
+        if stored["match"]!=match_id or len(seats)!=4:
+            raise ValueError("result identity or seat count mismatch")
+        expected=[(i,"A" if i%2 else "B",r["damage"]) for i,r in enumerate(seats,1)]
+        if any(type(r["seat"]) is not int or r["seat"]!=i or r["team"]!=team or not number(damage)
+               for r,(i,team,damage) in zip(seats,expected)):
+            raise ValueError("invalid receipt seats")
+        actual=con.execute("SELECT seat,team,damage FROM seat_receipts WHERE match_id=? ORDER BY seat",(match_id,)).fetchall()
+        if actual!=expected:
+            raise ValueError("seat rows do not match result")
+        return stored
+    except (ValueError,TypeError,OverflowError,KeyError,AttributeError) as exc:
+        raise ValueError("invalid stored QA result") from exc
+
 def seal(path, match_id, raw, *, post_insert=None):
     receipt=normalize(match_id,raw)
     canonical=canonical_json(receipt)
@@ -95,11 +115,9 @@ def seal(path, match_id, raw, *, post_insert=None):
         con.execute("BEGIN IMMEDIATE")
         previous=con.execute("SELECT digest,finish_json FROM results WHERE match_id=?",(match_id,)).fetchone()
         if previous:
-            # Verify old bytes before allowing equivalent legacy numeric encodings.
-            if hashlib.sha256(previous[1].encode()).hexdigest()!=previous[0]:
-                return {"status":"conflict"}
+            # Verify stored bytes and all seat rows before accepting a retry.
             try:
-                stored=json.loads(previous[1])
+                stored=verify_stored(con,match_id,previous)
                 if canonical_json(stored)!=canonical:
                     return {"status":"conflict"}
             except (ValueError,TypeError,OverflowError):
@@ -113,5 +131,7 @@ def seal(path, match_id, raw, *, post_insert=None):
 
 def read(path, match_id):
     with closing(connect(path)) as con:
-        row=con.execute("SELECT finish_json FROM results WHERE match_id=?",(match_id,)).fetchone()
-        return json.loads(row[0]) if row else None
+        # Read the receipt and its seats from the same SQLite snapshot.
+        con.execute("BEGIN")
+        row=con.execute("SELECT digest,finish_json FROM results WHERE match_id=?",(match_id,)).fetchone()
+        return verify_stored(con,match_id,row) if row else None
