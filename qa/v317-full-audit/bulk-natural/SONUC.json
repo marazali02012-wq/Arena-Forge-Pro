@@ -1,0 +1,79 @@
+{
+  "sha256": "062050b4000508e7c4c70ec2810befee77bd2f858d78136fafa43d203092700a",
+  "elapsed_wall_seconds": 41.79,
+  "drag_attempts": [
+    9,
+    5
+  ],
+  "errors": [],
+  "seats": [
+    {
+      "width": 740,
+      "seat": 1,
+      "outcome": "win",
+      "trophies": [
+        100,
+        125
+      ],
+      "wins": 1,
+      "losses": 0,
+      "reason": "portal",
+      "settled": 1,
+      "metrics": {
+        "peak": 11,
+        "peakUpper": 10,
+        "peakMixedUpper": 10,
+        "foreignNumbers": 0,
+        "damage": 8536,
+        "hud": 0,
+        "lanes": [
+          14332,
+          597,
+          0
+        ],
+        "peakByTeam": [
+          10,
+          4
+        ],
+        "portalDrops": 131,
+        "topVisible": 2258,
+        "lastElapsed": 39.46499999999998,
+        "netDamage": 0
+      }
+    },
+    {
+      "width": 800,
+      "seat": 2,
+      "outcome": "loss",
+      "trophies": [
+        100,
+        80
+      ],
+      "wins": 0,
+      "losses": 1,
+      "reason": "portal",
+      "settled": 1,
+      "metrics": {
+        "peak": 11,
+        "peakUpper": 10,
+        "peakMixedUpper": 10,
+        "foreignNumbers": 0,
+        "damage": 3368,
+        "hud": 0,
+        "lanes": [
+          14714,
+          602,
+          0
+        ],
+        "peakByTeam": [
+          4,
+          10
+        ],
+        "portalDrops": 99,
+        "topVisible": 2306,
+        "lastElapsed": 39.46499999999998,
+        "netDamage": 84
+      }
+    }
+  ]
+}
