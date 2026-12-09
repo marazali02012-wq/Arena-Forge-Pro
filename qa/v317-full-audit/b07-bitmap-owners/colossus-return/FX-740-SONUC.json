@@ -1,0 +1,95 @@
+{
+  "width": 740,
+  "drags": 6,
+  "spawn_seen": true,
+  "attack_visible": true,
+  "errors": [],
+  "before": {
+    "level": 1,
+    "highest": 0,
+    "wins": 0,
+    "losses": 0,
+    "activeLevel": 1,
+    "lastResult": "",
+    "history": []
+  },
+  "after": {
+    "level": 2,
+    "highest": 1,
+    "wins": 1,
+    "losses": 0,
+    "activeLevel": 0,
+    "lastResult": "win",
+    "history": [
+      {
+        "level": 1,
+        "result": "win",
+        "at": 1796792287129
+      }
+    ]
+  },
+  "result_menu": {
+    "open": true,
+    "heading": "GERİ\nKOLOSUS · TAŞ GOLEM\n0\n+\n450\n+\n1\nKOLOSUS · KADEME 2\nTAŞ KOLOSUS\nKADİM KORUYUCU\nTAŞ KOLOSUS\nKADEME 2 / 82 · NORMAL\nZAFER\n1\nEN YÜKSEK\n1\nBO"
+  },
+  "return_label": "DEVAM »",
+  "visible_special_button": false,
+  "fx_before": {
+    "playing": false,
+    "menuHidden": true,
+    "effects": [
+      8,
+      20,
+      29
+    ]
+  },
+  "fx_after_13s": {
+    "playing": false,
+    "menuHidden": false,
+    "effects": []
+  },
+  "bitmap_before": {
+    "attack-blob": {
+      "requests": 5,
+      "ready": 5,
+      "closed": 1,
+      "pending": 0,
+      "failed": 0,
+      "bytesCreated": 6371840,
+      "bytesExplicitlyClosed": 1120896,
+      "highOutstanding": 5250944
+    }
+  },
+  "bitmap_after": {
+    "attack-blob": {
+      "requests": 5,
+      "ready": 5,
+      "closed": 5,
+      "pending": 0,
+      "failed": 0,
+      "bytesCreated": 6371840,
+      "bytesExplicitlyClosed": 6371840,
+      "highOutstanding": 5250944
+    }
+  },
+  "result": {
+    "v": "win",
+    "resultMode": "colossus",
+    "kind": "boss",
+    "gain": {
+      "cups": 0,
+      "credits": 200,
+      "tp": 100,
+      "dust": 0,
+      "levels": 1
+    }
+  },
+  "source": "c2e79fe3118f46d536a1376d5a6e9b08cd21422f1076ce49e9a7baadbd0e9f37",
+  "images": {
+    "740-attack.png": "c196dc9356cd29a5597574a210e7b91b650693d2e4f8fc12e2f2d02478be1f3f",
+    "740-boss.png": "578ee1c016b34a165cc4f633c4af1b07b76f56ae0719f57ff7589c611e53c4fd",
+    "740-result.png": "2615d89a806a684716ebf97a271952c1db20f006cac9c3cfe76d8756165ffdea",
+    "740-returned.png": "e222cc835e5560bf57db713aa29abb4fd835cae98d655351d71ec658af7e40e9",
+    "740-special.png": "5f737e4735b5e7043a2b11683107069b3d92fabe920674c0a434ea39780a4065"
+  }
+}
