@@ -1,0 +1,5 @@
+AssertionError [ERR_ASSERTION]: next match reused uid and clock: fresh warning must not be suppressed
+
+1 !== 2
+
+    at Object.<anonymous> (/workspace/shared/afp-b04/b07-bounded-audit/test.cjs:18:8)
