@@ -1,0 +1,458 @@
+{
+  "stage-legacy": {
+    "width": 800,
+    "variant": "legacy",
+    "start": {
+      "playing": true,
+      "elapsed": 1.0352999999992556,
+      "frozenAt": null,
+      "legacy": false,
+      "message": null,
+      "enemyPortal": 39819,
+      "rewards": {
+        "credits": 250,
+        "trophies": 0,
+        "xp": 0,
+        "wins": 0,
+        "battles": 0,
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0,
+          "history": [],
+          "lastResult": ""
+        }
+      }
+    },
+    "end": {
+      "playing": false,
+      "elapsed": 1.2186999999992558,
+      "frozenAt": null,
+      "legacy": true,
+      "message": null,
+      "enemyPortal": 0,
+      "rewards": {
+        "credits": 450,
+        "trophies": 0,
+        "xp": 0,
+        "wins": 1,
+        "battles": 1,
+        "colossus": {
+          "level": 2,
+          "highest": 1,
+          "wins": 1,
+          "losses": 0,
+          "history": [
+            {
+              "level": 1,
+              "result": "win",
+              "at": 1796797193069
+            }
+          ],
+          "lastResult": "win"
+        }
+      }
+    },
+    "late": {
+      "playing": false,
+      "elapsed": 1.2186999999992558,
+      "frozenAt": null,
+      "legacy": true,
+      "message": null,
+      "enemyPortal": 0,
+      "rewards": {
+        "credits": 450,
+        "trophies": 0,
+        "xp": 0,
+        "wins": 1,
+        "battles": 1,
+        "colossus": {
+          "level": 2,
+          "highest": 1,
+          "wins": 1,
+          "losses": 0,
+          "history": [
+            {
+              "level": 1,
+              "result": "win",
+              "at": 1796797193069
+            }
+          ],
+          "lastResult": "win"
+        }
+      }
+    },
+    "pageErrors": []
+  },
+  "stage-fixed": {
+    "width": 800,
+    "variant": "fixed",
+    "start": {
+      "playing": true,
+      "elapsed": 1.0365000000014903,
+      "frozenAt": null,
+      "legacy": false,
+      "message": null,
+      "enemyPortal": 39819,
+      "rewards": {
+        "credits": 250,
+        "trophies": 0,
+        "xp": 0,
+        "wins": 0,
+        "battles": 0,
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0,
+          "history": [],
+          "lastResult": ""
+        }
+      }
+    },
+    "end": {
+      "playing": false,
+      "elapsed": 1.2532000000014913,
+      "frozenAt": 1.2532000000014913,
+      "legacy": false,
+      "message": null,
+      "enemyPortal": 39819,
+      "rewards": {
+        "credits": 250,
+        "trophies": 0,
+        "xp": 0,
+        "wins": 0,
+        "battles": 0,
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0,
+          "history": [],
+          "lastResult": "win-pending"
+        }
+      }
+    },
+    "late": {
+      "playing": false,
+      "elapsed": 1.2532000000014913,
+      "frozenAt": 1.2532000000014913,
+      "legacy": false,
+      "message": null,
+      "enemyPortal": 39819,
+      "rewards": {
+        "credits": 250,
+        "trophies": 0,
+        "xp": 0,
+        "wins": 0,
+        "battles": 0,
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0,
+          "history": [],
+          "lastResult": "win-pending"
+        }
+      }
+    },
+    "pageErrors": []
+  },
+  "stage-solo": {
+    "width": 800,
+    "variant": "solo",
+    "start": {
+      "playing": true,
+      "elapsed": 1.0433000000007455,
+      "frozenAt": null,
+      "legacy": false,
+      "message": null,
+      "enemyPortal": 39819,
+      "rewards": {
+        "credits": 250,
+        "trophies": 0,
+        "xp": 0,
+        "wins": 0,
+        "battles": 0,
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0,
+          "history": [],
+          "lastResult": ""
+        }
+      }
+    },
+    "end": {
+      "playing": false,
+      "elapsed": 1.209900000000746,
+      "frozenAt": null,
+      "legacy": true,
+      "message": null,
+      "enemyPortal": 0,
+      "rewards": {
+        "credits": 450,
+        "trophies": 0,
+        "xp": 0,
+        "wins": 1,
+        "battles": 1,
+        "colossus": {
+          "level": 2,
+          "highest": 1,
+          "wins": 1,
+          "losses": 0,
+          "history": [
+            {
+              "level": 1,
+              "result": "win",
+              "at": 1796797193029
+            }
+          ],
+          "lastResult": "win"
+        }
+      }
+    },
+    "late": {
+      "playing": false,
+      "elapsed": 1.209900000000746,
+      "frozenAt": null,
+      "legacy": true,
+      "message": null,
+      "enemyPortal": 0,
+      "rewards": {
+        "credits": 450,
+        "trophies": 0,
+        "xp": 0,
+        "wins": 1,
+        "battles": 1,
+        "colossus": {
+          "level": 2,
+          "highest": 1,
+          "wins": 1,
+          "losses": 0,
+          "history": [
+            {
+              "level": 1,
+              "result": "win",
+              "at": 1796797193029
+            }
+          ],
+          "lastResult": "win"
+        }
+      }
+    },
+    "pageErrors": []
+  },
+  "final-control": {
+    "width": 800,
+    "variant": "fixed",
+    "start": {
+      "playing": true,
+      "elapsed": 1.0532000000000001,
+      "frozenAt": null,
+      "legacy": false,
+      "message": null,
+      "enemyPortal": 39819,
+      "rewards": {
+        "credits": 250,
+        "trophies": 0,
+        "xp": 0,
+        "wins": 0,
+        "battles": 0,
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0,
+          "history": [],
+          "lastResult": ""
+        }
+      }
+    },
+    "end": {
+      "playing": false,
+      "elapsed": 1.2364999999999997,
+      "frozenAt": 1.2364999999999997,
+      "legacy": false,
+      "message": null,
+      "enemyPortal": 39819,
+      "rewards": {
+        "credits": 250,
+        "trophies": 0,
+        "xp": 0,
+        "wins": 0,
+        "battles": 0,
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0,
+          "history": [],
+          "lastResult": ""
+        }
+      }
+    },
+    "late": {
+      "playing": false,
+      "elapsed": 1.2364999999999997,
+      "frozenAt": 1.2364999999999997,
+      "legacy": false,
+      "message": null,
+      "enemyPortal": 39819,
+      "rewards": {
+        "credits": 250,
+        "trophies": 0,
+        "xp": 0,
+        "wins": 0,
+        "battles": 0,
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0,
+          "history": [],
+          "lastResult": ""
+        }
+      }
+    },
+    "pageErrors": []
+  },
+  "final-740": {
+    "width": 740,
+    "seed": 317,
+    "clock": 34.97089999999926,
+    "finalHp": 0,
+    "tally": {
+      "A": 206,
+      "B": 138,
+      "unattributed": 0,
+      "bySeat": [
+        100,
+        92,
+        106,
+        46
+      ],
+      "total": 344
+    },
+    "finished": true,
+    "finish": "boss_defeated:98",
+    "beforeReceipt": {
+      "playing": false,
+      "elapsed": 34.97089999999926,
+      "frozenAt": 34.97089999999926,
+      "legacy": false,
+      "message": null,
+      "enemyPortal": 22078,
+      "rewards": {
+        "credits": 250,
+        "trophies": 0,
+        "xp": 0,
+        "wins": 0,
+        "battles": 0,
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0,
+          "history": [],
+          "lastResult": ""
+        }
+      }
+    },
+    "afterReceipt": {
+      "playing": false,
+      "elapsed": 34.97089999999926,
+      "frozenAt": 34.97089999999926,
+      "legacy": false,
+      "message": "Kolosus yenildi",
+      "enemyPortal": 22078,
+      "rewards": {
+        "credits": 250,
+        "trophies": 0,
+        "xp": 0,
+        "wins": 0,
+        "battles": 0,
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0,
+          "history": [],
+          "lastResult": ""
+        }
+      }
+    },
+    "pageErrors": [],
+    "plays": 31
+  },
+  "final-800": {
+    "width": 800,
+    "seed": 811,
+    "clock": 34.331899999999635,
+    "finalHp": 0,
+    "tally": {
+      "A": 162,
+      "B": 186,
+      "unattributed": 0,
+      "bySeat": [
+        85,
+        0,
+        77,
+        186
+      ],
+      "total": 348
+    },
+    "finished": true,
+    "finish": "boss_defeated:95",
+    "beforeReceipt": {
+      "playing": false,
+      "elapsed": 34.331899999999635,
+      "frozenAt": 34.331899999999635,
+      "legacy": false,
+      "message": null,
+      "enemyPortal": 27076,
+      "rewards": {
+        "credits": 250,
+        "trophies": 0,
+        "xp": 0,
+        "wins": 0,
+        "battles": 0,
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0,
+          "history": [],
+          "lastResult": ""
+        }
+      }
+    },
+    "afterReceipt": {
+      "playing": false,
+      "elapsed": 34.331899999999635,
+      "frozenAt": 34.331899999999635,
+      "legacy": false,
+      "message": "Kolosus yenildi",
+      "enemyPortal": 27076,
+      "rewards": {
+        "credits": 250,
+        "trophies": 0,
+        "xp": 0,
+        "wins": 0,
+        "battles": 0,
+        "colossus": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0,
+          "history": [],
+          "lastResult": ""
+        }
+      }
+    },
+    "pageErrors": [],
+    "plays": 30
+  }
+}
