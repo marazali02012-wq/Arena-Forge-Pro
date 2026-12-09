@@ -1,0 +1,66 @@
+{
+  "740": {
+    "card": "af37_kilicli_asker",
+    "other": "afn_el_arabali_topcu",
+    "before": {
+      "atk": 24,
+      "hp": 118,
+      "power": 22
+    },
+    "preview": {
+      "atk": {
+        "new": 25,
+        "diff": 1,
+        "text": "+1",
+        "fit": true
+      },
+      "hp": {
+        "new": 119,
+        "diff": 1,
+        "text": "+1",
+        "fit": true
+      }
+    },
+    "post": {
+      "atk": 25,
+      "hp": 119,
+      "power": 22
+    },
+    "paid_credits": 50,
+    "paid_shards": 3,
+    "unchanged_deck_size": 12,
+    "max_has_no_preview": true
+  },
+  "800": {
+    "card": "af37_kilicli_asker",
+    "other": "afn_el_arabali_topcu",
+    "before": {
+      "atk": 24,
+      "hp": 118,
+      "power": 22
+    },
+    "preview": {
+      "atk": {
+        "new": 25,
+        "diff": 1,
+        "text": "+1",
+        "fit": true
+      },
+      "hp": {
+        "new": 119,
+        "diff": 1,
+        "text": "+1",
+        "fit": true
+      }
+    },
+    "post": {
+      "atk": 25,
+      "hp": 119,
+      "power": 22
+    },
+    "paid_credits": 50,
+    "paid_shards": 3,
+    "unchanged_deck_size": 12,
+    "max_has_no_preview": true
+  }
+}
