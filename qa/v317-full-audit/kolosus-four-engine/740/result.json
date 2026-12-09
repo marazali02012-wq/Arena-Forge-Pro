@@ -1,0 +1,529 @@
+{
+  "width": 740,
+  "sha256": "1f422eaca8033a59f7fcd5c8632d0110d4acd091fde3580c7fb80e6aa5353dd2",
+  "initial": {
+    "hand": [
+      3,
+      9,
+      5,
+      10,
+      1
+    ],
+    "card": 5,
+    "energy": 2
+  },
+  "trace": [
+    {
+      "row": {
+        "order": 1,
+        "seat": 1,
+        "team": "A",
+        "seq": 1,
+        "cardId": 5,
+        "lane": 0,
+        "x": 0.18
+      },
+      "before": {
+        "deployed": 0,
+        "units": [],
+        "seats": [
+          {
+            "energy": 2,
+            "hand": [
+              3,
+              9,
+              5,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              3,
+              9,
+              5,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              3,
+              9,
+              5,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              3,
+              9,
+              5,
+              10,
+              1
+            ]
+          }
+        ]
+      },
+      "after": {
+        "deployed": 1,
+        "units": [
+          {
+            "id": 1,
+            "lane": 0
+          }
+        ],
+        "seats": [
+          {
+            "energy": 0,
+            "hand": [
+              3,
+              9,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              3,
+              9,
+              5,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              3,
+              9,
+              5,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              3,
+              9,
+              5,
+              10,
+              1
+            ]
+          }
+        ]
+      },
+      "verdict": {
+        "ok": true,
+        "result": {
+          "ok": true,
+          "code": "ok",
+          "type": "af37_dovus_ustasi",
+          "cost": 2,
+          "unit": 1,
+          "spawnedCount": null
+        }
+      }
+    },
+    {
+      "row": {
+        "order": 2,
+        "seat": 2,
+        "team": "B",
+        "seq": 1,
+        "cardId": 5,
+        "lane": 1,
+        "x": 0.39
+      },
+      "before": {
+        "deployed": 1,
+        "units": [
+          {
+            "id": 1,
+            "lane": 0
+          }
+        ],
+        "seats": [
+          {
+            "energy": 0,
+            "hand": [
+              3,
+              9,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              3,
+              9,
+              5,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              3,
+              9,
+              5,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              3,
+              9,
+              5,
+              10,
+              1
+            ]
+          }
+        ]
+      },
+      "after": {
+        "deployed": 2,
+        "units": [
+          {
+            "id": 1,
+            "lane": 0
+          },
+          {
+            "id": 2,
+            "lane": 1
+          }
+        ],
+        "seats": [
+          {
+            "energy": 0,
+            "hand": [
+              3,
+              9,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              3,
+              9,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              3,
+              9,
+              5,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              3,
+              9,
+              5,
+              10,
+              1
+            ]
+          }
+        ]
+      },
+      "verdict": {
+        "ok": true,
+        "result": {
+          "ok": true,
+          "code": "ok",
+          "type": "af37_dovus_ustasi",
+          "cost": 2,
+          "unit": 2,
+          "spawnedCount": null
+        }
+      }
+    },
+    {
+      "row": {
+        "order": 3,
+        "seat": 3,
+        "team": "A",
+        "seq": 1,
+        "cardId": 5,
+        "lane": 2,
+        "x": 0.39
+      },
+      "before": {
+        "deployed": 2,
+        "units": [
+          {
+            "id": 1,
+            "lane": 0
+          },
+          {
+            "id": 2,
+            "lane": 1
+          }
+        ],
+        "seats": [
+          {
+            "energy": 0,
+            "hand": [
+              3,
+              9,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              3,
+              9,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              3,
+              9,
+              5,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              3,
+              9,
+              5,
+              10,
+              1
+            ]
+          }
+        ]
+      },
+      "after": {
+        "deployed": 3,
+        "units": [
+          {
+            "id": 1,
+            "lane": 0
+          },
+          {
+            "id": 2,
+            "lane": 1
+          },
+          {
+            "id": 3,
+            "lane": 2
+          }
+        ],
+        "seats": [
+          {
+            "energy": 0,
+            "hand": [
+              3,
+              9,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              3,
+              9,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              3,
+              9,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              3,
+              9,
+              5,
+              10,
+              1
+            ]
+          }
+        ]
+      },
+      "verdict": {
+        "ok": true,
+        "result": {
+          "ok": true,
+          "code": "ok",
+          "type": "af37_dovus_ustasi",
+          "cost": 2,
+          "unit": 3,
+          "spawnedCount": null
+        }
+      }
+    },
+    {
+      "row": {
+        "order": 4,
+        "seat": 4,
+        "team": "B",
+        "seq": 1,
+        "cardId": 5,
+        "lane": 0,
+        "x": 0.39
+      },
+      "before": {
+        "deployed": 3,
+        "units": [
+          {
+            "id": 1,
+            "lane": 0
+          },
+          {
+            "id": 2,
+            "lane": 1
+          },
+          {
+            "id": 3,
+            "lane": 2
+          }
+        ],
+        "seats": [
+          {
+            "energy": 0,
+            "hand": [
+              3,
+              9,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              3,
+              9,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              3,
+              9,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 2,
+            "hand": [
+              3,
+              9,
+              5,
+              10,
+              1
+            ]
+          }
+        ]
+      },
+      "after": {
+        "deployed": 4,
+        "units": [
+          {
+            "id": 1,
+            "lane": 0
+          },
+          {
+            "id": 2,
+            "lane": 1
+          },
+          {
+            "id": 3,
+            "lane": 2
+          },
+          {
+            "id": 4,
+            "lane": 0
+          }
+        ],
+        "seats": [
+          {
+            "energy": 0,
+            "hand": [
+              3,
+              9,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              3,
+              9,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              3,
+              9,
+              10,
+              1
+            ]
+          },
+          {
+            "energy": 0,
+            "hand": [
+              3,
+              9,
+              10,
+              1
+            ]
+          }
+        ]
+      },
+      "verdict": {
+        "ok": true,
+        "result": {
+          "ok": true,
+          "code": "ok",
+          "type": "af37_dovus_ustasi",
+          "cost": 2,
+          "unit": 4,
+          "spawnedCount": null
+        }
+      }
+    }
+  ],
+  "pageErrors": []
+}

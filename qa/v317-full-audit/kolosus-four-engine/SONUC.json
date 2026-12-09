@@ -1,0 +1,102 @@
+[
+  {
+    "width": 740,
+    "html": "1f422eaca8033a59f7fcd5c8632d0110d4acd091fde3580c7fb80e6aa5353dd2",
+    "lanes": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "type": [
+      "af37_dovus_ustasi",
+      "af37_dovus_ustasi",
+      "af37_dovus_ustasi",
+      "af37_dovus_ustasi"
+    ],
+    "energy": [
+      [
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "activeUnits": 4,
+    "pageErrors": []
+  },
+  {
+    "width": 800,
+    "html": "1f422eaca8033a59f7fcd5c8632d0110d4acd091fde3580c7fb80e6aa5353dd2",
+    "lanes": [
+      0,
+      1,
+      2,
+      0
+    ],
+    "type": [
+      "af37_iskelet_savasci",
+      "af37_iskelet_savasci",
+      "af37_iskelet_savasci",
+      "af37_iskelet_savasci"
+    ],
+    "energy": [
+      [
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "activeUnits": 12,
+    "pageErrors": []
+  }
+]
