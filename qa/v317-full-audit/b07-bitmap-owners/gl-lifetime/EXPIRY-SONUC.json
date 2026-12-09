@@ -1,0 +1,47 @@
+{
+  "before": {
+    "sha256": "7f5df7255ff7042a404fe3d3081e886e9acee9221605281116e1fd574cb6baac",
+    "width": 740,
+    "idle_rig_count": 4,
+    "idle_rig_buffer_bytes": 339400
+  },
+  "after": [
+    {
+      "width": 740,
+      "height": 360,
+      "sha256": "a6cfc4d2c360a447ec4cf55c0834ed07b6b68d96bc9856185df2e892c54a25a9",
+      "quick_rig_count": 3,
+      "quick_rig_count_after_second": 4,
+      "idle_rig_count": 0,
+      "cold_rig_count": 3,
+      "idle_deleted_textures": 4,
+      "idle_deleted_mesh_buffers": 8,
+      "generation_unchanged": true,
+      "draw_calls_after_cold_reentry": 81,
+      "drags": [
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "width": 800,
+      "height": 360,
+      "sha256": "a6cfc4d2c360a447ec4cf55c0834ed07b6b68d96bc9856185df2e892c54a25a9",
+      "quick_rig_count": 3,
+      "quick_rig_count_after_second": 5,
+      "idle_rig_count": 0,
+      "cold_rig_count": 2,
+      "idle_deleted_textures": 5,
+      "idle_deleted_mesh_buffers": 10,
+      "generation_unchanged": true,
+      "draw_calls_after_cold_reentry": 45,
+      "drags": [
+        3,
+        3,
+        3
+      ]
+    }
+  ],
+  "software_gl_test_only": true
+}
