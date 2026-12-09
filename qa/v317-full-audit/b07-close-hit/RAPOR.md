@@ -1,0 +1,5 @@
+# B07 · Hedef dibinde ve saldırı atlası boşken
+
+- Exact izole RAM/yeniden oynama adayı `5b3ae6869b031b1f0b64160ebf2d97fa6185887d4b25575463679cae5258d14f`. 740×360 dost ve 800×360 rakip tarafı, zorlanmış 2D Chromium. Havuz boş; Cüce Savaşçı ile hedef aynı koridorda menzil içinde sabit başlangıçla yerleştirildi. Hasar ve saldırı kararı gerçek oyun motorundan; yerleşim kontrollü, doğal maç değil.
+- İkişer koşu: tarayıcı yüklemesi normal ve testte WebP çözümlemesine ek 160 ms bekleme. Hazır atlas ilk karede yoktu; gerçek 2D iskelet çizicisi dört koşuda da ilk hazırlık karesini çizdi. Hazırlık 16.7 ms, ilk isabet 316.7 ms oyun saati ve 58 hasar, dört koşuda aynı. Atlas yüklenince sonraki uygun karede kullanıldı. Çizim/oyun hatası yok.
+- Sonuç yalnız bu Cüce Savaşçı yakın dövüş senaryosu ve mevcut yedek çizim yolu için geçerli. Gerçek cihaz açılışı, FPS ve RAM ayrı. Üretim kaynağına bu test için yeni kod eklenmedi; oyun, canlı ve Play değişmedi. `node --check fixture.js`; Chromium yolu `CHROME` ile `python run.py EXACT.html final`, sonra `python collect.py`.

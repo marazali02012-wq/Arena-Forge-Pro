@@ -1,0 +1,45 @@
+{
+  "sha256": "5b3ae6869b031b1f0b64160ebf2d97fa6185887d4b25575463679cae5258d14f",
+  "matches": [
+    {
+      "width": 740,
+      "team": "ally",
+      "artificial_decode_delay_wall_ms": 0,
+      "rig_windup_sim_ms": 16.7,
+      "first_hit_sim_ms": 316.7,
+      "first_hit_damage": 58,
+      "baked_ready_for_first_draw": false,
+      "baked_used_later": true
+    },
+    {
+      "width": 740,
+      "team": "ally",
+      "artificial_decode_delay_wall_ms": 160,
+      "rig_windup_sim_ms": 16.7,
+      "first_hit_sim_ms": 316.7,
+      "first_hit_damage": 58,
+      "baked_ready_for_first_draw": false,
+      "baked_used_later": true
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "artificial_decode_delay_wall_ms": 0,
+      "rig_windup_sim_ms": 16.7,
+      "first_hit_sim_ms": 316.7,
+      "first_hit_damage": 58,
+      "baked_ready_for_first_draw": false,
+      "baked_used_later": true
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "artificial_decode_delay_wall_ms": 160,
+      "rig_windup_sim_ms": 16.7,
+      "first_hit_sim_ms": 316.7,
+      "first_hit_damage": 58,
+      "baked_ready_for_first_draw": false,
+      "baked_used_later": true
+    }
+  ]
+}
