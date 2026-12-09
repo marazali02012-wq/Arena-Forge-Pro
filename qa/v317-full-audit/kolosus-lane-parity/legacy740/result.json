@@ -1,0 +1,402 @@
+{
+  "seed": 317,
+  "width": 740,
+  "openingHands": [
+    [
+      "af37_iskelet_savasci",
+      "afn_el_arabali_topcu",
+      "af37_zehirci",
+      "af37_cuce_savasci",
+      "af37_kilicli_asker"
+    ],
+    [
+      "mage",
+      "af37_kilicli_asker",
+      "af37_iskelet_kalkanli",
+      "af37_dovus_ustasi",
+      "af37_orman_okcu"
+    ],
+    [
+      "afn_alize_bicakli",
+      "af37_orman_okcu",
+      "af37_iskelet_savasci",
+      "af37_zehirci",
+      "af37_isik_sifacisi"
+    ],
+    [
+      "afn_donuk_mizrakci",
+      "af37_isik_sifacisi",
+      "mage",
+      "af37_iskelet_kalkanli",
+      "af37_cuce_savasci"
+    ]
+  ],
+  "clock": 15.594699999999177,
+  "finalHp": 0,
+  "trace": [
+    {
+      "at": 1.562,
+      "lane": 0,
+      "seat": 1,
+      "name": "İskelet Savaşçı",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "at": 1.812,
+      "lane": 0,
+      "seat": 2,
+      "name": "Kılıçlı Asker",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "at": 2.112,
+      "lane": 2,
+      "seat": 3,
+      "name": "Orman Okçusu",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "at": 2.512,
+      "lane": 2,
+      "seat": 4,
+      "name": "Cüce Savaşçı",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "at": 2.878,
+      "lane": 0,
+      "seat": 1,
+      "name": "Cüce Savaşçı",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "at": 3.145,
+      "lane": 2,
+      "seat": 3,
+      "name": "İskelet Savaşçı",
+      "energy": 1,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "at": 4.628,
+      "lane": 0,
+      "seat": 2,
+      "name": "Dövüş Ustası",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "at": 6.328,
+      "lane": 0,
+      "seat": 1,
+      "name": "Kılıçlı Asker",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "at": 6.578,
+      "lane": 0,
+      "seat": 2,
+      "name": "İskelet Savaşçı",
+      "energy": 1,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "at": 9.845,
+      "lane": 0,
+      "seat": 1,
+      "name": "Dövüş Ustası",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "at": 10.061,
+      "lane": 0,
+      "seat": 2,
+      "name": "Orman Okçusu",
+      "energy": 2,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "at": 13.245,
+      "lane": 2,
+      "seat": 3,
+      "name": "Alize Bıçaklı",
+      "energy": 3,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "at": 13.461,
+      "lane": 2,
+      "seat": 4,
+      "name": "Donuk Mızrakçı",
+      "energy": 3,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "at": 14.911,
+      "lane": 0,
+      "seat": 1,
+      "name": "Zehirci",
+      "energy": 3,
+      "ok": true,
+      "reason": "ok"
+    },
+    {
+      "at": 15.211,
+      "lane": 0,
+      "seat": 2,
+      "name": "Büyücü",
+      "energy": 3,
+      "ok": true,
+      "reason": "ok"
+    }
+  ],
+  "tally": {
+    "A": 336,
+    "B": 0,
+    "unattributed": 0,
+    "bySeat": [
+      71,
+      0,
+      265,
+      0
+    ],
+    "total": 336
+  },
+  "heals": [],
+  "slamTeams": [
+    "A",
+    "B"
+  ],
+  "reconciled": true,
+  "pageErrors": [],
+  "finished": true,
+  "sidePhase": [
+    {
+      "at": 1.562,
+      "bossHP": 336,
+      "units": 0
+    },
+    {
+      "at": 1.812,
+      "bossHP": 336,
+      "units": 3
+    },
+    {
+      "at": 2.112,
+      "bossHP": 336,
+      "units": 5
+    },
+    {
+      "at": 2.512,
+      "bossHP": 336,
+      "units": 7
+    },
+    {
+      "at": 2.878,
+      "bossHP": 324,
+      "units": 8
+    },
+    {
+      "at": 3.145,
+      "bossHP": 308,
+      "units": 9
+    },
+    {
+      "at": 3.395,
+      "bossHP": 308,
+      "units": 12
+    },
+    {
+      "at": 3.762,
+      "bossHP": 308,
+      "units": 12
+    },
+    {
+      "at": 4.195,
+      "bossHP": 280,
+      "units": 12
+    },
+    {
+      "at": 4.628,
+      "bossHP": 279,
+      "units": 11
+    },
+    {
+      "at": 4.928,
+      "bossHP": 278,
+      "units": 12
+    },
+    {
+      "at": 5.395,
+      "bossHP": 254,
+      "units": 12
+    },
+    {
+      "at": 5.828,
+      "bossHP": 254,
+      "units": 12
+    },
+    {
+      "at": 6.328,
+      "bossHP": 229,
+      "units": 11
+    },
+    {
+      "at": 6.578,
+      "bossHP": 229,
+      "units": 11
+    },
+    {
+      "at": 6.778,
+      "bossHP": 229,
+      "units": 13
+    },
+    {
+      "at": 7.195,
+      "bossHP": 217,
+      "units": 13
+    },
+    {
+      "at": 7.628,
+      "bossHP": 206,
+      "units": 13
+    },
+    {
+      "at": 8.062,
+      "bossHP": 205,
+      "units": 13
+    },
+    {
+      "at": 8.528,
+      "bossHP": 181,
+      "units": 12
+    },
+    {
+      "at": 8.912,
+      "bossHP": 180,
+      "units": 11
+    },
+    {
+      "at": 9.345,
+      "bossHP": 156,
+      "units": 10
+    },
+    {
+      "at": 9.845,
+      "bossHP": 156,
+      "units": 9
+    },
+    {
+      "at": 10.061,
+      "bossHP": 156,
+      "units": 10
+    },
+    {
+      "at": 10.362,
+      "bossHP": 156,
+      "units": 12
+    },
+    {
+      "at": 10.778,
+      "bossHP": 133,
+      "units": 11
+    },
+    {
+      "at": 11.162,
+      "bossHP": 133,
+      "units": 11
+    },
+    {
+      "at": 11.545,
+      "bossHP": 110,
+      "units": 11
+    },
+    {
+      "at": 11.978,
+      "bossHP": 110,
+      "units": 10
+    },
+    {
+      "at": 12.428,
+      "bossHP": 110,
+      "units": 9
+    },
+    {
+      "at": 12.861,
+      "bossHP": 76,
+      "units": 9
+    },
+    {
+      "at": 13.245,
+      "bossHP": 76,
+      "units": 9
+    },
+    {
+      "at": 13.461,
+      "bossHP": 76,
+      "units": 10
+    },
+    {
+      "at": 13.728,
+      "bossHP": 42,
+      "units": 11
+    },
+    {
+      "at": 14.111,
+      "bossHP": 41,
+      "units": 10
+    },
+    {
+      "at": 14.511,
+      "bossHP": 41,
+      "units": 10
+    },
+    {
+      "at": 14.911,
+      "bossHP": 29,
+      "units": 10
+    },
+    {
+      "at": 15.211,
+      "bossHP": 16,
+      "units": 9
+    },
+    {
+      "at": 15.561,
+      "bossHP": 16,
+      "units": 10
+    },
+    {
+      "at": 15.595,
+      "bossHP": 0,
+      "units": 0
+    }
+  ],
+  "finish": "boss_defeated:41",
+  "sameLanePassed": false,
+  "sidePhaseSeconds": 15.595,
+  "usedLanes": [
+    0,
+    2
+  ]
+}

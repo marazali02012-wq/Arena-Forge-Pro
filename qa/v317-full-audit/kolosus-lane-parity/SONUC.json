@@ -1,0 +1,97 @@
+[
+  {
+    "case": "legacy740",
+    "width": 740,
+    "seed": 317,
+    "seconds": 15.59,
+    "lastSideOnly": 15.6,
+    "minBossSideHP": 0,
+    "lanes": [
+      0,
+      2
+    ],
+    "plays": 15,
+    "finalHP": 0,
+    "bossDamage": {
+      "A": 336,
+      "B": 0,
+      "unattributed": 0,
+      "bySeat": [
+        71,
+        0,
+        265,
+        0
+      ],
+      "total": 336
+    },
+    "healing": 0,
+    "missing": 0,
+    "laneParity": false,
+    "qaFinishRecorded": true,
+    "pageErrors": []
+  },
+  {
+    "case": "r740",
+    "width": 740,
+    "seed": 317,
+    "seconds": 37.04,
+    "lastSideOnly": 23.32,
+    "minBossSideHP": 336,
+    "lanes": [
+      0,
+      1,
+      2
+    ],
+    "plays": 36,
+    "finalHP": 0,
+    "bossDamage": {
+      "A": 176,
+      "B": 44,
+      "unattributed": 0,
+      "bySeat": [
+        152,
+        44,
+        24,
+        0
+      ],
+      "total": 220
+    },
+    "healing": 0,
+    "missing": 116,
+    "laneParity": true,
+    "qaFinishRecorded": false,
+    "pageErrors": []
+  },
+  {
+    "case": "r800",
+    "width": 800,
+    "seed": 811,
+    "seconds": 33.5,
+    "lastSideOnly": 23.27,
+    "minBossSideHP": 336,
+    "lanes": [
+      0,
+      1,
+      2
+    ],
+    "plays": 31,
+    "finalHP": 0,
+    "bossDamage": {
+      "A": 141,
+      "B": 234,
+      "unattributed": 14,
+      "bySeat": [
+        38,
+        186,
+        103,
+        48
+      ],
+      "total": 389
+    },
+    "healing": 60.48000000000002,
+    "missing": 7.480000000000018,
+    "laneParity": true,
+    "qaFinishRecorded": false,
+    "pageErrors": []
+  }
+]
