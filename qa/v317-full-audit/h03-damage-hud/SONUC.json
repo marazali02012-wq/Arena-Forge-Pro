@@ -1,0 +1,82 @@
+{
+  "before": [
+    {
+      "width": 740,
+      "seat": 1,
+      "sameTickDamage": 15,
+      "damageVisibleFrames": 109,
+      "hudBandDraws": 345,
+      "yMin": 9.595807294666661,
+      "nearNumberFrames": 0
+    },
+    {
+      "width": 800,
+      "seat": 2,
+      "sameTickDamage": 0,
+      "damageVisibleFrames": 106,
+      "hudBandDraws": 269,
+      "yMin": 16.36335103866661,
+      "nearNumberFrames": 0
+    }
+  ],
+  "after": [
+    {
+      "width": 740,
+      "seat": 1,
+      "sameTickDamage": 15,
+      "damageVisibleFrames": 96,
+      "hudBandDraws": 0,
+      "yMin": 67,
+      "nearNumberFrames": 51
+    },
+    {
+      "width": 800,
+      "seat": 2,
+      "sameTickDamage": 0,
+      "damageVisibleFrames": 91,
+      "hudBandDraws": 0,
+      "yMin": 67,
+      "nearNumberFrames": 46
+    }
+  ],
+  "spread": [
+    {
+      "width": 740,
+      "seat": 1,
+      "sameTickDamage": 15,
+      "damageVisibleFrames": 89,
+      "hudBandDraws": 0,
+      "yMin": 67,
+      "nearNumberFrames": 0
+    },
+    {
+      "width": 800,
+      "seat": 2,
+      "sameTickDamage": 0,
+      "damageVisibleFrames": 87,
+      "hudBandDraws": 0,
+      "yMin": 67,
+      "nearNumberFrames": 0
+    }
+  ],
+  "middleRegression": [
+    {
+      "width": 740,
+      "seat": 1,
+      "sameTickDamage": 15,
+      "damageVisibleFrames": 128,
+      "hudBandDraws": 0,
+      "yMin": 62.211029532,
+      "nearNumberFrames": 0
+    },
+    {
+      "width": 800,
+      "seat": 2,
+      "sameTickDamage": 0,
+      "damageVisibleFrames": 127,
+      "hudBandDraws": 0,
+      "yMin": 68.08993466800007,
+      "nearNumberFrames": 1
+    }
+  ]
+}
