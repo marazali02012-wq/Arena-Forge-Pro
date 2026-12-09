@@ -136,6 +136,7 @@ try{
     return [...document.querySelectorAll('#battleRoster .battlePick')].map(b=>{
       const type=b.dataset.heroType, img=b.querySelector('img'), a=typeof afHeroArtSource==='function'?afHeroArtSource(type):type;
       const cs=img?getComputedStyle(img):null, c=getComputedStyle(b);
+      const g=b.querySelector('.af215-group-art'), gs=g?getComputedStyle(g):null;
       const sources={
         minionCards:brief(window.AFP94_MINION_CARDS?.[type]),
         shell:brief(typeof AF324!=='undefined'&&AF324&&typeof AF324.portrait==='function'?AF324.portrait(type):''),
@@ -145,13 +146,19 @@ try{
       };
       const effective=brief(img?.currentSrc||img?.src),match=Object.entries(sources).filter(([,v])=>v&&effective&&v.len===effective.len&&v.hash===effective.hash).map(([k])=>k);
       return {type,aria:b.getAttribute('aria-label'),button:clip(b),buttonStyle:{backgroundSize:c.backgroundSize,backgroundPosition:c.backgroundPosition,background:brief(c.backgroundImage)},
-        img:img?{source:effective,match,loaded:img.complete,natural:[img.naturalWidth,img.naturalHeight],rect:clip(img),fit:cs.objectFit,position:cs.objectPosition,opacity:cs.opacity,display:cs.display,clip:cs.clipPath,filter:cs.filter}:null,sources};
+        group:g?{rect:clip(g),background:gs.backgroundImage!=='none',fit:gs.backgroundSize,display:gs.display}:null,img:img?{source:effective,match,loaded:img.complete,natural:[img.naturalWidth,img.naturalHeight],rect:clip(img),fit:cs.objectFit,position:cs.objectPosition,opacity:cs.opacity,display:cs.display,clip:cs.clipPath,filter:cs.filter}:null,sources};
     });
   })()`);
   const requireFit=(cards)=>{
     let images=0;
     for(const c of cards){
-      if(!c.img)continue; // grouped portraits may use a CSS span
+      if(c.group){
+        const [gx,gy,gw,gh]=c.group.rect,[bx,by,bw,bh]=c.button;
+        assert(c.group.background&&c.group.display!=='none'&&gw>=bw*.65&&gh>=bh*.65&&
+          gx>=bx-2&&gy>=by-2&&gx+gw<=bx+bw+2&&gy+gh<=by+bh+2,
+          'group portrait not contained: '+JSON.stringify({t:c.type,group:c.group,button:c.button}));
+      }
+      if(!c.img)continue;
       images++;
       const [x,y,w,h]=c.img.rect,[X,Y,W,H]=c.button;
       assert(c.img.loaded&&c.img.natural[0]>0&&c.img.natural[1]>0,'missing image: '+c.type);

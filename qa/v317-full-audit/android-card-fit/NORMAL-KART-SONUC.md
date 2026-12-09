@@ -1,0 +1,5 @@
+# Android · Normal savaş kartları düzeldi, grup kartları ayrı
+
+[Actions 48258601335](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48258601335), test edilen HTML 8b26d2e12c31522039740745eb0924a76bb121a22702156c960141a8f3e29aa6. 740 (16261612792) ve 800 (16261909258) artifact SHA/CRC, gerçek eğitim ekranları gözle. Alize ve doğrudan img portreleri aynı AF94 kaynaklarıyla 384–512 px yerine 41,1×58 (740) / 44×58 (800) kutularda doğru portre gösterdi. Alize sürüklendi; doğal zafer +50 kredi/+50 TP, yeniden açılış profili değişmedi. Oyun dengesi ve kaynak resimler farklı değil. Üst kare ölçüm öncesi, alt kare normal portre düzeltmesi; el kartları rastlantısal değişebilir, ortak Alize karşılaştırılır.
+
+Bazı grup kartları hâlâ boş: bunlar img değil, arka plan resimli span. Kaynakta alanı doldurmak için `inset` kullanılıyor. Eski WebView'da bu kuralın yokluğunu taklit eden kontrollü Chromium örneği, arka plan var ama kutu 0×0; mevcut görseli değiştirmeden açık boyutlarla 44×54. Grup adayı ve arka plan/ölçü denetimi eklendi; native 740/800 kanıtı henüz yok. Normal kartın sonucu grup kartlarına genellenmez. AAB/Play ve fiziksel cihaz ayrı.
