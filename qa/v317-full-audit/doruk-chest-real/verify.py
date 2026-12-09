@@ -48,9 +48,16 @@ with sync_playwright() as pw:
   return True
  def close_reward(p):
   p.locator('#chestRevealBackdrop .chestRevealClose').click();p.locator('#chestRevealBackdrop').wait_for(state='hidden')
- def chest_panel(p):
+ def chest_panel(p, empty=False):
   p.get_by_role('button',name='Sandıklar',exact=True).first.click(timeout=12000)
-  p.locator('button[data-chest-slot="0"][data-act="chestslot:0"]').first.wait_for(state='visible')
+  if empty:
+   room=p.locator('.af40-chest-room:visible')
+   room.wait_for(state='visible')
+   slots=room.locator('article.af40-chest-slot.is-empty')
+   assert slots.count()==4 and all(v.is_visible() for v in slots.all())
+   assert not room.locator('button[data-chest-slot]').count()
+  else:
+   p.locator('button[data-chest-slot="0"][data-act="chestslot:0"]').first.wait_for(state='visible')
  def buttons(p):
   return p.get_by_role('button').all_inner_texts()
  p=enter()
@@ -122,7 +129,8 @@ with sync_playwright() as pw:
  observed=[]
  for i in range(2):
   p.close();p=enter();observed.append(profile(p));assert observed[-1]==claimed,observed
- chest_panel(p)
+ save('claimed_and_reopened',elapsed_seconds=elapsed,claimed=claimed,reopens=observed)
+ chest_panel(p, empty=True)
  assert not p.get_by_role('button',name='SANDIĞI AÇ',exact=True).count()
  p.screenshot(path=out/'final-reopen.png')
  assert not errors,errors
