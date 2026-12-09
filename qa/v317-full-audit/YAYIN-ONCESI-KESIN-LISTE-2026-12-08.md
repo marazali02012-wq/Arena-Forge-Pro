@@ -97,6 +97,11 @@ GitHub bağlantı aracıyla dosyalar ve HEAD okunabildi; yerel Git DNS github.co
 ## B04 son durum · 8 Aralık
 - [Dokuz mod yerel tam maç matrisi](b04-mode-matrix/MOD-MATRISI.md): her mod en az bir kez, bazıları iki genişlikte. Savaş etiket düzeltmesi sonrası Karanlık/Gizli ve Arena regresyonu kayıtlı. B04 kapatılmadı; kalan doğal mağlubiyet, yeniden açılış, fiziksel Android, canlı eşleşme ve dört oyunculu Kolosus ayrı açık.
 
+### 9 Aralık · V317 paket doğrulaması
+- [İmzasız V317 AAB teknik kanıtı](c04-aab-gate/V317-QUARANTINE-48321002305.md): test amaçlı izole üretim biçimi, doğru paket/317/target 36 ve byte-exact V317 HTML doğrulandı. Bu sonuç aşağıdaki 8 Aralık tarihli “V317 AAB mevcut değil” notunun yerine geçer. AAB teslim edilmedi; kullanılabilir Play sürüm kodu ve fiziksel cihaz açık.
+- [V316 → V317 Android güncelleme testi](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48324268930): aynı paket kimliği ve geçici CI anahtarı; gerçek Play anahtarının, fiziksel telefonun ve canlı hesabın yerini tutmaz. Sonuç doğrulanana kadar B05/C02 açık.
+- A01–A16 görsel kabulü açık; Ork/Bronz denemeleri bu listeye veya V317 paketine dâhil değil. Diğer yayın kapıları kapanmadan paket teslim edilmez, Play’e yüklenmez.
+
 ## C01–C04 teyit edilen son durum · 8 Aralık
 - **C01:** [Play Console kaydı](c01-console/RAPOR.md): Önceki V315 test kaydı korunuyor. Üretim erişimi başvurusu 8 Aralık 20.58 TSİ’de gönderildi; Play Console alındı ve incelemede gösterdi. Herkese açık yayın yapılmadı.
 - **C02:** [Kaynak ön kontrolü](c01-preflight/RAPOR.md): hedef API 36 ve paket kimliği kaynakta doğrulandı. Depo sürüm kodu ve paketlenen eski HTML V317 adayı ile eşleşmiyor. [AAB içerik kontrolü](c04-aab-gate/RAPOR.md) eski V316 örneğini doğru reddetti; V317 AAB mevcut değil.
