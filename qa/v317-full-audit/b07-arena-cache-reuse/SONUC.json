@@ -1,0 +1,44 @@
+[
+  {
+    "viewport": 740,
+    "cache_resolution": [
+      1110,
+      540
+    ],
+    "arena": "aftower2",
+    "before": "8fa46e14eca36bd5bffafd8bea577c6386ee84b8ccc8acf77aa5adae75b99d5a",
+    "after": "45f824e0e40fb1a5378c7d5354802aa5c9f39be9090f4c563897a825df8a984f",
+    "width_height_set_calls_before": [
+      10,
+      10
+    ],
+    "width_height_set_calls_after": [
+      0,
+      0
+    ],
+    "frames_compared": 10,
+    "same_canvas_png_sha": "f4cdc0459bd14bc39ff299a7a4f194e2d22893f00e7c64a9c3a8dbb01a921074",
+    "errors": []
+  },
+  {
+    "viewport": 800,
+    "cache_resolution": [
+      1200,
+      540
+    ],
+    "arena": "aftower2",
+    "before": "8fa46e14eca36bd5bffafd8bea577c6386ee84b8ccc8acf77aa5adae75b99d5a",
+    "after": "45f824e0e40fb1a5378c7d5354802aa5c9f39be9090f4c563897a825df8a984f",
+    "width_height_set_calls_before": [
+      10,
+      10
+    ],
+    "width_height_set_calls_after": [
+      0,
+      0
+    ],
+    "frames_compared": 10,
+    "same_canvas_png_sha": "3c5d2c9ba76f35b6d420a72e3ce7041759ccc21c21e8d8f9242c81f8c4d59c8e",
+    "errors": []
+  }
+]

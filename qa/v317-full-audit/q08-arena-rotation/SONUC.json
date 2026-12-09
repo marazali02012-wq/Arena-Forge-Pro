@@ -1,0 +1,296 @@
+[
+  {
+    "sha256": "8fa46e14eca36bd5bffafd8bea577c6386ee84b8ccc8acf77aa5adae75b99d5a",
+    "width": 740,
+    "rows": [
+      {
+        "key": "aftower0",
+        "drawKey": "aftower0",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 740,
+        "h": 360,
+        "screenshot_sha256": "ff538c4320bcfd4008d954e75ff938d28c8fc9230da4ccbd91580a9a06c7105b"
+      },
+      {
+        "key": "aftower1",
+        "drawKey": "aftower1",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 740,
+        "h": 360,
+        "screenshot_sha256": "929499597abc0ca048821c9cb6f0e1ed6dfc9a3ecc7f5e1f991a05af3ee20846"
+      },
+      {
+        "key": "aftower2",
+        "drawKey": "aftower2",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 740,
+        "h": 360,
+        "screenshot_sha256": "1594c422e2c0ca4ab1cd2fe6ff641bc386634acf4568af073148a911aae70221"
+      },
+      {
+        "key": "aftower3",
+        "drawKey": "aftower3",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 740,
+        "h": 360,
+        "screenshot_sha256": "096e0db2f13e62540c02821ad6be1d357fc16a2d2dbdc411697eb7de070d0085"
+      },
+      {
+        "key": "aftower4",
+        "drawKey": "aftower4",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 740,
+        "h": 360,
+        "screenshot_sha256": "65071198971334f069db27db32105373e04f350d8d81b2eb7364986b1f0ec81a"
+      },
+      {
+        "key": "afboss0",
+        "drawKey": "afboss0",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 740,
+        "h": 360,
+        "screenshot_sha256": "2064df4de47a0a1a3e38847f7c590bae2a7da1d00edd7f7f6e2fe4ea3ef612d3"
+      },
+      {
+        "key": "afboss1",
+        "drawKey": "afboss1",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 740,
+        "h": 360,
+        "screenshot_sha256": "5f6eafeb40f841a4c64d8982ad725fdac1032e7e1582c5bff8f9cb6c6352fdc3"
+      },
+      {
+        "key": "afboss2",
+        "drawKey": "afboss2",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 740,
+        "h": 360,
+        "screenshot_sha256": "d3a188b9cfd95c8264453be20b18a3f260834b7cb081a7edd8573cd25d97ad41"
+      },
+      {
+        "key": "afboss3",
+        "drawKey": "afboss3",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 740,
+        "h": 360,
+        "screenshot_sha256": "ec0783cdda5d0b5576b0d7d638418f2d8e6f2fa7559ae7d366e164bc551b9a85"
+      },
+      {
+        "key": "afboss4",
+        "drawKey": "afboss4",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 740,
+        "h": 360,
+        "screenshot_sha256": "d70c31275dcee16cb94da2fa21205b2579d35c960a2d62709ba2ff5d50159e82"
+      }
+    ],
+    "errors": []
+  },
+  {
+    "sha256": "8fa46e14eca36bd5bffafd8bea577c6386ee84b8ccc8acf77aa5adae75b99d5a",
+    "width": 800,
+    "rows": [
+      {
+        "key": "aftower0",
+        "drawKey": "aftower0",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 800,
+        "h": 360,
+        "screenshot_sha256": "b4b8a8f0515608d27686c3dc36b536847c1317fd359d1d1496691b50772d7739"
+      },
+      {
+        "key": "aftower1",
+        "drawKey": "aftower1",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 800,
+        "h": 360,
+        "screenshot_sha256": "d0d7093bc3b14b90da96c7d4bf7994f9c2803a23992ec7b351f496661f31e93d"
+      },
+      {
+        "key": "aftower2",
+        "drawKey": "aftower2",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 800,
+        "h": 360,
+        "screenshot_sha256": "9e40b087132182aad0f73a0de24b4eea2efda4192d853cb02aa5d2dc11969952"
+      },
+      {
+        "key": "aftower3",
+        "drawKey": "aftower3",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 800,
+        "h": 360,
+        "screenshot_sha256": "ec169f2d2366b3745e8257fa6100267ea2012fc4fb54c6af27de6545c3d69ba7"
+      },
+      {
+        "key": "aftower4",
+        "drawKey": "aftower4",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 800,
+        "h": 360,
+        "screenshot_sha256": "99bdc199444fb50c3c697a32a0da00cc8268c22dc314591029e1191300464a51"
+      },
+      {
+        "key": "afboss0",
+        "drawKey": "afboss0",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 800,
+        "h": 360,
+        "screenshot_sha256": "7f1005043d08dcd35842a2cd576b5e3b110800732370ef6cab76d8cecad0ac98"
+      },
+      {
+        "key": "afboss1",
+        "drawKey": "afboss1",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 800,
+        "h": 360,
+        "screenshot_sha256": "baa92ee689761648a3f516eacd6770040d8edec5d44eb7e250417de7489716e2"
+      },
+      {
+        "key": "afboss2",
+        "drawKey": "afboss2",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 800,
+        "h": 360,
+        "screenshot_sha256": "4c4c190cf83093f82cf464ed2cf1ddc86ad746de35fc364fcea840ddc62d587d"
+      },
+      {
+        "key": "afboss3",
+        "drawKey": "afboss3",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 800,
+        "h": 360,
+        "screenshot_sha256": "38e2264c4893f79547094a4e644f40579f296c5fce43459681c7c06251f07126"
+      },
+      {
+        "key": "afboss4",
+        "drawKey": "afboss4",
+        "layered": false,
+        "cached": true,
+        "lanes": [
+          100.56156250000001,
+          150.4846875,
+          200.40781249999995
+        ],
+        "w": 800,
+        "h": 360,
+        "screenshot_sha256": "3ae82246f272da58ebdb7e72126f5fac7b9e3ca83fb89aa96fe87233ac99f2c7"
+      }
+    ],
+    "errors": []
+  }
+]

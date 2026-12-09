@@ -1,0 +1,3 @@
+# B07 · Özel yetenek şeritleri menüde kalıyor
+
+Kaynakta 34 adet 800×800 WebP; bir Doruk oturumunda 800×360 yerel Chromium ve iki doğal maç. İlk menü 0; doğru çizime girmiş 5 görsel ikinci maç ve gerçek Devam sonrası 60 sn boyunca oyunun AFP298_IMG dizisinde kalıyor. Test 0 hatayla çıktı. Bu 5 şeridin ham RGBA boyut tahmini 12.800.000 bayt; süreçte bu fiziksel belleğin tutulduğu ya da bir düzeltmeyle bu kadar kazanılacağı sonucu çıkarılmaz. 34'ü aynı anda yüklenmedi. Şu aşama yalnız ölçüm; efekt değişmedi. Soğuk ilk efekt ve hızlı yeniden girmenin kontrolü olmadan temizleme yaması kabul edilmez.
