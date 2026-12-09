@@ -15,5 +15,12 @@ if data.count(NEEDLE) != 1 or INSERT in data:
 result = data.replace(NEEDLE, INSERT + NEEDLE, 1)
 if result.replace(INSERT, b"", 1) != data:
     raise SystemExit("tutorial-clock patch must be reversible")
+START = "  try{enemySharedHP=Math.max(1,Math.min(enemySharedHP,af310PortalAmount(portalHp)||enemySharedHP));}catch(e){}\n  return true;\n}\nwindow.AFPGuideHost=".encode()
+HUD = "  try{enemySharedHP=Math.max(1,Math.min(enemySharedHP,af310PortalAmount(portalHp)||enemySharedHP));}catch(e){}\n  updateHUD(); // Refresh the initial training portal before the first card.\n  return true;\n}\nwindow.AFPGuideHost=".encode()
+if result.count(START) != 1 or HUD in result:
+    raise SystemExit("ambiguous training HUD anchor")
+result = result.replace(START, HUD, 1)
+if result.replace(HUD, START, 1).replace(INSERT, b"", 1) != data:
+    raise SystemExit("training HUD patch must be reversible")
 dst.write_bytes(result)
 print(hashlib.sha256(result).hexdigest())

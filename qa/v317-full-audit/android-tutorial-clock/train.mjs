@@ -85,6 +85,7 @@ try{
       gift:shown(go)&&go.innerText.includes('SAVAŞA BAŞLA')?center(go):null,
       playing:window.__AF39?.playing?.()===true,
       clock:at('#matchTime')?.textContent?.trim(),
+      enemyHp:at('#enemyTowerScore')?.textContent?.trim(),portalPercent:at('#wave')?.textContent?.trim(),
       deployed:window.AFPGuideHost?.battle?.()?.deployed,
       stage1:text.includes('İLK SAVAŞ · 1/2'),stage2:text.includes('İLK SAVAŞ · 2/2'),
       won:(()=>{const img=at('#end .afqv[data-kind="win"] .afqv-emb img[alt="ZAFER"]');const legacy=at("#endTitle");return (shown(img)&&img.complete&&img.naturalWidth>0)||(shown(legacy)&&legacy.innerText.trim()==="ZAFER!");})(),
@@ -194,14 +195,16 @@ try{
   evidence.cardArtBefore=await cardArt();await save();requireFit(evidence.cardArtBefore);
   assert.match(s.clock,/^\d{2}:\d{2}$/);
   assert.notEqual(s.clock,'00:00');
+  assert.deepEqual([s.enemyHp,s.portalPercent],['10186','26%'],'first visible training portal does not reflect its initialized HP');
   evidence.idle=[];
   for(let sample=0;sample<6;sample++){
     await sleep(2000);
     const now=await state();
     const counters=await counts();
-    evidence.idle.push({clock:now.clock,deployed:now.deployed,playing:now.playing,stage1:now.stage1,counters});await save();
+    evidence.idle.push({clock:now.clock,enemyHp:now.enemyHp,portalPercent:now.portalPercent,deployed:now.deployed,playing:now.playing,stage1:now.stage1,counters});await save();
     assert(now.playing&&now.stage1&&!now.won&&now.deployed===0,'tutorial left deployment before input');
     assert.equal(now.clock,s.clock,'idle match clock advanced before the first card');
+    assert.deepEqual([now.enemyHp,now.portalPercent],[s.enemyHp,s.portalPercent],'waiting alone changed portal HUD');
     assert.deepEqual(counters,evidence.before,'idle changed reward counters');
   }
   await screenshot('tutorial-idle-stable');
@@ -211,7 +214,9 @@ try{
   native('swipe',...from,...to,'450');
   await poll('training, unit deployed',15000,s=>s.playing&&s.stage2);
   await screenshot('tutorial-deployed');
-  await poll('clock resumed after real deployment',10000,x=>x.playing&&x.clock!==s.clock&&x.deployed>0);
+  evidence.resumed=await poll('clock resumed after real deployment',10000,x=>x.playing&&x.clock!==s.clock&&x.deployed>0);
+  await save();
+  await screenshot('tutorial-clock-resumed');
   evidence.cardArtAfter=await cardArt();await save();requireFit(evidence.cardArtAfter);
   await poll('natural tutorial victory',120000,s=>!s.playing&&s.won);
   evidence.victory=await poll('full visible results and hittable Continue',12000,s=>!s.playing&&s.won&&s.resultContinueHit&&

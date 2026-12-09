@@ -50,8 +50,11 @@ jobs:
           printf '50d19f03fdf0bf6c7871ffc0eb9d38e2ae8f64da45fbf871a65d7e9d76a1478d  %s\n' "$staging/fit.html" | sha256sum -c -
           if node qa/v317-full-audit/android-tutorial-clock/test-clock.mjs "$staging/fit.html" > clock-red.txt 2>&1; then exit 1; fi
           grep -Fq 'first tutorial awaiting card' clock-red.txt
+          if node qa/v317-full-audit/android-tutorial-clock/test-hud.mjs "$staging/fit.html" > hud-red.txt 2>&1; then exit 1; fi
+          grep -Fq 'HUD must display the initialized training portal' hud-red.txt
           python3 qa/v317-full-audit/android-tutorial-clock/patch.py "$staging/fit.html" "$staging/clock.html" | tee expected-fit-html.txt
           node qa/v317-full-audit/android-tutorial-clock/test-clock.mjs "$staging/clock.html" | tee clock-green.txt
+          node qa/v317-full-audit/android-tutorial-clock/test-hud.mjs "$staging/clock.html" | tee hud-green.txt
           cp --remove-destination "$staging/clock.html" app/src/main/assets/www/index.html
           printf 'versionCode=317\n' > version.properties
       - name: Verify baseline and compile isolated debug variant
@@ -124,6 +127,8 @@ jobs:
           path: |
             clock-red.txt
             clock-green.txt
+            hud-red.txt
+            hud-green.txt
             fragment-baseline.txt
             fragment-candidate.txt
             debug-badging.txt
