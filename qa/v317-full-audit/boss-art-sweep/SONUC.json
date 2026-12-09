@@ -1,0 +1,339 @@
+{
+ "baseline": "20e1bcb2b4b2e7e9a191c13aef448f7c58c368c78b5d119831f4029ab2b19fc3",
+ "candidate": "b1c3643ca5db1d6d1568c8e49a3f48ea0e1c28f322098d2e02b8fc568509aeee",
+ "screens": [
+  {
+   "width": 740,
+   "bosses": [
+    {
+     "key": "boss.ancient_giant",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 99.28
+    },
+    {
+     "key": "boss.death_lord",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 99.28
+    },
+    {
+     "key": "boss.forest_guardian",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 99.28
+    },
+    {
+     "key": "boss.infernal_behemoth",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 99.28
+    },
+    {
+     "key": "boss.shadow_stalker",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 99.28
+    },
+    {
+     "key": "boss.lava_dragon",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 99.28
+    },
+    {
+     "key": "boss.storm_dragon",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 97.45
+    },
+    {
+     "key": "boss.venom_hydra",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 99.28
+    },
+    {
+     "key": "boss.spider_queen",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 85.54
+    },
+    {
+     "key": "afp263:boss_kullerin_hukumdari",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "atlas",
+     "body_px": 101.01
+    },
+    {
+     "key": "afp263:boss_ucurum_ejderi",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "atlas",
+     "body_px": 101.01
+    },
+    {
+     "key": "afp263:boss_bosluk_imparatoru",
+     "before": "hero-mesh",
+     "after": "atlas",
+     "attack": "atlas",
+     "body_px": 101.01
+    },
+    {
+     "key": "colossus.stone_golem",
+     "before": "colossus",
+     "after": "colossus",
+     "attack": "colossus",
+     "body_px": 99.28
+    },
+    {
+     "key": "echo.mirror_executioner",
+     "before": "hero-mesh",
+     "after": "hero-mesh",
+     "attack": "hero-mesh",
+     "body_px": 64.86
+    }
+   ]
+  },
+  {
+   "width": 800,
+   "bosses": [
+    {
+     "key": "boss.ancient_giant",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 99.28
+    },
+    {
+     "key": "boss.death_lord",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 99.28
+    },
+    {
+     "key": "boss.forest_guardian",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 99.28
+    },
+    {
+     "key": "boss.infernal_behemoth",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 99.28
+    },
+    {
+     "key": "boss.shadow_stalker",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 99.28
+    },
+    {
+     "key": "boss.lava_dragon",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 99.28
+    },
+    {
+     "key": "boss.storm_dragon",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 99.28
+    },
+    {
+     "key": "boss.venom_hydra",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 99.28
+    },
+    {
+     "key": "boss.spider_queen",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "mesh",
+     "body_px": 85.54
+    },
+    {
+     "key": "afp263:boss_kullerin_hukumdari",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "atlas",
+     "body_px": 101.01
+    },
+    {
+     "key": "afp263:boss_ucurum_ejderi",
+     "before": "mesh",
+     "after": "mesh",
+     "attack": "atlas",
+     "body_px": 101.01
+    },
+    {
+     "key": "afp263:boss_bosluk_imparatoru",
+     "before": "hero-mesh",
+     "after": "atlas",
+     "attack": "atlas",
+     "body_px": 101.01
+    },
+    {
+     "key": "colossus.stone_golem",
+     "before": "colossus",
+     "after": "colossus",
+     "attack": "colossus",
+     "body_px": 99.28
+    },
+    {
+     "key": "echo.mirror_executioner",
+     "before": "hero-mesh",
+     "after": "hero-mesh",
+     "attack": "hero-mesh",
+     "body_px": 64.86
+    }
+   ]
+  }
+ ],
+ "natural": {
+  "exit": 1,
+  "frames": 170,
+  "first": {
+   "t": 45.02859999999997,
+   "type": null,
+   "state": null,
+   "frame": null,
+   "cls": "boss",
+   "hp": 151,
+   "x": 0.8985327724800002
+  },
+  "paths": [
+   "None",
+   "atlas"
+  ],
+  "width": 740,
+  "before": {
+   "floor": 0,
+   "darkWins": 2,
+   "credits": 250,
+   "cups": 400
+  },
+  "after": {
+   "floor": 0,
+   "darkWins": 3,
+   "credits": 800,
+   "cups": 432
+  },
+  "results": [
+   {
+    "v": "win",
+    "mode": "duel",
+    "resultMode": "",
+    "kind": "dark",
+    "sec": 52,
+    "gain": {
+     "cups": 32,
+     "credits": 550,
+     "tp": 125,
+     "dust": 0,
+     "levels": 1
+    },
+    "stats": {
+     "deployed": 12,
+     "kills": 11,
+     "damage": 637,
+     "towerDamage": 39819,
+     "portalTaken": 24022,
+     "spells": 0,
+     "lost": 9
+    }
+   }
+  ],
+  "errors": [],
+  "access": {
+   "denied": {
+    "unlocked": false,
+    "openedByAccess": false,
+    "ready": false,
+    "reqs": [
+     {
+      "key": "trophies",
+      "label": "Kupa",
+      "cur": 0,
+      "need": 400,
+      "ok": false
+     },
+     {
+      "key": "bestFloor",
+      "label": "Doruk Kulesi en iyi kat",
+      "cur": 0,
+      "need": 5,
+      "ok": false
+     },
+     {
+      "key": "wins",
+      "label": "Toplam zafer",
+      "cur": 0,
+      "need": 5,
+      "ok": false
+     }
+    ],
+    "unlockedAt": null
+   },
+   "guard": {
+    "ok": false,
+    "reason": "Karanlık Geçit kilitli"
+   },
+   "opened": {
+    "ok": true,
+    "already": true,
+    "status": {
+     "unlocked": true,
+     "openedByAccess": false,
+     "ready": true,
+     "reqs": [
+      {
+       "key": "trophies",
+       "label": "Kupa",
+       "cur": 400,
+       "need": 400,
+       "ok": true
+      },
+      {
+       "key": "bestFloor",
+       "label": "Doruk Kulesi en iyi kat",
+       "cur": 5,
+       "need": 5,
+       "ok": true
+      },
+      {
+       "key": "wins",
+       "label": "Toplam zafer",
+       "cur": 5,
+       "need": 5,
+       "ok": true
+      }
+     ],
+     "unlockedAt": 1796785846429
+    }
+   }
+  },
+  "drags": 13,
+  "spawn_seen": true,
+  "attack_visible": false
+ }
+}

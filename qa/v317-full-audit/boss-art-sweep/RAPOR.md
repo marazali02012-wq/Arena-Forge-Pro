@@ -1,0 +1,8 @@
+# Boss çizimleri · Boşluk İmparatoru ilk kare düzeltmesi
+
+- Birleşik V317 adayında 14 boss görünümü, 740×360 ve 800×360, mevcut motorun çizicisiyle yürüyüş ve saldırı karelerinde tarandı. 12 gömülü kaynak görsel de açıldı. Tam doğal animasyon veya fiziksel telefon kabulü değildir.
+- Kadim Dev, Lav/Fırtına ejderleri, Ölüm Lordu ve benzerleri mevcut fantastik 2.5D üsluba uyuyor. Ayna Celladı kahraman tabanlı, cüssesi daha küçük; aynı kimliğin kusur olduğunu varsayarak yeniden çizilmedi. Örümcek ve Kolosus kendi görselinden çizildi; kimi karede laboratuvar mod geçişi fonu henüz gelmemişti.
+- Somut yanlış görsel: Boşluk İmparatoru ilk bekleme çiziminde doğru mor atlas yerine küçük genel kahraman çizicisine düşüyordu. Hazırlıkta kullanılan atlas zaten çözülmüşken ikinci bir Image açılıyordu. Artık kaynak atlası çözülür çözülmez aynı Image bekleme önbelleğine veriliyor. Yeni PNG veya yeni rig yok. İskelet, saldırı, başlık, HP ve oynanış değişmedi.
+- İki genişlikte eşli ilk kare: genel kahraman → kendi büyücü atlası. Diğer 13 bossun çizim türü ve çizim ölçeği her iki genişlikte aynı kaldı. Saldırıda İmparator kendi atlasını kullanmayı sürdürüyor. `IMPARATOR.webp`: sol önce, sağ sonra, üst 740, alt 800.
+- 740 doğal Karanlık Geçit: üçüncü boss için yerel kayıt hazırlandı, gerçek kart sürüklemeleriyle tek zafer/+32 kupa/+550 kredi, 169 örnekte normalize atlas. İlk kare ayrı çizim yolundaydı; başlangıç doğrulayıcısı çıkış 1. O kareyi doğrulanmış saymıyoruz. 800 doğal testinde asıl atlasın bekleme yedeği ayrıca ayırt ediliyor.
+- Aday SHA256: `b1c3643ca5db1d6d1568c8e49a3f48ea0e1c28f322098d2e02b8fc568509aeee`. Geri alma orijinal satırı koyar, exact `20e1bcb2…` tabanına dönüş. Fiziksel cihaz/canlı/Play/AAB yok.
