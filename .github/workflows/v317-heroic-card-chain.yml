@@ -1,0 +1,40 @@
+name: V317 natural Heroic card chain audit
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-heroic-card-chain.yml','qa/v317-full-audit/heroic-card-chain/**']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  chain:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Rebuild latest exact candidate, not a different previous version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p base candidate evidence
+          gh run download 48429547135 -R "$GITHUB_REPOSITORY" -n v317-kolosus-objective-hud-source-not-release --dir base
+          printf '2c34f00eead11d8d336989edd51d495b4e16d5e59dde19dff7f1893d9774d3b5  base/index.html\n' | sha256sum -c -
+          python3 qa/v317-full-audit/kolosus-seat-deck/patch.py base/index.html candidate/index.html
+          printf '3757dd8d602c097695e09a09219d169829a89a05665a2f6109e5ecd248ad1028  candidate/index.html\n' | sha256sum -c -
+          python3 -m py_compile qa/v317-full-audit/heroic-card-chain/verify.py
+      - name: Actual natural guest chain on both screen sizes
+        run: |
+          set -euo pipefail
+          python3 -m pip install playwright==1.56.0
+          python3 -m playwright install --with-deps chromium
+          export CHROMIUM="$(python3 -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          python3 qa/v317-full-audit/heroic-card-chain/verify.py candidate/index.html evidence | tee evidence/run.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-heroic-card-chain-evidence
+          path: evidence/
+          retention-days: 14
