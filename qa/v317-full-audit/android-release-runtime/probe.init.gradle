@@ -1,0 +1,22 @@
+import java.security.MessageDigest
+gradle.projectsEvaluated {
+    def app = gradle.rootProject.project(':app')
+    app.tasks.register('v317InspectReleaseRuntime') {
+        doLast {
+            def conf = app.configurations.getByName('releaseRuntimeClasspath')
+            def artifacts = conf.resolvedConfiguration.resolvedArtifacts
+            artifacts.sort { it.moduleVersion.id.toString() }.each { a ->
+                def digest = MessageDigest.getInstance('SHA-256')
+                a.file.withInputStream { input ->
+                    byte[] buf = new byte[16384]
+                    int count
+                    while ((count = input.read(buf)) > 0) digest.update(buf, 0, count)
+                }
+                println("RELEASE_RUNTIME ${a.moduleVersion.id} ${a.file.name} ${digest.digest().encodeHex()}")
+            }
+            assert artifacts.count { it.moduleVersion.id.toString() == 'androidx.fragment:fragment:1.2.1' } == 1
+            assert artifacts.count { it.moduleVersion.id.toString() == 'com.google.android.play:app-update:2.1.0' } == 1
+            assert !artifacts.any { it.moduleVersion.id.toString() == 'androidx.fragment:fragment:1.0.0' }
+        }
+    }
+}
