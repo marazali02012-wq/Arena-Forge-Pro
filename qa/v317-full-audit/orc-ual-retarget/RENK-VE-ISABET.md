@@ -1,0 +1,5 @@
+# Ork FBX görsel cilası, izole Arena denemesi
+- Mevcut dokuz kaynak FBX ve önceki rig/oyun dengesi korunur. Atlasta yürüyüş 12→18 kare; renkler ve aydınlatma görünürlük için seçici artırıldı. 220 KiB civarında WebP; cihaz FPS ölçümü değildir.
+- Tek yeni efekt, motorun hedef canını gerçekten düşürdüğü kılıç isabetinden bir kayıt alır; 0,19 sn amber parıltı + altı kısa kıvılcım. Kaçırılan vuruş veya windup yeni efekt kaydı açmaz. Mevcut hasar metni ve kalkan kuralları korunur.
+- Exact izole V317, SHA256 12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc. Chromium: üst 740×360, orta 740×360 ve 800×360, alt 800×360. Her koşul 238 karşılıklı adım, referans ve aday can/atak/konum birebir eşit; vurma/hasar tepkisi/idle/yürüme, 33 animasyon karesi gözlendi. Her koşulda tek gözlenen gerçek giden isabet, 4. vuruş karesi ve tek yeni efekt kaydı. 0 JS/çizim hatası.
+- Renk karşılaştırmasında aynı gövde silueti/aynı poz. Durma örneğinde opak piksel alanı 5994 ile aynı. Yatay kaymayı sıfırladığı iddia edilmez. Doğal tam maç, fiziksel Android ve yayına alma bu kontrollü görsel fixture kapsamında değil. Oyun kaynağı/ana dal/canlı değişmedi.
