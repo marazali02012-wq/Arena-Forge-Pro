@@ -1,0 +1,18 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kolosus · Yerel QA görünümü</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#171512;color:#f9e8ce;font:14px system-ui,sans-serif;padding:12px}
+header,footer{display:flex;justify-content:space-between;align-items:center;min-height:34px}
+canvas{width:100%;height:min(48vh,175px);display:block;border:1px solid #997358;margin:6px 0}
+#cards{display:flex;max-width:100%;gap:2px;flex-wrap:wrap}button{font:inherit;color:#f9e8ce;background:#483424;border:1px solid #997358;padding:4px 7px;margin:2px}button[aria-pressed=true]{background:#956331}button:disabled{opacity:.45}
+small{color:#ddb790}output{padding:5px;background:#282119;color:#fff3d8}
+</style>
+<header><strong>Saha bekleniyor</strong><small id="link">Bağlanıyor</small></header>
+<canvas aria-label="Ortak saha denetim çizimi"></canvas>
+<footer><output aria-label="Yalnız bu koltuğa ait el ve enerji"></output><small>YEREL QA · CANLI OYUN DEĞİL</small></footer>
+<section id="card-controls" aria-label="Kart hamlesi">
+ <div id="cards"></div>
+ <div id="lanes"><button data-lane="0" disabled>Üst koridor</button><button data-lane="1" disabled>Orta koridor</button><button data-lane="2" disabled>Alt koridor</button></div>
+ <small id="intent" role="status"></small>
+</section>
+<script src="/client.js"></script>

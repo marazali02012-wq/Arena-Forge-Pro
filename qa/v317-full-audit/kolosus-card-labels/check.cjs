@@ -1,0 +1,12 @@
+'use strict';
+const assert=require('node:assert/strict'),{validateCardLabels,forSeat}=require(process.env.QA_LEGACY||'./labels.cjs');
+assert.equal(typeof validateCardLabels,'function','native card names and costs need a private per-seat view');
+const hands=[[1,2],[1],[2],[3]],source=hands.map((h,i)=>h.map(id=>({id,name:'Test '+(i+1)+'-'+id,cost:i+1,irrelevant:'x'})));
+const data=validateCardLabels(hands,source);
+assert.deepEqual(forSeat(data,1),[{id:1,name:'Test 1-1',cost:1},{id:2,name:'Test 1-2',cost:1}]);
+assert.deepEqual(forSeat(data,2),[{id:1,name:'Test 2-1',cost:2}]);
+const copy=forSeat(data,2);copy[0].name='mutated';assert.equal(forSeat(data,2)[0].name,'Test 2-1');
+assert.deepEqual(forSeat(data,0),[]);
+assert.throws(()=>validateCardLabels(hands,[[...source[0],{id:3,name:'not in hand',cost:1}],...source.slice(1)]));
+assert.throws(()=>validateCardLabels(hands,[source[0].map(c=>({...c,cost:17})),...source.slice(1)]));
+console.log('PASS valid private hand labels and costs, no extra card or borrowed label');
