@@ -20,3 +20,7 @@ V317 exact HTML SHA256 `591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e
 - GREEN: iki model × iki ölçü × üç durum (dost orta, rakip üst, dost alt) = 12 kontrollü Chromium koşusu. 912 tekrar çizimde hiçbir adım duruşa sıçramadı. Her koşuda duruş/yürüyüş/vuruş pozu/darbe alma görüldü.
 - Ölüm için 146. adımda test hedefi 1 cana indirildi; yok oluşu gerçek düşman darbesi yaptı. 181. adımda doğru takım/koridorda bir mezar çizildi, minyon aktif listeden çıktı; 241 son görünen adım ve süre bitiminde mezar yok. Önce/sonra konum, HP, saldırı gücü ve mezar verisi 260 adım boyunca aynı. İlk mezar ve iki modelin yürüyüş ekranları gözle denetlendi. 0 oyun/çizim hatası.
 - Bu ölüm senaryosunda çıkan saldırı animasyonu rakibin HP kaybı olarak ayrıca doğrulanmaz; düşman emilimi ve erken planlı ölüm nedeniyle saldırı HP testi ayrı. Fiziksel cihaz, kalabalık doğal maç, kalan 57 minyon ve görsel üretim kabulü kapsam dışı.
+
+## Ayrı saldırı regresyonu
+
+Suni can düşürme yokken 2 model × 740/800, dost orta: dört koşu da başarılı. Her birinde referansla aynı 19 HP kaybı, tam 1 gerçek saldırı anı ve tam 1 ek isabet çizimi; isabet anındaki saldırı pozu doğru aralıkta. Konum, HP, güç ve sonuç izi referansla aynı. Bu doğrulama doğal tam maç veya karşılıklı her kart testi değildir.
