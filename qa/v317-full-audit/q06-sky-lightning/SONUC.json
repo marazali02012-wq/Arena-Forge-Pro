@@ -1,0 +1,178 @@
+{
+ "base": "488f27a7c6956699b9785b4e1b90e04a7076f62c101736207859954965336602",
+ "candidate": "20e1bcb2b4b2e7e9a191c13aef448f7c58c368c78b5d119831f4029ab2b19fc3",
+ "rows": [
+  {
+   "width": 740,
+   "hits": [
+    {
+     "t": 36.513463999999644,
+     "kind": "boss_lightning",
+     "loss": 12,
+     "lane": 1
+    },
+    {
+     "t": 36.513463999999644,
+     "kind": "boss_lightning",
+     "loss": 12,
+     "lane": 2
+    },
+    {
+     "t": 36.513463999999644,
+     "kind": "boss_lightning",
+     "loss": 12,
+     "lane": 0
+    }
+   ],
+   "visual_at_impact": [
+    {
+     "t": 36.513463999999644,
+     "frame": 2,
+     "x": 462,
+     "y": 151,
+     "h": 60
+    },
+    {
+     "t": 36.513463999999644,
+     "frame": 2,
+     "x": 513,
+     "y": 201,
+     "h": 61
+    },
+    {
+     "t": 36.513463999999644,
+     "frame": 2,
+     "x": 457,
+     "y": 101,
+     "h": 57
+    }
+   ],
+   "before_at_impact": 0,
+   "total_draws_through_tick_8": 27,
+   "mechanics_equal": true
+  },
+  {
+   "width": 800,
+   "hits": [
+    {
+     "t": 36.51346399999973,
+     "kind": "boss_lightning",
+     "loss": 12,
+     "lane": 1
+    },
+    {
+     "t": 36.51346399999973,
+     "kind": "boss_lightning",
+     "loss": 12,
+     "lane": 2
+    },
+    {
+     "t": 36.51346399999973,
+     "kind": "boss_lightning",
+     "loss": 12,
+     "lane": 0
+    }
+   ],
+   "visual_at_impact": [
+    {
+     "t": 36.51346399999973,
+     "frame": 2,
+     "x": 499,
+     "y": 151,
+     "h": 60
+    },
+    {
+     "t": 36.51346399999973,
+     "frame": 2,
+     "x": 555,
+     "y": 201,
+     "h": 61
+    },
+    {
+     "t": 36.51346399999973,
+     "frame": 2,
+     "x": 494,
+     "y": 101,
+     "h": 57
+    }
+   ],
+   "before_at_impact": 0,
+   "total_draws_through_tick_8": 27,
+   "mechanics_equal": true
+  }
+ ],
+ "natural_740": {
+  "exit": 0,
+  "width": 740,
+  "before": {
+   "floor": 5,
+   "best": 0,
+   "credits": 250,
+   "cups": 0
+  },
+  "after": {
+   "floor": 6,
+   "best": 5,
+   "credits": 535,
+   "cups": 0
+  },
+  "results": [
+   {
+    "v": "win",
+    "mode": "sky",
+    "resultMode": "",
+    "kind": "sky",
+    "sec": 50,
+    "gain": {
+     "cups": 0,
+     "credits": 285,
+     "tp": 100,
+     "dust": 6,
+     "levels": 1
+    },
+    "stats": {
+     "deployed": 10,
+     "kills": 6,
+     "damage": 463,
+     "towerDamage": 39819,
+     "portalTaken": 30640,
+     "spells": 0,
+     "lost": 9
+    }
+   }
+  ],
+  "errors": [],
+  "drags": 11,
+  "observed": {
+   "spawn": 1,
+   "walk": true,
+   "maxWalk": 0.5120972028480018,
+   "pairs": 241,
+   "shift": 5.283859283383271,
+   "normalBoss": 4,
+   "normalAlly": 7,
+   "specialBoss": 3,
+   "lane": 1,
+   "t": 49.62750000000062,
+   "first": 30.028299999999646,
+   "name": "Fırtına Ejderi",
+   "marks": [
+    {
+     "t": 36.527999999999835,
+     "loss": 7,
+     "lane": 1
+    },
+    {
+     "t": 36.527999999999835,
+     "loss": 11,
+     "lane": 1
+    },
+    {
+     "t": 36.527999999999835,
+     "loss": 4,
+     "lane": 1
+    }
+   ]
+  }
+ }
+}
