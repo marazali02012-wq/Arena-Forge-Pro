@@ -1,0 +1,7 @@
+# Ork el/kol/ayak düzeltmesi
+- Kök neden: Eski FBX aktarımı eklem yönlerini ayrı ayrı izliyordu; gövdeyi zemine indirmek basan ayağın yatay noktasını sabitlemiyordu. Arena atlasında tahmini 0,27 gövde boyu adım çevrimi kullanılıyordu. Sağ el vuruş takibinde bilek 54° kıvrılıyordu.
+- FBX'in gövde hareketi korunurken diz yönü ve iki kemik üzerinden basış ayarlandı; basışta ayak tabanı sabit açıda, salınımda ayağın kalkış/inişi ayrı. Atlas yürüyüş çevrimi gerçek model hareketi/kamera izdüşümüyle 0,210 gövde boyuna bağlandı. Motorun hız ve konumu değiştirilmedi.
+- Aynı 32 kontrollü destek ayağı aralığında yatay kayma p95 0,04996→0,00155 model birimi (%96,9 azalma); en yüksek kalıntı 0,00185. Bu Blender'da sanal kök ilerleyişi ile ölçüldü, fiziksel cihaz ölçümü değil.
+- Vuruş sağ bilek 54°→36°, ölüm animasyonunda sol dirsek sınırı 108,8°→105°. Yürüyüş, blok ve hasar kol açılarında yeni artış yok. FBX/GLB geri açmada 61'er örnek; kabza kararlı, kılıç merkez çizgisi gövdeyle kesişmedi (tam hacim değil). Vuruş ön kol/el kenar esnemesi p99 1,312→1,309; büyük değişim yok.
+- 3 koridor/4 kontrollü 740×360 ve 800×360 test, her biri 238 motor adımı. Hasar, can, konum, gerçek isabet/efekt eşleşmesi ve 4. darbe karesi korundu. Eski V317 exact 12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc. Fiziksel Android ve tam maç kabulü yapılmadı.
+- Özel teslim ZIP SHA256 090246855c827e0f5a6f3aef16133f146e825c32a96c4c463952a59ff684584a ve CRC geçti. Oyunun kaynağı, ana dal, canlı ve Play değişmedi.
