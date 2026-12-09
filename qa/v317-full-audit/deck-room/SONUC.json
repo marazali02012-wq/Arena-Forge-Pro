@@ -1,0 +1,66 @@
+{
+  "740": {
+    "activeCardBefore": [
+      37.19,
+      46.5
+    ],
+    "activeCardAfter": [
+      54.05,
+      57.5
+    ],
+    "artBefore": [
+      33.19,
+      42.5
+    ],
+    "artAfter": [
+      50.05,
+      53.5
+    ],
+    "collectionBefore": [
+      46.8,
+      57
+    ],
+    "collectionAfter": [
+      46,
+      57
+    ],
+    "sameTwelve": true,
+    "allTwelveTapZonesClear": true,
+    "spellSlots": 2,
+    "startButtonHitTarget": true,
+    "firstAndLastDetailOpened": true,
+    "unchangedDetailPng": true
+  },
+  "800": {
+    "activeCardBefore": [
+      37.19,
+      46.5
+    ],
+    "activeCardAfter": [
+      54.05,
+      57.5
+    ],
+    "artBefore": [
+      33.19,
+      42.5
+    ],
+    "artAfter": [
+      50.05,
+      53.5
+    ],
+    "collectionBefore": [
+      46.8,
+      57
+    ],
+    "collectionAfter": [
+      46,
+      57
+    ],
+    "sameTwelve": true,
+    "allTwelveTapZonesClear": true,
+    "spellSlots": 2,
+    "startButtonHitTarget": true,
+    "firstAndLastDetailOpened": true,
+    "unchangedDetailPng": true
+  }
+}
