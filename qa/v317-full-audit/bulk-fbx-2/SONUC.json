@@ -1,0 +1,124 @@
+{
+  "base": "d5e826e145796714862e0394daa26ca689d5ac7ef312982ac590869685f4be52",
+  "candidate": "3b82a40dd224d7c625b50e0d4de0540aba0d3a0e23ceb785e6868d29d8ba7856",
+  "new": 7,
+  "total_with_body_or_weapon_motion": 48,
+  "tests": [
+    {
+      "width": 740,
+      "team": "ally",
+      "visual_cards": [
+        "afn_ayaz_kalkanlisi",
+        "afn_kehribar_sovalye",
+        "afn_kutup_kiricisi",
+        "afn_ocak_dovucusu",
+        "afn_kok_titani",
+        "afn_el_arabali_topcu",
+        "afn_donuk_mizrakci"
+      ],
+      "paired_engine_ticks": 700,
+      "cards": {
+        "afn_kutup_kiricisi": {
+          "hp_loss": 80,
+          "hits": 2,
+          "special_steps": 24,
+          "visual_steps": 58
+        },
+        "afn_ocak_dovucusu": {
+          "hp_loss": 42,
+          "hits": 3,
+          "special_steps": 24,
+          "visual_steps": 62
+        },
+        "afn_kok_titani": {
+          "hp_loss": 64,
+          "hits": 2,
+          "special_steps": 28,
+          "visual_steps": 52
+        },
+        "afn_el_arabali_topcu": {
+          "hp_loss": 58,
+          "hits": 2,
+          "special_steps": 34,
+          "visual_steps": 13
+        },
+        "afn_ayaz_kalkanlisi": {
+          "hp_loss": 28,
+          "hits": 3,
+          "special_steps": 20,
+          "visual_steps": 18
+        },
+        "afn_donuk_mizrakci": {
+          "hp_loss": 50,
+          "hits": 2,
+          "special_steps": 27,
+          "visual_steps": 25
+        },
+        "afn_kehribar_sovalye": {
+          "hp_loss": 36,
+          "hits": 2,
+          "special_steps": 22,
+          "visual_steps": 21
+        }
+      }
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "visual_cards": [
+        "afn_ayaz_kalkanlisi",
+        "afn_kehribar_sovalye",
+        "afn_kutup_kiricisi",
+        "afn_ocak_dovucusu",
+        "afn_kok_titani",
+        "afn_el_arabali_topcu",
+        "afn_donuk_mizrakci"
+      ],
+      "paired_engine_ticks": 700,
+      "cards": {
+        "afn_kutup_kiricisi": {
+          "hp_loss": 80,
+          "hits": 2,
+          "special_steps": 24,
+          "visual_steps": 58
+        },
+        "afn_ocak_dovucusu": {
+          "hp_loss": 42,
+          "hits": 3,
+          "special_steps": 24,
+          "visual_steps": 62
+        },
+        "afn_kok_titani": {
+          "hp_loss": 64,
+          "hits": 2,
+          "special_steps": 28,
+          "visual_steps": 52
+        },
+        "afn_el_arabali_topcu": {
+          "hp_loss": 58,
+          "hits": 2,
+          "special_steps": 34,
+          "visual_steps": 13
+        },
+        "afn_ayaz_kalkanlisi": {
+          "hp_loss": 28,
+          "hits": 3,
+          "special_steps": 20,
+          "visual_steps": 18
+        },
+        "afn_donuk_mizrakci": {
+          "hp_loss": 50,
+          "hits": 2,
+          "special_steps": 27,
+          "visual_steps": 25
+        },
+        "afn_kehribar_sovalye": {
+          "hp_loss": 36,
+          "hits": 2,
+          "special_steps": 22,
+          "visual_steps": 21
+        }
+      }
+    }
+  ]
+}
