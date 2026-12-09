@@ -3,7 +3,7 @@
 function createSeatViews(room){
  let current=null;
  const no=code=>({ok:false,code}),int=(x,min,max)=>Number.isSafeInteger(x)&&x>=min&&x<=max;
- function publish(raw){
+ function publish(raw,beforeCommit=()=>{}){
   if(room.snapshot().phase!=='started')return no('not_started');
   if(!int(raw?.revision,1,Number.MAX_SAFE_INTEGER)||raw.revision!==(current?.revision??0)+1)return no('bad_revision');
   if(!int(raw.deployed,0,Number.MAX_SAFE_INTEGER)||!Array.isArray(raw.units)||raw.units.length>128||
@@ -18,7 +18,9 @@ function createSeatViews(room){
       [...p.hand].some(id=>!int(id,1,12))||new Set(p.hand).size!==p.hand.length)return no('bad_frame');
    seats.push({energy:p.energy,hand:[...p.hand]});
   }
-  current={revision:raw.revision,deployed:raw.deployed,units,seats};
+  const prepared={revision:raw.revision,deployed:raw.deployed,units,seats};
+  beforeCommit();
+  current=prepared;
   return {ok:true,revision:current.revision};
  }
  function read(id,generation){

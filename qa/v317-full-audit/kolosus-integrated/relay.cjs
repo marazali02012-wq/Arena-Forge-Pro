@@ -73,10 +73,18 @@ wss.on('connection',(ws,req)=>{
    const b=validateBossView(f.boss);if(b===undefined)throw Error('bad boss HP');
    if(finish.read()&&b?.hp!==0)throw Error('finished boss cannot regain HP');
    const labels=validateCardLabels(f.seats.map(s=>s.hand),f.labels);
-   const p=views.publish(f);if(!p.ok)throw Error(p.code);
-   coords=next;bossInfo=b;privateLabels=labels;
    const before=finish.read();
-   const terminal=finish.observe(f.revision,b,f.evidence);
+   let p,terminal;
+   try{
+    p=views.publish(f,()=>{terminal=finish.observe(f.revision,b,f.evidence);});
+   }catch(err){
+    // Keep the previous snapshot and queued cards; the engine may retry this revision.
+    console.error('[frame commit rejected]',err.message);
+    console.log(JSON.stringify({ok:false,code:'frame_commit_rejected',revision:f.revision}));
+    continue;
+   }
+   if(!p.ok)throw Error(p.code);
+   coords=next;bossInfo=b;privateLabels=labels;
 
    if(terminal&&!before){
     // Cancel undelivered inputs; elapsed production routing is not involved.

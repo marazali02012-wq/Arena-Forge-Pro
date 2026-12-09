@@ -9,7 +9,7 @@ here=Path(__file__).resolve().parent
 src,out=map(Path,sys.argv[1:3])
 width=int(sys.argv[3]) if len(sys.argv)>3 else 740
 raw=src.read_bytes(); sha=hashlib.sha256(raw).hexdigest()
-assert sha=='1f422eaca8033a59f7fcd5c8632d0110d4acd091fde3580c7fb80e6aa5353dd2'
+assert sha in {'591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b','1f422eaca8033a59f7fcd5c8632d0110d4acd091fde3580c7fb80e6aa5353dd2'}
 marker=b'})();\n\n\n\n</script>\n<script id="v246HeroicHomeLayout">'
 assert raw.count(marker)==1
 hook=b"""
@@ -97,7 +97,9 @@ try:
  with tempfile.TemporaryDirectory() as tmp, subprocess.Popen(['node',str(here/'relay.cjs'),str(Path(tmp)/'result.sqlite'),f'qa-browser-{width}'],cwd=here,stdin=subprocess.PIPE,stdout=subprocess.PIPE,text=True) as relay, sync_playwright() as pw:
   def call(op):
    relay.stdin.write(op+'\n');relay.stdin.flush()
-   return json.loads(relay.stdout.readline())
+   line=relay.stdout.readline()
+   assert line, f'relay closed without acknowledgement: {relay.poll()}'
+   return json.loads(line)
   port=json.loads(relay.stdout.readline())['port']
   viewers=[]
   def broadcast(f,revision,evidence=None):
@@ -232,6 +234,25 @@ try:
    assert tally['A']+tally['B']+tally['unattributed']==tally['total']
 
    evidence=dict(views=4,sha256=sha,bossBefore=first['boss'],heals=heals,tally=tally)
+   # Exercise a real SQLite failure *after* the match finishes in the engine.
+   # The disposable test DB rejects a seat insert, rolling back the entire receipt.
+   if os.environ.get('QA_TERMINAL_RETRY')=='1':
+    with sqlite3.connect(Path(tmp)/'result.sqlite') as con:
+     con.execute("CREATE TRIGGER qa_reject_finish BEFORE INSERT ON seat_receipts BEGIN SELECT RAISE(ABORT,'QA transient write failure'); END")
+    rejected=call(json.dumps(dict(final,revision=7,evidence=evidence)))
+    assert rejected=={'ok':False,'code':'frame_commit_rejected','revision':7},rejected
+    assert call(json.dumps(dict(op='finish'))) is None
+    assert sorted(call('check'))==['qa1','qa2','qa3','qa4']
+    for v in viewers:
+     assert v.locator('body').get_attribute('data-revision')=='6'
+     assert v.locator('#result').get_attribute('data-event') is None
+     assert v.locator('#boss').inner_text()==f"Kolosus {shared['boss']['hp']} / {shared['boss']['maxHp']}"
+    viewers[1].screenshot(path=str(out/'rejected-kept-live.png'))
+    with sqlite3.connect(Path(tmp)/'result.sqlite') as con:
+     assert con.execute('SELECT count(*) FROM results').fetchone()==(0,)
+     assert con.execute('SELECT count(*) FROM seat_receipts').fetchone()==(0,)
+     con.execute('DROP TRIGGER qa_reject_finish')
+    print('ROLLBACK PASS: four live clients, prior frame, zero partial rows',flush=True)
    broadcast(final,7,evidence)
    verdict=call(json.dumps(dict(op='finish')))
    assert {k:verdict[k] for k in ('eventId','kind','atRevision')}=={'eventId':'boss_defeated:7','kind':'boss_defeated','atRevision':7}
