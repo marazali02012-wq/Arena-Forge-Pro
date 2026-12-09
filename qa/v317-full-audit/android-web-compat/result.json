@@ -1,0 +1,36 @@
+[
+  {
+    "width": 740,
+    "height": 360,
+    "bootVisible": false,
+    "guestVisible": true,
+    "errors": [],
+    "checks": {
+      "before": {
+        "at": "undefined",
+        "has": "undefined"
+      },
+      "last": 2,
+      "own": true,
+      "inherited": false,
+      "bootHidden": true
+    }
+  },
+  {
+    "width": 800,
+    "height": 360,
+    "bootVisible": false,
+    "guestVisible": true,
+    "errors": [],
+    "checks": {
+      "before": {
+        "at": "undefined",
+        "has": "undefined"
+      },
+      "last": 2,
+      "own": true,
+      "inherited": false,
+      "bootHidden": true
+    }
+  }
+]
