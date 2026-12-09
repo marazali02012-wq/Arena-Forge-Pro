@@ -16,3 +16,9 @@ Kullanıcının son hat sırası esas alınır. Yalnız `recovery/v317-full-audi
 | 10 · Play / teslim | [İmzasız karantina derlemesi](c04-aab-gate/V317-QUARANTINE-48321002305.md): yalnız eski aday, kullanıcıya teslim edilmedi. | Karar ve sürüm kodu güncel kontrol; target API/Fragment, gizlilik/veri güvenliği/hesap silme/içerik, uyarılar. Son SHA’dan imzasız AAB + cihaz APK, bundletool/manifest/CRC/imzasızlık ve Android indirme testi. Üretim erişimi yayın onayı değildir. |
 
 Sabitler: 2.5D, 59 minyon, 3 koridor, 39.819 portal canı, 12 kart, savaş/ekonomi dengesi ve çalışan giriş/eğitim/ana üs. Ücretsiz, reklam ve mağaza ödemeleri kapalı. Canlı sistem ve Play yükleme/yayın yok. RED ve dış erişim engelleri açık tutulur. GitHub/QA kayıtları kaynak, kapsam, gerçek kare, geri alma ve fiziksel/yerel ayrımı içerir.
+
+## 10.12.2026 · Yayın erişimi ve gerçek yayın kapısı
+- Kullanıcının paylaştığı Play Console ekranında üretim erişimi onaylandı. C01 üretim erişimi tamam; C02–C05 yayın ve nihai sürüm kabulü açık. Play'e yükleme veya herkese açma yapılmadı.
+- Son yeniden kurulabilir istemci adayının SHA256'sı 8ab9a46be3ffccbc6dfd37722615e394261fc040514dbc74e58a2369b30ae7bd. [Kaynak hazırlığı](../../.github/workflows/v317-exact-source-candidate.yml) yalnız test kaynağını üretir; eski Android HTML'yi kullanmaz, AAB hazırlamaz. Sürüm kodu hâlâ Console'dan teyit edilmelidir. Önceki ayrı Android/1v1/ekonomi sonuçları bu adayın tam kabulü değildir.
+- H10: Dört koltuklu yerel QA, gerçek 2v2 motoru veya yetkili ödül olarak kabul edilmez. Gerçek sunucu ve istemci entegrasyonu açık. Çevrim içi sunucunun gerçek kaynak düzeltmeleri ayrı özel kurtarma dalında yürütülür; canlı dağıtım yok.
+- Öncelik: gerçek oyun/gerçek sunucu hatası, exact birleşik istemci, doğal maç ve gerçek cihaz. Test yardımcı kodlarının kendi başına geçmesi bir yayın kapısını kapatmaz. B01–B08 ve C02–C05 kabul ölçütleri korunur. Reklam/mağaza, ekonomi ve mevcut çalışan oyun mekanikleri değiştirilmez.
