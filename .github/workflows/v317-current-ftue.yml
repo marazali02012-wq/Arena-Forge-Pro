@@ -1,0 +1,126 @@
+name: Arena current V317 first battle and reopen
+
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-current-ftue.yml', 'qa/v317-full-audit/android-current-ftue/**']
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  debug:
+    if: github.repository == 'marazali02012-wq/Arena-Forge-Pro' && github.ref == 'refs/heads/recovery/v317-full-audit'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 26
+    strategy:
+      fail-fast: false
+      matrix:
+        width: [740, 800]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Reconstruct the byte-exact V317 game HTML
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          staging="$RUNNER_TEMP/v316-verified"
+          mkdir -p "$staging"
+          gh run download 47939475564 -R "$GITHUB_REPOSITORY" -n ArenaForgePro-V316-grave-hit-unsigned-AAB --dir "$staging"
+          mapfile -d '' bundles < <(find "$staging" -type f -iname '*.aab' -print0)
+          test "${#bundles[@]}" -eq 1
+          unzip -p "${bundles[0]}" base/assets/www/index.html > "$staging/v316.html"
+          bash qa/v317-full-audit/v317-reconstruction/rebuild.sh "$staging/v316.html" "$staging/v317.html"
+          printf '12d636f784a7066e60343449644082c2339015c1b60e4d62a5ac3a33245656dc  %s\n' "$staging/v317.html" | sha256sum -c -
+          python3 qa/v317-full-audit/android-current-kvm/bridge.py "$staging/v317.html" "$staging/bridge.html" qa/v317-full-audit
+          python3 qa/v317-full-audit/android-current-kvm/rebuild.py "$staging/bridge.html" "$staging/current.html" qa/v317-full-audit
+          cp --remove-destination "$staging/current.html" app/src/main/assets/www/index.html
+          printf 'versionCode=317\n' > version.properties
+      - name: Verify baseline and compile isolated debug variant
+        shell: bash
+        run: |
+          set -euo pipefail
+          info=(:app:dependencyInsight --dependency androidx.fragment:fragment --configuration releaseRuntimeClasspath)
+          bash gradlew --no-daemon "${info[@]}" | tee fragment-baseline.txt
+          grep -Eq '^androidx\.fragment:fragment:1\.0\.0([[:space:]]|$)' fragment-baseline.txt
+          if grep -Eq 'FAILED|Could not resolve' fragment-baseline.txt; then exit 1; fi
+          marker="    implementation 'com.google.android.play:app-update:2.1.0'"
+          test "$(grep -Fxc "$marker" app/build.gradle)" -eq 1
+          sed -i "/app-update:2.1.0/a\    implementation 'androidx.fragment:fragment:1.2.1'" app/build.gradle
+          bash gradlew --no-daemon "${info[@]}" | tee fragment-candidate.txt
+          grep -Eq '^androidx\.fragment:fragment:1\.2\.1([[:space:]]|$)' fragment-candidate.txt
+          grep -Fq '1.0.0 -> 1.2.1' fragment-candidate.txt
+          if grep -Eq 'FAILED|Could not resolve' fragment-candidate.txt; then exit 1; fi
+          if [[ ! -f "$ANDROID_HOME/platforms/android-36/android.jar" || ! -x "$ANDROID_HOME/build-tools/36.0.0/aapt2" ]]; then
+            sdkmanager 'platforms;android-36' 'build-tools;36.0.0' 'platform-tools'
+          fi
+          activity=app/src/main/java/com/arenaforgepro/game/GameActivity.java
+          test "$(grep -Fxc '        super.onCreate(state);' "$activity")" -eq 1
+          sed -i '/super.onCreate(state);/a\        if (BuildConfig.DEBUG) WebView.setWebContentsDebuggingEnabled(true);' "$activity"
+          bash gradlew --no-daemon :app:assembleDebug
+          apk=app/build/outputs/apk/debug/app-debug.apk
+          test -s "$apk"
+          "$ANDROID_HOME/build-tools/36.0.0/aapt2" dump badging "$apk" > debug-badging.txt
+          grep -E "^package: name='com\.arenaforgepro\.game\.v317test' versionCode='317'" debug-badging.txt
+          expected=$(sha256sum app/src/main/assets/www/index.html | cut -d' ' -f1)
+          actual=$(unzip -p "$apk" assets/www/index.html | sha256sum | cut -d' ' -f1)
+          test "$actual" = "$expected"
+          test "$actual" = 1f422eaca8033a59f7fcd5c8632d0110d4acd091fde3580c7fb80e6aa5353dd2
+          printf 'SHA256 debug HTML: %s\n' "$actual"
+      - name: Enable KVM for the isolated emulator
+        shell: bash
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0660", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-arena-kvm.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+          sudo udevadm settle --timeout=15 || true
+          for attempt in {1..15}; do
+            if [[ -c /dev/kvm ]]; then break; fi
+            sleep 1
+          done
+          if [[ ! -c /dev/kvm ]]; then
+            echo 'KVM_ENODEV: no character device on this disposable runner' >&2
+            exit 79
+          fi
+          # Only this test runner; grant the runner user access, not every user.
+          if [[ ! -r /dev/kvm || ! -w /dev/kvm ]]; then
+            sudo chown "$(id -u):$(id -g)" /dev/kvm
+            sudo chmod u+rw /dev/kvm
+          fi
+          ls -l /dev/kvm
+          if [[ ! -r /dev/kvm || ! -w /dev/kvm ]]; then
+            echo 'KVM_EACCES: runner cannot use /dev/kvm after setup' >&2
+            exit 80
+          fi
+      - uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 30
+          arch: x86_64
+          target: google_apis
+          emulator-boot-timeout: 420
+          script: bash qa/v317-full-audit/android-current-ftue/replay.sh ${{ matrix.width }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-current-ftue-${{ matrix.width }}
+          path: |
+            fragment-baseline.txt
+            fragment-candidate.txt
+            debug-badging.txt
+            fragment-emulator/
+
+
+
+
