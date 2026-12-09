@@ -1,0 +1,453 @@
+{
+  "local_match": {
+    "sha256": "8ab9a46be3ffccbc6dfd37722615e394261fc040514dbc74e58a2369b30ae7bd",
+    "start": [
+      {
+        "active": true,
+        "localBot": false,
+        "room": "local-match",
+        "seat": 1,
+        "authority": true,
+        "trophies": 100,
+        "wins": 0,
+        "losses": 0,
+        "credits": 250,
+        "settled": 0,
+        "conceded": false,
+        "concedePaid": false,
+        "elapsed": "03:00",
+        "timerVisible": "visible",
+        "ready": true,
+        "net": [
+          "construct",
+          "open",
+          "queue_waiting",
+          "match_found",
+          "player_ready",
+          "player_ready",
+          "room_ready",
+          "battle_setup_received",
+          "battle_setup_received",
+          "battle_start",
+          "construct",
+          "construct",
+          "construct",
+          "construct"
+        ],
+        "final": null,
+        "resultApplied": false,
+        "consensus": null,
+        "reason": null,
+        "homeReceipt": [],
+        "history": [],
+        "dailyBattles": 0,
+        "weekBattles": 0,
+        "persistedLosses": 0
+      },
+      {
+        "active": true,
+        "localBot": false,
+        "room": "local-match",
+        "seat": 2,
+        "authority": false,
+        "trophies": 100,
+        "wins": 0,
+        "losses": 0,
+        "credits": 250,
+        "settled": 0,
+        "conceded": false,
+        "concedePaid": false,
+        "elapsed": "03:00",
+        "timerVisible": "visible",
+        "ready": true,
+        "net": [
+          "construct",
+          "open",
+          "match_found",
+          "player_ready",
+          "player_ready",
+          "room_ready",
+          "battle_setup_received",
+          "battle_setup_received",
+          "battle_start",
+          "construct",
+          "construct",
+          "construct",
+          "construct"
+        ],
+        "final": null,
+        "resultApplied": false,
+        "consensus": null,
+        "reason": null,
+        "homeReceipt": [],
+        "history": [],
+        "dailyBattles": 0,
+        "weekBattles": 0,
+        "persistedLosses": 0
+      }
+    ],
+    "result": [
+      {
+        "active": false,
+        "localBot": false,
+        "room": "local-match",
+        "seat": 1,
+        "authority": true,
+        "trophies": 100,
+        "wins": 0,
+        "losses": 0,
+        "credits": 465,
+        "settled": 1,
+        "conceded": false,
+        "concedePaid": false,
+        "elapsed": "UZ 00:00",
+        "timerVisible": "visible",
+        "ready": true,
+        "net": [
+          "construct",
+          "open",
+          "queue_waiting",
+          "match_found",
+          "player_ready",
+          "player_ready",
+          "room_ready",
+          "battle_setup_received",
+          "battle_setup_received",
+          "battle_start",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "battle_result_received",
+          "battle_result_received",
+          "battle_result",
+          "trophy_update",
+          "close:1000"
+        ],
+        "final": 0,
+        "resultApplied": true,
+        "consensus": "draw",
+        "reason": "timeout",
+        "homeReceipt": [],
+        "history": [
+          {
+            "result": "D",
+            "forfeit": false,
+            "cups": 0
+          }
+        ],
+        "dailyBattles": 1,
+        "weekBattles": 1,
+        "persistedLosses": 0
+      },
+      {
+        "active": false,
+        "localBot": false,
+        "room": "local-match",
+        "seat": 2,
+        "authority": false,
+        "trophies": 100,
+        "wins": 0,
+        "losses": 0,
+        "credits": 465,
+        "settled": 1,
+        "conceded": false,
+        "concedePaid": false,
+        "elapsed": "UZ 00:00",
+        "timerVisible": "visible",
+        "ready": true,
+        "net": [
+          "construct",
+          "open",
+          "match_found",
+          "player_ready",
+          "player_ready",
+          "room_ready",
+          "battle_setup_received",
+          "battle_setup_received",
+          "battle_start",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "construct",
+          "battle_result_received",
+          "battle_result_received",
+          "battle_result",
+          "trophy_update",
+          "close:1000"
+        ],
+        "final": 0,
+        "resultApplied": true,
+        "consensus": "draw",
+        "reason": "timeout",
+        "homeReceipt": [],
+        "history": [
+          {
+            "result": "D",
+            "forfeit": false,
+            "cups": 0
+          }
+        ],
+        "dailyBattles": 1,
+        "weekBattles": 1,
+        "persistedLosses": 0
+      }
+    ],
+    "errors": [],
+    "title_layout": [
+      {
+        "width": 132.734375,
+        "left": 26.21875,
+        "right": 26.21875,
+        "foreground": true,
+        "viewport_width": 740
+      },
+      {
+        "width": 143.421875,
+        "left": 20.875,
+        "right": 20.875,
+        "foreground": true,
+        "viewport_width": 800
+      }
+    ],
+    "clocks": [
+      [
+        0.0,
+        "03:00",
+        "39819",
+        "39819",
+        "03:00"
+      ],
+      [
+        12.07,
+        "02:48",
+        "39819",
+        "39819",
+        "02:48"
+      ],
+      [
+        24.11,
+        "02:36",
+        "39819",
+        "39819",
+        "02:36"
+      ],
+      [
+        36.15,
+        "02:24",
+        "39819",
+        "39819",
+        "02:24"
+      ],
+      [
+        48.5,
+        "02:12",
+        "39819",
+        "39819",
+        "02:12"
+      ],
+      [
+        60.54,
+        "02:00",
+        "39819",
+        "39819",
+        "02:00"
+      ],
+      [
+        72.88,
+        "01:47",
+        "39819",
+        "39819",
+        "01:47"
+      ],
+      [
+        85.23,
+        "01:35",
+        "39819",
+        "39819",
+        "01:35"
+      ],
+      [
+        97.57,
+        "01:22",
+        "39819",
+        "39819",
+        "01:22"
+      ],
+      [
+        109.6,
+        "01:10",
+        "39819",
+        "39819",
+        "01:10"
+      ],
+      [
+        121.95,
+        "00:58",
+        "39819",
+        "39819",
+        "00:58"
+      ],
+      [
+        133.95,
+        "00:46",
+        "39819",
+        "39819",
+        "00:46"
+      ],
+      [
+        145.99,
+        "00:34",
+        "39819",
+        "39819",
+        "00:34"
+      ],
+      [
+        158.03,
+        "00:22",
+        "39819",
+        "39819",
+        "00:22"
+      ],
+      [
+        170.31,
+        "00:10",
+        "39819",
+        "39819",
+        "00:10"
+      ],
+      [
+        182.55,
+        "UZ 00:28",
+        "39819",
+        "39819",
+        "UZ 00:28"
+      ],
+      [
+        194.9,
+        "UZ 00:15",
+        "39819",
+        "39819",
+        "UZ 00:15"
+      ],
+      [
+        207.2,
+        "UZ 00:03",
+        "39819",
+        "39819",
+        "UZ 00:03"
+      ]
+    ],
+    "real_seconds": 211.63
+  },
+  "local_pg": {
+    "gitSha": "a766e53cb2e832a9bc0cfce3b3dfc1d200868ff8",
+    "version": "PostgreSQL 19.0 (PGlite 0.6.3) on wasm32-unknown-emscripten, compiled by emcc (Emscripten gcc/clang-like replacement + linker emulating GNU ld) 6.0.13 (e13ee988ce3d87a738dd8f3661d02223308c412a), 32-bit",
+    "count": 1,
+    "params": {
+      "p_match_id": "local-match",
+      "p_winner": "00000000-0000-0000-0000-00000000000a",
+      "p_loser": "00000000-0000-0000-0000-00000000000b",
+      "p_draw": true,
+      "p_started_at": "2026-12-09T21:25:18.271Z",
+      "p_ended_at": "2026-12-09T21:28:48.333Z"
+    },
+    "data": {
+      "ok": true,
+      "draw": true,
+      "loser": {
+        "after": 100,
+        "delta": 0,
+        "user_id": "00000000-0000-0000-0000-00000000000b"
+      },
+      "winner": {
+        "after": 100,
+        "delta": 0,
+        "user_id": "00000000-0000-0000-0000-00000000000a"
+      },
+      "applied": true
+    },
+    "ledger": [
+      {
+        "match_id": "local-match",
+        "user_id": "00000000-0000-0000-0000-00000000000a",
+        "outcome": "draw",
+        "delta": 0,
+        "trophies_before": 100,
+        "trophies_after": 100
+      },
+      {
+        "match_id": "local-match",
+        "user_id": "00000000-0000-0000-0000-00000000000b",
+        "outcome": "draw",
+        "delta": 0,
+        "trophies_before": 100,
+        "trophies_after": 100
+      }
+    ],
+    "profiles": [
+      {
+        "user_id": "00000000-0000-0000-0000-00000000000a",
+        "trophies": 100
+      },
+      {
+        "user_id": "00000000-0000-0000-0000-00000000000b",
+        "trophies": 100
+      }
+    ]
+  }
+}
