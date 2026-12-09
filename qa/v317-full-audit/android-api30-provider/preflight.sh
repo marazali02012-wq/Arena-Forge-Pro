@@ -29,9 +29,16 @@ collect() {
     while IFS= read -r src; do
         [[ "$src" =~ ^/[[:alnum:]_./@=~+-]+\.apk$ && "$src" != *..* ]]
         ((i+=1)); stem="$dest/$i"
-        "${A[@]}" pull "$src" "$stem.apk"
-        apkanalyzer manifest print "$stem.apk" > "$stem.xml"
-        apksigner verify --min-sdk-version 30 --max-sdk-version 30 --print-certs "$stem.apk" > "$stem.cert"
+        # Stream only the package path reported by this disposable official AVD.
+        local expected observed
+        expected="$("${A[@]}" shell stat -c %s "$src" | tr -d '\r')"
+        [[ "$expected" =~ ^[0-9]+$ ]] && ((expected > 0 && expected < 400000000))
+        printf '%s split %s: expected %s bytes\n' "$package" "$i" "$expected"
+        timeout 60 "${A[@]}" exec-out cat "$src" > "$stem.apk" || { echo 'Donor APK stream failed' >&2; exit 87; }
+        observed="$(stat -c %s "$stem.apk")"
+        [[ "$observed" == "$expected" ]] || { echo "APK length mismatch: $observed != $expected" >&2; exit 88; }
+        apkanalyzer manifest print "$stem.apk" > "$stem.xml" || { echo 'Android manifest check failed' >&2; exit 89; }
+        apksigner verify --min-sdk-version 30 --max-sdk-version 30 --print-certs "$stem.apk" > "$stem.cert" || { sed -n '1,8p' "$stem.cert" >&2; echo 'APK signature rejected for API30' >&2; exit 90; }
     done <<< "$paths"
 }
 case "$mode" in
@@ -39,6 +46,10 @@ case "$mode" in
     [[ "$sdk" == 32 ]]
     "${A[@]}" shell dumpsys webviewupdate > "$stage/donor-provider.txt"
     grep -Eq "$provider_re" "$stage/donor-provider.txt"
+    # Donor is a disposable SDK userdebug image, not a phone or live system.
+    "${A[@]}" root
+    timeout 18 "${A[@]}" wait-for-device
+    [[ "$("${A[@]}" shell id -u | tr -d '\r')" == 0 ]] || { echo 'SDK donor adbd root unavailable' >&2; exit 86; }
     collect "$web" "$stage/web"
     collect "$lib" "$stage/lib" stock-lib
     (cd "$stage"; sha256sum web/*.apk lib/*.apk > donor.sha256)

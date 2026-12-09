@@ -1,0 +1,1 @@
+Önceki CI’da APK aktarımı %22’de kod 1, neden ayrışmadı. Yeni teşhis yalnız resmi ve atılabilir API32 donörde test amaçlı ADB root dönüşünü doğrular, kısa süreli paket akışı okur ve kaynak/bayt sayısı eşleşmeden imza veya kurulum adımına geçmez. API30 imza ve atomik kurulum kontrolleri değişmedi. Fiziksel cihaz/yayın yok; test yeni CI’da bekleniyor.
