@@ -5,6 +5,7 @@ on:
     paths:
       - '.github/workflows/v317-kolosus-ledger-regression.yml'
       - 'qa/v317-full-audit/kolosus-result-store/**'
+      - 'qa/v317-full-audit/kolosus-result-flow/**'
       - 'qa/v317-full-audit/kolosus-damage-source/**/coverage.json'
 permissions:
   contents: read
@@ -28,6 +29,7 @@ jobs:
           mkdir -p ledger-evidence
           python3 "$qa/kolosus-result-store/check.py" | tee ledger-evidence/engine-regression.json
           (cd "$qa/kolosus-result-store" && python3 -W error::ResourceWarning -m unittest -v test_edge) 2>&1 | tee ledger-evidence/edge.txt
+          (cd "$qa/kolosus-result-flow" && node check.cjs && node --test edge.cjs) 2>&1 | tee ledger-evidence/flow.txt
           printf '%s\n' "$GITHUB_SHA" > ledger-evidence/git-head.txt
       - uses: actions/upload-artifact@v4
         if: always()
