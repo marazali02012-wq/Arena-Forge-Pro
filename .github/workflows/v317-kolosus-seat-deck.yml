@@ -1,0 +1,86 @@
+name: V317 independent Kolosus opening seats
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-kolosus-seat-deck.yml','qa/v317-full-audit/kolosus-seat-deck/**']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  seats:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preserve existing deck builder and verify new independent seats
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          q="$RUNNER_TEMP/afp-seats"
+          mkdir -p "$q" candidate evidence
+          gh run download 48429547135 -R "$GITHUB_REPOSITORY" -n v317-kolosus-objective-hud-source-not-release --dir "$q"
+          printf '2c34f00eead11d8d336989edd51d495b4e16d5e59dde19dff7f1893d9774d3b5  %s\n' "$q/index.html" | sha256sum -c -
+          qa=qa/v317-full-audit/kolosus-seat-deck
+          if AFP_BASE="$q/index.html" AFP_HTML="$q/index.html" node --test "$qa/check.cjs" > evidence/red.txt 2>&1; then exit 1; fi
+          grep -Fx '# fail 3' evidence/red.txt
+          python3 "$qa/patch.py" "$q/index.html" candidate/index.html
+          printf '3757dd8d602c097695e09a09219d169829a89a05665a2f6109e5ecd248ad1028  %s\n' candidate/index.html | sha256sum -c -
+          AFP_BASE="$q/index.html" AFP_HTML="$PWD/candidate/index.html" node --test "$qa/check.cjs" | tee evidence/green.txt
+          grep -Fx '# pass 4' evidence/green.txt
+          AFP_BASE="$q/index.html" AFP_HTML="$PWD/candidate/index.html" node --test qa/v317-full-audit/kolosus-objective-core/check.cjs | tee evidence/objective.txt
+          grep -Fx '# pass 4' evidence/objective.txt
+          AFP_HTML="$PWD/candidate/index.html" node --test qa/v317-full-audit/kolosus-objective-hud/check.cjs | tee evidence/hud.txt
+          grep -Fx '# pass 3' evidence/hud.txt
+          AFP_HTML="$PWD/candidate/index.html" node --test qa/v317-full-audit/auth-body-timeout/check.cjs qa/v317-full-audit/auth-session-guard/check.cjs qa/v317-full-audit/guild-auth-guard/check.cjs | tee evidence/auth.txt
+          grep -Fx '# pass 19' evidence/auth.txt
+      - name: Check actual game catalog, preparation isolation and existing visual battle
+        run: |
+          set -euo pipefail
+          python3 -m pip install playwright==1.56.0
+          python3 -m playwright install --with-deps chromium
+          export CHROME="$(python3 -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
+          python3 - <<'PY'
+          from pathlib import Path
+          p=Path('qa/v317-full-audit/b04-kolosus-visibility/check.py').read_text()
+          a='        print(width,"guest",flush=True)'
+          b="""        seats=p.evaluate('''() => {
+            const all=PREP_HERO_TYPES.filter(t=>Object.hasOwn(HERO_INFO,t));
+            const before=JSON.stringify(profile),oldPlaying=playing;
+            const roster=[1,2,3,4].map(seat=>({seat,team:seat%2?'A':'B',commander:{userId:'qa-'+seat,deck:all.slice(seat-1,seat+11)}}));
+            const r=AFPServerBattleEngine.prepareColossusSeats({modeId:'colossus',seed:317,matchId:'local-qa',roster});
+            if(r.length!==4||r.some(x=>x.hand.length!==5||x.queue.length!==7||x.energy!==2||x.energyCap!==2))throw Error('invalid_real_catalog_opening');
+            const unaffected=JSON.stringify(r.slice(1));r[0].energy=0;r[0].hand.pop();
+            if(JSON.stringify(r.slice(1))!==unaffected||before!==JSON.stringify(profile)||playing!==oldPlaying)throw Error('seat_preparation_mutated_other_state');
+            return {seatCount:r.length,catalogCount:all.length};
+          }''')
+                  print(width,seats,flush=True)
+          """
+          assert p.count(a)==1
+          p=p.replace(a,a+'\n'+b,1)
+          a="        p.screenshot(path=out/f'{width}.png')"
+          b="""        p.wait_for_function("document.querySelector('#afpObjectiveCaption')?.textContent==='KOLOSUS · KONTROL ' && document.querySelector('#wave')?.textContent==='0 : 0 / 100'")
+                  assert p.locator('#afpObjectiveCaption').is_visible()
+                  assert p.locator('#wave').is_visible()
+                  p.screenshot(path=out/f'{width}.png')"""
+          assert p.count(a)==1
+          Path('/tmp/kolosus-seat-visual.py').write_text(p.replace(a,b,1))
+          PY
+          python3 /tmp/kolosus-seat-visual.py candidate/index.html evidence/visual visible
+          (cd candidate && sha256sum index.html > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v317-kolosus-seat-deck-source-not-release
+          path: candidate/
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-kolosus-seat-deck-evidence
+          path: evidence/
+          retention-days: 14
