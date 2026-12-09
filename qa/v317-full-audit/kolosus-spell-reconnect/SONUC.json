@@ -1,0 +1,259 @@
+{
+  "legacy-800": {
+    "width": 800,
+    "proof": [
+      {
+        "seat": 1,
+        "order": 1,
+        "offlineAtApply": false,
+        "status": "Büyü kullanıldı",
+        "spell": "Yeşil Şifa · 18 sn",
+        "availableCards": 2,
+        "samePage": true,
+        "engine": {
+          "at": 10.947900000000734,
+          "hp": [
+            56.336,
+            28,
+            28,
+            28
+          ],
+          "cd": [
+            17.516700000000004,
+            0,
+            0,
+            0
+          ],
+          "casts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "boss": 301,
+          "botCasts": []
+        }
+      },
+      {
+        "seat": 2,
+        "order": 2,
+        "offlineAtApply": true,
+        "status": "Hamle sırada",
+        "spell": "Yeşil Şifa",
+        "availableCards": 0,
+        "samePage": true,
+        "engine": {
+          "at": 11.647900000000723,
+          "hp": [
+            56.336,
+            56.336,
+            28,
+            28
+          ],
+          "cd": [
+            16.816700000000008,
+            17.4667,
+            0,
+            0
+          ],
+          "casts": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "boss": 301,
+          "botCasts": []
+        }
+      }
+    ],
+    "pageErrors": []
+  },
+  "verified-740": {
+    "width": 740,
+    "proof": [
+      {
+        "seat": 1,
+        "order": 1,
+        "offlineAtApply": false,
+        "status": "Büyü kullanıldı",
+        "spell": "Yeşil Şifa · 18 sn",
+        "availableCards": 2,
+        "samePage": true,
+        "engine": {
+          "at": 10.056899999999265,
+          "hp": [
+            56.336,
+            28,
+            28,
+            28
+          ],
+          "cd": [
+            17.516700000000004,
+            0,
+            0,
+            0
+          ],
+          "casts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "boss": 301,
+          "botCasts": []
+        }
+      },
+      {
+        "seat": 2,
+        "order": 2,
+        "offlineAtApply": true,
+        "status": "Büyü kullanıldı",
+        "spell": "Yeşil Şifa · 18 sn",
+        "availableCards": 1,
+        "samePage": true,
+        "engine": {
+          "at": 10.690199999999251,
+          "hp": [
+            56.336,
+            56.336,
+            28,
+            28
+          ],
+          "cd": [
+            16.88340000000001,
+            17.516700000000007,
+            0,
+            0
+          ],
+          "casts": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "boss": 301,
+          "botCasts": []
+        }
+      }
+    ],
+    "pageErrors": []
+  },
+  "verified-800": {
+    "width": 800,
+    "proof": [
+      {
+        "seat": 1,
+        "order": 1,
+        "offlineAtApply": false,
+        "status": "Büyü kullanıldı",
+        "spell": "Yeşil Şifa · 18 sn",
+        "availableCards": 2,
+        "samePage": true,
+        "engine": {
+          "at": 10.018000000000015,
+          "hp": [
+            56.336,
+            28,
+            28,
+            28
+          ],
+          "cd": [
+            17.500000000000018,
+            0,
+            0,
+            0
+          ],
+          "casts": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "boss": 301,
+          "botCasts": []
+        }
+      },
+      {
+        "seat": 2,
+        "order": 2,
+        "offlineAtApply": true,
+        "status": "Büyü kullanıldı",
+        "spell": "Yeşil Şifa · 18 sn",
+        "availableCards": 3,
+        "samePage": true,
+        "engine": {
+          "at": 10.751200000000003,
+          "hp": [
+            56.336,
+            56.336,
+            28,
+            28
+          ],
+          "cd": [
+            16.766800000000014,
+            17.483499999999996,
+            0,
+            0
+          ],
+          "casts": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "boss": 301,
+          "botCasts": []
+        }
+      }
+    ],
+    "pageErrors": []
+  },
+  "mixed-regression740": {
+    "width": 740,
+    "end": {
+      "at": 57.483499999998756,
+      "hp": [
+        715,
+        461,
+        606,
+        400,
+        1000,
+        1000
+      ],
+      "cd": [
+        0,
+        0,
+        15.399999999999997,
+        1.2007999999999128
+      ],
+      "casts": [
+        1,
+        1,
+        4,
+        3
+      ],
+      "boss": 0,
+      "botCasts": [],
+      "tally": {
+        "A": 192,
+        "B": 144,
+        "unattributed": 0,
+        "bySeat": [
+          0,
+          0,
+          192,
+          144
+        ],
+        "total": 336
+      },
+      "heals": [],
+      "portals": [
+        39819,
+        39819
+      ]
+    },
+    "event": "boss_defeated:19",
+    "pageErrors": []
+  }
+}
