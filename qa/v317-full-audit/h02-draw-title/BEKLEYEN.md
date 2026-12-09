@@ -1,0 +1,1 @@
+Başlık CSS-only adayı 8ab9a46be3ffccbc6dfd37722615e394261fc040514dbc74e58a2369b30ae7bd. İki ölçüde gerçek maç sonunda üstte kalan başlık ve kutuya sığma denetimi koşuyor. Görsel kanıt tamamlanmadan yayın kabulü yok.
