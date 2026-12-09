@@ -5,3 +5,6 @@ Bu zincir doğrulanmış 12507864… V317 oyun anlık görüntüsünden başlar;
 Yerel yeniden kurma 11/11 geçti; son SHA256 c2e79fe3118f46d536a1376d5a6e9b08cd21422f1076ce49e9a7baadbd0e9f37 ve önceki oyun adayıyla cmp tam eşleşti. Bu bir APK ya da AAB derlemesi, emülatör, fiziksel cihaz veya yayın onayı değildir.
 
 Kullanım: python3 qa/v317-full-audit/v317-rebuild-b07/rebuild.py <doğrulanmış-başlangıç.html> <yeni-çıktı.html>
+
+## Sonuç rehberi sonrası 12. adım
+`MANIFEST.11.json` önceki doğrulanmış c2e79fe3… zincirini arşivler. Güncel manifest sonuç rehberi adımını ekler; yerelde 12/12 adım ve gerçek çıktı byte eşleşmesiyle SHA256 db3b4826f1ea66847477193b6438aee09e2e119d9923faa8cfca38e5d632d5ce doğrulandı.

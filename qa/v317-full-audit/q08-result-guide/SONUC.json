@@ -1,0 +1,270 @@
+[
+  {
+    "original": {
+      "result": {
+        "sha256": "c2e79fe3118f46d536a1376d5a6e9b08cd21422f1076ce49e9a7baadbd0e9f37",
+        "width": 740,
+        "mode": "controlled result using actual renderer and exit",
+        "start": {
+          "guide": {
+            "started": true,
+            "step": 1,
+            "done": false,
+            "off": false,
+            "ok": [],
+            "skip": [],
+            "bonus": false
+          },
+          "credits": 250,
+          "chests": [
+            "afguide-1796792819527"
+          ],
+          "trophies": 0
+        },
+        "result": {
+          "guide": {
+            "started": true,
+            "step": 1,
+            "done": false,
+            "off": false,
+            "ok": [],
+            "skip": [],
+            "bonus": false
+          },
+          "credits": 494,
+          "chests": [
+            "afguide-1796792819527",
+            "af40-1796792820113-1"
+          ],
+          "trophies": 0
+        },
+        "home": {
+          "guide": {
+            "started": true,
+            "step": 1,
+            "done": false,
+            "off": false,
+            "ok": [],
+            "skip": [],
+            "bonus": false
+          },
+          "credits": 494,
+          "chests": [
+            "afguide-1796792819527",
+            "af40-1796792820113-1"
+          ],
+          "trophies": 0
+        },
+        "visible_on_result": true,
+        "visible_on_home": true,
+        "home_text": "1/4 · SANDIK AÇ\nADIMI ATLA\nKAPAT\n\nPortalı yıktın, ilk zaferin! İlk sandığın hazır: SANDIKLAR'a gir ve aç.",
+        "errors": []
+      },
+      "images": {
+        "result": "32c487cf083037d93112a39fe9ef670254350d9b77690c8d85d6884a89c9514c",
+        "home": "c4576d761b576c51cb980796bb76a8e6667e977766ce13211c84a3683b5e00fb"
+      },
+      "exit": 1
+    },
+    "amended": {
+      "result": {
+        "sha256": "db3b4826f1ea66847477193b6438aee09e2e119d9923faa8cfca38e5d632d5ce",
+        "width": 740,
+        "mode": "controlled result using actual renderer and exit",
+        "start": {
+          "guide": {
+            "started": true,
+            "step": 1,
+            "done": false,
+            "off": false,
+            "ok": [],
+            "skip": [],
+            "bonus": false
+          },
+          "credits": 250,
+          "chests": [
+            "afguide-1796792829295"
+          ],
+          "trophies": 0
+        },
+        "result": {
+          "guide": {
+            "started": true,
+            "step": 1,
+            "done": false,
+            "off": false,
+            "ok": [],
+            "skip": [],
+            "bonus": false
+          },
+          "credits": 494,
+          "chests": [
+            "afguide-1796792829295",
+            "af40-1796792830080-1"
+          ],
+          "trophies": 0
+        },
+        "home": {
+          "guide": {
+            "started": true,
+            "step": 1,
+            "done": false,
+            "off": false,
+            "ok": [],
+            "skip": [],
+            "bonus": false
+          },
+          "credits": 494,
+          "chests": [
+            "afguide-1796792829295",
+            "af40-1796792830080-1"
+          ],
+          "trophies": 0
+        },
+        "visible_on_result": false,
+        "visible_on_home": true,
+        "home_text": "1/4 · SANDIK AÇ\nADIMI ATLA\nKAPAT\n\nPortalı yıktın, ilk zaferin! İlk sandığın hazır: SANDIKLAR'a gir ve aç.",
+        "errors": []
+      },
+      "images": {
+        "result": "817d292b9082b289d6c446515aa221bae6c845f0e471b5ef17935fa3750c1767",
+        "home": "f56ecc81e8810047d03df377c9c96bf0b4037ae16b4476e55748b2e93d0a9d28"
+      },
+      "exit": 0
+    }
+  },
+  {
+    "original": {
+      "result": {
+        "sha256": "c2e79fe3118f46d536a1376d5a6e9b08cd21422f1076ce49e9a7baadbd0e9f37",
+        "width": 800,
+        "mode": "controlled result using actual renderer and exit",
+        "start": {
+          "guide": {
+            "started": true,
+            "step": 1,
+            "done": false,
+            "off": false,
+            "ok": [],
+            "skip": [],
+            "bonus": false
+          },
+          "credits": 250,
+          "chests": [
+            "afguide-1796792839197"
+          ],
+          "trophies": 0
+        },
+        "result": {
+          "guide": {
+            "started": true,
+            "step": 1,
+            "done": false,
+            "off": false,
+            "ok": [],
+            "skip": [],
+            "bonus": false
+          },
+          "credits": 494,
+          "chests": [
+            "afguide-1796792839197",
+            "af40-1796792839716-1"
+          ],
+          "trophies": 0
+        },
+        "home": {
+          "guide": {
+            "started": true,
+            "step": 1,
+            "done": false,
+            "off": false,
+            "ok": [],
+            "skip": [],
+            "bonus": false
+          },
+          "credits": 494,
+          "chests": [
+            "afguide-1796792839197",
+            "af40-1796792839716-1"
+          ],
+          "trophies": 0
+        },
+        "visible_on_result": true,
+        "visible_on_home": true,
+        "home_text": "1/4 · SANDIK AÇ\nADIMI ATLA\nKAPAT\n\nPortalı yıktın, ilk zaferin! İlk sandığın hazır: SANDIKLAR'a gir ve aç.",
+        "errors": []
+      },
+      "images": {
+        "result": "00de3061b9cb369d910f0f39a8eec2a55e0d3ff81de657b751a4b23cec75b4b1",
+        "home": "ff287af179fea449de84554f075f3e7a624378002c50352f040c0aeadf36eca7"
+      },
+      "exit": 1
+    },
+    "amended": {
+      "result": {
+        "sha256": "db3b4826f1ea66847477193b6438aee09e2e119d9923faa8cfca38e5d632d5ce",
+        "width": 800,
+        "mode": "controlled result using actual renderer and exit",
+        "start": {
+          "guide": {
+            "started": true,
+            "step": 1,
+            "done": false,
+            "off": false,
+            "ok": [],
+            "skip": [],
+            "bonus": false
+          },
+          "credits": 250,
+          "chests": [
+            "afguide-1796792848143"
+          ],
+          "trophies": 0
+        },
+        "result": {
+          "guide": {
+            "started": true,
+            "step": 1,
+            "done": false,
+            "off": false,
+            "ok": [],
+            "skip": [],
+            "bonus": false
+          },
+          "credits": 494,
+          "chests": [
+            "afguide-1796792848143",
+            "af40-1796792848781-1"
+          ],
+          "trophies": 0
+        },
+        "home": {
+          "guide": {
+            "started": true,
+            "step": 1,
+            "done": false,
+            "off": false,
+            "ok": [],
+            "skip": [],
+            "bonus": false
+          },
+          "credits": 494,
+          "chests": [
+            "afguide-1796792848143",
+            "af40-1796792848781-1"
+          ],
+          "trophies": 0
+        },
+        "visible_on_result": false,
+        "visible_on_home": true,
+        "home_text": "1/4 · SANDIK AÇ\nADIMI ATLA\nKAPAT\n\nPortalı yıktın, ilk zaferin! İlk sandığın hazır: SANDIKLAR'a gir ve aç.",
+        "errors": []
+      },
+      "images": {
+        "result": "8aadb6045e4d34cf685ff4a1f325b2411bf60230ee59b78018dc5ab06df89293",
+        "home": "f2eff321a8c4dbb7e20dc93e0e85c825c456ae281a385612810869319ea8fae8"
+      },
+      "exit": 0
+    }
+  }
+]
