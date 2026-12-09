@@ -1,0 +1,1 @@
+{"engineRecords": 3, "parallelRequests": [12, 4, 4], "onePerMatch": true, "fourSeatsPerMatch": true, "collisionRefused": true, "crashedBeforeCommit": true, "reopenedAndRecovered": true, "lostReplyAfterCommitNoDuplicate": true, "totalMatches": 5, "totalSeatReceipts": 20, "actualRewards": 0}
