@@ -1,0 +1,1221 @@
+{
+  "natural740-317": {
+    "result": {
+      "seed": 317,
+      "width": 740,
+      "openingHands": [
+        [
+          "af37_iskelet_savasci",
+          "af37_kilicli_asker",
+          "af37_iskelet_kalkanli",
+          "af37_isik_sifacisi",
+          "afn_alize_bicakli"
+        ],
+        [
+          "mage",
+          "af37_orman_okcu",
+          "af37_iskelet_savasci",
+          "af37_cuce_savasci",
+          "afn_donuk_mizrakci"
+        ],
+        [
+          "afn_alize_bicakli",
+          "af37_isik_sifacisi",
+          "mage",
+          "af37_dovus_ustasi",
+          "afn_el_arabali_topcu"
+        ],
+        [
+          "afn_donuk_mizrakci",
+          "af37_cuce_savasci",
+          "afn_alize_bicakli",
+          "af37_zehirci",
+          "af37_kilicli_asker"
+        ]
+      ],
+      "clock": 10.71180000000004,
+      "finalHp": 0,
+      "trace": [
+        {
+          "seat": 1,
+          "name": "İskelet Savaşçı",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 2,
+          "name": "Orman Okçusu",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 3,
+          "name": "Dövüş Ustası",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 4,
+          "name": "Cüce Savaşçı",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 1,
+          "name": "Kılıçlı Asker",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 2,
+          "name": "İskelet Savaşçı",
+          "energy": 1,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 4,
+          "name": "Kılıçlı Asker",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 2,
+          "name": "Cüce Savaşçı",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 3,
+          "name": "Orman Okçusu",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 1,
+          "name": "Cüce Savaşçı",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 2,
+          "name": "Kılıçlı Asker",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        }
+      ],
+      "tally": {
+        "A": 182,
+        "B": 154,
+        "unattributed": 0,
+        "bySeat": [
+          56,
+          154,
+          126,
+          0
+        ],
+        "total": 336
+      },
+      "heals": [],
+      "slamTeams": [
+        "A",
+        "B"
+      ],
+      "reconciled": true,
+      "pageErrors": [],
+      "finished": true,
+      "finish": "boss_defeated:33"
+    },
+    "hp-trace": [
+      {
+        "from": 336,
+        "to": 324,
+        "t": 2.628800000000045,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 2.628800000000045,
+        "kind": "hit",
+        "hp": 324
+      },
+      {
+        "from": 324,
+        "to": 319,
+        "t": 2.828800000000044,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 5,
+        "t": 2.828800000000044,
+        "kind": "hit",
+        "hp": 319
+      },
+      {
+        "from": 319,
+        "to": 316,
+        "t": 2.8955000000000446,
+        "writer": "at af327DealDamage (http://127.0.0.1:36329/:22582:28)"
+      },
+      {
+        "damageEvent": 3,
+        "t": 2.8955000000000446,
+        "kind": "af285Physical",
+        "hp": 316
+      },
+      {
+        "from": 316,
+        "to": 311,
+        "t": 3.3788000000000427,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 5,
+        "t": 3.3788000000000427,
+        "kind": "hit",
+        "hp": 311
+      },
+      {
+        "from": 311,
+        "to": 308,
+        "t": 4.162100000000043,
+        "writer": "at af327DealDamage (http://127.0.0.1:36329/:22582:28)"
+      },
+      {
+        "damageEvent": 3,
+        "t": 4.162100000000043,
+        "kind": "af285Physical",
+        "hp": 308
+      },
+      {
+        "from": 308,
+        "to": 297,
+        "t": 4.362000000000047,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 4.362000000000047,
+        "kind": "hit",
+        "hp": 297
+      },
+      {
+        "from": 297,
+        "to": 285,
+        "t": 4.362000000000047,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 4.362000000000047,
+        "kind": "hit",
+        "hp": 285
+      },
+      {
+        "from": 285,
+        "to": 273,
+        "t": 4.545400000000049,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 4.545400000000049,
+        "kind": "hit",
+        "hp": 273
+      },
+      {
+        "from": 273,
+        "to": 262,
+        "t": 5.412100000000056,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 5.412100000000056,
+        "kind": "hit",
+        "hp": 262
+      },
+      {
+        "from": 262,
+        "to": 250,
+        "t": 5.412100000000056,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 5.412100000000056,
+        "kind": "hit",
+        "hp": 250
+      },
+      {
+        "from": 250,
+        "to": 238,
+        "t": 5.5454000000000585,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 5.5454000000000585,
+        "kind": "hit",
+        "hp": 238
+      },
+      {
+        "from": 238,
+        "to": 227,
+        "t": 6.462000000000071,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 6.462000000000071,
+        "kind": "hit",
+        "hp": 227
+      },
+      {
+        "from": 227,
+        "to": 215,
+        "t": 6.462000000000071,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 6.462000000000071,
+        "kind": "hit",
+        "hp": 215
+      },
+      {
+        "from": 215,
+        "to": 203,
+        "t": 6.545300000000071,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 6.545300000000071,
+        "kind": "hit",
+        "hp": 203
+      },
+      {
+        "from": 203,
+        "to": 191,
+        "t": 7.128600000000076,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 7.128600000000076,
+        "kind": "hit",
+        "hp": 191
+      },
+      {
+        "from": 191,
+        "to": 190,
+        "t": 7.128600000000076,
+        "writer": "at af327DealDamage (http://127.0.0.1:36329/:22582:28)"
+      },
+      {
+        "damageEvent": 1,
+        "t": 7.128600000000076,
+        "kind": "dot",
+        "hp": 190
+      },
+      {
+        "from": 190,
+        "to": 179,
+        "t": 7.528600000000081,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 7.528600000000081,
+        "kind": "hit",
+        "hp": 179
+      },
+      {
+        "from": 179,
+        "to": 167,
+        "t": 7.528600000000081,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 7.528600000000081,
+        "kind": "hit",
+        "hp": 167
+      },
+      {
+        "from": 167,
+        "to": 166,
+        "t": 7.628600000000081,
+        "writer": "at af327DealDamage (http://127.0.0.1:36329/:22582:28)"
+      },
+      {
+        "damageEvent": 1,
+        "t": 7.628600000000081,
+        "kind": "dot",
+        "hp": 166
+      },
+      {
+        "from": 166,
+        "to": 165,
+        "t": 8.128600000000086,
+        "writer": "at af327DealDamage (http://127.0.0.1:36329/:22582:28)"
+      },
+      {
+        "damageEvent": 1,
+        "t": 8.128600000000086,
+        "kind": "dot",
+        "hp": 165
+      },
+      {
+        "from": 165,
+        "to": 164,
+        "t": 8.56190000000008,
+        "writer": "at af327DealDamage (http://127.0.0.1:36329/:22582:28)"
+      },
+      {
+        "damageEvent": 1,
+        "t": 8.56190000000008,
+        "kind": "dot",
+        "hp": 164
+      },
+      {
+        "from": 164,
+        "to": 153,
+        "t": 8.578600000000078,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 8.578600000000078,
+        "kind": "hit",
+        "hp": 153
+      },
+      {
+        "from": 153,
+        "to": 137,
+        "t": 8.711900000000076,
+        "writer": "at af327DealDamage (http://127.0.0.1:36329/:22582:28)"
+      },
+      {
+        "damageEvent": 16,
+        "t": 8.711900000000076,
+        "kind": "af285Physical",
+        "hp": 137
+      },
+      {
+        "from": 137,
+        "to": 129,
+        "t": 8.795200000000074,
+        "writer": "at af327DealDamage (http://127.0.0.1:36329/:22582:28)"
+      },
+      {
+        "damageEvent": 8,
+        "t": 8.795200000000074,
+        "kind": "af285Physical",
+        "hp": 129
+      },
+      {
+        "from": 129,
+        "to": 121,
+        "t": 8.795200000000074,
+        "writer": "at af327DealDamage (http://127.0.0.1:36329/:22582:28)"
+      },
+      {
+        "damageEvent": 8,
+        "t": 8.795200000000074,
+        "kind": "af285Physical",
+        "hp": 121
+      },
+      {
+        "from": 121,
+        "to": 109,
+        "t": 9.295300000000067,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 9.295300000000067,
+        "kind": "hit",
+        "hp": 109
+      },
+      {
+        "from": 109,
+        "to": 98,
+        "t": 9.328500000000068,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 9.328500000000068,
+        "kind": "hit",
+        "hp": 98
+      },
+      {
+        "from": 98,
+        "to": 80,
+        "t": 9.411900000000065,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 18,
+        "t": 9.411900000000065,
+        "kind": "hit",
+        "hp": 80
+      },
+      {
+        "from": 80,
+        "to": 69,
+        "t": 9.66190000000006,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 9.66190000000006,
+        "kind": "hit",
+        "hp": 69
+      },
+      {
+        "from": 69,
+        "to": 57,
+        "t": 9.66190000000006,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 9.66190000000006,
+        "kind": "hit",
+        "hp": 57
+      },
+      {
+        "from": 57,
+        "to": 39,
+        "t": 10.278500000000047,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 18,
+        "t": 10.278500000000047,
+        "kind": "hit",
+        "hp": 39
+      },
+      {
+        "from": 39,
+        "to": 27,
+        "t": 10.345100000000045,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 10.345100000000045,
+        "kind": "hit",
+        "hp": 27
+      },
+      {
+        "from": 27,
+        "to": 16,
+        "t": 10.378500000000047,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 10.378500000000047,
+        "kind": "hit",
+        "hp": 16
+      },
+      {
+        "from": 16,
+        "to": 5,
+        "t": 10.71180000000004,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 10.71180000000004,
+        "kind": "hit",
+        "hp": 5
+      },
+      {
+        "from": 5,
+        "to": 0,
+        "t": 10.71180000000004,
+        "writer": "at af323ApplyHit (http://127.0.0.1:36329/:21279:12)"
+      },
+      {
+        "damageEvent": 5,
+        "t": 10.71180000000004,
+        "kind": "hit",
+        "hp": 0
+      }
+    ]
+  },
+  "natural800-811": {
+    "result": {
+      "seed": 811,
+      "width": 800,
+      "openingHands": [
+        [
+          "af37_kilicli_asker",
+          "mage",
+          "af37_cuce_savasci",
+          "af37_zehirci",
+          "af37_iskelet_kalkanli"
+        ],
+        [
+          "af37_orman_okcu",
+          "afn_alize_bicakli",
+          "af37_dovus_ustasi",
+          "af37_iskelet_kalkanli",
+          "af37_iskelet_savasci"
+        ],
+        [
+          "af37_isik_sifacisi",
+          "afn_donuk_mizrakci",
+          "af37_zehirci",
+          "af37_iskelet_savasci",
+          "mage"
+        ],
+        [
+          "af37_cuce_savasci",
+          "afn_el_arabali_topcu",
+          "af37_iskelet_kalkanli",
+          "mage",
+          "afn_alize_bicakli"
+        ]
+      ],
+      "clock": 16.955199999999937,
+      "finalHp": 0,
+      "trace": [
+        {
+          "seat": 1,
+          "name": "Kılıçlı Asker",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 2,
+          "name": "Orman Okçusu",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 3,
+          "name": "İskelet Savaşçı",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 4,
+          "name": "Cüce Savaşçı",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 2,
+          "name": "İskelet Savaşçı",
+          "energy": 1,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 1,
+          "name": "Cüce Savaşçı",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 2,
+          "name": "Dövüş Ustası",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 4,
+          "name": "Kılıçlı Asker",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 2,
+          "name": "Kılıçlı Asker",
+          "energy": 2,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 3,
+          "name": "Işık Şifacısı",
+          "energy": 3,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 4,
+          "name": "Büyücü",
+          "energy": 3,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 1,
+          "name": "Büyücü",
+          "energy": 3,
+          "ok": true,
+          "reason": "ok"
+        },
+        {
+          "seat": 2,
+          "name": "Alize Bıçaklı",
+          "energy": 3,
+          "ok": true,
+          "reason": "ok"
+        }
+      ],
+      "tally": {
+        "A": 139,
+        "B": 221,
+        "unattributed": 0,
+        "bySeat": [
+          77,
+          187,
+          62,
+          34
+        ],
+        "total": 360
+      },
+      "heals": [
+        {
+          "before": 272,
+          "after": 280,
+          "amount": 8,
+          "t": 5.372400000000035
+        },
+        {
+          "before": 179,
+          "after": 187,
+          "amount": 8,
+          "t": 10.372200000000026
+        },
+        {
+          "before": 64,
+          "after": 72,
+          "amount": 8,
+          "t": 15.37199999999996
+        }
+      ],
+      "slamTeams": [
+        "A",
+        "B"
+      ],
+      "reconciled": true,
+      "pageErrors": [],
+      "finished": true,
+      "finish": "boss_defeated:49"
+    },
+    "hp-trace": [
+      {
+        "from": 336,
+        "to": 324,
+        "t": 2.57240000000002,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 2.57240000000002,
+        "kind": "hit",
+        "hp": 324
+      },
+      {
+        "from": 324,
+        "to": 312,
+        "t": 2.7725000000000195,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 2.7725000000000195,
+        "kind": "hit",
+        "hp": 312
+      },
+      {
+        "from": 312,
+        "to": 300,
+        "t": 3.7724000000000175,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 3.7724000000000175,
+        "kind": "hit",
+        "hp": 300
+      },
+      {
+        "from": 300,
+        "to": 289,
+        "t": 4.322500000000022,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 4.322500000000022,
+        "kind": "hit",
+        "hp": 289
+      },
+      {
+        "from": 289,
+        "to": 277,
+        "t": 4.322500000000022,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 4.322500000000022,
+        "kind": "hit",
+        "hp": 277
+      },
+      {
+        "from": 277,
+        "to": 272,
+        "t": 4.589000000000025,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 5,
+        "t": 4.589000000000025,
+        "kind": "hit",
+        "hp": 272
+      },
+      {
+        "from": 272,
+        "to": 280,
+        "t": 5.372400000000035,
+        "writer": "at af327HealUnit (http://127.0.0.1:34123/:22605:24)"
+      },
+      {
+        "from": 280,
+        "to": 269,
+        "t": 5.372400000000035,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 5.372400000000035,
+        "kind": "hit",
+        "hp": 269
+      },
+      {
+        "from": 269,
+        "to": 257,
+        "t": 5.372400000000035,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 5.372400000000035,
+        "kind": "hit",
+        "hp": 257
+      },
+      {
+        "from": 257,
+        "to": 252,
+        "t": 5.589000000000038,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 5,
+        "t": 5.589000000000038,
+        "kind": "hit",
+        "hp": 252
+      },
+      {
+        "from": 252,
+        "to": 241,
+        "t": 6.422400000000049,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 6.422400000000049,
+        "kind": "hit",
+        "hp": 241
+      },
+      {
+        "from": 241,
+        "to": 229,
+        "t": 6.422400000000049,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 6.422400000000049,
+        "kind": "hit",
+        "hp": 229
+      },
+      {
+        "from": 229,
+        "to": 224,
+        "t": 6.589000000000051,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 5,
+        "t": 6.589000000000051,
+        "kind": "hit",
+        "hp": 224
+      },
+      {
+        "from": 224,
+        "to": 221,
+        "t": 6.6224000000000505,
+        "writer": "at af327DealDamage (http://127.0.0.1:34123/:22582:28)"
+      },
+      {
+        "damageEvent": 3,
+        "t": 6.6224000000000505,
+        "kind": "af285Physical",
+        "hp": 221
+      },
+      {
+        "from": 221,
+        "to": 216,
+        "t": 7.089000000000054,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 5,
+        "t": 7.089000000000054,
+        "kind": "hit",
+        "hp": 216
+      },
+      {
+        "from": 216,
+        "to": 205,
+        "t": 7.4723000000000575,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 7.4723000000000575,
+        "kind": "hit",
+        "hp": 205
+      },
+      {
+        "from": 205,
+        "to": 193,
+        "t": 7.4723000000000575,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 7.4723000000000575,
+        "kind": "hit",
+        "hp": 193
+      },
+      {
+        "from": 193,
+        "to": 190,
+        "t": 7.8722000000000625,
+        "writer": "at af327DealDamage (http://127.0.0.1:34123/:22582:28)"
+      },
+      {
+        "damageEvent": 3,
+        "t": 7.8722000000000625,
+        "kind": "af285Physical",
+        "hp": 190
+      },
+      {
+        "from": 190,
+        "to": 179,
+        "t": 8.522300000000055,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 8.522300000000055,
+        "kind": "hit",
+        "hp": 179
+      },
+      {
+        "from": 179,
+        "to": 187,
+        "t": 10.372200000000026,
+        "writer": "at af327HealUnit (http://127.0.0.1:34123/:22605:24)"
+      },
+      {
+        "from": 187,
+        "to": 179,
+        "t": 12.805399999999997,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 8,
+        "t": 12.805399999999997,
+        "kind": "hit",
+        "hp": 179
+      },
+      {
+        "from": 179,
+        "to": 167,
+        "t": 12.805399999999997,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 12.805399999999997,
+        "kind": "hit",
+        "hp": 167
+      },
+      {
+        "from": 167,
+        "to": 153,
+        "t": 13.438799999999988,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 14,
+        "t": 13.438799999999988,
+        "kind": "hit",
+        "hp": 153
+      },
+      {
+        "from": 153,
+        "to": 141,
+        "t": 13.755299999999986,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 13.755299999999986,
+        "kind": "hit",
+        "hp": 141
+      },
+      {
+        "from": 141,
+        "to": 124,
+        "t": 14.288599999999976,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 17,
+        "t": 14.288599999999976,
+        "kind": "hit",
+        "hp": 124
+      },
+      {
+        "from": 124,
+        "to": 114,
+        "t": 14.471999999999971,
+        "writer": "at af327DealDamage (http://127.0.0.1:34123/:22582:28)"
+      },
+      {
+        "damageEvent": 10,
+        "t": 14.471999999999971,
+        "kind": "splash",
+        "hp": 114
+      },
+      {
+        "from": 114,
+        "to": 100,
+        "t": 14.605299999999973,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 14,
+        "t": 14.605299999999973,
+        "kind": "hit",
+        "hp": 100
+      },
+      {
+        "from": 100,
+        "to": 89,
+        "t": 14.855399999999968,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 14.855399999999968,
+        "kind": "hit",
+        "hp": 89
+      },
+      {
+        "from": 89,
+        "to": 77,
+        "t": 14.855399999999968,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 14.855399999999968,
+        "kind": "hit",
+        "hp": 77
+      },
+      {
+        "from": 77,
+        "to": 65,
+        "t": 14.871999999999966,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 14.871999999999966,
+        "kind": "hit",
+        "hp": 65
+      },
+      {
+        "from": 65,
+        "to": 64,
+        "t": 15.105399999999968,
+        "writer": "at af327DealDamage (http://127.0.0.1:34123/:22582:28)"
+      },
+      {
+        "damageEvent": 1,
+        "t": 15.105399999999968,
+        "kind": "dot",
+        "hp": 64
+      },
+      {
+        "from": 64,
+        "to": 72,
+        "t": 15.37199999999996,
+        "writer": "at af327HealUnit (http://127.0.0.1:34123/:22605:24)"
+      },
+      {
+        "from": 72,
+        "to": 71,
+        "t": 15.621999999999957,
+        "writer": "at af327DealDamage (http://127.0.0.1:34123/:22582:28)"
+      },
+      {
+        "damageEvent": 1,
+        "t": 15.621999999999957,
+        "kind": "dot",
+        "hp": 71
+      },
+      {
+        "from": 71,
+        "to": 60,
+        "t": 15.938599999999958,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 11,
+        "t": 15.938599999999958,
+        "kind": "hit",
+        "hp": 60
+      },
+      {
+        "from": 60,
+        "to": 48,
+        "t": 15.938599999999958,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 15.938599999999958,
+        "kind": "hit",
+        "hp": 48
+      },
+      {
+        "from": 48,
+        "to": 47,
+        "t": 16.121999999999957,
+        "writer": "at af327DealDamage (http://127.0.0.1:34123/:22582:28)"
+      },
+      {
+        "damageEvent": 1,
+        "t": 16.121999999999957,
+        "kind": "dot",
+        "hp": 47
+      },
+      {
+        "from": 47,
+        "to": 35,
+        "t": 16.33859999999996,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 12,
+        "t": 16.33859999999996,
+        "kind": "hit",
+        "hp": 35
+      },
+      {
+        "from": 35,
+        "to": 34,
+        "t": 16.63859999999995,
+        "writer": "at af327DealDamage (http://127.0.0.1:34123/:22582:28)"
+      },
+      {
+        "damageEvent": 1,
+        "t": 16.63859999999995,
+        "kind": "dot",
+        "hp": 34
+      },
+      {
+        "from": 34,
+        "to": 17,
+        "t": 16.721899999999945,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 17,
+        "t": 16.721899999999945,
+        "kind": "hit",
+        "hp": 17
+      },
+      {
+        "from": 17,
+        "to": 7,
+        "t": 16.805299999999946,
+        "writer": "at af327DealDamage (http://127.0.0.1:34123/:22582:28)"
+      },
+      {
+        "damageEvent": 10,
+        "t": 16.805299999999946,
+        "kind": "splash",
+        "hp": 7
+      },
+      {
+        "from": 7,
+        "to": 6,
+        "t": 16.888599999999943,
+        "writer": "at af327DealDamage (http://127.0.0.1:34123/:22582:28)"
+      },
+      {
+        "damageEvent": 1,
+        "t": 16.888599999999943,
+        "kind": "dot",
+        "hp": 6
+      },
+      {
+        "from": 6,
+        "to": 0,
+        "t": 16.955199999999937,
+        "writer": "at af323ApplyHit (http://127.0.0.1:34123/:21279:12)"
+      },
+      {
+        "damageEvent": 6,
+        "t": 16.955199999999937,
+        "kind": "hit",
+        "hp": 0
+      }
+    ]
+  }
+}
