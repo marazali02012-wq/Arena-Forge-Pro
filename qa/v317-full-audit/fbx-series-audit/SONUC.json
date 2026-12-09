@@ -1,0 +1,92 @@
+{
+  "V316 AAB içi": {
+    "html_sha256": "28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687",
+    "experimental_symbol_count": {
+      "M01": {
+        "M01_NORMAL_C_KEYS": 0,
+        "m01BladeAxis": 0
+      },
+      "M03": {
+        "M03_BOW_FBX": 0
+      },
+      "M09": {
+        "M09_KEYS": 0,
+        "afM09ContactTime": 0
+      },
+      "M15": {
+        "M15_KEYS": 0,
+        "afM15Phase": 0
+      },
+      "M30": {
+        "M30_KEYS": 0,
+        "afM30Pose": 0
+      },
+      "M35": {
+        "M35_KEYS": 0,
+        "afM35Pose": 0
+      },
+      "M48": {
+        "M48_KEYS": 0,
+        "afM48Pose": 0
+      },
+      "M56": {
+        "M56_WORK": 0,
+        "afM56Draw": 0
+      },
+      "M58": {
+        "M58_HOOK": 0,
+        "afM58Draw": 0
+      },
+      "M59": {
+        "M59_THRUST": 0,
+        "afM59Draw": 0
+      }
+    },
+    "legacy_2d_batch_renderer": true
+  },
+  "V317 yerel aday": {
+    "html_sha256": "94775b0a6c0761c29b3c69c92c6bd3624984ae724abac1a9c48945320ab9302f",
+    "experimental_symbol_count": {
+      "M01": {
+        "M01_NORMAL_C_KEYS": 0,
+        "m01BladeAxis": 0
+      },
+      "M03": {
+        "M03_BOW_FBX": 0
+      },
+      "M09": {
+        "M09_KEYS": 0,
+        "afM09ContactTime": 0
+      },
+      "M15": {
+        "M15_KEYS": 0,
+        "afM15Phase": 0
+      },
+      "M30": {
+        "M30_KEYS": 0,
+        "afM30Pose": 0
+      },
+      "M35": {
+        "M35_KEYS": 0,
+        "afM35Pose": 0
+      },
+      "M48": {
+        "M48_KEYS": 0,
+        "afM48Pose": 0
+      },
+      "M56": {
+        "M56_WORK": 0,
+        "afM56Draw": 0
+      },
+      "M58": {
+        "M58_HOOK": 0,
+        "afM58Draw": 0
+      },
+      "M59": {
+        "M59_THRUST": 0,
+        "afM59Draw": 0
+      }
+    },
+    "legacy_2d_batch_renderer": true
+  }
+}
