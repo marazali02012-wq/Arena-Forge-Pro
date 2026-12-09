@@ -1,0 +1,47 @@
+name: V317 session verification guard
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-auth-session-guard.yml','qa/v317-full-audit/auth-session-guard/**']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  guard:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify exact source RED and GREEN
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          q="$RUNNER_TEMP/afp-auth"
+          mkdir -p "$q" evidence candidate
+          gh run download 48416936490 -R "$GITHUB_REPOSITORY" -n v317-auth-timeout-source-not-release --dir "$q"
+          printf '17d59af408a1982f982f7ea31e32511f4cf7d5eb983779e14ceb86f834877d68  %s\n' "$q/index.html" | sha256sum -c -
+          qa=qa/v317-full-audit/auth-session-guard
+          if AFP_HTML="$q/index.html" node --test "$qa/check.cjs" > evidence/red.txt 2>&1; then exit 1; fi
+          grep -Fx '# fail 5' evidence/red.txt
+          python3 "$qa/patch.py" "$q/index.html" candidate/index.html
+          printf '2ca5562d8f7bfb1267ef8dd1e0679f8030b6b09a424deb68c19b9d4c0dd08eac  %s\n' candidate/index.html | sha256sum -c -
+          AFP_HTML="$PWD/candidate/index.html" node --test "$qa/check.cjs" | tee evidence/green.txt
+          grep -Fx '# pass 7' evidence/green.txt
+          AFP_HTML="$PWD/candidate/index.html" node --test qa/v317-full-audit/auth-body-timeout/check.cjs | tee evidence/timeout-regression.txt
+          grep -Fx '# pass 6' evidence/timeout-regression.txt
+          (cd candidate && sha256sum index.html > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v317-auth-session-guard-source-not-release
+          path: candidate/
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-auth-session-guard-evidence
+          path: evidence/
+          retention-days: 14
