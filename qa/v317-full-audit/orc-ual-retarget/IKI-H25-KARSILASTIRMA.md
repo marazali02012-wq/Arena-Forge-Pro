@@ -1,0 +1,5 @@
+# Aynı güncel V317'de bronz muhafız ve çift el ork
+- Exact HTML SHA256 591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b. Aynı Chromium kamera, yükseklik, çekirdek değer ve görsel test alanı; her iki takım × 740×360 ve 800×360. 238 motor adımı/senaryo, her iki adayın can, konum ve efekt adedi adım adım aynı. Aynı efekt tetikleyicisi yalnız kontrollü kıyas ortamında kullanıldı. İki aday da doğru yöne dönüyor; JS/çizim hatası yok.
+- Bronz muhafız: 13.000 üçgenli üretim modeli, elle anahtarlanmış üç klip; WebP 115.930 bayt, 714×616, 24 görülen kare. Özgün bronz ve turkuaz okunabilir ama vuruş jesti daha kısa ve özel hasar alma animasyonu yok.
+- Çift el ork: 18.000 üçgenli üretim modeli, dış FBX kaynaklı hareket ve çift kabza; WebP 186.266 bayt, 846×900, 33/35 görülen kare. Güçlü siluet ve çift el kılıç daha okunur. Bu adayların üçgenleri oyun sırasında çizilmiyor; WebP atlas çiziliyor. Boyutlar cihaz performansı değildir.
+- Fotoğraf ve iki taraftaki 740 testinden karşılaştırma GIF/MP4 özel olarak teslim edildi. Android cihaz, gerçek çevrimiçi veya tam doğal maç doğrulanmadı. Oyun/ana/canlı/Play değişmedi.
