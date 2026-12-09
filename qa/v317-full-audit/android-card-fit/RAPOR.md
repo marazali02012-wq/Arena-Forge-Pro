@@ -1,0 +1,5 @@
+# Android savaş kartı görseli · boyut düzeltmesi adayı
+
+48257666155 / 800 gerçek emülatör, artifact 16261678353 SHA256/CRC doğrulandı. Alize ve diğer doğrudan kart img'leri doğru AF94 WebP ve yüklü; 384×384 veya 512×512 doğal boyutla aynı boyda DOM kutusu oluşturuyor. Küçük kartın dışına taşarak görüntünün dar bir kısmını bırakıyorlar. Buna karşı masaüstü eski aday Alize 384×384 ham görseli yaklaşık 44 px kutuda çiziyordu. CSS span kullanan grup portreleri ve olası ayrı yükleme kusurları bu ölçüye dahil değildir.
+
+Aday, yalnız savaş elindeki doğrudan img'yi kart kutusuna sığdırır. Kendi görsel kaynağı, enerji, el ve sürüklemenin kodu korunur. Eski davranışı taklit eden 48×58 kartlı Chromium testi RED 384×384, aynı görselle GREEN 44×54; DOM ölçüleri, maliyet ve kaynak değişmemesi doğrulandı. Ekleme tersine çevrildiğinde eski içerik byte eşit. Native 740/800 tanı koşusunda img kutuları içinde kalmalı; gerçek kart sürükleme, zafer ve kayıt da tekrar doğrulanmalı. Henüz fiziksel cihaz veya yayın kabulü değil.
