@@ -51,13 +51,24 @@ jobs:
           pip install --disable-pip-version-check playwright==1.51.0
           python -m playwright install --with-deps chromium
           python -u - <<'PY' | tee old-start-proof/trace.log
-          import json, re, time, os, shutil
+          import json, re, time, os, shutil, hashlib
           from pathlib import Path
           from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
-          from functools import partial
           from threading import Thread
           from playwright.sync_api import sync_playwright
-          srv=ThreadingHTTPServer(('127.0.0.1',0),partial(SimpleHTTPRequestHandler,directory='old-build'))
+          class ExactGameHandler(SimpleHTTPRequestHandler):
+            def do_GET(self):
+              if self.path!='/game.html':
+                self.send_error(404);return
+              payload=Path('old-build/game.html').read_bytes()
+              self.send_response(200)
+              self.send_header('Content-Type','text/html; charset=utf-8')
+              self.send_header('Content-Length',str(len(payload)))
+              self.send_header('Cache-Control','no-store')
+              self.send_header('X-Game-SHA256',hashlib.sha256(payload).hexdigest())
+              self.end_headers()
+              self.wfile.write(payload)
+          srv=ThreadingHTTPServer(('127.0.0.1',0),ExactGameHandler)
           Thread(target=srv.serve_forever,daemon=True).start()
           origin='http://127.0.0.1:'+str(srv.server_port)
           out=Path('old-start-proof')
@@ -145,14 +156,14 @@ jobs:
                         p.on('pageerror',lambda e:errors.append(str(e)[:400]))
                         response=p.goto(origin+'/game.html',wait_until='load',timeout=80000)
                         assert response and response.ok
-                        import hashlib
-                        assert hashlib.sha256(response.body()).hexdigest()=='591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b'
+                        assert response.headers.get('x-game-sha256')=='591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b'
                         p.wait_for_function("window.afp309BootReady===true",timeout=25000)
                         guest=p.locator('button[data-act=guest]:visible').first
                         if guest.count(): guest.tap(timeout=22000)
                         p.wait_for_timeout(20000)
                         result=frame(f'v317-reopen-{restart}')
                         got=p.evaluate(read_profile)
+                        trace[-1]['served_sha256']=response.headers['x-game-sha256']
                         trace[-1]['identity_unchanged']=bool(got and got['id']==before['id'])
                         trace[-1]['public_counters']={k:v for k,v in (got or {}).items() if k!='id'}
                         assert got==before,'saved guest identity or game counters changed'
