@@ -1,0 +1,76 @@
+{
+  "sha256": "7f5df7255ff7042a404fe3d3081e886e9acee9221605281116e1fd574cb6baac",
+  "width": 800,
+  "height": 360,
+  "drags": 31,
+  "completed_waves": 4,
+  "before": {
+    "stage": 1,
+    "wins": 0,
+    "losses": 0,
+    "dust": 0,
+    "best": 0
+  },
+  "after": {
+    "stage": 2,
+    "wins": 1,
+    "losses": 0,
+    "dust": 2,
+    "best": 68
+  },
+  "gain": {
+    "cups": 0,
+    "credits": 38,
+    "tp": 0,
+    "dust": 0,
+    "levels": 0
+  },
+  "waves": [
+    {
+      "label": "1. DALGA TEM\u0130ZLEND\u0130",
+      "hp_before": 39819,
+      "units_before": 2,
+      "hp_after": 39819,
+      "units_after": 2
+    },
+    {
+      "label": "2. DALGA TEM\u0130ZLEND\u0130",
+      "hp_before": 33155,
+      "units_before": 4,
+      "hp_after": 33155,
+      "units_after": 4
+    },
+    {
+      "label": "3. DALGA TEM\u0130ZLEND\u0130",
+      "hp_before": 33155,
+      "units_before": 4,
+      "hp_after": 33155,
+      "units_after": 4
+    }
+  ],
+  "return_menu": {
+    "visible": true,
+    "text": "GER\u0130\nYANKI \u0130ST\u0130LASI\n\u00d6ZEL ETK\u0130NL\u0130K \u00b7 TEK OYUNCULU\nYANKI \u0130ST\u0130LASI\nPORTALINI D\u00d6RT DALGA BOYUNCA SAVUN\nA\u015eAMA\n2/30\nZAFER\n1\nYANKI \u00d6Z\u00dc\n2\nD\u00d6RT DALGA"
+  },
+  "errors": [],
+  "bitmap_before": {
+    "attack-blob": {
+      "outstanding": 5677376,
+      "pending": 0
+    },
+    "hd-image": {
+      "outstanding": 10485760,
+      "pending": 0
+    }
+  },
+  "bitmap_after": {
+    "attack-blob": {
+      "outstanding": 0,
+      "pending": 0
+    },
+    "hd-image": {
+      "outstanding": 0,
+      "pending": 0
+    }
+  }
+}
