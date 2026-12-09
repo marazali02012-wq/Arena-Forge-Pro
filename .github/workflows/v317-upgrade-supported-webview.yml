@@ -147,7 +147,8 @@ jobs:
           arch: x86_64
           target: google_apis
           emulator-boot-timeout: 420
-          script: bash -o pipefail -c 'bash qa/v317-full-audit/android-supported-webview/webview-precheck.sh && bash qa/v317-full-audit/android-visible-gate/verify.sh 800 | tee upgrade-evidence/result.log'
+          emulator-options: -no-window -gpu swiftshader_indirect -feature -Vulkan -no-snapshot -noaudio -no-boot-anim
+          script: bash qa/v317-full-audit/android-supported-webview/run-with-transport-evidence.sh
       - uses: actions/upload-artifact@v4
         if: always()
         with:
