@@ -1,0 +1,13 @@
+'use strict';
+const assert=require('node:assert/strict');
+const {createBossAttribution}=require(process.env.QA_RULES||'./attribution.cjs');
+assert.equal(typeof createBossAttribution,'function','no verified attribution before a team result');
+const book=createBossAttribution();
+book.record({seat:1,team:'A'},12);book.record({seat:2,team:'B'},8);
+book.record({seat:4,team:'A'},6);book.record(null,3);
+book.record({seat:3,team:'A'},0);book.record({seat:3,team:'A'},NaN);
+assert.deepEqual(book.read(),{A:12,B:8,unattributed:9,bySeat:[12,8,0,0],total:29});
+const v=book.read();v.bySeat[1]=51;
+assert.deepEqual(book.read().bySeat,[12,8,0,0]);
+assert.equal(book.read().winner,undefined);
+console.log('PASS owned and unowned HP loss remain separate without crowning a team');
