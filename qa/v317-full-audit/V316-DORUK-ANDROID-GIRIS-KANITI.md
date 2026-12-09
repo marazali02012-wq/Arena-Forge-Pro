@@ -1,0 +1,6 @@
+# V316 Doruk Kulesi · Android emülatöründe maç açılmadı
+
+- [Koşu 48330903018](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48330903018): gerçek release biçimli, değiştirilmemiş V316 HTML, Android 11 / 800×360; çevrimdışı misafir. Ana üs ikinci mod sayfası ve Doruk Kulesi seçildi. Erişilebilirlik ağacı `KAT 1 — SAVAŞ 100 KATLI KULE` düğmesini [5,91][141,161] bildirdi.
+- Bu koordinata dokunulduğunda 800×360 ekranın bir bölümü koyu ve boş kaldı. Son XML'de Doruk başlığı, Korvayn profili ve `AL VE SAVAŞA BAŞLA` eğitim düğümü birlikte vardı; bu, kat savaşının başladığını kanıtlamaz. Savaş HUD'u veya sonuç görülmedi. Kök neden henüz kanıtlanmış değil.
+- Aynı misafirde genel maç 0→0, TP 0→0, kredi 250→250. Yükseltme eşiği doğru şekilde RED; V317 kurulmadı. [Kanıt ZIP](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48330903018/artifacts/16298658038), SHA256 `3dcbc9f0e6bf15a04e0cd5afa990ae660a965c85a3d031720db98c4c392a3f2d`; SHA, CRC, XML ve ekranlar kontrol edildi.
+- Sonraki test: onay koşulunu değiştirmeden önce gerçek V316 açılışında görünür eğitim/kat düğmesi ve savaş HUD'u için kısa, ayrı tanılama. Eğitim ile kat ekranının çakışmasını eski sürümde ayır. Aynı V316 akışını körlemesine yeniden koşma. Android V317, Play ve fiziksel cihaz bu kanıt kapsamı dışı; kaynak/yayın değişmedi.
