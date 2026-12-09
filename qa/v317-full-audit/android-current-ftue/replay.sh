@@ -32,10 +32,23 @@ adb shell cmd connectivity airplane-mode enable
 adb shell svc wifi disable
 adb shell settings get global airplane_mode_on > "$results/airplane.txt"
 adb shell settings get global wifi_on > "$results/wifi.txt"
-adb shell dumpsys connectivity > "$results/connectivity.txt"
 grep -Fxq 1 "$results/airplane.txt"
 grep -Fxq 0 "$results/wifi.txt"
-grep -Eq 'Active default network: (none|null)' "$results/connectivity.txt"
+wait_offline() {
+  local attempt
+  for ((attempt=1;attempt<=${1:-20};attempt++)); do
+    timeout 12 adb shell dumpsys connectivity > "$results/connectivity.txt" || true
+    if grep -Eq '^Active default network: (none|null)[[:space:]]*$' "$results/connectivity.txt"; then
+      printf 'offline confirmed on attempt %s\n' "$attempt" | tee "$results/offline.txt"
+      return 0
+    fi
+    grep -m1 '^Active default network:' "$results/connectivity.txt" >> "$results/network-transition.txt" || true
+    sleep 1
+  done
+  echo 'Offline state not confirmed; did not launch app' >&2
+  return 1
+}
+wait_offline
 adb shell wm density 160
 adb shell dumpsys webviewupdate > "$results/webview-provider.txt"
 for width in "$width"; do
