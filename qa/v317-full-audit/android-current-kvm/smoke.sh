@@ -16,8 +16,13 @@ ui(){
  rm -f -- "$target"
  a shell rm -f "$remote" || return 1
  a shell uiautomator dump "$remote" >/dev/null || return 1
- a exec-out cat "$remote" >"$target" || return 1
- test -s "$target"
+ a shell test -s "$remote" || return 1
+ local tmp="${target}.partial"
+ if ! a exec-out cat "$remote" >"$tmp" || ! python3 -c 'import sys, xml.etree.ElementTree as E; assert E.parse(sys.argv[1]).getroot().tag=="hierarchy"' "$tmp" 2>/dev/null; then
+   rm -f -- "$tmp"
+   return 1
+ fi
+ mv -- "$tmp" "$target"
 }
 a install "$apk" | tee "$results/install.txt"
 grep -Fxq Success "$results/install.txt"
@@ -51,7 +56,7 @@ gift_tapped=0
 probe=qa/v317-full-audit/android-current-kvm/onboarding.py
 for n in {1..30}; do
  if ui "$results/guest.xml"; then
-  state="$(python3 "$probe" "$results/guest.xml")"
+  if ! state="$(python3 "$probe" "$results/guest.xml")"; then sleep 2; continue; fi
   if [[ "$state" == gift\ * && "$gift_tapped" == 0 ]]; then
    shot gift
    cp "$results/guest.xml" "$results/gift.xml"
