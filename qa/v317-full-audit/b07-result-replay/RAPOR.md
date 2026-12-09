@@ -1,0 +1,7 @@
+# B07 · Sonuç ekranındaki “Tekrar Oyna” yolu
+
+- Kök neden: önceki RAM adayı ana menüye dönen eski düğmeyi temizliyordu; modern PvE sonuç ekranı ise doğrudan `__AF39.replay` çağırıyordu. Burada atlas havuzu temizlenmeden bir sonraki savaşa geçiliyordu.
+- Küçük yama: sadece çevrimdışı `replay` dalına mevcut güvenli havuz temizliğini ekle. Çevrim içi sıra, savaş denge/mekaniği, mevcut menü çıkışı ve ödül mantığı değişmez. Giriş: `39fd2be8a58f41a94e78d686ef32d0a2a94a49af216c6f592ca810e9083b6145`; aday: `5b3ae6869b031b1f0b64160ebf2d97fa6185887d4b25575463679cae5258d14f`. Geri dönüş: bu son küçük yapıcı adımı atla.
+- 740×360 ve 800×360 izole gerçek Chromium, misafir, Kule ilk kademesi, kartları sürükleyerek portalı yıkma. İlk açılış oyun içi başlatıcıdan, sonuçtaki **Tekrar Oyna** gerçek düğmeden. Hasar, süre ve sonuç enjekte edilmedi. Eski aday düğme öncesi ve sonrası sırasıyla 4,941,056 ve 5,930,688 bayt tahmini atlas belleği tutuyordu. Yeni aday iki boyutta da yeniden başlatma çağrısı dönmeden 0 hazır atlas baytına indi.
+- Dört savaş sonucunun her birinde kat 1→2, tek +244 kredi, kupa değişmedi. Düğme sonraki Kule savaşını açtı, sonucu gizledi, önceki ödülü tekrarlamadı. Üç havuz yarış/regresyon testi ve oyun motoru sözdizimi geçti. [Ölçümler](SONUC.json).
+- Bu, tarayıcı ölçümü ve atlas havuzu tahmini; Android RAM/FPS ve tam uygulama RSS kazancı değildir. Hızla hedefe başlayan kart, çevrim içi yeniden eşleşme, fiziksel C55 ve yayın ayrı. Canlı/Play veya asıl aday zinciri değiştirilmedi.

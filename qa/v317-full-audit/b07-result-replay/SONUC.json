@@ -1,0 +1,62 @@
+{
+  "740": {
+    "red": {
+      "sha256": "39fd2be8a58f41a94e78d686ef32d0a2a94a49af216c6f592ca810e9083b6145",
+      "button": "Tekrar Oyna",
+      "bytes_before": 4941056,
+      "bytes_after": 4941056,
+      "win_at_sim_s": 43,
+      "won_once": {
+        "floor": 2,
+        "best": 1,
+        "credits": 494,
+        "cups": 0
+      },
+      "js_errors": []
+    },
+    "green": {
+      "sha256": "5b3ae6869b031b1f0b64160ebf2d97fa6185887d4b25575463679cae5258d14f",
+      "button": "Tekrar Oyna",
+      "bytes_before": 5135360,
+      "bytes_after": 0,
+      "win_at_sim_s": 41,
+      "won_once": {
+        "floor": 2,
+        "best": 1,
+        "credits": 494,
+        "cups": 0
+      },
+      "js_errors": []
+    }
+  },
+  "800": {
+    "red": {
+      "sha256": "39fd2be8a58f41a94e78d686ef32d0a2a94a49af216c6f592ca810e9083b6145",
+      "button": "Tekrar Oyna",
+      "bytes_before": 5930688,
+      "bytes_after": 5930688,
+      "win_at_sim_s": 42,
+      "won_once": {
+        "floor": 2,
+        "best": 1,
+        "credits": 494,
+        "cups": 0
+      },
+      "js_errors": []
+    },
+    "green": {
+      "sha256": "5b3ae6869b031b1f0b64160ebf2d97fa6185887d4b25575463679cae5258d14f",
+      "button": "Tekrar Oyna",
+      "bytes_before": 4867584,
+      "bytes_after": 0,
+      "win_at_sim_s": 41,
+      "won_once": {
+        "floor": 2,
+        "best": 1,
+        "credits": 494,
+        "cups": 0
+      },
+      "js_errors": []
+    }
+  }
+}
