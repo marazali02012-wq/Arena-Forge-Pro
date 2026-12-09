@@ -9,22 +9,22 @@ if(typeof module!=='undefined')module.exports={scaleField};
 if(typeof document!=='undefined'){
  const screen=document.querySelector('canvas'),ctx=screen.getContext('2d'),own=document.querySelector('output'),title=document.querySelector('strong'),link=document.querySelector('#link');
  const state={revision:0},cards=document.querySelector('#cards'),lanes=document.querySelector('#lanes'),intent=document.querySelector('#intent');
- let selected=null,pending=false,queuedOrder=null;
+ let selected=null,pending=false,queuedOrder=null,sentSeq=null,fresh=false;
  function controls(){
   const hand=state.cardLabels??[];
   const picked=hand.find(c=>c.id===selected);
   if(!picked||picked.cost>state.player.energy)selected=null;
   cards.replaceChildren(...hand.map(({id,name,cost})=>{
    const b=document.createElement('button');b.dataset.card=id;b.textContent=name+' · '+cost;b.title=name+' · '+cost+' enerji';b.dataset.cost=cost;
-   b.disabled=!!state.result||pending||cost>state.player.energy||socket?.readyState!==WebSocket.OPEN;b.setAttribute('aria-pressed',id===selected);
+   b.disabled=!!state.result||!fresh||pending||cost>state.player.energy||socket?.readyState!==WebSocket.OPEN;b.setAttribute('aria-pressed',id===selected);
    b.addEventListener('click',()=>{selected=id;controls();});return b;
   }));
-  for(const b of lanes.querySelectorAll('button'))b.disabled=!!state.result||pending||selected===null||socket?.readyState!==WebSocket.OPEN;
+  for(const b of lanes.querySelectorAll('button'))b.disabled=!!state.result||!fresh||pending||selected===null||socket?.readyState!==WebSocket.OPEN;
  }
  lanes.addEventListener('click',e=>{
   const b=e.target.closest('button[data-lane]');
   if(!b||b.disabled||pending||selected===null)return;
-  pending=true;queuedOrder=null;intent.textContent='Hamle gönderildi';controls();
+  pending=true;queuedOrder=null;sentSeq=state.nextSeq;intent.textContent='Hamle gönderildi';controls();
   socket.send(JSON.stringify({type:'playCard',seq:state.nextSeq,cardId:selected,lane:+b.dataset.lane,x:.39}));
  });
  function render(){
@@ -53,24 +53,30 @@ if(typeof document!=='undefined'){
  }
  let socket;
  function connect(){
-  socket=new WebSocket('ws://'+location.host+'/ws'+location.pathname);
-  socket.onopen=()=>{link.textContent='Bağlı';controls();};
-  socket.onclose=()=>{link.textContent='Bağlantı kesildi';controls();};
-  socket.onmessage=e=>{
+  if(socket&&socket.readyState!==WebSocket.CLOSED)return;
+  fresh=false;sentSeq=null;selected=null;
+  const current=socket=new WebSocket('ws://'+location.host+'/ws'+location.pathname);
+  controls();
+  current.onopen=()=>{if(socket!==current)return;link.textContent='Bağlı';controls();};
+  current.onclose=()=>{if(socket!==current)return;fresh=false;link.textContent='Bağlantı kesildi';controls();};
+  current.onmessage=e=>{
+   if(socket!==current)return;
    const next=JSON.parse(e.data);
    if(next.kind==='queued'){
-    if(next.ok){queuedOrder=next.order;intent.textContent='Hamle sırada';}
-    else{pending=false;intent.textContent='Hamle alınmadı';controls();}
+    if(next.ok){queuedOrder=next.order;if(sentSeq!==null)state.nextSeq=Math.max(state.nextSeq,sentSeq+1);sentSeq=null;intent.textContent='Hamle sırada';}
+    else{pending=false;queuedOrder=null;sentSeq=null;intent.textContent='Hamle alınmadı';controls();}
     return;
    }
    if(next.kind==='settled'){
     if(queuedOrder!==next.order)return;
-    pending=false;queuedOrder=null;selected=null;
+    pending=false;queuedOrder=null;sentSeq=null;selected=null;
     intent.textContent=next.ok?'Kart oynandı':'Motor kartı reddetti';controls();return;
    }
    if(next.revision<state.revision)return;
-   if(next.pendingOrder!==null&&next.pendingOrder!==undefined){pending=true;queuedOrder=next.pendingOrder;}
-   Object.assign(state,next);render();
+   if(next.result){pending=false;queuedOrder=null;sentSeq=null;selected=null;}
+   else if(next.pendingOrder!==null&&next.pendingOrder!==undefined){pending=true;queuedOrder=next.pendingOrder;sentSeq=null;}
+   else if(!fresh||sentSeq===null){if(pending)selected=null;pending=false;queuedOrder=null;}
+   fresh=true;Object.assign(state,next);render();
   };
  }
  window.addEventListener('resize',render);
