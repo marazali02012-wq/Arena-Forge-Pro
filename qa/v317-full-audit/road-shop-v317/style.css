@@ -1,0 +1,47 @@
+/* V317 only: original painted portraits, stage depth, and a saved-claim receipt.
+   No billing toggles, asset requests, WebGL, or frame-loop animation. */
+html #af171Shop .af171-categories {gap:5px!important;padding:8px 5px!important}
+html #af171Shop .af171-categories .af171-category {min-height:36px!important;padding:5px!important}
+html #af171Shop .af171-category.is-on {background:linear-gradient(110deg,#714b2e,#23243a)!important;box-shadow:inset 2px 0 #ffda9a,inset 0 1px #ffdc8c45!important}
+html #af171Shop .af4-shopSectionBody {scrollbar-gutter:stable;overscroll-behavior:contain}
+html #af171Shop .af282-daily {border:1px solid #9b7949!important;background:linear-gradient(170deg,#342b24,#111d2c 68%)!important;padding:6px!important;border-radius:10px!important;box-shadow:inset 0 1px #eed18b40}
+html #af171Shop .af282-daily header{margin:0 0 5px!important;padding:0 2px!important}
+html #af171Shop .af282-daily header b{font:700 14px/1.15 system-ui!important;color:#fff0d1}
+html #af171Shop .af282-daily header small{font-size:9px!important}
+html #af171Shop .af282-offers{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:7px!important}
+html #af171Shop .af282-offer{
+ display:grid!important;grid-template-columns:minmax(50px,42%) minmax(0,1fr)!important;grid-template-rows:minmax(49px,auto) auto!important;
+ position:relative;isolation:isolate;min-width:0;gap:4px!important;padding:5px!important;border:1px solid #aa8050!important;border-radius:8px!important;
+ background:radial-gradient(ellipse at 21% 29%,#47717a80,transparent 53%),linear-gradient(145deg,#2f3c48,#121827 77%)!important;
+ box-shadow:inset 0 1px #f8daa760,inset 0 -2px #090f18,0 3px 6px #090d1260
+}
+html #af171Shop .af282-offer:nth-child(2){background:radial-gradient(ellipse at 21% 33%,#94575690,transparent 53%),linear-gradient(145deg,#412c42,#161a2b 77%)!important}
+html #af171Shop .af282-offer:nth-child(3){background:radial-gradient(ellipse at 21% 33%,#9b75488a,transparent 54%),linear-gradient(145deg,#393647,#191b2a 77%)!important}
+html #af171Shop .af282-cardArt{grid-column:1;grid-row:1;position:relative;display:grid!important;place-items:center;width:100%!important;height:55px!important;isolation:isolate;overflow:visible!important}
+html #af171Shop .af282-cardArt::before,.af228-reward .afx-rdArt.has-img::before{content:"";position:absolute;z-index:-1;bottom:1%;left:9%;width:82%;height:22%;border-radius:50%;background:radial-gradient(ellipse,#a9905d,#443c48 51%,#121725 75%);box-shadow:0 4px 6px #090b18ad;pointer-events:none}
+html #af171Shop .af282-cardArt .af4-bust{width:100%!important;height:100%!important;background:transparent!important;border:0!important}
+html #af171Shop .af282-cardArt img{width:100%!important;height:100%!important;object-fit:contain!important;object-position:center 48%!important;filter:drop-shadow(2px 3px 3px #0a0d18)}
+html #af171Shop .af282-copy{grid-row:1;grid-column:2;align-self:center;min-width:0}
+html #af171Shop .af282-copy b{display:block;color:#fff4db!important;line-height:1.15!important;font-size:10px!important;overflow-wrap:anywhere;text-shadow:0 1px #190e10}
+html #af171Shop .af282-copy small{font-size:9px!important;color:#d2e9e3!important}
+html #af171Shop .af282-offer>button{grid-row:2;grid-column:1/-1;width:100%;min-height:34px!important;margin:0!important;padding:3px 4px!important}
+#af171Shop .af4-cosArt,#af171Shop .af4-relicArt,#af171Shop .af4-eArt{isolation:isolate;background-color:#25283b!important;box-shadow:inset 0 1px #f1ce8d42,inset 0 -12px 22px #04071350!important}
+.af228-reward .afx-rdArt.has-img{isolation:isolate;position:relative}
+.af228-reward .afx-rdArt.has-img img{filter:drop-shadow(2px 4px 4px #10121b)}
+#afxRoadInfo .af317-road-receipt{position:relative;isolation:isolate;display:flex;flex:none;align-items:center;gap:10px;overflow:hidden;
+ padding:5px 13px;margin:3px 10px;border:1px solid #a3d2a8;border-radius:8px;background:linear-gradient(105deg,#154239,#1b293e 80%);color:#ebffde;
+ box-shadow:inset 0 1px #c5ff9e46,0 3px 10px #060f1c69;animation:af317-claim-rise .38s cubic-bezier(.17,.68,.32,1) both}
+#afxRoadInfo .af317-road-receipt::after{content:"";position:absolute;z-index:1;inset:0;pointer-events:none;background:linear-gradient(112deg,transparent 36%,#f1ffbc30 50%,transparent 62%);transform:translateX(-100%);animation:af317-claim-sweep .66s ease-out .06s both}
+#afxRoadInfo .af317-road-seal{width:31px;height:31px;flex:none;display:grid;place-items:center;border-radius:50%;border:1px solid #d8ecae;
+ background:radial-gradient(at 35% 28%,#729a66,#31594b 70%);box-shadow:inset 0 1px #fbffe5b0,0 2px 4px #071d15}
+#afxRoadInfo .af317-road-seal svg{width:18px;height:18px}
+#afxRoadInfo .af317-road-receipt strong,#afxRoadInfo .af317-road-receipt small{display:block;color:inherit;line-height:1.25}
+#afxRoadInfo .af317-road-receipt strong{font-size:11px;letter-spacing:.08em}
+#afxRoadInfo .af317-road-receipt small{font-size:10px}
+@keyframes af317-claim-rise{from{transform:translateY(5px);opacity:0}to{transform:none;opacity:1}}
+@keyframes af317-claim-sweep{to{transform:translateX(100%)}}
+@media(prefers-reduced-motion:reduce){#afxRoadInfo .af317-road-receipt,#afxRoadInfo .af317-road-receipt::after{animation:none!important}}
+html #af171Shop .af282-cardArt .af4-bust{overflow:visible!important}
+html #af171Shop .af282-cardArt img{transform:translateY(-4px) scale(1.24);transform-origin:50% 85%}
+html #af171Shop .af4-cosArt>img.afp-ref-cosmetic-art{filter:drop-shadow(0 3px 5px #0009);transform:scale(1.12)}
+#afxRoadInfo .af317-reader{position:absolute!important;width:1px!important;height:1px!important;clip-path:inset(50%)!important;overflow:hidden!important;white-space:nowrap!important;margin:0!important;padding:0!important}
