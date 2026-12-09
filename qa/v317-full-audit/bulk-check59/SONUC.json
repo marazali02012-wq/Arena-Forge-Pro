@@ -1,0 +1,1028 @@
+{
+  "sha256": "062050b4000508e7c4c70ec2810befee77bd2f858d78136fafa43d203092700a",
+  "coverage_each_size": 59,
+  "runs": [
+    {
+      "width": 740,
+      "team": "ally",
+      "counts": {
+        "movement": 40,
+        "pose": 7,
+        "archer": 1,
+        "equipment": 2,
+        "ability_effect": 9
+      },
+      "cards": [
+        {
+          "m": 1,
+          "id": "af37_kilicli_asker",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release"
+          ]
+        },
+        {
+          "m": 2,
+          "id": "af37_agir_zirhli",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 3,
+          "id": "af37_orman_okcu",
+          "kind": "archer",
+          "painted_engine_steps": 44
+        },
+        {
+          "m": 4,
+          "id": "afn_sicrayan_kocbasi",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 5,
+          "id": "afn_alize_bicakli",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 6,
+          "id": "afn_bulut_dalgici",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 7,
+          "id": "afn_toprak_yarici",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 8,
+          "id": "af37_golge_suikastci",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 9,
+          "id": "af37_cuce_savasci",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 10,
+          "id": "af37_kizil_duellocu",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 11,
+          "id": "af37_dovus_ustasi",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 12,
+          "id": "af37_dovus_ustasi_ii",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 13,
+          "id": "af37_elit_kadin_savasci",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 14,
+          "id": "af37_samuray",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 15,
+          "id": "af37_ork_savasci",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 16,
+          "id": "af37_iskelet_savasci",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release"
+          ]
+        },
+        {
+          "m": 17,
+          "id": "af37_iskelet_kalkanli",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 18,
+          "id": "af37_buz_sovalyesi",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 19,
+          "id": "af37_buz_muhafizi",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 20,
+          "id": "af37_alev_muhafizi",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 21,
+          "id": "af37_altin_muhafiz",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 22,
+          "id": "afn_ayaz_kalkanlisi",
+          "kind": "pose",
+          "phases": [
+            "special",
+            "cast"
+          ]
+        },
+        {
+          "m": 23,
+          "id": "afn_kehribar_sovalye",
+          "kind": "pose",
+          "phases": [
+            "special",
+            "cast"
+          ]
+        },
+        {
+          "m": 24,
+          "id": "afn_kutup_kiricisi",
+          "kind": "pose",
+          "phases": [
+            "normal",
+            "release",
+            "special",
+            "cast"
+          ]
+        },
+        {
+          "m": 25,
+          "id": "afn_ocak_dovucusu",
+          "kind": "pose",
+          "phases": [
+            "normal",
+            "release",
+            "special",
+            "cast"
+          ]
+        },
+        {
+          "m": 26,
+          "id": "af37_tas_devi",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 27,
+          "id": "af37_kristal_golem",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 28,
+          "id": "af37_lav_golemi",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 29,
+          "id": "afn_kok_titani",
+          "kind": "pose",
+          "phases": [
+            "normal",
+            "release",
+            "special",
+            "cast"
+          ]
+        },
+        {
+          "m": 30,
+          "id": "af37_ates_elementali",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 31,
+          "id": "af37_buz_elementali",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 32,
+          "id": "af37_kesifci",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 33,
+          "id": "af37_arbaletci",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 34,
+          "id": "af37_muhendis_nisanci",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 35,
+          "id": "af37_savas_muhendisi",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 36,
+          "id": "af37_alev_silahcisi",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 37,
+          "id": "afn_el_arabali_topcu",
+          "kind": "pose",
+          "phases": [
+            "cast"
+          ]
+        },
+        {
+          "m": 38,
+          "id": "afn_donuk_mizrakci",
+          "kind": "pose",
+          "phases": [
+            "special",
+            "cast"
+          ]
+        },
+        {
+          "m": 39,
+          "id": "mage",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 40,
+          "id": "af37_mavi_buyucu",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 41,
+          "id": "af37_ates_buyucusu",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 42,
+          "id": "af37_golge_buyucusu",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 43,
+          "id": "af37_isik_sifacisi",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 44,
+          "id": "af37_nekromanci",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 45,
+          "id": "af37_ruh_cagirici",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 46,
+          "id": "af37_zehirci",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 47,
+          "id": "af37_orman_ruhu",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 48,
+          "id": "af37_golge_avcisi",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 49,
+          "id": "afn_firtina_baglayici",
+          "kind": "ability_effect",
+          "painted_engine_steps": 20
+        },
+        {
+          "m": 50,
+          "id": "afn_buz_zurnacisi",
+          "kind": "ability_effect",
+          "painted_engine_steps": 37
+        },
+        {
+          "m": 51,
+          "id": "afn_kar_fenercisi",
+          "kind": "ability_effect",
+          "painted_engine_steps": 35
+        },
+        {
+          "m": 52,
+          "id": "afn_kapi_ustasi",
+          "kind": "ability_effect",
+          "painted_engine_steps": 37
+        },
+        {
+          "m": 53,
+          "id": "afn_kiragi_dokuyucusu",
+          "kind": "ability_effect",
+          "painted_engine_steps": 36
+        },
+        {
+          "m": 54,
+          "id": "afn_kirik_kuklaci",
+          "kind": "ability_effect",
+          "painted_engine_steps": 17
+        },
+        {
+          "m": 55,
+          "id": "afn_kirik_saat_efendisi",
+          "kind": "ability_effect",
+          "painted_engine_steps": 74
+        },
+        {
+          "m": 56,
+          "id": "afn_mantar_davulcusu",
+          "kind": "equipment",
+          "painted_engine_steps": 17
+        },
+        {
+          "m": 57,
+          "id": "afn_sedef_pervane",
+          "kind": "equipment",
+          "painted_engine_steps": 12
+        },
+        {
+          "m": 58,
+          "id": "afn_gece_yirticisi",
+          "kind": "ability_effect",
+          "painted_engine_steps": 49
+        },
+        {
+          "m": 59,
+          "id": "afn_zincir_kiran",
+          "kind": "ability_effect",
+          "painted_engine_steps": 23
+        }
+      ]
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "counts": {
+        "movement": 40,
+        "pose": 7,
+        "archer": 1,
+        "equipment": 2,
+        "ability_effect": 9
+      },
+      "cards": [
+        {
+          "m": 1,
+          "id": "af37_kilicli_asker",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release"
+          ]
+        },
+        {
+          "m": 2,
+          "id": "af37_agir_zirhli",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 3,
+          "id": "af37_orman_okcu",
+          "kind": "archer",
+          "painted_engine_steps": 44
+        },
+        {
+          "m": 4,
+          "id": "afn_sicrayan_kocbasi",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 5,
+          "id": "afn_alize_bicakli",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 6,
+          "id": "afn_bulut_dalgici",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 7,
+          "id": "afn_toprak_yarici",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 8,
+          "id": "af37_golge_suikastci",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 9,
+          "id": "af37_cuce_savasci",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 10,
+          "id": "af37_kizil_duellocu",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 11,
+          "id": "af37_dovus_ustasi",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 12,
+          "id": "af37_dovus_ustasi_ii",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 13,
+          "id": "af37_elit_kadin_savasci",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 14,
+          "id": "af37_samuray",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 15,
+          "id": "af37_ork_savasci",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 16,
+          "id": "af37_iskelet_savasci",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release"
+          ]
+        },
+        {
+          "m": 17,
+          "id": "af37_iskelet_kalkanli",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 18,
+          "id": "af37_buz_sovalyesi",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 19,
+          "id": "af37_buz_muhafizi",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 20,
+          "id": "af37_alev_muhafizi",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 21,
+          "id": "af37_altin_muhafiz",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 22,
+          "id": "afn_ayaz_kalkanlisi",
+          "kind": "pose",
+          "phases": [
+            "special",
+            "cast"
+          ]
+        },
+        {
+          "m": 23,
+          "id": "afn_kehribar_sovalye",
+          "kind": "pose",
+          "phases": [
+            "special",
+            "cast"
+          ]
+        },
+        {
+          "m": 24,
+          "id": "afn_kutup_kiricisi",
+          "kind": "pose",
+          "phases": [
+            "normal",
+            "release",
+            "special",
+            "cast"
+          ]
+        },
+        {
+          "m": 25,
+          "id": "afn_ocak_dovucusu",
+          "kind": "pose",
+          "phases": [
+            "normal",
+            "release",
+            "special",
+            "cast"
+          ]
+        },
+        {
+          "m": 26,
+          "id": "af37_tas_devi",
+          "kind": "movement",
+          "phases": [
+            "normal",
+            "release",
+            "special"
+          ]
+        },
+        {
+          "m": 27,
+          "id": "af37_kristal_golem",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 28,
+          "id": "af37_lav_golemi",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 29,
+          "id": "afn_kok_titani",
+          "kind": "pose",
+          "phases": [
+            "normal",
+            "release",
+            "special",
+            "cast"
+          ]
+        },
+        {
+          "m": 30,
+          "id": "af37_ates_elementali",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 31,
+          "id": "af37_buz_elementali",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 32,
+          "id": "af37_kesifci",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 33,
+          "id": "af37_arbaletci",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 34,
+          "id": "af37_muhendis_nisanci",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 35,
+          "id": "af37_savas_muhendisi",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 36,
+          "id": "af37_alev_silahcisi",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 37,
+          "id": "afn_el_arabali_topcu",
+          "kind": "pose",
+          "phases": [
+            "cast"
+          ]
+        },
+        {
+          "m": 38,
+          "id": "afn_donuk_mizrakci",
+          "kind": "pose",
+          "phases": [
+            "special",
+            "cast"
+          ]
+        },
+        {
+          "m": 39,
+          "id": "mage",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 40,
+          "id": "af37_mavi_buyucu",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 41,
+          "id": "af37_ates_buyucusu",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 42,
+          "id": "af37_golge_buyucusu",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 43,
+          "id": "af37_isik_sifacisi",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 44,
+          "id": "af37_nekromanci",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 45,
+          "id": "af37_ruh_cagirici",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 46,
+          "id": "af37_zehirci",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 47,
+          "id": "af37_orman_ruhu",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 48,
+          "id": "af37_golge_avcisi",
+          "kind": "movement",
+          "phases": [
+            "special"
+          ]
+        },
+        {
+          "m": 49,
+          "id": "afn_firtina_baglayici",
+          "kind": "ability_effect",
+          "painted_engine_steps": 20
+        },
+        {
+          "m": 50,
+          "id": "afn_buz_zurnacisi",
+          "kind": "ability_effect",
+          "painted_engine_steps": 37
+        },
+        {
+          "m": 51,
+          "id": "afn_kar_fenercisi",
+          "kind": "ability_effect",
+          "painted_engine_steps": 35
+        },
+        {
+          "m": 52,
+          "id": "afn_kapi_ustasi",
+          "kind": "ability_effect",
+          "painted_engine_steps": 37
+        },
+        {
+          "m": 53,
+          "id": "afn_kiragi_dokuyucusu",
+          "kind": "ability_effect",
+          "painted_engine_steps": 36
+        },
+        {
+          "m": 54,
+          "id": "afn_kirik_kuklaci",
+          "kind": "ability_effect",
+          "painted_engine_steps": 17
+        },
+        {
+          "m": 55,
+          "id": "afn_kirik_saat_efendisi",
+          "kind": "ability_effect",
+          "painted_engine_steps": 74
+        },
+        {
+          "m": 56,
+          "id": "afn_mantar_davulcusu",
+          "kind": "equipment",
+          "painted_engine_steps": 17
+        },
+        {
+          "m": 57,
+          "id": "afn_sedef_pervane",
+          "kind": "equipment",
+          "painted_engine_steps": 12
+        },
+        {
+          "m": 58,
+          "id": "afn_gece_yirticisi",
+          "kind": "ability_effect",
+          "painted_engine_steps": 49
+        },
+        {
+          "m": 59,
+          "id": "afn_zincir_kiran",
+          "kind": "ability_effect",
+          "painted_engine_steps": 23
+        }
+      ]
+    }
+  ]
+}
