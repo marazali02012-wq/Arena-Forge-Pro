@@ -1,0 +1,333 @@
+{
+  "sha256": "12507864a9495000efebb4b96c3924af2e36dc51fd62e0639a4dafb5f13927fc",
+  "viewport": [
+    800,
+    360
+  ],
+  "environment": "headless Linux Chromium; localhost only",
+  "errors": [],
+  "renderer_unchanged": true,
+  "measurements": [
+    {
+      "stage": "home",
+      "rss_kib": 608112,
+      "pss_kib": {
+        "Pss": 558688,
+        "Pss_Anon": 410376,
+        "Pss_File": 62279,
+        "Pss_Shmem": 86032
+      },
+      "js_heap_bytes": 75489632,
+      "embedder_bytes": 39144576,
+      "backing_storage_bytes": 170678687,
+      "atlas_bytes": 0,
+      "dom": {
+        "documents": 2,
+        "nodes": 10812,
+        "jsEventListeners": 738
+      }
+    },
+    {
+      "stage": "match-1-end",
+      "rss_kib": 808856,
+      "pss_kib": {
+        "Pss": 756611,
+        "Pss_Anon": 535840,
+        "Pss_File": 64008,
+        "Pss_Shmem": 156762
+      },
+      "js_heap_bytes": 69223872,
+      "embedder_bytes": 23484912,
+      "backing_storage_bytes": 267302332,
+      "atlas_bytes": 4941056,
+      "dom": {
+        "documents": 1,
+        "nodes": 8636,
+        "jsEventListeners": 801
+      }
+    },
+    {
+      "stage": "match-2-end",
+      "rss_kib": 806052,
+      "pss_kib": {
+        "Pss": 753805,
+        "Pss_Anon": 529322,
+        "Pss_File": 62690,
+        "Pss_Shmem": 161792
+      },
+      "js_heap_bytes": 70009456,
+      "embedder_bytes": 28258056,
+      "backing_storage_bytes": 155578981,
+      "atlas_bytes": 4941056,
+      "dom": {
+        "documents": 1,
+        "nodes": 8718,
+        "jsEventListeners": 805
+      }
+    },
+    {
+      "stage": "match-3-end",
+      "rss_kib": 817884,
+      "pss_kib": {
+        "Pss": 765215,
+        "Pss_Anon": 538738,
+        "Pss_File": 61885,
+        "Pss_Shmem": 164592
+      },
+      "js_heap_bytes": 69724636,
+      "embedder_bytes": 27796048,
+      "backing_storage_bytes": 155322032,
+      "atlas_bytes": 4941056,
+      "dom": {
+        "documents": 1,
+        "nodes": 8726,
+        "jsEventListeners": 814
+      }
+    },
+    {
+      "stage": "match-4-end",
+      "rss_kib": 849296,
+      "pss_kib": {
+        "Pss": 795208,
+        "Pss_Anon": 552382,
+        "Pss_File": 62117,
+        "Pss_Shmem": 180708
+      },
+      "js_heap_bytes": 70478892,
+      "embedder_bytes": 28506248,
+      "backing_storage_bytes": 155765697,
+      "atlas_bytes": 5250944,
+      "dom": {
+        "documents": 1,
+        "nodes": 8741,
+        "jsEventListeners": 819
+      }
+    },
+    {
+      "stage": "idle_before_gc",
+      "rss_kib": 843520,
+      "pss_kib": {
+        "Pss": 791448,
+        "Pss_Anon": 550766,
+        "Pss_File": 62117,
+        "Pss_Shmem": 178564
+      },
+      "js_heap_bytes": 74985636,
+      "embedder_bytes": 55028104,
+      "backing_storage_bytes": 155766009,
+      "atlas_bytes": 5250944,
+      "dom": {
+        "documents": 1,
+        "nodes": 8771,
+        "jsEventListeners": 819
+      }
+    },
+    {
+      "stage": "after_final_gc",
+      "rss_kib": 706448,
+      "pss_kib": {
+        "Pss": 654376,
+        "Pss_Anon": 413690,
+        "Pss_File": 62121,
+        "Pss_Shmem": 178564
+      },
+      "js_heap_bytes": 68954028,
+      "embedder_bytes": 19939512,
+      "backing_storage_bytes": 154049534,
+      "atlas_bytes": 5250944,
+      "dom": {
+        "documents": 1,
+        "nodes": 8651,
+        "jsEventListeners": 819
+      }
+    },
+    {
+      "stage": "after_artificial_pressure",
+      "rss_kib": 559100,
+      "pss_kib": {
+        "Pss": 507117,
+        "Pss_Anon": 436406,
+        "Pss_File": 62050,
+        "Pss_Shmem": 8660
+      },
+      "js_heap_bytes": 68933816,
+      "embedder_bytes": 19819632,
+      "backing_storage_bytes": 154049539,
+      "atlas_bytes": 5250944,
+      "dom": {
+        "documents": 1,
+        "nodes": 8651,
+        "jsEventListeners": 819
+      }
+    }
+  ],
+  "matches": [
+    {
+      "match": 1,
+      "before": {
+        "floor": 1,
+        "cups": 0,
+        "credits": 250
+      },
+      "after": {
+        "floor": 2,
+        "cups": 0,
+        "credits": 494
+      },
+      "drags": 12,
+      "frames": {
+        "n": 2602,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 50,
+        "over_50ms": 13,
+        "over_250ms": 0,
+        "over_1000ms": 0
+      },
+      "replay": [
+        {
+          "pool": {
+            "bytes": 4941056,
+            "peak": 4941056,
+            "pending": 0,
+            "evictions": 0,
+            "ready": 4,
+            "limit": 6000000
+          },
+          "playing": false
+        },
+        {
+          "pool": {
+            "bytes": 0,
+            "peak": 4941056,
+            "pending": 0,
+            "evictions": 0,
+            "ready": 0,
+            "limit": 6000000
+          },
+          "playing": false,
+          "called": true
+        }
+      ]
+    },
+    {
+      "match": 2,
+      "before": {
+        "floor": 2,
+        "cups": 0,
+        "credits": 494
+      },
+      "after": {
+        "floor": 3,
+        "cups": 0,
+        "credits": 642
+      },
+      "drags": 10,
+      "frames": {
+        "n": 2081,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 50,
+        "over_50ms": 9,
+        "over_250ms": 0,
+        "over_1000ms": 0
+      },
+      "replay": [
+        {
+          "pool": {
+            "bytes": 4941056,
+            "peak": 4941056,
+            "pending": 0,
+            "evictions": 0,
+            "ready": 4,
+            "limit": 6000000
+          },
+          "playing": false
+        },
+        {
+          "pool": {
+            "bytes": 0,
+            "peak": 4941056,
+            "pending": 0,
+            "evictions": 0,
+            "ready": 0,
+            "limit": 6000000
+          },
+          "playing": false,
+          "called": true
+        }
+      ]
+    },
+    {
+      "match": 3,
+      "before": {
+        "floor": 3,
+        "cups": 0,
+        "credits": 642
+      },
+      "after": {
+        "floor": 4,
+        "cups": 0,
+        "credits": 944
+      },
+      "drags": 11,
+      "frames": {
+        "n": 2471,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 33.4,
+        "over_50ms": 7,
+        "over_250ms": 0,
+        "over_1000ms": 0
+      },
+      "replay": [
+        {
+          "pool": {
+            "bytes": 4941056,
+            "peak": 4941056,
+            "pending": 0,
+            "evictions": 0,
+            "ready": 4,
+            "limit": 6000000
+          },
+          "playing": false
+        },
+        {
+          "pool": {
+            "bytes": 0,
+            "peak": 4941056,
+            "pending": 0,
+            "evictions": 0,
+            "ready": 0,
+            "limit": 6000000
+          },
+          "playing": false,
+          "called": true
+        }
+      ]
+    },
+    {
+      "match": 4,
+      "before": {
+        "floor": 4,
+        "cups": 0,
+        "credits": 944
+      },
+      "after": {
+        "floor": 5,
+        "cups": 0,
+        "credits": 1100
+      },
+      "drags": 13,
+      "frames": {
+        "n": 2714,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 50,
+        "over_50ms": 15,
+        "over_250ms": 0,
+        "over_1000ms": 0
+      }
+    }
+  ]
+}
