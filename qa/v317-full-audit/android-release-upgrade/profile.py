@@ -20,6 +20,8 @@ def summarize(raw):
 if __name__=='__main__':
     import plyvel
     with plyvel.DB(sys.argv[1],create_if_missing=False) as db:
-        values=[v for k,v in db if k.endswith(KEY) and k.startswith(b'_file://')]
-        assert len(values)==1, f'found {len(values)} matching file-origin V19 records'
-    Path(sys.argv[2]).write_text(json.dumps(summarize(values[0]),indent=2)+'\n')
+        values=[(k,v) for k,v in db if k.endswith(KEY) and (k.startswith(b'_https://appassets.androidplatform.net\x00') or k.startswith(b'_file://\x00'))]
+        assert len(values)==1, f'found {len(values)} matching local V19 records'
+    key,raw=values[0]
+    origin='appassets' if key.startswith(b'_https:') else 'file'
+    Path(sys.argv[2]).write_text(json.dumps({**summarize(raw),'origin':origin},indent=2)+'\n')
