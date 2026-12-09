@@ -1,0 +1,7 @@
+# V317 · doğal ilk maç sandığı, tek hak ve yeniden açılış
+
+- Exact oyun HTML SHA256 `591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b`. İki ayrı yeni misafir, ağsız Chromium, 740×360 ve 800×360; eğitim maçı normal kart sürükleme ile kazanıldı. Oyuncu verisi, süre ve oyun kaynağı elle yazılmadı. Her hesapta 300 kredi, 50 TP, 1 zafer ve 1 Basit Sandık.
+- İlk koşuda sonuçtan çıkan ekran Kupa Yolu idi; tam isimli Sandıklar test seçicisi yanlış ekranda arandı. Sonra gerçek maçtan gelen aynı kalıcı profiller ana üste yeniden açıldı; Sandıklar ve Sandığı Aç düğmeleri gerçek dokunuşla kullanıldı.
+- Düzeltme: kayıttaki `readyAt - startedAt` 59 dakika fakat **ilk eğitim sandığı hazır veriliyor**. Aynı HTML'in rehber kodu `startedAt = now - 3600000`, `readyAt = now - 60000` yazar. Profil yeniden açıldığında iki gerçek yuvada Sandığı Aç görünür ve son süre sırasıyla yaklaşık 117 ve 116 saniye önce geçmişti. Bu testte bir saat beklenmedi. Normal maç sandığının dolmamış süresi ve erken dokunma kapsam dışı.
+- Her kullanıcı **tam +75 kredi ve 1 kart sonucu** aldı. 740 örneğinde yeni Kaşifçi; 800 örneğinde Kılıçlı Asker parçası. Kredi 300→375, açılan sandık 0→1, yuva 1→0, maç ve TP aynı. İki ayrı yeniden açılışta 375 kredi ve sıfır dolu yuva değişmedi; ikinci ödül yok. Sayfa hatası yok. İki gerçek ödül ekranı gözle kontrol edildi.
+- Yalnız ilk eğitim sandığı ve bu exact Chromium adayı. Diğer sandıklar, normal bekleme, fiziksel Android, canlı ve Play açık; oyun kaynakları ve yayın değiştirilmedi.
