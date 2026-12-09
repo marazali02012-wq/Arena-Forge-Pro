@@ -34,10 +34,11 @@ jobs:
           set -euo pipefail
           staging="$RUNNER_TEMP/v317-current-verified"
           mkdir -p "$staging" release-evidence
-          gh run download 48419480323 -R "$GITHUB_REPOSITORY" -n v317-auth-session-guard-source-not-release --dir "$staging"
-          printf '2ca5562d8f7bfb1267ef8dd1e0679f8030b6b09a424deb68c19b9d4c0dd08eac  %s\n' "$staging/index.html" | sha256sum -c -
+          gh run download 48420813720 -R "$GITHUB_REPOSITORY" -n v317-guild-auth-guard-source-not-release --dir "$staging"
+          printf '7923f4fc81b403ca9c4ff3919cd4cce167cc4bad717ccbca5a1e766469909556  %s\n' "$staging/index.html" | sha256sum -c -
           AFP_HTML="$staging/index.html" node --test qa/v317-full-audit/auth-session-guard/check.cjs | tee release-evidence/session.txt
           AFP_HTML="$staging/index.html" node --test qa/v317-full-audit/auth-body-timeout/check.cjs | tee release-evidence/auth.txt
+          AFP_HTML="$staging/index.html" node --test qa/v317-full-audit/guild-auth-guard/check.cjs | tee release-evidence/guild-auth.txt
           python3 - "$staging/index.html" <<'PY'
           import sys
           from pathlib import Path
@@ -106,7 +107,7 @@ jobs:
               assert not any(re.match(r'^META-INF/(?:[^/]+\.(?:SF|RSA|DSA|EC)|SIG-.*)$',n,re.I) for n in names)
               libs=[n for n in names if re.search(r'/(?:lib|jni)/.*\.so$',n)]
               html=hashlib.sha256(z.read(path)).hexdigest()
-              assert html==sha(pathlib.Path('app/src/main/assets/www/index.html'))=='2ca5562d8f7bfb1267ef8dd1e0679f8030b6b09a424deb68c19b9d4c0dd08eac'
+              assert html==sha(pathlib.Path('app/src/main/assets/www/index.html'))=='7923f4fc81b403ca9c4ff3919cd4cce167cc4bad717ccbca5a1e766469909556'
           report={'candidate_only':True,'version_code_reservation':'not checked in Play','aab_sha256':sha(bundle),'bytes':bundle.stat().st_size,'html_sha256':html,'package':m.get('package'),'version_code':317,'min_sdk':24,'target_sdk':36,'unsigned':True,'native_libs':libs,'play_upload':False}
           (out/'package.json').write_text(json.dumps(report,indent=2)+'\n')
           print(json.dumps(report))
