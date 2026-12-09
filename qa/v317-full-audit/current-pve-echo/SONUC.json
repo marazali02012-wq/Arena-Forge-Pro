@@ -1,0 +1,62 @@
+[
+  {
+    "width": 740,
+    "waves": [
+      {
+        "label": "1. DALGA TEM\u0130ZLEND\u0130",
+        "hp_before": 39819,
+        "units_before": 3,
+        "hp_after": 39819,
+        "units_after": 3
+      },
+      {
+        "label": "2. DALGA TEM\u0130ZLEND\u0130",
+        "hp_before": 9831,
+        "units_before": 6,
+        "hp_after": 9831,
+        "units_after": 6
+      },
+      {
+        "label": "3. DALGA TEM\u0130ZLEND\u0130",
+        "hp_before": 8998,
+        "units_before": 5,
+        "hp_after": 8998,
+        "units_after": 5
+      }
+    ],
+    "coins": 38,
+    "essence": 2,
+    "stage": 2,
+    "stable": true
+  },
+  {
+    "width": 800,
+    "waves": [
+      {
+        "label": "1. DALGA TEM\u0130ZLEND\u0130",
+        "hp_before": 39819,
+        "units_before": 4,
+        "hp_after": 39819,
+        "units_after": 4
+      },
+      {
+        "label": "2. DALGA TEM\u0130ZLEND\u0130",
+        "hp_before": 31489,
+        "units_before": 4,
+        "hp_after": 31489,
+        "units_after": 4
+      },
+      {
+        "label": "3. DALGA TEM\u0130ZLEND\u0130",
+        "hp_before": 30009,
+        "units_before": 3,
+        "hp_after": 30009,
+        "units_after": 3
+      }
+    ],
+    "coins": 38,
+    "essence": 2,
+    "stage": 2,
+    "stable": true
+  }
+]
