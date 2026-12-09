@@ -1,4 +1,4 @@
-name: V317 untouched rarity visual baseline
+name: V317 rarity before and after visual acceptance
 on:
   push:
     branches: ['recovery/v317-full-audit']
@@ -7,33 +7,51 @@ permissions:
   actions: read
   contents: read
 jobs:
-  baseline:
+  visual:
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 18
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Reconstruct exact current HTML without a rarity patch
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Rebuild exact current HTML and apply reversible presentation-only patch
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          mkdir -p base candidate evidence
+          mkdir -p base original candidate evidence
           gh run download 48429547135 -R "$GITHUB_REPOSITORY" -n v317-kolosus-objective-hud-source-not-release --dir base
-          printf '2c34f00eead11d8d336989edd51d495b4e16d5e59dde19dff7f1893d9774d3b5  base/index.html\n' | sha256sum -c -
-          python3 qa/v317-full-audit/kolosus-seat-deck/patch.py base/index.html candidate/index.html
-          printf '3757dd8d602c097695e09a09219d169829a89a05665a2f6109e5ecd248ad1028  candidate/index.html\n' | sha256sum -c -
-      - name: Inspect actual game screens and selection gestures
+          printf '2c34f00eead11d8d336989edd51d495b4e16d5e59dde19dff7f1893d9774d3b5  %s\n' base/index.html | sha256sum -c -
+          python3 qa/v317-full-audit/kolosus-seat-deck/patch.py base/index.html original/index.html
+          printf '3757dd8d602c097695e09a09219d169829a89a05665a2f6109e5ecd248ad1028  %s\n' original/index.html | sha256sum -c -
+          qa=qa/v317-full-audit/rarity-audit
+          AFP_HTML="$PWD/original/index.html" AFP_REPORT="$PWD/evidence/catalog.json" node --test "$qa/check.cjs" | tee evidence/source-audit.txt
+          if AFP_BASE="$PWD/original/index.html" AFP_HTML="$PWD/original/index.html" node --test "$qa/visual-check.cjs" > evidence/red.txt 2>&1; then exit 1; fi
+          grep -Fx '# fail 4' evidence/red.txt
+          python3 "$qa/patch.py" original/index.html candidate/index.html
+          printf 'a7fdae97556be7ac9c592bb3980f68471e61dc9d9b082de16b1eb7a6664c987f  %s\n' candidate/index.html | sha256sum -c -
+          AFP_BASE="$PWD/original/index.html" AFP_HTML="$PWD/candidate/index.html" node --test "$qa/visual-check.cjs" | tee evidence/green.txt
+          grep -Fx '# pass 5' evidence/green.txt
+      - name: Real original and patched guest screens at 740 and 800
         run: |
           set -euo pipefail
           python3 -m pip install playwright==1.56.0
           python3 -m playwright install --with-deps chromium
           export CHROMIUM="$(python3 -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); print(p.chromium.executable_path); p.stop()')"
-          python3 qa/v317-full-audit/rarity-audit/baseline.py candidate/index.html evidence | tee evidence/run.log
+          python3 qa/v317-full-audit/rarity-audit/baseline.py original/index.html evidence/before
+          python3 qa/v317-full-audit/rarity-audit/baseline.py candidate/index.html evidence/after a7fdae97556be7ac9c592bb3980f68471e61dc9d9b082de16b1eb7a6664c987f
+          (cd candidate && sha256sum index.html > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v317-rarity-visual-source-not-release
+          path: candidate/
+          retention-days: 14
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: v317-rarity-baseline-evidence
+          name: v317-rarity-before-after-evidence
           path: evidence/
           retention-days: 14
