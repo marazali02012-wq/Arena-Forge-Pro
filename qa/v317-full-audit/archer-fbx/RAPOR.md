@@ -1,0 +1,9 @@
+# Orman Okçusu · V310 FBX paketinden V317 normal atış
+
+- Taban: recovery/v317-full-audit exact HTML 94775b0a6c0761c29b3c69c92c6bd3624984ae724abac1a9c48945320ab9302f.
+- Kaynak: [Eski M03 kaydı](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/228d032538938460a4bc9d321f2f8081afe55c32/qa/v310/m03-fbx-bow/REPORT.md), KayKit CC0 `Shoot(2h)Bow.fbx` kaynak hash'i b02f8ddb094da36c458b23cba89ab9c4ee796153c1e8bf2eb89ade22333a3184, 15 özgün örnek ve kaynak salış karesi 14. Bu oturumda arşivdeki `bow-keys.json` aynen kullanıldı; ham FBX yeniden örneklenmedi. Oyuna model veya yeni 3D/WebGL bağımlılığı eklenmedi.
+- 2D çizim, renk ve ölçek değişmedi. Gövde, kollar ve yay mevcut görselden eklem ağırlıklarına göre bir defa ayrılır; eklem hareketi gerçek normal atışın hazırlık ve salışına bağlanır. Arka el gererken diğer el yayı tutar. V1'de yay önkolla fazla eğiliyordu; ayrı el/silah katmanına alındı. Var olan FBX yaması bütünüyle birleştirilmedi. Kaynak, yalnız normal atışta kullanıldı; yürüyüş, hasar tepkisi, Donduran Ok, diğer kartlar ve oyun dengesi değişmedi.
+- RED: mevcut adayda gerçek ok ve isabet var, fakat testte arşiv bilek hareketini çizen Canvas karesi yoktu.
+- GREEN: 740×360 mavi ve 800×360 kırmızı, 110'ar kontrollü gerçek motor adımı. Sayısal sonuçlar ayrı. Yay elinin koordinatı ile okun çizim başlangıcı eşleşir. Başlangıç, uçuş, isabet, konum, can, oyun adımları ve ayak konumu baseline ile karşılaştırıldı.
+- Test düzeni kontrollü yerel Chromium/Canvas. Cihaz GPU sürücüsü, doğal maç, özel saldırı, gerçek mobil FPS ve Play testi değildir. Video gerçek oynatılan motorun aynı kontrollü senaryosundan yakın plan, 9 fps yavaşlatılmıştır. Başka minyonlara uygulanmış sayılmaz.
+- Yeniden üretim: `python apply.py TABAN.html ADAY.html`. Geri dönüş: bu tek yamayı uygulamadan aynı SHA256 tabanı kullan. Ana dal, Play ve canlı değişmedi.

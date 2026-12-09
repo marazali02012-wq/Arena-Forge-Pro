@@ -1,0 +1,26 @@
+{
+  "base": "94775b0a6c0761c29b3c69c92c6bd3624984ae724abac1a9c48945320ab9302f",
+  "candidate": "0b3bc33d94dbcb749070bba11bacf2922ee515d60afbb48d057b5cd6e2d204b1",
+  "cases": [
+    {
+      "width": 740,
+      "team": "ally",
+      "real_releases": 4,
+      "max_origin_error_css_px": 0.0,
+      "fbx_painted": 44,
+      "hits": 4,
+      "enemy_hp": 9932,
+      "steps": 110
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "real_releases": 4,
+      "max_origin_error_css_px": 0.0,
+      "fbx_painted": 44,
+      "hits": 4,
+      "enemy_hp": 9932,
+      "steps": 110
+    }
+  ]
+}
