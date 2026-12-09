@@ -1,0 +1,48 @@
+[
+  {
+    "width": 740,
+    "team": "ally",
+    "hit_frame": 217,
+    "hit_delta": 19,
+    "source_pose": [
+      "strike",
+      4,
+      75.39840000000001,
+      337.7265280000012,
+      152.42861390000002,
+      1
+    ],
+    "exact_trace_same": true,
+    "walk_crop_same": true
+  },
+  {
+    "width": 800,
+    "team": "enemy",
+    "hit_frame": 217,
+    "hit_delta": 19,
+    "source_pose": [
+      "strike",
+      4,
+      75.39840000000001,
+      434.8902400000015,
+      152.5407611,
+      -1
+    ],
+    "exact_trace_same": true,
+    "walk_crop_same": true
+  },
+  {
+    "width": 800,
+    "team": "ally",
+    "exact_trace_same": true,
+    "hit_frame": 217,
+    "hit_delta": 19
+  },
+  {
+    "width": 740,
+    "team": "enemy",
+    "exact_trace_same": true,
+    "hit_frame": 217,
+    "hit_delta": 19
+  }
+]

@@ -1,0 +1,740 @@
+{
+  "Ork-UAL.fbx": {
+    "samples": 145,
+    "bones": 23,
+    "meshes": [
+      [
+        "Kilic_Agiz",
+        9
+      ],
+      [
+        "Kilic_Balcak",
+        6
+      ],
+      [
+        "Kilic_Kabza",
+        6
+      ],
+      [
+        "Kilic_Kabza_Basi",
+        6
+      ],
+      [
+        "Ork_Renkli_Mesh",
+        18000
+      ]
+    ],
+    "actions": {
+      "Ork_Rig|Ork_Rig|Ork_Air": {
+        "n": 17,
+        "ground_z": [
+          0.12999974191188812,
+          0.1999845802783966
+        ],
+        "peak": {
+          "frame": 54,
+          "idle_relative_p99": 1.6441487014281797,
+          "edge_over_double_vs_idle": 138,
+          "regions": {
+            "Thigh.L": 12,
+            "Pelvis": 9,
+            "Chest": 5,
+            "Clavicle.L": 36,
+            "UpperArm.L": 20,
+            "Thigh.R": 1,
+            "Forearm.L": 10,
+            "Hand.L": 12,
+            "Clavicle.R": 25,
+            "UpperArm.R": 24,
+            "Forearm.R": 27,
+            "Foot.R": 2,
+            "Neck": 1,
+            "Hand.R": 16
+          },
+          "ground_min_z": 0.155768483877182,
+          "p99_stretch": 1.4600146450208342,
+          "max_stretch": 6.836834396538819,
+          "single_edge_above_2x": 51
+        }
+      },
+      "Ork_Rig|Ork_Rig|Ork_Block": {
+        "n": 17,
+        "ground_z": [
+          1.0609676337480778e-07,
+          2.630151527682756e-07
+        ],
+        "peak": {
+          "frame": 8,
+          "idle_relative_p99": 1.872561001388336,
+          "edge_over_double_vs_idle": 207,
+          "regions": {
+            "Thigh.L": 14,
+            "Pelvis": 22,
+            "Spine": 2,
+            "Thigh.R": 7,
+            "Chest": 34,
+            "Clavicle.L": 64,
+            "UpperArm.L": 14,
+            "Forearm.L": 16,
+            "Hand.L": 22,
+            "Clavicle.R": 27,
+            "UpperArm.R": 12,
+            "Neck": 15,
+            "Forearm.R": 25,
+            "Hand.R": 9
+          },
+          "ground_min_z": 2.2020586243343132e-07,
+          "p99_stretch": 1.9870405612392938,
+          "max_stretch": 7.888213357953024,
+          "single_edge_above_2x": 262
+        }
+      },
+      "Ork_Rig|Ork_Rig|Ork_Death": {
+        "n": 17,
+        "ground_z": [
+          -3.1759316954094174e-08,
+          0.00398101843893528
+        ],
+        "peak": {
+          "frame": 30,
+          "idle_relative_p99": 2.083947045694102,
+          "edge_over_double_vs_idle": 304,
+          "regions": {
+            "Shin.L": 14,
+            "Thigh.L": 6,
+            "Pelvis": 56,
+            "Spine": 28,
+            "Foot.L": 2,
+            "Thigh.R": 34,
+            "Chest": 13,
+            "Clavicle.L": 52,
+            "UpperArm.L": 38,
+            "Neck": 15,
+            "Forearm.L": 28,
+            "Hand.L": 12,
+            "Clavicle.R": 34,
+            "UpperArm.R": 33,
+            "Head": 4,
+            "Forearm.R": 32,
+            "Foot.R": 2,
+            "Hand.R": 16
+          },
+          "ground_min_z": 1.280422736726905e-07,
+          "p99_stretch": 1.7706069038352064,
+          "max_stretch": 11.719110996982971,
+          "single_edge_above_2x": 165
+        }
+      },
+      "Ork_Rig|Ork_Rig|Ork_Hurt": {
+        "n": 9,
+        "ground_z": [
+          2.0460134919630946e-07,
+          3.4022832551272586e-07
+        ],
+        "peak": {
+          "frame": 1,
+          "idle_relative_p99": 1.5587919304021358,
+          "edge_over_double_vs_idle": 84,
+          "regions": {
+            "Thigh.L": 6,
+            "Shin.L": 1,
+            "Pelvis": 33,
+            "Spine": 13,
+            "Thigh.R": 14,
+            "Clavicle.L": 5,
+            "Chest": 1,
+            "UpperArm.L": 3,
+            "Forearm.L": 3,
+            "Clavicle.R": 4,
+            "UpperArm.R": 2,
+            "Hand.L": 5,
+            "Shin.R": 3,
+            "Forearm.R": 11,
+            "Hand.R": 10
+          },
+          "ground_min_z": 2.563893986007315e-07,
+          "p99_stretch": 1.686504092716041,
+          "max_stretch": 5.242454122371694,
+          "single_edge_above_2x": 121
+        }
+      },
+      "Ork_Rig|Ork_Rig|Ork_Idle": {
+        "n": 17,
+        "ground_z": [
+          9.732702466180854e-08,
+          2.8017490194542916e-07
+        ],
+        "peak": {
+          "frame": 11,
+          "idle_relative_p99": 1.0570528437828903,
+          "edge_over_double_vs_idle": 0,
+          "regions": {},
+          "ground_min_z": 9.732702466180854e-08,
+          "p99_stretch": 1.8479768549146445,
+          "max_stretch": 6.045741285778218,
+          "single_edge_above_2x": 197
+        }
+      },
+      "Ork_Rig|Ork_Rig|Ork_Jump": {
+        "n": 17,
+        "ground_z": [
+          2.241850154405256e-07,
+          0.12999986112117767
+        ],
+        "peak": {
+          "frame": 8,
+          "idle_relative_p99": 1.6652533574103578,
+          "edge_over_double_vs_idle": 142,
+          "regions": {
+            "Thigh.L": 13,
+            "Shin.L": 1,
+            "Pelvis": 10,
+            "Thigh.R": 7,
+            "Chest": 2,
+            "Clavicle.L": 28,
+            "UpperArm.L": 18,
+            "Forearm.L": 11,
+            "Hand.L": 12,
+            "Clavicle.R": 26,
+            "UpperArm.R": 25,
+            "Neck": 1,
+            "Forearm.R": 31,
+            "Foot.R": 1,
+            "Shin.R": 1,
+            "Hand.R": 16
+          },
+          "ground_min_z": 0.02959759347140789,
+          "p99_stretch": 1.5806655440421882,
+          "max_stretch": 8.182164038320577,
+          "single_edge_above_2x": 97
+        }
+      },
+      "Ork_Rig|Ork_Rig|Ork_Land": {
+        "n": 17,
+        "ground_z": [
+          8.491110747854691e-08,
+          0.12999998033046722
+        ],
+        "peak": {
+          "frame": 7,
+          "idle_relative_p99": 1.699215111028569,
+          "edge_over_double_vs_idle": 173,
+          "regions": {
+            "Thigh.L": 40,
+            "Shin.L": 1,
+            "Pelvis": 50,
+            "Thigh.R": 16,
+            "Clavicle.L": 18,
+            "UpperArm.L": 13,
+            "Forearm.L": 12,
+            "Hand.L": 13,
+            "Clavicle.R": 16,
+            "UpperArm.R": 19,
+            "Neck": 2,
+            "Forearm.R": 32,
+            "Foot.R": 1,
+            "Shin.R": 1,
+            "Chest": 2,
+            "Hand.R": 16
+          },
+          "ground_min_z": 0.02875025011599064,
+          "p99_stretch": 1.6925883357405742,
+          "max_stretch": 7.000211498098463,
+          "single_edge_above_2x": 133
+        }
+      },
+      "Ork_Rig|Ork_Rig|Ork_Strike": {
+        "n": 17,
+        "ground_z": [
+          -6.495416471352655e-08,
+          3.3042516633940977e-07
+        ],
+        "peak": {
+          "frame": 13,
+          "idle_relative_p99": 3.2338343317670883,
+          "edge_over_double_vs_idle": 795,
+          "regions": {
+            "Thigh.L": 49,
+            "Chest": 199,
+            "Clavicle.R": 160,
+            "Pelvis": 93,
+            "Thigh.R": 56,
+            "Neck": 80,
+            "Clavicle.L": 237,
+            "UpperArm.L": 30,
+            "Spine": 9,
+            "Forearm.L": 24,
+            "Hand.L": 25,
+            "UpperArm.R": 29,
+            "Forearm.R": 37,
+            "Foot.R": 1,
+            "Shin.R": 2,
+            "Hand.R": 10
+          },
+          "ground_min_z": 1.010787187283313e-07,
+          "p99_stretch": 3.105596496433924,
+          "max_stretch": 14.521355748071358,
+          "single_edge_above_2x": 721
+        }
+      },
+      "Ork_Rig|Ork_Rig|Ork_Walk": {
+        "n": 17,
+        "ground_z": [
+          -7.141719038372685e-08,
+          1.3159898060166597e-07
+        ],
+        "peak": {
+          "frame": 7,
+          "idle_relative_p99": 1.5662445007536772,
+          "edge_over_double_vs_idle": 73,
+          "regions": {
+            "Shin.L": 8,
+            "Thigh.L": 12,
+            "Pelvis": 9,
+            "Spine": 4,
+            "Chest": 5,
+            "Thigh.R": 4,
+            "Clavicle.L": 8,
+            "UpperArm.L": 1,
+            "Forearm.L": 4,
+            "Hand.L": 7,
+            "Clavicle.R": 5,
+            "UpperArm.R": 3,
+            "Forearm.R": 9,
+            "Shin.R": 8,
+            "Hand.R": 9
+          },
+          "ground_min_z": -5.30343697846547e-08,
+          "p99_stretch": 1.7227579964267985,
+          "max_stretch": 6.880555633521157,
+          "single_edge_above_2x": 137
+        }
+      }
+    }
+  },
+  "Ork-UAL.glb": {
+    "samples": 145,
+    "bones": 23,
+    "meshes": [
+      [
+        "Ork_Renkli_Mesh",
+        18000
+      ],
+      [
+        "Kilic_Agiz",
+        14
+      ],
+      [
+        "Kilic_Balcak",
+        12
+      ],
+      [
+        "Kilic_Kabza",
+        12
+      ],
+      [
+        "Kilic_Kabza_Basi",
+        12
+      ],
+      [
+        "Icosphere",
+        80
+      ]
+    ],
+    "actions": {
+      "Ork_Air_Ork_Rig": {
+        "n": 17,
+        "ground_z": [
+          0.1299997866153717,
+          0.19998466968536377
+        ],
+        "peak": {
+          "frame": 54,
+          "idle_relative_p99": 1.6441581565460195,
+          "edge_over_double_vs_idle": 138,
+          "regions": {
+            "Thigh.L": 12,
+            "Pelvis": 9,
+            "Clavicle.L": 36,
+            "UpperArm.L": 20,
+            "Thigh.R": 1,
+            "Chest": 5,
+            "Forearm.L": 10,
+            "Hand.L": 12,
+            "Clavicle.R": 25,
+            "UpperArm.R": 24,
+            "Forearm.R": 27,
+            "Foot.R": 2,
+            "Hand.R": 16,
+            "Neck": 1
+          },
+          "ground_min_z": 0.15576860308647156,
+          "p99_stretch": 1.4600049648796467,
+          "max_stretch": 6.836891678071181,
+          "single_edge_above_2x": 51
+        }
+      },
+      "Ork_Block_Ork_Rig": {
+        "n": 17,
+        "ground_z": [
+          -1.748558133840561e-07,
+          7.636845111846924e-08
+        ],
+        "peak": {
+          "frame": 8,
+          "idle_relative_p99": 1.8725188260901555,
+          "edge_over_double_vs_idle": 207,
+          "regions": {
+            "Thigh.L": 14,
+            "Pelvis": 22,
+            "Clavicle.L": 64,
+            "Chest": 34,
+            "Spine": 2,
+            "Thigh.R": 7,
+            "UpperArm.L": 14,
+            "Forearm.L": 16,
+            "Hand.L": 22,
+            "Clavicle.R": 27,
+            "UpperArm.R": 12,
+            "Neck": 15,
+            "Forearm.R": 25,
+            "Hand.R": 9
+          },
+          "ground_min_z": -3.725290298461914e-09,
+          "p99_stretch": 1.9870453309630722,
+          "max_stretch": 7.888206301519051,
+          "single_edge_above_2x": 262
+        }
+      },
+      "Ork_Death_Ork_Rig": {
+        "n": 17,
+        "ground_z": [
+          -1.4528632164001465e-07,
+          0.003981053829193115
+        ],
+        "peak": {
+          "frame": 30,
+          "idle_relative_p99": 2.0839424353946354,
+          "edge_over_double_vs_idle": 304,
+          "regions": {
+            "Shin.L": 14,
+            "Thigh.L": 6,
+            "Spine": 28,
+            "Pelvis": 56,
+            "Thigh.R": 34,
+            "Clavicle.L": 52,
+            "UpperArm.L": 38,
+            "Chest": 13,
+            "Forearm.L": 28,
+            "Hand.L": 12,
+            "Clavicle.R": 34,
+            "UpperArm.R": 33,
+            "Neck": 15,
+            "Head": 4,
+            "Forearm.R": 32,
+            "Foot.R": 2,
+            "Hand.R": 16,
+            "Foot.L": 2
+          },
+          "ground_min_z": -5.960464477539063e-08,
+          "p99_stretch": 1.7706058252040149,
+          "max_stretch": 11.71881382308729,
+          "single_edge_above_2x": 165
+        }
+      },
+      "Ork_Hurt_Ork_Rig": {
+        "n": 9,
+        "ground_z": [
+          -9.685754776000977e-08,
+          2.7939677238464355e-09
+        ],
+        "peak": {
+          "frame": 1,
+          "idle_relative_p99": 1.5586831150313105,
+          "edge_over_double_vs_idle": 84,
+          "regions": {
+            "Thigh.L": 6,
+            "Shin.L": 1,
+            "Pelvis": 33,
+            "Spine": 13,
+            "Thigh.R": 14,
+            "Clavicle.L": 5,
+            "UpperArm.L": 3,
+            "Clavicle.R": 4,
+            "Hand.L": 5,
+            "Forearm.L": 3,
+            "Shin.R": 3,
+            "Forearm.R": 11,
+            "Hand.R": 10,
+            "Chest": 1,
+            "UpperArm.R": 2
+          },
+          "ground_min_z": 2.3283064365386963e-09,
+          "p99_stretch": 1.6866200038801678,
+          "max_stretch": 5.242448884980237,
+          "single_edge_above_2x": 121
+        }
+      },
+      "Ork_Idle_Ork_Rig": {
+        "n": 17,
+        "ground_z": [
+          1.1362135410308838e-07,
+          2.5331974029541016e-07
+        ],
+        "peak": {
+          "frame": 11,
+          "idle_relative_p99": 1.0570509507032,
+          "edge_over_double_vs_idle": 0,
+          "regions": {},
+          "ground_min_z": 1.1362135410308838e-07,
+          "p99_stretch": 1.8479400127090564,
+          "max_stretch": 6.045780393355238,
+          "single_edge_above_2x": 197
+        }
+      },
+      "Ork_Jump_Ork_Rig": {
+        "n": 17,
+        "ground_z": [
+          1.30385160446167e-07,
+          0.12999993562698364
+        ],
+        "peak": {
+          "frame": 8,
+          "idle_relative_p99": 1.6651917307649349,
+          "edge_over_double_vs_idle": 142,
+          "regions": {
+            "Thigh.L": 13,
+            "Shin.L": 1,
+            "Pelvis": 10,
+            "Clavicle.L": 28,
+            "Thigh.R": 7,
+            "UpperArm.L": 18,
+            "Forearm.L": 11,
+            "Hand.L": 12,
+            "Clavicle.R": 26,
+            "UpperArm.R": 25,
+            "Forearm.R": 31,
+            "Foot.R": 1,
+            "Shin.R": 1,
+            "Hand.R": 16,
+            "Chest": 2,
+            "Neck": 1
+          },
+          "ground_min_z": 0.02959781140089035,
+          "p99_stretch": 1.5806795409158272,
+          "max_stretch": 8.182224566976926,
+          "single_edge_above_2x": 97
+        }
+      },
+      "Ork_Land_Ork_Rig": {
+        "n": 17,
+        "ground_z": [
+          -1.2898817658424377e-07,
+          0.1299997866153717
+        ],
+        "peak": {
+          "frame": 7,
+          "idle_relative_p99": 1.699229122763059,
+          "edge_over_double_vs_idle": 173,
+          "regions": {
+            "Thigh.L": 40,
+            "Shin.L": 1,
+            "Pelvis": 50,
+            "Clavicle.L": 18,
+            "Thigh.R": 16,
+            "UpperArm.L": 13,
+            "Forearm.L": 12,
+            "Hand.L": 13,
+            "Clavicle.R": 16,
+            "UpperArm.R": 19,
+            "Forearm.R": 32,
+            "Foot.R": 1,
+            "Shin.R": 1,
+            "Hand.R": 16,
+            "Neck": 2,
+            "Chest": 2
+          },
+          "ground_min_z": 0.028750281780958176,
+          "p99_stretch": 1.692583098049226,
+          "max_stretch": 7.000266714073262,
+          "single_edge_above_2x": 133
+        }
+      },
+      "Ork_Strike_Ork_Rig": {
+        "n": 17,
+        "ground_z": [
+          -1.1920928955078125e-07,
+          2.4586915969848633e-07
+        ],
+        "peak": {
+          "frame": 13,
+          "idle_relative_p99": 3.233862873875794,
+          "edge_over_double_vs_idle": 795,
+          "regions": {
+            "Thigh.L": 49,
+            "Chest": 199,
+            "Pelvis": 93,
+            "Thigh.R": 56,
+            "Neck": 80,
+            "Clavicle.L": 237,
+            "Clavicle.R": 160,
+            "UpperArm.L": 30,
+            "Forearm.L": 24,
+            "Hand.L": 25,
+            "UpperArm.R": 29,
+            "Spine": 9,
+            "Forearm.R": 37,
+            "Foot.R": 1,
+            "Shin.R": 2,
+            "Hand.R": 10
+          },
+          "ground_min_z": 2.9802322387695312e-08,
+          "p99_stretch": 3.1055926149439355,
+          "max_stretch": 14.521025114773975,
+          "single_edge_above_2x": 721
+        }
+      },
+      "Ork_Walk_Ork_Rig": {
+        "n": 17,
+        "ground_z": [
+          -2.0537845557555556e-07,
+          -7.617200026288629e-08
+        ],
+        "peak": {
+          "frame": 7,
+          "idle_relative_p99": 1.5662382684561853,
+          "edge_over_double_vs_idle": 73,
+          "regions": {
+            "Shin.L": 8,
+            "Thigh.L": 12,
+            "Pelvis": 9,
+            "Spine": 4,
+            "Thigh.R": 4,
+            "Chest": 5,
+            "Clavicle.L": 8,
+            "UpperArm.L": 1,
+            "Clavicle.R": 5,
+            "Hand.L": 7,
+            "Forearm.L": 4,
+            "Forearm.R": 9,
+            "UpperArm.R": 3,
+            "Shin.R": 8,
+            "Hand.R": 9
+          },
+          "ground_min_z": -1.1424344847910106e-07,
+          "p99_stretch": 1.7227582404445345,
+          "max_stretch": 6.880588509230578,
+          "single_edge_above_2x": 137
+        }
+      }
+    }
+  },
+  "Muhafiz-Darbe-FBX.fbx": {
+    "samples": 62,
+    "bones": 24,
+    "meshes": [
+      [
+        "Amber_Guardian_Mesh",
+        13000
+      ]
+    ],
+    "actions": {
+      "GuardianRig|GuardianRig|Guardian_Hurt": {
+        "n": 11,
+        "ground_z": [
+          5.223097468842752e-05,
+          5.223097468842752e-05
+        ],
+        "peak": {
+          "frame": 11,
+          "idle_relative_p99": 1.2085922007052061,
+          "edge_over_double_vs_idle": 11,
+          "regions": {
+            "Hand.L": 3,
+            "Forearm.L": 3,
+            "Spine": 2,
+            "Hand.R": 1,
+            "Chest": 1,
+            "UpperArm.R": 1,
+            "Head": 2
+          },
+          "ground_min_z": 5.223097468842752e-05,
+          "p99_stretch": 1.2085907886814857,
+          "max_stretch": 3.099478658538839,
+          "single_edge_above_2x": 11
+        }
+      },
+      "GuardianRig|GuardianRig|Guardian_Idle": {
+        "n": 17,
+        "ground_z": [
+          5.223097468842752e-05,
+          5.223097468842752e-05
+        ],
+        "peak": {
+          "frame": 7,
+          "idle_relative_p99": 1.0294267075358072,
+          "edge_over_double_vs_idle": 0,
+          "regions": {},
+          "ground_min_z": 5.223097468842752e-05,
+          "p99_stretch": 1.0294259743218137,
+          "max_stretch": 1.2199602690678384,
+          "single_edge_above_2x": 0
+        }
+      },
+      "GuardianRig|GuardianRig|Guardian_Strike": {
+        "n": 17,
+        "ground_z": [
+          -0.0017304315697401762,
+          0.00022232771152630448
+        ],
+        "peak": {
+          "frame": 10,
+          "idle_relative_p99": 1.351847752307863,
+          "edge_over_double_vs_idle": 45,
+          "regions": {
+            "Spine": 4,
+            "Hand.R": 6,
+            "Chest": 19,
+            "UpperArm.R": 22,
+            "Forearm.R": 1,
+            "Neck": 2
+          },
+          "ground_min_z": -0.0017304315697401762,
+          "p99_stretch": 1.3518320814929083,
+          "max_stretch": 6.741560046156162,
+          "single_edge_above_2x": 45
+        }
+      },
+      "GuardianRig|GuardianRig|Guardian_Walk": {
+        "n": 17,
+        "ground_z": [
+          -0.010060121305286884,
+          0.004491549450904131
+        ],
+        "peak": {
+          "frame": 19,
+          "idle_relative_p99": 1.36375543680929,
+          "edge_over_double_vs_idle": 38,
+          "regions": {
+            "Pelvis": 6,
+            "Shin.L": 1,
+            "Hand.L": 3,
+            "Forearm.L": 2,
+            "Coat.L": 5,
+            "Shin.R": 7,
+            "Thigh.R": 4,
+            "Coat.R": 8,
+            "Thigh.L": 1,
+            "Chest": 3,
+            "UpperArm.L": 2,
+            "UpperArm.R": 2
+          },
+          "ground_min_z": 0.0013285711174830794,
+          "p99_stretch": 1.363753892136019,
+          "max_stretch": 6.320557426147292,
+          "single_edge_above_2x": 38
+        }
+      }
+    }
+  }
+}

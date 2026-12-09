@@ -1,0 +1,1610 @@
+{
+  "orc": {
+    "title": "Ork",
+    "atlas_sha256": "bd30b499d1373b47a66d643a2278570c4743b1187320c742a254c3d74deedf32",
+    "atlas_size": [
+      846,
+      900
+    ],
+    "foot": 145,
+    "rows": [
+      {
+        "index": 0,
+        "clip": "idle",
+        "opaque_box": [
+          28,
+          11,
+          123,
+          144
+        ],
+        "any_alpha_box": [
+          27,
+          10,
+          124,
+          145
+        ],
+        "margins": [
+          28,
+          11,
+          18,
+          6
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 1,
+        "clip": "idle",
+        "opaque_box": [
+          27,
+          10,
+          123,
+          144
+        ],
+        "any_alpha_box": [
+          26,
+          9,
+          124,
+          145
+        ],
+        "margins": [
+          27,
+          10,
+          18,
+          6
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 2,
+        "clip": "idle",
+        "opaque_box": [
+          28,
+          11,
+          123,
+          143
+        ],
+        "any_alpha_box": [
+          27,
+          10,
+          124,
+          144
+        ],
+        "margins": [
+          28,
+          11,
+          18,
+          7
+        ],
+        "bottom_minus_foot": -3
+      },
+      {
+        "index": 3,
+        "clip": "idle",
+        "opaque_box": [
+          27,
+          10,
+          123,
+          144
+        ],
+        "any_alpha_box": [
+          26,
+          9,
+          124,
+          145
+        ],
+        "margins": [
+          27,
+          10,
+          18,
+          6
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 4,
+        "clip": "walk",
+        "opaque_box": [
+          10,
+          9,
+          129,
+          137
+        ],
+        "any_alpha_box": [
+          9,
+          7,
+          130,
+          138
+        ],
+        "margins": [
+          10,
+          9,
+          12,
+          13
+        ],
+        "bottom_minus_foot": -9
+      },
+      {
+        "index": 5,
+        "clip": "walk",
+        "opaque_box": [
+          10,
+          8,
+          127,
+          137
+        ],
+        "any_alpha_box": [
+          9,
+          7,
+          128,
+          138
+        ],
+        "margins": [
+          10,
+          8,
+          14,
+          13
+        ],
+        "bottom_minus_foot": -9
+      },
+      {
+        "index": 6,
+        "clip": "walk",
+        "opaque_box": [
+          9,
+          8,
+          126,
+          137
+        ],
+        "any_alpha_box": [
+          8,
+          7,
+          127,
+          139
+        ],
+        "margins": [
+          9,
+          8,
+          15,
+          13
+        ],
+        "bottom_minus_foot": -9
+      },
+      {
+        "index": 7,
+        "clip": "walk",
+        "opaque_box": [
+          7,
+          7,
+          126,
+          137
+        ],
+        "any_alpha_box": [
+          5,
+          6,
+          127,
+          138
+        ],
+        "margins": [
+          7,
+          7,
+          15,
+          13
+        ],
+        "bottom_minus_foot": -9
+      },
+      {
+        "index": 8,
+        "clip": "walk",
+        "opaque_box": [
+          4,
+          7,
+          125,
+          141
+        ],
+        "any_alpha_box": [
+          3,
+          6,
+          126,
+          142
+        ],
+        "margins": [
+          4,
+          7,
+          16,
+          9
+        ],
+        "bottom_minus_foot": -5
+      },
+      {
+        "index": 9,
+        "clip": "walk",
+        "opaque_box": [
+          3,
+          8,
+          125,
+          145
+        ],
+        "any_alpha_box": [
+          2,
+          6,
+          126,
+          146
+        ],
+        "margins": [
+          3,
+          8,
+          16,
+          5
+        ],
+        "bottom_minus_foot": -1
+      },
+      {
+        "index": 10,
+        "clip": "walk",
+        "opaque_box": [
+          3,
+          8,
+          125,
+          145
+        ],
+        "any_alpha_box": [
+          2,
+          7,
+          126,
+          146
+        ],
+        "margins": [
+          3,
+          8,
+          16,
+          5
+        ],
+        "bottom_minus_foot": -1
+      },
+      {
+        "index": 11,
+        "clip": "walk",
+        "opaque_box": [
+          3,
+          8,
+          125,
+          146
+        ],
+        "any_alpha_box": [
+          2,
+          7,
+          126,
+          148
+        ],
+        "margins": [
+          3,
+          8,
+          16,
+          4
+        ],
+        "bottom_minus_foot": 0
+      },
+      {
+        "index": 12,
+        "clip": "walk",
+        "opaque_box": [
+          4,
+          8,
+          125,
+          146
+        ],
+        "any_alpha_box": [
+          2,
+          7,
+          126,
+          147
+        ],
+        "margins": [
+          4,
+          8,
+          16,
+          4
+        ],
+        "bottom_minus_foot": 0
+      },
+      {
+        "index": 13,
+        "clip": "walk",
+        "opaque_box": [
+          4,
+          8,
+          125,
+          145
+        ],
+        "any_alpha_box": [
+          3,
+          6,
+          126,
+          146
+        ],
+        "margins": [
+          4,
+          8,
+          16,
+          5
+        ],
+        "bottom_minus_foot": -1
+      },
+      {
+        "index": 14,
+        "clip": "walk",
+        "opaque_box": [
+          4,
+          7,
+          125,
+          144
+        ],
+        "any_alpha_box": [
+          3,
+          6,
+          126,
+          146
+        ],
+        "margins": [
+          4,
+          7,
+          16,
+          6
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 15,
+        "clip": "walk",
+        "opaque_box": [
+          5,
+          7,
+          124,
+          143
+        ],
+        "any_alpha_box": [
+          3,
+          6,
+          126,
+          145
+        ],
+        "margins": [
+          5,
+          7,
+          17,
+          7
+        ],
+        "bottom_minus_foot": -3
+      },
+      {
+        "index": 16,
+        "clip": "walk",
+        "opaque_box": [
+          5,
+          6,
+          124,
+          143
+        ],
+        "any_alpha_box": [
+          4,
+          5,
+          126,
+          144
+        ],
+        "margins": [
+          5,
+          6,
+          17,
+          7
+        ],
+        "bottom_minus_foot": -3
+      },
+      {
+        "index": 17,
+        "clip": "walk",
+        "opaque_box": [
+          5,
+          6,
+          124,
+          142
+        ],
+        "any_alpha_box": [
+          4,
+          5,
+          126,
+          143
+        ],
+        "margins": [
+          5,
+          6,
+          17,
+          8
+        ],
+        "bottom_minus_foot": -4
+      },
+      {
+        "index": 18,
+        "clip": "walk",
+        "opaque_box": [
+          7,
+          7,
+          125,
+          141
+        ],
+        "any_alpha_box": [
+          6,
+          5,
+          126,
+          142
+        ],
+        "margins": [
+          7,
+          7,
+          16,
+          9
+        ],
+        "bottom_minus_foot": -5
+      },
+      {
+        "index": 19,
+        "clip": "walk",
+        "opaque_box": [
+          7,
+          7,
+          127,
+          140
+        ],
+        "any_alpha_box": [
+          6,
+          6,
+          128,
+          142
+        ],
+        "margins": [
+          7,
+          7,
+          14,
+          10
+        ],
+        "bottom_minus_foot": -6
+      },
+      {
+        "index": 20,
+        "clip": "walk",
+        "opaque_box": [
+          9,
+          8,
+          129,
+          139
+        ],
+        "any_alpha_box": [
+          7,
+          6,
+          130,
+          141
+        ],
+        "margins": [
+          9,
+          8,
+          12,
+          11
+        ],
+        "bottom_minus_foot": -7
+      },
+      {
+        "index": 21,
+        "clip": "walk",
+        "opaque_box": [
+          9,
+          8,
+          130,
+          139
+        ],
+        "any_alpha_box": [
+          8,
+          7,
+          131,
+          140
+        ],
+        "margins": [
+          9,
+          8,
+          11,
+          11
+        ],
+        "bottom_minus_foot": -7
+      },
+      {
+        "index": 22,
+        "clip": "strike",
+        "opaque_box": [
+          30,
+          11,
+          122,
+          143
+        ],
+        "any_alpha_box": [
+          28,
+          10,
+          124,
+          145
+        ],
+        "margins": [
+          30,
+          11,
+          19,
+          7
+        ],
+        "bottom_minus_foot": -3
+      },
+      {
+        "index": 23,
+        "clip": "strike",
+        "opaque_box": [
+          60,
+          6,
+          125,
+          144
+        ],
+        "any_alpha_box": [
+          59,
+          5,
+          126,
+          145
+        ],
+        "margins": [
+          60,
+          6,
+          16,
+          6
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 24,
+        "clip": "strike",
+        "opaque_box": [
+          67,
+          18,
+          129,
+          139
+        ],
+        "any_alpha_box": [
+          66,
+          16,
+          130,
+          140
+        ],
+        "margins": [
+          67,
+          18,
+          12,
+          11
+        ],
+        "bottom_minus_foot": -7
+      },
+      {
+        "index": 25,
+        "clip": "strike",
+        "opaque_box": [
+          60,
+          26,
+          138,
+          129
+        ],
+        "any_alpha_box": [
+          59,
+          25,
+          139,
+          130
+        ],
+        "margins": [
+          60,
+          26,
+          3,
+          21
+        ],
+        "bottom_minus_foot": -17
+      },
+      {
+        "index": 26,
+        "clip": "strike",
+        "opaque_box": [
+          60,
+          21,
+          134,
+          129
+        ],
+        "any_alpha_box": [
+          59,
+          20,
+          135,
+          130
+        ],
+        "margins": [
+          60,
+          21,
+          7,
+          21
+        ],
+        "bottom_minus_foot": -17
+      },
+      {
+        "index": 27,
+        "clip": "strike",
+        "opaque_box": [
+          58,
+          5,
+          128,
+          133
+        ],
+        "any_alpha_box": [
+          57,
+          3,
+          129,
+          134
+        ],
+        "margins": [
+          58,
+          5,
+          13,
+          17
+        ],
+        "bottom_minus_foot": -13
+      },
+      {
+        "index": 28,
+        "clip": "strike",
+        "opaque_box": [
+          30,
+          10,
+          125,
+          145
+        ],
+        "any_alpha_box": [
+          29,
+          9,
+          126,
+          146
+        ],
+        "margins": [
+          30,
+          10,
+          16,
+          5
+        ],
+        "bottom_minus_foot": -1
+      },
+      {
+        "index": 29,
+        "clip": "strike",
+        "opaque_box": [
+          31,
+          11,
+          122,
+          144
+        ],
+        "any_alpha_box": [
+          30,
+          10,
+          123,
+          145
+        ],
+        "margins": [
+          31,
+          11,
+          19,
+          6
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 30,
+        "clip": "hurt",
+        "opaque_box": [
+          7,
+          5,
+          131,
+          142
+        ],
+        "any_alpha_box": [
+          5,
+          4,
+          132,
+          143
+        ],
+        "margins": [
+          7,
+          5,
+          10,
+          8
+        ],
+        "bottom_minus_foot": -4
+      },
+      {
+        "index": 31,
+        "clip": "hurt",
+        "opaque_box": [
+          6,
+          7,
+          131,
+          142
+        ],
+        "any_alpha_box": [
+          5,
+          6,
+          132,
+          143
+        ],
+        "margins": [
+          6,
+          7,
+          10,
+          8
+        ],
+        "bottom_minus_foot": -4
+      },
+      {
+        "index": 32,
+        "clip": "hurt",
+        "opaque_box": [
+          5,
+          6,
+          129,
+          142
+        ],
+        "any_alpha_box": [
+          3,
+          5,
+          130,
+          143
+        ],
+        "margins": [
+          5,
+          6,
+          12,
+          8
+        ],
+        "bottom_minus_foot": -4
+      },
+      {
+        "index": 33,
+        "clip": "hurt",
+        "opaque_box": [
+          4,
+          4,
+          127,
+          142
+        ],
+        "any_alpha_box": [
+          3,
+          3,
+          128,
+          144
+        ],
+        "margins": [
+          4,
+          4,
+          14,
+          8
+        ],
+        "bottom_minus_foot": -4
+      },
+      {
+        "index": 34,
+        "clip": "hurt",
+        "opaque_box": [
+          4,
+          3,
+          126,
+          143
+        ],
+        "any_alpha_box": [
+          2,
+          2,
+          128,
+          144
+        ],
+        "margins": [
+          4,
+          3,
+          15,
+          7
+        ],
+        "bottom_minus_foot": -3
+      }
+    ],
+    "frames": 35,
+    "empty": 0,
+    "boundaries": [],
+    "feet": {
+      "idle": [
+        -2,
+        -2,
+        -3,
+        -2
+      ],
+      "walk": [
+        -9,
+        -9,
+        -9,
+        -9,
+        -5,
+        -1,
+        -1,
+        0,
+        0,
+        -1,
+        -2,
+        -3,
+        -3,
+        -4,
+        -5,
+        -6,
+        -7,
+        -7
+      ],
+      "strike": [
+        -3,
+        -2,
+        -7,
+        -17,
+        -17,
+        -13,
+        -1,
+        -2
+      ],
+      "hurt": [
+        -4,
+        -4,
+        -4,
+        -4,
+        -3
+      ]
+    }
+  },
+  "guard-visible": {
+    "title": "Bronz Muhaf\u0131z",
+    "atlas_sha256": "e426ee08088187c04ee2fec5491c48031e398b7ff77438835a1f581182c67ea3",
+    "atlas_size": [
+      714,
+      775
+    ],
+    "foot": 152,
+    "rows": [
+      {
+        "index": 0,
+        "clip": "idle",
+        "opaque_box": [
+          7,
+          4,
+          107,
+          151
+        ],
+        "any_alpha_box": [
+          6,
+          2,
+          108,
+          152
+        ],
+        "margins": [
+          7,
+          4,
+          12,
+          4
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 1,
+        "clip": "idle",
+        "opaque_box": [
+          9,
+          4,
+          107,
+          151
+        ],
+        "any_alpha_box": [
+          8,
+          3,
+          108,
+          152
+        ],
+        "margins": [
+          9,
+          4,
+          12,
+          4
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 2,
+        "clip": "idle",
+        "opaque_box": [
+          7,
+          4,
+          107,
+          151
+        ],
+        "any_alpha_box": [
+          6,
+          2,
+          108,
+          152
+        ],
+        "margins": [
+          7,
+          4,
+          12,
+          4
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 3,
+        "clip": "idle",
+        "opaque_box": [
+          5,
+          3,
+          107,
+          151
+        ],
+        "any_alpha_box": [
+          4,
+          2,
+          108,
+          152
+        ],
+        "margins": [
+          5,
+          3,
+          12,
+          4
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 4,
+        "clip": "walk",
+        "opaque_box": [
+          8,
+          4,
+          106,
+          151
+        ],
+        "any_alpha_box": [
+          7,
+          2,
+          108,
+          152
+        ],
+        "margins": [
+          8,
+          4,
+          13,
+          4
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 5,
+        "clip": "walk",
+        "opaque_box": [
+          12,
+          3,
+          110,
+          151
+        ],
+        "any_alpha_box": [
+          12,
+          2,
+          111,
+          152
+        ],
+        "margins": [
+          12,
+          3,
+          9,
+          4
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 6,
+        "clip": "walk",
+        "opaque_box": [
+          12,
+          3,
+          115,
+          149
+        ],
+        "any_alpha_box": [
+          11,
+          2,
+          116,
+          151
+        ],
+        "margins": [
+          12,
+          3,
+          4,
+          6
+        ],
+        "bottom_minus_foot": -4
+      },
+      {
+        "index": 7,
+        "clip": "walk",
+        "opaque_box": [
+          11,
+          3,
+          117,
+          148
+        ],
+        "any_alpha_box": [
+          10,
+          2,
+          117,
+          149
+        ],
+        "margins": [
+          11,
+          3,
+          2,
+          7
+        ],
+        "bottom_minus_foot": -5
+      },
+      {
+        "index": 8,
+        "clip": "walk",
+        "opaque_box": [
+          12,
+          3,
+          115,
+          147
+        ],
+        "any_alpha_box": [
+          11,
+          2,
+          116,
+          148
+        ],
+        "margins": [
+          12,
+          3,
+          4,
+          8
+        ],
+        "bottom_minus_foot": -6
+      },
+      {
+        "index": 9,
+        "clip": "walk",
+        "opaque_box": [
+          13,
+          3,
+          111,
+          148
+        ],
+        "any_alpha_box": [
+          12,
+          2,
+          112,
+          149
+        ],
+        "margins": [
+          13,
+          3,
+          8,
+          7
+        ],
+        "bottom_minus_foot": -5
+      },
+      {
+        "index": 10,
+        "clip": "walk",
+        "opaque_box": [
+          8,
+          4,
+          106,
+          149
+        ],
+        "any_alpha_box": [
+          7,
+          2,
+          107,
+          150
+        ],
+        "margins": [
+          8,
+          4,
+          13,
+          6
+        ],
+        "bottom_minus_foot": -4
+      },
+      {
+        "index": 11,
+        "clip": "walk",
+        "opaque_box": [
+          5,
+          3,
+          107,
+          149
+        ],
+        "any_alpha_box": [
+          4,
+          2,
+          108,
+          150
+        ],
+        "margins": [
+          5,
+          3,
+          12,
+          6
+        ],
+        "bottom_minus_foot": -4
+      },
+      {
+        "index": 12,
+        "clip": "walk",
+        "opaque_box": [
+          4,
+          3,
+          113,
+          148
+        ],
+        "any_alpha_box": [
+          3,
+          2,
+          114,
+          149
+        ],
+        "margins": [
+          4,
+          3,
+          6,
+          7
+        ],
+        "bottom_minus_foot": -5
+      },
+      {
+        "index": 13,
+        "clip": "walk",
+        "opaque_box": [
+          3,
+          3,
+          115,
+          147
+        ],
+        "any_alpha_box": [
+          2,
+          2,
+          116,
+          148
+        ],
+        "margins": [
+          3,
+          3,
+          4,
+          8
+        ],
+        "bottom_minus_foot": -6
+      },
+      {
+        "index": 14,
+        "clip": "walk",
+        "opaque_box": [
+          3,
+          3,
+          113,
+          148
+        ],
+        "any_alpha_box": [
+          2,
+          2,
+          114,
+          149
+        ],
+        "margins": [
+          3,
+          3,
+          6,
+          7
+        ],
+        "bottom_minus_foot": -5
+      },
+      {
+        "index": 15,
+        "clip": "walk",
+        "opaque_box": [
+          6,
+          3,
+          106,
+          150
+        ],
+        "any_alpha_box": [
+          5,
+          2,
+          107,
+          152
+        ],
+        "margins": [
+          6,
+          3,
+          13,
+          5
+        ],
+        "bottom_minus_foot": -3
+      },
+      {
+        "index": 16,
+        "clip": "strike",
+        "opaque_box": [
+          7,
+          4,
+          107,
+          151
+        ],
+        "any_alpha_box": [
+          6,
+          2,
+          108,
+          152
+        ],
+        "margins": [
+          7,
+          4,
+          12,
+          4
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 17,
+        "clip": "strike",
+        "opaque_box": [
+          16,
+          4,
+          107,
+          151
+        ],
+        "any_alpha_box": [
+          15,
+          3,
+          107,
+          152
+        ],
+        "margins": [
+          16,
+          4,
+          12,
+          4
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 18,
+        "clip": "strike",
+        "opaque_box": [
+          18,
+          5,
+          106,
+          150
+        ],
+        "any_alpha_box": [
+          18,
+          4,
+          107,
+          151
+        ],
+        "margins": [
+          18,
+          5,
+          13,
+          5
+        ],
+        "bottom_minus_foot": -3
+      },
+      {
+        "index": 19,
+        "clip": "strike",
+        "opaque_box": [
+          19,
+          6,
+          106,
+          150
+        ],
+        "any_alpha_box": [
+          18,
+          5,
+          107,
+          151
+        ],
+        "margins": [
+          19,
+          6,
+          13,
+          5
+        ],
+        "bottom_minus_foot": -3
+      },
+      {
+        "index": 20,
+        "clip": "strike",
+        "opaque_box": [
+          17,
+          5,
+          106,
+          150
+        ],
+        "any_alpha_box": [
+          16,
+          4,
+          107,
+          151
+        ],
+        "margins": [
+          17,
+          5,
+          13,
+          5
+        ],
+        "bottom_minus_foot": -3
+      },
+      {
+        "index": 21,
+        "clip": "strike",
+        "opaque_box": [
+          8,
+          5,
+          106,
+          151
+        ],
+        "any_alpha_box": [
+          7,
+          4,
+          107,
+          152
+        ],
+        "margins": [
+          8,
+          5,
+          13,
+          4
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 22,
+        "clip": "strike",
+        "opaque_box": [
+          6,
+          4,
+          107,
+          151
+        ],
+        "any_alpha_box": [
+          5,
+          3,
+          108,
+          152
+        ],
+        "margins": [
+          6,
+          4,
+          12,
+          4
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 23,
+        "clip": "strike",
+        "opaque_box": [
+          7,
+          4,
+          107,
+          151
+        ],
+        "any_alpha_box": [
+          6,
+          2,
+          108,
+          152
+        ],
+        "margins": [
+          7,
+          4,
+          12,
+          4
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 24,
+        "clip": "hurt",
+        "opaque_box": [
+          7,
+          4,
+          107,
+          151
+        ],
+        "any_alpha_box": [
+          6,
+          2,
+          107,
+          153
+        ],
+        "margins": [
+          7,
+          4,
+          12,
+          4
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 25,
+        "clip": "hurt",
+        "opaque_box": [
+          7,
+          5,
+          107,
+          151
+        ],
+        "any_alpha_box": [
+          6,
+          4,
+          107,
+          153
+        ],
+        "margins": [
+          7,
+          5,
+          12,
+          4
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 26,
+        "clip": "hurt",
+        "opaque_box": [
+          10,
+          6,
+          107,
+          151
+        ],
+        "any_alpha_box": [
+          9,
+          5,
+          107,
+          153
+        ],
+        "margins": [
+          10,
+          6,
+          12,
+          4
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 27,
+        "clip": "hurt",
+        "opaque_box": [
+          13,
+          9,
+          107,
+          151
+        ],
+        "any_alpha_box": [
+          12,
+          8,
+          107,
+          153
+        ],
+        "margins": [
+          13,
+          9,
+          12,
+          4
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 28,
+        "clip": "hurt",
+        "opaque_box": [
+          12,
+          12,
+          109,
+          151
+        ],
+        "any_alpha_box": [
+          11,
+          11,
+          110,
+          153
+        ],
+        "margins": [
+          12,
+          12,
+          10,
+          4
+        ],
+        "bottom_minus_foot": -2
+      },
+      {
+        "index": 29,
+        "clip": "hurt",
+        "opaque_box": [
+          12,
+          13,
+          110,
+          151
+        ],
+        "any_alpha_box": [
+          11,
+          12,
+          111,
+          153
+        ],
+        "margins": [
+          12,
+          13,
+          9,
+          4
+        ],
+        "bottom_minus_foot": -2
+      }
+    ],
+    "frames": 30,
+    "empty": 0,
+    "boundaries": [],
+    "feet": {
+      "idle": [
+        -2,
+        -2,
+        -2,
+        -2
+      ],
+      "walk": [
+        -2,
+        -2,
+        -4,
+        -5,
+        -6,
+        -5,
+        -4,
+        -4,
+        -5,
+        -6,
+        -5,
+        -3
+      ],
+      "strike": [
+        -2,
+        -2,
+        -3,
+        -3,
+        -3,
+        -2,
+        -2,
+        -2
+      ],
+      "hurt": [
+        -2,
+        -2,
+        -2,
+        -2,
+        -2,
+        -2
+      ]
+    }
+  }
+}
