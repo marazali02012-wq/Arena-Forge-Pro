@@ -1,0 +1,45 @@
+name: V317 actual auth response timeout regression
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-auth-body-timeout.yml','qa/v317-full-audit/auth-body-timeout/**']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  auth:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Apply reversible patch to exact retained game source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          q="$RUNNER_TEMP/auth-source"
+          mkdir -p "$q" evidence candidate
+          gh run download 48414335864 -R "$GITHUB_REPOSITORY" -n v317-exact-client-source-not-release --dir "$q"
+          printf '8ab9a46be3ffccbc6dfd37722615e394261fc040514dbc74e58a2369b30ae7bd  %s\n' "$q/index.html" | sha256sum -c -
+          qa=qa/v317-full-audit/auth-body-timeout
+          if AFP_HTML="$q/index.html" node --test "$qa/check.cjs" > evidence/red.txt 2>&1; then exit 1; fi
+          grep -Fx '# fail 2' evidence/red.txt
+          python3 "$qa/patch.py" "$q/index.html" candidate/index.html
+          printf '17d59af408a1982f982f7ea31e32511f4cf7d5eb983779e14ceb86f834877d68  %s\n' candidate/index.html | sha256sum -c -
+          AFP_HTML="$PWD/candidate/index.html" node --test "$qa/check.cjs" | tee evidence/green.txt
+          grep -Fx '# pass 6' evidence/green.txt
+          (cd candidate && sha256sum index.html > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v317-auth-timeout-source-not-release
+          path: candidate/
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-auth-timeout-evidence
+          path: evidence/
+          retention-days: 14
