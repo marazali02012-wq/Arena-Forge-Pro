@@ -1,0 +1,10 @@
+'use strict';
+const assert=require('node:assert/strict'),{selectSlamTargets}=require('./slam.cjs');
+const candidates=[...Array.from({length:6},(_,id)=>({id,team:'ally'})),{id:6,team:'enemy'}];
+const choose=process.env.QA_ORIGINAL?((list,cap)=>list.filter(x=>x.team==='ally').slice(0,cap)):selectSlamTargets;
+const hits=choose(candidates,5);
+assert.equal(hits.length,5);assert.deepEqual(hits.map(x=>x.id),[0,1,2,3,6],'one eligible unit per side without raising the five target cap');
+assert.deepEqual(choose(candidates.slice(0,6),5).map(x=>x.id),[0,1,2,3,4]);
+assert.deepEqual(choose(candidates,1).map(x=>x.id),[0]);
+assert.deepEqual(choose([],5),[]);
+console.log('PASS both teams represented, stable distance order, no larger target cap');
