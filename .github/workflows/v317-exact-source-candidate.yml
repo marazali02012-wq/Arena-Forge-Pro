@@ -1,0 +1,53 @@
+name: V317 exact client candidate preparation
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-exact-source-candidate.yml']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Reconstruct verified game source, never use the stale tracked Android HTML
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          q="$RUNNER_TEMP/arena-candidate"
+          mkdir -p "$q" candidate
+          gh run download 47939475564 -R "$GITHUB_REPOSITORY" -n ArenaForgePro-V316-grave-hit-unsigned-AAB --dir "$q"
+          mapfile -d '' bundles < <(find "$q" -type f -iname '*.aab' -print0)
+          test "${#bundles[@]}" -eq 1
+          unzip -p "${bundles[0]}" base/assets/www/index.html > "$q/v316.html"
+          printf '28ea48b8149f5c5ecfdde43f1691c644cb443b01943e432bf5fc33eb597e4687  %s\n' "$q/v316.html" | sha256sum -c -
+          bash qa/v317-full-audit/v317-reconstruction/rebuild.sh "$q/v316.html" "$q/v317.html"
+          python3 qa/v317-full-audit/android-current-kvm/bridge.py "$q/v317.html" "$q/bridge.html" qa/v317-full-audit
+          python3 qa/v317-full-audit/android-current-kvm/rebuild.py "$q/bridge.html" "$q/current.html" qa/v317-full-audit
+          python3 qa/v317-full-audit/android-card-fit/fit.py "$q/current.html" "$q/fit.html"
+          python3 qa/v317-full-audit/android-tutorial-clock/patch.py "$q/fit.html" "$q/clock.html"
+          python3 qa/v317-full-audit/h02-exact-reconnect/apply.py "$q/clock.html" "$q/reconnect.html"
+          python3 qa/v317-full-audit/h02-draw-title/result-title.py "$q/reconnect.html" "$q/title.html"
+          expected=8ab9a46be3ffccbc6dfd37722615e394261fc040514dbc74e58a2369b30ae7bd
+          printf '%s  %s\n' "$expected" "$q/title.html" | sha256sum -c -
+          old=$(sha256sum app/src/main/assets/www/index.html | cut -d' ' -f1)
+          test "$old" != "$expected"
+          cp "$q/title.html" candidate/index.html
+          (cd candidate && sha256sum index.html > SHA256SUMS && sha256sum -c SHA256SUMS)
+          python3 - "$old" "$expected" <<'PY'
+          import json,os,sys
+          from pathlib import Path
+          Path('candidate/manifest.json').write_text(json.dumps({'git_commit':os.environ['GITHUB_SHA'],'candidate_sha256':sys.argv[2],'tracked_android_sha256':sys.argv[1],'purpose':'source_only_for_testing','release_approved':False,'version_code_reserved':False,'live_deploy':False},indent=2)+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v317-exact-client-source-not-release
+          path: candidate/
+          if-no-files-found: error
+          retention-days: 14
