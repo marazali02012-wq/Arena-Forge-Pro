@@ -32,7 +32,7 @@ def init(path):
         con.executescript(SCHEMA)
 
 def number(x):
-    return type(x) in (int, float) and math.isfinite(x) and 0 <= x <= 10_000_000
+    return type(x) in (int, float) and 0 <= x <= 10_000_000 and math.isfinite(x)
 
 def same(a, b):
     return math.isclose(a, b, rel_tol=0, abs_tol=1e-7)
@@ -40,7 +40,7 @@ def same(a, b):
 def normalize(match_id, raw):
     if not isinstance(match_id,str) or not re.fullmatch(r"qa-[a-z0-9-]{1,64}",match_id):
         raise ValueError("invalid QA match")
-    if not isinstance(raw,dict) or type(raw.get("finalHP")) is not int or raw["finalHP"]!=0 or raw.get("views")!=4:
+    if not isinstance(raw,dict) or type(raw.get("finalHP")) is not int or raw["finalHP"]!=0 or type(raw.get("views")) is not int or raw["views"]!=4:
         raise ValueError("boss defeat from four-seat fixture required")
     sha=raw.get("sha256")
     if not isinstance(sha,str) or not re.fullmatch(r"[a-f0-9]{64}",sha):
@@ -61,7 +61,10 @@ def normalize(match_id, raw):
     a,b=by[0]+by[2],by[1]+by[3]
     if not (same(a,t["A"]) and same(b,t["B"]) and same(a+b+unknown,t["total"])):
         raise ValueError("damage totals do not reconcile")
-    initial=raw.get("bossBefore",{}).get("hp")
+    boss=raw.get("bossBefore")
+    if not isinstance(boss,dict):
+        raise ValueError("invalid boss HP evidence")
+    initial=boss.get("hp")
     heals=raw.get("heals",[])
     if not number(initial) or initial<=0 or not isinstance(heals,list) or any(not isinstance(h,dict) or not number(h.get("amount")) for h in heals):
         raise ValueError("invalid boss HP evidence")
@@ -72,17 +75,36 @@ def normalize(match_id, raw):
             "boss_initial_hp":initial,"boss_healed":recovered,"unattributed":unknown,"team_damage":{"A":a,"B":b},
             "seats":[{"seat":i,"team":"A" if i%2 else "B","damage":v} for i,v in enumerate(by,1)]}
 
+def canonical_json(value):
+    # Integral floats and integers represent the same JSON numeric value.
+    def stable(v):
+        if type(v) is float and v.is_integer():
+            return int(v)
+        if isinstance(v,list):
+            return [stable(x) for x in v]
+        if isinstance(v,dict):
+            return {k:stable(x) for k,x in v.items()}
+        return v
+    return json.dumps(stable(value),sort_keys=True,separators=(",",":"),allow_nan=False)
+
 def seal(path, match_id, raw, *, post_insert=None):
     receipt=normalize(match_id,raw)
-    canonical=json.dumps(receipt,sort_keys=True,separators=(",",":"),allow_nan=False)
+    canonical=canonical_json(receipt)
     digest=hashlib.sha256(canonical.encode()).hexdigest()
     with closing(connect(path)) as con, con:
         con.execute("BEGIN IMMEDIATE")
         previous=con.execute("SELECT digest,finish_json FROM results WHERE match_id=?",(match_id,)).fetchone()
         if previous:
-            if previous[0]!=digest:
+            # Verify old bytes before allowing equivalent legacy numeric encodings.
+            if hashlib.sha256(previous[1].encode()).hexdigest()!=previous[0]:
                 return {"status":"conflict"}
-            return {"status":"existing","receipt":json.loads(previous[1])}
+            try:
+                stored=json.loads(previous[1])
+                if canonical_json(stored)!=canonical:
+                    return {"status":"conflict"}
+            except (ValueError,TypeError,OverflowError):
+                return {"status":"conflict"}
+            return {"status":"existing","receipt":stored}
         con.execute("INSERT INTO results VALUES (?,?,?)",(match_id,digest,canonical))
         con.executemany("INSERT INTO seat_receipts VALUES (?,?,?,?)",
                         [(match_id,r["seat"],r["team"],r["damage"]) for r in receipt["seats"]])
