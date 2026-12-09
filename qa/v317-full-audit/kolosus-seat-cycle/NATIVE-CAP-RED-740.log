@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/workspace/shared/afp-b04/kolosus-seat-cycle/browser.py", line 159, in <module>
+    assert all(x['cap']==3 and x['drawCount']==1 and len(x['hand'])==5 for x in refilled['seats']),refilled
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'deployed': 4, 'native': {'ally': 2, 'enemy': 4}, 'units': [{'id': 3, 'lane': 0, 'x': 0.41114548999999906, 'owner': {'seat': 1, 'team': 'A'}, 'engineSide': 'ally'}, {'id': 9, 'lane': 2, 'x': 0.41381376999999914, 'owner': {'seat': 3, 'team': 'A'}, 'engineSide': 'ally'}, {'id': 6, 'lane': 0, 'x': 0.6027395699999984, 'owner': {'seat': 2, 'team': 'B'}, 'engineSide': 'enemy'}, {'id': 12, 'lane': 2, 'x': 0.6033062299999981, 'owner': {'seat': 4, 'team': 'B'}, 'engineSide': 'enemy'}], 'seats': [{'energy': 2, 'hand': [8, 11, 7, 10, 1], 'cap': 2, 'drawCount': 1}, {'energy': 2, 'hand': [8, 11, 7, 10, 1], 'cap': 2, 'drawCount': 1}, {'energy': 2, 'hand': [8, 11, 7, 10, 1], 'cap': 2, 'drawCount': 1}, {'energy': 2, 'hand': [8, 11, 7, 10, 1], 'cap': 2, 'drawCount': 1}]}
