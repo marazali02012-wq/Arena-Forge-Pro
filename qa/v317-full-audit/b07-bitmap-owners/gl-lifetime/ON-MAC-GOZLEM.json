@@ -1,0 +1,293 @@
+{
+  "source_sha256": "a6cfc4d2c360a447ec4cf55c0834ed07b6b68d96bc9856185df2e892c54a25a9",
+  "viewport": [
+    800,
+    360
+  ],
+  "browser": "Headless Chromium software Canvas fallback",
+  "run_exit": 1,
+  "idle_end_available": false,
+  "page_errors": [],
+  "matches": [
+    {
+      "match": 1,
+      "outcome": "win",
+      "start_floor": 1,
+      "end_floor": 2,
+      "real_drags": 12,
+      "frames": {
+        "n": 2732,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 33.4,
+        "over_50ms": 12,
+        "over_250ms": 0,
+        "over_1000ms": 0
+      },
+      "result_memory": {
+        "renderer_rss_kib": 834844,
+        "renderer_pss_kib": 781845,
+        "renderer_pss_anon_kib": 583840,
+        "renderer_pss_shmem_kib": 134012,
+        "renderer_pids": [
+          86
+        ],
+        "atlas_bytes": 5982912
+      },
+      "next_start_atlas_bytes": 0
+    },
+    {
+      "match": 2,
+      "outcome": "win",
+      "start_floor": 2,
+      "end_floor": 3,
+      "real_drags": 11,
+      "frames": {
+        "n": 2271,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 49.9,
+        "over_50ms": 9,
+        "over_250ms": 0,
+        "over_1000ms": 0
+      },
+      "result_memory": {
+        "renderer_rss_kib": 836744,
+        "renderer_pss_kib": 784370,
+        "renderer_pss_anon_kib": 577022,
+        "renderer_pss_shmem_kib": 143884,
+        "renderer_pids": [
+          86
+        ],
+        "atlas_bytes": 4941056
+      },
+      "next_start_atlas_bytes": 0
+    },
+    {
+      "match": 3,
+      "outcome": "win",
+      "start_floor": 3,
+      "end_floor": 4,
+      "real_drags": 10,
+      "frames": {
+        "n": 2182,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 50,
+        "over_50ms": 11,
+        "over_250ms": 0,
+        "over_1000ms": 0
+      },
+      "result_memory": {
+        "renderer_rss_kib": 856564,
+        "renderer_pss_kib": 804023,
+        "renderer_pss_anon_kib": 583370,
+        "renderer_pss_shmem_kib": 157462,
+        "renderer_pids": [
+          86
+        ],
+        "atlas_bytes": 5198720
+      },
+      "next_start_atlas_bytes": 0
+    },
+    {
+      "match": 4,
+      "outcome": "win",
+      "start_floor": 4,
+      "end_floor": 5,
+      "real_drags": 11,
+      "frames": {
+        "n": 2602,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 33.4,
+        "over_50ms": 6,
+        "over_250ms": 0,
+        "over_1000ms": 0
+      },
+      "result_memory": {
+        "renderer_rss_kib": 863960,
+        "renderer_pss_kib": 812066,
+        "renderer_pss_anon_kib": 588934,
+        "renderer_pss_shmem_kib": 160672,
+        "renderer_pids": [
+          86
+        ],
+        "atlas_bytes": 5982912
+      },
+      "next_start_atlas_bytes": 0
+    },
+    {
+      "match": 5,
+      "outcome": "win",
+      "start_floor": 5,
+      "end_floor": 6,
+      "real_drags": 11,
+      "frames": {
+        "n": 2434,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 50,
+        "over_50ms": 20,
+        "over_250ms": 0,
+        "over_1000ms": 0
+      },
+      "result_memory": {
+        "renderer_rss_kib": 879404,
+        "renderer_pss_kib": 826221,
+        "renderer_pss_anon_kib": 588790,
+        "renderer_pss_shmem_kib": 174466,
+        "renderer_pids": [
+          86
+        ],
+        "atlas_bytes": 4941056
+      },
+      "next_start_atlas_bytes": 0
+    },
+    {
+      "match": 6,
+      "outcome": "win",
+      "start_floor": 6,
+      "end_floor": 7,
+      "real_drags": 10,
+      "frames": {
+        "n": 2284,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 49.9,
+        "over_50ms": 5,
+        "over_250ms": 0,
+        "over_1000ms": 0
+      },
+      "result_memory": {
+        "renderer_rss_kib": 872716,
+        "renderer_pss_kib": 819775,
+        "renderer_pss_anon_kib": 581458,
+        "renderer_pss_shmem_kib": 175658,
+        "renderer_pids": [
+          86
+        ],
+        "atlas_bytes": 4694208
+      },
+      "next_start_atlas_bytes": 0
+    },
+    {
+      "match": 7,
+      "outcome": "win",
+      "start_floor": 7,
+      "end_floor": 8,
+      "real_drags": 10,
+      "frames": {
+        "n": 2357,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 50,
+        "over_50ms": 12,
+        "over_250ms": 0,
+        "over_1000ms": 0
+      },
+      "result_memory": {
+        "renderer_rss_kib": 876236,
+        "renderer_pss_kib": 821885,
+        "renderer_pss_anon_kib": 584126,
+        "renderer_pss_shmem_kib": 175562,
+        "renderer_pids": [
+          86
+        ],
+        "atlas_bytes": 5004096
+      },
+      "next_start_atlas_bytes": 0
+    },
+    {
+      "match": 8,
+      "outcome": "win",
+      "start_floor": 8,
+      "end_floor": 9,
+      "real_drags": 9,
+      "frames": {
+        "n": 2039,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 49.9,
+        "over_50ms": 9,
+        "over_250ms": 0,
+        "over_1000ms": 0
+      },
+      "result_memory": {
+        "renderer_rss_kib": 854236,
+        "renderer_pss_kib": 799690,
+        "renderer_pss_anon_kib": 586442,
+        "renderer_pss_shmem_kib": 152016,
+        "renderer_pids": [
+          86
+        ],
+        "atlas_bytes": 4941056
+      },
+      "next_start_atlas_bytes": 0
+    },
+    {
+      "match": 9,
+      "outcome": "win",
+      "start_floor": 9,
+      "end_floor": 10,
+      "real_drags": 10,
+      "frames": {
+        "n": 2472,
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 33.5,
+        "over_50ms": 9,
+        "over_250ms": 0,
+        "over_1000ms": 0
+      },
+      "result_memory": {
+        "renderer_rss_kib": 928772,
+        "renderer_pss_kib": 873514,
+        "renderer_pss_anon_kib": 663678,
+        "renderer_pss_shmem_kib": 148672,
+        "renderer_pids": [
+          86
+        ],
+        "atlas_bytes": 5982912
+      },
+      "next_start_atlas_bytes": 0
+    },
+    {
+      "match": 10,
+      "outcome": "loss",
+      "start_floor": 10,
+      "end_floor": 10,
+      "real_drags": 13,
+      "frames": {
+        "n": 2859,
+        "p50_ms": 16.7,
+        "p95_ms": 33.3,
+        "p99_ms": 50,
+        "over_50ms": 23,
+        "over_250ms": 0,
+        "over_1000ms": 0
+      },
+      "result_memory": {
+        "renderer_rss_kib": 932244,
+        "renderer_pss_kib": 876986,
+        "renderer_pss_anon_kib": 662374,
+        "renderer_pss_shmem_kib": 153390,
+        "renderer_pids": [
+          86
+        ],
+        "atlas_bytes": 4924160
+      },
+      "next_start_atlas_bytes": null
+    }
+  ],
+  "menu": {
+    "renderer_rss_kib": 927864,
+    "renderer_pss_kib": 871936,
+    "renderer_pss_anon_kib": 650308,
+    "renderer_pss_shmem_kib": 159610,
+    "renderer_pids": [
+      86
+    ],
+    "atlas_bytes": 0
+  }
+}
