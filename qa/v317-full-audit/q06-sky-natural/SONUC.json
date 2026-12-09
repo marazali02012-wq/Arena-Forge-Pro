@@ -1,0 +1,151 @@
+{
+ "sha256": "488f27a7c6956699b9785b4e1b90e04a7076f62c101736207859954965336602",
+ "rows": [
+  {
+   "width": 740,
+   "before": {
+    "floor": 5,
+    "best": 0,
+    "credits": 250,
+    "cups": 0
+   },
+   "after": {
+    "floor": 5,
+    "best": 0,
+    "credits": 290,
+    "cups": 0
+   },
+   "results": [
+    {
+     "v": "loss",
+     "mode": "sky",
+     "resultMode": "",
+     "kind": "sky",
+     "sec": 53,
+     "gain": {
+      "cups": 0,
+      "credits": 40,
+      "tp": 35,
+      "dust": 0,
+      "levels": 0
+     },
+     "stats": {
+      "deployed": 12,
+      "kills": 7,
+      "damage": 503,
+      "towerDamage": 39709,
+      "portalTaken": 39819,
+      "spells": 0,
+      "lost": 9
+     }
+    }
+   ],
+   "errors": [],
+   "drags": 12,
+   "observed": {
+    "spawn": 1,
+    "walk": true,
+    "maxWalk": 0.26845121337619615,
+    "pairs": 582,
+    "shift": 4.239879583067729,
+    "normalBoss": 5,
+    "normalAlly": 5,
+    "specialBoss": 3,
+    "lane": 2,
+    "t": 52.917000000000996,
+    "first": 30.017899999999877,
+    "name": "Fırtına Ejderi",
+    "marks": [
+     {
+      "t": 36.51770000000009,
+      "loss": 11,
+      "lane": 2
+     },
+     {
+      "t": 36.51770000000009,
+      "loss": 11,
+      "lane": 2
+     },
+     {
+      "t": 36.51770000000009,
+      "loss": 11,
+      "lane": 2
+     }
+    ]
+   }
+  },
+  {
+   "width": 800,
+   "before": {
+    "floor": 5,
+    "best": 0,
+    "credits": 250,
+    "cups": 0
+   },
+   "after": {
+    "floor": 5,
+    "best": 0,
+    "credits": 290,
+    "cups": 0
+   },
+   "results": [
+    {
+     "v": "loss",
+     "mode": "sky",
+     "resultMode": "",
+     "kind": "sky",
+     "sec": 39,
+     "gain": {
+      "cups": 0,
+      "credits": 40,
+      "tp": 35,
+      "dust": 0,
+      "levels": 0
+     },
+     "stats": {
+      "deployed": 9,
+      "kills": 1,
+      "damage": 327,
+      "towerDamage": 39246,
+      "portalTaken": 39819,
+      "spells": 0,
+      "lost": 7
+     }
+    }
+   ],
+   "errors": [],
+   "drags": 9,
+   "observed": {
+    "spawn": 1,
+    "walk": true,
+    "maxWalk": 0.13112391705600057,
+    "pairs": 440,
+    "shift": 8.64,
+    "normalBoss": 7,
+    "normalAlly": 3,
+    "specialBoss": 3,
+    "lane": 0,
+    "t": 39.465099999999715,
+    "first": 30.032099999999346,
+    "name": "Fırtına Ejderi",
+    "marks": [
+     {
+      "t": 36.53179999999954,
+      "loss": 11,
+      "lane": 0
+     },
+     {
+      "t": 36.53179999999954,
+      "loss": 10,
+      "lane": 1
+     },
+     {
+      "t": 36.53179999999954,
+      "loss": 11,
+      "lane": 1
+     }
+    ]
+   }
+  }
+ ]
+}
