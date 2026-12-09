@@ -1,0 +1,220 @@
+{
+  "red-800": {
+    "width": 800,
+    "setup": {
+      "hp": 44.800000000000004,
+      "time": 1.2397999999999996,
+      "spell": "te_circle"
+    },
+    "passive": {
+      "time": 2.639699999999999,
+      "hp": 70.4256,
+      "events": [
+        {
+          "time": 1.2565000000000004,
+          "source": "legacy-ai",
+          "team": "enemy",
+          "hero": "noella",
+          "spell": "te_circle",
+          "lane": 1
+        }
+      ],
+      "cards": 0
+    },
+    "pageErrors": []
+  },
+  "fixed-740": {
+    "width": 740,
+    "setup": {
+      "hp": 44.800000000000004,
+      "time": 1.4428999999985106,
+      "spell": "te_circle"
+    },
+    "passive": {
+      "time": 2.8594999999985093,
+      "hp": 44.800000000000004,
+      "events": [],
+      "cards": 0
+    },
+    "pageErrors": [],
+    "explicitAccepted": true,
+    "afterExplicit": {
+      "time": 3.2427999999985078,
+      "hp": 70.4256,
+      "events": [
+        {
+          "time": 2.9927999999985087,
+          "source": "explicit-engine",
+          "team": "enemy",
+          "hero": "alayna",
+          "spell": "te_circle",
+          "lane": 1
+        }
+      ],
+      "cards": 0
+    }
+  },
+  "fixed-800": {
+    "width": 800,
+    "setup": {
+      "hp": 44.800000000000004,
+      "time": 1.3375000000007466,
+      "spell": "te_circle"
+    },
+    "passive": {
+      "time": 2.704200000000745,
+      "hp": 44.800000000000004,
+      "events": [],
+      "cards": 0
+    },
+    "pageErrors": [],
+    "explicitAccepted": true,
+    "afterExplicit": {
+      "time": 3.2041000000007447,
+      "hp": 74.26944,
+      "events": [
+        {
+          "time": 2.8542000000007453,
+          "source": "explicit-engine",
+          "team": "enemy",
+          "hero": "terrin",
+          "spell": "te_circle",
+          "lane": 1
+        }
+      ],
+      "cards": 0
+    }
+  },
+  "solo-800": {
+    "width": 800,
+    "setup": {
+      "hp": 44.800000000000004,
+      "time": 1.2833000000007457,
+      "spell": "te_circle"
+    },
+    "passive": {
+      "time": 2.6833000000007448,
+      "hp": 70.4256,
+      "events": [
+        {
+          "time": 1.300100000000745,
+          "source": "legacy-ai",
+          "team": "enemy",
+          "hero": "noella",
+          "spell": "te_circle",
+          "lane": 1
+        }
+      ],
+      "cards": 0
+    },
+    "pageErrors": []
+  },
+  "full-legacy-800": {
+    "width": 800,
+    "clock": 36.46720000000082,
+    "finalHp": 0,
+    "finish": "boss_defeated:82",
+    "tally": {
+      "A": 168,
+      "B": 168,
+      "unattributed": 0,
+      "bySeat": [
+        109,
+        132,
+        59,
+        36
+      ],
+      "total": 336
+    },
+    "slamTeams": [
+      "A",
+      "B"
+    ],
+    "pageErrors": [],
+    "casts": [
+      {
+        "time": 8.451600000001141,
+        "source": "legacy-ai",
+        "team": "enemy",
+        "hero": "alayna",
+        "spell": "al_dark",
+        "lane": 2
+      },
+      {
+        "time": 9.28500000000113,
+        "source": "legacy-ai",
+        "team": "enemy",
+        "hero": "alayna",
+        "spell": "al_clone",
+        "lane": 1
+      },
+      {
+        "time": 26.83420000000078,
+        "source": "legacy-ai",
+        "team": "enemy",
+        "hero": "alayna",
+        "spell": "al_dark",
+        "lane": 1
+      },
+      {
+        "time": 27.684200000000747,
+        "source": "legacy-ai",
+        "team": "enemy",
+        "hero": "alayna",
+        "spell": "al_clone",
+        "lane": 1
+      }
+    ],
+    "plays": 36
+  },
+  "full-fixed-740": {
+    "width": 740,
+    "clock": 32.05199999999955,
+    "finalHp": 0,
+    "finish": "boss_defeated:72",
+    "tally": {
+      "A": 105,
+      "B": 231,
+      "unattributed": 0,
+      "bySeat": [
+        62,
+        163,
+        43,
+        68
+      ],
+      "total": 336
+    },
+    "slamTeams": [
+      "A",
+      "B"
+    ],
+    "pageErrors": [],
+    "casts": [],
+    "plays": 32
+  },
+  "full-fixed-800": {
+    "width": 800,
+    "clock": 35.5736000000009,
+    "finalHp": 0,
+    "finish": "boss_defeated:80",
+    "tally": {
+      "A": 124,
+      "B": 212,
+      "unattributed": 0,
+      "bySeat": [
+        58,
+        88,
+        66,
+        124
+      ],
+      "total": 336
+    },
+    "slamTeams": [
+      "A",
+      "B"
+    ],
+    "pageErrors": [],
+    "casts": [],
+    "plays": 34
+  }
+}
