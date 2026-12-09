@@ -1,0 +1,6 @@
+# Ork ve Bronz Muhafız · üç koridor, iki yön
+- İki H2.5 deneme atlası, temel V317 `591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b`, 740×360 / 800×360. Yalnız yerel kontrollü Chromium 2D, tek rakip, Ağır Zırhlı istatistikleri. Doğal maç veya fiziksel cihaz değil.
+- 2 model × 3 koridor × 2 taraf × 2 boyut = 24 koşu. Bunların 4 dost-orta referansı önceki saldırı regresyonundan, diğer 20 koşu bu denetimden. Canı test sırasında zorla düşürmedik. Etkin/pasif atlasın konum, güç ve HP izi her karede aynı olmalı; gerçek rakip HP kaybı saldırı karesi 4–5 ve tek isabet efektiyle çakışmalı.
+- [SONUC.json](vurus-yon-sonuc.json) kayıtları mevcut. [Vuruş görünüşü](VURUS.webp) gerçek 740/800 ekran kırpımları; ölçek büyütülmedi.
+- **Görsel kabul verilmedi.** Ork bu ölçekte daha kolay ayırt ediliyor. Bronz'da yakın temasta silah/kol silueti rakibin kalkanından zor ayrılıyor. Üst koridorda mevcut ARENA · BRONZ etiketi baş hizasına düşüyor; stok modelde de görülen HUD sorunu, kemik hatası olarak sayılmadı. Sonraki kabul için gerçek kalabalık maçta yakın temas ve telefon ekranı ayrı doğrulanmalı.
+- [Adım ve mezar geçişi](ADIM-TEKRAR-CIZIM-MEZAR.md) ayrı kontrollü denetimdir. Ana oyun, V317 paket kaynağı, canlı sunucu ve Play değişmedi; iki model bu raporla üretime alınmadı.

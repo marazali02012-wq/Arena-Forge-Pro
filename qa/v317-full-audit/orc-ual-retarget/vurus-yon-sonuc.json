@@ -1,0 +1,584 @@
+{
+  "source_sha256": "591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b",
+  "renderer": "controlled Chromium canvas 2D, not physical device",
+  "passed": 24,
+  "total": 24,
+  "tests": [
+    {
+      "model": "orc",
+      "lane": 1,
+      "team": "ally",
+      "width": 740,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        1
+      ],
+      "trace_sha256": "1f445c64a7c82a99de89fe447acc8855689f984537f3503c97826061751084b5",
+      "pass": true
+    },
+    {
+      "model": "orc",
+      "lane": 1,
+      "team": "ally",
+      "width": 800,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        1
+      ],
+      "trace_sha256": "6188c5f5140b3dd2358b08c98d7d443cd2140793013f1d4fa70468979e855a8b",
+      "pass": true
+    },
+    {
+      "model": "orc",
+      "lane": 1,
+      "team": "enemy",
+      "width": 740,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        -1
+      ],
+      "trace_sha256": "183f63cbcba6411a44df939162cd5b7afd43a0fe9ab6ec82c3e10f6d84415adc",
+      "pass": true
+    },
+    {
+      "model": "orc",
+      "lane": 1,
+      "team": "enemy",
+      "width": 800,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        -1
+      ],
+      "trace_sha256": "4ba54f43608f7f48145d9559f2ac5748ef51ba2b0fc667aa0195b7a924bee3bd",
+      "pass": true
+    },
+    {
+      "model": "orc",
+      "lane": 2,
+      "team": "ally",
+      "width": 740,
+      "reused_center": true,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        1
+      ],
+      "trace_sha256": "869501361d5896dbc573844d0711b1a7cb31b9b731fafeb221c2a002b54a1757",
+      "pass": true
+    },
+    {
+      "model": "orc",
+      "lane": 2,
+      "team": "ally",
+      "width": 800,
+      "reused_center": true,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        1
+      ],
+      "trace_sha256": "a762e4179c775c9628121412513313425420d447e6f3ba0b421afdfbf7f96756",
+      "pass": true
+    },
+    {
+      "model": "orc",
+      "lane": 2,
+      "team": "enemy",
+      "width": 740,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        -1
+      ],
+      "trace_sha256": "48ffeeea929850bf70ba6f1dd6bfd5bc1357b818f8d1c8675d01f109fec6a296",
+      "pass": true
+    },
+    {
+      "model": "orc",
+      "lane": 2,
+      "team": "enemy",
+      "width": 800,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        -1
+      ],
+      "trace_sha256": "1b490b095c31dd8d31b2f8374b7fbccd61f4788d785617e525ccd75687a97132",
+      "pass": true
+    },
+    {
+      "model": "orc",
+      "lane": 3,
+      "team": "ally",
+      "width": 740,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        1
+      ],
+      "trace_sha256": "bf7c2f7d6ec00de9ef392c8ae2153d37aab1abd147869c9fb9ab5f8df1be37f9",
+      "pass": true
+    },
+    {
+      "model": "orc",
+      "lane": 3,
+      "team": "ally",
+      "width": 800,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        1
+      ],
+      "trace_sha256": "1798e7ed8a6db7551cdab4b565a7784a0edf0cb96fc4df902a6c49e2b1fbb959",
+      "pass": true
+    },
+    {
+      "model": "orc",
+      "lane": 3,
+      "team": "enemy",
+      "width": 740,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        -1
+      ],
+      "trace_sha256": "39ebee0519bb4f78b60af20a7a9fc7a3fdd3027a1a65d6dcbad7663013242a00",
+      "pass": true
+    },
+    {
+      "model": "orc",
+      "lane": 3,
+      "team": "enemy",
+      "width": 800,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        -1
+      ],
+      "trace_sha256": "41ed41727431d574bc6833e1b9adfd3296b32c67030f39e3ebb16a27d9d0ee93",
+      "pass": true
+    },
+    {
+      "model": "guard-visible",
+      "lane": 1,
+      "team": "ally",
+      "width": 740,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        1
+      ],
+      "trace_sha256": "b3e1ec58301c3f7b1ae13baba8c623744275ddfdd5f6c53b6147b6ce17a0a948",
+      "pass": true
+    },
+    {
+      "model": "guard-visible",
+      "lane": 1,
+      "team": "ally",
+      "width": 800,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        1
+      ],
+      "trace_sha256": "3617927e737b668c41303198b8e0568f4cdf2d9bc4cad18aafab9b11a1652470",
+      "pass": true
+    },
+    {
+      "model": "guard-visible",
+      "lane": 1,
+      "team": "enemy",
+      "width": 740,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        -1
+      ],
+      "trace_sha256": "801537d4d541622f8aacf2de6933b2fc31437b1e94dc303a7a34ce2ff6aeece1",
+      "pass": true
+    },
+    {
+      "model": "guard-visible",
+      "lane": 1,
+      "team": "enemy",
+      "width": 800,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        -1
+      ],
+      "trace_sha256": "fa0960fe45ae10591439bfe927b0ebd2dbeed32871a42b74c7dde5d687b2c0ba",
+      "pass": true
+    },
+    {
+      "model": "guard-visible",
+      "lane": 2,
+      "team": "ally",
+      "width": 740,
+      "reused_center": true,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        1
+      ],
+      "trace_sha256": "e9b4e6955257bc95a92065a3716aed276e64fdc8eb738b7c748cbf9e1542c50a",
+      "pass": true
+    },
+    {
+      "model": "guard-visible",
+      "lane": 2,
+      "team": "ally",
+      "width": 800,
+      "reused_center": true,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        1
+      ],
+      "trace_sha256": "b47b4395621d1088b4f2014cc9dad834e3ca70fb8433c49bf68bac87a0b0e129",
+      "pass": true
+    },
+    {
+      "model": "guard-visible",
+      "lane": 2,
+      "team": "enemy",
+      "width": 740,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        -1
+      ],
+      "trace_sha256": "ea92a75feaaf51fc369c5e8cb321f3354d92a39de981efab101e7d41f04a1984",
+      "pass": true
+    },
+    {
+      "model": "guard-visible",
+      "lane": 2,
+      "team": "enemy",
+      "width": 800,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        -1
+      ],
+      "trace_sha256": "d9448263fb346a22c4ea969a50886157fb4be000cef5f36f4a0a34131a8b6dec",
+      "pass": true
+    },
+    {
+      "model": "guard-visible",
+      "lane": 3,
+      "team": "ally",
+      "width": 740,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        1
+      ],
+      "trace_sha256": "450491f1f47a2afc26d660aef124aed01ac7865d59ab4b28858dff0f2aa9f0ee",
+      "pass": true
+    },
+    {
+      "model": "guard-visible",
+      "lane": 3,
+      "team": "ally",
+      "width": 800,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        1
+      ],
+      "trace_sha256": "ef091ec13a08d54ae91c49dcc81d96910b5ddeee23f9192d05841cfadc5495e2",
+      "pass": true
+    },
+    {
+      "model": "guard-visible",
+      "lane": 3,
+      "team": "enemy",
+      "width": 740,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        -1
+      ],
+      "trace_sha256": "c0b3a3c012205a0210c72e55291ba28bbe59ba6a7e814a46b48b015cc4c659f6",
+      "pass": true
+    },
+    {
+      "model": "guard-visible",
+      "lane": 3,
+      "team": "enemy",
+      "width": 800,
+      "reused_center": false,
+      "hit": [
+        {
+          "frame": 217,
+          "damage": 19,
+          "pose": [
+            "strike",
+            4
+          ]
+        }
+      ],
+      "same": true,
+      "fx": 1,
+      "faces": [
+        -1
+      ],
+      "trace_sha256": "f92c1732dbfccfd280962534138ea4939f7a15a86ba4d8131da38ca2ea4ae948",
+      "pass": true
+    }
+  ]
+}
