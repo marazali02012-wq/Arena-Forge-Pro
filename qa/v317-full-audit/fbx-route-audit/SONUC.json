@@ -1,0 +1,69 @@
+{
+  "sha256": "94775b0a6c0761c29b3c69c92c6bd3624984ae724abac1a9c48945320ab9302f",
+  "cases": [
+    {
+      "width": 740,
+      "team": "ally",
+      "render_mode": "2d",
+      "paths": {
+        "native-canvas-mesh": 66,
+        "offline-mesh-attack-sheet": 38
+      },
+      "walk_frames": 38,
+      "hits": 3,
+      "hp_start": 10000,
+      "hp_low": 9949,
+      "model_requests": 0,
+      "art_atlas_installed": false,
+      "errors": []
+    },
+    {
+      "width": 740,
+      "team": "enemy",
+      "render_mode": "2d",
+      "paths": {
+        "native-canvas-mesh": 65,
+        "offline-mesh-attack-sheet": 39
+      },
+      "walk_frames": 38,
+      "hits": 3,
+      "hp_start": 10000,
+      "hp_low": 9949,
+      "model_requests": 0,
+      "art_atlas_installed": false,
+      "errors": []
+    },
+    {
+      "width": 800,
+      "team": "ally",
+      "render_mode": "2d",
+      "paths": {
+        "native-canvas-mesh": 66,
+        "offline-mesh-attack-sheet": 38
+      },
+      "walk_frames": 38,
+      "hits": 3,
+      "hp_start": 10000,
+      "hp_low": 9949,
+      "model_requests": 0,
+      "art_atlas_installed": false,
+      "errors": []
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "render_mode": "2d",
+      "paths": {
+        "native-canvas-mesh": 65,
+        "offline-mesh-attack-sheet": 39
+      },
+      "walk_frames": 38,
+      "hits": 3,
+      "hp_start": 10000,
+      "hp_low": 9949,
+      "model_requests": 0,
+      "art_atlas_installed": false,
+      "errors": []
+    }
+  ]
+}
