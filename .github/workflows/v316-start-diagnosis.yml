@@ -81,7 +81,35 @@ jobs:
                   if start:
                     p.touchscreen.tap(*start['center'])
                     p.wait_for_timeout(2200)
-                    frame('visible-tutorial-tap')
+                    first=frame('visible-tutorial-tap')
+                    assert first['playing'] and first['mode']=='duel'
+                    # The UI highlighted Alize Bıçaklı and a blue middle-lane target.
+                    # Do not change timers, deck, health, storage or battle state.
+                    drag_count=0
+                    def drag(x,y,X,Y):
+                      p.mouse.move(x,y); p.mouse.down(); p.mouse.move(X,Y,steps=10); p.mouse.up()
+                    drag(181,321,227,174)
+                    drag_count+=1
+                    p.wait_for_timeout(1300)
+                    frame('first-card')
+                    deadline=time.monotonic()+166
+                    while time.monotonic()<deadline:
+                      obs=p.evaluate(view)
+                      if not obs['playing']: break
+                      ready=p.locator('#battleRoster .battlePick.energy-ready').first
+                      if ready.count() and (r:=ready.bounding_box(timeout=1200)):
+                        drag(r['x']+r['width']/2,r['y']+r['height']/2,230,174)
+                        drag_count+=1
+                      p.wait_for_timeout(600)
+                    summary=frame('terminal-tutorial-state')
+                    trace[-1]['drag_count']=drag_count
+                    trace[-1]['showed_result']=p.locator('#end').is_visible()
+                    if not summary['playing']:
+                      go=p.locator('#end [data-afqv-act="go"]:visible').first
+                      if go.count():
+                        go.tap(timeout=4000)
+                        p.wait_for_timeout(1300)
+                        frame('after-tutorial-continue')
                 else:
                   for index, xy in enumerate(((765,270),(260,270),(73,126)),1):
                     p.touchscreen.tap(*xy)
