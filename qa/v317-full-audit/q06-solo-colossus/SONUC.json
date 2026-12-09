@@ -1,0 +1,230 @@
+{
+ "rows": [
+  {
+   "width": 740,
+   "variant": "base",
+   "sha256": "731240edabe68fce576dc0aec8abe9169eddb5556c50bf1f9f168fbfbbdb6b78",
+   "first": {
+    "t": 1.034899999999628,
+    "x": 0.8383428587999999,
+    "hp": 336,
+    "kind": "idle",
+    "frame": 4,
+    "ok": true,
+    "visible": true
+   },
+   "normal_hits": 29,
+   "slam_hp": [
+    21,
+    5,
+    21,
+    22,
+    23,
+    19,
+    23,
+    23
+   ],
+   "announcements": [
+    "KADİM DEV · YER SARSINTISI!",
+    "KADİM DEV · YER SARSINTISI!"
+   ],
+   "result": {
+    "v": "win",
+    "mode": "boss",
+    "resultMode": "colossus",
+    "kind": "boss",
+    "sec": 19,
+    "gain": {
+     "cups": 0,
+     "credits": 200,
+     "tp": 100,
+     "dust": 0,
+     "levels": 1
+    },
+    "stats": {
+     "deployed": 5,
+     "kills": 1,
+     "damage": 336,
+     "towerDamage": 0,
+     "portalTaken": 0,
+     "spells": 0,
+     "lost": 6
+    }
+   },
+   "level_after": 2
+  },
+  {
+   "width": 740,
+   "variant": "fixed",
+   "sha256": "31e9fc249211984cd65f575fc7142fd15bf7dd89a899341d8de63255fe215d1c",
+   "first": {
+    "t": 1.0239,
+    "x": 0.8391639648,
+    "hp": 336,
+    "kind": "idle",
+    "frame": 4,
+    "ok": true,
+    "visible": true
+   },
+   "normal_hits": 49,
+   "slam_hp": [
+    21,
+    18,
+    21,
+    21,
+    21,
+    21,
+    21,
+    21,
+    21,
+    21,
+    21,
+    21,
+    21,
+    25,
+    26,
+    26,
+    26
+   ],
+   "announcements": [
+    "TAŞ KOLOSUS · YER SARSINTISI!",
+    "TAŞ KOLOSUS · YER SARSINTISI!",
+    "TAŞ KOLOSUS · YER SARSINTISI!",
+    "TAŞ KOLOSUS · YER SARSINTISI!",
+    "TAŞ KOLOSUS · YER SARSINTISI!"
+   ],
+   "result": {
+    "v": "win",
+    "mode": "boss",
+    "resultMode": "colossus",
+    "kind": "boss",
+    "sec": 42,
+    "gain": {
+     "cups": 0,
+     "credits": 200,
+     "tp": 100,
+     "dust": 0,
+     "levels": 1
+    },
+    "stats": {
+     "deployed": 11,
+     "kills": 3,
+     "damage": 707,
+     "towerDamage": 7128,
+     "portalTaken": 8061,
+     "spells": 0,
+     "lost": 11
+    }
+   },
+   "level_after": 2
+  },
+  {
+   "width": 800,
+   "variant": "base",
+   "sha256": "731240edabe68fce576dc0aec8abe9169eddb5556c50bf1f9f168fbfbbdb6b78",
+   "first": {
+    "t": 1.0326999999999074,
+    "x": 0.8391689412,
+    "hp": 336,
+    "kind": "idle",
+    "frame": 4,
+    "ok": true,
+    "visible": true
+   },
+   "normal_hits": 43,
+   "slam_hp": [
+    21,
+    21,
+    21,
+    18,
+    21,
+    21,
+    21,
+    21,
+    21
+   ],
+   "announcements": [
+    "KADİM DEV · YER SARSINTISI!",
+    "KADİM DEV · YER SARSINTISI!",
+    "KADİM DEV · YER SARSINTISI!",
+    "KADİM DEV · YER SARSINTISI!"
+   ],
+   "result": {
+    "v": "win",
+    "mode": "boss",
+    "resultMode": "colossus",
+    "kind": "boss",
+    "sec": 37,
+    "gain": {
+     "cups": 0,
+     "credits": 200,
+     "tp": 100,
+     "dust": 0,
+     "levels": 1
+    },
+    "stats": {
+     "deployed": 9,
+     "kills": 2,
+     "damage": 756,
+     "towerDamage": 2726,
+     "portalTaken": 5838,
+     "spells": 0,
+     "lost": 8
+    }
+   },
+   "level_after": 2
+  },
+  {
+   "width": 800,
+   "variant": "fixed",
+   "sha256": "31e9fc249211984cd65f575fc7142fd15bf7dd89a899341d8de63255fe215d1c",
+   "first": {
+    "t": 1.0182000000001867,
+    "x": 0.8391689412,
+    "hp": 336,
+    "kind": "idle",
+    "frame": 4,
+    "ok": true,
+    "visible": true
+   },
+   "normal_hits": 32,
+   "slam_hp": [
+    21,
+    21,
+    21,
+    21,
+    25,
+    10
+   ],
+   "announcements": [
+    "TAŞ KOLOSUS · YER SARSINTISI!",
+    "TAŞ KOLOSUS · YER SARSINTISI!",
+    "TAŞ KOLOSUS · YER SARSINTISI!"
+   ],
+   "result": {
+    "v": "win",
+    "mode": "boss",
+    "resultMode": "colossus",
+    "kind": "boss",
+    "sec": 29,
+    "gain": {
+     "cups": 0,
+     "credits": 200,
+     "tp": 100,
+     "dust": 0,
+     "levels": 1
+    },
+    "stats": {
+     "deployed": 6,
+     "kills": 2,
+     "damage": 378,
+     "towerDamage": 0,
+     "portalTaken": 2780,
+     "spells": 0,
+     "lost": 7
+    }
+   },
+   "level_after": 2
+  }
+ ]
+}
