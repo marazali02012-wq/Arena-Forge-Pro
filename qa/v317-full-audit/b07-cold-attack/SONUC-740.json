@@ -1,0 +1,54 @@
+{
+  "base": [
+    {
+      "seen": 0.7104999999999538,
+      "bitmapOnFirstDraw": false,
+      "ready": 0.7770999999999534,
+      "eligible": 8.976799999999985,
+      "hit": 9.276799999999977,
+      "drawn": 8.976799999999985,
+      "missesBeforeHit": 0,
+      "delay_ms": 0.0,
+      "decode_ms": 66.6,
+      "menu_bytes": 2647040
+    },
+    {
+      "seen": 0.5308999999999068,
+      "bitmapOnFirstDraw": true,
+      "ready": 0.5308999999999068,
+      "eligible": 8.897199999999938,
+      "hit": 9.197199999999937,
+      "drawn": 8.897199999999938,
+      "missesBeforeHit": 0,
+      "delay_ms": 0.0,
+      "decode_ms": 0.0,
+      "menu_bytes": 2647040
+    }
+  ],
+  "ram": [
+    {
+      "seen": 0.732500000000093,
+      "bitmapOnFirstDraw": false,
+      "ready": 0.8158000000000932,
+      "eligible": 8.948700000000114,
+      "hit": 9.24880000000011,
+      "drawn": 8.948700000000114,
+      "missesBeforeHit": 0,
+      "delay_ms": 0.0,
+      "decode_ms": 83.3,
+      "menu_bytes": 0
+    },
+    {
+      "seen": 0.44890000000009234,
+      "bitmapOnFirstDraw": false,
+      "ready": 0.515600000000093,
+      "eligible": 8.865300000000127,
+      "hit": 9.165300000000121,
+      "drawn": 8.865300000000127,
+      "missesBeforeHit": 0,
+      "delay_ms": 0.0,
+      "decode_ms": 66.7,
+      "menu_bytes": 0
+    }
+  ]
+}
