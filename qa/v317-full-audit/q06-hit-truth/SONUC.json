@@ -1,0 +1,270 @@
+{
+  "740": [
+    {
+      "scenario": "dodge",
+      "unit": "af37_tas_devi",
+      "team": "ally",
+      "damage": 0,
+      "shield": 0,
+      "old": 0.18,
+      "new": 0,
+      "oldHurt": 0.09999999999999994,
+      "newHurt": 0
+    },
+    {
+      "scenario": "immune",
+      "unit": "af37_tas_devi",
+      "team": "ally",
+      "damage": 0,
+      "shield": 0,
+      "old": 0.18,
+      "new": 0,
+      "oldHurt": 0.09999999999999994,
+      "newHurt": 0
+    },
+    {
+      "scenario": "absorb",
+      "unit": "af37_tas_devi",
+      "team": "ally",
+      "damage": 0,
+      "shield": 64.80000000000001,
+      "old": 0.13,
+      "new": 0,
+      "oldHurt": 0.09999999999999994,
+      "newHurt": 0
+    },
+    {
+      "scenario": "prior",
+      "unit": "af37_tas_devi",
+      "team": "ally",
+      "damage": 0,
+      "shield": 64.80000000000001,
+      "old": 0.13,
+      "new": 0.061,
+      "oldHurt": 0.09999999999999994,
+      "newHurt": 0.09999999999999994
+    },
+    {
+      "scenario": "partial",
+      "unit": "af37_tas_devi",
+      "team": "ally",
+      "damage": 53,
+      "shield": 12,
+      "old": 0.13,
+      "new": 0.13,
+      "oldHurt": 0.09999999999999994,
+      "newHurt": 0.09999999999999994
+    },
+    {
+      "scenario": "direct",
+      "unit": "af37_tas_devi",
+      "team": "ally",
+      "damage": 65,
+      "shield": 0,
+      "old": 0.13,
+      "new": 0.13,
+      "oldHurt": 0.09999999999999994,
+      "newHurt": 0.09999999999999994
+    },
+    {
+      "scenario": "dodge",
+      "unit": "afn_zincir_kiran",
+      "team": "ally",
+      "damage": 0,
+      "shield": 0,
+      "old": 0.18,
+      "new": 0,
+      "oldHurt": null,
+      "newHurt": null
+    },
+    {
+      "scenario": "immune",
+      "unit": "afn_zincir_kiran",
+      "team": "ally",
+      "damage": 0,
+      "shield": 0,
+      "old": 0.18,
+      "new": 0,
+      "oldHurt": null,
+      "newHurt": null
+    },
+    {
+      "scenario": "absorb",
+      "unit": "afn_zincir_kiran",
+      "team": "ally",
+      "damage": 0,
+      "shield": 73.60000000000001,
+      "old": 0.13,
+      "new": 0,
+      "oldHurt": null,
+      "newHurt": null
+    },
+    {
+      "scenario": "prior",
+      "unit": "afn_zincir_kiran",
+      "team": "ally",
+      "damage": 0,
+      "shield": 73.60000000000001,
+      "old": 0.13,
+      "new": 0.061,
+      "oldHurt": null,
+      "newHurt": null
+    },
+    {
+      "scenario": "partial",
+      "unit": "afn_zincir_kiran",
+      "team": "ally",
+      "damage": 62,
+      "shield": 12,
+      "old": 0.13,
+      "new": 0.13,
+      "oldHurt": null,
+      "newHurt": null
+    },
+    {
+      "scenario": "direct",
+      "unit": "afn_zincir_kiran",
+      "team": "ally",
+      "damage": 74,
+      "shield": 0,
+      "old": 0.13,
+      "new": 0.13,
+      "oldHurt": null,
+      "newHurt": null
+    }
+  ],
+  "800": [
+    {
+      "scenario": "dodge",
+      "unit": "af37_tas_devi",
+      "team": "enemy",
+      "damage": 0,
+      "shield": 0,
+      "old": 0.18,
+      "new": 0,
+      "oldHurt": 0.09999999999999994,
+      "newHurt": 0
+    },
+    {
+      "scenario": "immune",
+      "unit": "af37_tas_devi",
+      "team": "enemy",
+      "damage": 0,
+      "shield": 0,
+      "old": 0.18,
+      "new": 0,
+      "oldHurt": 0.09999999999999994,
+      "newHurt": 0
+    },
+    {
+      "scenario": "absorb",
+      "unit": "af37_tas_devi",
+      "team": "enemy",
+      "damage": 0,
+      "shield": 64.80000000000001,
+      "old": 0.13,
+      "new": 0,
+      "oldHurt": 0.09999999999999994,
+      "newHurt": 0
+    },
+    {
+      "scenario": "prior",
+      "unit": "af37_tas_devi",
+      "team": "enemy",
+      "damage": 0,
+      "shield": 64.80000000000001,
+      "old": 0.13,
+      "new": 0.061,
+      "oldHurt": 0.09999999999999994,
+      "newHurt": 0.09999999999999994
+    },
+    {
+      "scenario": "partial",
+      "unit": "af37_tas_devi",
+      "team": "enemy",
+      "damage": 53,
+      "shield": 12,
+      "old": 0.13,
+      "new": 0.13,
+      "oldHurt": 0.09999999999999994,
+      "newHurt": 0.09999999999999994
+    },
+    {
+      "scenario": "direct",
+      "unit": "af37_tas_devi",
+      "team": "enemy",
+      "damage": 65,
+      "shield": 0,
+      "old": 0.13,
+      "new": 0.13,
+      "oldHurt": 0.09999999999999994,
+      "newHurt": 0.09999999999999994
+    },
+    {
+      "scenario": "dodge",
+      "unit": "afn_zincir_kiran",
+      "team": "enemy",
+      "damage": 0,
+      "shield": 0,
+      "old": 0.18,
+      "new": 0,
+      "oldHurt": null,
+      "newHurt": null
+    },
+    {
+      "scenario": "immune",
+      "unit": "afn_zincir_kiran",
+      "team": "enemy",
+      "damage": 0,
+      "shield": 0,
+      "old": 0.18,
+      "new": 0,
+      "oldHurt": null,
+      "newHurt": null
+    },
+    {
+      "scenario": "absorb",
+      "unit": "afn_zincir_kiran",
+      "team": "enemy",
+      "damage": 0,
+      "shield": 73.60000000000001,
+      "old": 0.13,
+      "new": 0,
+      "oldHurt": null,
+      "newHurt": null
+    },
+    {
+      "scenario": "prior",
+      "unit": "afn_zincir_kiran",
+      "team": "enemy",
+      "damage": 0,
+      "shield": 73.60000000000001,
+      "old": 0.13,
+      "new": 0.061,
+      "oldHurt": null,
+      "newHurt": null
+    },
+    {
+      "scenario": "partial",
+      "unit": "afn_zincir_kiran",
+      "team": "enemy",
+      "damage": 62,
+      "shield": 12,
+      "old": 0.13,
+      "new": 0.13,
+      "oldHurt": null,
+      "newHurt": null
+    },
+    {
+      "scenario": "direct",
+      "unit": "afn_zincir_kiran",
+      "team": "enemy",
+      "damage": 74,
+      "shield": 0,
+      "old": 0.13,
+      "new": 0.13,
+      "oldHurt": null,
+      "newHurt": null
+    }
+  ]
+}
