@@ -1,0 +1,115 @@
+const fs=require('node:fs'),http=require('node:http'),assert=require('node:assert/strict'),crypto=require('node:crypto');
+const {chromium}=require('/opt/codex/runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
+const source=process.argv[2]||'/workspace/shared/afp-b04/road-claim-rewards/candidate.html';
+const out=process.argv[3]||__dirname;
+const old=fs.readFileSync(source,'utf8');
+const sha=crypto.createHash('sha256').update(old).digest('hex');
+const marker='})();\n\n\n\n</script>\n<script id="v246HeroicHomeLayout">';
+const hook=`
+window.BossMotionAudit=(()=>{
+ let boss,dummy,seq,events,startResults=[],begin=0;
+ const origHit=af323ApplyHit,origDamage=af327DealDamage;
+ af323ApplyHit=function(u,v,...args){
+   const before=v.hp,r=origHit.call(this,u,v,...args);
+   if(events&&(u===boss||v===boss)&&before>v.hp)events.push({t:elapsed,kind:u===boss?'normal':'player-hit',loss:before-v.hp,range:unitAttackRange(u),dx:Math.abs(u.x-v.x)});
+   return r;
+ };
+ af327DealDamage=function(v,...args){
+   const before=v.hp,r=origDamage.call(this,v,...args),key=args[1]?.kind||'';
+   if(events&&v===dummy&&before>v.hp&&/^(boss_|echo-boss)/.test(key))events.push({t:elapsed,kind:key,loss:before-v.hp});
+   return r;
+ };
+ const stop=()=>{if(af316Raf)cancelAnimationFrame(af316Raf);af316Raf=0;};
+ const step=()=>{tick(last+50);stop();};
+ function snap(){
+  return {elapsed,playing,paused:battlePaused,x:boss?.x??null,hp:boss?.hp??null,walk:+(boss?._afp286?.a?.wW||boss?._af321?.wW||0).toFixed(3),
+   pose:boss?._afp286?.last?.state||boss?._afp286?.last?.type||boss?._afp286c?.last?.kind||boss?._af321?.style||null, frame:boss?._afp286c?.last?.frame??null, drawBoss:!!boss?._vis, hpA:dummy?.hp??null,
+   pulse:boss?.attackPulse||0,portal:enemySharedHP,smallWorld:dummy?.x??null,smallPaint:dummy?._vis?.x??null,bossPaint:boss?._vis?.x??null,shift:dummy&&typeof af317BossContact==='function'?af317BossContact(dummy,af320BodyPx(af320Resolve(dummy),dummy.lane)):0,err:window.__arenaForgeTickErrors||0};
+ }
+ return {
+ start(mode,lv){
+  stop();playing=false;boss=null;dummy=null;seq=0;events=[];startResults=[];
+  window.__AF321_FORCE_2D=true; window.__AFPOnlineContext=null; window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;window.__afSeed=317;
+  const prev=window.__AF39OnEnd; if(!this.endHook){window.__AF39OnEnd=function(...args){startResults.push(args[0]);return prev?.apply(this,args)};this.endHook=true;}
+  try {
+   if(mode==='campaign'){afpCampaignBattleState().level=lv;window.__afpStoryPass=true;afpLaunchPve('campaign');window.__afpStoryPass=false;}
+   else if(mode==='sky'){af36Sky().level=lv;af36Start('sky');}
+   else if(mode==='tower'){profile.towerFloor=lv;startGame('tower');}
+   else if(mode==='colossus'){const c=afpColossusRaidStateV36074();c.level=c.activeLevel=lv;c.bossSpawned=c.bossKilled=false;window.__AFPColossusPvEContext.active=true;window.__AFPColossusPvEContext.stage=lv;startGame('boss');}
+   else if(mode==='dark'||mode==='secret'){af35ForcedDiff='hard';af35ForcedKind=mode;startGame('duel');}
+   else if(mode==='flag'){af36Start('flag');}
+   else startGame(mode);
+  } finally {window.__AFPQueueFallbackBypass=false;window.__afVsPass=false;}
+  stop();if(!playing)throw Error('not playing '+mode);
+  if(mode==='echo'){const r=af203Run,phase=AF203_WAVES[3].phases[2];r.wave=4;r.phase=2;r.phaseSent=phase[0]-phase[1];r.nextSpawn=elapsed;}
+  else elapsed=mode==='colossus'?.98:Math.max(0,(AF36_BOSS_ENTRY[gameMode]||30)-.02);
+  last=lastPresentedFrame=performance.now();step();step();
+  const all=units.filter(u=>u.isBoss||u._af205Boss);boss=all[0];
+  const state={mode,lv,engine:gameMode,spawned:all.length,key:boss?._afpBossArtKey||boss?.heroType||null,repeated:boss?af36ForceBoss():false,errors:window.__arenaForgeTickErrors||0};
+  if(!boss)return state;
+  // Isolate this boss and one opponent; production route, worker engine, attack and special timers remain unchanged.
+  units=[boss];enemyClock=-500;eventClock=-500;
+  if(gameMode==='echo')af203Run.enemies=new Set([boss]);
+  dummy={team:'ally',isRoster:true,lane:boss.lane,x:boss.x-.23,heroType:'af37_kilicli_asker',hp:12000,maxHp:12000,atk:0,cd:1e4,attackPeriod:1.03,speed:0,mass:120,power:100,phase:0,facingDir:1,_af285R:Infinity};
+  units.push(dummy);begin=elapsed;state.startX=boss.x;state.speed=boss.speed;state.hp=boss.hp;
+  return state;
+ },
+ draw(){draw(0);return snap()},
+ run(n){const timeline=[];for(let i=0;i<n&&playing;i++){step();if(++seq%4===0)timeline.push(snap());}return {s:snap(),events:[...events],timeline,results:[...startResults]};},
+ finish(){if(!boss)return null;dummy.x=boss.x-.04;dummy.cd=0;dummy.atk=10000;dummy._af290WindEnd=0;dummy.stunUntil=0;dummy.speed=0;attack(dummy,boss);return snap();},
+ state:snap,
+ };
+})();
+`;
+assert.equal(old.split(marker).length,2);
+const sourceHtml=old.replace(marker,hook+marker);
+(async()=>{
+ fs.mkdirSync(out,{recursive:true});
+ const server=http.createServer((req,res)=>{if(req.url!=='/'){res.writeHead(404).end();return;}res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'}).end(sourceHtml);});
+ await new Promise(r=>server.listen(0,'127.0.0.1',r));let browser;
+ try {
+  browser=await chromium.launch({executablePath:'/workspace/shared/km-p0-natural/tools/chrome-headless-shell-linux64/chrome-headless-shell',args:['--no-sandbox','--disable-gpu','--disable-webgl']});
+  const widths=(process.env.WIDTHS||'740,800').split(',').map(Number), rows=[];
+  for(const width of widths){
+   const c=await browser.newContext({viewport:{width,height:360}}),p=await c.newPage(),errors=[];
+   p.on('pageerror',e=>errors.push(String(e)));
+   await p.addInitScript(()=>localStorage.setItem('afpFtueOffV1','1'));
+   await p.route(/https?:\/\/(?!127\.0\.0\.1)/,r=>r.abort());
+   await p.goto('http://127.0.0.1:'+server.address().port+'/',{waitUntil:'load',timeout:90000});
+   await p.waitForFunction(()=>window.afp309BootReady&&window.BossMotionAudit,{},{timeout:60000});
+   const g=p.locator('button[data-act="guest"]').first();await g.click();await g.waitFor({state:'hidden'});
+   for(const [mode,lv,expected] of [['sky',5,1],['dark',1,1]]){
+    let start=await p.evaluate(([x,y])=>BossMotionAudit.start(x,y),[mode,lv]), row={width,start,expected};
+    if(start.spawned){
+     await p.waitForTimeout(200);
+     const dialogs=p.locator('[role=dialog]:visible, .afp-story:visible');
+     for(let pass=0;pass<12 && await dialogs.count();pass++){
+      const dlg=dialogs.first(), txt=(await dlg.innerText()).slice(0,160);
+      const button=dlg.getByRole('button', {name:/savaşa|devam|başla|kapat|atla|anladım/i}).first();
+      if(!await button.count())throw Error('Unknown visible dialog '+txt);
+      console.error("Dismissing visible dialog: "+txt);
+      await button.click({timeout:2500});
+     }
+     if(await dialogs.count())throw Error('Overlay still visible before snapshots');
+     const hist=[];let walkCaptured=false, normalCaptured=false,specialCaptured=false,attackIndex=0;
+     for(let i=0;i<33;i++){
+      const snap=await p.evaluate(()=>BossMotionAudit.run(8));hist.push(...snap.timeline);
+      if(!walkCaptured&&Math.abs(snap.s.x-start.startX)>.025){await p.screenshot({path:out+'/'+width+'-'+mode+'-walk.png'});walkCaptured=true;}
+      if(!normalCaptured&&snap.events.some(o=>o.kind==='normal')){await p.screenshot({path:out+'/'+width+'-'+mode+'-attack.png'});normalCaptured=true;}
+      if(!specialCaptured&&snap.events.some(o=>o.kind!=='normal'&&o.kind!=='player-hit')){await p.screenshot({path:out+'/'+width+'-'+mode+'-special.png'});specialCaptured=true;}
+      if(walkCaptured&&normalCaptured&&specialCaptured||!snap.s.playing)break;
+     }
+     await p.evaluate(()=>BossMotionAudit.finish());
+     const post=await p.evaluate(()=>BossMotionAudit.run(35));
+     await p.screenshot({path:out+'/'+width+'-'+mode+'-defeat.png'});
+     row={...row,poseSample:hist.filter(o=>o.smallPaint!==null),travel:Math.max(...hist.map(o=>Math.abs(o.x-start.startX)),0),walkPeak:Math.max(...hist.map(o=>o.walk),0),
+      poses:[...new Set(hist.map(o=>o.pose))], frames:[...new Set(hist.map(o=>o.frame))],
+      drawBoss:hist.some(o=>o.drawBoss),normal:post.events.filter(x=>x.kind==='normal'),special:post.events.filter(x=>x.kind!=='normal'&&x.kind!=='player-hit'),
+      playerHit:post.events.filter(x=>x.kind==='player-hit'), after:post.s, results:post.results,walkCaptured,normalCaptured,specialCaptured};
+    }
+    rows.push(row); console.log(JSON.stringify(row));fs.writeFileSync(out+'/results.json',JSON.stringify({sha,errors,rows},null,2));
+   }
+   await c.close();
+  }
+ }finally{await browser?.close();server.close();}
+})().catch(e=>{console.error(e);process.exitCode=1;});
