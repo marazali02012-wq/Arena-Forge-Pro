@@ -1,0 +1,206 @@
+{
+  "before": {
+    "sha256": "c03acdf63f1ae2675e433aa59f57e84701a6236f214450d86796632cb791d668",
+    "runs": [
+      {
+        "width": 740,
+        "entries": [
+          {
+            "action": "af282Buy:af37_zehirci|2026-12-09|55",
+            "label": "55 kredi",
+            "disabled": null
+          },
+          {
+            "action": "af282Buy:af37_dovus_ustasi|2026-12-09|85",
+            "label": "85 kredi",
+            "disabled": null
+          },
+          {
+            "action": "af282Buy:af37_isik_sifacisi|2026-12-09|100",
+            "label": "100 kredi",
+            "disabled": null
+          }
+        ],
+        "featured_offers": 3,
+        "tabs": [],
+        "billing": false,
+        "errors": []
+      },
+      {
+        "width": 800,
+        "entries": [
+          {
+            "action": "af282Buy:af37_zehirci|2026-12-09|55",
+            "label": "55 kredi",
+            "disabled": null
+          },
+          {
+            "action": "af282Buy:af37_dovus_ustasi|2026-12-09|85",
+            "label": "85 kredi",
+            "disabled": null
+          },
+          {
+            "action": "af282Buy:af37_isik_sifacisi|2026-12-09|100",
+            "label": "100 kredi",
+            "disabled": null
+          }
+        ],
+        "featured_offers": 3,
+        "tabs": [],
+        "billing": false,
+        "errors": []
+      }
+    ]
+  },
+  "after": {
+    "sha256": "86f3f2555d83e9714d3f3cb2b1d65293e8040dbe1d8b12b09b9adfe5ea8c3490",
+    "runs": [
+      {
+        "width": 740,
+        "entries": [
+          {
+            "action": "af282Buy:af37_zehirci|2026-12-09|55",
+            "label": "55 kredi",
+            "disabled": null
+          },
+          {
+            "action": "af282Buy:af37_dovus_ustasi|2026-12-09|85",
+            "label": "85 kredi",
+            "disabled": null
+          },
+          {
+            "action": "af282Buy:af37_isik_sifacisi|2026-12-09|100",
+            "label": "100 kredi",
+            "disabled": null
+          }
+        ],
+        "featured_offers": 0,
+        "tabs": [
+          [
+            "cosmetics",
+            [
+              34,
+              222,
+              222
+            ]
+          ],
+          [
+            "relics",
+            [
+              34,
+              222,
+              222
+            ]
+          ],
+          [
+            "eventshop",
+            [
+              34,
+              222,
+              222
+            ]
+          ],
+          [
+            "play",
+            [
+              34,
+              222,
+              222
+            ]
+          ],
+          [
+            "featured",
+            [
+              34,
+              222,
+              222
+            ]
+          ],
+          [
+            "daily",
+            [
+              34,
+              222,
+              222
+            ]
+          ]
+        ],
+        "billing": false,
+        "errors": []
+      },
+      {
+        "width": 800,
+        "entries": [
+          {
+            "action": "af282Buy:af37_zehirci|2026-12-09|55",
+            "label": "55 kredi",
+            "disabled": null
+          },
+          {
+            "action": "af282Buy:af37_dovus_ustasi|2026-12-09|85",
+            "label": "85 kredi",
+            "disabled": null
+          },
+          {
+            "action": "af282Buy:af37_isik_sifacisi|2026-12-09|100",
+            "label": "100 kredi",
+            "disabled": null
+          }
+        ],
+        "featured_offers": 0,
+        "tabs": [
+          [
+            "cosmetics",
+            [
+              34,
+              222,
+              222
+            ]
+          ],
+          [
+            "relics",
+            [
+              34,
+              222,
+              222
+            ]
+          ],
+          [
+            "eventshop",
+            [
+              34,
+              222,
+              222
+            ]
+          ],
+          [
+            "play",
+            [
+              34,
+              222,
+              222
+            ]
+          ],
+          [
+            "featured",
+            [
+              34,
+              222,
+              222
+            ]
+          ],
+          [
+            "daily",
+            [
+              34,
+              222,
+              222
+            ]
+          ]
+        ],
+        "billing": false,
+        "errors": []
+      }
+    ]
+  }
+}
