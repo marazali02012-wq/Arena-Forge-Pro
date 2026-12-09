@@ -1,0 +1,836 @@
+{
+ "sha": "12507864a9495000efebb4b96c3924af2e36dc51fd62e0639a4dafb5f13927fc",
+ "screens": [
+  740,
+  800
+ ],
+ "inspection": "rendered still pose, one arena, not animation or phone",
+ "cards": [
+  {
+   "m": 1,
+   "id": "af37_kilicli_asker",
+   "nominal_css_px": [
+    42.05,
+    42.05
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 2,
+   "id": "af37_agir_zirhli",
+   "nominal_css_px": [
+    72.38,
+    72.38
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 3,
+   "id": "af37_orman_okcu",
+   "nominal_css_px": [
+    46.84,
+    46.84
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 4,
+   "id": "afn_sicrayan_kocbasi",
+   "nominal_css_px": [
+    76.11,
+    76.11
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 80,
+   "atlas_height_metadata": 53.0
+  },
+  {
+   "m": 5,
+   "id": "afn_alize_bicakli",
+   "nominal_css_px": [
+    50.16,
+    50.16
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 256,
+   "atlas_height_metadata": 227.0
+  },
+  {
+   "m": 6,
+   "id": "afn_bulut_dalgici",
+   "nominal_css_px": [
+    53.62,
+    53.62
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 256,
+   "atlas_height_metadata": 156.8
+  },
+  {
+   "m": 7,
+   "id": "afn_toprak_yarici",
+   "nominal_css_px": [
+    72.38,
+    72.38
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 80,
+   "atlas_height_metadata": 49.0
+  },
+  {
+   "m": 8,
+   "id": "af37_golge_suikastci",
+   "nominal_css_px": [
+    48.43,
+    48.43
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 128,
+   "atlas_height_metadata": 117.5
+  },
+  {
+   "m": 9,
+   "id": "af37_cuce_savasci",
+   "nominal_css_px": [
+    50.03,
+    50.03
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 10,
+   "id": "af37_kizil_duellocu",
+   "nominal_css_px": [
+    57.66,
+    57.66
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 11,
+   "id": "af37_dovus_ustasi",
+   "nominal_css_px": [
+    53.04,
+    53.04
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 12,
+   "id": "af37_dovus_ustasi_ii",
+   "nominal_css_px": [
+    57.66,
+    57.66
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 13,
+   "id": "af37_elit_kadin_savasci",
+   "nominal_css_px": [
+    53.22,
+    53.22
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 14,
+   "id": "af37_samuray",
+   "nominal_css_px": [
+    53.22,
+    53.22
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 15,
+   "id": "af37_ork_savasci",
+   "nominal_css_px": [
+    65.46,
+    65.46
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 16,
+   "id": "af37_iskelet_savasci",
+   "nominal_css_px": [
+    39.21,
+    39.21
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 17,
+   "id": "af37_iskelet_kalkanli",
+   "nominal_css_px": [
+    41.51,
+    41.51
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 18,
+   "id": "af37_buz_sovalyesi",
+   "nominal_css_px": [
+    78.7,
+    78.7
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 19,
+   "id": "af37_buz_muhafizi",
+   "nominal_css_px": [
+    70.79,
+    70.79
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 20,
+   "id": "af37_alev_muhafizi",
+   "nominal_css_px": [
+    68.12,
+    68.12
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 21,
+   "id": "af37_altin_muhafiz",
+   "nominal_css_px": [
+    69.19,
+    69.19
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 22,
+   "id": "afn_ayaz_kalkanlisi",
+   "nominal_css_px": [
+    66.88,
+    66.88
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 256,
+   "atlas_height_metadata": 147.2
+  },
+  {
+   "m": 23,
+   "id": "afn_kehribar_sovalye",
+   "nominal_css_px": [
+    72.65,
+    72.65
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 80,
+   "atlas_height_metadata": 50.0
+  },
+  {
+   "m": 24,
+   "id": "afn_kutup_kiricisi",
+   "nominal_css_px": [
+    78.01,
+    78.01
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 80,
+   "atlas_height_metadata": 52.0
+  },
+  {
+   "m": 25,
+   "id": "afn_ocak_dovucusu",
+   "nominal_css_px": [
+    57.48,
+    57.48
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 256,
+   "atlas_height_metadata": 166.4
+  },
+  {
+   "m": 26,
+   "id": "af37_tas_devi",
+   "nominal_css_px": [
+    84.93,
+    84.93
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 27,
+   "id": "af37_kristal_golem",
+   "nominal_css_px": [
+    86.52,
+    86.52
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 28,
+   "id": "af37_lav_golemi",
+   "nominal_css_px": [
+    88.04,
+    88.04
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 29,
+   "id": "afn_kok_titani",
+   "nominal_css_px": [
+    90,
+    90
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 80,
+   "atlas_height_metadata": 55.5
+  },
+  {
+   "m": 30,
+   "id": "af37_ates_elementali",
+   "nominal_css_px": [
+    68.61,
+    68.61
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 31,
+   "id": "af37_buz_elementali",
+   "nominal_css_px": [
+    63.87,
+    63.87
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 32,
+   "id": "af37_kesifci",
+   "nominal_css_px": [
+    42.05,
+    42.05
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 33,
+   "id": "af37_arbaletci",
+   "nominal_css_px": [
+    49.5,
+    49.5
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 34,
+   "id": "af37_muhendis_nisanci",
+   "nominal_css_px": [
+    57.66,
+    57.66
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 35,
+   "id": "af37_savas_muhendisi",
+   "nominal_css_px": [
+    68.04,
+    68.04
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 36,
+   "id": "af37_alev_silahcisi",
+   "nominal_css_px": [
+    57.66,
+    57.66
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 37,
+   "id": "afn_el_arabali_topcu",
+   "nominal_css_px": [
+    63.33,
+    63.33
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 256,
+   "atlas_height_metadata": 196.8
+  },
+  {
+   "m": 38,
+   "id": "afn_donuk_mizrakci",
+   "nominal_css_px": [
+    53.22,
+    53.22
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 256,
+   "atlas_height_metadata": 160.0
+  },
+  {
+   "m": 39,
+   "id": "mage",
+   "nominal_css_px": [
+    53.22,
+    53.22
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 40,
+   "id": "af37_mavi_buyucu",
+   "nominal_css_px": [
+    55.93,
+    55.93
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 41,
+   "id": "af37_ates_buyucusu",
+   "nominal_css_px": [
+    61.12,
+    61.12
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 42,
+   "id": "af37_golge_buyucusu",
+   "nominal_css_px": [
+    57.66,
+    57.66
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 43,
+   "id": "af37_isik_sifacisi",
+   "nominal_css_px": [
+    49.5,
+    49.5
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 44,
+   "id": "af37_nekromanci",
+   "nominal_css_px": [
+    55.88,
+    55.88
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 45,
+   "id": "af37_ruh_cagirici",
+   "nominal_css_px": [
+    53.22,
+    53.22
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 46,
+   "id": "af37_zehirci",
+   "nominal_css_px": [
+    51.89,
+    51.89
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 47,
+   "id": "af37_orman_ruhu",
+   "nominal_css_px": [
+    66.31,
+    66.31
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 48,
+   "id": "af37_golge_avcisi",
+   "nominal_css_px": [
+    50.74,
+    50.74
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": null,
+   "atlas_height_metadata": null
+  },
+  {
+   "m": 49,
+   "id": "afn_firtina_baglayici",
+   "nominal_css_px": [
+    54.82,
+    54.82
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 256,
+   "atlas_height_metadata": 160.0
+  },
+  {
+   "m": 50,
+   "id": "afn_buz_zurnacisi",
+   "nominal_css_px": [
+    50.03,
+    50.03
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 256,
+   "atlas_height_metadata": 156.8
+  },
+  {
+   "m": 51,
+   "id": "afn_kar_fenercisi",
+   "nominal_css_px": [
+    46.84,
+    46.84
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 256,
+   "atlas_height_metadata": 160.0
+  },
+  {
+   "m": 52,
+   "id": "afn_kapi_ustasi",
+   "nominal_css_px": [
+    57.66,
+    57.66
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 256,
+   "atlas_height_metadata": 184.0
+  },
+  {
+   "m": 53,
+   "id": "afn_kiragi_dokuyucusu",
+   "nominal_css_px": [
+    54.2,
+    54.2
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 256,
+   "atlas_height_metadata": 163.2
+  },
+  {
+   "m": 54,
+   "id": "afn_kirik_kuklaci",
+   "nominal_css_px": [
+    57.66,
+    57.66
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 256,
+   "atlas_height_metadata": 147.2
+  },
+  {
+   "m": 55,
+   "id": "afn_kirik_saat_efendisi",
+   "nominal_css_px": [
+    58.54,
+    58.54
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 256,
+   "atlas_height_metadata": 185.6
+  },
+  {
+   "m": 56,
+   "id": "afn_mantar_davulcusu",
+   "nominal_css_px": [
+    45.77,
+    45.77
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 256,
+   "atlas_height_metadata": 176.0
+  },
+  {
+   "m": 57,
+   "id": "afn_sedef_pervane",
+   "nominal_css_px": [
+    55.35,
+    55.35
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 256,
+   "atlas_height_metadata": 156.8
+  },
+  {
+   "m": 58,
+   "id": "afn_gece_yirticisi",
+   "nominal_css_px": [
+    70.92,
+    70.92
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 80,
+   "atlas_height_metadata": 41.0
+  },
+  {
+   "m": 59,
+   "id": "afn_zincir_kiran",
+   "nominal_css_px": [
+    69.19,
+    69.19
+   ],
+   "visible": [
+    true,
+    true
+   ],
+   "atlas_cell": 256,
+   "atlas_height_metadata": 179.2
+  }
+ ]
+}

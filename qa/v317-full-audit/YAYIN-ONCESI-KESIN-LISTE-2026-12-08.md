@@ -41,6 +41,7 @@ Kullanıcı kararı: GIF/FBX gösterim deneylerini durdur; pürüzlü minyonlar�
 - [ ] B05: Google giriş, misafir, eğitim, profil/yükleme/senkron/yeniden kurulum ve kayıt kalıcılığı; çalışan giriş/ana üs korunur.
 - [ ] B06: Sohbet/arkadaş/PM gerçek iki hesap; gerekli sunucu SQL/politika ve erişim testleri.
 - [ ] B07: Fiziksel Realme C55 ve ikinci cihaz; FPS/frame-time, RAM, sıcaklık, uzun maç, uygulama arka plan/dönüş, HUD ve WebView. Düşük cihaz hedef 30 FPS; ölçüm olmadan kabul yok.
+  - Açık kalacak: tarayıcıda Tekrar Oyna saldırı atlası temizliği geçti; bu toplam RAM çözümü değil. Realme C55'te art arda en az 10 gerçek maçta toplam RAM/kare süresi/donma ölçülmeden B07/H16 kapatılmaz.
 - [ ] B08: Tüm değişiklikleri tek geri dönüşlü adayda birleştir, doğal maç/cihaz regresyonu ve temiz paketleme; kaynak diff/hash/CI ve gerçek kare kaydı. Reklam ve mağaza kapalı kalır.
 ## C — Google Play yayın kapısı (hesap durumu ayrıca doğrulanacak)
 - [ ] C01: Play Console üretim erişimi başvurusu/kararını kontrol et; kapalı testi sürdür. Başvuruyu yayınla karıştırma.
@@ -103,3 +104,7 @@ GitHub bağlantı aracıyla dosyalar ve HEAD okunabildi; yerel Git DNS github.co
 - **Yayın kapısı açık değil:** Fiziksel cihaz, V317 AAB, gerçek Play güncelleme ve canlı kabul açık. Bu kayıt üretimi veya eski test sürümlerini değiştirmez.
 
 - [ ] Q05: [Maç sayacı](quality-battle-hud/RAPOR.md) açılıştan itibaren görünür; [kesilen komutan satırı](quality-battle-header/RAPOR.md) iki boyutta düzeldi. [Botlu savaş girişi](quality-entry-black/RAPOR.md) iki ölçüde 33 örnek karede tamamen kararmadı; fiziksel Android, diğer modlar ve canlı eşleşme açık.
+
+## Q07 savaş ölçeği ilk görsel tarama
+
+[59 minyon, 740×360 ve 800×360](q07-visual59/RAPOR.md): görünürlük bir çizim/animasyon kabulü değildir. M04, M07, M23, M24, M29, M30, M31, M38, M58 kalite incelemesi açık; 16 yenileme sırası değişmedi. Aynı görüntüyü büyütmek yerine kaynak ve sahne okunurluğu ayrı doğrulanır.
