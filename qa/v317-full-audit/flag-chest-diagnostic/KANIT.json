@@ -1,0 +1,230 @@
+[
+  {
+    "width": 740,
+    "probe": {
+      "control": [
+        {
+          "battleCount": 0,
+          "guide": {
+            "started": false,
+            "step": 0,
+            "given": false
+          },
+          "live": [],
+          "disk": [],
+          "onResult": false
+        },
+        {
+          "battleCount": 0,
+          "guide": {
+            "started": false,
+            "step": 0,
+            "given": false
+          },
+          "live": [],
+          "disk": [],
+          "onResult": false
+        }
+      ],
+      "result": {
+        "battleCount": 1,
+        "guide": {
+          "started": false,
+          "step": 0,
+          "given": false
+        },
+        "live": [],
+        "disk": [],
+        "onResult": true
+      },
+      "resultLater": {
+        "battleCount": 1,
+        "guide": {
+          "started": false,
+          "step": 0,
+          "given": false
+        },
+        "live": [],
+        "disk": [],
+        "onResult": true
+      },
+      "home": {
+        "battleCount": 1,
+        "guide": {
+          "started": false,
+          "step": 0,
+          "given": false
+        },
+        "live": [],
+        "disk": [],
+        "onResult": false
+      },
+      "reopen": [
+        {
+          "battleCount": 1,
+          "guide": {
+            "started": true,
+            "step": 1,
+            "given": true
+          },
+          "live": [
+            {
+              "id": "afguide-1796815266253",
+              "type": "small"
+            }
+          ],
+          "disk": [
+            {
+              "id": "afguide-1796815266253",
+              "type": "small"
+            }
+          ],
+          "onResult": false
+        },
+        {
+          "battleCount": 1,
+          "guide": {
+            "started": true,
+            "step": 1,
+            "given": true
+          },
+          "live": [
+            {
+              "id": "afguide-1796815266253",
+              "type": "small"
+            }
+          ],
+          "disk": [
+            {
+              "id": "afguide-1796815266253",
+              "type": "small"
+            }
+          ],
+          "onResult": false
+        }
+      ]
+    },
+    "coins": 510,
+    "medals": 2,
+    "score": {
+      "result": "win",
+      "ally": 90,
+      "enemy": 0,
+      "at": 1796815253432
+    }
+  },
+  {
+    "width": 800,
+    "probe": {
+      "control": [
+        {
+          "battleCount": 0,
+          "guide": {
+            "started": false,
+            "step": 0,
+            "given": false
+          },
+          "live": [],
+          "disk": [],
+          "onResult": false
+        },
+        {
+          "battleCount": 0,
+          "guide": {
+            "started": false,
+            "step": 0,
+            "given": false
+          },
+          "live": [],
+          "disk": [],
+          "onResult": false
+        }
+      ],
+      "result": {
+        "battleCount": 1,
+        "guide": {
+          "started": false,
+          "step": 0,
+          "given": false
+        },
+        "live": [],
+        "disk": [],
+        "onResult": true
+      },
+      "resultLater": {
+        "battleCount": 1,
+        "guide": {
+          "started": false,
+          "step": 0,
+          "given": false
+        },
+        "live": [],
+        "disk": [],
+        "onResult": true
+      },
+      "home": {
+        "battleCount": 1,
+        "guide": {
+          "started": false,
+          "step": 0,
+          "given": false
+        },
+        "live": [],
+        "disk": [],
+        "onResult": false
+      },
+      "reopen": [
+        {
+          "battleCount": 1,
+          "guide": {
+            "started": true,
+            "step": 1,
+            "given": true
+          },
+          "live": [
+            {
+              "id": "afguide-1796815280407",
+              "type": "small"
+            }
+          ],
+          "disk": [
+            {
+              "id": "afguide-1796815280407",
+              "type": "small"
+            }
+          ],
+          "onResult": false
+        },
+        {
+          "battleCount": 1,
+          "guide": {
+            "started": true,
+            "step": 1,
+            "given": true
+          },
+          "live": [
+            {
+              "id": "afguide-1796815280407",
+              "type": "small"
+            }
+          ],
+          "disk": [
+            {
+              "id": "afguide-1796815280407",
+              "type": "small"
+            }
+          ],
+          "onResult": false
+        }
+      ]
+    },
+    "coins": 510,
+    "medals": 2,
+    "score": {
+      "result": "win",
+      "ally": 90,
+      "enemy": 16,
+      "at": 1796815267637
+    }
+  }
+]
