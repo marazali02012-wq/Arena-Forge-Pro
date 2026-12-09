@@ -1,0 +1,14 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),{test}=require('node:test');
+const src=fs.readFileSync(process.env.AFP_HTML,'utf8');
+const extract=(a,b)=>{const i=src.indexOf(a),j=src.indexOf(b,i+1);assert(i>=0&&j>i);return src.slice(i,j)};
+const user=(id,at='token-'+id,rt='refresh-'+id,exp=1)=>({user:{id},access_token:at,refresh_token:rt,expires_at:exp});
+const response=d=>({res:{ok:true,status:200},data:d});
+function common(){let stored=user('A'),res;const c={session:stored,Date,atob,Promise,syncSessionFromStorage(){c.session=stored},saveSession(s){stored=c.session=s},rawRequest(){return new Promise(r=>res=r)}};vm.createContext(c);vm.runInContext(extract('  let freshInFlight=null','  function keepFresh()'),c);return {c,change:s=>stored=s,read:()=>stored,answer:r=>res(r)};}
+function makeGuild(){let stored=user('A'),resolve,fetches=0;const c={session:stored,Date,window:{AFPCloudAuth:{ensureFresh:()=>new Promise(r=>resolve=r)}},readSession(){return c.session=stored},SB:'https://example.invalid',SBKEY:'test',SESSION_KEY:'session',localStorage:{setItem(k,v){stored=JSON.parse(v)}},fetch:async()=>{fetches++;return {ok:true,json:async()=>user('A','fallback','rt',9999999999)}}};vm.createContext(c);const i=src.indexOf(' async function token(){',src.indexOf('AFP_COMMUNITY_EVENT_CENTER_V36026_SCRIPT'));const j=src.indexOf('\n async function api(path,method=',i);assert(i>=0&&j>i);vm.runInContext(src.slice(i,j),c);return {c,change:s=>stored=s,finish:r=>resolve(r),fetches:()=>fetches};}
+test('shared refresh rejects different account identity',async()=>{const f=common(),p=f.c.ensureFresh(60);f.answer(response(user('B')));assert.equal((await p).ok,false);assert.equal(f.read().user.id,'A')});
+test('shared refresh preserves newer access token',async()=>{const f=common(),p=f.c.ensureFresh(60);f.change(user('A','newer','refresh-A'));f.answer(response(user('A','older','refresh-A')));assert.equal((await p).stale,true);assert.equal(f.read().access_token,'newer')});
+test('shared normal refresh still works',async()=>{const f=common(),p=f.c.ensureFresh(60);f.answer(response(user('A','fresh','next',9999999999)));assert.equal((await p).refreshed,true);assert.equal(f.read().access_token,'fresh')});
+test('guild operation must not switch accounts midflight',async()=>{const f=makeGuild(),p=f.c.token();f.change(user('B','b','rt-b',9999999999));f.finish({ok:true});await assert.rejects(p,/Hesap değişti/);assert.equal(f.fetches(),0)});
+test('guild failed refresh does not launch parallel fallback',async()=>{const f=makeGuild(),p=f.c.token();f.finish({ok:false});await assert.rejects(p,/Hesap oturumu/);assert.equal(f.fetches(),0)});
+test('guild normal shared refresh works',async()=>{const f=makeGuild(),p=f.c.token();f.change(user('A','fresh','next',9999999999));f.finish({ok:true});assert.equal(await p,'fresh');assert.equal(f.fetches(),0)});
