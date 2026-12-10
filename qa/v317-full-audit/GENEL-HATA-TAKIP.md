@@ -82,6 +82,11 @@ Bu kayıt üretim HTML, oyun dalı çalıştırma paketi, ana dal, canlı servis
 
 **A07 ayrı kanıt artık mevcut:** [Buz Elementali tekil render düzeltmesi](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/5405937686f5c94db38eaa9f1811b8720d0425e5), exact yerel 1f31e9cb…, 48/4.032, boş hedefte 480→0 yanlış atlas, 12 gerçek yedek hedefi izler; eski stok FBX anahtarları korundu. Bu yediliye eklenmedi. Ortak çizim kancası çakışma ve aday test kapısı ayrı; yeni A07 çizimi veya kabulü yok.
 
+### Ayrı yerel kanıt — G06 ve Karanlık Geçit ilk boss
+
+- **G06 açık:** [M03 Donduran Ok alıcı örneği](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/f19dcfb75544f672ab043870a036bf0cc87dc458), exact ayrı ayna adayı 5283f97c… . 740 RED (yerel ev 9 gerçek uçuş karesi/alıcı 0); aday 740/800 gerçek ev ve alıcı 9/9, 49 snapshot örneği, aynı yay pivotu/tek ok/tek olay, HP 2983→2971, tekrar snapshot reddedildi. İki gerçek Chromium sayfası ama snapshot tarayıcılar arasında test koduyla verildi; WebSocket/canlı/gerçek gecikme/kayıp/fiziksel cihaz/GL geçişi değil. Kendi ayrı kaynak adayı, başka adayla birleştirilmedi.
+- **Karanlık Geçit ilk boss resmi açık / şartlı aday:** [573b48ad gerçek yerel Canvas](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/573b48ad746c21a2c62242059fadd4f302479f94), ayrı SHA 73a997fb…, tek yerel ilk-rotasyon atlas isteği. Stokta 740 portal tetik ve 800 timer tetikte ilk kare bir yanlış golem; iki aday ilk karede doğru Küllerin Hükümdarı idle atlası (2/2). Gerçek motor saati ve sürükleme, zorla doğum yok; moda göre HP/timer/zorluk/başka rotasyon korunuyor, iki doğal koşunun portal canı/koridoru birebir değil. Uçurum Ejderi/Boşluk İmparatoru, ağ, Chrome83/Android ve decode performansı açık. Ayrı QA, varsayılan kaynak değil, A01/diğer adaylarla birleştirilmedi.
+
 ## Ana geliştirme listesi — tüm oyun kapsamı
 Bunlar henüz test edilmemiş kapsam maddeleridir; doğrulanmış yeni hata olarak sayılmaz. Orijinal liste sırası ve önceki kullanıcı kararları geçerli.
 - [ ] 01: 59 minyon; hedefleme, gerçek isabet/HP, normal/özel saldırı, yürüyüş, hasar, ölüm, silah/ayak, iki takım üç koridor. M01 açık; G01/G02 önce.

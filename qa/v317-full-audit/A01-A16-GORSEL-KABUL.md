@@ -6,7 +6,7 @@ Her durum gerçekten oyun motorunda kaydedilir: bekleme/duruş, yürüyüş veya
 
 | Kod | Minyon | Duruş | Yürüyüş | Normal | Özel | Hasar | Ölüm/mezar | 740×360 | 800×360 | Görsel karar |
 |:---:|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---|
-| A01 | Gece Yırtıcısı | — | — | — | — | — | — | — | — | Eski aday RED; V13 yalnız kısmi yürüyüş kanıtı. Yeni özgün çizim ChatGPT teslimi bekliyor. |
+| A01 | Gece Yırtıcısı | — | — | — | — | — | — | — | — | Eski aday RED; V13 yalnız kısmi yürüyüş kanıtı. ChatGPT yeni aday teslim etti; 6.540 motor adımı eş, görsel RED — pati kayması ve yürüyüş paleti. Düzeltme ChatGPT’ye devredildi. |
 | A02 | Kök Titanı | — | — | — | — | — | — | — | — | AÇIK, doğrulanmış kabul yok. |
 | A03 | Toprak Yarıcı | — | — | — | — | — | — | — | — | AÇIK, doğrulanmış kabul yok. |
 | A04 | Kehribar Şövalye | — | — | — | — | — | — | — | — | AÇIK, doğrulanmış kabul yok. |
@@ -30,3 +30,5 @@ Her durum gerçekten oyun motorunda kaydedilir: bekleme/duruş, yürüyüş veya
 - [V13 eski arka pençe yaması](A01-V13-TEMAS-QA.md) iki yönde 360 kontrollü Canvas yürüyüş adımı ve eski V12’ye göre daha küçük arka tırnak geçiş sıçraması gösterir. Bu tüm pençelerin zemin teması, savaş/yetenek/ölüm veya yeni çizim kabulü değildir. Orijinal adayların kayıtları korunur; yeni çizim ayrı kaynak/aday olarak bağlanır.
 
 Yeni çizim teslim kaynağı ve stok referanslar: [A01–A16 çizim devri](A01-A16-CIZIM-DEVRI.md). A01 stok altı durum kontrolü [8bdeca9](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8bdeca9d59d65faf43a77c6259721f4becc0dcaf) (72 fixture/6.048, yeni çizim yok).
+
+A01 exact yerel overlay d14bde928…: [kaynak, geri dönüş ve mekanik](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e66517239751b2a7caf559066cfcae10daaba211), [RED kaynak düzeltme kapısı](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e43e9f9c94b3e8287c3846537aec326933fd835b). Çizim bekleme/yürüme/normal/özel/hasar seçimi ve 12 mezar mekanik eşliği, görsel kabul anlamına gelmez. Renderer denemesi Canvas fallback; fiziksel/GL/natural, yeniden çizim ve kalıcı aktarım açık, **yeni kabul 0/16**.
