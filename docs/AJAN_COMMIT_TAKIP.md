@@ -6,6 +6,8 @@
 |---|---|---|
 | M01 V3: yalnız ayak basışı | [fea829e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fea829ee0c32be5ada62b46368e1251e7a59c828) | Gövde örtüşmesi ve tam M01 görsel kabulü ayrı açık; M02 yetkisi yok |
 
+| P0 orta koridor: dost engel yüzünden vuramayan yakın dövüşçü | [e815784](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e815784246e2691dadc0520e9e996b8ac2658f03) | Tam maç ve yeni birleşik aday regresyonu |
+
 **Kuyruktan çıkanlar:** Sezon, Kupa Yolu ve Gökyüzü, Sefer ve Yankı üzerine [1284311](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/128431165b4946c68e73b76165e1d6d3981fda77) bağımsız Dot adayında 7/7 birleşik testten geçti.  Sefer ve Yankı, [614c344](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/614c344bb0937d5ad77a66c4d878a809a9b5d7c6) izole ortak adayında birleşti ve tarayıcı testi geçti. Bu, `integration/phase28-cloud-verified` işaretçisinin güncellendiği, Play yayını veya cihaz kabulü anlamına gelmez. Adı verilen ortak dalın kontrol edilen ucu [0a96060](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0a96060e5b0e71154d6b59b8fd9bb3dffce12a8b). Üretim ve canlı sistem ayrı.
 
 ## Yeni P0 yayın sırası
@@ -35,6 +37,14 @@
 **Görev devri:** 1, 2, 3 ve 6 numaralı işlerin eski ajan oturumu yeni oturumda görünmedi; yeni ajanlar önceki dalı ve aynı kanıtı devraldı. 4 ve 5 mevcut görevde kaldı. Kayıt dalı dışında birleştirme yapılmadı.
 
 ## Oyun yamaları ve birleşik adaylar
+
+### e815784 · P0 orta koridor yakın dövüş takılması
+- **ENTEGRASYONA HAZIR** · Oyun yaması, izole test kapsamı · Ajan 3 · 2026-12-10 22:22:16 UTC
+- Dal: `dot/phase28-combat`; commit: [`e815784246e2691dadc0520e9e996b8ac2658f03`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e815784246e2691dadc0520e9e996b8ac2658f03).
+- Kaynak: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday: `1f268288d76f7c73805b18806451941bdccc2b1b4d60d9ae9aafe55fd6407d98`.
+- Test: 740/800 112 gerçek motor fixture, 2.688 adım; iki takımda takılan aynı menzilde artık vuruyor, −23 hasar. Menzil dışı/diğer koridor/hedef kontrolleri geçti. Dört doğal kalabalık savaş görüntüsü; biten doğal maç, fiziksel ve canlı test değil. Ortak kaynağa alınmadı.
+- Drive: doğrulanmış sahip yedeği SHA-256 `c1810df69c934f3a3aaa269cda4372bd1fb7dcbc1ae9cfa5f32e5370d70a1792`.
+- Dosya: `qa/v317-full-audit/phase28-combat/p0-middle-slot.cjs`.
 
 ### 1284311 · Sefer, Yankı, Sezon, Kupa Yolu ve Gökyüzü doğrulanmış izole birleşimi
 - **ENTEGRE EDİLDİ** · Birleşik aday üreticisi ve regresyon · Ajan 4 · 2026-12-10 22:05:40 UTC
