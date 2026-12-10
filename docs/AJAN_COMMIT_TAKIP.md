@@ -17,6 +17,8 @@
 
 ## Yeni P0 yayın sırası
 
+- M02 Ağır Zırhlı zamanlama adayı **REDDEDİLDİ**: 740/800 masaüstü Canvas, 32 eş senaryo/1.728 adım. Hasar, siper ve kesilme korunuyor; gerçek darbe karesinde kalkan inişi iyileşmedi. Özel görsel kanıt saklandı. Oyun değişmedi.
+
 - M01 görsel kalkan V3 `944464f7050a1311589e86e17babd619c6e942d1f72daad2adfb8ed675b52b2c` **REDDEDİLDİ**: 740/800 gerçek Canvas 202 eş motor adımı ve 18 aktif kalkan çizimi; hasar, sayı, mezar, ayak ve kılıç korundu. 800 kritik kare yeni duruşu çizmedi; 740 omuz/kalkan örtüşmesi sürdü. Özel Drive görsel kanıtı doğrulandı; SHA-256 `e950f5c49d5f8e3f3d9f104cfe55d7e8ce26f1468ae1f8932e050e4a6fce0457`. Ürün commit’i, ortak değişiklik veya M02 başlangıcı yok.
 
 - Küçük görsel/metin ve rapor işleri duraklatıldı. Çalışma referansı `qa/phase28-independent-integration` [`6337026eb12f6d9a9464bce14c4f6d1e4b1bbc28`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6337026eb12f6d9a9464bce14c4f6d1e4b1bbc28). Bu Git ucunun son adımı sosyal profil/kupa oturumu kontrolüdür; dokuz yamalı HTML SHA-256 `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73` (87.515.930 bayt) birebir yeniden üretildi; tam oyun ve cihaz kabulü açık. Sekiz yamalı öncül `a0ebe7da927b7ad358116b6f4578a3f4b0cf4da50bdd8539b38d85d53eca352d`; M01 denemesi ana adaya alınmış sayılmaz.
