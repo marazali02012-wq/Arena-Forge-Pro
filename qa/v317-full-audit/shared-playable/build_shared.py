@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compose the shared Phase 27 playable. Phase 26 and older rollbacks use build_current.py."""
+"""Compose the shared Phase 28 playable. Use --phase27 or build_current.py for rollback."""
 import argparse
 import hashlib
 from pathlib import Path
@@ -8,7 +8,10 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
-SHARED_SHA = '30124655affe6ff9f81e7338875607e980b59d7849b8352999ae0c5dbb6bd9f3'
+PHASE27_SHA = '30124655affe6ff9f81e7338875607e980b59d7849b8352999ae0c5dbb6bd9f3'
+
+
+SHARED_SHA = 'c6d1b0db05a27bb5708ed4a031a57b2329aa3764f269d197eafea76148106e2c'
 
 
 def main():
@@ -17,6 +20,7 @@ def main():
     parser.add_argument('a01_delta', type=Path)
     parser.add_argument('a02_source', type=Path)
     parser.add_argument('output', type=Path)
+    parser.add_argument('--phase27', action='store_true')
     args = parser.parse_args()
     root = Path(__file__).resolve().parent
     with TemporaryDirectory(prefix='arena-shared-') as temp:
@@ -27,8 +31,13 @@ def main():
             [root.parent / 'a02-chatgpt-art/build.py', g04, args.a02_source, final],
         ):
             subprocess.run([sys.executable, *command], check=True)
+        if not args.phase27:
+            a03 = Path(temp) / 'a03.html'
+            subprocess.run([sys.executable, root.parent / 'a03-earth/apply.py', final, a03], check=True)
+            final = a03
+        expected = PHASE27_SHA if args.phase27 else SHARED_SHA
         with final.open('rb') as source:
-            if hashlib.file_digest(source, 'sha256').hexdigest() != SHARED_SHA:
+            if hashlib.file_digest(source, 'sha256').hexdigest() != expected:
                 raise SystemExit('Shared candidate SHA-256 mismatch')
             source.seek(0)
             with args.output.open('xb') as sink:
