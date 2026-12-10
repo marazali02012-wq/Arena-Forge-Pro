@@ -1,0 +1,7 @@
+# A01 exact yedili yanında mekanik eşlik, görsel kabul değil
+
+[Kaynak yama ve geri dönüş](KAYNAK.md). Exact `d159429acc5be36a690835a61e3078fb202228d044fbcb36a0536284ba33daa8` → `d14bde9285703c804d2bc13d0a172b98a91c107b157fafe464a28e0bcc26cee7`. Görsel ajanın gerçek yerel Chromium Canvas motorundan aldığı iki tam ham trace kullanıldı; entegrasyon bağımsız doğrulayıcı ile aynı verinin tamamını karşılaştırdı, yeni Chromium işi tekrarlanmadı. Her HTML’de 72 temsilî kontrollü vaka: altı durum × iki genişlik × iki takım × üç koridor; 6.540 adımda süre/HP/konum/isabet/portal/ölüm/mezar, saldırı fazı ve çene/captive/sürükleme/offset alanları birebir. RNG alanı bu fixture’da kaydedilmedi, RNG paritesi iddia edilmez.
+
+- Normal kontrollü 2 vuruş toplam 52 HP, gerçek hasar tepki kontrolünde 23 HP. Gölge Çenesi örneğinde 384 jaw gözlemi boyunca ayrı skill sayfası gerçek çizimde seçildi; kurulan 150 HP hedefte 26 HP fark, A01 HP aynı. Değerler denge değişikliği değil.
+- 12/12 ölüm düzeninde canlı gövde çıktı, aynı kayıt/koordinat/alfa mezar; yeni ölüm sprite’ı eklenmedi, orijinal byte aynı. Idle/walk/normal/hurt/skill yeni sayfayı çağırdı, normal saldırı yanlışlıkla skill seçmedi.
+- Görsel kabul ayrı: koyu yürüyüş, baked + gerçek efekt, ayak temas/okunurluk ve kalite doğrulanmadan aktarma yok. Natural/WebGL/Realme C55/FBX, G02, diğer 58 ve tam sürüm kabulü değil. Recovery, ana dal ve canlı/Play değişmedi. [Makine özeti](MEKANIK.json) · [Ham iz doğrulayıcı](compare-mechanics.py).

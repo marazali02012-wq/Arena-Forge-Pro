@@ -1,0 +1,145 @@
+{
+  "stock": "d159429acc5be36a690835a61e3078fb202228d044fbcb36a0536284ba33daa8",
+  "candidate": "d14bde9285703c804d2bc13d0a172b98a91c107b157fafe464a28e0bcc26cee7",
+  "cases": 72,
+  "fields": [
+    "t",
+    "stones",
+    "alive",
+    "hp",
+    "xs",
+    "phase",
+    "jaw",
+    "captive",
+    "pulls",
+    "travel",
+    "targetDead",
+    "offset",
+    "attacks",
+    "portal",
+    "err"
+  ],
+  "totalTicks": 6540,
+  "scenes": {
+    "idle": {
+      "cases": 12,
+      "ticks": 1080,
+      "graves": 0,
+      "endHP": [
+        [
+          3000,
+          3000
+        ]
+      ],
+      "drawStatesCandidate": [
+        [
+          "idle",
+          960
+        ]
+      ],
+      "jawTicks": 0
+    },
+    "walk": {
+      "cases": 12,
+      "ticks": 1080,
+      "graves": 0,
+      "endHP": [
+        [
+          3000,
+          3000
+        ]
+      ],
+      "drawStatesCandidate": [
+        [
+          "walk",
+          960
+        ]
+      ],
+      "jawTicks": 0
+    },
+    "normal": {
+      "cases": 12,
+      "ticks": 1080,
+      "graves": 0,
+      "endHP": [
+        [
+          3000,
+          2948
+        ]
+      ],
+      "drawStatesCandidate": [
+        [
+          "attack",
+          960
+        ],
+        [
+          "idle",
+          960
+        ]
+      ],
+      "jawTicks": 0
+    },
+    "hurt": {
+      "cases": 12,
+      "ticks": 720,
+      "graves": 0,
+      "endHP": [
+        [
+          2977,
+          3000
+        ]
+      ],
+      "drawStatesCandidate": [
+        [
+          "hurt",
+          960
+        ],
+        [
+          "idle",
+          960
+        ]
+      ],
+      "jawTicks": 0
+    },
+    "special": {
+      "cases": 12,
+      "ticks": 1740,
+      "graves": 0,
+      "endHP": [
+        [
+          150,
+          124
+        ]
+      ],
+      "drawStatesCandidate": [
+        [
+          "idle",
+          960
+        ],
+        [
+          "skill",
+          960
+        ]
+      ],
+      "jawTicks": 384
+    },
+    "grave": {
+      "cases": 12,
+      "ticks": 840,
+      "graves": 12,
+      "endHP": [
+        [
+          0,
+          3000
+        ]
+      ],
+      "drawStatesCandidate": [
+        [
+          "idle",
+          960
+        ]
+      ],
+      "jawTicks": 0
+    }
+  }
+}
