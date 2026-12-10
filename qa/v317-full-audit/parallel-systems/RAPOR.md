@@ -25,3 +25,10 @@ Tekrar: `python apply-v320-peer-hand.py v320.html v320-peer-hand.html`. Ardında
 - İki istemcide aynı kazanan (koltuk 2), 100→125 / 100→80 kupa, 250→685 / 250→365 kredi. Bir sonuç ve bir kayıt makbuzu/istemci; yerel taklit adaptörü maksimum bir RPC. 11/13 gerçek kart harcaması, 10/12 çekim, üç koridorda gerçek birim, sıfır sayfa hatası. Dört sayfa yenilemesinde aynı makbuz, kupa, kredi ve geçmiş. Soğuk süreç yeniden başlatma/gerçek veritabanı değil.
 - [Sonuç](V320-SANCAK-SONUC.json), [çekim/koridor ölçümleri](V320-SANCAK-METRIK.json), [yerel sunucu](V320-SANCAK-SUNUCU.txt). Tekrar: `bash run-flag-fixed.sh /tam/yol/v320-peer-hand.html`. Görsel kabul, 7 diğer modun aynı adayda regresyonu, canlı/2v2 ve fiziksel testler açık.
 - Karanlık Geçit [özel Drive QA yedeği](https://drive.google.com/file/d/1PzZwQbWmjxMSG-Yhp0Fk3hihdjVYcHKQ/view), 15.876 bayt, SHA256 `3a71c0e8c29b3e1d95faf43bef2be3eb5114f6b4a748eef53c8ac60b328b08be`, Drive ve yerel eşit, CRC temiz, yalnız hesap sahibi.
+
+## Gizli Bölge aynı V320 adayında
+
+- Aynı exact SHA `205362b2842ffef77a902a3356b0f8d413528ff30bb37c373d4b4268ed7e1ddc`, 740×360 ve 800×360. İki ayrı Chromium, yerel PvP Gizli Bölge kuyruğu, doğal portal bitişi **115,30 sn**; iki bağımsız istemci de koltuk 1'i kazanan gördü.
+- 100→125 / 100→80 kupa ve 250→625 / 250→365 kredi; oyuncu başına tek makbuz. Yerel sahte ödül adaptöründe tek RPC. 27/28 gerçek oynama, 26/27 çekim, en çok 16 birim, 0 sayfa hatası. Her oyuncuda iki sayfa yenilemesi; dört yenilemede aynı makbuz, kupa, kredi, geçmiş ve kazanma/kaybetme kayıtları.
+- [Sonuç](V320-GIZLI-SONUC.json), [çekim ölçümü](V320-GIZLI-METRIK.json), [yerel sunucu](V320-GIZLI-SUNUCU.txt). Tekrar: `bash run-secret-fixed.sh /tam/yol/v320-peer-hand.html`. Bu Gizli Bölge'nin üç aşamalı PvE zinciri değildir. Üç ayrı PvP modu bu hash üzerinde doğrulandı; tam 9-mod offline matrisi, fiziksel cihaz, görsel kabul ve gerçek 2v2/canlı ayrı.
+- Sancak [özel Drive QA yedeği](https://drive.google.com/file/d/1xuMzpFcqS0w1bf8SiHA5DAM07dKjrKx7/view), 8.587 bayt, SHA256 `5ee81d2cc874d9b852090a233e363c5e7162231ab4fc1e4056262417439acd29`, Drive ile eşit, CRC temiz, yalnız hesap sahibi.
