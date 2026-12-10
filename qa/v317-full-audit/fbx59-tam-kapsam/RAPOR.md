@@ -30,3 +30,12 @@ V310 arşiv `228d032538938460a4bc9d321f2f8081afe55c32` ve [eski QA](https://gith
  
 ## M01 kendi hasar tepkisi ve mevcut mezar · ayrı aday
 Gerçek FBX göğüs darbesinden küçük baş/göğüs açıları, yalnız M01'in gerçek ve öldürücü olmayan HP düşüşünde ve hasar anında çatışmaya kilitlenmemişken. Can ve koordinatlar korunur. Ölüm animasyonu/mezarı değişmez; gerçek öldürücü okla tek taş çizimi ve sonlanması A/B kontrolü için fixture yazıldı. Bu aşama henüz çalıştırılmış CI kabulü değildir. İki adayı birleştirmeden önce darbe önceliğini açıkça doğrula.
+
+## M01 kendi darbesi ve mevcut mezar · sonuç
+[48445111756](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48445111756) 12/12: M01 55→32→9→0 HP; gerçek ok, iki FBX baş/gövde tepkisi, öldürücü adımda tek mezar, doğru koridor/takım ve normal silinme. 2.880 eşleşen oyun satırı. Ayrı aday `e3541a88e2970fd0c5f3c96f2c029813517895a7c032f4960f13990409876799`; kanıt ZIP 16354022876, SHA256 `fbcd18c23df6de523e637e93118d61d19676ffe6d95a191f801915068dd1358e`. Gerçek önce/sonra mezar kareleri 740/800 görüntülendi, CRC/SHA doğru. Hasar animasyonu yalnız kilitli olmayan/duran senaryoda doğrulandı. M01'in ölüm sistemi değiştirilmedi.
+ 
+## Kullanıcının istediği eski 59 toplu paket, sonraki işin tabanı
+Teslim edilen ZIP tek `index.html`, HTML SHA256 `062050b4000508e7c4c70ec2810befee77bd2f858d78136fafa43d203092700a`, ZIP SHA256 `4836e11026ea25089e80f5883290a2ff98b66049229e163b05c4d16ad21f7f71`, 61.182.048 bayt. CRC ve ZIP içinden 59 kadro, 18 karşılaşma ve 2160 motor satırı yeniden doğrulandı. 50 hareket/ekipman + 9 özel efekt; tam hareket veya fiziksel cihaz/Play kabulü değildir. Mevcut M01 normal FBX vuruşunu yeniden üretme.
+ 
+## Toplu pakete yeni M01 katmanlarını ekleyen QA adayı
+[Birleştirici](apply-m01-over-bulk.py) yalnız teslim edilen kesin tabanı kabul eder, 4 test yamasını ekler, eski toplu rig tabloları ve 9 efekt işlevi/döngüsünü bayt olarak aynı tutar. Yan Yana'ya ait özel tepki, aynı karede M01'in kendi darbe dönüşüne önceliklidir. Yerel üretim `4a4985e618bdc2553c45d2756bb54067e8a066bc392761b9e56062520ae75e63`. Geri alma: teslim edilmiş `062050b4…` değişmedi. Etkinlik motoruna yeni kural yok. Normal eski tutuş + özel/kalkan/iptal/ölüm, kendi darbesi/tek mezar ve 9 kalan efekt için birleşik gerçek saha testi ayrı yürütülüyor; henüz kabul değil. İlk yerel doğrulama sınırı yanlışlıkla efektle ilgisiz aynı script kodunu kapsadığı için RED oldu, sınır 9 efekt işlevi ve çağrı bloğuna daraltılıp doğrulandı; ürün hatası değildi.
