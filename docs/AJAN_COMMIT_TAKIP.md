@@ -5,8 +5,8 @@
 | Yama | Doğrulanmış commit | Kalan koşul |
 |---|---|---|
 | M01 V3: yalnız ayak basışı | [fea829e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fea829ee0c32be5ada62b46368e1251e7a59c828) | Gövde örtüşmesi ve tam M01 görsel kabulü ayrı açık; M02 yetkisi yok |
-
 | P0 orta koridor: dost engel yüzünden vuramayan yakın dövüşçü | [e815784](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e815784246e2691dadc0520e9e996b8ac2658f03) | Tam maç ve yeni birleşik aday regresyonu |
+| P0 A11: Donuk Mızrakçı hasar tepkisi | [b401669](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b4016690dae33b37fd74a1bfefff44542469c349) | Birleşik aday ve gerçek cihaz regresyonu |
 
 **Kuyruktan çıkanlar:** Sezon, Kupa Yolu ve Gökyüzü, Sefer ve Yankı üzerine [1284311](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/128431165b4946c68e73b76165e1d6d3981fda77) bağımsız Dot adayında 7/7 birleşik testten geçti.  Sefer ve Yankı, [614c344](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/614c344bb0937d5ad77a66c4d878a809a9b5d7c6) izole ortak adayında birleşti ve tarayıcı testi geçti. Bu, `integration/phase28-cloud-verified` işaretçisinin güncellendiği, Play yayını veya cihaz kabulü anlamına gelmez. Adı verilen ortak dalın kontrol edilen ucu [0a96060](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0a96060e5b0e71154d6b59b8fd9bb3dffce12a8b). Üretim ve canlı sistem ayrı.
 
@@ -37,6 +37,14 @@
 **Görev devri:** 1, 2, 3 ve 6 numaralı işlerin eski ajan oturumu yeni oturumda görünmedi; yeni ajanlar önceki dalı ve aynı kanıtı devraldı. 4 ve 5 mevcut görevde kaldı. Kayıt dalı dışında birleştirme yapılmadı.
 
 ## Oyun yamaları ve birleşik adaylar
+
+### b401669 · P0 A11 Donuk Mızrakçı’nın gerçek hasar tepkisi
+- **ENTEGRASYONA HAZIR** · Oyun yaması · Ajan 2 · 2026-12-10 22:22:58 UTC
+- Dal: `dot/phase28-art`; commit: [`b4016690dae33b37fd74a1bfefff44542469c349`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b4016690dae33b37fd74a1bfefff44542469c349).
+- Kaynak/geri dönüş: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday: `2c5a58652b047026c5d9843ee1088bf6fe448fd6cf80b58b5aee233fcd79705a`.
+- Test: 740/800 72 eşli sahne, 3.600 aynı motor adımı, 3.168 diğer çizim değişmedi. 12 gerçek −22 isabet aynı anda; tek kare yerine mevcut sekiz kare, ölüm/mezar değişmedi. Görseller incelendi; doğal tam maç, fiziksel WebView ve WebGL kabulü değil. Ortak kaynağa alınmadı.
+- Drive: doğrulanmış özel sahip yedeği SHA-256 `7937c17ebde3e6957fd807a545d27d7515c4d9e1aad5ca2e13225aaeba628f9d`.
+- Dosya: `qa/v317-full-audit/phase28-a11-hurt/a11_hurt.py`.
 
 ### e815784 · P0 orta koridor yakın dövüş takılması
 - **ENTEGRASYONA HAZIR** · Oyun yaması, izole test kapsamı · Ajan 3 · 2026-12-10 22:22:16 UTC
