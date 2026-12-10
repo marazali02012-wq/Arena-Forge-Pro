@@ -137,6 +137,22 @@
 
 ## QA, test, paket aracı ve rapor kayıtları
 
+### 923ce73 · P0 yerel 1v1 doğal beraberlik sonuç kanıtı
+- **TEST BEKLİYOR** · QA / rapor · Ajan 5 · 2026-12-10 22:56:03 UTC
+- Dal: `dot/phase28-p0-online`; commit: [`923ce738ff27d76b6cbd2cab86012109cb9f6ee8`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/923ce738ff27d76b6cbd2cab86012109cb9f6ee8).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; yeni oyun yaması yok.
+- Test: 740/800 iki yerel istemci, kartsız doğal 209,92 sn beraberlik, 32/32 uzatma ve 2.095/2.095 eş ağ durumu; kupa 100→100, kişi başına tek makbuz iki açılışta kalıcı, tek benzetimli RPC. Canlı kupa, gerçek 2v2 ve cihaz açık.
+- Özel Drive SHA-256 `d38ee839fe77d42aa3af799900aa374912bc4b2b4645d566f82a8cbc62c369de`.
+- Dosyalar: `qa/v317-full-audit/phase28-p0-online/P0-BERABERLIK-SONUC.md`.
+
+### babadea · P0 yerel 1v1 doğal beraberlik test sürücüsü
+- **TEST BEKLİYOR** · QA / rapor · Ajan 5 · 2026-12-10 22:55:17 UTC
+- Dal: `dot/phase28-p0-online`; commit: [`babadeaf67cee1457ae5542b34c547e74997c22b`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/babadeaf67cee1457ae5542b34c547e74997c22b).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; yeni oyun yaması yok.
+- Test: 740/800 iki yerel istemci, kartsız doğal 209,92 sn beraberlik, 32/32 uzatma ve 2.095/2.095 eş ağ durumu; kupa 100→100, kişi başına tek makbuz iki açılışta kalıcı, tek benzetimli RPC. Canlı kupa, gerçek 2v2 ve cihaz açık.
+- Özel Drive SHA-256 `d38ee839fe77d42aa3af799900aa374912bc4b2b4645d566f82a8cbc62c369de`.
+- Dosyalar: `qa/v317-full-audit/phase28-p0-online/verify_draw_p0.py`.
+
 ### a86b052 · P0 tek kişilik Kolosus 800×360 doğal zafer
 - **TEST BEKLİYOR** · QA / rapor · Ajan 4 · 2026-12-10 22:50:59 UTC
 - Dal: `dot/phase28-p0-nine-mode-qa`; commit: [`a86b052a791eef6aca13c199abf5db34beed05db`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a86b052a791eef6aca13c199abf5db34beed05db).
