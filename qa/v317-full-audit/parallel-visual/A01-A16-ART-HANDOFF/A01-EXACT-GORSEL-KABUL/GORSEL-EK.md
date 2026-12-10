@@ -1,0 +1,3 @@
+# Kullanıcı talebi üzerine savaş görseli eki
+
+RED kararı değişmez. Kontrollü, sıra halinde altı oyun motoru senaryosu; doğal kesintisiz maç değil. Her iki 740×360 / 800×360 kaynak genişliği ve her iki taraf için 4 H264 video / 4 GIF; tüm klipler hata olmaksızın tekrar decode edildi. GIF yalnız mevcut gerçek çizim yakalamalarından kopya; yeni animasyon, çizim veya kaynak değişikliği yok. ZIP CRC kontrolü geçti. Sahip dışında erişim yok; Drive + yerel SHA256 `4d89f025a67ec7e79086beef58318dcadb6ce0eb51f02aa13ad6db29f09060cb`, 8.583.931 bayt. [Özel Drive](https://drive.google.com/file/d/1_cAZrxbF6zttfgVqB8G9RsOTQv2MGCDb/view).
