@@ -128,6 +128,22 @@
 
 ## QA, test, paket aracı ve rapor kayıtları
 
+### 1f3d81e · P0 rakip bulunamadığında bot gerçek maç sonucu
+- **TEST BEKLİYOR** · QA / rapor · Ajan 5 · 2026-12-10 22:45:51 UTC
+- Dal: `dot/phase28-p0-online`; commit: [`1f3d81e0a8a91af23cd6423507868c911aa00405`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1f3d81e0a8a91af23cd6423507868c911aa00405).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; yeni oyun HTML’i yok.
+- Test: gerçek kullanıcı düğmeleri, tek yerel kuyruk istemcisi, 10,026 sn bot geçişi, 14,55 sn oynanabilir. 46 sn doğal bot zaferi/11 kart; +25 kupa/+375 kredi yalnız yerel; eşleşme odası, gerçek kupa veya sunucu RPC yok. 60 sn kuyruk TTL ayrı. Canlı ve Android açık.
+- Özel Drive kanıtı SHA-256 `6fc4bc7d7199a148a8dc93d5cd45d0ca38054ed92beb44616cc9829aa0b5b4c9`.
+- Dosyalar: `qa/v317-full-audit/phase28-p0-online/P0-BOT-SONUC.md`.
+
+### 71e346e · P0 rakip bulunamadığında bot test sürücüsü
+- **TEST BEKLİYOR** · QA / rapor · Ajan 5 · 2026-12-10 22:45:49 UTC
+- Dal: `dot/phase28-p0-online`; commit: [`71e346e10c8fcdf6c5090a12dc6bd937fc2c2ebe`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/71e346e10c8fcdf6c5090a12dc6bd937fc2c2ebe).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; yeni oyun HTML’i yok.
+- Test: gerçek kullanıcı düğmeleri, tek yerel kuyruk istemcisi, 10,026 sn bot geçişi, 14,55 sn oynanabilir. 46 sn doğal bot zaferi/11 kart; +25 kupa/+375 kredi yalnız yerel; eşleşme odası, gerçek kupa veya sunucu RPC yok. 60 sn kuyruk TTL ayrı. Canlı ve Android açık.
+- Özel Drive kanıtı SHA-256 `6fc4bc7d7199a148a8dc93d5cd45d0ca38054ed92beb44616cc9829aa0b5b4c9`.
+- Dosyalar: `qa/v317-full-audit/phase28-p0-online/verify_bot_p0.py`.
+
 ### a63b35f · P0 Doruk Kulesi doğal kat zaferi
 - **TEST BEKLİYOR** · QA / rapor · Ajan 4 · 2026-12-10 22:41:16 UTC
 - Dal: `dot/phase28-p0-nine-mode-qa`; commit: [`a63b35fa379759ff5e6cd6f00f88bf73dade76fb`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a63b35fa379759ff5e6cd6f00f88bf73dade76fb).
