@@ -1,0 +1,67 @@
+name: V317 Dot A01 combined visual battle and grave (not release)
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-dot-a01-combined.yml','qa/v317-full-audit/dot-visual-a01/ground-swap.py','qa/v317-full-audit/dot-visual-a01/combined-check.py']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  visual:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [battle, grave]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Recover exact stock and build the four-atlas QA candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ matrix.mode }}
+        run: |
+          set -euo pipefail
+          mkdir -p base evidence harness
+          gh run download 48434342590 -R "$GITHUB_REPOSITORY" -n v317-rarity-visual-source-not-release --dir base
+          python3 -m pip install playwright==1.56.0 Pillow==11.3.0
+          python3 -m playwright install --with-deps chromium
+          qa=qa/v317-full-audit/dot-visual-a01
+          python3 "$qa/make-idle-preview.py" base/index.html idle.html "$qa/gece-yirticisi-concept.webp"
+          python3 "$qa/patch-walk.py" idle.html walk.html "$qa/walk-atlas.webp"
+          python3 "$qa/patch-attack.py" walk.html attack.html "$qa/attack-atlas.webp"
+          python3 "$qa/patch-hurt.py" attack.html hurt.html "$qa/hurt-atlas.webp"
+          python3 "$qa/align-ground.py" idle.html "$qa/walk-atlas.webp" ground.webp > evidence/ground.json
+          python3 "$qa/ground-swap.py" hurt.html candidate.html ground.webp 2c6d39f34fbe1ea5d92a052adb1d0ca52b2e0f92101a8bf771ae0db068806972 | tee evidence/build.txt
+          cp "$qa/verify.py" harness/
+          if [ "$MODE" = grave ]; then
+            sed -i "/assert case\['firstHit'\]/c\     assert case['deadTick']>0,(width,team,lane,'no lethal hit')" harness/verify.py
+            grep -F 'no lethal hit' harness/verify.py
+            python3 "$qa/death-fixture.py" "$qa/fixture.js" harness/fixture.js
+          else
+            cp "$qa/fixture.js" harness/
+          fi
+          node --check harness/fixture.js
+      - name: Run 12 real-engine before/after cases at exact same rules
+        env:
+          MODE: ${{ matrix.mode }}
+        run: |
+          set -euo pipefail
+          trap 'cp before/checks.json evidence/before.json 2>/dev/null || true; cp after/checks.json evidence/after.json 2>/dev/null || true; cp before/*failure.png after/*failure.png evidence/ 2>/dev/null || true' EXIT
+          qa=qa/v317-full-audit/dot-visual-a01
+          python3 harness/verify.py base/index.html before a7fdae97556be7ac9c592bb3980f68471e61dc9d9b082de16b1eb7a6664c987f
+          python3 harness/verify.py candidate.html after
+          if [ "$MODE" = grave ]; then
+            python3 "$qa/check-grave.py" before after evidence/grave.json | tee evidence/parity.txt
+            cp after/*-grave.webp evidence/
+          else
+            python3 "$qa/combined-check.py" before after evidence | tee evidence/parity.txt
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-dot-a01-combined-${{ matrix.mode }}-no-release
+          path: evidence/
+          retention-days: 14
