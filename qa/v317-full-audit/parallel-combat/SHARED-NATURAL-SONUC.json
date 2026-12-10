@@ -1,0 +1,107 @@
+{
+  "sha": "8980d308e030e182d8d7ef7cdd3a08aac540cdc9cd06c2fd108dfb4c768c0351",
+  "rows": {
+    "740": {
+      "result": {
+        "v": "win",
+        "mode": "arena",
+        "resultMode": "",
+        "kind": "ranked",
+        "sec": 59,
+        "gain": {
+          "cups": 25,
+          "credits": 275,
+          "tp": 100,
+          "dust": 0,
+          "levels": 1
+        },
+        "stats": {
+          "deployed": 10,
+          "kills": 22,
+          "damage": 1010,
+          "towerDamage": 39819,
+          "portalTaken": 21962,
+          "spells": 0,
+          "lost": 8
+        }
+      },
+      "portal": [
+        17857,
+        0
+      ],
+      "time": 59.13810000000039,
+      "attempts": 11,
+      "laneSpawns": {
+        "0": 9,
+        "1": 2,
+        "2": 3
+      },
+      "damage": 1010,
+      "peakUnits": 12,
+      "totals": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          25
+        ]
+      ],
+      "renderer": "2d"
+    },
+    "800": {
+      "result": {
+        "v": "win",
+        "mode": "arena",
+        "resultMode": "",
+        "kind": "ranked",
+        "sec": 59,
+        "gain": {
+          "cups": 25,
+          "credits": 275,
+          "tp": 100,
+          "dust": 0,
+          "levels": 1
+        },
+        "stats": {
+          "deployed": 9,
+          "kills": 26,
+          "damage": 1113,
+          "towerDamage": 39819,
+          "portalTaken": 9174,
+          "spells": 0,
+          "lost": 5
+        }
+      },
+      "portal": [
+        30645,
+        0
+      ],
+      "time": 58.55410000000023,
+      "attempts": 10,
+      "laneSpawns": {
+        "0": 10,
+        "1": 1,
+        "2": 2
+      },
+      "damage": 1113,
+      "peakUnits": 11,
+      "totals": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          25
+        ]
+      ],
+      "renderer": "2d"
+    }
+  }
+}
