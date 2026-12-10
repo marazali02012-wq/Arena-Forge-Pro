@@ -11,7 +11,7 @@ assert width in (740,800) and 1<=cycles<=10
 data=src.read_bytes()
 sha=hashlib.sha256(data).hexdigest()
 assert sha=='585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777'
-marker=b'})();\n\n\n</script>\n<script id="v246HeroicHomeLayout">'
+marker=b'window.__AFP295Debug={'
 assert data.count(marker)==1
 harness=b"""
 window.__qaRetPool=()=>afBatchBitmapPool?.stats();
