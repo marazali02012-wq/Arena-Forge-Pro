@@ -1,0 +1,172 @@
+{
+  "sha256": "205362b2842ffef77a902a3356b0f8d413528ff30bb37c373d4b4268ed7e1ddc",
+  "rows": [
+    {
+      "width": 740,
+      "before": {
+        "raid": {
+          "wins": 0
+        },
+        "coins": 250,
+        "cups": 0,
+        "chests": 0,
+        "ledger": {
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 0,
+          "streak": 0,
+          "best": 0,
+          "history": [],
+          "definition": {
+            "name": "Arena Armas\u0131",
+            "icon": "\ud83c\udfc6",
+            "win": 2,
+            "rule": "Dereceli zafer ba\u015f\u0131na +2 Arena Armas\u0131; 5 zaferde +4 arma.",
+            "milestone": 5,
+            "bonus": 4
+          }
+        }
+      },
+      "after": {
+        "raid": {
+          "wins": 1
+        },
+        "coins": 525,
+        "cups": 25,
+        "chests": 1,
+        "ledger": {
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 2,
+          "streak": 1,
+          "best": 1,
+          "history": [
+            {
+              "at": 1796880018303,
+              "result": "win",
+              "stage": 1,
+              "tokens": 2,
+              "bonus": 0
+            }
+          ],
+          "lastResult": "win",
+          "lastStage": 1,
+          "lastTokens": 2,
+          "definition": {
+            "name": "Arena Armas\u0131",
+            "icon": "\ud83c\udfc6",
+            "win": 2,
+            "rule": "Dereceli zafer ba\u015f\u0131na +2 Arena Armas\u0131; 5 zaferde +4 arma.",
+            "milestone": 5,
+            "bonus": 4
+          }
+        }
+      },
+      "reopen": [
+        {
+          "raid": {
+            "wins": 1
+          },
+          "coins": 525,
+          "cups": 25,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 2,
+            "streak": 1,
+            "best": 1,
+            "history": [
+              {
+                "at": 1796880018303,
+                "result": "win",
+                "stage": 1,
+                "tokens": 2,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 1,
+            "lastTokens": 2,
+            "definition": {
+              "name": "Arena Armas\u0131",
+              "icon": "\ud83c\udfc6",
+              "win": 2,
+              "rule": "Dereceli zafer ba\u015f\u0131na +2 Arena Armas\u0131; 5 zaferde +4 arma.",
+              "milestone": 5,
+              "bonus": 4
+            }
+          }
+        },
+        {
+          "raid": {
+            "wins": 1
+          },
+          "coins": 525,
+          "cups": 25,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 2,
+            "streak": 1,
+            "best": 1,
+            "history": [
+              {
+                "at": 1796880018303,
+                "result": "win",
+                "stage": 1,
+                "tokens": 2,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 1,
+            "lastTokens": 2,
+            "definition": {
+              "name": "Arena Armas\u0131",
+              "icon": "\ud83c\udfc6",
+              "win": 2,
+              "rule": "Dereceli zafer ba\u015f\u0131na +2 Arena Armas\u0131; 5 zaferde +4 arma.",
+              "milestone": 5,
+              "bonus": 4
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "v": "win",
+          "mode": "arena",
+          "resultMode": "",
+          "kind": "ranked",
+          "sec": 33,
+          "gain": {
+            "cups": 25,
+            "credits": 275,
+            "tp": 100,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 5,
+            "kills": 14,
+            "damage": 588,
+            "towerDamage": 39819,
+            "portalTaken": 18904,
+            "spells": 0,
+            "lost": 0
+          }
+        }
+      ],
+      "errors": [],
+      "drags": 5,
+      "spawn_seen": false,
+      "attack_visible": false
+    }
+  ]
+}
