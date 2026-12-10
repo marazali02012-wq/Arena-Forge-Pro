@@ -69,7 +69,8 @@ for r in d['runs']:
             data[p]={'counts':dict(a),'verdict':'occluded/unverified; no contact coordinates'}
         else:
             assert a['swing'] and a['grounded'] and w and ranges,(key,p)
-            data[p]={'counts':dict(a),'maxGroundedRangePx':round(max(ranges),5),'max144msRangePx':round(max(w),5),
+            swing=[x['points'][p]['above_ground'] for x in drawn if x['points'][p]['status']=='swing']
+            data[p]={'counts':dict(a),'swingGroundOffsetPx':[round(min(swing),5),round(max(swing),5)],'maxGroundedRangePx':round(max(ranges),5),'max144msRangePx':round(max(w),5),
                      'windows144ms':len(w),'groundOffsetPx':[round(min(t[3] for g in groups for t in g),5),round(max(t[3] for g in groups for t in g),5)]}
     results[key]={'draws':len(drawn),'commonMechanicTicks':parity,'atlasFrames':len({x['cell'] for x in drawn}),'paws':data}
     selected={j:next((z for z in drawn if z['tick']==j),None) for j in [4,13,20,29,38,47,64,73]}
@@ -79,9 +80,9 @@ assert len(results) in (1,12)
 obj={'candidate':d['sha'],'atlas':d['atlas_sha'],'old_mechanical_trace':old['sha'],'total_mechanic_parity':sum(z['commonMechanicTicks'] for z in results.values()),'cases':results}
 (out/'SUMMARY.json').write_text(json.dumps(obj,indent=2)+'\n')
 if proof:
-    img=Image.new('RGB',(620,230*len(proof)),'#222125')
+    img=Image.new('RGB',(620,138*len(proof)),'#222125')
     for c,(name,(r,sel)) in enumerate(proof.items()):
-        for i,j in enumerate((13,20,29,38)):
+        for i,j in enumerate((38,47,64,73)):
             z=sel[j];assert z
             im=Image.open(run/f'{name}-t{j:03d}.webp').convert('RGB')
             sw,sh,*_=r['dims']; X,Y=im.width/sw,im.height/sh
@@ -94,7 +95,7 @@ if proof:
                     co='#64ffc6' if q['status']=='grounded' else '#ffcc75'
                     dr.ellipse((x-3,y-3,x+3,y+3),outline=co,width=1)
             pix=cut.resize((152,99),Image.Resampling.LANCZOS)
-            x=i*155;y=c*230+24
+            x=i*155;y=c*138+24
             img.paste(pix,(x,y))
             ImageDraw.Draw(img).text((x+3,y-15),f'{name} {j} / {z["cell"]}',fill='white')
     img.save(out/'WALK32-ENGINE-PAWS.webp',quality=94)

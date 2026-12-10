@@ -1,0 +1,776 @@
+{
+  "candidate": "c4e5166092458115ceda139239786023d073c0fefc1f26b1076b1a938a2d238e",
+  "atlas": "8ec7e66ed95cf7c8a21f394a7222128918ed62d98e67ded3139aaf52bd895e93",
+  "old_mechanical_trace": "d14bde9285703c804d2bc13d0a172b98a91c107b157fafe464a28e0bcc26cee7",
+  "total_mechanic_parity": 1080,
+  "cases": {
+    "740-ally-L0": {
+      "draws": 144,
+      "commonMechanicTicks": 90,
+      "atlasFrames": 32,
+      "paws": {
+        "front_far": {
+          "counts": {
+            "grounded": 86,
+            "swing": 58
+          },
+          "swingGroundOffsetPx": [
+            1.28745,
+            6.8625
+          ],
+          "maxGroundedRangePx": 0.7849,
+          "max144msRangePx": 0.7849,
+          "windows144ms": 35,
+          "groundOffsetPx": [
+            1.06445,
+            1.06445
+          ]
+        },
+        "front_near": {
+          "counts": {
+            "grounded": 96,
+            "swing": 48
+          },
+          "swingGroundOffsetPx": [
+            1.28745,
+            6.8625
+          ],
+          "maxGroundedRangePx": 0.7849,
+          "max144msRangePx": 0.7849,
+          "windows144ms": 42,
+          "groundOffsetPx": [
+            1.06445,
+            1.06445
+          ]
+        },
+        "rear_near": {
+          "counts": {
+            "swing": 54,
+            "grounded": 90
+          },
+          "swingGroundOffsetPx": [
+            1.81967,
+            7.39472
+          ],
+          "maxGroundedRangePx": 0.7849,
+          "max144msRangePx": 0.7849,
+          "windows144ms": 36,
+          "groundOffsetPx": [
+            1.59667,
+            1.59667
+          ]
+        },
+        "rear_far": {
+          "counts": {
+            "occluded": 144
+          },
+          "verdict": "occluded/unverified; no contact coordinates"
+        }
+      }
+    },
+    "740-ally-L1": {
+      "draws": 144,
+      "commonMechanicTicks": 90,
+      "atlasFrames": 32,
+      "paws": {
+        "front_far": {
+          "counts": {
+            "grounded": 87,
+            "swing": 57
+          },
+          "swingGroundOffsetPx": [
+            1.34109,
+            7.14844
+          ],
+          "maxGroundedRangePx": 0.81481,
+          "max144msRangePx": 0.81481,
+          "windows144ms": 39,
+          "groundOffsetPx": [
+            1.1088,
+            1.1088
+          ]
+        },
+        "front_near": {
+          "counts": {
+            "grounded": 93,
+            "swing": 51
+          },
+          "swingGroundOffsetPx": [
+            1.34109,
+            7.14843
+          ],
+          "maxGroundedRangePx": 0.70224,
+          "max144msRangePx": 0.68545,
+          "windows144ms": 39,
+          "groundOffsetPx": [
+            1.1088,
+            1.1088
+          ]
+        },
+        "rear_near": {
+          "counts": {
+            "swing": 56,
+            "grounded": 88
+          },
+          "swingGroundOffsetPx": [
+            1.89549,
+            7.70284
+          ],
+          "maxGroundedRangePx": 0.81481,
+          "max144msRangePx": 0.81481,
+          "windows144ms": 39,
+          "groundOffsetPx": [
+            1.6632,
+            1.6632
+          ]
+        },
+        "rear_far": {
+          "counts": {
+            "occluded": 144
+          },
+          "verdict": "occluded/unverified; no contact coordinates"
+        }
+      }
+    },
+    "740-ally-L2": {
+      "draws": 144,
+      "commonMechanicTicks": 90,
+      "atlasFrames": 32,
+      "paws": {
+        "front_far": {
+          "counts": {
+            "grounded": 90,
+            "swing": 54
+          },
+          "swingGroundOffsetPx": [
+            1.39474,
+            7.43437
+          ],
+          "maxGroundedRangePx": 0.82186,
+          "max144msRangePx": 0.82186,
+          "windows144ms": 42,
+          "groundOffsetPx": [
+            1.15315,
+            1.15316
+          ]
+        },
+        "front_near": {
+          "counts": {
+            "grounded": 92,
+            "swing": 52
+          },
+          "swingGroundOffsetPx": [
+            1.39474,
+            7.43437
+          ],
+          "maxGroundedRangePx": 0.82186,
+          "max144msRangePx": 0.82186,
+          "windows144ms": 42,
+          "groundOffsetPx": [
+            1.15315,
+            1.15316
+          ]
+        },
+        "rear_near": {
+          "counts": {
+            "swing": 56,
+            "grounded": 88
+          },
+          "swingGroundOffsetPx": [
+            1.97131,
+            8.01095
+          ],
+          "maxGroundedRangePx": 0.82186,
+          "max144msRangePx": 0.82186,
+          "windows144ms": 43,
+          "groundOffsetPx": [
+            1.72972,
+            1.72973
+          ]
+        },
+        "rear_far": {
+          "counts": {
+            "occluded": 144
+          },
+          "verdict": "occluded/unverified; no contact coordinates"
+        }
+      }
+    },
+    "740-enemy-L0": {
+      "draws": 144,
+      "commonMechanicTicks": 90,
+      "atlasFrames": 32,
+      "paws": {
+        "front_far": {
+          "counts": {
+            "grounded": 86,
+            "swing": 58
+          },
+          "swingGroundOffsetPx": [
+            1.28745,
+            6.8625
+          ],
+          "maxGroundedRangePx": 0.7849,
+          "max144msRangePx": 0.7849,
+          "windows144ms": 35,
+          "groundOffsetPx": [
+            1.06445,
+            1.06445
+          ]
+        },
+        "front_near": {
+          "counts": {
+            "grounded": 96,
+            "swing": 48
+          },
+          "swingGroundOffsetPx": [
+            1.28745,
+            6.8625
+          ],
+          "maxGroundedRangePx": 0.7849,
+          "max144msRangePx": 0.7849,
+          "windows144ms": 42,
+          "groundOffsetPx": [
+            1.06445,
+            1.06445
+          ]
+        },
+        "rear_near": {
+          "counts": {
+            "swing": 54,
+            "grounded": 90
+          },
+          "swingGroundOffsetPx": [
+            1.81967,
+            7.39472
+          ],
+          "maxGroundedRangePx": 0.7849,
+          "max144msRangePx": 0.7849,
+          "windows144ms": 36,
+          "groundOffsetPx": [
+            1.59667,
+            1.59667
+          ]
+        },
+        "rear_far": {
+          "counts": {
+            "occluded": 144
+          },
+          "verdict": "occluded/unverified; no contact coordinates"
+        }
+      }
+    },
+    "740-enemy-L1": {
+      "draws": 144,
+      "commonMechanicTicks": 90,
+      "atlasFrames": 32,
+      "paws": {
+        "front_far": {
+          "counts": {
+            "grounded": 87,
+            "swing": 57
+          },
+          "swingGroundOffsetPx": [
+            1.34109,
+            7.14844
+          ],
+          "maxGroundedRangePx": 0.81481,
+          "max144msRangePx": 0.81481,
+          "windows144ms": 39,
+          "groundOffsetPx": [
+            1.1088,
+            1.1088
+          ]
+        },
+        "front_near": {
+          "counts": {
+            "grounded": 93,
+            "swing": 51
+          },
+          "swingGroundOffsetPx": [
+            1.34109,
+            7.14844
+          ],
+          "maxGroundedRangePx": 0.70224,
+          "max144msRangePx": 0.68545,
+          "windows144ms": 39,
+          "groundOffsetPx": [
+            1.1088,
+            1.1088
+          ]
+        },
+        "rear_near": {
+          "counts": {
+            "swing": 56,
+            "grounded": 88
+          },
+          "swingGroundOffsetPx": [
+            1.89549,
+            7.70284
+          ],
+          "maxGroundedRangePx": 0.81481,
+          "max144msRangePx": 0.81481,
+          "windows144ms": 39,
+          "groundOffsetPx": [
+            1.6632,
+            1.6632
+          ]
+        },
+        "rear_far": {
+          "counts": {
+            "occluded": 144
+          },
+          "verdict": "occluded/unverified; no contact coordinates"
+        }
+      }
+    },
+    "740-enemy-L2": {
+      "draws": 144,
+      "commonMechanicTicks": 90,
+      "atlasFrames": 32,
+      "paws": {
+        "front_far": {
+          "counts": {
+            "grounded": 90,
+            "swing": 54
+          },
+          "swingGroundOffsetPx": [
+            1.39474,
+            7.43437
+          ],
+          "maxGroundedRangePx": 0.82186,
+          "max144msRangePx": 0.82186,
+          "windows144ms": 42,
+          "groundOffsetPx": [
+            1.15315,
+            1.15316
+          ]
+        },
+        "front_near": {
+          "counts": {
+            "grounded": 92,
+            "swing": 52
+          },
+          "swingGroundOffsetPx": [
+            1.39474,
+            7.43437
+          ],
+          "maxGroundedRangePx": 0.82186,
+          "max144msRangePx": 0.82186,
+          "windows144ms": 42,
+          "groundOffsetPx": [
+            1.15315,
+            1.15316
+          ]
+        },
+        "rear_near": {
+          "counts": {
+            "swing": 56,
+            "grounded": 88
+          },
+          "swingGroundOffsetPx": [
+            1.97131,
+            8.01095
+          ],
+          "maxGroundedRangePx": 0.82186,
+          "max144msRangePx": 0.82186,
+          "windows144ms": 43,
+          "groundOffsetPx": [
+            1.72972,
+            1.72973
+          ]
+        },
+        "rear_far": {
+          "counts": {
+            "occluded": 144
+          },
+          "verdict": "occluded/unverified; no contact coordinates"
+        }
+      }
+    },
+    "800-ally-L0": {
+      "draws": 144,
+      "commonMechanicTicks": 90,
+      "atlasFrames": 32,
+      "paws": {
+        "front_far": {
+          "counts": {
+            "grounded": 91,
+            "swing": 53
+          },
+          "swingGroundOffsetPx": [
+            1.28745,
+            6.8625
+          ],
+          "maxGroundedRangePx": 0.76609,
+          "max144msRangePx": 0.76609,
+          "windows144ms": 35,
+          "groundOffsetPx": [
+            1.06445,
+            1.06445
+          ]
+        },
+        "front_near": {
+          "counts": {
+            "grounded": 90,
+            "swing": 54
+          },
+          "swingGroundOffsetPx": [
+            1.28745,
+            6.8625
+          ],
+          "maxGroundedRangePx": 0.76609,
+          "max144msRangePx": 0.76609,
+          "windows144ms": 34,
+          "groundOffsetPx": [
+            1.06445,
+            1.06445
+          ]
+        },
+        "rear_near": {
+          "counts": {
+            "swing": 54,
+            "grounded": 90
+          },
+          "swingGroundOffsetPx": [
+            1.81967,
+            7.39472
+          ],
+          "maxGroundedRangePx": 0.68275,
+          "max144msRangePx": 0.61826,
+          "windows144ms": 36,
+          "groundOffsetPx": [
+            1.59667,
+            1.59667
+          ]
+        },
+        "rear_far": {
+          "counts": {
+            "occluded": 144
+          },
+          "verdict": "occluded/unverified; no contact coordinates"
+        }
+      }
+    },
+    "800-ally-L1": {
+      "draws": 144,
+      "commonMechanicTicks": 90,
+      "atlasFrames": 32,
+      "paws": {
+        "front_far": {
+          "counts": {
+            "grounded": 88,
+            "swing": 56
+          },
+          "swingGroundOffsetPx": [
+            1.34109,
+            7.14844
+          ],
+          "maxGroundedRangePx": 0.7896,
+          "max144msRangePx": 0.7896,
+          "windows144ms": 32,
+          "groundOffsetPx": [
+            1.1088,
+            1.1088
+          ]
+        },
+        "front_near": {
+          "counts": {
+            "grounded": 93,
+            "swing": 51
+          },
+          "swingGroundOffsetPx": [
+            1.34109,
+            7.14844
+          ],
+          "maxGroundedRangePx": 0.7896,
+          "max144msRangePx": 0.7896,
+          "windows144ms": 39,
+          "groundOffsetPx": [
+            1.1088,
+            1.1088
+          ]
+        },
+        "rear_near": {
+          "counts": {
+            "swing": 52,
+            "grounded": 92
+          },
+          "swingGroundOffsetPx": [
+            1.89549,
+            7.70284
+          ],
+          "maxGroundedRangePx": 0.78963,
+          "max144msRangePx": 0.78963,
+          "windows144ms": 38,
+          "groundOffsetPx": [
+            1.6632,
+            1.6632
+          ]
+        },
+        "rear_far": {
+          "counts": {
+            "occluded": 144
+          },
+          "verdict": "occluded/unverified; no contact coordinates"
+        }
+      }
+    },
+    "800-ally-L2": {
+      "draws": 144,
+      "commonMechanicTicks": 90,
+      "atlasFrames": 32,
+      "paws": {
+        "front_far": {
+          "counts": {
+            "grounded": 86,
+            "swing": 58
+          },
+          "swingGroundOffsetPx": [
+            1.39473,
+            7.43437
+          ],
+          "maxGroundedRangePx": 0.84133,
+          "max144msRangePx": 0.84133,
+          "windows144ms": 35,
+          "groundOffsetPx": [
+            1.15315,
+            1.15316
+          ]
+        },
+        "front_near": {
+          "counts": {
+            "grounded": 97,
+            "swing": 47
+          },
+          "swingGroundOffsetPx": [
+            1.39473,
+            7.43437
+          ],
+          "maxGroundedRangePx": 0.84136,
+          "max144msRangePx": 0.84136,
+          "windows144ms": 43,
+          "groundOffsetPx": [
+            1.15315,
+            1.15316
+          ]
+        },
+        "rear_near": {
+          "counts": {
+            "swing": 54,
+            "grounded": 90
+          },
+          "swingGroundOffsetPx": [
+            1.97131,
+            8.01095
+          ],
+          "maxGroundedRangePx": 0.84136,
+          "max144msRangePx": 0.84136,
+          "windows144ms": 36,
+          "groundOffsetPx": [
+            1.72972,
+            1.72973
+          ]
+        },
+        "rear_far": {
+          "counts": {
+            "occluded": 144
+          },
+          "verdict": "occluded/unverified; no contact coordinates"
+        }
+      }
+    },
+    "800-enemy-L0": {
+      "draws": 144,
+      "commonMechanicTicks": 90,
+      "atlasFrames": 32,
+      "paws": {
+        "front_far": {
+          "counts": {
+            "grounded": 91,
+            "swing": 53
+          },
+          "swingGroundOffsetPx": [
+            1.28745,
+            6.8625
+          ],
+          "maxGroundedRangePx": 0.76609,
+          "max144msRangePx": 0.76609,
+          "windows144ms": 35,
+          "groundOffsetPx": [
+            1.06445,
+            1.06445
+          ]
+        },
+        "front_near": {
+          "counts": {
+            "grounded": 90,
+            "swing": 54
+          },
+          "swingGroundOffsetPx": [
+            1.28745,
+            6.8625
+          ],
+          "maxGroundedRangePx": 0.76609,
+          "max144msRangePx": 0.76609,
+          "windows144ms": 34,
+          "groundOffsetPx": [
+            1.06445,
+            1.06445
+          ]
+        },
+        "rear_near": {
+          "counts": {
+            "swing": 54,
+            "grounded": 90
+          },
+          "swingGroundOffsetPx": [
+            1.81967,
+            7.39472
+          ],
+          "maxGroundedRangePx": 0.68275,
+          "max144msRangePx": 0.61826,
+          "windows144ms": 36,
+          "groundOffsetPx": [
+            1.59667,
+            1.59667
+          ]
+        },
+        "rear_far": {
+          "counts": {
+            "occluded": 144
+          },
+          "verdict": "occluded/unverified; no contact coordinates"
+        }
+      }
+    },
+    "800-enemy-L1": {
+      "draws": 144,
+      "commonMechanicTicks": 90,
+      "atlasFrames": 32,
+      "paws": {
+        "front_far": {
+          "counts": {
+            "grounded": 88,
+            "swing": 56
+          },
+          "swingGroundOffsetPx": [
+            1.34109,
+            7.14844
+          ],
+          "maxGroundedRangePx": 0.7896,
+          "max144msRangePx": 0.7896,
+          "windows144ms": 32,
+          "groundOffsetPx": [
+            1.1088,
+            1.1088
+          ]
+        },
+        "front_near": {
+          "counts": {
+            "grounded": 93,
+            "swing": 51
+          },
+          "swingGroundOffsetPx": [
+            1.34109,
+            7.14844
+          ],
+          "maxGroundedRangePx": 0.7896,
+          "max144msRangePx": 0.7896,
+          "windows144ms": 39,
+          "groundOffsetPx": [
+            1.1088,
+            1.1088
+          ]
+        },
+        "rear_near": {
+          "counts": {
+            "swing": 52,
+            "grounded": 92
+          },
+          "swingGroundOffsetPx": [
+            1.89549,
+            7.70284
+          ],
+          "maxGroundedRangePx": 0.7896,
+          "max144msRangePx": 0.7896,
+          "windows144ms": 38,
+          "groundOffsetPx": [
+            1.6632,
+            1.6632
+          ]
+        },
+        "rear_far": {
+          "counts": {
+            "occluded": 144
+          },
+          "verdict": "occluded/unverified; no contact coordinates"
+        }
+      }
+    },
+    "800-enemy-L2": {
+      "draws": 144,
+      "commonMechanicTicks": 90,
+      "atlasFrames": 32,
+      "paws": {
+        "front_far": {
+          "counts": {
+            "grounded": 86,
+            "swing": 58
+          },
+          "swingGroundOffsetPx": [
+            1.39473,
+            7.43437
+          ],
+          "maxGroundedRangePx": 0.84133,
+          "max144msRangePx": 0.84133,
+          "windows144ms": 35,
+          "groundOffsetPx": [
+            1.15315,
+            1.15316
+          ]
+        },
+        "front_near": {
+          "counts": {
+            "grounded": 97,
+            "swing": 47
+          },
+          "swingGroundOffsetPx": [
+            1.39474,
+            7.43437
+          ],
+          "maxGroundedRangePx": 0.84136,
+          "max144msRangePx": 0.84136,
+          "windows144ms": 43,
+          "groundOffsetPx": [
+            1.15315,
+            1.15316
+          ]
+        },
+        "rear_near": {
+          "counts": {
+            "swing": 54,
+            "grounded": 90
+          },
+          "swingGroundOffsetPx": [
+            1.97131,
+            8.01095
+          ],
+          "maxGroundedRangePx": 0.84136,
+          "max144msRangePx": 0.84136,
+          "windows144ms": 36,
+          "groundOffsetPx": [
+            1.72972,
+            1.72973
+          ]
+        },
+        "rear_far": {
+          "counts": {
+            "occluded": 144
+          },
+          "verdict": "occluded/unverified; no contact coordinates"
+        }
+      }
+    }
+  }
+}
