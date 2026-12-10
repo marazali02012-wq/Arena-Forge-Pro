@@ -124,7 +124,7 @@ with sync_playwright() as pw:
   p.wait_for_timeout(75)
   before_gc=p.evaluate('qaMenuWeak.map(({root,body})=>[!!root.deref(),!!body.deref()])')
   d=measure(True);d['beforeGC']=before_gc
-  d['pointerOwnerAndSlots']=p.evaluate("()=>({pointerOwner:typeof window.__afDeckDocOff==='function',slots:!!document.getElementById('hmdDeckSlots')})")
+  d['pointerOwnerAndSlots']=p.evaluate("()=>({pointerOwner:typeof window.__afDeckDocOff==='function',renderOwner:typeof window.__af333DeckRender==='function',slots:!!document.getElementById('hmdDeckSlots')})")
   d['weak']=p.evaluate('qaMenuWeak.map(({label,root,body})=>[label,!!root.deref(),!!body.deref()])')
   d['lastSlots']=p.evaluate('qaMenuWeak.at(-1).shots')
   report['rows'].append(d);save()
