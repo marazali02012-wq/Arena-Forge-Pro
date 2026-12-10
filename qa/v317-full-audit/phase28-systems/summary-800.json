@@ -1,0 +1,189 @@
+{
+  "width": 800,
+  "profile_path_same": [
+    {
+      "credits": 250,
+      "cups": 0,
+      "progress": {
+        "xp": 0,
+        "level": 1,
+        "season": 0
+      },
+      "stage": 1,
+      "active": 0,
+      "tokens": 0,
+      "wins": 0,
+      "losses": 0,
+      "shards": 0,
+      "claimed": false,
+      "itemCount": 0
+    },
+    {
+      "credits": 290,
+      "cups": 0,
+      "progress": {
+        "xp": 35,
+        "level": 1,
+        "season": 45
+      },
+      "stage": 1,
+      "active": 0,
+      "tokens": 0,
+      "wins": 0,
+      "losses": 1,
+      "shards": 0,
+      "claimed": false,
+      "itemCount": 0
+    },
+    {
+      "credits": 290,
+      "cups": 0,
+      "progress": {
+        "xp": 35,
+        "level": 1,
+        "season": 45
+      },
+      "stage": 1,
+      "active": 1,
+      "tokens": 0,
+      "wins": 0,
+      "losses": 1,
+      "shards": 0,
+      "claimed": false,
+      "itemCount": 0
+    },
+    {
+      "credits": 572,
+      "cups": 0,
+      "progress": {
+        "xp": 35,
+        "level": 2,
+        "season": 165
+      },
+      "stage": 2,
+      "active": 0,
+      "tokens": 1,
+      "wins": 1,
+      "losses": 1,
+      "shards": 2,
+      "claimed": true,
+      "itemCount": 1
+    },
+    {
+      "credits": 572,
+      "cups": 0,
+      "progress": {
+        "xp": 35,
+        "level": 2,
+        "season": 165
+      },
+      "stage": 2,
+      "active": 0,
+      "tokens": 1,
+      "wins": 1,
+      "losses": 1,
+      "shards": 2,
+      "claimed": true,
+      "itemCount": 1
+    },
+    {
+      "credits": 572,
+      "cups": 0,
+      "progress": {
+        "xp": 35,
+        "level": 2,
+        "season": 165
+      },
+      "stage": 2,
+      "active": 0,
+      "tokens": 1,
+      "wins": 1,
+      "losses": 1,
+      "shards": 2,
+      "claimed": true,
+      "itemCount": 1
+    }
+  ],
+  "stock": {
+    "before_loss": [
+      40,
+      35,
+      45
+    ],
+    "retry_win_actual": [
+      282,
+      100,
+      120
+    ],
+    "retry_win_shown": [
+      322,
+      135,
+      165
+    ],
+    "expected": [
+      322,
+      135,
+      165
+    ]
+  },
+  "candidate": {
+    "before_loss": [
+      40,
+      35,
+      45
+    ],
+    "retry_win_actual": [
+      282,
+      100,
+      120
+    ],
+    "retry_win_shown": [
+      282,
+      100,
+      120
+    ],
+    "expected": [
+      282,
+      100,
+      120
+    ]
+  },
+  "extra_display_tiles": {
+    "Sandık": {
+      "loss": 1,
+      "stock_retry": 2,
+      "candidate_retry": 1
+    },
+    "Hikâye Sayfası": {
+      "loss": 0,
+      "stock_retry": 1,
+      "candidate_retry": 1
+    },
+    "Kahraman parçası": {
+      "loss": 0,
+      "stock_retry": 2,
+      "candidate_retry": 2
+    },
+    "Kahraman eşyası": {
+      "loss": 0,
+      "stock_retry": 1,
+      "candidate_retry": 1
+    }
+  },
+  "natural_elapsed": {
+    "stock": [
+      38,
+      27
+    ],
+    "candidate": [
+      50,
+      28
+    ]
+  },
+  "defeat_deploys": [
+    1,
+    1
+  ],
+  "zero_page_errors": true,
+  "scope": "Isolated localhost Chromium, real gameplay inputs after local test profile setup; not physical Android"
+}
