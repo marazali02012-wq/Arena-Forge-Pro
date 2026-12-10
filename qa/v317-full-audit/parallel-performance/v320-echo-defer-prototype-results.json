@@ -1,0 +1,127 @@
+{
+  "source_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "prototype_sha256": "017d97df7c61ac5c2b543da3b4ed0b9374196b3d8ab66d2cf1b2c6b412ad2239",
+  "atlas_sha256": "339028cb03ce850d8cf59fdc1330edfca975f180af2537391ed5a4be493826dd",
+  "atlas_bytes": 347118,
+  "instrumented_sha256": {
+    "stock": "4f637986ad65af8b00bb4fdce8a5a4977c0558025a082e1e53520017d3e5e9a0",
+    "deferred": "3ec9329830f1fefa9266ba028e5998955e46078ce20f7bf01ebf84d6953eb9fe"
+  },
+  "rows": [
+    {
+      "width": 740,
+      "kind": "stock",
+      "boot": {
+        "elapsed": 4788.099999999977,
+        "imageAllocated": true,
+        "width": 1536
+      },
+      "stage": {
+        "srcHash": "339028cb03ce850d8cf59fdc1330edfca975f180af2537391ed5a4be493826dd",
+        "width": 1536,
+        "height": 691,
+        "field": {
+          "missing": 0,
+          "drawn": 6,
+          "firstDraw": 6042.700000000012,
+          "firstMissing": null
+        },
+        "started": 5757.799999999988,
+        "mode": "echo",
+        "playing": true,
+        "ready": true
+      },
+      "openToFirstTexturedFieldMs": 284.9,
+      "noFlatFieldBeforeTexture": true,
+      "frame_sha256": "5edce8c42a77cbec6bed7f007039a7a142b72087a7c476068c95b7fa489bacc7",
+      "page_errors": []
+    },
+    {
+      "width": 740,
+      "kind": "deferred",
+      "boot": {
+        "elapsed": 4541.699999999953,
+        "imageAllocated": false,
+        "width": 0
+      },
+      "stage": {
+        "srcHash": "339028cb03ce850d8cf59fdc1330edfca975f180af2537391ed5a4be493826dd",
+        "width": 1536,
+        "height": 691,
+        "field": {
+          "missing": 0,
+          "drawn": 7,
+          "firstDraw": 5643.799999999988,
+          "firstMissing": null
+        },
+        "started": 5451.5,
+        "mode": "echo",
+        "playing": true,
+        "ready": true
+      },
+      "openToFirstTexturedFieldMs": 192.3,
+      "noFlatFieldBeforeTexture": true,
+      "frame_sha256": "a7234e082645dc50b46286e6242868fcb091bd65233dcea77765a59b6afda7eb",
+      "page_errors": []
+    },
+    {
+      "width": 800,
+      "kind": "stock",
+      "boot": {
+        "elapsed": 4210.900000000023,
+        "imageAllocated": true,
+        "width": 1536
+      },
+      "stage": {
+        "srcHash": "339028cb03ce850d8cf59fdc1330edfca975f180af2537391ed5a4be493826dd",
+        "width": 1536,
+        "height": 691,
+        "field": {
+          "missing": 0,
+          "drawn": 6,
+          "firstDraw": 5386.900000000023,
+          "firstMissing": null
+        },
+        "started": 5118.599999999977,
+        "mode": "echo",
+        "playing": true,
+        "ready": true
+      },
+      "openToFirstTexturedFieldMs": 268.3,
+      "noFlatFieldBeforeTexture": true,
+      "frame_sha256": "c7b25fa277ca523a1b173c876fc3e85f019e84d6d1d8107bebd5e292cb6b9887",
+      "page_errors": []
+    },
+    {
+      "width": 800,
+      "kind": "deferred",
+      "boot": {
+        "elapsed": 4742,
+        "imageAllocated": false,
+        "width": 0
+      },
+      "stage": {
+        "srcHash": "339028cb03ce850d8cf59fdc1330edfca975f180af2537391ed5a4be493826dd",
+        "width": 1536,
+        "height": 691,
+        "field": {
+          "missing": 0,
+          "drawn": 7,
+          "firstDraw": 5942.600000000035,
+          "firstMissing": null
+        },
+        "started": 5698.100000000035,
+        "mode": "echo",
+        "playing": true,
+        "ready": true
+      },
+      "openToFirstTexturedFieldMs": 244.5,
+      "noFlatFieldBeforeTexture": true,
+      "frame_sha256": "c3c74ad7a88ca509bedc9e05eb27ca321777af20747773aecbba87300517d35f",
+      "page_errors": []
+    }
+  ],
+  "complete": true,
+  "browser": "142.0.7444.59",
+  "both_deferred_first_frames_textured": true
+}
