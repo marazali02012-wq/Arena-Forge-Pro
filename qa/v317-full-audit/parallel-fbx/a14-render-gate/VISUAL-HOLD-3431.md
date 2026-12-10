@@ -1,0 +1,5 @@
+# A14 görsel açıkları (koda dokunulmadı)
+Exact 3431e70d77d682509dd8bb276f784a2d243b0be80d29bb82c6e909ff7d6e5b63 statik doğrulama: af327DrawFx (55757769) hex'i af285Draw (55757847) içindeki mevcut mavi kubbeden önce çizer. Aynı karede zaten çizilmiş kubbenin kaydı yok. Önbellek hazır veya bir önceki kare bilgisi mevcut karedeki boyamayı kanıtlamaz. Yeni çizim sırası, genel opaklık veya efekt eklenmedi; bu yüzden koşullu hex yaması ertelendi.
+
+- Önceki exact 3e2 gerçek 740 dost/800 rakip aynı senaryo: positive-ward t19'da mavi ince dış kenar başın çoğunu açık tutarken positive-absorbed t20'de mevcut genel savunma altıgeni kask ve fiziksel kalkanın bir kısmına taşar. Altın/pembe zemin halkaları bu kaynaktan değil. Kanıt: kaydedilmiş sekans 239e52b, özel Drive 1N1MhnvQaPrcabmoYm8VvJZvVe4yTZijm; 3431'de yeni tarayıcı kaydı değildir.
+- Sol el/kılıç vuruşta absorbe efekti yokken de seçilmiyor. Önceki 0.496 CSS px azami pivot farkı yalnız matris; sağdan ya da gövdeden yapay ofsetle çözülmüş sayılmaz. Orijinal anatomi ve mekanik korunarak ayrı sol el/kılıç katmanı veya daha net birlikte poz dış görsel işine açık kalır.
