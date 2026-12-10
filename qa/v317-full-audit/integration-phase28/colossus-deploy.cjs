@@ -22,6 +22,8 @@ function loadDeployment(path){
   #units=[];#seq=0;#seat;
   constructor({userIds,resources,statsFor}){a(userIds.length===4&&new Set(userIds).size===4);a.equal(typeof statsFor,'function');this.#seat=new Map(userIds.map((id,i)=>[id,i+1]));this.resources=resources;this.statsFor=statsFor;}
   state(){return structuredClone(this.#units);}
+  // Trusted QA engine only; never exposed as a client command.
+  advanceField(field){const out=field.step(this.state());this.#units=structuredClone(out.units);this.resources.tick();return structuredClone(out);}
   play(id,req){const seat=this.#seat.get(id);if(!seat||req?.type!=='play'||!Number.isSafeInteger(req.cardId)||!Number.isInteger(req.lane)||req.lane<0||req.lane>2||!Number.isFinite(req.x)||req.x<0||req.x>1||req.deployMode==='behind-enemy')return null;
    const r=this.resources.state(id),card=r.hand.find(c=>c.id===req.cardId);if(!card||r.gold<card.cost)return null;
    const batch=plan({units:this.#units,type:card.type,seat,lane:req.lane,x:req.x,stats:this.statsFor(id,card.type),elapsed:r.elapsed});if(!batch)return null;
