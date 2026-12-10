@@ -1,0 +1,5129 @@
+{
+  "sha": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "cards": [
+    {
+      "code": "A01",
+      "id": "afn_gece_yirticisi",
+      "name": "Gece Yırtıcısı",
+      "render": "AFNewMinions atlas",
+      "artMeta": null,
+      "rig": null,
+      "atlasGeometry": {
+        "cell": 80,
+        "cols": 4,
+        "height": 41.0,
+        "width": 59.0,
+        "stride": 0.125,
+        "hover": 0,
+        "idle": [
+          [
+            20,
+            61,
+            20,
+            38
+          ],
+          [
+            20,
+            61,
+            21,
+            38
+          ],
+          [
+            20,
+            61,
+            21,
+            38
+          ],
+          [
+            20,
+            61,
+            21,
+            38
+          ],
+          [
+            20,
+            61,
+            20,
+            38
+          ],
+          [
+            21,
+            61,
+            20,
+            38
+          ],
+          [
+            21,
+            61,
+            20,
+            38
+          ],
+          [
+            21,
+            61,
+            20,
+            38
+          ]
+        ]
+      },
+      "bodyCSS": {
+        "740": [
+          65.464,
+          68.191,
+          70.919
+        ],
+        "800": [
+          65.464,
+          68.191,
+          70.919
+        ]
+      },
+      "canvasFrame": {
+        "740": "740-A01.png",
+        "800": "800-A01.png"
+      },
+      "atlasFrames": {
+        "idle": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "a50822544449496aac4cbceac07951330765548d8a06127fb34837f1eb31f14b",
+          "bytes": 34176
+        },
+        "walk": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "a5fbc63c7555c3b0711f56fff22270d43862076c257eeb151db3b144946867df",
+          "bytes": 32238
+        },
+        "attack": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "71ff06b14d50a3a1402fc05f89391c82be9c03e1b3c665d86fd3a971607bfd7a",
+          "bytes": 33650
+        },
+        "skill": {},
+        "hurt": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "9eed9622e8884643bdc3e7f4a49fbc2b1208b6b26fc639e040714f533a135851",
+          "bytes": 32950
+        },
+        "death": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "99bc281085c4f94996ad4add2418bba07cceff7f325ec647db41ad42789e9f3a",
+          "bytes": 29232
+        }
+      },
+      "bulk": null,
+      "stage": {
+        "740": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              282.976,
+              101.07702916666666,
+              65.46355199999999
+            ],
+            [
+              282.976,
+              152.33348750000002,
+              68.1912
+            ],
+            [
+              282.976,
+              203.5899458333333,
+              70.918848
+            ],
+            [
+              463.24,
+              101.39022916666667,
+              65.46355199999999
+            ],
+            [
+              463.24,
+              152.6466875,
+              68.1912
+            ],
+            [
+              463.24,
+              203.9031458333333,
+              70.918848
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_gece_yirticisi",
+              "cls": "hero",
+              "px": 65.46355199999999,
+              "x": 282.976,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_gece_yirticisi",
+              "cls": "hero",
+              "px": 65.46355199999999,
+              "x": 463.24,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_gece_yirticisi",
+              "cls": "hero",
+              "px": 68.1912,
+              "x": 282.976,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_gece_yirticisi",
+              "cls": "hero",
+              "px": 68.1912,
+              "x": 463.24,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_gece_yirticisi",
+              "cls": "hero",
+              "px": 70.918848,
+              "x": 282.976,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_gece_yirticisi",
+              "cls": "hero",
+              "px": 70.918848,
+              "x": 463.24,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        },
+        "800": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              305.91999999999996,
+              101.07702916666666,
+              65.46355199999999
+            ],
+            [
+              305.91999999999996,
+              152.33348750000002,
+              68.1912
+            ],
+            [
+              305.91999999999996,
+              203.5899458333333,
+              70.918848
+            ],
+            [
+              500.8,
+              101.39022916666667,
+              65.46355199999999
+            ],
+            [
+              500.8,
+              152.6466875,
+              68.1912
+            ],
+            [
+              500.8,
+              203.9031458333333,
+              70.918848
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_gece_yirticisi",
+              "cls": "hero",
+              "px": 65.46355199999999,
+              "x": 305.91999999999996,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_gece_yirticisi",
+              "cls": "hero",
+              "px": 65.46355199999999,
+              "x": 500.8,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_gece_yirticisi",
+              "cls": "hero",
+              "px": 68.1912,
+              "x": 305.91999999999996,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_gece_yirticisi",
+              "cls": "hero",
+              "px": 68.1912,
+              "x": 500.8,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_gece_yirticisi",
+              "cls": "hero",
+              "px": 70.918848,
+              "x": 305.91999999999996,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_gece_yirticisi",
+              "cls": "hero",
+              "px": 70.918848,
+              "x": 500.8,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        }
+      },
+      "customOrigin": "af_new_minions.js bundled embedded+geometry keyed by ID/action; AFP94 portraits separate."
+    },
+    {
+      "code": "A02",
+      "id": "afn_kok_titani",
+      "name": "Kök Titanı",
+      "render": "AFNewMinions atlas",
+      "artMeta": null,
+      "rig": null,
+      "atlasGeometry": {
+        "cell": 80,
+        "cols": 4,
+        "height": 55.5,
+        "width": 61.0,
+        "stride": 0.117,
+        "hover": 0,
+        "idle": [
+          [
+            15,
+            70,
+            17,
+            38
+          ],
+          [
+            14,
+            70,
+            17,
+            38
+          ],
+          [
+            13,
+            70,
+            17,
+            38
+          ],
+          [
+            12,
+            70,
+            17,
+            38
+          ],
+          [
+            12,
+            70,
+            17,
+            38
+          ],
+          [
+            15,
+            70,
+            17,
+            38
+          ],
+          [
+            15,
+            70,
+            17,
+            38
+          ],
+          [
+            15,
+            70,
+            17,
+            38
+          ]
+        ]
+      },
+      "bodyCSS": {
+        "740": [
+          87.802,
+          90,
+          90
+        ],
+        "800": [
+          87.802,
+          90,
+          90
+        ]
+      },
+      "canvasFrame": {
+        "740": "740-A02.png",
+        "800": "800-A02.png"
+      },
+      "atlasFrames": {
+        "idle": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "3e87edf60743cc83ce65b0e5b68e7fd645d96c40d02d5bb5a0f34133a0157413",
+          "bytes": 54982
+        },
+        "walk": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "ffc581bcdd4f6da63e48087e7e22c6ba3d73f792123c693f61325b7a8d8292d4",
+          "bytes": 58050
+        },
+        "attack": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "5a7661cfeeb78f767d83f5196d6c9586398ba6c0ea8237586c88e7f98e4821ad",
+          "bytes": 52658
+        },
+        "skill": {},
+        "hurt": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "37469365b78b1c99f515f3d3970693cd37fff7603d9b9f7ef4ec14fa4dca9371",
+          "bytes": 56132
+        },
+        "death": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "5f59adde52c2954b48189a5713c765de3ffb931f18be38d7a4d4745d65b5f865",
+          "bytes": 44552
+        }
+      },
+      "bulk": null,
+      "stage": {
+        "740": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              282.976,
+              101.07702916666666,
+              87.8015232
+            ],
+            [
+              282.976,
+              152.33348750000002,
+              90
+            ],
+            [
+              282.976,
+              203.5899458333333,
+              90
+            ],
+            [
+              463.24,
+              101.39022916666667,
+              87.8015232
+            ],
+            [
+              463.24,
+              152.6466875,
+              90
+            ],
+            [
+              463.24,
+              203.9031458333333,
+              90
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_kok_titani",
+              "cls": "hero",
+              "px": 87.8015232,
+              "x": 282.976,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_kok_titani",
+              "cls": "hero",
+              "px": 87.8015232,
+              "x": 463.24,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_kok_titani",
+              "cls": "hero",
+              "px": 90,
+              "x": 282.976,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_kok_titani",
+              "cls": "hero",
+              "px": 90,
+              "x": 463.24,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_kok_titani",
+              "cls": "hero",
+              "px": 90,
+              "x": 282.976,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_kok_titani",
+              "cls": "hero",
+              "px": 90,
+              "x": 463.24,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        },
+        "800": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              305.91999999999996,
+              101.07702916666666,
+              87.8015232
+            ],
+            [
+              305.91999999999996,
+              152.33348750000002,
+              90
+            ],
+            [
+              305.91999999999996,
+              203.5899458333333,
+              90
+            ],
+            [
+              500.8,
+              101.39022916666667,
+              87.8015232
+            ],
+            [
+              500.8,
+              152.6466875,
+              90
+            ],
+            [
+              500.8,
+              203.9031458333333,
+              90
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_kok_titani",
+              "cls": "hero",
+              "px": 87.8015232,
+              "x": 305.91999999999996,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_kok_titani",
+              "cls": "hero",
+              "px": 87.8015232,
+              "x": 500.8,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_kok_titani",
+              "cls": "hero",
+              "px": 90,
+              "x": 305.91999999999996,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_kok_titani",
+              "cls": "hero",
+              "px": 90,
+              "x": 500.8,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_kok_titani",
+              "cls": "hero",
+              "px": 90,
+              "x": 305.91999999999996,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_kok_titani",
+              "cls": "hero",
+              "px": 90,
+              "x": 500.8,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        }
+      },
+      "customOrigin": "af_new_minions.js bundled embedded+geometry keyed by ID/action; AFP94 portraits separate."
+    },
+    {
+      "code": "A03",
+      "id": "afn_toprak_yarici",
+      "name": "Toprak Yarıcı",
+      "render": "AFNewMinions atlas",
+      "artMeta": null,
+      "rig": null,
+      "atlasGeometry": {
+        "cell": 80,
+        "cols": 4,
+        "height": 49.0,
+        "width": 47.0,
+        "stride": 0.114,
+        "hover": 0,
+        "idle": [
+          [
+            14,
+            63,
+            24,
+            38
+          ],
+          [
+            13,
+            63,
+            24,
+            38
+          ],
+          [
+            13,
+            63,
+            24,
+            38
+          ],
+          [
+            13,
+            63,
+            24,
+            38
+          ],
+          [
+            14,
+            63,
+            24,
+            38
+          ],
+          [
+            15,
+            63,
+            24,
+            38
+          ],
+          [
+            15,
+            63,
+            24,
+            38
+          ],
+          [
+            15,
+            63,
+            24,
+            38
+          ]
+        ]
+      },
+      "bodyCSS": {
+        "740": [
+          72.382,
+          75.398,
+          78.009
+        ],
+        "800": [
+          72.382,
+          75.398,
+          78.009
+        ]
+      },
+      "canvasFrame": {
+        "740": "740-A03.png",
+        "800": "800-A03.png"
+      },
+      "atlasFrames": {
+        "idle": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "261df87d99ea2e117c7cb458f5ed9007693a0fa8af67ada09bc371dfc54c15e3",
+          "bytes": 37610
+        },
+        "walk": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "dde3086e6c11b7f4b35d75b157d914db18544f809bca6d56aedd2d3458ec9a42",
+          "bytes": 35780
+        },
+        "attack": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "2dad5533d3079a80d9bc3f87945f967cdb9682cdaff329dffac713cd9af87e18",
+          "bytes": 39588
+        },
+        "skill": {},
+        "hurt": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "9163eea6edd9066b9c118d9fe7834076cbbe6b874ab24ce741fd1ca3cf745312",
+          "bytes": 38710
+        },
+        "death": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "bd38e00224436b281a6cb547cbcce28e25a8dd811e8a8d3728206caf3077034a",
+          "bytes": 34890
+        }
+      },
+      "bulk": {
+        "m": 7,
+        "file": "m07-fbx-earth/earth-fbx.webp",
+        "sha256": "1e09fad0195941adea3e7b13408795c4f32725452b06d7eaf9655e0344aa11bc",
+        "cell": 80,
+        "normal": [
+          9,
+          15
+        ],
+        "phases": [
+          [
+            24,
+            6
+          ],
+          null,
+          null
+        ],
+        "anchor": 0
+      },
+      "stage": {
+        "740": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              282.976,
+              101.07702916666666,
+              72.38246400000001
+            ],
+            [
+              282.976,
+              152.33348750000002,
+              75.39840000000001
+            ],
+            [
+              282.976,
+              203.5899458333333,
+              78.0086016
+            ],
+            [
+              463.24,
+              101.39022916666667,
+              72.38246400000001
+            ],
+            [
+              463.24,
+              152.6466875,
+              75.39840000000001
+            ],
+            [
+              463.24,
+              203.9031458333333,
+              78.0086016
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_toprak_yarici",
+              "cls": "hero",
+              "px": 72.38246400000001,
+              "x": 282.976,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_toprak_yarici",
+              "cls": "hero",
+              "px": 72.38246400000001,
+              "x": 463.24,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_toprak_yarici",
+              "cls": "hero",
+              "px": 75.39840000000001,
+              "x": 282.976,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_toprak_yarici",
+              "cls": "hero",
+              "px": 75.39840000000001,
+              "x": 463.24,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_toprak_yarici",
+              "cls": "hero",
+              "px": 78.0086016,
+              "x": 282.976,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_toprak_yarici",
+              "cls": "hero",
+              "px": 78.0086016,
+              "x": 463.24,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        },
+        "800": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              305.91999999999996,
+              101.07702916666666,
+              72.38246400000001
+            ],
+            [
+              305.91999999999996,
+              152.33348750000002,
+              75.39840000000001
+            ],
+            [
+              305.91999999999996,
+              203.5899458333333,
+              78.0086016
+            ],
+            [
+              500.8,
+              101.39022916666667,
+              72.38246400000001
+            ],
+            [
+              500.8,
+              152.6466875,
+              75.39840000000001
+            ],
+            [
+              500.8,
+              203.9031458333333,
+              78.0086016
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_toprak_yarici",
+              "cls": "hero",
+              "px": 72.38246400000001,
+              "x": 305.91999999999996,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_toprak_yarici",
+              "cls": "hero",
+              "px": 72.38246400000001,
+              "x": 500.8,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_toprak_yarici",
+              "cls": "hero",
+              "px": 75.39840000000001,
+              "x": 305.91999999999996,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_toprak_yarici",
+              "cls": "hero",
+              "px": 75.39840000000001,
+              "x": 500.8,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_toprak_yarici",
+              "cls": "hero",
+              "px": 78.0086016,
+              "x": 305.91999999999996,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_toprak_yarici",
+              "cls": "hero",
+              "px": 78.0086016,
+              "x": 500.8,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        }
+      },
+      "customOrigin": "af_new_minions.js bundled embedded+geometry keyed by ID/action; AFP94 portraits separate."
+    },
+    {
+      "code": "A04",
+      "id": "afn_kehribar_sovalye",
+      "name": "Kehribar Şövalye",
+      "render": "AFNewMinions atlas",
+      "artMeta": null,
+      "rig": null,
+      "atlasGeometry": {
+        "cell": 80,
+        "cols": 4,
+        "height": 50.0,
+        "width": 46.0,
+        "stride": 0.113,
+        "hover": 0,
+        "idle": [
+          [
+            13,
+            63,
+            22,
+            38
+          ],
+          [
+            13,
+            63,
+            22,
+            38
+          ],
+          [
+            13,
+            63,
+            22,
+            38
+          ],
+          [
+            13,
+            63,
+            22,
+            38
+          ],
+          [
+            13,
+            63,
+            22,
+            38
+          ],
+          [
+            14,
+            63,
+            22,
+            38
+          ],
+          [
+            14,
+            63,
+            22,
+            38
+          ],
+          [
+            14,
+            63,
+            22,
+            38
+          ]
+        ]
+      },
+      "bodyCSS": {
+        "740": [
+          67.06,
+          69.854,
+          72.649
+        ],
+        "800": [
+          67.06,
+          69.854,
+          72.649
+        ]
+      },
+      "canvasFrame": {
+        "740": "740-A04.png",
+        "800": "800-A04.png"
+      },
+      "atlasFrames": {
+        "idle": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "b1d17e1ef9375fc41297f691bd2e2d01a19d693bba4a918492607a1bce3d6665",
+          "bytes": 27678
+        },
+        "walk": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "f5c5224aae8b75ee4777795af7ed35342679fd913f10e2ee936eb247edfcd9bd",
+          "bytes": 27234
+        },
+        "attack": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "d3c0630261aa5c73890d4f0c4e87ee68427f96cd189282ab2a6fd53f23f883fa",
+          "bytes": 29512
+        },
+        "skill": {},
+        "hurt": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "e37531c72b6199acfcd2c29d7bb80d0e0b927ea57f6ec28a9d2aafe693fb2d07",
+          "bytes": 30080
+        },
+        "death": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "1e78710a31ed7f67f4590a67c153ee9d9fbf6479568fff654c656473c5129366",
+          "bytes": 27620
+        }
+      },
+      "bulk": null,
+      "stage": {
+        "740": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              282.976,
+              101.07702916666666,
+              67.06022399999999
+            ],
+            [
+              282.976,
+              152.33348750000002,
+              69.8544
+            ],
+            [
+              282.976,
+              203.5899458333333,
+              72.648576
+            ],
+            [
+              463.24,
+              101.39022916666667,
+              67.06022399999999
+            ],
+            [
+              463.24,
+              152.6466875,
+              69.8544
+            ],
+            [
+              463.24,
+              203.9031458333333,
+              72.648576
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_kehribar_sovalye",
+              "cls": "hero",
+              "px": 67.06022399999999,
+              "x": 282.976,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_kehribar_sovalye",
+              "cls": "hero",
+              "px": 67.06022399999999,
+              "x": 463.24,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_kehribar_sovalye",
+              "cls": "hero",
+              "px": 69.8544,
+              "x": 282.976,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_kehribar_sovalye",
+              "cls": "hero",
+              "px": 69.8544,
+              "x": 463.24,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_kehribar_sovalye",
+              "cls": "hero",
+              "px": 72.648576,
+              "x": 282.976,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_kehribar_sovalye",
+              "cls": "hero",
+              "px": 72.648576,
+              "x": 463.24,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        },
+        "800": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              305.91999999999996,
+              101.07702916666666,
+              67.06022399999999
+            ],
+            [
+              305.91999999999996,
+              152.33348750000002,
+              69.8544
+            ],
+            [
+              305.91999999999996,
+              203.5899458333333,
+              72.648576
+            ],
+            [
+              500.8,
+              101.39022916666667,
+              67.06022399999999
+            ],
+            [
+              500.8,
+              152.6466875,
+              69.8544
+            ],
+            [
+              500.8,
+              203.9031458333333,
+              72.648576
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_kehribar_sovalye",
+              "cls": "hero",
+              "px": 67.06022399999999,
+              "x": 305.91999999999996,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_kehribar_sovalye",
+              "cls": "hero",
+              "px": 67.06022399999999,
+              "x": 500.8,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_kehribar_sovalye",
+              "cls": "hero",
+              "px": 69.8544,
+              "x": 305.91999999999996,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_kehribar_sovalye",
+              "cls": "hero",
+              "px": 69.8544,
+              "x": 500.8,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_kehribar_sovalye",
+              "cls": "hero",
+              "px": 72.648576,
+              "x": 305.91999999999996,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_kehribar_sovalye",
+              "cls": "hero",
+              "px": 72.648576,
+              "x": 500.8,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        }
+      },
+      "customOrigin": "af_new_minions.js bundled embedded+geometry keyed by ID/action; AFP94 portraits separate."
+    },
+    {
+      "code": "A05",
+      "id": "afn_sicrayan_kocbasi",
+      "name": "Sıçrayan Koçbaşı",
+      "render": "AFNewMinions atlas",
+      "artMeta": null,
+      "rig": null,
+      "atlasGeometry": {
+        "cell": 80,
+        "cols": 4,
+        "height": 53.0,
+        "width": 66.0,
+        "stride": 0.121,
+        "hover": 0,
+        "idle": [
+          [
+            18,
+            68,
+            15,
+            38
+          ],
+          [
+            15,
+            68,
+            15,
+            38
+          ],
+          [
+            14,
+            68,
+            15,
+            38
+          ],
+          [
+            12,
+            68,
+            15,
+            38
+          ],
+          [
+            11,
+            68,
+            15,
+            38
+          ],
+          [
+            15,
+            68,
+            15,
+            38
+          ],
+          [
+            19,
+            68,
+            15,
+            38
+          ],
+          [
+            20,
+            68,
+            15,
+            38
+          ]
+        ]
+      },
+      "bodyCSS": {
+        "740": [
+          70.254,
+          73.181,
+          76.108
+        ],
+        "800": [
+          70.254,
+          73.181,
+          76.108
+        ]
+      },
+      "canvasFrame": {
+        "740": "740-A05.png",
+        "800": "800-A05.png"
+      },
+      "atlasFrames": {
+        "idle": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "71e17521accd73cee33f310ac85df6827b0a39ef467068fad5b2c82758f3001d",
+          "bytes": 49232
+        },
+        "walk": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "3960bbf5a743898149daf10dff6d1b670370ec624b4196d80647d66696fd3e57",
+          "bytes": 46770
+        },
+        "attack": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "6a98a451a0f03345497ade0f024adbae29c516d169f8ea377992bd29aadade8c",
+          "bytes": 46246
+        },
+        "skill": {},
+        "hurt": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "dcf4c323d736bd4baab524d112b28b94d331515a1369372e4eee34eff3a725e8",
+          "bytes": 46336
+        },
+        "death": {
+          "nativeSize": [
+            320,
+            160
+          ],
+          "sha256": "05e9c6d3a9f36154464f6c40508f3bd71b22ec7b5501d1c798cd4e562228fc0d",
+          "bytes": 36982
+        }
+      },
+      "bulk": {
+        "m": 4,
+        "file": "m04-fbx-ram/ram-fbx.webp",
+        "sha256": "0c76d0a71e00a188358c89c253b5c921abf4f4020f232fdb2b53acb373131b8f",
+        "cell": 80,
+        "normal": [
+          9,
+          15
+        ],
+        "phases": [
+          [
+            24,
+            6
+          ],
+          [
+            30,
+            12
+          ],
+          [
+            42,
+            6
+          ]
+        ],
+        "anchor": 0
+      },
+      "stage": {
+        "740": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              282.976,
+              101.07702916666666,
+              70.253568
+            ],
+            [
+              282.976,
+              152.33348750000002,
+              73.1808
+            ],
+            [
+              282.976,
+              203.5899458333333,
+              76.10803200000001
+            ],
+            [
+              463.24,
+              101.39022916666667,
+              70.253568
+            ],
+            [
+              463.24,
+              152.6466875,
+              73.1808
+            ],
+            [
+              463.24,
+              203.9031458333333,
+              76.10803200000001
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_sicrayan_kocbasi",
+              "cls": "hero",
+              "px": 70.253568,
+              "x": 282.976,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_sicrayan_kocbasi",
+              "cls": "hero",
+              "px": 70.253568,
+              "x": 463.24,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_sicrayan_kocbasi",
+              "cls": "hero",
+              "px": 73.1808,
+              "x": 282.976,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_sicrayan_kocbasi",
+              "cls": "hero",
+              "px": 73.1808,
+              "x": 463.24,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_sicrayan_kocbasi",
+              "cls": "hero",
+              "px": 76.10803200000001,
+              "x": 282.976,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_sicrayan_kocbasi",
+              "cls": "hero",
+              "px": 76.10803200000001,
+              "x": 463.24,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        },
+        "800": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              305.91999999999996,
+              101.07702916666666,
+              70.253568
+            ],
+            [
+              305.91999999999996,
+              152.33348750000002,
+              73.1808
+            ],
+            [
+              305.91999999999996,
+              203.5899458333333,
+              76.10803200000001
+            ],
+            [
+              500.8,
+              101.39022916666667,
+              70.253568
+            ],
+            [
+              500.8,
+              152.6466875,
+              73.1808
+            ],
+            [
+              500.8,
+              203.9031458333333,
+              76.10803200000001
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_sicrayan_kocbasi",
+              "cls": "hero",
+              "px": 70.253568,
+              "x": 305.91999999999996,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_sicrayan_kocbasi",
+              "cls": "hero",
+              "px": 70.253568,
+              "x": 500.8,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_sicrayan_kocbasi",
+              "cls": "hero",
+              "px": 73.1808,
+              "x": 305.91999999999996,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_sicrayan_kocbasi",
+              "cls": "hero",
+              "px": 73.1808,
+              "x": 500.8,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_sicrayan_kocbasi",
+              "cls": "hero",
+              "px": 76.10803200000001,
+              "x": 305.91999999999996,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_sicrayan_kocbasi",
+              "cls": "hero",
+              "px": 76.10803200000001,
+              "x": 500.8,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        }
+      },
+      "customOrigin": "af_new_minions.js bundled embedded+geometry keyed by ID/action; AFP94 portraits separate."
+    },
+    {
+      "code": "A06",
+      "id": "af37_ates_elementali",
+      "name": "Ateş Elementali",
+      "render": "AF37/AF321 atlas mesh",
+      "artMeta": {
+        "no": 32,
+        "file": "32_Ates_Elementali.png",
+        "group": "golem",
+        "rarKey": "e",
+        "price": 3400,
+        "role": "balanced",
+        "look": "bipedal fire elemental with ember body, flame crest and heavy fire-forged arms, no wings"
+      },
+      "rig": {
+        "f": 1,
+        "body": "heavy",
+        "atk": "punch",
+        "flat": null,
+        "wings": null,
+        "hd": [
+          148.0,
+          70.0
+        ],
+        "fL": [
+          90.0,
+          226.0
+        ],
+        "fR": [
+          167.0,
+          226.0
+        ],
+        "hL": [
+          73.0,
+          160.0
+        ],
+        "hR": [
+          183.0,
+          160.0
+        ],
+        "w": []
+      },
+      "atlasGeometry": null,
+      "bodyCSS": {
+        "740": [
+          63.335,
+          65.974,
+          68.613
+        ],
+        "800": [
+          63.335,
+          65.974,
+          68.613
+        ]
+      },
+      "canvasFrame": {
+        "740": "740-A06.png",
+        "800": "800-A06.png"
+      },
+      "atlasFrames": {
+        "idle": {},
+        "walk": {},
+        "attack": {},
+        "skill": {},
+        "hurt": {},
+        "death": {}
+      },
+      "bulk": null,
+      "stage": {
+        "740": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              282.976,
+              101.07702916666666,
+              63.33465599999999
+            ],
+            [
+              282.976,
+              152.33348750000002,
+              65.97359999999999
+            ],
+            [
+              282.976,
+              203.5899458333333,
+              68.61254399999999
+            ],
+            [
+              463.24,
+              101.39022916666667,
+              63.33465599999999
+            ],
+            [
+              463.24,
+              152.6466875,
+              65.97359999999999
+            ],
+            [
+              463.24,
+              203.9031458333333,
+              68.61254399999999
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "af37_ates_elementali",
+              "cls": "hero",
+              "px": 63.33465599999999,
+              "x": 282.976,
+              "y": 101.07702916666666,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "af37_ates_elementali",
+              "cls": "hero",
+              "px": 63.33465599999999,
+              "x": 463.24,
+              "y": 101.39022916666667,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "af37_ates_elementali",
+              "cls": "hero",
+              "px": 65.97359999999999,
+              "x": 282.976,
+              "y": 152.33348750000002,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "af37_ates_elementali",
+              "cls": "hero",
+              "px": 65.97359999999999,
+              "x": 463.24,
+              "y": 152.6466875,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "af37_ates_elementali",
+              "cls": "hero",
+              "px": 68.61254399999999,
+              "x": 282.976,
+              "y": 203.5899458333333,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "af37_ates_elementali",
+              "cls": "hero",
+              "px": 68.61254399999999,
+              "x": 463.24,
+              "y": 203.9031458333333,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            }
+          ]
+        },
+        "800": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              305.91999999999996,
+              101.07702916666666,
+              63.33465599999999
+            ],
+            [
+              305.91999999999996,
+              152.33348750000002,
+              65.97359999999999
+            ],
+            [
+              305.91999999999996,
+              203.5899458333333,
+              68.61254399999999
+            ],
+            [
+              500.8,
+              101.39022916666667,
+              63.33465599999999
+            ],
+            [
+              500.8,
+              152.6466875,
+              65.97359999999999
+            ],
+            [
+              500.8,
+              203.9031458333333,
+              68.61254399999999
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "af37_ates_elementali",
+              "cls": "hero",
+              "px": 63.33465599999999,
+              "x": 305.91999999999996,
+              "y": 101.07702916666666,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "af37_ates_elementali",
+              "cls": "hero",
+              "px": 63.33465599999999,
+              "x": 500.8,
+              "y": 101.39022916666667,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "af37_ates_elementali",
+              "cls": "hero",
+              "px": 65.97359999999999,
+              "x": 305.91999999999996,
+              "y": 152.33348750000002,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "af37_ates_elementali",
+              "cls": "hero",
+              "px": 65.97359999999999,
+              "x": 500.8,
+              "y": 152.6466875,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "af37_ates_elementali",
+              "cls": "hero",
+              "px": 68.61254399999999,
+              "x": 305.91999999999996,
+              "y": 203.5899458333333,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "af37_ates_elementali",
+              "cls": "hero",
+              "px": 68.61254399999999,
+              "x": 500.8,
+              "y": 203.9031458333333,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            }
+          ]
+        }
+      },
+      "af37Origin": "AF37_META.file (pack name; not a repository path); embedded AF37_IMG, AF321_ATLAS/rig via same kind."
+    },
+    {
+      "code": "A07",
+      "id": "af37_buz_elementali",
+      "name": "Buz Elementali",
+      "render": "AF37/AF321 atlas mesh",
+      "artMeta": {
+        "no": 33,
+        "file": "33_Buz_Elementali.png",
+        "group": "golem",
+        "rarKey": "e",
+        "price": 3400,
+        "role": "balanced",
+        "look": "bipedal ice elemental with jagged blue crystals, frozen armor and oversized fists"
+      },
+      "rig": {
+        "f": 1,
+        "body": "heavy",
+        "atk": "punch",
+        "flat": null,
+        "wings": null,
+        "hd": [
+          150.0,
+          70.0
+        ],
+        "fL": [
+          85.0,
+          225.0
+        ],
+        "fR": [
+          163.0,
+          225.0
+        ],
+        "hL": [
+          60.0,
+          160.0
+        ],
+        "hR": [
+          185.0,
+          160.0
+        ],
+        "w": []
+      },
+      "atlasGeometry": null,
+      "bodyCSS": {
+        "740": [
+          63.867,
+          66.528,
+          69.189
+        ],
+        "800": [
+          63.867,
+          66.528,
+          69.189
+        ]
+      },
+      "canvasFrame": {
+        "740": "740-A07.png",
+        "800": "800-A07.png"
+      },
+      "atlasFrames": {
+        "idle": {},
+        "walk": {},
+        "attack": {},
+        "skill": {},
+        "hurt": {},
+        "death": {}
+      },
+      "bulk": null,
+      "stage": {
+        "740": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              282.976,
+              101.07702916666666,
+              63.86687999999999
+            ],
+            [
+              282.976,
+              152.33348750000002,
+              66.52799999999999
+            ],
+            [
+              282.976,
+              203.5899458333333,
+              69.18911999999999
+            ],
+            [
+              463.24,
+              101.39022916666667,
+              63.86687999999999
+            ],
+            [
+              463.24,
+              152.6466875,
+              66.52799999999999
+            ],
+            [
+              463.24,
+              203.9031458333333,
+              69.18911999999999
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "af37_buz_elementali",
+              "cls": "hero",
+              "px": 63.86687999999999,
+              "x": 282.976,
+              "y": 101.07702916666666,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "af37_buz_elementali",
+              "cls": "hero",
+              "px": 63.86687999999999,
+              "x": 463.24,
+              "y": 101.39022916666667,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "af37_buz_elementali",
+              "cls": "hero",
+              "px": 66.52799999999999,
+              "x": 282.976,
+              "y": 152.33348750000002,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "af37_buz_elementali",
+              "cls": "hero",
+              "px": 66.52799999999999,
+              "x": 463.24,
+              "y": 152.6466875,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "af37_buz_elementali",
+              "cls": "hero",
+              "px": 69.18911999999999,
+              "x": 282.976,
+              "y": 203.5899458333333,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "af37_buz_elementali",
+              "cls": "hero",
+              "px": 69.18911999999999,
+              "x": 463.24,
+              "y": 203.9031458333333,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            }
+          ]
+        },
+        "800": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              305.91999999999996,
+              101.07702916666666,
+              63.86687999999999
+            ],
+            [
+              305.91999999999996,
+              152.33348750000002,
+              66.52799999999999
+            ],
+            [
+              305.91999999999996,
+              203.5899458333333,
+              69.18911999999999
+            ],
+            [
+              500.8,
+              101.39022916666667,
+              63.86687999999999
+            ],
+            [
+              500.8,
+              152.6466875,
+              66.52799999999999
+            ],
+            [
+              500.8,
+              203.9031458333333,
+              69.18911999999999
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "af37_buz_elementali",
+              "cls": "hero",
+              "px": 63.86687999999999,
+              "x": 305.91999999999996,
+              "y": 101.07702916666666,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "af37_buz_elementali",
+              "cls": "hero",
+              "px": 63.86687999999999,
+              "x": 500.8,
+              "y": 101.39022916666667,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "af37_buz_elementali",
+              "cls": "hero",
+              "px": 66.52799999999999,
+              "x": 305.91999999999996,
+              "y": 152.33348750000002,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "af37_buz_elementali",
+              "cls": "hero",
+              "px": 66.52799999999999,
+              "x": 500.8,
+              "y": 152.6466875,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "af37_buz_elementali",
+              "cls": "hero",
+              "px": 69.18911999999999,
+              "x": 305.91999999999996,
+              "y": 203.5899458333333,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "af37_buz_elementali",
+              "cls": "hero",
+              "px": 69.18911999999999,
+              "x": 500.8,
+              "y": 203.9031458333333,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            }
+          ]
+        }
+      },
+      "af37Origin": "AF37_META.file (pack name; not a repository path); embedded AF37_IMG, AF321_ATLAS/rig via same kind."
+    },
+    {
+      "code": "A08",
+      "id": "afn_zincir_kiran",
+      "name": "Zincir Kıran",
+      "render": "AFNewMinions atlas",
+      "artMeta": null,
+      "rig": null,
+      "atlasGeometry": {
+        "cell": 256,
+        "cols": 4,
+        "height": 179.2,
+        "width": 206.4,
+        "stride": 0.118,
+        "hover": 0,
+        "idle": [
+          [
+            48.0,
+            224.0,
+            51.2,
+            121.6
+          ],
+          [
+            44.8,
+            224.0,
+            48.0,
+            121.6
+          ],
+          [
+            38.4,
+            224.0,
+            51.2,
+            121.6
+          ],
+          [
+            35.2,
+            224.0,
+            51.2,
+            121.6
+          ],
+          [
+            38.4,
+            224.0,
+            51.2,
+            121.6
+          ],
+          [
+            44.8,
+            224.0,
+            48.0,
+            121.6
+          ],
+          [
+            48.0,
+            224.0,
+            51.2,
+            121.6
+          ],
+          [
+            48.0,
+            224.0,
+            51.2,
+            121.6
+          ]
+        ]
+      },
+      "bodyCSS": {
+        "740": [
+          63.867,
+          66.528,
+          69.189
+        ],
+        "800": [
+          63.867,
+          66.528,
+          69.189
+        ]
+      },
+      "canvasFrame": {
+        "740": "740-A08.png",
+        "800": "800-A08.png"
+      },
+      "atlasFrames": {
+        "idle": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "e4f3df0fe950c217345c602978f92cffdc29465d3ed61f4280b73a55c9ed3082",
+          "bytes": 166490
+        },
+        "walk": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "8348de50337517d4d1360ce3cc3353b38074c82c3d61a7dec96eb3979d4dcaad",
+          "bytes": 156326
+        },
+        "attack": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "26db087f4d80bbf21108cb95f6f1eefe569b0d745ae78a3c8995efcf440d32e3",
+          "bytes": 151114
+        },
+        "skill": {},
+        "hurt": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "98731804038032e8f9641ee855c3aa6bef9e527950bbc6362120145decd9dcd4",
+          "bytes": 161520
+        },
+        "death": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "7e41afbe212c3dd7718b42a5882e633a1da171868fcb59560dee1b9a03ececdb",
+          "bytes": 130006
+        }
+      },
+      "bulk": null,
+      "stage": {
+        "740": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              282.976,
+              101.07702916666666,
+              63.86687999999999
+            ],
+            [
+              282.976,
+              152.33348750000002,
+              66.52799999999999
+            ],
+            [
+              282.976,
+              203.5899458333333,
+              69.18911999999999
+            ],
+            [
+              463.24,
+              101.39022916666667,
+              63.86687999999999
+            ],
+            [
+              463.24,
+              152.6466875,
+              66.52799999999999
+            ],
+            [
+              463.24,
+              203.9031458333333,
+              69.18911999999999
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_zincir_kiran",
+              "cls": "hero",
+              "px": 63.86687999999999,
+              "x": 282.976,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_zincir_kiran",
+              "cls": "hero",
+              "px": 63.86687999999999,
+              "x": 463.24,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_zincir_kiran",
+              "cls": "hero",
+              "px": 66.52799999999999,
+              "x": 282.976,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_zincir_kiran",
+              "cls": "hero",
+              "px": 66.52799999999999,
+              "x": 463.24,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_zincir_kiran",
+              "cls": "hero",
+              "px": 69.18911999999999,
+              "x": 282.976,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_zincir_kiran",
+              "cls": "hero",
+              "px": 69.18911999999999,
+              "x": 463.24,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        },
+        "800": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              305.91999999999996,
+              101.07702916666666,
+              63.86687999999999
+            ],
+            [
+              305.91999999999996,
+              152.33348750000002,
+              66.52799999999999
+            ],
+            [
+              305.91999999999996,
+              203.5899458333333,
+              69.18911999999999
+            ],
+            [
+              500.8,
+              101.39022916666667,
+              63.86687999999999
+            ],
+            [
+              500.8,
+              152.6466875,
+              66.52799999999999
+            ],
+            [
+              500.8,
+              203.9031458333333,
+              69.18911999999999
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_zincir_kiran",
+              "cls": "hero",
+              "px": 63.86687999999999,
+              "x": 305.91999999999996,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_zincir_kiran",
+              "cls": "hero",
+              "px": 63.86687999999999,
+              "x": 500.8,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_zincir_kiran",
+              "cls": "hero",
+              "px": 66.52799999999999,
+              "x": 305.91999999999996,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_zincir_kiran",
+              "cls": "hero",
+              "px": 66.52799999999999,
+              "x": 500.8,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_zincir_kiran",
+              "cls": "hero",
+              "px": 69.18911999999999,
+              "x": 305.91999999999996,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_zincir_kiran",
+              "cls": "hero",
+              "px": 69.18911999999999,
+              "x": 500.8,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        }
+      },
+      "customOrigin": "af_new_minions.js bundled embedded+geometry keyed by ID/action; AFP94 portraits separate."
+    },
+    {
+      "code": "A09",
+      "id": "afn_kirik_kuklaci",
+      "name": "Kırık Kuklacı",
+      "render": "AFNewMinions atlas",
+      "artMeta": null,
+      "rig": null,
+      "atlasGeometry": {
+        "cell": 256,
+        "cols": 4,
+        "height": 147.2,
+        "width": 150.4,
+        "stride": 0.115,
+        "hover": 0,
+        "idle": [
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            51.2,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            51.2,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            51.2,
+            195.2,
+            51.2,
+            99.2
+          ]
+        ]
+      },
+      "bodyCSS": {
+        "740": [
+          53.222,
+          55.44,
+          57.658
+        ],
+        "800": [
+          53.222,
+          55.44,
+          57.658
+        ]
+      },
+      "canvasFrame": {
+        "740": "740-A09.png",
+        "800": "800-A09.png"
+      },
+      "atlasFrames": {
+        "idle": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "6d6773576bf5ee4cbd3ea9a19828757eb609f35d7d2346a95ef4d16172de09e8",
+          "bytes": 131874
+        },
+        "walk": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "e2487e0f7d780a10a8d15339d3fcab6d1c38ce907d87f2bd819a3d06867e425e",
+          "bytes": 126364
+        },
+        "attack": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "bfc589a208603654bd496df267758ad1e62b83d1dbdf00fc1a9225586527bd03",
+          "bytes": 132436
+        },
+        "skill": {},
+        "hurt": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "a9fca307c02137e856fde9d3316d1e16f963e9d01325c255768638e41808dfc2",
+          "bytes": 126388
+        },
+        "death": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "27b9aeae258e92ee4e3dc9c5c3b4b874822179bcda9f1042766c3e9d059439c5",
+          "bytes": 105058
+        }
+      },
+      "bulk": null,
+      "stage": {
+        "740": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              282.976,
+              101.07702916666666,
+              53.222399999999986
+            ],
+            [
+              282.976,
+              152.33348750000002,
+              55.43999999999999
+            ],
+            [
+              282.976,
+              203.5899458333333,
+              57.657599999999995
+            ],
+            [
+              463.24,
+              101.39022916666667,
+              53.222399999999986
+            ],
+            [
+              463.24,
+              152.6466875,
+              55.43999999999999
+            ],
+            [
+              463.24,
+              203.9031458333333,
+              57.657599999999995
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_kirik_kuklaci",
+              "cls": "hero",
+              "px": 53.222399999999986,
+              "x": 282.976,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_kirik_kuklaci",
+              "cls": "hero",
+              "px": 53.222399999999986,
+              "x": 463.24,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_kirik_kuklaci",
+              "cls": "hero",
+              "px": 55.43999999999999,
+              "x": 282.976,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_kirik_kuklaci",
+              "cls": "hero",
+              "px": 55.43999999999999,
+              "x": 463.24,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_kirik_kuklaci",
+              "cls": "hero",
+              "px": 57.657599999999995,
+              "x": 282.976,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_kirik_kuklaci",
+              "cls": "hero",
+              "px": 57.657599999999995,
+              "x": 463.24,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        },
+        "800": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              305.91999999999996,
+              101.07702916666666,
+              53.222399999999986
+            ],
+            [
+              305.91999999999996,
+              152.33348750000002,
+              55.43999999999999
+            ],
+            [
+              305.91999999999996,
+              203.5899458333333,
+              57.657599999999995
+            ],
+            [
+              500.8,
+              101.39022916666667,
+              53.222399999999986
+            ],
+            [
+              500.8,
+              152.6466875,
+              55.43999999999999
+            ],
+            [
+              500.8,
+              203.9031458333333,
+              57.657599999999995
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_kirik_kuklaci",
+              "cls": "hero",
+              "px": 53.222399999999986,
+              "x": 305.91999999999996,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_kirik_kuklaci",
+              "cls": "hero",
+              "px": 53.222399999999986,
+              "x": 500.8,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_kirik_kuklaci",
+              "cls": "hero",
+              "px": 55.43999999999999,
+              "x": 305.91999999999996,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_kirik_kuklaci",
+              "cls": "hero",
+              "px": 55.43999999999999,
+              "x": 500.8,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_kirik_kuklaci",
+              "cls": "hero",
+              "px": 57.657599999999995,
+              "x": 305.91999999999996,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_kirik_kuklaci",
+              "cls": "hero",
+              "px": 57.657599999999995,
+              "x": 500.8,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        }
+      },
+      "customOrigin": "af_new_minions.js bundled embedded+geometry keyed by ID/action; AFP94 portraits separate."
+    },
+    {
+      "code": "A10",
+      "id": "afn_kirik_saat_efendisi",
+      "name": "Kırık Saat Efendisi",
+      "render": "AFNewMinions atlas",
+      "artMeta": null,
+      "rig": null,
+      "atlasGeometry": {
+        "cell": 256,
+        "cols": 4,
+        "height": 185.6,
+        "width": 155.2,
+        "stride": 0.111,
+        "hover": 0.17,
+        "idle": [
+          [
+            28.8,
+            217.6,
+            54.4,
+            108.8
+          ],
+          [
+            28.8,
+            211.2,
+            54.4,
+            108.8
+          ],
+          [
+            32.0,
+            217.6,
+            54.4,
+            108.8
+          ],
+          [
+            32.0,
+            217.6,
+            54.4,
+            108.8
+          ],
+          [
+            32.0,
+            211.2,
+            54.4,
+            108.8
+          ],
+          [
+            32.0,
+            220.8,
+            54.4,
+            108.8
+          ],
+          [
+            28.8,
+            214.4,
+            54.4,
+            108.8
+          ],
+          [
+            28.8,
+            214.4,
+            54.4,
+            108.8
+          ]
+        ]
+      },
+      "bodyCSS": {
+        "740": [
+          58.545,
+          60.984,
+          63.423
+        ],
+        "800": [
+          58.545,
+          60.984,
+          63.423
+        ]
+      },
+      "canvasFrame": {
+        "740": "740-A10.png",
+        "800": "800-A10.png"
+      },
+      "atlasFrames": {
+        "idle": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "86778c547c9474a523b108273ca034620c24264a03c004e28cdee5e60c026d42",
+          "bytes": 174168
+        },
+        "walk": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "61bcfd900f9982f0d3de34faee1f7ae66c7482c7058ad25b3b68ea9df79e8b3d",
+          "bytes": 159878
+        },
+        "attack": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "30b33d951688623fe370412e4cc4dfe9b4dddd73818e5abca0d6f4a73f325a84",
+          "bytes": 155372
+        },
+        "skill": {},
+        "hurt": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "f57992736394011b138dde5c059312002f16dbca1046a749efe24ff401a3b913",
+          "bytes": 157216
+        },
+        "death": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "36c7a6d8a193d0ef4224f7b8ffe93a255051ea5fcb41ca0a000c7373eaad8c89",
+          "bytes": 150080
+        }
+      },
+      "bulk": null,
+      "stage": {
+        "740": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              282.976,
+              101.07702916666666,
+              58.54464
+            ],
+            [
+              282.976,
+              152.33348750000002,
+              60.984
+            ],
+            [
+              282.976,
+              203.5899458333333,
+              63.42336
+            ],
+            [
+              463.24,
+              101.39022916666667,
+              58.54464
+            ],
+            [
+              463.24,
+              152.6466875,
+              60.984
+            ],
+            [
+              463.24,
+              203.9031458333333,
+              63.42336
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_kirik_saat_efendisi",
+              "cls": "hero",
+              "px": 58.54464,
+              "x": 282.976,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_kirik_saat_efendisi",
+              "cls": "hero",
+              "px": 58.54464,
+              "x": 463.24,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_kirik_saat_efendisi",
+              "cls": "hero",
+              "px": 60.984,
+              "x": 282.976,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_kirik_saat_efendisi",
+              "cls": "hero",
+              "px": 60.984,
+              "x": 463.24,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_kirik_saat_efendisi",
+              "cls": "hero",
+              "px": 63.42336,
+              "x": 282.976,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_kirik_saat_efendisi",
+              "cls": "hero",
+              "px": 63.42336,
+              "x": 463.24,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        },
+        "800": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              305.91999999999996,
+              101.07702916666666,
+              58.54464
+            ],
+            [
+              305.91999999999996,
+              152.33348750000002,
+              60.984
+            ],
+            [
+              305.91999999999996,
+              203.5899458333333,
+              63.42336
+            ],
+            [
+              500.8,
+              101.39022916666667,
+              58.54464
+            ],
+            [
+              500.8,
+              152.6466875,
+              60.984
+            ],
+            [
+              500.8,
+              203.9031458333333,
+              63.42336
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_kirik_saat_efendisi",
+              "cls": "hero",
+              "px": 58.54464,
+              "x": 305.91999999999996,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_kirik_saat_efendisi",
+              "cls": "hero",
+              "px": 58.54464,
+              "x": 500.8,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_kirik_saat_efendisi",
+              "cls": "hero",
+              "px": 60.984,
+              "x": 305.91999999999996,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_kirik_saat_efendisi",
+              "cls": "hero",
+              "px": 60.984,
+              "x": 500.8,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_kirik_saat_efendisi",
+              "cls": "hero",
+              "px": 63.42336,
+              "x": 305.91999999999996,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_kirik_saat_efendisi",
+              "cls": "hero",
+              "px": 63.42336,
+              "x": 500.8,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        }
+      },
+      "customOrigin": "af_new_minions.js bundled embedded+geometry keyed by ID/action; AFP94 portraits separate."
+    },
+    {
+      "code": "A11",
+      "id": "afn_donuk_mizrakci",
+      "name": "Donuk Mızrakçı",
+      "render": "AFNewMinions atlas",
+      "artMeta": null,
+      "rig": null,
+      "atlasGeometry": {
+        "cell": 256,
+        "cols": 4,
+        "height": 160.0,
+        "width": 147.2,
+        "stride": 0.113,
+        "hover": 0,
+        "idle": [
+          [
+            41.6,
+            201.6,
+            83.2,
+            121.6
+          ],
+          [
+            41.6,
+            201.6,
+            86.4,
+            121.6
+          ],
+          [
+            38.4,
+            201.6,
+            86.4,
+            121.6
+          ],
+          [
+            41.6,
+            201.6,
+            86.4,
+            121.6
+          ],
+          [
+            41.6,
+            201.6,
+            83.2,
+            121.6
+          ],
+          [
+            44.8,
+            201.6,
+            83.2,
+            121.6
+          ],
+          [
+            44.8,
+            201.6,
+            83.2,
+            121.6
+          ],
+          [
+            44.8,
+            201.6,
+            83.2,
+            121.6
+          ]
+        ]
+      },
+      "bodyCSS": {
+        "740": [
+          53.222,
+          55.44,
+          57.658
+        ],
+        "800": [
+          53.222,
+          55.44,
+          57.658
+        ]
+      },
+      "canvasFrame": {
+        "740": "740-A11.png",
+        "800": "800-A11.png"
+      },
+      "atlasFrames": {
+        "idle": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "aacd509d0b21650c3d50512a8b70959be63b31b9443750e823014123d788611f",
+          "bytes": 116924
+        },
+        "walk": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "bbfcda42533dc23a4fb35773710e332cc00851869899447de220f442e603dcf6",
+          "bytes": 112560
+        },
+        "attack": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "827efff438df1bbf5d875606e757419c3b119295622c07002185f202c656113a",
+          "bytes": 116786
+        },
+        "skill": {},
+        "hurt": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "3e9fad9e835e71520fa4b135fa9480535c3d1a0e7a13754dbb45feb2ae4ec214",
+          "bytes": 117116
+        },
+        "death": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "69aec37c36f3fe7182ed352302f5d10dbfd1c659a583577af5373bc16e5e472d",
+          "bytes": 99554
+        }
+      },
+      "bulk": null,
+      "stage": {
+        "740": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              282.976,
+              101.07702916666666,
+              53.222399999999986
+            ],
+            [
+              282.976,
+              152.33348750000002,
+              55.43999999999999
+            ],
+            [
+              282.976,
+              203.5899458333333,
+              57.657599999999995
+            ],
+            [
+              463.24,
+              101.39022916666667,
+              53.222399999999986
+            ],
+            [
+              463.24,
+              152.6466875,
+              55.43999999999999
+            ],
+            [
+              463.24,
+              203.9031458333333,
+              57.657599999999995
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_donuk_mizrakci",
+              "cls": "hero",
+              "px": 53.222399999999986,
+              "x": 282.976,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_donuk_mizrakci",
+              "cls": "hero",
+              "px": 53.222399999999986,
+              "x": 463.24,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_donuk_mizrakci",
+              "cls": "hero",
+              "px": 55.43999999999999,
+              "x": 282.976,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_donuk_mizrakci",
+              "cls": "hero",
+              "px": 55.43999999999999,
+              "x": 463.24,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_donuk_mizrakci",
+              "cls": "hero",
+              "px": 57.657599999999995,
+              "x": 282.976,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_donuk_mizrakci",
+              "cls": "hero",
+              "px": 57.657599999999995,
+              "x": 463.24,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        },
+        "800": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              305.91999999999996,
+              101.07702916666666,
+              53.222399999999986
+            ],
+            [
+              305.91999999999996,
+              152.33348750000002,
+              55.43999999999999
+            ],
+            [
+              305.91999999999996,
+              203.5899458333333,
+              57.657599999999995
+            ],
+            [
+              500.8,
+              101.39022916666667,
+              53.222399999999986
+            ],
+            [
+              500.8,
+              152.6466875,
+              55.43999999999999
+            ],
+            [
+              500.8,
+              203.9031458333333,
+              57.657599999999995
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_donuk_mizrakci",
+              "cls": "hero",
+              "px": 53.222399999999986,
+              "x": 305.91999999999996,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_donuk_mizrakci",
+              "cls": "hero",
+              "px": 53.222399999999986,
+              "x": 500.8,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_donuk_mizrakci",
+              "cls": "hero",
+              "px": 55.43999999999999,
+              "x": 305.91999999999996,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_donuk_mizrakci",
+              "cls": "hero",
+              "px": 55.43999999999999,
+              "x": 500.8,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_donuk_mizrakci",
+              "cls": "hero",
+              "px": 57.657599999999995,
+              "x": 305.91999999999996,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_donuk_mizrakci",
+              "cls": "hero",
+              "px": 57.657599999999995,
+              "x": 500.8,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        }
+      },
+      "customOrigin": "af_new_minions.js bundled embedded+geometry keyed by ID/action; AFP94 portraits separate."
+    },
+    {
+      "code": "A12",
+      "id": "afn_kapi_ustasi",
+      "name": "Kapı Ustası",
+      "render": "AFNewMinions atlas",
+      "artMeta": null,
+      "rig": null,
+      "atlasGeometry": {
+        "cell": 256,
+        "cols": 4,
+        "height": 184.0,
+        "width": 166.4,
+        "stride": 0.113,
+        "hover": 0,
+        "idle": [
+          [
+            38.4,
+            220.8,
+            80.0,
+            121.6
+          ],
+          [
+            35.2,
+            220.8,
+            76.8,
+            121.6
+          ],
+          [
+            32.0,
+            220.8,
+            76.8,
+            121.6
+          ],
+          [
+            28.8,
+            220.8,
+            76.8,
+            121.6
+          ],
+          [
+            28.8,
+            217.6,
+            76.8,
+            121.6
+          ],
+          [
+            35.2,
+            217.6,
+            76.8,
+            121.6
+          ],
+          [
+            38.4,
+            217.6,
+            76.8,
+            121.6
+          ],
+          [
+            38.4,
+            217.6,
+            80.0,
+            121.6
+          ]
+        ]
+      },
+      "bodyCSS": {
+        "740": [
+          53.222,
+          55.44,
+          57.658
+        ],
+        "800": [
+          53.222,
+          55.44,
+          57.658
+        ]
+      },
+      "canvasFrame": {
+        "740": "740-A12.png",
+        "800": "800-A12.png"
+      },
+      "atlasFrames": {
+        "idle": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "fb44972bcaac72ca5495b987c6e3bc327b4a9725273a5e0bfab65492bdc851ac",
+          "bytes": 129638
+        },
+        "walk": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "7ef03b40c54878028a648ea906b072beafcc207febbde1bdbb3c9354d0bbea37",
+          "bytes": 114742
+        },
+        "attack": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "76981eb414cfdcca0e981304886975142a202621f2f75bc8865138d4abd1fb07",
+          "bytes": 130802
+        },
+        "skill": {},
+        "hurt": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "e77b8380323de97826bbf33bc5ab0aa47dd4675fee4fd3146713056795ef8bfe",
+          "bytes": 128680
+        },
+        "death": {
+          "nativeSize": [
+            1024,
+            512
+          ],
+          "sha256": "85b7222cded34dfc9f1761a1f99117af0392732deca50f55c52b78d8304ae37a",
+          "bytes": 119264
+        }
+      },
+      "bulk": null,
+      "stage": {
+        "740": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              282.976,
+              101.07702916666666,
+              53.222399999999986
+            ],
+            [
+              282.976,
+              152.33348750000002,
+              55.43999999999999
+            ],
+            [
+              282.976,
+              203.5899458333333,
+              57.657599999999995
+            ],
+            [
+              463.24,
+              101.39022916666667,
+              53.222399999999986
+            ],
+            [
+              463.24,
+              152.6466875,
+              55.43999999999999
+            ],
+            [
+              463.24,
+              203.9031458333333,
+              57.657599999999995
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_kapi_ustasi",
+              "cls": "hero",
+              "px": 53.222399999999986,
+              "x": 282.976,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_kapi_ustasi",
+              "cls": "hero",
+              "px": 53.222399999999986,
+              "x": 463.24,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_kapi_ustasi",
+              "cls": "hero",
+              "px": 55.43999999999999,
+              "x": 282.976,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_kapi_ustasi",
+              "cls": "hero",
+              "px": 55.43999999999999,
+              "x": 463.24,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_kapi_ustasi",
+              "cls": "hero",
+              "px": 57.657599999999995,
+              "x": 282.976,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_kapi_ustasi",
+              "cls": "hero",
+              "px": 57.657599999999995,
+              "x": 463.24,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        },
+        "800": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              305.91999999999996,
+              101.07702916666666,
+              53.222399999999986
+            ],
+            [
+              305.91999999999996,
+              152.33348750000002,
+              55.43999999999999
+            ],
+            [
+              305.91999999999996,
+              203.5899458333333,
+              57.657599999999995
+            ],
+            [
+              500.8,
+              101.39022916666667,
+              53.222399999999986
+            ],
+            [
+              500.8,
+              152.6466875,
+              55.43999999999999
+            ],
+            [
+              500.8,
+              203.9031458333333,
+              57.657599999999995
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "afn_kapi_ustasi",
+              "cls": "hero",
+              "px": 53.222399999999986,
+              "x": 305.91999999999996,
+              "y": 101.07702916666666,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "afn_kapi_ustasi",
+              "cls": "hero",
+              "px": 53.222399999999986,
+              "x": 500.8,
+              "y": 101.39022916666667,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "afn_kapi_ustasi",
+              "cls": "hero",
+              "px": 55.43999999999999,
+              "x": 305.91999999999996,
+              "y": 152.33348750000002,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "afn_kapi_ustasi",
+              "cls": "hero",
+              "px": 55.43999999999999,
+              "x": 500.8,
+              "y": 152.6466875,
+              "rig": null
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "afn_kapi_ustasi",
+              "cls": "hero",
+              "px": 57.657599999999995,
+              "x": 305.91999999999996,
+              "y": 203.5899458333333,
+              "rig": null
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "afn_kapi_ustasi",
+              "cls": "hero",
+              "px": 57.657599999999995,
+              "x": 500.8,
+              "y": 203.9031458333333,
+              "rig": null
+            }
+          ]
+        }
+      },
+      "customOrigin": "af_new_minions.js bundled embedded+geometry keyed by ID/action; AFP94 portraits separate."
+    },
+    {
+      "code": "A13",
+      "id": "af37_iskelet_savasci",
+      "name": "İskelet Savaşçı",
+      "render": "AF37/AF321 atlas mesh",
+      "artMeta": {
+        "no": 22,
+        "file": "22_Iskelet_Savasci.png",
+        "group": "undead",
+        "rarKey": "c",
+        "price": 900,
+        "role": "balanced",
+        "look": "small skeleton warrior, bare bones, rusty short sword, round dented iron shield"
+      },
+      "rig": {
+        "f": 1,
+        "body": "biped",
+        "atk": "slash",
+        "flat": null,
+        "wings": null,
+        "hd": [
+          136.0,
+          117.0
+        ],
+        "fL": [
+          88.0,
+          228.0
+        ],
+        "fR": [
+          148.0,
+          228.0
+        ],
+        "hL": [
+          88.0,
+          167.0
+        ],
+        "hR": [
+          164.0,
+          167.0
+        ],
+        "w": [
+          {
+            "h": "L",
+            "t": "sword",
+            "p": [
+              [
+                94,
+                172
+              ],
+              [
+                88,
+                167
+              ],
+              [
+                71,
+                125
+              ]
+            ],
+            "r": 5
+          }
+        ]
+      },
+      "atlasGeometry": null,
+      "bodyCSS": {
+        "740": [
+          36.191,
+          37.699,
+          39.207
+        ],
+        "800": [
+          36.191,
+          37.699,
+          39.207
+        ]
+      },
+      "canvasFrame": {
+        "740": "740-A13.png",
+        "800": "800-A13.png"
+      },
+      "atlasFrames": {
+        "idle": {},
+        "walk": {},
+        "attack": {},
+        "skill": {},
+        "hurt": {},
+        "death": {}
+      },
+      "bulk": null,
+      "stage": {
+        "740": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              282.976,
+              101.07702916666666,
+              36.19123200000001
+            ],
+            [
+              282.976,
+              152.33348750000002,
+              37.699200000000005
+            ],
+            [
+              282.976,
+              203.5899458333333,
+              39.207168
+            ],
+            [
+              463.24,
+              101.39022916666667,
+              36.19123200000001
+            ],
+            [
+              463.24,
+              152.6466875,
+              37.699200000000005
+            ],
+            [
+              463.24,
+              203.9031458333333,
+              39.207168
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "af37_iskelet_savasci",
+              "cls": "hero",
+              "px": 36.19123200000001,
+              "x": 282.976,
+              "y": 101.07702916666666,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "af37_iskelet_savasci",
+              "cls": "hero",
+              "px": 36.19123200000001,
+              "x": 463.24,
+              "y": 101.39022916666667,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "af37_iskelet_savasci",
+              "cls": "hero",
+              "px": 37.699200000000005,
+              "x": 282.976,
+              "y": 152.33348750000002,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "af37_iskelet_savasci",
+              "cls": "hero",
+              "px": 37.699200000000005,
+              "x": 463.24,
+              "y": 152.6466875,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "af37_iskelet_savasci",
+              "cls": "hero",
+              "px": 39.207168,
+              "x": 282.976,
+              "y": 203.5899458333333,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "af37_iskelet_savasci",
+              "cls": "hero",
+              "px": 39.207168,
+              "x": 463.24,
+              "y": 203.9031458333333,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            }
+          ]
+        },
+        "800": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              305.91999999999996,
+              101.07702916666666,
+              36.19123200000001
+            ],
+            [
+              305.91999999999996,
+              152.33348750000002,
+              37.699200000000005
+            ],
+            [
+              305.91999999999996,
+              203.5899458333333,
+              39.207168
+            ],
+            [
+              500.8,
+              101.39022916666667,
+              36.19123200000001
+            ],
+            [
+              500.8,
+              152.6466875,
+              37.699200000000005
+            ],
+            [
+              500.8,
+              203.9031458333333,
+              39.207168
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "af37_iskelet_savasci",
+              "cls": "hero",
+              "px": 36.19123200000001,
+              "x": 305.91999999999996,
+              "y": 101.07702916666666,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "af37_iskelet_savasci",
+              "cls": "hero",
+              "px": 36.19123200000001,
+              "x": 500.8,
+              "y": 101.39022916666667,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "af37_iskelet_savasci",
+              "cls": "hero",
+              "px": 37.699200000000005,
+              "x": 305.91999999999996,
+              "y": 152.33348750000002,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "af37_iskelet_savasci",
+              "cls": "hero",
+              "px": 37.699200000000005,
+              "x": 500.8,
+              "y": 152.6466875,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "af37_iskelet_savasci",
+              "cls": "hero",
+              "px": 39.207168,
+              "x": 305.91999999999996,
+              "y": 203.5899458333333,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "af37_iskelet_savasci",
+              "cls": "hero",
+              "px": 39.207168,
+              "x": 500.8,
+              "y": 203.9031458333333,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            }
+          ]
+        }
+      },
+      "af37Origin": "AF37_META.file (pack name; not a repository path); embedded AF37_IMG, AF321_ATLAS/rig via same kind."
+    },
+    {
+      "code": "A14",
+      "id": "af37_iskelet_kalkanli",
+      "name": "İskelet Kalkanlı",
+      "render": "AF37/AF321 atlas mesh",
+      "artMeta": {
+        "no": 25,
+        "file": "25_Iskelet_Kalkanli.png",
+        "group": "undead",
+        "rarKey": "c",
+        "price": 900,
+        "role": "tank",
+        "look": "small armored skeleton guard with a battered shield and short steel sword"
+      },
+      "rig": {
+        "f": 1,
+        "body": "biped",
+        "atk": "bash",
+        "flat": null,
+        "wings": null,
+        "hd": [
+          126.0,
+          125.0
+        ],
+        "fL": [
+          92.0,
+          230.0
+        ],
+        "fR": [
+          143.0,
+          228.0
+        ],
+        "hL": [
+          98.0,
+          180.0
+        ],
+        "hR": [
+          156.0,
+          175.0
+        ],
+        "w": [
+          {
+            "h": "L",
+            "t": "sword",
+            "p": [
+              [
+                92,
+                178
+              ],
+              [
+                100,
+                180
+              ],
+              [
+                138,
+                203
+              ]
+            ],
+            "r": 5
+          }
+        ]
+      },
+      "atlasGeometry": null,
+      "bodyCSS": {
+        "740": [
+          38.32,
+          39.917,
+          41.513
+        ],
+        "800": [
+          38.32,
+          39.917,
+          41.513
+        ]
+      },
+      "canvasFrame": {
+        "740": "740-A14.png",
+        "800": "800-A14.png"
+      },
+      "atlasFrames": {
+        "idle": {},
+        "walk": {},
+        "attack": {},
+        "skill": {},
+        "hurt": {},
+        "death": {}
+      },
+      "bulk": null,
+      "stage": {
+        "740": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              282.976,
+              101.07702916666666,
+              38.320128
+            ],
+            [
+              282.976,
+              152.33348750000002,
+              39.916799999999995
+            ],
+            [
+              282.976,
+              203.5899458333333,
+              41.51347199999999
+            ],
+            [
+              463.24,
+              101.39022916666667,
+              38.320128
+            ],
+            [
+              463.24,
+              152.6466875,
+              39.916799999999995
+            ],
+            [
+              463.24,
+              203.9031458333333,
+              41.51347199999999
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "af37_iskelet_kalkanli",
+              "cls": "hero",
+              "px": 38.320128,
+              "x": 282.976,
+              "y": 101.07702916666666,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "af37_iskelet_kalkanli",
+              "cls": "hero",
+              "px": 38.320128,
+              "x": 463.24,
+              "y": 101.39022916666667,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "af37_iskelet_kalkanli",
+              "cls": "hero",
+              "px": 39.916799999999995,
+              "x": 282.976,
+              "y": 152.33348750000002,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "af37_iskelet_kalkanli",
+              "cls": "hero",
+              "px": 39.916799999999995,
+              "x": 463.24,
+              "y": 152.6466875,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "af37_iskelet_kalkanli",
+              "cls": "hero",
+              "px": 41.51347199999999,
+              "x": 282.976,
+              "y": 203.5899458333333,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "af37_iskelet_kalkanli",
+              "cls": "hero",
+              "px": 41.51347199999999,
+              "x": 463.24,
+              "y": 203.9031458333333,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            }
+          ]
+        },
+        "800": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              305.91999999999996,
+              101.07702916666666,
+              38.320128
+            ],
+            [
+              305.91999999999996,
+              152.33348750000002,
+              39.916799999999995
+            ],
+            [
+              305.91999999999996,
+              203.5899458333333,
+              41.51347199999999
+            ],
+            [
+              500.8,
+              101.39022916666667,
+              38.320128
+            ],
+            [
+              500.8,
+              152.6466875,
+              39.916799999999995
+            ],
+            [
+              500.8,
+              203.9031458333333,
+              41.51347199999999
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "af37_iskelet_kalkanli",
+              "cls": "hero",
+              "px": 38.320128,
+              "x": 305.91999999999996,
+              "y": 101.07702916666666,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "af37_iskelet_kalkanli",
+              "cls": "hero",
+              "px": 38.320128,
+              "x": 500.8,
+              "y": 101.39022916666667,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "af37_iskelet_kalkanli",
+              "cls": "hero",
+              "px": 39.916799999999995,
+              "x": 305.91999999999996,
+              "y": 152.33348750000002,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "af37_iskelet_kalkanli",
+              "cls": "hero",
+              "px": 39.916799999999995,
+              "x": 500.8,
+              "y": 152.6466875,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "af37_iskelet_kalkanli",
+              "cls": "hero",
+              "px": 41.51347199999999,
+              "x": 305.91999999999996,
+              "y": 203.5899458333333,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "af37_iskelet_kalkanli",
+              "cls": "hero",
+              "px": 41.51347199999999,
+              "x": 500.8,
+              "y": 203.9031458333333,
+              "rig": {
+                "body": "biped",
+                "flip": 1
+              }
+            }
+          ]
+        }
+      },
+      "af37Origin": "AF37_META.file (pack name; not a repository path); embedded AF37_IMG, AF321_ATLAS/rig via same kind."
+    },
+    {
+      "code": "A15",
+      "id": "af37_tas_devi",
+      "name": "Taş Devi",
+      "render": "AF37/AF321 atlas mesh",
+      "artMeta": {
+        "no": 35,
+        "file": "35_Tas_Devi.png",
+        "group": "golem",
+        "rarKey": "l",
+        "price": 6000,
+        "role": "tank",
+        "look": "massive stone giant with rocky plates, thick arms and a heavy stone club"
+      },
+      "rig": {
+        "f": 1,
+        "body": "heavy",
+        "atk": "punch",
+        "flat": null,
+        "wings": null,
+        "hd": [
+          148.0,
+          58.0
+        ],
+        "fL": [
+          80.0,
+          228.0
+        ],
+        "fR": [
+          155.0,
+          228.0
+        ],
+        "hL": [
+          45.0,
+          155.0
+        ],
+        "hR": [
+          200.0,
+          155.0
+        ],
+        "w": []
+      },
+      "atlasGeometry": null,
+      "bodyCSS": {
+        "740": [
+          84.928,
+          87.176,
+          89.425
+        ],
+        "800": [
+          84.928,
+          87.176,
+          89.425
+        ]
+      },
+      "canvasFrame": {
+        "740": "740-A15.png",
+        "800": "800-A15.png"
+      },
+      "atlasFrames": {
+        "idle": {},
+        "walk": {},
+        "attack": {},
+        "skill": {},
+        "hurt": {},
+        "death": {}
+      },
+      "bulk": null,
+      "stage": {
+        "740": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              282.976,
+              101.07702916666666,
+              84.9275136
+            ],
+            [
+              282.976,
+              152.33348750000002,
+              87.17616
+            ],
+            [
+              282.976,
+              203.5899458333333,
+              89.4248064
+            ],
+            [
+              463.24,
+              101.39022916666667,
+              84.9275136
+            ],
+            [
+              463.24,
+              152.6466875,
+              87.17616
+            ],
+            [
+              463.24,
+              203.9031458333333,
+              89.4248064
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "af37_tas_devi",
+              "cls": "hero",
+              "px": 84.9275136,
+              "x": 282.976,
+              "y": 101.07702916666666,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "af37_tas_devi",
+              "cls": "hero",
+              "px": 84.9275136,
+              "x": 463.24,
+              "y": 101.39022916666667,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "af37_tas_devi",
+              "cls": "hero",
+              "px": 87.17616,
+              "x": 282.976,
+              "y": 152.33348750000002,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "af37_tas_devi",
+              "cls": "hero",
+              "px": 87.17616,
+              "x": 463.24,
+              "y": 152.6466875,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "af37_tas_devi",
+              "cls": "hero",
+              "px": 89.4248064,
+              "x": 282.976,
+              "y": 203.5899458333333,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "af37_tas_devi",
+              "cls": "hero",
+              "px": 89.4248064,
+              "x": 463.24,
+              "y": 203.9031458333333,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            }
+          ]
+        },
+        "800": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              305.91999999999996,
+              101.07702916666666,
+              84.9275136
+            ],
+            [
+              305.91999999999996,
+              152.33348750000002,
+              87.17616
+            ],
+            [
+              305.91999999999996,
+              203.5899458333333,
+              89.4248064
+            ],
+            [
+              500.8,
+              101.39022916666667,
+              84.9275136
+            ],
+            [
+              500.8,
+              152.6466875,
+              87.17616
+            ],
+            [
+              500.8,
+              203.9031458333333,
+              89.4248064
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "af37_tas_devi",
+              "cls": "hero",
+              "px": 84.9275136,
+              "x": 305.91999999999996,
+              "y": 101.07702916666666,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "af37_tas_devi",
+              "cls": "hero",
+              "px": 84.9275136,
+              "x": 500.8,
+              "y": 101.39022916666667,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "af37_tas_devi",
+              "cls": "hero",
+              "px": 87.17616,
+              "x": 305.91999999999996,
+              "y": 152.33348750000002,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "af37_tas_devi",
+              "cls": "hero",
+              "px": 87.17616,
+              "x": 500.8,
+              "y": 152.6466875,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "af37_tas_devi",
+              "cls": "hero",
+              "px": 89.4248064,
+              "x": 305.91999999999996,
+              "y": 203.5899458333333,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "af37_tas_devi",
+              "cls": "hero",
+              "px": 89.4248064,
+              "x": 500.8,
+              "y": 203.9031458333333,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            }
+          ]
+        }
+      },
+      "af37Origin": "AF37_META.file (pack name; not a repository path); embedded AF37_IMG, AF321_ATLAS/rig via same kind."
+    },
+    {
+      "code": "A16",
+      "id": "af37_orman_ruhu",
+      "name": "Orman Ruhu",
+      "render": "AF37/AF321 atlas mesh",
+      "artMeta": {
+        "no": 34,
+        "file": "34_Orman_Ruhu.png",
+        "group": "golem",
+        "rarKey": "e",
+        "price": 3400,
+        "role": "support",
+        "look": "bipedal treant spirit with bark armor, moss, leaf details and branch-like forearms"
+      },
+      "rig": {
+        "f": 1,
+        "body": "heavy",
+        "atk": "punch",
+        "flat": null,
+        "wings": null,
+        "hd": [
+          150.0,
+          85.0
+        ],
+        "fL": [
+          90.0,
+          226.0
+        ],
+        "fR": [
+          163.0,
+          227.0
+        ],
+        "hL": [
+          70.0,
+          158.0
+        ],
+        "hR": [
+          193.0,
+          170.0
+        ],
+        "w": []
+      },
+      "atlasGeometry": null,
+      "bodyCSS": {
+        "740": [
+          61.206,
+          63.756,
+          66.306
+        ],
+        "800": [
+          61.206,
+          63.756,
+          66.306
+        ]
+      },
+      "canvasFrame": {
+        "740": "740-A16.png",
+        "800": "800-A16.png"
+      },
+      "atlasFrames": {
+        "idle": {},
+        "walk": {},
+        "attack": {},
+        "skill": {},
+        "hurt": {},
+        "death": {}
+      },
+      "bulk": null,
+      "stage": {
+        "740": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              282.976,
+              101.07702916666666,
+              61.205759999999984
+            ],
+            [
+              282.976,
+              152.33348750000002,
+              63.755999999999986
+            ],
+            [
+              282.976,
+              203.5899458333333,
+              66.30623999999999
+            ],
+            [
+              463.24,
+              101.39022916666667,
+              61.205759999999984
+            ],
+            [
+              463.24,
+              152.6466875,
+              63.755999999999986
+            ],
+            [
+              463.24,
+              203.9031458333333,
+              66.30623999999999
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "af37_orman_ruhu",
+              "cls": "hero",
+              "px": 61.205759999999984,
+              "x": 282.976,
+              "y": 101.07702916666666,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "af37_orman_ruhu",
+              "cls": "hero",
+              "px": 61.205759999999984,
+              "x": 463.24,
+              "y": 101.39022916666667,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "af37_orman_ruhu",
+              "cls": "hero",
+              "px": 63.755999999999986,
+              "x": 282.976,
+              "y": 152.33348750000002,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "af37_orman_ruhu",
+              "cls": "hero",
+              "px": 63.755999999999986,
+              "x": 463.24,
+              "y": 152.6466875,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "af37_orman_ruhu",
+              "cls": "hero",
+              "px": 66.30623999999999,
+              "x": 282.976,
+              "y": 203.5899458333333,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "af37_orman_ruhu",
+              "cls": "hero",
+              "px": 66.30623999999999,
+              "x": 463.24,
+              "y": 203.9031458333333,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            }
+          ]
+        },
+        "800": {
+          "mode": "2d",
+          "actualVisible": [
+            [
+              305.91999999999996,
+              101.07702916666666,
+              61.205759999999984
+            ],
+            [
+              305.91999999999996,
+              152.33348750000002,
+              63.755999999999986
+            ],
+            [
+              305.91999999999996,
+              203.5899458333333,
+              66.30623999999999
+            ],
+            [
+              500.8,
+              101.39022916666667,
+              61.205759999999984
+            ],
+            [
+              500.8,
+              152.6466875,
+              63.755999999999986
+            ],
+            [
+              500.8,
+              203.9031458333333,
+              66.30623999999999
+            ]
+          ],
+          "teamsAndLane": [
+            {
+              "team": "ally",
+              "lane": 0,
+              "kind": "af37_orman_ruhu",
+              "cls": "hero",
+              "px": 61.205759999999984,
+              "x": 305.91999999999996,
+              "y": 101.07702916666666,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 0,
+              "kind": "af37_orman_ruhu",
+              "cls": "hero",
+              "px": 61.205759999999984,
+              "x": 500.8,
+              "y": 101.39022916666667,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 1,
+              "kind": "af37_orman_ruhu",
+              "cls": "hero",
+              "px": 63.755999999999986,
+              "x": 305.91999999999996,
+              "y": 152.33348750000002,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 1,
+              "kind": "af37_orman_ruhu",
+              "cls": "hero",
+              "px": 63.755999999999986,
+              "x": 500.8,
+              "y": 152.6466875,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "ally",
+              "lane": 2,
+              "kind": "af37_orman_ruhu",
+              "cls": "hero",
+              "px": 66.30623999999999,
+              "x": 305.91999999999996,
+              "y": 203.5899458333333,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            },
+            {
+              "team": "enemy",
+              "lane": 2,
+              "kind": "af37_orman_ruhu",
+              "cls": "hero",
+              "px": 66.30623999999999,
+              "x": 500.8,
+              "y": 203.9031458333333,
+              "rig": {
+                "body": "heavy",
+                "flip": 1
+              }
+            }
+          ]
+        }
+      },
+      "af37Origin": "AF37_META.file (pack name; not a repository path); embedded AF37_IMG, AF321_ATLAS/rig via same kind."
+    }
+  ]
+}
