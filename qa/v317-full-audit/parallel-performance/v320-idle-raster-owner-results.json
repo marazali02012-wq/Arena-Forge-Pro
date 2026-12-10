@@ -1,0 +1,685 @@
+{
+  "source_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "width": 740,
+  "height": 360,
+  "phases": [
+    {
+      "name": "boot",
+      "totals": {
+        "boot image.src": 263,
+        "boot 2D.drawImage": 100,
+        "boot 2D.getImageData": 86,
+        "boot image.decode request": 12
+      },
+      "sites": {
+        "boot image.src | at stock/:9729:95": {
+          "count": 1,
+          "srcChars": 462847
+        },
+        "boot image.src | at Object.register (stock/:11095:12) / at stock/:14738:13 / at stock/:14744:3": {
+          "count": 1,
+          "srcChars": 77878
+        },
+        "boot image.src | at stock/:15712:23 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 26719
+        },
+        "boot image.src | at stock/:15714:22 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 27871
+        },
+        "boot image.src | at stock/:15723:21 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 15567
+        },
+        "boot image.src | at stock/:15726:20 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 16719
+        },
+        "boot image.src | at af342GetArenaArt (stock/:15794:12) / at stock/:15799:5 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 224659
+        },
+        "boot image.src | at stock/:16409:14 / at stock/:16401:113": {
+          "count": 66,
+          "srcChars": 2117698
+        },
+        "boot image.src | at Object.register (stock/:11095:12) / at stock/:16414:254": {
+          "count": 67,
+          "srcChars": 1438777
+        },
+        "boot image.src | at af320RegisterBossSpiderSprite (stock/:16468:12) / at stock/:16471:69": {
+          "count": 3,
+          "srcChars": 53349
+        },
+        "boot image.src | at stock/:17380:59 / at stock/:36095:3": {
+          "count": 15,
+          "srcChars": 861737
+        },
+        "boot image.src | at afp179Image (stock/:20355:52) / at stock/:20359:29": {
+          "count": 6,
+          "srcChars": 928294
+        },
+        "boot image.src | at stock/:13989:68 / at renderAllHeroStats (stock/:13975:19)": {
+          "count": 59,
+          "srcChars": 2457561
+        },
+        "boot image.src | at renderMainHeroUI (stock/:14053:166) / at updateProfileUI (stock/:15507:3) / at stock/:29801:1": {
+          "count": 1,
+          "srcChars": 10979
+        },
+        "boot image.src | at renderMainHeroUI (stock/:14053:166) / at renderFormation (stock/:14050:3) / at stock/:29801:19": {
+          "count": 1,
+          "srcChars": 10979
+        },
+        "boot image.src | at installAFPRaidScrollVFXV36057 (stock/:31467:52) / at stock/:31540:3 / at stock/:36095:3": {
+          "count": 3,
+          "srcChars": 145393
+        },
+        "boot image.src | at renderTop (stock/:29073:413) / at renderNow (stock/:29055:7) / at run (stock/:29049:149)": {
+          "count": 1,
+          "srcChars": 15463
+        },
+        "boot 2D.drawImage | at build (stock/:11165:59) / at K.img.onload (stock/:11093:53)": {
+          "count": 77,
+          "srcChars": 0
+        },
+        "boot 2D.getImageData | at build (stock/:11166:13) / at K.img.onload (stock/:11093:53)": {
+          "count": 77,
+          "srcChars": 0
+        },
+        "boot 2D.drawImage | at drawAF342ArenaArt (stock/:16128:9) / at drawAFRebuiltArena (stock/:16140:6) / at drawBackground (stock/:16372:25)": {
+          "count": 4,
+          "srcChars": 0
+        },
+        "boot 2D.drawImage | at drawBackground (stock/:16388:24) / at stock/:15791:64": {
+          "count": 1,
+          "srcChars": 0
+        },
+        "boot image.src | at stock/:47354:184 / at stock/:47354:98": {
+          "count": 5,
+          "srcChars": 367099
+        },
+        "boot image.src | at refresh (stock/:53272:125) / at syncVisibility (stock/:53290:191) / at stock/:53301:2": {
+          "count": 1,
+          "srcChars": 2775
+        },
+        "boot image.src | at refresh (stock/:53280:198) / at syncVisibility (stock/:53290:191) / at stock/:53301:2": {
+          "count": 1,
+          "srcChars": 35511
+        },
+        "boot image.src | at afp286Ensure (stock/:16996:8) / at afp286Prewarm (stock/:17002:58) / at stock/:17208:21": {
+          "count": 9,
+          "srcChars": 394679
+        },
+        "boot 2D.drawImage | at im.onload (stock/:16980:154)": {
+          "count": 9,
+          "srcChars": 0
+        },
+        "boot 2D.getImageData | at im.onload (stock/:16981:17)": {
+          "count": 9,
+          "srcChars": 0
+        },
+        "boot 2D.drawImage | at im.onload (stock/:16989:9)": {
+          "count": 9,
+          "srcChars": 0
+        },
+        "boot image.src | at Object.register (stock/:11095:12) / at im.onload (stock/:16990:24)": {
+          "count": 9,
+          "srcChars": 1150614
+        },
+        "boot image.src | at stock/:50001:58 / at HTMLDocument.refresh (stock/:49999:50)": {
+          "count": 1,
+          "srcChars": 13631
+        },
+        "boot image.src | at warmArt (stock/:29791:275)": {
+          "count": 8,
+          "srcChars": 171636
+        },
+        "boot image.decode request | at warmArt (stock/:29791:312)": {
+          "count": 12,
+          "srcChars": 0
+        }
+      },
+      "lost": {},
+      "stage": true,
+      "playing": false,
+      "afx": {
+        "active": 0,
+        "pending": 0,
+        "state": 0,
+        "loaded": 0,
+        "requested": 0,
+        "failed": 0,
+        "cap": 36
+      },
+      "newMinions": 0
+    },
+    {
+      "name": "signin-idle",
+      "totals": {
+        "boot image.src": 263,
+        "boot 2D.drawImage": 100,
+        "boot 2D.getImageData": 86,
+        "boot image.decode request": 12,
+        "signin-idle image.src": 17,
+        "signin-idle image.decode request": 22
+      },
+      "sites": {
+        "boot image.src | at stock/:9729:95": {
+          "count": 1,
+          "srcChars": 462847
+        },
+        "boot image.src | at Object.register (stock/:11095:12) / at stock/:14738:13 / at stock/:14744:3": {
+          "count": 1,
+          "srcChars": 77878
+        },
+        "boot image.src | at stock/:15712:23 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 26719
+        },
+        "boot image.src | at stock/:15714:22 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 27871
+        },
+        "boot image.src | at stock/:15723:21 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 15567
+        },
+        "boot image.src | at stock/:15726:20 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 16719
+        },
+        "boot image.src | at af342GetArenaArt (stock/:15794:12) / at stock/:15799:5 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 224659
+        },
+        "boot image.src | at stock/:16409:14 / at stock/:16401:113": {
+          "count": 66,
+          "srcChars": 2117698
+        },
+        "boot image.src | at Object.register (stock/:11095:12) / at stock/:16414:254": {
+          "count": 67,
+          "srcChars": 1438777
+        },
+        "boot image.src | at af320RegisterBossSpiderSprite (stock/:16468:12) / at stock/:16471:69": {
+          "count": 3,
+          "srcChars": 53349
+        },
+        "boot image.src | at stock/:17380:59 / at stock/:36095:3": {
+          "count": 15,
+          "srcChars": 861737
+        },
+        "boot image.src | at afp179Image (stock/:20355:52) / at stock/:20359:29": {
+          "count": 6,
+          "srcChars": 928294
+        },
+        "boot image.src | at stock/:13989:68 / at renderAllHeroStats (stock/:13975:19)": {
+          "count": 59,
+          "srcChars": 2457561
+        },
+        "boot image.src | at renderMainHeroUI (stock/:14053:166) / at updateProfileUI (stock/:15507:3) / at stock/:29801:1": {
+          "count": 1,
+          "srcChars": 10979
+        },
+        "boot image.src | at renderMainHeroUI (stock/:14053:166) / at renderFormation (stock/:14050:3) / at stock/:29801:19": {
+          "count": 1,
+          "srcChars": 10979
+        },
+        "boot image.src | at installAFPRaidScrollVFXV36057 (stock/:31467:52) / at stock/:31540:3 / at stock/:36095:3": {
+          "count": 3,
+          "srcChars": 145393
+        },
+        "boot image.src | at renderTop (stock/:29073:413) / at renderNow (stock/:29055:7) / at run (stock/:29049:149)": {
+          "count": 1,
+          "srcChars": 15463
+        },
+        "boot 2D.drawImage | at build (stock/:11165:59) / at K.img.onload (stock/:11093:53)": {
+          "count": 77,
+          "srcChars": 0
+        },
+        "boot 2D.getImageData | at build (stock/:11166:13) / at K.img.onload (stock/:11093:53)": {
+          "count": 77,
+          "srcChars": 0
+        },
+        "boot 2D.drawImage | at drawAF342ArenaArt (stock/:16128:9) / at drawAFRebuiltArena (stock/:16140:6) / at drawBackground (stock/:16372:25)": {
+          "count": 4,
+          "srcChars": 0
+        },
+        "boot 2D.drawImage | at drawBackground (stock/:16388:24) / at stock/:15791:64": {
+          "count": 1,
+          "srcChars": 0
+        },
+        "boot image.src | at stock/:47354:184 / at stock/:47354:98": {
+          "count": 5,
+          "srcChars": 367099
+        },
+        "boot image.src | at refresh (stock/:53272:125) / at syncVisibility (stock/:53290:191) / at stock/:53301:2": {
+          "count": 1,
+          "srcChars": 2775
+        },
+        "boot image.src | at refresh (stock/:53280:198) / at syncVisibility (stock/:53290:191) / at stock/:53301:2": {
+          "count": 1,
+          "srcChars": 35511
+        },
+        "boot image.src | at afp286Ensure (stock/:16996:8) / at afp286Prewarm (stock/:17002:58) / at stock/:17208:21": {
+          "count": 9,
+          "srcChars": 394679
+        },
+        "boot 2D.drawImage | at im.onload (stock/:16980:154)": {
+          "count": 9,
+          "srcChars": 0
+        },
+        "boot 2D.getImageData | at im.onload (stock/:16981:17)": {
+          "count": 9,
+          "srcChars": 0
+        },
+        "boot 2D.drawImage | at im.onload (stock/:16989:9)": {
+          "count": 9,
+          "srcChars": 0
+        },
+        "boot image.src | at Object.register (stock/:11095:12) / at im.onload (stock/:16990:24)": {
+          "count": 9,
+          "srcChars": 1150614
+        },
+        "boot image.src | at stock/:50001:58 / at HTMLDocument.refresh (stock/:49999:50)": {
+          "count": 1,
+          "srcChars": 13631
+        },
+        "boot image.src | at warmArt (stock/:29791:275)": {
+          "count": 8,
+          "srcChars": 171636
+        },
+        "boot image.decode request | at warmArt (stock/:29791:312)": {
+          "count": 12,
+          "srcChars": 0
+        },
+        "signin-idle image.src | at stock/:502:171 / at stock/:502:100": {
+          "count": 8,
+          "srcChars": 475408
+        },
+        "signin-idle image.decode request | at stock/:502:192 / at stock/:502:100": {
+          "count": 8,
+          "srcChars": 0
+        },
+        "signin-idle image.decode request | at stock/:48550:100 / at prewarm (stock/:48550:69)": {
+          "count": 5,
+          "srcChars": 0
+        },
+        "signin-idle image.src | at stock/:48550:249 / at prewarm (stock/:48550:210)": {
+          "count": 9,
+          "srcChars": 135987
+        },
+        "signin-idle image.decode request | at stock/:48550:275 / at prewarm (stock/:48550:210)": {
+          "count": 9,
+          "srcChars": 0
+        }
+      },
+      "lost": {},
+      "stage": true,
+      "playing": false,
+      "afx": {
+        "active": 0,
+        "pending": 0,
+        "state": 0,
+        "loaded": 0,
+        "requested": 0,
+        "failed": 0,
+        "cap": 36
+      },
+      "newMinions": 0
+    },
+    {
+      "name": "guest-entry",
+      "totals": {
+        "boot image.src": 263,
+        "boot 2D.drawImage": 100,
+        "boot 2D.getImageData": 86,
+        "boot image.decode request": 12,
+        "signin-idle image.src": 17,
+        "signin-idle image.decode request": 22
+      },
+      "sites": {
+        "boot image.src | at stock/:9729:95": {
+          "count": 1,
+          "srcChars": 462847
+        },
+        "boot image.src | at Object.register (stock/:11095:12) / at stock/:14738:13 / at stock/:14744:3": {
+          "count": 1,
+          "srcChars": 77878
+        },
+        "boot image.src | at stock/:15712:23 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 26719
+        },
+        "boot image.src | at stock/:15714:22 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 27871
+        },
+        "boot image.src | at stock/:15723:21 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 15567
+        },
+        "boot image.src | at stock/:15726:20 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 16719
+        },
+        "boot image.src | at af342GetArenaArt (stock/:15794:12) / at stock/:15799:5 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 224659
+        },
+        "boot image.src | at stock/:16409:14 / at stock/:16401:113": {
+          "count": 66,
+          "srcChars": 2117698
+        },
+        "boot image.src | at Object.register (stock/:11095:12) / at stock/:16414:254": {
+          "count": 67,
+          "srcChars": 1438777
+        },
+        "boot image.src | at af320RegisterBossSpiderSprite (stock/:16468:12) / at stock/:16471:69": {
+          "count": 3,
+          "srcChars": 53349
+        },
+        "boot image.src | at stock/:17380:59 / at stock/:36095:3": {
+          "count": 15,
+          "srcChars": 861737
+        },
+        "boot image.src | at afp179Image (stock/:20355:52) / at stock/:20359:29": {
+          "count": 6,
+          "srcChars": 928294
+        },
+        "boot image.src | at stock/:13989:68 / at renderAllHeroStats (stock/:13975:19)": {
+          "count": 59,
+          "srcChars": 2457561
+        },
+        "boot image.src | at renderMainHeroUI (stock/:14053:166) / at updateProfileUI (stock/:15507:3) / at stock/:29801:1": {
+          "count": 1,
+          "srcChars": 10979
+        },
+        "boot image.src | at renderMainHeroUI (stock/:14053:166) / at renderFormation (stock/:14050:3) / at stock/:29801:19": {
+          "count": 1,
+          "srcChars": 10979
+        },
+        "boot image.src | at installAFPRaidScrollVFXV36057 (stock/:31467:52) / at stock/:31540:3 / at stock/:36095:3": {
+          "count": 3,
+          "srcChars": 145393
+        },
+        "boot image.src | at renderTop (stock/:29073:413) / at renderNow (stock/:29055:7) / at run (stock/:29049:149)": {
+          "count": 1,
+          "srcChars": 15463
+        },
+        "boot 2D.drawImage | at build (stock/:11165:59) / at K.img.onload (stock/:11093:53)": {
+          "count": 77,
+          "srcChars": 0
+        },
+        "boot 2D.getImageData | at build (stock/:11166:13) / at K.img.onload (stock/:11093:53)": {
+          "count": 77,
+          "srcChars": 0
+        },
+        "boot 2D.drawImage | at drawAF342ArenaArt (stock/:16128:9) / at drawAFRebuiltArena (stock/:16140:6) / at drawBackground (stock/:16372:25)": {
+          "count": 4,
+          "srcChars": 0
+        },
+        "boot 2D.drawImage | at drawBackground (stock/:16388:24) / at stock/:15791:64": {
+          "count": 1,
+          "srcChars": 0
+        },
+        "boot image.src | at stock/:47354:184 / at stock/:47354:98": {
+          "count": 5,
+          "srcChars": 367099
+        },
+        "boot image.src | at refresh (stock/:53272:125) / at syncVisibility (stock/:53290:191) / at stock/:53301:2": {
+          "count": 1,
+          "srcChars": 2775
+        },
+        "boot image.src | at refresh (stock/:53280:198) / at syncVisibility (stock/:53290:191) / at stock/:53301:2": {
+          "count": 1,
+          "srcChars": 35511
+        },
+        "boot image.src | at afp286Ensure (stock/:16996:8) / at afp286Prewarm (stock/:17002:58) / at stock/:17208:21": {
+          "count": 9,
+          "srcChars": 394679
+        },
+        "boot 2D.drawImage | at im.onload (stock/:16980:154)": {
+          "count": 9,
+          "srcChars": 0
+        },
+        "boot 2D.getImageData | at im.onload (stock/:16981:17)": {
+          "count": 9,
+          "srcChars": 0
+        },
+        "boot 2D.drawImage | at im.onload (stock/:16989:9)": {
+          "count": 9,
+          "srcChars": 0
+        },
+        "boot image.src | at Object.register (stock/:11095:12) / at im.onload (stock/:16990:24)": {
+          "count": 9,
+          "srcChars": 1150614
+        },
+        "boot image.src | at stock/:50001:58 / at HTMLDocument.refresh (stock/:49999:50)": {
+          "count": 1,
+          "srcChars": 13631
+        },
+        "boot image.src | at warmArt (stock/:29791:275)": {
+          "count": 8,
+          "srcChars": 171636
+        },
+        "boot image.decode request | at warmArt (stock/:29791:312)": {
+          "count": 12,
+          "srcChars": 0
+        },
+        "signin-idle image.src | at stock/:502:171 / at stock/:502:100": {
+          "count": 8,
+          "srcChars": 475408
+        },
+        "signin-idle image.decode request | at stock/:502:192 / at stock/:502:100": {
+          "count": 8,
+          "srcChars": 0
+        },
+        "signin-idle image.decode request | at stock/:48550:100 / at prewarm (stock/:48550:69)": {
+          "count": 5,
+          "srcChars": 0
+        },
+        "signin-idle image.src | at stock/:48550:249 / at prewarm (stock/:48550:210)": {
+          "count": 9,
+          "srcChars": 135987
+        },
+        "signin-idle image.decode request | at stock/:48550:275 / at prewarm (stock/:48550:210)": {
+          "count": 9,
+          "srcChars": 0
+        }
+      },
+      "lost": {},
+      "stage": true,
+      "playing": false,
+      "afx": {
+        "active": 0,
+        "pending": 0,
+        "state": 0,
+        "loaded": 0,
+        "requested": 0,
+        "failed": 0,
+        "cap": 36
+      },
+      "newMinions": 0
+    },
+    {
+      "name": "hub-idle",
+      "totals": {
+        "boot image.src": 263,
+        "boot 2D.drawImage": 100,
+        "boot 2D.getImageData": 86,
+        "boot image.decode request": 12,
+        "signin-idle image.src": 17,
+        "signin-idle image.decode request": 22
+      },
+      "sites": {
+        "boot image.src | at stock/:9729:95": {
+          "count": 1,
+          "srcChars": 462847
+        },
+        "boot image.src | at Object.register (stock/:11095:12) / at stock/:14738:13 / at stock/:14744:3": {
+          "count": 1,
+          "srcChars": 77878
+        },
+        "boot image.src | at stock/:15712:23 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 26719
+        },
+        "boot image.src | at stock/:15714:22 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 27871
+        },
+        "boot image.src | at stock/:15723:21 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 15567
+        },
+        "boot image.src | at stock/:15726:20 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 16719
+        },
+        "boot image.src | at af342GetArenaArt (stock/:15794:12) / at stock/:15799:5 / at stock/:36095:3": {
+          "count": 1,
+          "srcChars": 224659
+        },
+        "boot image.src | at stock/:16409:14 / at stock/:16401:113": {
+          "count": 66,
+          "srcChars": 2117698
+        },
+        "boot image.src | at Object.register (stock/:11095:12) / at stock/:16414:254": {
+          "count": 67,
+          "srcChars": 1438777
+        },
+        "boot image.src | at af320RegisterBossSpiderSprite (stock/:16468:12) / at stock/:16471:69": {
+          "count": 3,
+          "srcChars": 53349
+        },
+        "boot image.src | at stock/:17380:59 / at stock/:36095:3": {
+          "count": 15,
+          "srcChars": 861737
+        },
+        "boot image.src | at afp179Image (stock/:20355:52) / at stock/:20359:29": {
+          "count": 6,
+          "srcChars": 928294
+        },
+        "boot image.src | at stock/:13989:68 / at renderAllHeroStats (stock/:13975:19)": {
+          "count": 59,
+          "srcChars": 2457561
+        },
+        "boot image.src | at renderMainHeroUI (stock/:14053:166) / at updateProfileUI (stock/:15507:3) / at stock/:29801:1": {
+          "count": 1,
+          "srcChars": 10979
+        },
+        "boot image.src | at renderMainHeroUI (stock/:14053:166) / at renderFormation (stock/:14050:3) / at stock/:29801:19": {
+          "count": 1,
+          "srcChars": 10979
+        },
+        "boot image.src | at installAFPRaidScrollVFXV36057 (stock/:31467:52) / at stock/:31540:3 / at stock/:36095:3": {
+          "count": 3,
+          "srcChars": 145393
+        },
+        "boot image.src | at renderTop (stock/:29073:413) / at renderNow (stock/:29055:7) / at run (stock/:29049:149)": {
+          "count": 1,
+          "srcChars": 15463
+        },
+        "boot 2D.drawImage | at build (stock/:11165:59) / at K.img.onload (stock/:11093:53)": {
+          "count": 77,
+          "srcChars": 0
+        },
+        "boot 2D.getImageData | at build (stock/:11166:13) / at K.img.onload (stock/:11093:53)": {
+          "count": 77,
+          "srcChars": 0
+        },
+        "boot 2D.drawImage | at drawAF342ArenaArt (stock/:16128:9) / at drawAFRebuiltArena (stock/:16140:6) / at drawBackground (stock/:16372:25)": {
+          "count": 4,
+          "srcChars": 0
+        },
+        "boot 2D.drawImage | at drawBackground (stock/:16388:24) / at stock/:15791:64": {
+          "count": 1,
+          "srcChars": 0
+        },
+        "boot image.src | at stock/:47354:184 / at stock/:47354:98": {
+          "count": 5,
+          "srcChars": 367099
+        },
+        "boot image.src | at refresh (stock/:53272:125) / at syncVisibility (stock/:53290:191) / at stock/:53301:2": {
+          "count": 1,
+          "srcChars": 2775
+        },
+        "boot image.src | at refresh (stock/:53280:198) / at syncVisibility (stock/:53290:191) / at stock/:53301:2": {
+          "count": 1,
+          "srcChars": 35511
+        },
+        "boot image.src | at afp286Ensure (stock/:16996:8) / at afp286Prewarm (stock/:17002:58) / at stock/:17208:21": {
+          "count": 9,
+          "srcChars": 394679
+        },
+        "boot 2D.drawImage | at im.onload (stock/:16980:154)": {
+          "count": 9,
+          "srcChars": 0
+        },
+        "boot 2D.getImageData | at im.onload (stock/:16981:17)": {
+          "count": 9,
+          "srcChars": 0
+        },
+        "boot 2D.drawImage | at im.onload (stock/:16989:9)": {
+          "count": 9,
+          "srcChars": 0
+        },
+        "boot image.src | at Object.register (stock/:11095:12) / at im.onload (stock/:16990:24)": {
+          "count": 9,
+          "srcChars": 1150614
+        },
+        "boot image.src | at stock/:50001:58 / at HTMLDocument.refresh (stock/:49999:50)": {
+          "count": 1,
+          "srcChars": 13631
+        },
+        "boot image.src | at warmArt (stock/:29791:275)": {
+          "count": 8,
+          "srcChars": 171636
+        },
+        "boot image.decode request | at warmArt (stock/:29791:312)": {
+          "count": 12,
+          "srcChars": 0
+        },
+        "signin-idle image.src | at stock/:502:171 / at stock/:502:100": {
+          "count": 8,
+          "srcChars": 475408
+        },
+        "signin-idle image.decode request | at stock/:502:192 / at stock/:502:100": {
+          "count": 8,
+          "srcChars": 0
+        },
+        "signin-idle image.decode request | at stock/:48550:100 / at prewarm (stock/:48550:69)": {
+          "count": 5,
+          "srcChars": 0
+        },
+        "signin-idle image.src | at stock/:48550:249 / at prewarm (stock/:48550:210)": {
+          "count": 9,
+          "srcChars": 135987
+        },
+        "signin-idle image.decode request | at stock/:48550:275 / at prewarm (stock/:48550:210)": {
+          "count": 9,
+          "srcChars": 0
+        }
+      },
+      "lost": {},
+      "stage": true,
+      "playing": false,
+      "afx": {
+        "active": 0,
+        "pending": 0,
+        "state": 0,
+        "loaded": 0,
+        "requested": 0,
+        "failed": 0,
+        "cap": 36
+      },
+      "newMinions": 0
+    }
+  ],
+  "complete": true,
+  "browser": "142.0.7444.59",
+  "errors": [],
+  "hub_frame_sha256": "7ba3000aa10feedeef5022ae91079ef75d274ee097525cf48167533a631ea182"
+}
