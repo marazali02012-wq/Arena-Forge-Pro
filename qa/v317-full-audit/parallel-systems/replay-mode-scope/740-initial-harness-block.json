@@ -1,0 +1,95 @@
+{
+  "sha256": "bdf9f635a041ec7b407bfb97e6718c877b184823abbc0e52303129c9e923c7c8",
+  "width": 740,
+  "errors": [],
+  "before": {
+    "sky": {
+      "level": 1,
+      "history": []
+    },
+    "story": {
+      "level": 1,
+      "active": 0,
+      "history": null
+    },
+    "lastMode": null,
+    "run": null,
+    "playing": false,
+    "mode": "arena",
+    "credits": 250,
+    "cups": 0
+  },
+  "sky": {
+    "state": {
+      "sky": {
+        "level": 2,
+        "history": [
+          {
+            "level": 1,
+            "result": "win",
+            "at": 1796888056754
+          }
+        ]
+      },
+      "story": {
+        "level": 1,
+        "active": 0,
+        "history": null
+      },
+      "lastMode": "sky",
+      "run": null,
+      "playing": false,
+      "mode": "sky",
+      "credits": 515,
+      "cups": 0
+    },
+    "drags": 7,
+    "result": {
+      "v": "win",
+      "mode": "sky",
+      "resultMode": "",
+      "kind": "sky",
+      "sec": 28,
+      "gain": {
+        "cups": 0,
+        "credits": 265,
+        "tp": 100,
+        "dust": 0,
+        "levels": 1
+      },
+      "stats": {
+        "deployed": 7,
+        "kills": 2,
+        "damage": 193,
+        "towerDamage": 39819,
+        "portalTaken": 9620,
+        "spells": 0,
+        "lost": 3
+      }
+    }
+  },
+  "skyReturn": {
+    "sky": {
+      "level": 2,
+      "history": [
+        {
+          "level": 1,
+          "result": "win",
+          "at": 1796888056754
+        }
+      ]
+    },
+    "story": {
+      "level": 1,
+      "active": 0,
+      "history": null
+    },
+    "lastMode": "sky",
+    "run": null,
+    "playing": false,
+    "mode": "sky",
+    "credits": 515,
+    "cups": 0,
+    "lobbyTitle": "GÖKYÜZÜ ADALARI"
+  }
+}
