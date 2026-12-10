@@ -1,0 +1,36 @@
+{
+  "740": {
+    "hit": [
+      {
+        "t": 42.07999999999959,
+        "kind": "player-hit",
+        "loss": 130,
+        "range": 0.066,
+        "dx": 0.05610000000000004
+      }
+    ],
+    "freshRecordTTL": 1.55,
+    "clearAfter": 1.55,
+    "remainingFrames": 14,
+    "normalBossHits": 4,
+    "specialBossHits": 1,
+    "resultCount": 0
+  },
+  "800": {
+    "hit": [
+      {
+        "t": 42.07999999999959,
+        "kind": "player-hit",
+        "loss": 130,
+        "range": 0.066,
+        "dx": 0.05610000000000004
+      }
+    ],
+    "freshRecordTTL": 1.55,
+    "clearAfter": 1.55,
+    "remainingFrames": 14,
+    "normalBossHits": 4,
+    "specialBossHits": 1,
+    "resultCount": 0
+  }
+}
