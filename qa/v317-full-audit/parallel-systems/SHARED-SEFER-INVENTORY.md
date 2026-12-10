@@ -1,0 +1,2 @@
+# Shared development HTML: Sefer inventory
+Exact 8980d308e030e182d8d7ef7cdd3a08aac540cdc9cd06c2fd108dfb4c768c0351, local Chromium 740×360, real first-stage win (41 seconds, 10 cards). Ruul 0→2 shards; exactly one unique equipment H1 (Ruul/main/common/lv1/storybook:1). Two new pages preserve the same measured inventory, wallet and progress. Exit 0 and no page errors. No shared source or production edits; 800 and phone not tested here.
