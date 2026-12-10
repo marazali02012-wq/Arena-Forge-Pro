@@ -13,7 +13,7 @@ function loadSession(path){
   constructor({roomId,userIds,rosters,statsFor,seed}){
    if(!Array.isArray(userIds)||userIds.length!==4||new Set(userIds).size!==4||!Number.isSafeInteger(seed)||seed<1||seed>0xffffffff-3||typeof statsFor!=='function')throw Error('invalid_session');
    this.#users=userIds.slice();this.#resources=new SeatResources({mode:'duel'});this.#field=new FieldPilot(roomId);
-   this.#deploy=new Deployment({userIds,resources:this.#resources,statsFor});
+   this.#deploy=new Deployment({userIds,resources:this.#resources,statsFor,seed});
    this.#adapter=new ColossusAdapter({roomId,userIds,validateSetup:(d,id)=>{
      try{this.#resources.setup(id,d.deck,new Set(rosters[id]),seed+userIds.indexOf(id));return {deck:d.deck.slice()};}catch(_){return null;}
    },validateCommand:(req,id)=>{
@@ -29,7 +29,7 @@ function loadSession(path){
   receive(socket,message){const out=this.#observe(this.#adapter.receive(socket,message));return [...out,...(out.some(e=>e.frame.type==='battle_start')?this.snapshots():[])];}
   #shared(){
     // Primitive canonical view only: not a full simulation checkpoint.
-    const units=this.#deploy.state().map(u=>({unitId:u.unitId,seat:u.seat,team:u.team,heroType:u.heroType,lane:u.lane,x:u.x,hp:u.hp,cd:u.cd??0,windEnd:u._af290WindEnd??0,target:u._afTgt?.unitId??null})).sort((a,b)=>a.unitId.localeCompare(b.unitId));
+    const units=this.#deploy.state().map(u=>({unitId:u.unitId,seat:u.seat,team:u.team,heroType:u.heroType,lane:u.lane,x:u.x,hp:u.hp,cd:u.cd??0,windEnd:u._af290WindEnd??0,target:u._afTgt?.unitId??null,slotBit:u._afM01SlotBit??null})).sort((a,b)=>a.unitId.localeCompare(b.unitId));
     return {tick:this.#tick,units,objective:this.#last?.objective??this.#field.objectiveState(),result:this.#result};
   }
   #snapshot(socket){const id=this.#sockets.get(socket);if(!id)throw Error('not_connected');const shared=this.#shared();return {socket,frame:{type:'pilot_snapshot',shared,fingerprint:crypto.createHash('sha256').update(JSON.stringify(shared)).digest('hex'),own:this.#resources.state(id)}};}
