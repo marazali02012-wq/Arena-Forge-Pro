@@ -1,7 +1,7 @@
 'use strict';
 // Isolated objective bridge, not the full battle engine. Units and ticks must come from a trusted simulation.
 const fs=require('node:fs'),crypto=require('node:crypto'),vm=require('node:vm'),assert=require('node:assert/strict');
-const PIN='af196cb3808279c67ee2fc7ecacfeb3ed66e47580180dd2af197fa2dcd234832';
+const PIN='6857567ac26df82a1c6f702b8430fa7173b737277eb9ee34a62a05185966dc1c';
 function loadObjective(path){
  const b=fs.readFileSync(path);assert.equal(crypto.createHash('sha256').update(b).digest('hex'),PIN);const s=b.toString('utf8');
  function cut(a,z){const i=s.indexOf(a),j=s.indexOf(z,i+a.length);assert(i>=0&&j>i&&s.indexOf(a,i+1)<0,a);return s.slice(i,j);}
