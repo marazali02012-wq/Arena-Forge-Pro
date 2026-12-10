@@ -11,12 +11,13 @@ if sha!='c6d1b0db05a27bb5708ed4a031a57b2329aa3764f269d197eafea76148106e2c':
 def probe(rel):
     path=base/rel
     return path if path.is_file() else base/path.name
-checks=[('G04',['node',probe('q06-hit-truth/g04-source-regression.cjs')],{'passed':360,'mutantsRejected':72}),('G02',['node',probe('v319-visual-candidate/g02-phase-trace.cjs')],{'outerLaneEqual':4,'centerLaneDivergence':2}),('G08',['node',probe('g08-edge-death.cjs')],{'cases':810,'changed':12,'unchanged':798}),('G07',['python3',probe('g07_paw_metadata.py')],{'walkingComparisons':1536,'otherComparisons':1856}),('G03',['node',probe('g03-depth-gate.cjs')],{'cases':2160,'positive':32,'mutantsRejected':8})]
+checks=[('G04',['node',probe('q06-hit-truth/g04-source-regression.cjs')],{'passed':360,'mutantsRejected':72}),('G02',['node',probe('v319-visual-candidate/g02-phase-trace.cjs')],{'outerLaneEqual':4,'centerLaneDivergence':2}),('G08',['node',probe('g08-edge-death.cjs')],{'cases':810,'changed':12,'unchanged':798}),('G07',['python3',probe('g07_paw_metadata.py')],{'walkingComparisons':1536,'otherComparisons':1856}),('G03',['node',probe('g03-depth-gate.cjs')],{'cases':2160,'positive':32,'mutantsRejected':8}),('R12',['node',probe('method_r12_pilot.cjs')],{'deltaMinimal':3,'strideComparisons':144,'bridgeEnvelopeChecks':32,'performanceCalls':70000})]
 report={'source_sha256':sha,'scope':'source-only controlled probes; not gameplay, visual, device or release acceptance','checks':[]}
 for name,cmd,expected in checks:
     t=time.monotonic();r=subprocess.run([*map(str,cmd),str(a.html.resolve())],capture_output=True,text=True,timeout=120)
     rows=[json.loads(l) for l in r.stdout.splitlines() if l.startswith('{')];actual=rows[-1] if rows else {}
     ok=r.returncode==0 and all(actual.get(k)==v for k,v in expected.items());report['checks'].append({'name':name,'probe_ok':ok,'seconds':round(time.monotonic()-t,3),'actual':actual,'stderr':r.stderr[-1000:]});print(name,'PASS probe' if ok else 'FAIL probe',flush=True)
+    if name=='R12':report['checks'][-1]['pilot_details']=rows[:-1]
 report['probe_gate_pass']=all(x['probe_ok'] for x in report['checks']);report['visual_gate']='NOT_RUN';report['release_gate']='NOT_APPROVED';report['open_issues']=['G02 divergence reproduced in fixture, original 88/89 unresolved','G08 and G07 candidates not integrated','G03 raster/GL verification outstanding']
 if a.output:
     with a.output.open('x') as f:json.dump(report,f,indent=2)
