@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Arena Forge Pro / recovery development shared playable. Not an app release.
 
-Phase 18: ten verified patches (G01, G12v2, peer hand draw, G18, G10 Gold,
-A08, A09, Q08, A07, A12), supplied A01 V2, then overlapping gold-dome opacity and G06 Frozen Arrow receiver compatibility; restore the pre-Q04 chest reveal, then suppress the redundant living Kule boss shadow, then A02 root-vine target a scoped A01 transition bridge, and reward overlay disposal.
+Phase 19: ten verified patches (G01, G12v2, peer hand draw, G18, G10 Gold,
+A08, A09, Q08, A07, A12), supplied A01 V2, then overlapping gold-dome opacity and G06 Frozen Arrow receiver compatibility; restore the pre-Q04 chest reveal, then suppress the redundant living Kule boss shadow, then A02 root-vine target a scoped A01 transition bridge, reward overlay disposal, and bind the A09 puppet glyph to its actual live pull target only.
 Exact original V320 can be restored from its verified owner-only ZIP. The
-current playable is available to the owner as Arena_Forge_Pro_Gelistirme_Sandik_Temizleme.zip.
+current playable is available to the owner as Arena_Forge_Pro_Gelistirme_A09.zip.
 Neither complete game nor proprietary art is published here. Run with Python 3.11+ and zstd installed:
   python build_current.py exact-v320.html index.html Arena_Forge_Pro_A01_V2_Rebuild.zst
   python build_current.py exact-v320.html rollback-ten.html --ten
@@ -15,6 +15,7 @@ Neither complete game nor proprietary art is published here. Run with Python 3.1
   python build_current.py exact-v320.html rollback-a02.html Arena_Forge_Pro_A01_V2_Rebuild.zst --a02-rollback
   python build_current.py exact-v320.html rollback-a01-bridge.html Arena_Forge_Pro_A01_V2_Rebuild.zst --bridge-rollback
   python build_current.py exact-v320.html rollback-cleanup.html Arena_Forge_Pro_A01_V2_Rebuild.zst --cleanup-rollback
+  python build_current.py exact-v320.html rollback-a09.html Arena_Forge_Pro_A01_V2_Rebuild.zst --a09-rollback
 """
 import base64
 import hashlib
@@ -47,9 +48,12 @@ BRIDGE_ROLLBACK_ZIP_SHA='f2dfd6284a0948834a80bf9b7f93248caa2e8138c4a1a4476f934cf
 BRIDGE='19865bae4dbfaa2938ab7c476e9dae027c40a937164dc224d4afb28c1f81db29'
 BRIDGE_BYTES=86449452
 CLEANUP_ROLLBACK_ZIP_SHA='1eedd523d6f1791119a849f0e04aed2cad05331a2ac6eb48a5d430c77ce46cf5'
-CURRENT='0685df29a213725cb26119a350a96996b7fbd88c83ba122a91f3dd05784b6b29'
-CURRENT_BYTES=86449561
-PRIVATE_ZIP_SHA='620cc595dc506159ddc1855119f9d7b2519b903237d64ceddbc876486058242e'
+CLEANUP='0685df29a213725cb26119a350a96996b7fbd88c83ba122a91f3dd05784b6b29'
+CLEANUP_BYTES=86449561
+CURRENT='b837987d6893b283f7c65cd35db5b783bed51216c685c0e4f23e2e18c54c7c52'
+CURRENT_BYTES=86450635
+A09_ROLLBACK_ZIP_SHA='620cc595dc506159ddc1855119f9d7b2519b903237d64ceddbc876486058242e'
+PRIVATE_ZIP_SHA='d670fb81c5450222eb12ee819aaaa60e094bb1b9f97c50e9352eeae17d2edc82'
 CLEANUP_PATCH=tuple(tuple(x.encode() for x in p) for p in [["  const old=document.getElementById('chestRevealBackdrop');if(old)old.remove();try{af274Beep","  const old=document.getElementById('chestRevealBackdrop');if(old){if(typeof old.afpDismissReveal==='function')old.afpDismissReveal();else old.remove();}try{af274Beep"],["  panel.querySelector('.chestRevealClose').addEventListener('click',close);","  backdrop.afpDismissReveal=close;\n  panel.querySelector('.chestRevealClose').addEventListener('click',close);"]])
 BRIDGE_PATCH=tuple(tuple(x.encode() for x in p) for p in [["candidateAtlas=null, extraPose=null, pawFrame=0) {","candidateAtlas=null, extraPose=null, pawFrame=0, bridge=0) {"],["   else if(type==='afn_gece_yirticisi' && state!=='death' && img.naturalWidth===960 && img.naturalHeight===480) ctx.drawImage(img,col*240,row*240,240,240,-size*.5,0,size,size);","   else if(type==='afn_gece_yirticisi' && state!=='death' && img.naturalWidth===960 && img.naturalHeight===480) {\n     const sx=col*240,sy=row*240;\n     if(bridge>0&&(state==='attack'||state==='skill')){\n       const cut=144, dstCut=size*cut/240, dstSquash=dstCut*(1-bridge);\n       ctx.drawImage(img,sx,sy,240,cut,-size*.5,dstCut-dstSquash,size,dstSquash);\n       ctx.drawImage(img,sx,sy+cut,240,240-cut,-size*.5,dstCut,size,size-dstCut);\n     }else ctx.drawImage(img,sx,sy,240,240,-size*.5,0,size,size);\n   }"],["   const sprite = drawFrame(ctx, type, useSpecial ? 'skill' : state, frame, x, y, px, u.team, alpha, u._afBattleGhostInvalid, u.facingDir,state==='attack'?candidateAtlas:null,extraPose,pawFrame);","   let bridge=0;\n   if(type==='afn_gece_yirticisi'&&!u._afBattleGhost){\n     const entering=state==='attack'||state==='skill';\n     if(entering&&st.a01LastState==='walk')st.a01BridgeAt=now;\n     if(!entering)st.a01BridgeAt=undefined;\n     const d=now-st.a01BridgeAt;\n     if(entering&&d>=0&&d<.096)bridge=.14*(1-d/.096);\n     st.a01LastState=state;\n   }\n   const sprite = drawFrame(ctx, type, useSpecial ? 'skill' : state, frame, x, y, px, u.team, alpha, u._afBattleGhostInvalid, u.facingDir,state==='attack'?candidateAtlas:null,extraPose,pawFrame,bridge);"]])
 A02_PATCH=tuple(tuple(x.encode() for x in p) for p in [["  const t=units.find(v=>v&&v.lane===f.lane&&Math.abs(v.x-f.x0)<.012&&v.hp>0);\n  const pos=f.card==='afn_sicrayan_kocbasi'&&name==='fx_302_ram'?c:(t?af285Pos(t):c);\n  af285FxFrame(name,frame,pos.x,pos.y+2,(pos.px||c.px)*sc,1,f.team==='enemy');","  const rootVines=f.card==='afn_kok_titani'&&name==='fx_vines12';\n  const bound=rootVines&&from===4?afA02VineVictims.get(f):null;\n  if(bound&&(!units.includes(bound)||bound.hp<=0||bound.lane!==f.lane||!(bound._af264RootUntil>elapsed)))return;\n  const t=rootVines?(bound||null):units.find(v=>v&&v.lane===f.lane&&Math.abs(v.x-f.x0)<.012&&v.hp>0);\n  const pos=f.card==='afn_sicrayan_kocbasi'&&name==='fx_302_ram'?c:(t?af285Pos(t):c);\n  af285FxFrame(name,frame,pos.x,pos.y+2,(pos.px||c.px)*sc,1,f.team==='enemy');"],["AF285_DEFS.afn_kok_titani={\n","const afA02VineVictims=new WeakMap();\nAF285_DEFS.afn_kok_titani={\n"],["      if(af264Root(t,1.2))af285LibEmit(u,'fx_vines12',t.x,u.lane,.60,4,11,1.42);","      if(af264Root(t,1.2)){\n        const effect=af285LibEmit(u,'fx_vines12',t.x,u.lane,.60,4,11,1.42);\n        if(effect)afA02VineVictims.set(effect,t);\n      }"]])
@@ -67,6 +71,59 @@ ROLLBACK_ZIP_SHA='c53c9888fbf05f078f48c43150ba3ba07a2856218cc86de843bc54111eb4d1
 TEN_DELTA_SHA='0a82e1d9742b647d1db67418d949b50c41abc6b555ba2ba5589ad2c3973ab6e2'
 TEN_DELTA_B64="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AAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP2/bV0J5R0IXAAAAAEA/V9bV0J7BwJcAAAAAQD9321dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9X1tXQnsHAlwAAAABAP2fbV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9P21dCeUdCFwAAAABAP1fW1dCewcCXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP1fW1dCewcCXAAAAAEA/f9tXQnlHQhcAAAAAQD9X1tXQnsHAlwAAAABAP1/W1dCewcCXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP0fbV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/d+2roT0DgRcAAAAAQD9H21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/V9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP2/rSshvgMBXAAAAAEA/f9tXQnlHQhcAAAAAQD9X1tXQnsHAlwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/7auhPQOBFwAAAABAP1fW1dCewcCXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP2ftq6E9A4EXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAAAQD9/21dCeUdCFwAAAABAP3/bV0J5R0IXAAAAAEA/f9tXQnlHQhcAAAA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"
 
+A09_GLYPH_PATCH=[
+ (b'AF285_DEFS.afn_kirik_kuklaci={',b"""const afA09GlyphCasts=new WeakMap(),afA09GlyphFX=new WeakMap();
+function afA09GlyphLive(f,b){
+  const t=b.t;
+  if(t.hp<=0||t.team===f.team||t.lane!==f.lane||!units.includes(t))return false;
+  if(b.done)return true;
+  const u=b.pull.u;
+  return AF285_PULLS.includes(b.pull)&&units.includes(u)&&u.lane===f.lane&&af285Free(u)&&af285ValidTarget(u,t,.39)&&af285Pushable(t);
+}
+AF285_DEFS.afn_kirik_kuklaci={"""),
+ (b"""    af285PullStart(u,t,.28,(a,b)=>{
+      af285Delay(a,b,.32);
+      af285Effect(a,'ability_burst',b.x,.32,5,.62);
+    },t.x-dir*d);""",b"""    const bond={t,lane:u.lane,done:false,pull:null};
+    if(af285PullStart(u,t,.28,(a,b)=>{
+      af285Delay(a,b,.32);
+      af285Effect(a,'ability_burst',b.x,.32,5,.62);
+      bond.done=true;
+    },t.x-dir*d)){
+      const p=AF285_PULLS[AF285_PULLS.length-1];
+      if(p&&p.u===u&&p.t===t){bond.pull=p;afA09GlyphCasts.set(c,bond);}
+    }"""),
+ (b"""    if(gateAtlas&&!gate)continue;
+    afp298Img(e.s);""",b"""    if(gateAtlas&&!gate)continue;
+    const puppetAtlas=u.heroType==='afn_kirik_kuklaci'&&e.s===28&&when==='impact';
+    const puppet=puppetAtlas&&afA09GlyphCasts.get(c);
+    if(puppetAtlas&&!puppet)continue;
+    afp298Img(e.s);"""),
+ (b"""    if(gate)x=gate.x;
+    if(u.heroType==='af37_buz_elementali'""",b"""    if(gate)x=gate.x;
+    if(puppet)x=puppet.t.x;
+    if(u.heroType==='af37_buz_elementali'"""),
+ (b"""    if(e.at==='body')AFP298_BODYFX.set(u,f);
+  }
+}
+AF285_VFX.sheetfx""",b"""    if(e.at==='body')AFP298_BODYFX.set(u,f);
+    if(puppet)afA09GlyphFX.set(f,puppet);
+  }
+}
+AF285_VFX.sheetfx"""),
+ (b"""  const at = af285At(f.lane, f.x0), px = at.px;
+  const dir = e.an === 'line' ?""",b"""  const bond=f.card==='afn_kirik_kuklaci'&&e.s===28?afA09GlyphFX.get(f):null;
+  if(bond&&!afA09GlyphLive(f,bond))return;
+  const at = af285At(f.lane, bond ? bond.t.x : f.x0), px = at.px;
+  const dir = e.an === 'line' ?"""),
+ (b"""  return af285Fx.filter(f=>f.t0+f.life>elapsed).slice(-24).map(f=>({k:f.k,card:f.card,team:f.team,lane:f.lane,
+    x0:f.x0,x1:Number.isFinite(f.x1)?f.x1:null,t0:f.t0,life:f.life,a:+f.a||0,b:+f.b||0,id:f.id}));""",b"""  return af285Fx.filter(f=>{
+    const bond=afA09GlyphFX.get(f);
+    return f.t0+f.life>elapsed&&(!bond||afA09GlyphLive(f,bond));
+  }).slice(-24).map(f=>({k:f.k,card:f.card,team:f.team,lane:f.lane,
+    x0:afA09GlyphFX.get(f)?.t.x??f.x0,x1:Number.isFinite(f.x1)?f.x1:null,t0:f.t0,life:f.life,a:+f.a||0,b:+f.b||0,id:f.id}));""")
+]
+
 def digest(path):
     with path.open('rb') as file:
         return hashlib.file_digest(file,'sha256').hexdigest()
@@ -78,12 +135,12 @@ def apply(base,delta,target,pinned):
         raise ValueError('Reconstructed HTML SHA256 mismatch')
 
 def main():
-    if not (len(sys.argv)==4 or len(sys.argv)==5 and sys.argv[4] in ('--a01-rollback','--gold-rollback','--chest-rollback','--shadow-rollback','--a02-rollback','--bridge-rollback','--cleanup-rollback') and sys.argv[3]!='--ten'):
+    if not (len(sys.argv)==4 or len(sys.argv)==5 and sys.argv[4] in ('--a01-rollback','--gold-rollback','--chest-rollback','--shadow-rollback','--a02-rollback','--bridge-rollback','--cleanup-rollback','--a09-rollback') and sys.argv[3]!='--ten'):
         sys.exit(__doc__)
     base,output=[pathlib.Path(x).resolve() for x in sys.argv[1:3]]
     a01=sys.argv[3]
     roll=sys.argv[4] if len(sys.argv)==5 else ''
-    target,expected_size=(TEN,TEN_BYTES) if a01=='--ten' else (A01,A01_BYTES) if roll=='--a01-rollback' else (GOLD,GOLD_BYTES) if roll=='--gold-rollback' else (ARROWS,ARROWS_BYTES) if roll=='--chest-rollback' else (CHEST,CHEST_BYTES) if roll=='--shadow-rollback' else (SHADOW,SHADOW_BYTES) if roll=='--a02-rollback' else (A02,A02_BYTES) if roll=='--bridge-rollback' else (BRIDGE,BRIDGE_BYTES) if roll=='--cleanup-rollback' else (CURRENT,CURRENT_BYTES)
+    target,expected_size=(TEN,TEN_BYTES) if a01=='--ten' else (A01,A01_BYTES) if roll=='--a01-rollback' else (GOLD,GOLD_BYTES) if roll=='--gold-rollback' else (ARROWS,ARROWS_BYTES) if roll=='--chest-rollback' else (CHEST,CHEST_BYTES) if roll=='--shadow-rollback' else (SHADOW,SHADOW_BYTES) if roll=='--a02-rollback' else (A02,A02_BYTES) if roll=='--bridge-rollback' else (BRIDGE,BRIDGE_BYTES) if roll=='--cleanup-rollback' else (CLEANUP,CLEANUP_BYTES) if roll=='--a09-rollback' else (CURRENT,CURRENT_BYTES)
     if digest(base)!=STOCK:
         raise ValueError('Wrong exact V320 input')
     with tempfile.TemporaryDirectory(prefix='arena-recovery-') as tmp:
@@ -180,7 +237,7 @@ def main():
                                     built.write_bytes(adapted)
                                     if digest(built)!=BRIDGE:
                                         raise ValueError('Unexpected pre-cleanup after A01 bridge HTML')
-                                    if not roll:
+                                    if roll!='--cleanup-rollback':
                                         raw=adapted
                                         for before,after in CLEANUP_PATCH:
                                             if adapted.count(before)!=1:
@@ -195,6 +252,23 @@ def main():
                                             raise ValueError('Reward cleanup reverse SHA mismatch')
                                         built=root/'cleanup.html'
                                         built.write_bytes(adapted)
+                                        if digest(built)!=CLEANUP:
+                                            raise ValueError('Unexpected A09 exact input')
+                                        if not roll:
+                                            raw=adapted
+                                            for before,after in A09_GLYPH_PATCH:
+                                                if adapted.count(before)!=1:
+                                                    raise ValueError('A09 glyph source anchor changed')
+                                                adapted=adapted.replace(before,after,1)
+                                            prior=adapted
+                                            for before,after in reversed(A09_GLYPH_PATCH):
+                                                if prior.count(after)!=1:
+                                                    raise ValueError('A09 glyph reverse anchor changed')
+                                                prior=prior.replace(after,before,1)
+                                            if prior!=raw:
+                                                raise ValueError('A09 glyph reverse SHA mismatch')
+                                            built=root/'a09.html'
+                                            built.write_bytes(adapted)
         if digest(built)!=target or built.stat().st_size!=expected_size:
             raise ValueError('Canonical output integrity mismatch')
         with built.open('rb') as source,output.open('xb') as sink:
@@ -275,11 +349,10 @@ if __name__=='__main__':
 # Final A01 art/foreground tail-palette, far rear paw, Android and actual
 # WebGL accepted separately later. No AAB/Play/live release.
 
-# Phase 18: two reveal overlay teardown anchors only. On exact 740 runtime:
-# real Basit +75 once; old open artwork identical, no changed timer or econ.
-# Controlled overlay replacement through existing handlers: stock 1..6 live
-# Escape listeners, 5 after close; new always 1, then 0 for Continue,
-# Escape or backdrop and no page errors. Reopen persistence equal each side.
-# Separate daily same-day quality test is not this test.
-# Trace SHA256 7e83eaae028219b93b23bf0b02183a82d0f3554e2b353e9c878ade7a52ba5416.
-# --cleanup-rollback reconstructs canonical 19865bae… including A01.
+# Phase 19: Existing Kırık Kuklacı sheet glyph only. Actual Canvas A/B at
+# 740 ally upper and 800 enemy lower: 10 pairs, 860 equal mechanics steps,
+# 232 false frames to zero, max gap 42.336 to zero CSS px; correct live target
+# even with a decoy, no false glyph on interrupted casts/misses. App effect
+# serializer test local only. Original atlas, ropes, damage, save unchanged.
+# Exact 740 Deluks actual open: old artwork, +350 and 3 prizes once, reload
+# and next slot equal; no errors. Nine-mode, physical/WebGL/live gates open.
