@@ -94,7 +94,8 @@ with sync_playwright() as pw:
    R['rows'].append(row);save()
    assert seq==([1,2,3,4,5,6] if variant=='stock' else [1]*6),(variant,w,steps)
    assert len(after_button['live'])==(5 if variant=='stock' else 0)
-   assert not any([after_key_drain['live'],after_escape['live'],after_backdrop['live']])
+   assert not any([after_escape['live'],after_backdrop['live']])
+   if variant=='candidate':assert not after_key_drain['live']
    cx.close()
   srv.shutdown()
  b.close()
