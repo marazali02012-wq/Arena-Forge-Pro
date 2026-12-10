@@ -2,7 +2,7 @@ name: V317 Dot visual D01 A01 walk ground contact (not release)
 on:
   push:
     branches: ['recovery/v317-full-audit']
-    paths: ['.github/workflows/v317-dot-a01-walk-ground.yml','qa/v317-full-audit/dot-visual-a01/align-ground.py']
+    paths: ['.github/workflows/v317-dot-a01-walk-ground.yml','qa/v317-full-audit/dot-visual-a01/align-ground.py','qa/v317-full-audit/dot-visual-a01/patch-walk.py']
 permissions:
   actions: read
   contents: read
