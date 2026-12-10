@@ -1,0 +1,559 @@
+{
+  "before": "71e7ef104759e3c749576f60c3b3c0d0675f4dffa090b456370d126bb97f6b3b",
+  "after": "aba8dd7c23786ec453d6f9b9aaa46504dd9240e42cd78d2cb9c7ee2c8f6c3a37",
+  "equal_ticks": 9792,
+  "results": {
+    "740-ally-0-af37_cuce_savasci-special": {
+      "hpLoss": 10,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "740-ally-0-af37_kizil_duellocu-special": {
+      "hpLoss": 13,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "740-ally-0-af37_golge_suikastci-normal": {
+      "hpLoss": 94,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 7
+    },
+    "740-ally-0-af37_golge_suikastci-special": {
+      "hpLoss": 25,
+      "newFrames": 11,
+      "cells": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "stealthTicks": 88
+    },
+    "740-ally-0-af37_golge_suikastci-cut": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 88
+    },
+    "740-ally-0-af37_golge_suikastci-stealth": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 136
+    },
+    "740-ally-1-af37_cuce_savasci-special": {
+      "hpLoss": 10,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "740-ally-1-af37_kizil_duellocu-special": {
+      "hpLoss": 13,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "740-ally-1-af37_golge_suikastci-normal": {
+      "hpLoss": 94,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 7
+    },
+    "740-ally-1-af37_golge_suikastci-special": {
+      "hpLoss": 25,
+      "newFrames": 11,
+      "cells": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "stealthTicks": 88
+    },
+    "740-ally-1-af37_golge_suikastci-cut": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 88
+    },
+    "740-ally-1-af37_golge_suikastci-stealth": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 136
+    },
+    "740-ally-2-af37_cuce_savasci-special": {
+      "hpLoss": 10,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "740-ally-2-af37_kizil_duellocu-special": {
+      "hpLoss": 13,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "740-ally-2-af37_golge_suikastci-normal": {
+      "hpLoss": 94,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 7
+    },
+    "740-ally-2-af37_golge_suikastci-special": {
+      "hpLoss": 25,
+      "newFrames": 11,
+      "cells": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "stealthTicks": 88
+    },
+    "740-ally-2-af37_golge_suikastci-cut": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 88
+    },
+    "740-ally-2-af37_golge_suikastci-stealth": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 136
+    },
+    "740-enemy-0-af37_cuce_savasci-special": {
+      "hpLoss": 10,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "740-enemy-0-af37_kizil_duellocu-special": {
+      "hpLoss": 13,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "740-enemy-0-af37_golge_suikastci-normal": {
+      "hpLoss": 94,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 7
+    },
+    "740-enemy-0-af37_golge_suikastci-special": {
+      "hpLoss": 25,
+      "newFrames": 11,
+      "cells": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "stealthTicks": 88
+    },
+    "740-enemy-0-af37_golge_suikastci-cut": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 88
+    },
+    "740-enemy-0-af37_golge_suikastci-stealth": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 136
+    },
+    "740-enemy-1-af37_cuce_savasci-special": {
+      "hpLoss": 10,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "740-enemy-1-af37_kizil_duellocu-special": {
+      "hpLoss": 13,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "740-enemy-1-af37_golge_suikastci-normal": {
+      "hpLoss": 94,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 7
+    },
+    "740-enemy-1-af37_golge_suikastci-special": {
+      "hpLoss": 25,
+      "newFrames": 11,
+      "cells": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "stealthTicks": 88
+    },
+    "740-enemy-1-af37_golge_suikastci-cut": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 88
+    },
+    "740-enemy-1-af37_golge_suikastci-stealth": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 136
+    },
+    "740-enemy-2-af37_cuce_savasci-special": {
+      "hpLoss": 10,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "740-enemy-2-af37_kizil_duellocu-special": {
+      "hpLoss": 13,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "740-enemy-2-af37_golge_suikastci-normal": {
+      "hpLoss": 94,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 7
+    },
+    "740-enemy-2-af37_golge_suikastci-special": {
+      "hpLoss": 25,
+      "newFrames": 11,
+      "cells": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "stealthTicks": 88
+    },
+    "740-enemy-2-af37_golge_suikastci-cut": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 88
+    },
+    "740-enemy-2-af37_golge_suikastci-stealth": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 136
+    },
+    "800-ally-0-af37_cuce_savasci-special": {
+      "hpLoss": 10,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "800-ally-0-af37_kizil_duellocu-special": {
+      "hpLoss": 13,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "800-ally-0-af37_golge_suikastci-normal": {
+      "hpLoss": 94,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 7
+    },
+    "800-ally-0-af37_golge_suikastci-special": {
+      "hpLoss": 25,
+      "newFrames": 11,
+      "cells": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "stealthTicks": 88
+    },
+    "800-ally-0-af37_golge_suikastci-cut": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 88
+    },
+    "800-ally-0-af37_golge_suikastci-stealth": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 136
+    },
+    "800-ally-1-af37_cuce_savasci-special": {
+      "hpLoss": 10,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "800-ally-1-af37_kizil_duellocu-special": {
+      "hpLoss": 13,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "800-ally-1-af37_golge_suikastci-normal": {
+      "hpLoss": 94,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 7
+    },
+    "800-ally-1-af37_golge_suikastci-special": {
+      "hpLoss": 25,
+      "newFrames": 11,
+      "cells": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "stealthTicks": 88
+    },
+    "800-ally-1-af37_golge_suikastci-cut": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 88
+    },
+    "800-ally-1-af37_golge_suikastci-stealth": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 136
+    },
+    "800-ally-2-af37_cuce_savasci-special": {
+      "hpLoss": 10,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "800-ally-2-af37_kizil_duellocu-special": {
+      "hpLoss": 13,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "800-ally-2-af37_golge_suikastci-normal": {
+      "hpLoss": 94,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 7
+    },
+    "800-ally-2-af37_golge_suikastci-special": {
+      "hpLoss": 25,
+      "newFrames": 11,
+      "cells": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "stealthTicks": 88
+    },
+    "800-ally-2-af37_golge_suikastci-cut": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 88
+    },
+    "800-ally-2-af37_golge_suikastci-stealth": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 136
+    },
+    "800-enemy-0-af37_cuce_savasci-special": {
+      "hpLoss": 10,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "800-enemy-0-af37_kizil_duellocu-special": {
+      "hpLoss": 13,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "800-enemy-0-af37_golge_suikastci-normal": {
+      "hpLoss": 94,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 7
+    },
+    "800-enemy-0-af37_golge_suikastci-special": {
+      "hpLoss": 25,
+      "newFrames": 11,
+      "cells": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "stealthTicks": 88
+    },
+    "800-enemy-0-af37_golge_suikastci-cut": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 88
+    },
+    "800-enemy-0-af37_golge_suikastci-stealth": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 136
+    },
+    "800-enemy-1-af37_cuce_savasci-special": {
+      "hpLoss": 10,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "800-enemy-1-af37_kizil_duellocu-special": {
+      "hpLoss": 13,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "800-enemy-1-af37_golge_suikastci-normal": {
+      "hpLoss": 94,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 7
+    },
+    "800-enemy-1-af37_golge_suikastci-special": {
+      "hpLoss": 25,
+      "newFrames": 11,
+      "cells": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "stealthTicks": 88
+    },
+    "800-enemy-1-af37_golge_suikastci-cut": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 88
+    },
+    "800-enemy-1-af37_golge_suikastci-stealth": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 136
+    },
+    "800-enemy-2-af37_cuce_savasci-special": {
+      "hpLoss": 10,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "800-enemy-2-af37_kizil_duellocu-special": {
+      "hpLoss": 13,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 0
+    },
+    "800-enemy-2-af37_golge_suikastci-normal": {
+      "hpLoss": 94,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 7
+    },
+    "800-enemy-2-af37_golge_suikastci-special": {
+      "hpLoss": 25,
+      "newFrames": 11,
+      "cells": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "stealthTicks": 88
+    },
+    "800-enemy-2-af37_golge_suikastci-cut": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 88
+    },
+    "800-enemy-2-af37_golge_suikastci-stealth": {
+      "hpLoss": 0,
+      "newFrames": 0,
+      "cells": [],
+      "stealthTicks": 136
+    }
+  }
+}
