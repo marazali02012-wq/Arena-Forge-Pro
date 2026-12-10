@@ -1,0 +1,198 @@
+{
+  "candidate_sha256": "79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73",
+  "scope": "Local Chromium 740; no live service, physical device, or full nine-mode acceptance",
+  "secret": {
+    "status": "PASS",
+    "start_gate": {
+      "sha256": "79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73",
+      "locked": {
+        "unlocked": false,
+        "openedByAccess": false,
+        "ready": false,
+        "reqs": [
+          {
+            "key": "darkPass",
+            "label": "Karanlık Geçit açık",
+            "cur": 0,
+            "need": 1,
+            "ok": false
+          },
+          {
+            "key": "darkWins",
+            "label": "Karanlık Geçit zaferi",
+            "cur": 0,
+            "need": 3,
+            "ok": false
+          },
+          {
+            "key": "bestFloor",
+            "label": "Doruk Kulesi en iyi kat",
+            "cur": 0,
+            "need": 10,
+            "ok": false
+          }
+        ],
+        "stage": 0,
+        "stages": 3,
+        "clears": 0,
+        "rewardThisWeek": false,
+        "reward": {
+          "credits": 250,
+          "dust": 15,
+          "stages": 3
+        }
+      },
+      "before_unlock": {
+        "unlocked": false,
+        "openedByAccess": false,
+        "ready": true,
+        "reqs": [
+          {
+            "key": "darkPass",
+            "label": "Karanlık Geçit açık",
+            "cur": 1,
+            "need": 1,
+            "ok": true
+          },
+          {
+            "key": "darkWins",
+            "label": "Karanlık Geçit zaferi",
+            "cur": 3,
+            "need": 3,
+            "ok": true
+          },
+          {
+            "key": "bestFloor",
+            "label": "Doruk Kulesi en iyi kat",
+            "cur": 10,
+            "need": 10,
+            "ok": true
+          }
+        ],
+        "stage": 0,
+        "stages": 3,
+        "clears": 0,
+        "rewardThisWeek": false,
+        "reward": {
+          "credits": 250,
+          "dust": 15,
+          "stages": 3
+        }
+      },
+      "after_unlock": {
+        "unlocked": true,
+        "openedByAccess": false,
+        "ready": true,
+        "reqs": [
+          {
+            "key": "darkPass",
+            "label": "Karanlık Geçit açık",
+            "cur": 1,
+            "need": 1,
+            "ok": true
+          },
+          {
+            "key": "darkWins",
+            "label": "Karanlık Geçit zaferi",
+            "cur": 3,
+            "need": 3,
+            "ok": true
+          },
+          {
+            "key": "bestFloor",
+            "label": "Doruk Kulesi en iyi kat",
+            "cur": 10,
+            "need": 10,
+            "ok": true
+          }
+        ],
+        "stage": 0,
+        "stages": 3,
+        "clears": 0,
+        "rewardThisWeek": false,
+        "reward": {
+          "credits": 250,
+          "dust": 15,
+          "stages": 3
+        }
+      }
+    },
+    "engine_terminal": {
+      "v": "win",
+      "mode": "duel",
+      "resultMode": "",
+      "kind": "secret",
+      "sec": 37,
+      "gain": {
+        "cups": 32,
+        "credits": 550,
+        "tp": 125,
+        "dust": 0,
+        "levels": 1
+      },
+      "stats": {
+        "deployed": 9,
+        "kills": 8,
+        "damage": 1295,
+        "towerDamage": 39819,
+        "portalTaken": 0,
+        "spells": 0,
+        "lost": 7
+      }
+    },
+    "stage": [
+      1,
+      2
+    ],
+    "tokens": 1,
+    "cups_delta": 32,
+    "total_credit_delta": 550,
+    "paid_weekly_path_reward": false,
+    "reopen_equal": true,
+    "raw_sha256": "199de00209fa3f9af5174e1aed9054f9ee8fa9fd7bfb0bda480c88f6b71d76e3"
+  },
+  "sky": {
+    "status": "PASS",
+    "engine_terminal": {
+      "v": "win",
+      "mode": "sky",
+      "resultMode": "",
+      "kind": "sky",
+      "sec": 46,
+      "gain": {
+        "cups": 0,
+        "credits": 265,
+        "tp": 100,
+        "dust": 0,
+        "levels": 1
+      },
+      "stats": {
+        "deployed": 11,
+        "kills": 8,
+        "damage": 463,
+        "towerDamage": 39819,
+        "portalTaken": 0,
+        "spells": 0,
+        "lost": 2
+      }
+    },
+    "stage": [
+      1,
+      2
+    ],
+    "stage_bonus": 65,
+    "total_credit_delta": 265,
+    "token_delta": 2,
+    "cups_delta": 0,
+    "reopen_equal": true,
+    "guide_fit": {
+      "x": 85,
+      "y": 24.71875,
+      "right": 655,
+      "bottom": 335.28125,
+      "scrollWidth": 568,
+      "clientWidth": 568
+    },
+    "raw_sha256": "f7be130e6b2653d29df7c2f357d4c0b86ed83ab86cc7a077af63983b9e933643"
+  }
+}
