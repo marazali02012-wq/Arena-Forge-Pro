@@ -28,7 +28,8 @@ window.dotA01=(()=>{
     draw(0);snap('idle',0);
     let firstHit=false,firstHurt=false,special=false;
     for(let i=1;i<=240;i++){
-     enemyClock=eventClock=enemyEnergy=enemyGoldClock=0;tick(last+32);stop();
+     enemyClock=eventClock=enemyEnergy=enemyGoldClock=0;tick(last+40);stop();
+     if(i===1&&elapsed===10)throw Error('A01 fixture: simulation did not advance at 40 ms; '+String(window.__arenaForgeLastTickError||''));
      rows.push({t:elapsed,unit:[u.x,u.hp,u._afHits||0,u._af285S||0],target:[v.x,v.hp],alt:[w.x,w.hp],vis:u._vis?[u._vis.x,u._vis.y,u._vis.top,u._vis.px]:null,p:[allySharedHP,enemySharedHP],e:window.__afLastDrawError||null});
      if([7,15,23,31,39,47,55,63,71,79].includes(i))snap('flow',i);
      if(!firstHit&&u._afHits){firstHit=true;snap('hit',i);}
