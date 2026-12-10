@@ -4,6 +4,7 @@
 
 | Yama | Doğrulanmış commit | Kalan koşul |
 |---|---|---|
+| M07 Toprak Yarıcı: rakipte yanlış yeraltı izi | [d1a2eb5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d1a2eb569d4b7f2098a7fe5b3550532861c43a91) | Birleşik aday, doğal maç, fiziksel Android |
 | M04 Koçbaşı: yanlış arka hedefe sıçrama | [b1f8931](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b1f89310b7af1faf5c9c6c7f0c473c5936b97797) | Birleşik aday, doğal tam maç ve fiziksel Android |
 | M06 Bulut Dalgıcı: isabetli dalışın iniş animasyonu | [323e721](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/323e721afe7c6bc54213770d1c1d5953ca8c46e8) | Birleşik aday, tam maç ve fiziksel Android/WebGL |
 | M01 orta koridor: aynı komutlarda konum farkı | [63f44aa](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/63f44aaa55b5a5fa2be5197ff7bd85c568cf5601) | Birleşik aday regresyonu; eski 88/89 HP ayrı açık |
@@ -54,6 +55,12 @@
 **Görev devri:** 1, 2, 3 ve 6 numaralı işlerin eski ajan oturumu yeni oturumda görünmedi; yeni ajanlar önceki dalı ve aynı kanıtı devraldı. 4 ve 5 mevcut görevde kaldı. Kayıt dalı dışında birleştirme yapılmadı.
 
 ## Oyun yamaları ve birleşik adaylar
+
+### d1a2eb5 · M07 Toprak Yarıcı: rakibe yeraltı hareket izini gösterme
+- **ENTEGRASYONA HAZIR** · İzole çizim yaması · Ajan 4 · 2026-12-10T23:52:32Z · `dot/phase28-systems`.
+- [`d1a2eb569d4b7f2098a7fe5b3550532861c43a91`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d1a2eb569d4b7f2098a7fe5b3550532861c43a91) · `qa/v317-full-audit/phase28-systems/m07-tunnel-render-guard.py`.
+- Kaynak/geri dönüş `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday `8bb4b6bd99c4f34d80fe8e444ffc765e33511a29234ff3bb7750bb4075d93ebd`.
+- 740/800 gerçek kontrollü Canvas, iki takım/üç koridor, 12 eş senaryo/552 eş adım. Rakipte hareketli yeraltı izi 96→0; dostta 96→96. Sabit giriş uyarısı, çıkış ve hasar korunuyor; ekranlar incelendi. Özel kanıt ZIP SHA-256 `b7b0e158b83b225be88979b0a30df98d6c2a791ac9f0e9ee9fed28c6e07cbb93`. Tam doğal maç, fiziksel cihaz ve ortak entegrasyon ayrı.
 
 ### b1f8931 · M04 Koçbaşı: kalkışta ön hedefi doğrula
 - **ENTEGRASYONA HAZIR** · İzole oyun yaması · Ajan 3 · 2026-12-10 23:49:41 UTC · `dot/phase28-combat`.
