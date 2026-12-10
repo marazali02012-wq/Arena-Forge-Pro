@@ -1,0 +1,210 @@
+{
+  "source": "d14bde9285703c804d2bc13d0a172b98a91c107b157fafe464a28e0bcc26cee7",
+  "renderProbe": "876fce3f8a32b1f666a07d6903bc03415659934f4a2d1e99f0a40605deb7252a",
+  "rows": {
+    "740-ally-L1-transition": {
+      "ticks": 160,
+      "filteredCalls": 79,
+      "endHP": [
+        3000,
+        2948
+      ],
+      "endAttackCounts": [
+        2,
+        0
+      ],
+      "engine": {
+        "mode": "2d",
+        "activeGL": false,
+        "gl": false,
+        "glError": "software-webgl-canvas",
+        "rendererKind": "software",
+        "drawCalls": 0,
+        "frames": 0,
+        "fallback2d": 0
+      }
+    },
+    "740-ally-L1-grave": {
+      "ticks": 70,
+      "filteredCalls": 0,
+      "endHP": [
+        0,
+        3000
+      ],
+      "endAttackCounts": [
+        0,
+        1
+      ],
+      "engine": {
+        "mode": "2d",
+        "activeGL": false,
+        "gl": false,
+        "glError": "software-webgl-canvas",
+        "rendererKind": "software",
+        "drawCalls": 0,
+        "frames": 0,
+        "fallback2d": 0
+      }
+    },
+    "740-enemy-L1-transition": {
+      "ticks": 160,
+      "filteredCalls": 79,
+      "endHP": [
+        3000,
+        2948
+      ],
+      "endAttackCounts": [
+        2,
+        0
+      ],
+      "engine": {
+        "mode": "2d",
+        "activeGL": false,
+        "gl": false,
+        "glError": "software-webgl-canvas",
+        "rendererKind": "software",
+        "drawCalls": 0,
+        "frames": 0,
+        "fallback2d": 0
+      }
+    },
+    "740-enemy-L1-grave": {
+      "ticks": 70,
+      "filteredCalls": 0,
+      "endHP": [
+        0,
+        3000
+      ],
+      "endAttackCounts": [
+        0,
+        1
+      ],
+      "engine": {
+        "mode": "2d",
+        "activeGL": false,
+        "gl": false,
+        "glError": "software-webgl-canvas",
+        "rendererKind": "software",
+        "drawCalls": 0,
+        "frames": 0,
+        "fallback2d": 0
+      }
+    },
+    "800-ally-L1-transition": {
+      "ticks": 160,
+      "filteredCalls": 79,
+      "endHP": [
+        3000,
+        2948
+      ],
+      "endAttackCounts": [
+        2,
+        0
+      ],
+      "engine": {
+        "mode": "2d",
+        "activeGL": false,
+        "gl": false,
+        "glError": "software-webgl-canvas",
+        "rendererKind": "software",
+        "drawCalls": 0,
+        "frames": 0,
+        "fallback2d": 0
+      }
+    },
+    "800-ally-L1-grave": {
+      "ticks": 70,
+      "filteredCalls": 0,
+      "endHP": [
+        0,
+        3000
+      ],
+      "endAttackCounts": [
+        0,
+        1
+      ],
+      "engine": {
+        "mode": "2d",
+        "activeGL": false,
+        "gl": false,
+        "glError": "software-webgl-canvas",
+        "rendererKind": "software",
+        "drawCalls": 0,
+        "frames": 0,
+        "fallback2d": 0
+      }
+    },
+    "800-enemy-L1-transition": {
+      "ticks": 160,
+      "filteredCalls": 79,
+      "endHP": [
+        3000,
+        2948
+      ],
+      "endAttackCounts": [
+        2,
+        0
+      ],
+      "engine": {
+        "mode": "2d",
+        "activeGL": false,
+        "gl": false,
+        "glError": "software-webgl-canvas",
+        "rendererKind": "software",
+        "drawCalls": 0,
+        "frames": 0,
+        "fallback2d": 0
+      }
+    },
+    "800-enemy-L1-grave": {
+      "ticks": 70,
+      "filteredCalls": 0,
+      "endHP": [
+        0,
+        3000
+      ],
+      "endAttackCounts": [
+        0,
+        1
+      ],
+      "engine": {
+        "mode": "2d",
+        "activeGL": false,
+        "gl": false,
+        "glError": "software-webgl-canvas",
+        "rendererKind": "software",
+        "drawCalls": 0,
+        "frames": 0,
+        "fallback2d": 0
+      }
+    }
+  },
+  "nativeAttempt": [
+    {
+      "key": "740-ally-L1-transition",
+      "renderer": {
+        "mode": "2d",
+        "activeGL": false,
+        "gl": false,
+        "glError": "software-webgl-canvas",
+        "rendererKind": "software",
+        "drawCalls": 0,
+        "frames": 0,
+        "fallback2d": 0
+      }
+    },
+    {
+      "key": "740-ally-L1-grave",
+      "renderer": {
+        "mode": "2d",
+        "activeGL": false,
+        "gl": false,
+        "glError": "software-webgl-canvas",
+        "rendererKind": "software",
+        "drawCalls": 0,
+        "frames": 0,
+        "fallback2d": 0
+      }
+    }
+  ]
+}

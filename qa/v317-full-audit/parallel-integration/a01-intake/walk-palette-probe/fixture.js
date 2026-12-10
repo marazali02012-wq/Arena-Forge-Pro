@@ -12,7 +12,7 @@ window.qaWolf=(()=>{
  return {
   start(){window.__AFPOnlineContext=null;window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;
    try{startGame('arena');}finally{window.__afVsPass=false;window.__AFPQueueFallbackBypass=false;}
-   stop();window.__AF321_FORCE_2D=true;af321Mode='2d';window.AFNewMinions.preload(ID,true);
+   stop();if(!window.__qaTryGL){window.__AF321_FORCE_2D=true;af321Mode='2d';}window.AFNewMinions.preload(ID,true);
   },
   ready(){draw(0);return window.__AFPBattleSceneArtReady===true;},
   setup(team,lane,kind){
@@ -47,7 +47,7 @@ window.qaWolf=(()=>{
     }
    }
    return {rows,shots};
-  },dims(){return [W,H,canvas.width,canvas.height,af321Mode,AF321.hasGL()]}
+  },diagnostic(){const d=AF321.diag;return{mode:af321Mode,activeGL:AF321.hasGL(),gl:d.gl,glError:d.glError,rendererKind:d.rendererKind,drawCalls:d.drawCalls,frames:d.frames,fallback2d:d.fallback2d}},dims(){return [W,H,canvas.width,canvas.height,af321Mode,AF321.hasGL()]}
  };
 })();
 

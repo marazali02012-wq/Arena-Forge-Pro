@@ -24,15 +24,17 @@ class S(BaseHTTPRequestHandler):
   try:self.wfile.write(doc)
   except BrokenPipeError:pass
 srv=ThreadingHTTPServer(('127.0.0.1',0),S);Thread(target=srv.serve_forever,daemon=True).start();url=f'http://127.0.0.1:{srv.server_port}/'
-result={'sha':sha,'card':'afn_gece_yirticisi','tickMs':16,'runs':[]}
+native_gl=os.getenv('QA_TRY_GL')=='1'
+result={'sha':sha,'card':'afn_gece_yirticisi','tickMs':16,'runs':[],'nativeRequested':native_gl}
 with sync_playwright() as pw:
- b=pw.chromium.launch(executable_path=os.environ['CHROMIUM'],args=['--no-sandbox','--disable-dev-shm-usage'])
- for w in (740,800):
+ b=pw.chromium.launch(executable_path=os.environ['CHROMIUM'],args=['--no-sandbox','--disable-dev-shm-usage']+(['--use-angle=swiftshader','--enable-unsafe-swiftshader'] if native_gl else []))
+ for w in ((740,) if native_gl else (740,800)):
   cx=b.new_context(viewport={'width':w,'height':360},has_touch=True,is_mobile=True)
   cx.route('**/*',lambda r:r.continue_() if r.request.url.startswith(url) else r.abort());cx.add_init_script("localStorage.setItem('afpFtueOffV1','1')")
+  if native_gl:cx.add_init_script('window.__qaTryGL=true')
   p=cx.new_page();errs=[];p.on('pageerror',lambda e:errs.append(str(e)));p.goto(url,wait_until='load',timeout=90000);p.wait_for_function('afp309BootReady===true')
   guest=p.locator('button[data-act=guest]').first;guest.tap();guest.wait_for(state='hidden');p.evaluate('qaWolf.start()');p.wait_for_function('qaWolf.ready()',timeout=35000);p.wait_for_timeout(1500)
-  for team in ('ally','enemy'):
+  for team in (('ally',) if native_gl else ('ally','enemy')):
    for lane in (1,):
     for scen,n in [('transition',160),('grave',70)]:
      key=f'{w}-{team}-L{lane}-{scen}';p.evaluate('a=>qaWolf.setup(...a)',[team,lane,scen]);dims=p.evaluate('qaWolf.dims()')
@@ -41,7 +43,7 @@ with sync_playwright() as pw:
      batch=p.evaluate('a=>qaWolf.batch(...a)',[scen,n,freq,[int(w*.29),max(0,17+lane*47),int(w*.46),162]])
      r=batch['rows']; assert len(r)==n and not any(s['err'] for s in r),(key,[s['err'] for s in r if s['err']])
      for i,raw in batch['shots']:(out/f'{key}-t{i:03}.webp').write_bytes(b64decode(raw.split(',',1)[1]))
-     result['runs'].append({'key':key,'width':w,'dims':dims,'team':team,'lane':lane,'scenario':scen,'steps':r})
+     result['runs'].append({'key':key,'width':w,'dims':dims,'team':team,'lane':lane,'scenario':scen,'steps':r,'renderer':p.evaluate('qaWolf.diagnostic()')})
      print(key,sorted(set((f['state'],f['nativeW']) for s in r for f in s['frames'])),r[-1]['attacks'],r[-1]['hp'],sum(bool(s['stones']) for s in r),flush=True)
      (out/'trace.json').write_text(json.dumps(result,ensure_ascii=False,separators=(',',':')))
   assert not errs,errs;cx.close()
