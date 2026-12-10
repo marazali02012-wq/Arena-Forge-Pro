@@ -53,6 +53,11 @@ Bu dosya ana şartnameyi DEĞİŞTİRMEZ. [Ana liste](https://github.com/marazal
 
 Bu kayıt üretim HTML, oyun dalı çalıştırma paketi, ana dal, canlı servis veya Play’i değiştirmez. V320 bütünleşik minyon kabul sayısı ve sürüm kapısı değişmedi.
 
+### Dörtlü V320 yerel uyum kapısı (test adayı, ürün değil)
+
+- [Ayrı entegrasyon dalı / çalışmış kanıt](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6d4e3042a247715631e07f1d82c8d27dd67608b3). HTML SHA256 866ca6b6d535eb203047b46f1b79b0dc05895fbb500a4e681e266f16ff51f249; G01, G12 V2, ikinci koltuk kart çekme ve G18. Çakışmayan çıpalar, ters dönüş birebir. 740/800 gerçek Canvas: G01 1.320 eşit mekanik adım, G12 128 eşit adım ve 82→0 kesişim, G18 204 yerleşim koordinatı ve 4 gerçek bırakma. Bunlar aynı aday üzerinde ayrı testler; G12 ve G18 aynı kare birlikte açıkken doğrulama ayrıca sürüyor.
+- Karanlık Geçit iki Chromium istemcisi, izole yerel test sunucusu: 87,83 sn doğal maç, 20/20 geçerli kart, 18/19 çekiş, tek fiş her oyuncu, 4/4 yeniden açma, sıfır JS hatası. Canlı hesap/veritabanı, diğer modlar, fiziksel telefon, doğal WebGL veya G02'nin kapanması değil. G03/G15/FBX eklenmedi. Üretim HTML/Play/canlı servis değişmedi.
+
 ## Ana geliştirme listesi — tüm oyun kapsamı
 Bunlar henüz test edilmemiş kapsam maddeleridir; doğrulanmış yeni hata olarak sayılmaz. Orijinal liste sırası ve önceki kullanıcı kararları geçerli.
 - [ ] 01: 59 minyon; hedefleme, gerçek isabet/HP, normal/özel saldırı, yürüyüş, hasar, ölüm, silah/ayak, iki takım üç koridor. M01 açık; G01/G02 önce.
