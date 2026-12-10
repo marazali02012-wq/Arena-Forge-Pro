@@ -137,6 +137,14 @@
 
 ## QA, test, paket aracı ve rapor kayıtları
 
+### fb23a6e · P0 Yankı dört dalga 740×360 doğal zafer
+- **TEST BEKLİYOR** · QA / rapor · Ajan 4 · 2026-12-10 22:58:39 UTC
+- Dal: `dot/phase28-p0-nine-mode-qa`; commit: [`fb23a6e4e7a9b7cbc9ac40b79afe3e3a6239c0ba`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fb23a6e4e7a9b7cbc9ac40b79afe3e3a6239c0ba).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; oyun yaması yok.
+- Test: 740×360 doğal dört dalga; üç Devam, geçişlerde portal canı aynı, 136 sn motor zaferi, +38 kredi/+2 Yankı Özü, aşama 1→2, tek sonuç ve iki açılış. 800 tam maç ayrı kayıtta; cihaz ve WebGL açık.
+- Özel Drive kanıtı: `0e87ecbb999b6aa48c7abd1e5e7de00922ebc6212d0c315f693528ab23b79fe4`.
+- Dosya: `qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-09-ECHO-740.json`.
+
 ### 923ce73 · P0 yerel 1v1 doğal beraberlik sonuç kanıtı
 - **TEST BEKLİYOR** · QA / rapor · Ajan 5 · 2026-12-10 22:56:03 UTC
 - Dal: `dot/phase28-p0-online`; commit: [`923ce738ff27d76b6cbd2cab86012109cb9f6ee8`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/923ce738ff27d76b6cbd2cab86012109cb9f6ee8).
