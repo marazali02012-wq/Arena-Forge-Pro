@@ -1,0 +1,329 @@
+{
+  "stock_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "candidate_sha256": "73a997fb1a114324790cf45c6dbc6a55eb4bb1772a602bd4683f81e679abd07b",
+  "tested_instrumented_sha256": "b2480e6a8e3a89b8b1d35fedf622879f992f27a08b7bd278473ace62c3a0a679",
+  "kind": "candidate",
+  "rotation": 1,
+  "rows": [
+    {
+      "width": 740,
+      "mode": "dark",
+      "boot": {
+        "builds": [
+          "boss.ancient_giant",
+          "boss.lava_dragon",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "playing": false
+      },
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_ucurum_ejderi",
+        "playing": true,
+        "startClock": 0
+      },
+      "prep": {
+        "assetRequested": true,
+        "assetReady": true,
+        "exists": true,
+        "normalized": false,
+        "rig": false,
+        "building": false,
+        "failed": false,
+        "full": [
+          "boss.ancient_giant",
+          "boss.lava_dragon",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "elapsed": 0.6271000000000005
+      },
+      "first": {
+        "key": "afp263:boss_ucurum_ejderi",
+        "ok": true,
+        "textured": true,
+        "images": 1,
+        "authoredIdleCalls": 1,
+        "rig": false,
+        "kind": null,
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 617.7904418751998,
+        "y": 101.65875310042667,
+        "px": 96.96959999999999,
+        "lane": 0,
+        "hp": 118,
+        "norm": false,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.02540000000035,
+        "dispatchMs": 45142.19999999995
+      },
+      "canvas_sha256": "4a922830a74d6c389d90939372601acf1d3051ea424c0126198df8cefd0eb9b8",
+      "actions": [
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 38986
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 36579,
+          "allyPortalHP": 38153
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 36579,
+          "allyPortalHP": 38153
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 33987,
+          "allyPortalHP": 38153
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 31395,
+          "allyPortalHP": 34820
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 26026,
+          "allyPortalHP": 32598
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 19111,
+          "allyPortalHP": 32598
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 15093,
+          "allyPortalHP": 32598
+        }
+      ],
+      "spawn": {
+        "engineTime": 45.008700000000346,
+        "key": "afp263:boss_ucurum_ejderi",
+        "portalHP": 10408,
+        "lane": 0,
+        "hp": 118,
+        "atk": 15,
+        "speed": -0.0775,
+        "period": 1.35,
+        "camera": "duel"
+      },
+      "first_correct": {
+        "key": "afp263:boss_ucurum_ejderi",
+        "ok": true,
+        "textured": true,
+        "images": 1,
+        "authoredIdleCalls": 1,
+        "rig": false,
+        "kind": null,
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 617.7904418751998,
+        "y": 101.65875310042667,
+        "px": 96.96959999999999,
+        "lane": 0,
+        "hp": 118,
+        "norm": false,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.02540000000035,
+        "dispatchMs": 45142.19999999995
+      },
+      "fallback_before_correct_frames": 0,
+      "delay_to_correct_ms": 0.0,
+      "correct_canvas_sha256": "4a922830a74d6c389d90939372601acf1d3051ea424c0126198df8cefd0eb9b8",
+      "first_rig_atlas_sha256": null,
+      "hud_sha256": "aeb72b99e5fcc06884cbdb2cbeba4e728469840b95a4df112e899bbb33831103",
+      "page_errors": [],
+      "spawn_trigger": "scheduled",
+      "first_frame_green": true
+    },
+    {
+      "width": 800,
+      "mode": "dark",
+      "boot": {
+        "builds": [
+          "boss.ancient_giant",
+          "boss.lava_dragon",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "playing": false
+      },
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_ucurum_ejderi",
+        "playing": true,
+        "startClock": 0
+      },
+      "prep": {
+        "assetRequested": true,
+        "assetReady": true,
+        "exists": true,
+        "normalized": false,
+        "rig": false,
+        "building": false,
+        "failed": false,
+        "full": [
+          "boss.ancient_giant",
+          "boss.lava_dragon",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "elapsed": 0.7035000000000001
+      },
+      "first": {
+        "key": "afp263:boss_ucurum_ejderi",
+        "ok": true,
+        "textured": true,
+        "images": 1,
+        "authoredIdleCalls": 1,
+        "rig": false,
+        "kind": null,
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 667.8870584320001,
+        "y": 204.1716786058133,
+        "px": 105.05040000000001,
+        "lane": 2,
+        "hp": 118,
+        "norm": false,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.01840000000028,
+        "dispatchMs": 45134.90000000014
+      },
+      "canvas_sha256": "0296217852a999c60d93073e24bb011561db3e37a4a9a224013c116c281fc506",
+      "actions": [
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 37806,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 35283,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 31094,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 25446,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 17394,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 11100,
+          "allyPortalHP": 36487
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 8601,
+          "allyPortalHP": 33155
+        }
+      ],
+      "spawn": {
+        "engineTime": 45.00180000000028,
+        "key": "afp263:boss_ucurum_ejderi",
+        "portalHP": 6935,
+        "lane": 2,
+        "hp": 118,
+        "atk": 15,
+        "speed": -0.0775,
+        "period": 1.35,
+        "camera": "duel"
+      },
+      "first_correct": {
+        "key": "afp263:boss_ucurum_ejderi",
+        "ok": true,
+        "textured": true,
+        "images": 1,
+        "authoredIdleCalls": 1,
+        "rig": false,
+        "kind": null,
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 667.8870584320001,
+        "y": 204.1716786058133,
+        "px": 105.05040000000001,
+        "lane": 2,
+        "hp": 118,
+        "norm": false,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.01840000000028,
+        "dispatchMs": 45134.90000000014
+      },
+      "fallback_before_correct_frames": 0,
+      "delay_to_correct_ms": 0.0,
+      "correct_canvas_sha256": "0296217852a999c60d93073e24bb011561db3e37a4a9a224013c116c281fc506",
+      "first_rig_atlas_sha256": null,
+      "hud_sha256": "08673d7d40d2a2adbda02c0f4a8b1ff62c656ad3a6ce13c1fce5db207c60da60",
+      "page_errors": [],
+      "spawn_trigger": "scheduled",
+      "first_frame_green": true
+    }
+  ],
+  "complete": true,
+  "browser": "142.0.7444.59",
+  "green": true
+}
