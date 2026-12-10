@@ -1,0 +1,94 @@
+﻿sürüm;saniye;motor_zamanı;birlik_sayısı;birlik_tipleri;görsel_not;çizim_hatası
+before;0;0.105;0;;Savaş sahnesi hazır, HUD ve kartlar görünür.;0
+before;1;1.038;0;;İlk kart oynatılıyor.;0
+before;2;2.104;1;af37_dovus_ustasi;"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+before;3;3.054;1;af37_dovus_ustasi;"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+before;4;4.004;2;"af37_cuce_savasci; af37_dovus_ustasi";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+before;5;5.088;2;"af37_cuce_savasci; af37_dovus_ustasi";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+before;6;6.104;4;"af37_cuce_savasci; af37_dovus_ustasi; af37_kilicli_asker";Rakip birlikler alt koridorda görünür.;0
+before;7;7.121;6;"af37_cuce_savasci; af37_dovus_ustasi; af37_kilicli_asker; af37_orman_okcu";"İlk yakın temas; saldırı ve çağırma efektleri.";0
+before;8;8.204;6;"af37_cuce_savasci; af37_dovus_ustasi; af37_kilicli_asker; af37_orman_okcu";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+before;9;9.038;9;"af37_cuce_savasci; af37_dovus_ustasi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu";Alt koridorda hasar ve buz efekti.;0
+before;10;10.088;7;"af37_cuce_savasci; af37_dovus_ustasi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu";Alt koridorda mezar/çatışma.;0
+before;11;11.087;7;"af37_cuce_savasci; af37_dovus_ustasi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+before;12;12.054;8;"af37_cuce_savasci; af37_dovus_ustasi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu";Sağ portal önünde hasar metinleri ve üst HUD yakınlığı.;0
+before;13;13.104;8;"af37_cuce_savasci; af37_dovus_ustasi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu";Portal önünde yoğun metinler.;0
+before;14;14.071;8;"af37_cuce_savasci; af37_dovus_ustasi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; mage";Orta koridorda yeni birlik, alt koridorda mezar.;0
+before;15;15.054;7;"af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; mage";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+before;16;16.087;7;"af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; mage";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+before;17;17.037;6;"af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; mage";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+before;18;18.121;7;"af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; mage";Sol portal önünde efekt ve hasar.;0
+before;19;19.07;8;"af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; afn_alize_bicakli; mage";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+before;20;20.02;8;"af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; afn_alize_bicakli; mage";Sağ portalda mor büyü efekti.;0
+before;21;21.004;7;"af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; afn_alize_bicakli; mage";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+before;22;22.004;7;"af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; afn_alize_bicakli; mage";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+before;23;23.087;7;"af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; afn_alize_bicakli; mage";Orta koridorda mezar.;0
+before;24;24.054;7;"af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; afn_alize_bicakli; mage";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+before;25;25.037;7;"af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; afn_alize_bicakli; mage";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+before;26;26.02;7;"af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; afn_alize_bicakli; mage";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+before;27;27.003;8;"af37_buz_muhafizi; af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; afn_alize_bicakli; mage";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+before;28;28.07;9;"af37_buz_muhafizi; af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; afn_alize_bicakli; afn_donuk_mizrakci; mage";Sağ üst portalda yoğun çatışma.;0
+before;29;29.053;8;"af37_buz_muhafizi; af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; afn_alize_bicakli; afn_donuk_mizrakci";Mavi kubbe minyonu örtüyor.;0
+before;30;30.003;8;"af37_buz_muhafizi; af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; afn_alize_bicakli; afn_donuk_mizrakci";Kalkan gövdeyi kapatıyor.;0
+before;31;31.02;8;"af37_buz_muhafizi; af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; afn_alize_bicakli; afn_donuk_mizrakci";Kalkan gövdeyi kapatıyor.;0
+before;32;32.103;7;"af37_buz_muhafizi; af37_iskelet_savasci; af37_kilicli_asker; afn_alize_bicakli; afn_donuk_mizrakci";Kalkan ve buz saldırısı aynı alanda.;0
+before;33;33.053;10;"af37_buz_muhafizi; af37_iskelet_savasci; af37_kilicli_asker; af37_zehirci; afn_alize_bicakli; afn_donuk_mizrakci";Kalkan/hasar efektleri ve portal yoğunluğu.;0
+before;34;34.12;10;"af37_buz_muhafizi; af37_iskelet_savasci; af37_kilicli_asker; af37_zehirci; afn_alize_bicakli; afn_donuk_mizrakci";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+before;35;35.07;9;"af37_buz_muhafizi; af37_iskelet_savasci; af37_kilicli_asker; af37_zehirci; afn_alize_bicakli; afn_donuk_mizrakci";Sağ portal önünde birlikler ve hasar.;0
+after;0;0.111;0;;Savaş sahnesi hazır.;0
+after;1;1.027;0;;Üst koridorda ilk çağırma.;0
+after;2;2.077;3;af37_iskelet_savasci;"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;3;3.06;4;"af37_cuce_savasci; af37_iskelet_savasci";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;4;4.027;4;"af37_cuce_savasci; af37_iskelet_savasci";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;5;5.094;4;"af37_cuce_savasci; af37_iskelet_savasci";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;6;6.094;6;"af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker";Alt koridorda rakip birlikler.;0
+after;7;7.027;7;"af37_cuce_savasci; af37_dovus_ustasi; af37_iskelet_savasci; af37_kilicli_asker";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;8;8.094;7;"af37_cuce_savasci; af37_dovus_ustasi; af37_iskelet_savasci; af37_kilicli_asker";Alt koridor çatışması ve hasar.;0
+after;9;9.043;7;"af37_cuce_savasci; af37_dovus_ustasi; af37_iskelet_savasci; af37_kilicli_asker";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;10;10.06;6;"af37_cuce_savasci; af37_dovus_ustasi; af37_iskelet_savasci; af37_kilicli_asker";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;11;11.11;9;"af37_cuce_savasci; af37_dovus_ustasi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;12;12.077;11;"af37_cuce_savasci; af37_dovus_ustasi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;13;13.043;10;"af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; guardian";Alt koridorda mezar beliriyor.;0
+after;14;14.027;9;"af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;15;15.11;9;"af37_cuce_savasci; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;16;16.043;10;"af37_cuce_savasci; af37_isik_sifacisi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;17;17.126;8;"af37_cuce_savasci; af37_isik_sifacisi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;18;18.11;7;"af37_cuce_savasci; af37_isik_sifacisi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;19;19.126;8;"af37_cuce_savasci; af37_isik_sifacisi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;20;20.06;10;"af37_cuce_savasci; af37_isik_sifacisi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; guardian";"İki portalda hasar yazıları; metin konumları ayrılmış.";0
+after;21;21.026;10;"af37_cuce_savasci; af37_isik_sifacisi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;22;22.11;9;"af37_cuce_savasci; af37_isik_sifacisi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;23;23.06;9;"af37_cuce_savasci; af37_isik_sifacisi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;24;24.126;10;"af37_cuce_savasci; af37_isik_sifacisi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; afn_donuk_mizrakci; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;25;25.126;10;"af37_cuce_savasci; af37_isik_sifacisi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; afn_donuk_mizrakci; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;26;26.026;10;"af37_cuce_savasci; af37_isik_sifacisi; af37_iskelet_savasci; af37_kilicli_asker; af37_orman_okcu; afn_donuk_mizrakci; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;27;27.009;10;"af37_buz_muhafizi; af37_cuce_savasci; af37_isik_sifacisi; af37_kilicli_asker; af37_orman_okcu; afn_donuk_mizrakci; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;28;28.076;10;"af37_buz_muhafizi; af37_cuce_savasci; af37_isik_sifacisi; af37_kilicli_asker; af37_orman_okcu; afn_donuk_mizrakci; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;29;29.009;9;"af37_buz_muhafizi; af37_cuce_savasci; af37_isik_sifacisi; af37_kilicli_asker; af37_orman_okcu; afn_donuk_mizrakci; guardian";Sağ portalda kubbe ve çatışma.;0
+after;30;30.126;10;"af37_buz_muhafizi; af37_cuce_savasci; af37_isik_sifacisi; af37_kilicli_asker; af37_orman_okcu; afn_alize_bicakli; afn_donuk_mizrakci; guardian";Kalkan arkasında gövde daha okunur.;0
+after;31;31.042;10;"af37_buz_muhafizi; af37_cuce_savasci; af37_isik_sifacisi; af37_kilicli_asker; af37_orman_okcu; afn_alize_bicakli; afn_donuk_mizrakci; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;32;32.109;9;"af37_buz_muhafizi; af37_cuce_savasci; af37_isik_sifacisi; af37_kilicli_asker; afn_alize_bicakli; afn_donuk_mizrakci; guardian";Sağ portalda kalkan ve saldırı.;0
+after;33;33.059;10;"af37_buz_muhafizi; af37_cuce_savasci; af37_isik_sifacisi; af37_kilicli_asker; af37_samuray; afn_alize_bicakli; afn_donuk_mizrakci; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;34;34.042;12;"af37_buz_muhafizi; af37_cuce_savasci; af37_isik_sifacisi; af37_kilicli_asker; af37_samuray; afn_alize_bicakli; afn_donuk_mizrakci; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;35;35.092;12;"af37_buz_muhafizi; af37_cuce_savasci; af37_isik_sifacisi; af37_kilicli_asker; af37_samuray; afn_alize_bicakli; afn_donuk_mizrakci; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;36;36.126;12;"af37_buz_muhafizi; af37_cuce_savasci; af37_isik_sifacisi; af37_kilicli_asker; af37_samuray; afn_alize_bicakli; afn_donuk_mizrakci; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;37;37.126;11;"af37_buz_muhafizi; af37_isik_sifacisi; af37_kilicli_asker; af37_samuray; afn_alize_bicakli; afn_donuk_mizrakci; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;38;38.076;11;"af37_buz_muhafizi; af37_dovus_ustasi; af37_isik_sifacisi; af37_kilicli_asker; af37_samuray; afn_alize_bicakli; guardian";"Kalkan yoğunluğu sürüyor; diğer efektler ayrıca denetlenmeli.";0
+after;39;39.042;11;"af37_buz_muhafizi; af37_dovus_ustasi; af37_isik_sifacisi; af37_kilicli_asker; af37_samuray; afn_alize_bicakli; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;40;40.009;11;"af37_buz_muhafizi; af37_dovus_ustasi; af37_isik_sifacisi; af37_kilicli_asker; af37_samuray; afn_alize_bicakli; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;41;41.109;13;"af37_buz_muhafizi; af37_dovus_ustasi; af37_isik_sifacisi; af37_kilicli_asker; af37_samuray; afn_alize_bicakli; afn_toprak_yarici; guardian; mage";Büyük toprak birliği solda beliriyor.;0
+after;42;42.075;12;"af37_buz_muhafizi; af37_dovus_ustasi; af37_isik_sifacisi; af37_kilicli_asker; af37_samuray; afn_toprak_yarici; guardian; mage";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;43;43.009;12;"af37_buz_muhafizi; af37_dovus_ustasi; af37_isik_sifacisi; af37_kilicli_asker; af37_samuray; afn_toprak_yarici; guardian; mage";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;44;44.092;12;"af37_buz_muhafizi; af37_dovus_ustasi; af37_isik_sifacisi; af37_kilicli_asker; af37_samuray; afn_toprak_yarici; guardian; mage";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;45;45.059;11;"af37_buz_muhafizi; af37_dovus_ustasi; af37_isik_sifacisi; af37_kilicli_asker; af37_samuray; afn_toprak_yarici; guardian; mage";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;46;46.059;11;"af37_buz_muhafizi; af37_dovus_ustasi; af37_kilicli_asker; af37_samuray; af37_zehirci; afn_toprak_yarici; guardian; mage";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;47;47.109;10;"af37_buz_muhafizi; af37_kilicli_asker; af37_samuray; af37_zehirci; afn_toprak_yarici; guardian; mage";"Üst sağda kalkan; minyon gövdesi okunuyor.";0
+after;48;48.059;12;"af37_arbaletci; af37_buz_muhafizi; af37_kilicli_asker; af37_samuray; af37_zehirci; afn_toprak_yarici; guardian; mage";Kalkan ve portal yakınındaki yoğun efektler.;0
+after;49;49.042;11;"af37_arbaletci; af37_buz_muhafizi; af37_kilicli_asker; af37_samuray; af37_zehirci; afn_toprak_yarici; guardian; mage";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;50;50.059;9;"af37_buz_muhafizi; af37_kilicli_asker; af37_samuray; af37_zehirci; afn_toprak_yarici; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;51;51.092;12;"af37_buz_muhafizi; af37_iskelet_savasci; af37_kilicli_asker; af37_samuray; af37_zehirci; afn_toprak_yarici; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;52;52.042;11;"af37_buz_muhafizi; af37_iskelet_savasci; af37_kilicli_asker; af37_samuray; af37_zehirci; afn_toprak_yarici; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;53;53.008;11;"af37_buz_muhafizi; af37_iskelet_savasci; af37_kilicli_asker; af37_samuray; af37_zehirci; afn_alize_bicakli; afn_toprak_yarici; guardian";"TOPRAK ÇIKIŞI başlığı üst HUD yakınında; son ek düzeltme sebebi.";0
+after;54;54.075;12;"af37_buz_muhafizi; af37_iskelet_savasci; af37_kilicli_asker; af37_samuray; af37_zehirci; afn_alize_bicakli; afn_toprak_yarici; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;55;55.108;10;"af37_buz_muhafizi; af37_kilicli_asker; af37_zehirci; afn_alize_bicakli; afn_toprak_yarici; guardian";"Görsel örnek incelendi; bu kare için ayrı bir kesin hata kaydı yok.";0
+after;56;56.075;10;"af37_buz_muhafizi; af37_kilicli_asker; af37_zehirci; afn_alize_bicakli; afn_toprak_yarici; guardian";"Son savaş örneği; sonraki kontrolde playing=false.";0
