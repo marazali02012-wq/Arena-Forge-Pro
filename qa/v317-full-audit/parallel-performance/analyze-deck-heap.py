@@ -12,20 +12,29 @@ N=len(n)//nf;E=len(ed)//ef
 heads=array('i',[-1])*N
 nxt=array('i',[-1])*E
 owners=array('i',[-1])*E
-marks=[]
+marks=[]; starts=[]
 e=0
 for i in range(N):
+ starts.append(e)
  for _ in range(n[nf*i+4]):
   j=ed[e*ef+2]//nf;typ=et[ed[e*ef]];key=ed[e*ef+1]
   if typ=='property' and st[key]=='__qaRetentionID':
-   label=st[n[j*nf+1]]
-   if label.startswith('qaRetainerDeckMenu__'):marks.append((label,i))
+   marks.append((j,i))
   if typ!='weak':
    nxt[e]=heads[j];heads[j]=e;owners[e]=i
   e+=1
 assert e==E
+def text(j):
+ v=st[n[j*nf+1]]
+ if nt[n[j*nf]]!='concatenated string':return v
+ ret=''
+ for e in range(starts[j],starts[j]+n[j*nf+4]):
+  key=st[ed[e*ef+1]]
+  if key in ('first','second'):ret+=text(ed[e*ef+2]//nf)
+ return ret
+marks=[(text(j),i) for j,i in marks if text(j).startswith('qaRetainerDeckMenu__')]
 def label(i):
- return f"{nt[n[nf*i]]} {st[n[nf*i+1]]}"
+ return f"{nt[n[nf*i]]} {st[n[nf*i+1]][:220]}"
 def edge(e):
  typ=et[ed[e*ef]];raw=ed[e*ef+1]
  return typ+':'+(str(raw) if typ in ('element','hidden') else st[raw])
