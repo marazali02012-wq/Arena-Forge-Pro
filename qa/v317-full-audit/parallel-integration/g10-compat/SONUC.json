@@ -1,0 +1,54 @@
+{
+  "base": "866ca6b6d535eb203047b46f1b79b0dc05895fbb500a4e681e266f16ff51f249",
+  "candidate": "ed401c7e97d961a3d06ed666ba5b04f214c0d213b8aa50044f367fff576e906e",
+  "cases": {
+    "740-ally-stock": {
+      "ticks": 80,
+      "burstCalls": 7,
+      "peakAlphaBefore": 1,
+      "peakAlphaAfter": 0.43
+    },
+    "740-ally-lethal": {
+      "ticks": 80,
+      "burstCalls": 0,
+      "peakAlphaBefore": null,
+      "peakAlphaAfter": null
+    },
+    "740-enemy-stock": {
+      "ticks": 80,
+      "burstCalls": 7,
+      "peakAlphaBefore": 1,
+      "peakAlphaAfter": 0.43
+    },
+    "740-enemy-lethal": {
+      "ticks": 80,
+      "burstCalls": 0,
+      "peakAlphaBefore": null,
+      "peakAlphaAfter": null
+    },
+    "800-ally-stock": {
+      "ticks": 80,
+      "burstCalls": 7,
+      "peakAlphaBefore": 1,
+      "peakAlphaAfter": 0.43
+    },
+    "800-ally-lethal": {
+      "ticks": 80,
+      "burstCalls": 0,
+      "peakAlphaBefore": null,
+      "peakAlphaAfter": null
+    },
+    "800-enemy-stock": {
+      "ticks": 80,
+      "burstCalls": 7,
+      "peakAlphaBefore": 1,
+      "peakAlphaAfter": 0.43
+    },
+    "800-enemy-lethal": {
+      "ticks": 80,
+      "burstCalls": 0,
+      "peakAlphaBefore": null,
+      "peakAlphaAfter": null
+    }
+  }
+}
