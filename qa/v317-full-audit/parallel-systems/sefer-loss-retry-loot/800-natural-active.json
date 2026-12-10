@@ -1,0 +1,442 @@
+{
+  "sha256": "3431e70d77d682509dd8bb276f784a2d243b0be80d29bb82c6e909ff7d6e5b63",
+  "width": 800,
+  "errors": [],
+  "before": {
+    "sky": {
+      "level": 1,
+      "history": []
+    },
+    "story": {
+      "level": 1,
+      "active": 0,
+      "history": null
+    },
+    "lastMode": null,
+    "run": null,
+    "playing": false,
+    "mode": "arena",
+    "credits": 250,
+    "cups": 0,
+    "book": {
+      "items": [],
+      "claimed": false,
+      "shards": 0
+    },
+    "ledger": {
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [],
+      "definition": {
+        "name": "Hikâye Sayfası",
+        "icon": "📜",
+        "win": 1,
+        "rule": "Sefer aşaması başına +1 Hikâye Sayfası; her 10. aşamada +5 sayfa.",
+        "stageEvery": 10,
+        "bonus": 5
+      }
+    }
+  },
+  "loss": {
+    "state": {
+      "sky": {
+        "level": 1,
+        "history": []
+      },
+      "story": {
+        "level": 1,
+        "active": 0,
+        "history": [
+          {
+            "level": 1,
+            "result": "loss",
+            "at": 1796889537183
+          }
+        ]
+      },
+      "lastMode": null,
+      "run": null,
+      "playing": false,
+      "mode": "campaign",
+      "credits": 290,
+      "cups": 0,
+      "book": {
+        "items": [],
+        "claimed": false,
+        "shards": 0
+      },
+      "ledger": {
+        "wins": 0,
+        "losses": 1,
+        "draws": 0,
+        "tokens": 0,
+        "streak": 0,
+        "best": 0,
+        "history": [
+          {
+            "at": 1796889537266,
+            "result": "loss",
+            "stage": 1,
+            "tokens": 0,
+            "bonus": 0
+          }
+        ],
+        "lastResult": "loss",
+        "lastStage": 1,
+        "lastTokens": 0,
+        "definition": {
+          "name": "Hikâye Sayfası",
+          "icon": "📜",
+          "win": 1,
+          "rule": "Sefer aşaması başına +1 Hikâye Sayfası; her 10. aşamada +5 sayfa.",
+          "stageEvery": 10,
+          "bonus": 5
+        }
+      }
+    },
+    "drags": 1,
+    "result": {
+      "v": "loss",
+      "mode": "campaign",
+      "resultMode": "",
+      "kind": "campaign",
+      "sec": 45,
+      "gain": {
+        "cups": 0,
+        "credits": 40,
+        "tp": 35,
+        "dust": 0,
+        "levels": 0
+      },
+      "stats": {
+        "deployed": 1,
+        "kills": 1,
+        "damage": 143,
+        "towerDamage": 29155,
+        "portalTaken": 39819,
+        "spells": 0,
+        "lost": 2
+      }
+    }
+  },
+  "retryLabel": "TEKRAR DENE",
+  "retryStart": {
+    "sky": {
+      "level": 1,
+      "history": []
+    },
+    "story": {
+      "level": 1,
+      "active": 1,
+      "history": [
+        {
+          "level": 1,
+          "result": "loss",
+          "at": 1796889537183
+        }
+      ]
+    },
+    "lastMode": null,
+    "run": null,
+    "playing": true,
+    "mode": "campaign",
+    "credits": 290,
+    "cups": 0,
+    "book": {
+      "items": [],
+      "claimed": false,
+      "shards": 0
+    },
+    "ledger": {
+      "wins": 0,
+      "losses": 1,
+      "draws": 0,
+      "tokens": 0,
+      "streak": 0,
+      "best": 0,
+      "history": [
+        {
+          "at": 1796889537266,
+          "result": "loss",
+          "stage": 1,
+          "tokens": 0,
+          "bonus": 0
+        }
+      ],
+      "lastResult": "loss",
+      "lastStage": 1,
+      "lastTokens": 0,
+      "definition": {
+        "name": "Hikâye Sayfası",
+        "icon": "📜",
+        "win": 1,
+        "rule": "Sefer aşaması başına +1 Hikâye Sayfası; her 10. aşamada +5 sayfa.",
+        "stageEvery": 10,
+        "bonus": 5
+      }
+    }
+  },
+  "win": {
+    "state": {
+      "sky": {
+        "level": 1,
+        "history": []
+      },
+      "story": {
+        "level": 2,
+        "active": 0,
+        "history": [
+          {
+            "level": 1,
+            "result": "win",
+            "at": 1796889560240
+          },
+          {
+            "level": 1,
+            "result": "loss",
+            "at": 1796889537183
+          }
+        ]
+      },
+      "lastMode": null,
+      "run": null,
+      "playing": false,
+      "mode": "campaign",
+      "credits": 572,
+      "cups": 0,
+      "book": {
+        "items": [
+          {
+            "id": "H1",
+            "hero": "ruul",
+            "slot": "main",
+            "rar": "common",
+            "lv": 1,
+            "src": "storybook:1"
+          }
+        ],
+        "claimed": true,
+        "shards": 2
+      },
+      "ledger": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "tokens": 1,
+        "streak": 1,
+        "best": 1,
+        "history": [
+          {
+            "at": 1796889560284,
+            "result": "win",
+            "stage": 1,
+            "tokens": 1,
+            "bonus": 0
+          },
+          {
+            "at": 1796889537266,
+            "result": "loss",
+            "stage": 1,
+            "tokens": 0,
+            "bonus": 0
+          }
+        ],
+        "lastResult": "win",
+        "lastStage": 1,
+        "lastTokens": 1,
+        "definition": {
+          "name": "Hikâye Sayfası",
+          "icon": "📜",
+          "win": 1,
+          "rule": "Sefer aşaması başına +1 Hikâye Sayfası; her 10. aşamada +5 sayfa.",
+          "stageEvery": 10,
+          "bonus": 5
+        }
+      }
+    },
+    "drags": 5,
+    "result": {
+      "v": "win",
+      "mode": "campaign",
+      "resultMode": "",
+      "kind": "campaign",
+      "sec": 22,
+      "gain": {
+        "cups": 0,
+        "credits": 282,
+        "tp": 100,
+        "dust": 0,
+        "levels": 1
+      },
+      "stats": {
+        "deployed": 5,
+        "kills": 2,
+        "damage": 191,
+        "towerDamage": 39819,
+        "portalTaken": 0,
+        "spells": 0,
+        "lost": 0
+      }
+    }
+  },
+  "reopened": [
+    {
+      "sky": {
+        "level": 1,
+        "history": []
+      },
+      "story": {
+        "level": 2,
+        "active": 0,
+        "history": [
+          {
+            "level": 1,
+            "result": "win",
+            "at": 1796889560240
+          },
+          {
+            "level": 1,
+            "result": "loss",
+            "at": 1796889537183
+          }
+        ]
+      },
+      "lastMode": null,
+      "run": null,
+      "playing": false,
+      "mode": "arena",
+      "credits": 572,
+      "cups": 0,
+      "book": {
+        "items": [
+          {
+            "id": "H1",
+            "hero": "ruul",
+            "slot": "main",
+            "rar": "common",
+            "lv": 1,
+            "src": "storybook:1"
+          }
+        ],
+        "claimed": true,
+        "shards": 2
+      },
+      "ledger": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "tokens": 1,
+        "streak": 1,
+        "best": 1,
+        "history": [
+          {
+            "at": 1796889560284,
+            "result": "win",
+            "stage": 1,
+            "tokens": 1,
+            "bonus": 0
+          },
+          {
+            "at": 1796889537266,
+            "result": "loss",
+            "stage": 1,
+            "tokens": 0,
+            "bonus": 0
+          }
+        ],
+        "lastResult": "win",
+        "lastStage": 1,
+        "lastTokens": 1,
+        "definition": {
+          "name": "Hikâye Sayfası",
+          "icon": "📜",
+          "win": 1,
+          "rule": "Sefer aşaması başına +1 Hikâye Sayfası; her 10. aşamada +5 sayfa.",
+          "stageEvery": 10,
+          "bonus": 5
+        }
+      }
+    },
+    {
+      "sky": {
+        "level": 1,
+        "history": []
+      },
+      "story": {
+        "level": 2,
+        "active": 0,
+        "history": [
+          {
+            "level": 1,
+            "result": "win",
+            "at": 1796889560240
+          },
+          {
+            "level": 1,
+            "result": "loss",
+            "at": 1796889537183
+          }
+        ]
+      },
+      "lastMode": null,
+      "run": null,
+      "playing": false,
+      "mode": "arena",
+      "credits": 572,
+      "cups": 0,
+      "book": {
+        "items": [
+          {
+            "id": "H1",
+            "hero": "ruul",
+            "slot": "main",
+            "rar": "common",
+            "lv": 1,
+            "src": "storybook:1"
+          }
+        ],
+        "claimed": true,
+        "shards": 2
+      },
+      "ledger": {
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "tokens": 1,
+        "streak": 1,
+        "best": 1,
+        "history": [
+          {
+            "at": 1796889560284,
+            "result": "win",
+            "stage": 1,
+            "tokens": 1,
+            "bonus": 0
+          },
+          {
+            "at": 1796889537266,
+            "result": "loss",
+            "stage": 1,
+            "tokens": 0,
+            "bonus": 0
+          }
+        ],
+        "lastResult": "win",
+        "lastStage": 1,
+        "lastTokens": 1,
+        "definition": {
+          "name": "Hikâye Sayfası",
+          "icon": "📜",
+          "win": 1,
+          "rule": "Sefer aşaması başına +1 Hikâye Sayfası; her 10. aşamada +5 sayfa.",
+          "stageEvery": 10,
+          "bonus": 5
+        }
+      }
+    }
+  ]
+}

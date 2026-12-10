@@ -1,0 +1,2 @@
+campaign 1 {'v': 'loss', 'mode': 'campaign', 'resultMode': '', 'kind': 'campaign', 'sec': 45, 'gain': {'cups': 0, 'credits': 40, 'tp': 35, 'dust': 0, 'levels': 0}, 'stats': {'deployed': 1, 'kills': 1, 'damage': 143, 'towerDamage': 29155, 'portalTaken': 39819, 'spells': 0, 'lost': 2}}
+campaign 2 {'v': 'win', 'mode': 'campaign', 'resultMode': '', 'kind': 'campaign', 'sec': 22, 'gain': {'cups': 0, 'credits': 282, 'tp': 100, 'dust': 0, 'levels': 1}, 'stats': {'deployed': 5, 'kills': 2, 'damage': 191, 'towerDamage': 39819, 'portalTaken': 0, 'spells': 0, 'lost': 0}}
