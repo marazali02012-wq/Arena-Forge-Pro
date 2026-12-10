@@ -1,0 +1,9 @@
+# A14 İskelet Kalkanlı — aktif kalkan ve görsel tutuş
+84 yerel gerçek Canvas savaş senaryosu, 13.860 oyun adımı ve 13.860 pose gözlemi; exact 3e2aed20a61e7880b29fc126fbcddd3564f0d23cc95be18b99d441dfc7fb749c. 740×360 ve 800×360, iki takım, üç koridor, yedi senaryo. Kaynak/varlık değişmedi. Bu, kontrollü maç senaryolarıdır; canlı eşleşme veya fiziksel cihaz değildir.
+
+- 12 normalde ilk gerçek vuruş 45 HP, kalkan yok; normalde 864 grip matrisi gözlemlendi. 12 yetenekte yalnız oyuncunun kendisi +220 (1000 max HP'nin %22'si), 2.8 saniye; 216 etkin grip örneği. Düşmandan gerçek hasar yoluna verilmiş 1 puan HP'ye geçmedi, 220→219 kalkan; kalkan zamanında temizlendi. Yan/diğer koridor, yanlış takım ve portal ölçümleri değişmedi.
+- Hazırlıkta hedef koridordan ayrılınca veya büyü kesilince gerçek alan açılmadı. Arkadaki ve .196 mesafedeki ilk aday da başlatmadı. Cast başladıktan sonra ayrılan hedef durumu: 12/12 kendi gerçek kalkanını alır, yeni geçerli rakip yok. Motor teyidi cast başında yapar, impact anında tekrar yapmaz. Bu kendi üstüne atılan ve zaten başlayan kalkanın mevcut kuralı; ürün kararı olmadan hata veya düzeltme değil.
+- Sağ ön kol–kalkan pivot projeksiyonu en çok 0 CSS px, sol ön kol–kılıç en çok 0.496 CSS px. Aktif rig matrisinden ölçülmüş vekil bağlantı, skin piksellerinin bağımsız katmanla sağlam kavraması anlamına gelmez.
+- Bağımsız Visual: 740 dost ve 800 rakipte fiziksel koyu kalkan ile açık mavi yetenek ayrılıyor. Emilim anındaki ikinci altıgen kask ve fiziksel kalkanı kısmen kapatıyor. Normal isabette küçük sol kılıç/el tutuşu boyut ve rakip üst üste gelmesi yüzünden seçilmiyor. Bu görsel kalite işi açık, yapılan testte daha kuvvetli efekt veya keyfî piksel/yer değiştirme yok. WebGL ve fiziksel cihaz ayrıca açık.
+
+Kanıt ZIP içeriği: bütün trace ve doğrulayıcı sonucu, aynı pozların iki ebatta seçilmiş gerçek tam ekranları, tekrar komutları. Geri alma yok: aday oyun kodu değişmedi.
