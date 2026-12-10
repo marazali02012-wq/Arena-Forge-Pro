@@ -1,0 +1,148 @@
+{
+  "candidate_sha256": "a3fb7defeb4084006684f3438ce3f964bbcb7a198d4ac1b878b8c68de7b5c2e0",
+  "prior_sha256": "dc9d0b224eb436cb062794b463ead9ab18cde58fd3bb3b8871e84929d0422d2b",
+  "html_bytes": 87515005,
+  "scope": "Isolated localhost Chromium only",
+  "season": [
+    {
+      "width": 740,
+      "credit_delta": 350,
+      "sep_delta": 400,
+      "usta_chest_delta": 1,
+      "reload_equal": true
+    },
+    {
+      "width": 800,
+      "credit_delta": 350,
+      "sep_delta": 400,
+      "usta_chest_delta": 1,
+      "reload_equal": true
+    }
+  ],
+  "trophy": [
+    {
+      "width": 740,
+      "cups": 25,
+      "credit_delta": 75,
+      "receipt": "✓ Kupa Yolu ödülü alındı · +75 kredi hesaba eklendi · Kehribar Şövalye +3 geliştirme parçası · kaydedildi",
+      "write_count": 1
+    },
+    {
+      "width": 740,
+      "cups": 250,
+      "credit_delta": 325,
+      "receipt": "✓ Kupa Yolu ödülü alındı · +325 kredi hesaba eklendi · Kehribar Şövalye +3 geliştirme parçası · Gölge Avcı +3 geliştirme parçası · birlikte işlenen ödül: 3 · kaydedildi",
+      "write_count": 1
+    },
+    {
+      "width": 800,
+      "cups": 25,
+      "credit_delta": 75,
+      "receipt": "✓ Kupa Yolu ödülü alındı · +75 kredi hesaba eklendi · Kehribar Şövalye +3 geliştirme parçası · kaydedildi",
+      "write_count": 1
+    },
+    {
+      "width": 800,
+      "cups": 250,
+      "credit_delta": 325,
+      "receipt": "✓ Kupa Yolu ödülü alındı · +325 kredi hesaba eklendi · Kehribar Şövalye +3 geliştirme parçası · Gölge Avcı +3 geliştirme parçası · birlikte işlenen ödül: 3 · kaydedildi",
+      "write_count": 1
+    }
+  ],
+  "sky": [
+    {
+      "width": 740,
+      "guide": "GÖKYÜZÜ ADALARI\nKapat\n\nADA 1 · 12/12 kart · Tek oyunculu savaş.\n\nNasıl kazanılır?\n\nSınırsız ada zinciri; her 5. adada ada muhafızı. Kupa değişmez.\n\nÖdül\n\nGenel maç ödülüne ek ada bonusu: +65 kredi. Galibiyette +2 Gök Kristali (her 5. adada +4 ek). Muhafız adalarında +6 yadigâr tozu ve kahraman parçası. Kupa değişmez.\n\nİlk hamle\n\nMuhafız adasına yaklaşırken destende bir ön hat kartı ve bir menzilli hasar kartı bulundur.",
+      "credit_delta": 265,
+      "token_delta": 2,
+      "reopens": 2
+    },
+    {
+      "width": 800,
+      "guide": "GÖKYÜZÜ ADALARI\nKapat\n\nADA 1 · 12/12 kart · Tek oyunculu savaş.\n\nNasıl kazanılır?\n\nSınırsız ada zinciri; her 5. adada ada muhafızı. Kupa değişmez.\n\nÖdül\n\nGenel maç ödülüne ek ada bonusu: +65 kredi. Galibiyette +2 Gök Kristali (her 5. adada +4 ek). Muhafız adalarında +6 yadigâr tozu ve kahraman parçası. Kupa değişmez.\n\nİlk hamle\n\nMuhafız adasına yaklaşırken destende bir ön hat kartı ve bir menzilli hasar kartı bulundur.",
+      "credit_delta": 265,
+      "token_delta": 2,
+      "reopens": 2
+    }
+  ],
+  "sefer": [
+    {
+      "width": 740,
+      "before_loss": [
+        40,
+        35,
+        45
+      ],
+      "retry_win_actual": [
+        282,
+        100,
+        120
+      ],
+      "retry_win_shown": [
+        282,
+        100,
+        120
+      ],
+      "expected": [
+        282,
+        100,
+        120
+      ],
+      "reopens": 2,
+      "chest_delta": {
+        "loss_actual": 1,
+        "win_actual": 1,
+        "win_shown": 1
+      }
+    },
+    {
+      "width": 800,
+      "before_loss": [
+        40,
+        35,
+        45
+      ],
+      "retry_win_actual": [
+        282,
+        100,
+        120
+      ],
+      "retry_win_shown": [
+        282,
+        100,
+        120
+      ],
+      "expected": [
+        282,
+        100,
+        120
+      ],
+      "reopens": 2,
+      "chest_delta": null
+    }
+  ],
+  "echo": {
+    "natural_width": 800,
+    "before": {
+      "allyHP": 39819,
+      "enemyHP": 0,
+      "units": 4,
+      "playing": true,
+      "mode": "echo",
+      "wave": "1/4 · İSKELET ORDUSU · TEMİZLENDİ"
+    },
+    "after": {
+      "allyHP": 39819,
+      "enemyHP": 0,
+      "units": 4,
+      "playing": true,
+      "mode": "echo",
+      "wave": "2/4 · ZEHİRCİLER · BAŞLANGIÇ"
+    },
+    "geometry_widths": [
+      740,
+      800
+    ]
+  },
+  "combined_runtime_status": "PASS"
+}
