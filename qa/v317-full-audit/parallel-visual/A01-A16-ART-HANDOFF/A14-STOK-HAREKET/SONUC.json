@@ -1,0 +1,1838 @@
+{
+  "740-ally-L0-walk": {
+    "events": [],
+    "render": [
+      80,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-ally-L0-normal": {
+    "events": [
+      [
+        12,
+        [
+          3000,
+          2955
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ],
+      [
+        71,
+        [
+          3000,
+          2910
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ]
+    ],
+    "render": [
+      72,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-ally-L0-special": {
+    "events": [
+      [
+        32,
+        [
+          150,
+          150
+        ],
+        [
+          33,
+          13.328
+        ],
+        true
+      ]
+    ],
+    "render": [
+      110,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1.727
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-ally-L0-grave": {
+    "events": [
+      [
+        12,
+        [
+          0,
+          3000
+        ],
+        [
+          0,
+          0
+        ],
+        false
+      ]
+    ],
+    "render": [
+      12,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": [
+      12,
+      [
+        {
+          "team": "ally",
+          "lane": 0,
+          "x": 351.352,
+          "y": 102.19582916666667,
+          "alpha": 0.9934693877551021,
+          "life": 2.434,
+          "max": 2.45
+        }
+      ]
+    ],
+    "graveFrames": 68,
+    "graveLast": [
+      79,
+      [
+        {
+          "team": "ally",
+          "lane": 0,
+          "x": 351.352,
+          "y": 102.19582916666667,
+          "alpha": 0.5559183673469384,
+          "life": 1.3619999999999992,
+          "max": 2.45
+        }
+      ]
+    ]
+  },
+  "740-ally-L1-walk": {
+    "events": [],
+    "render": [
+      80,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-ally-L1-normal": {
+    "events": [
+      [
+        12,
+        [
+          3000,
+          2955
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ],
+      [
+        71,
+        [
+          3000,
+          2910
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ]
+    ],
+    "render": [
+      72,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-ally-L1-special": {
+    "events": [
+      [
+        32,
+        [
+          150,
+          150
+        ],
+        [
+          33,
+          13.328
+        ],
+        true
+      ]
+    ],
+    "render": [
+      110,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1.799
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-ally-L1-grave": {
+    "events": [
+      [
+        12,
+        [
+          0,
+          3000
+        ],
+        [
+          0,
+          0
+        ],
+        false
+      ]
+    ],
+    "render": [
+      12,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": [
+      12,
+      [
+        {
+          "team": "ally",
+          "lane": 1,
+          "x": 351.352,
+          "y": 153.4522875,
+          "alpha": 0.9934693877551021,
+          "life": 2.434,
+          "max": 2.45
+        }
+      ]
+    ],
+    "graveFrames": 68,
+    "graveLast": [
+      79,
+      [
+        {
+          "team": "ally",
+          "lane": 1,
+          "x": 351.352,
+          "y": 153.4522875,
+          "alpha": 0.5559183673469384,
+          "life": 1.3619999999999992,
+          "max": 2.45
+        }
+      ]
+    ]
+  },
+  "740-ally-L2-walk": {
+    "events": [],
+    "render": [
+      80,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-ally-L2-normal": {
+    "events": [
+      [
+        12,
+        [
+          3000,
+          2955
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ],
+      [
+        71,
+        [
+          3000,
+          2910
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ]
+    ],
+    "render": [
+      72,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-ally-L2-special": {
+    "events": [
+      [
+        32,
+        [
+          150,
+          150
+        ],
+        [
+          33,
+          13.328
+        ],
+        true
+      ]
+    ],
+    "render": [
+      110,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1.871
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-ally-L2-grave": {
+    "events": [
+      [
+        12,
+        [
+          0,
+          3000
+        ],
+        [
+          0,
+          0
+        ],
+        false
+      ]
+    ],
+    "render": [
+      12,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": [
+      12,
+      [
+        {
+          "team": "ally",
+          "lane": 2,
+          "x": 351.352,
+          "y": 204.7087458333333,
+          "alpha": 0.9934693877551021,
+          "life": 2.434,
+          "max": 2.45
+        }
+      ]
+    ],
+    "graveFrames": 68,
+    "graveLast": [
+      79,
+      [
+        {
+          "team": "ally",
+          "lane": 2,
+          "x": 351.352,
+          "y": 204.7087458333333,
+          "alpha": 0.5559183673469384,
+          "life": 1.3619999999999992,
+          "max": 2.45
+        }
+      ]
+    ]
+  },
+  "740-enemy-L0-walk": {
+    "events": [],
+    "render": [
+      80,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-enemy-L0-normal": {
+    "events": [
+      [
+        12,
+        [
+          3000,
+          2955
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ],
+      [
+        71,
+        [
+          3000,
+          2910
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ]
+    ],
+    "render": [
+      72,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-enemy-L0-special": {
+    "events": [
+      [
+        32,
+        [
+          150,
+          150
+        ],
+        [
+          33,
+          13.328
+        ],
+        true
+      ]
+    ],
+    "render": [
+      110,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        1.722
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-enemy-L0-grave": {
+    "events": [
+      [
+        12,
+        [
+          0,
+          3000
+        ],
+        [
+          0,
+          0
+        ],
+        false
+      ]
+    ],
+    "render": [
+      12,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": [
+      12,
+      [
+        {
+          "team": "enemy",
+          "lane": 0,
+          "x": 388.648,
+          "y": 102.26062916666666,
+          "alpha": 0.9934693877551021,
+          "life": 2.434,
+          "max": 2.45
+        }
+      ]
+    ],
+    "graveFrames": 68,
+    "graveLast": [
+      79,
+      [
+        {
+          "team": "enemy",
+          "lane": 0,
+          "x": 388.648,
+          "y": 102.26062916666666,
+          "alpha": 0.5559183673469384,
+          "life": 1.3619999999999992,
+          "max": 2.45
+        }
+      ]
+    ]
+  },
+  "740-enemy-L1-walk": {
+    "events": [],
+    "render": [
+      80,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-enemy-L1-normal": {
+    "events": [
+      [
+        12,
+        [
+          3000,
+          2955
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ],
+      [
+        71,
+        [
+          3000,
+          2910
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ]
+    ],
+    "render": [
+      72,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-enemy-L1-special": {
+    "events": [
+      [
+        32,
+        [
+          150,
+          150
+        ],
+        [
+          33,
+          13.328
+        ],
+        true
+      ]
+    ],
+    "render": [
+      110,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        1.794
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-enemy-L1-grave": {
+    "events": [
+      [
+        12,
+        [
+          0,
+          3000
+        ],
+        [
+          0,
+          0
+        ],
+        false
+      ]
+    ],
+    "render": [
+      12,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": [
+      12,
+      [
+        {
+          "team": "enemy",
+          "lane": 1,
+          "x": 388.648,
+          "y": 153.5170875,
+          "alpha": 0.9934693877551021,
+          "life": 2.434,
+          "max": 2.45
+        }
+      ]
+    ],
+    "graveFrames": 68,
+    "graveLast": [
+      79,
+      [
+        {
+          "team": "enemy",
+          "lane": 1,
+          "x": 388.648,
+          "y": 153.5170875,
+          "alpha": 0.5559183673469384,
+          "life": 1.3619999999999992,
+          "max": 2.45
+        }
+      ]
+    ]
+  },
+  "740-enemy-L2-walk": {
+    "events": [],
+    "render": [
+      80,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-enemy-L2-normal": {
+    "events": [
+      [
+        12,
+        [
+          3000,
+          2955
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ],
+      [
+        71,
+        [
+          3000,
+          2910
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ]
+    ],
+    "render": [
+      72,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-enemy-L2-special": {
+    "events": [
+      [
+        32,
+        [
+          150,
+          150
+        ],
+        [
+          33,
+          13.328
+        ],
+        true
+      ]
+    ],
+    "render": [
+      110,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        1.866
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "740-enemy-L2-grave": {
+    "events": [
+      [
+        12,
+        [
+          0,
+          3000
+        ],
+        [
+          0,
+          0
+        ],
+        false
+      ]
+    ],
+    "render": [
+      12,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": [
+      12,
+      [
+        {
+          "team": "enemy",
+          "lane": 2,
+          "x": 388.648,
+          "y": 204.7735458333333,
+          "alpha": 0.9934693877551021,
+          "life": 2.434,
+          "max": 2.45
+        }
+      ]
+    ],
+    "graveFrames": 68,
+    "graveLast": [
+      79,
+      [
+        {
+          "team": "enemy",
+          "lane": 2,
+          "x": 388.648,
+          "y": 204.7735458333333,
+          "alpha": 0.5559183673469384,
+          "life": 1.3619999999999992,
+          "max": 2.45
+        }
+      ]
+    ]
+  },
+  "800-ally-L0-walk": {
+    "events": [],
+    "render": [
+      80,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-ally-L0-normal": {
+    "events": [
+      [
+        12,
+        [
+          3000,
+          2955
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ],
+      [
+        71,
+        [
+          3000,
+          2910
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ]
+    ],
+    "render": [
+      72,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-ally-L0-special": {
+    "events": [
+      [
+        32,
+        [
+          150,
+          150
+        ],
+        [
+          33,
+          13.328
+        ],
+        true
+      ]
+    ],
+    "render": [
+      110,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1.727
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-ally-L0-grave": {
+    "events": [
+      [
+        12,
+        [
+          0,
+          3000
+        ],
+        [
+          0,
+          0
+        ],
+        false
+      ]
+    ],
+    "render": [
+      12,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": [
+      12,
+      [
+        {
+          "team": "ally",
+          "lane": 0,
+          "x": 379.84,
+          "y": 102.19582916666667,
+          "alpha": 0.9934693877551021,
+          "life": 2.434,
+          "max": 2.45
+        }
+      ]
+    ],
+    "graveFrames": 68,
+    "graveLast": [
+      79,
+      [
+        {
+          "team": "ally",
+          "lane": 0,
+          "x": 379.84,
+          "y": 102.19582916666667,
+          "alpha": 0.5559183673469384,
+          "life": 1.3619999999999992,
+          "max": 2.45
+        }
+      ]
+    ]
+  },
+  "800-ally-L1-walk": {
+    "events": [],
+    "render": [
+      80,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-ally-L1-normal": {
+    "events": [
+      [
+        12,
+        [
+          3000,
+          2955
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ],
+      [
+        71,
+        [
+          3000,
+          2910
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ]
+    ],
+    "render": [
+      72,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-ally-L1-special": {
+    "events": [
+      [
+        32,
+        [
+          150,
+          150
+        ],
+        [
+          33,
+          13.328
+        ],
+        true
+      ]
+    ],
+    "render": [
+      110,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1.799
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-ally-L1-grave": {
+    "events": [
+      [
+        12,
+        [
+          0,
+          3000
+        ],
+        [
+          0,
+          0
+        ],
+        false
+      ]
+    ],
+    "render": [
+      12,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": [
+      12,
+      [
+        {
+          "team": "ally",
+          "lane": 1,
+          "x": 379.84,
+          "y": 153.4522875,
+          "alpha": 0.9934693877551021,
+          "life": 2.434,
+          "max": 2.45
+        }
+      ]
+    ],
+    "graveFrames": 68,
+    "graveLast": [
+      79,
+      [
+        {
+          "team": "ally",
+          "lane": 1,
+          "x": 379.84,
+          "y": 153.4522875,
+          "alpha": 0.5559183673469384,
+          "life": 1.3619999999999992,
+          "max": 2.45
+        }
+      ]
+    ]
+  },
+  "800-ally-L2-walk": {
+    "events": [],
+    "render": [
+      80,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-ally-L2-normal": {
+    "events": [
+      [
+        12,
+        [
+          3000,
+          2955
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ],
+      [
+        71,
+        [
+          3000,
+          2910
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ]
+    ],
+    "render": [
+      72,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-ally-L2-special": {
+    "events": [
+      [
+        32,
+        [
+          150,
+          150
+        ],
+        [
+          33,
+          13.328
+        ],
+        true
+      ]
+    ],
+    "render": [
+      110,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        1.87
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-ally-L2-grave": {
+    "events": [
+      [
+        12,
+        [
+          0,
+          3000
+        ],
+        [
+          0,
+          0
+        ],
+        false
+      ]
+    ],
+    "render": [
+      12,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": [
+      12,
+      [
+        {
+          "team": "ally",
+          "lane": 2,
+          "x": 379.84,
+          "y": 204.7087458333333,
+          "alpha": 0.9934693877551021,
+          "life": 2.434,
+          "max": 2.45
+        }
+      ]
+    ],
+    "graveFrames": 68,
+    "graveLast": [
+      79,
+      [
+        {
+          "team": "ally",
+          "lane": 2,
+          "x": 379.84,
+          "y": 204.7087458333333,
+          "alpha": 0.5559183673469384,
+          "life": 1.3619999999999992,
+          "max": 2.45
+        }
+      ]
+    ]
+  },
+  "800-enemy-L0-walk": {
+    "events": [],
+    "render": [
+      80,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-enemy-L0-normal": {
+    "events": [
+      [
+        12,
+        [
+          3000,
+          2955
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ],
+      [
+        71,
+        [
+          3000,
+          2910
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ]
+    ],
+    "render": [
+      72,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-enemy-L0-special": {
+    "events": [
+      [
+        32,
+        [
+          150,
+          150
+        ],
+        [
+          33,
+          13.328
+        ],
+        true
+      ]
+    ],
+    "render": [
+      110,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        1.722
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-enemy-L0-grave": {
+    "events": [
+      [
+        12,
+        [
+          0,
+          3000
+        ],
+        [
+          0,
+          0
+        ],
+        false
+      ]
+    ],
+    "render": [
+      12,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": [
+      12,
+      [
+        {
+          "team": "enemy",
+          "lane": 0,
+          "x": 420.16,
+          "y": 102.26062916666666,
+          "alpha": 0.9934693877551021,
+          "life": 2.434,
+          "max": 2.45
+        }
+      ]
+    ],
+    "graveFrames": 68,
+    "graveLast": [
+      79,
+      [
+        {
+          "team": "enemy",
+          "lane": 0,
+          "x": 420.16,
+          "y": 102.26062916666666,
+          "alpha": 0.5559183673469384,
+          "life": 1.3619999999999992,
+          "max": 2.45
+        }
+      ]
+    ]
+  },
+  "800-enemy-L1-walk": {
+    "events": [],
+    "render": [
+      80,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-enemy-L1-normal": {
+    "events": [
+      [
+        12,
+        [
+          3000,
+          2955
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ],
+      [
+        71,
+        [
+          3000,
+          2910
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ]
+    ],
+    "render": [
+      72,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-enemy-L1-special": {
+    "events": [
+      [
+        32,
+        [
+          150,
+          150
+        ],
+        [
+          33,
+          13.328
+        ],
+        true
+      ]
+    ],
+    "render": [
+      110,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        1.794
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-enemy-L1-grave": {
+    "events": [
+      [
+        12,
+        [
+          0,
+          3000
+        ],
+        [
+          0,
+          0
+        ],
+        false
+      ]
+    ],
+    "render": [
+      12,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": [
+      12,
+      [
+        {
+          "team": "enemy",
+          "lane": 1,
+          "x": 420.16,
+          "y": 153.5170875,
+          "alpha": 0.9934693877551021,
+          "life": 2.434,
+          "max": 2.45
+        }
+      ]
+    ],
+    "graveFrames": 68,
+    "graveLast": [
+      79,
+      [
+        {
+          "team": "enemy",
+          "lane": 1,
+          "x": 420.16,
+          "y": 153.5170875,
+          "alpha": 0.5559183673469384,
+          "life": 1.3619999999999992,
+          "max": 2.45
+        }
+      ]
+    ]
+  },
+  "800-enemy-L2-walk": {
+    "events": [],
+    "render": [
+      80,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-enemy-L2-normal": {
+    "events": [
+      [
+        12,
+        [
+          3000,
+          2955
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ],
+      [
+        71,
+        [
+          3000,
+          2910
+        ],
+        [
+          0,
+          0
+        ],
+        true
+      ]
+    ],
+    "render": [
+      72,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-enemy-L2-special": {
+    "events": [
+      [
+        32,
+        [
+          150,
+          150
+        ],
+        [
+          33,
+          13.328
+        ],
+        true
+      ]
+    ],
+    "render": [
+      110,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        1.866
+      ]
+    ],
+    "graveFirst": null,
+    "graveFrames": 0,
+    "graveLast": null
+  },
+  "800-enemy-L2-grave": {
+    "events": [
+      [
+        12,
+        [
+          0,
+          3000
+        ],
+        [
+          0,
+          0
+        ],
+        false
+      ]
+    ],
+    "render": [
+      12,
+      [
+        "af37_iskelet_kalkanli"
+      ],
+      [
+        -1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "graveFirst": [
+      12,
+      [
+        {
+          "team": "enemy",
+          "lane": 2,
+          "x": 420.16,
+          "y": 204.7735458333333,
+          "alpha": 0.9934693877551021,
+          "life": 2.434,
+          "max": 2.45
+        }
+      ]
+    ],
+    "graveFrames": 68,
+    "graveLast": [
+      79,
+      [
+        {
+          "team": "enemy",
+          "lane": 2,
+          "x": 420.16,
+          "y": 204.7735458333333,
+          "alpha": 0.5559183673469384,
+          "life": 1.3619999999999992,
+          "max": 2.45
+        }
+      ]
+    ]
+  }
+}
