@@ -1,0 +1,764 @@
+{
+  "sourceHtmlSha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "stockOnly": true,
+  "cases": 72,
+  "ticks": 6048,
+  "results": {
+    "740-ally-0-idle": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-ally-0-walk": {
+      "states": [
+        "walk"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-ally-0-normal": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        2948
+      ],
+      "graveFrames": 0
+    },
+    "740-ally-0-special": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        150,
+        129
+      ],
+      "graveFrames": 0
+    },
+    "740-ally-0-hurt": {
+      "states": [
+        "hurt",
+        "idle"
+      ],
+      "minHp": [
+        2954,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-ally-0-grave": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        0,
+        3000
+      ],
+      "graveFrames": 77
+    },
+    "740-ally-1-idle": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-ally-1-walk": {
+      "states": [
+        "walk"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-ally-1-normal": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        2948
+      ],
+      "graveFrames": 0
+    },
+    "740-ally-1-special": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        150,
+        129
+      ],
+      "graveFrames": 0
+    },
+    "740-ally-1-hurt": {
+      "states": [
+        "hurt",
+        "idle"
+      ],
+      "minHp": [
+        2954,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-ally-1-grave": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        0,
+        3000
+      ],
+      "graveFrames": 77
+    },
+    "740-ally-2-idle": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-ally-2-walk": {
+      "states": [
+        "walk"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-ally-2-normal": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        2948
+      ],
+      "graveFrames": 0
+    },
+    "740-ally-2-special": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        150,
+        129
+      ],
+      "graveFrames": 0
+    },
+    "740-ally-2-hurt": {
+      "states": [
+        "hurt",
+        "idle"
+      ],
+      "minHp": [
+        2954,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-ally-2-grave": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        0,
+        3000
+      ],
+      "graveFrames": 77
+    },
+    "740-enemy-0-idle": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-enemy-0-walk": {
+      "states": [
+        "walk"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-enemy-0-normal": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        2948
+      ],
+      "graveFrames": 0
+    },
+    "740-enemy-0-special": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        150,
+        129
+      ],
+      "graveFrames": 0
+    },
+    "740-enemy-0-hurt": {
+      "states": [
+        "hurt",
+        "idle"
+      ],
+      "minHp": [
+        2954,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-enemy-0-grave": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        0,
+        3000
+      ],
+      "graveFrames": 77
+    },
+    "740-enemy-1-idle": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-enemy-1-walk": {
+      "states": [
+        "walk"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-enemy-1-normal": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        2948
+      ],
+      "graveFrames": 0
+    },
+    "740-enemy-1-special": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        150,
+        129
+      ],
+      "graveFrames": 0
+    },
+    "740-enemy-1-hurt": {
+      "states": [
+        "hurt",
+        "idle"
+      ],
+      "minHp": [
+        2954,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-enemy-1-grave": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        0,
+        3000
+      ],
+      "graveFrames": 77
+    },
+    "740-enemy-2-idle": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-enemy-2-walk": {
+      "states": [
+        "walk"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-enemy-2-normal": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        2948
+      ],
+      "graveFrames": 0
+    },
+    "740-enemy-2-special": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        150,
+        129
+      ],
+      "graveFrames": 0
+    },
+    "740-enemy-2-hurt": {
+      "states": [
+        "hurt",
+        "idle"
+      ],
+      "minHp": [
+        2954,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "740-enemy-2-grave": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        0,
+        3000
+      ],
+      "graveFrames": 77
+    },
+    "800-ally-0-idle": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-ally-0-walk": {
+      "states": [
+        "walk"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-ally-0-normal": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        2948
+      ],
+      "graveFrames": 0
+    },
+    "800-ally-0-special": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        150,
+        129
+      ],
+      "graveFrames": 0
+    },
+    "800-ally-0-hurt": {
+      "states": [
+        "hurt",
+        "idle"
+      ],
+      "minHp": [
+        2954,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-ally-0-grave": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        0,
+        3000
+      ],
+      "graveFrames": 77
+    },
+    "800-ally-1-idle": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-ally-1-walk": {
+      "states": [
+        "walk"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-ally-1-normal": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        2948
+      ],
+      "graveFrames": 0
+    },
+    "800-ally-1-special": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        150,
+        129
+      ],
+      "graveFrames": 0
+    },
+    "800-ally-1-hurt": {
+      "states": [
+        "hurt",
+        "idle"
+      ],
+      "minHp": [
+        2954,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-ally-1-grave": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        0,
+        3000
+      ],
+      "graveFrames": 77
+    },
+    "800-ally-2-idle": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-ally-2-walk": {
+      "states": [
+        "walk"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-ally-2-normal": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        2948
+      ],
+      "graveFrames": 0
+    },
+    "800-ally-2-special": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        150,
+        129
+      ],
+      "graveFrames": 0
+    },
+    "800-ally-2-hurt": {
+      "states": [
+        "hurt",
+        "idle"
+      ],
+      "minHp": [
+        2954,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-ally-2-grave": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        0,
+        3000
+      ],
+      "graveFrames": 77
+    },
+    "800-enemy-0-idle": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-enemy-0-walk": {
+      "states": [
+        "walk"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-enemy-0-normal": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        2948
+      ],
+      "graveFrames": 0
+    },
+    "800-enemy-0-special": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        150,
+        129
+      ],
+      "graveFrames": 0
+    },
+    "800-enemy-0-hurt": {
+      "states": [
+        "hurt",
+        "idle"
+      ],
+      "minHp": [
+        2954,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-enemy-0-grave": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        0,
+        3000
+      ],
+      "graveFrames": 77
+    },
+    "800-enemy-1-idle": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-enemy-1-walk": {
+      "states": [
+        "walk"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-enemy-1-normal": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        2948
+      ],
+      "graveFrames": 0
+    },
+    "800-enemy-1-special": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        150,
+        129
+      ],
+      "graveFrames": 0
+    },
+    "800-enemy-1-hurt": {
+      "states": [
+        "hurt",
+        "idle"
+      ],
+      "minHp": [
+        2954,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-enemy-1-grave": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        0,
+        3000
+      ],
+      "graveFrames": 77
+    },
+    "800-enemy-2-idle": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-enemy-2-walk": {
+      "states": [
+        "walk"
+      ],
+      "minHp": [
+        3000,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-enemy-2-normal": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        3000,
+        2948
+      ],
+      "graveFrames": 0
+    },
+    "800-enemy-2-special": {
+      "states": [
+        "attack",
+        "idle"
+      ],
+      "minHp": [
+        150,
+        129
+      ],
+      "graveFrames": 0
+    },
+    "800-enemy-2-hurt": {
+      "states": [
+        "hurt",
+        "idle"
+      ],
+      "minHp": [
+        2954,
+        3000
+      ],
+      "graveFrames": 0
+    },
+    "800-enemy-2-grave": {
+      "states": [
+        "idle"
+      ],
+      "minHp": [
+        0,
+        3000
+      ],
+      "graveFrames": 77
+    }
+  }
+}
