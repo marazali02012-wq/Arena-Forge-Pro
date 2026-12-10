@@ -1,0 +1,494 @@
+{
+  "stock_sha": "556fbd30d24e5ad427c405631aba9fd501e20313dc3f6789dc5d3d63104ed269",
+  "candidate_sha": "c0e3546039a570b115565d34dd6c5b32fd6e0b5aef3d284292658b21dc294f82",
+  "cases": 60,
+  "exact_steps": 5160,
+  "old_stale_frames": 1404,
+  "old_invalid_frames": 1392,
+  "new_invalid_frames": 0,
+  "after_valid_draws": 1008,
+  "old_max_css_gap": 42.33600000000007,
+  "new_max_css_gap": 0,
+  "samples": [
+    {
+      "case": "740-ally-0-special",
+      "delta": 0.06300000000000006,
+      "old_stale": 39,
+      "old_gap": 39.160799999999995,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "740-ally-0-cut",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "740-ally-0-miss",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "740-ally-0-overlap",
+      "delta": 0.06300000000000006,
+      "old_stale": 39,
+      "old_gap": 39.160799999999995,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "740-ally-0-pull-cut",
+      "delta": 0.009040178571428914,
+      "old_stale": 39,
+      "old_gap": 5.619375000000218,
+      "old_false": 36,
+      "after_valid": 4
+    },
+    {
+      "case": "740-ally-1-special",
+      "delta": 0.06300000000000006,
+      "old_stale": 39,
+      "old_gap": 39.160799999999995,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "740-ally-1-cut",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "740-ally-1-miss",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "740-ally-1-overlap",
+      "delta": 0.06300000000000006,
+      "old_stale": 39,
+      "old_gap": 39.160799999999995,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "740-ally-1-pull-cut",
+      "delta": 0.009040178571428914,
+      "old_stale": 39,
+      "old_gap": 5.619375000000218,
+      "old_false": 36,
+      "after_valid": 4
+    },
+    {
+      "case": "740-ally-2-special",
+      "delta": 0.06300000000000006,
+      "old_stale": 39,
+      "old_gap": 39.160799999999995,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "740-ally-2-cut",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "740-ally-2-miss",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "740-ally-2-overlap",
+      "delta": 0.06300000000000006,
+      "old_stale": 39,
+      "old_gap": 39.160799999999995,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "740-ally-2-pull-cut",
+      "delta": 0.009040178571428914,
+      "old_stale": 39,
+      "old_gap": 5.619375000000218,
+      "old_false": 36,
+      "after_valid": 4
+    },
+    {
+      "case": "740-enemy-0-special",
+      "delta": 0.063,
+      "old_stale": 39,
+      "old_gap": 39.160799999999995,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "740-enemy-0-cut",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "740-enemy-0-miss",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "740-enemy-0-overlap",
+      "delta": 0.063,
+      "old_stale": 39,
+      "old_gap": 39.160799999999995,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "740-enemy-0-pull-cut",
+      "delta": 0.009040178571428859,
+      "old_stale": 39,
+      "old_gap": 5.619375000000161,
+      "old_false": 36,
+      "after_valid": 4
+    },
+    {
+      "case": "740-enemy-1-special",
+      "delta": 0.063,
+      "old_stale": 39,
+      "old_gap": 39.160799999999995,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "740-enemy-1-cut",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "740-enemy-1-miss",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "740-enemy-1-overlap",
+      "delta": 0.063,
+      "old_stale": 39,
+      "old_gap": 39.160799999999995,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "740-enemy-1-pull-cut",
+      "delta": 0.009040178571428859,
+      "old_stale": 39,
+      "old_gap": 5.619375000000161,
+      "old_false": 36,
+      "after_valid": 4
+    },
+    {
+      "case": "740-enemy-2-special",
+      "delta": 0.063,
+      "old_stale": 39,
+      "old_gap": 39.160799999999995,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "740-enemy-2-cut",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "740-enemy-2-miss",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "740-enemy-2-overlap",
+      "delta": 0.063,
+      "old_stale": 39,
+      "old_gap": 39.160799999999995,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "740-enemy-2-pull-cut",
+      "delta": 0.009040178571428859,
+      "old_stale": 39,
+      "old_gap": 5.619375000000161,
+      "old_false": 36,
+      "after_valid": 4
+    },
+    {
+      "case": "800-ally-0-special",
+      "delta": 0.06300000000000006,
+      "old_stale": 39,
+      "old_gap": 42.33600000000007,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "800-ally-0-cut",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "800-ally-0-miss",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "800-ally-0-overlap",
+      "delta": 0.06300000000000006,
+      "old_stale": 39,
+      "old_gap": 42.33600000000007,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "800-ally-0-pull-cut",
+      "delta": 0.009040178571428914,
+      "old_stale": 39,
+      "old_gap": 6.075000000000273,
+      "old_false": 36,
+      "after_valid": 4
+    },
+    {
+      "case": "800-ally-1-special",
+      "delta": 0.06300000000000006,
+      "old_stale": 39,
+      "old_gap": 42.33600000000007,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "800-ally-1-cut",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "800-ally-1-miss",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "800-ally-1-overlap",
+      "delta": 0.06300000000000006,
+      "old_stale": 39,
+      "old_gap": 42.33600000000007,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "800-ally-1-pull-cut",
+      "delta": 0.009040178571428914,
+      "old_stale": 39,
+      "old_gap": 6.075000000000273,
+      "old_false": 36,
+      "after_valid": 4
+    },
+    {
+      "case": "800-ally-2-special",
+      "delta": 0.06300000000000006,
+      "old_stale": 39,
+      "old_gap": 42.33600000000007,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "800-ally-2-cut",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "800-ally-2-miss",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "800-ally-2-overlap",
+      "delta": 0.06300000000000006,
+      "old_stale": 39,
+      "old_gap": 42.33600000000007,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "800-ally-2-pull-cut",
+      "delta": 0.009040178571428914,
+      "old_stale": 39,
+      "old_gap": 6.075000000000273,
+      "old_false": 36,
+      "after_valid": 4
+    },
+    {
+      "case": "800-enemy-0-special",
+      "delta": 0.063,
+      "old_stale": 39,
+      "old_gap": 42.33600000000001,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "800-enemy-0-cut",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "800-enemy-0-miss",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "800-enemy-0-overlap",
+      "delta": 0.063,
+      "old_stale": 39,
+      "old_gap": 42.33600000000001,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "800-enemy-0-pull-cut",
+      "delta": 0.009040178571428859,
+      "old_stale": 39,
+      "old_gap": 6.075000000000216,
+      "old_false": 36,
+      "after_valid": 4
+    },
+    {
+      "case": "800-enemy-1-special",
+      "delta": 0.063,
+      "old_stale": 39,
+      "old_gap": 42.33600000000001,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "800-enemy-1-cut",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "800-enemy-1-miss",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "800-enemy-1-overlap",
+      "delta": 0.063,
+      "old_stale": 39,
+      "old_gap": 42.33600000000001,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "800-enemy-1-pull-cut",
+      "delta": 0.009040178571428859,
+      "old_stale": 39,
+      "old_gap": 6.075000000000216,
+      "old_false": 36,
+      "after_valid": 4
+    },
+    {
+      "case": "800-enemy-2-special",
+      "delta": 0.063,
+      "old_stale": 39,
+      "old_gap": 42.33600000000001,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "800-enemy-2-cut",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "800-enemy-2-miss",
+      "delta": 0.0,
+      "old_stale": 0,
+      "old_gap": 0,
+      "old_false": 40,
+      "after_valid": 0
+    },
+    {
+      "case": "800-enemy-2-overlap",
+      "delta": 0.063,
+      "old_stale": 39,
+      "old_gap": 42.33600000000001,
+      "old_false": 0,
+      "after_valid": 40
+    },
+    {
+      "case": "800-enemy-2-pull-cut",
+      "delta": 0.009040178571428859,
+      "old_stale": 39,
+      "old_gap": 6.075000000000216,
+      "old_false": 36,
+      "after_valid": 4
+    }
+  ]
+}

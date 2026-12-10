@@ -41,7 +41,7 @@ window.qaPuppet=(()=>{
      if(!af285Stun(t,u,1.4))throw Error('pull-cut stun failed');hookCut=true;
    }
    glyph=[];sample=[];stones=[];marks=[];enemyClock=eventClock=enemyEnergy=enemyGoldClock=0;tick(last+25);stop();
-   return {t:elapsed,frames:sample,stones,marks,glyph,hookCut,alive:units.includes(u),hp:[u.hp,t.hp],xs:[u.x,t.x],phase:u._af285S||0,cd:t.cd,hook:!!u._af285C,drag:!!(t._af285DragEnd>elapsed),attacks:[u._afHits||0,t._afHits||0],portal:[allySharedHP,enemySharedHP],err:window.__afLastDrawError||null};
+   return {t:elapsed,frames:sample,stones,marks,glyph,netGlyph:af285NetFx().filter(f=>f.card===ID&&f.k==='sheetfx'&&f.a===28),hookCut,alive:units.includes(u),hp:[u.hp,t.hp],xs:[u.x,t.x],phase:u._af285S||0,cd:t.cd,hook:!!u._af285C,drag:!!(t._af285DragEnd>elapsed),attacks:[u._afHits||0,t._afHits||0],portal:[allySharedHP,enemySharedHP],err:window.__afLastDrawError||null};
   },
   jpg(){return document.querySelector('canvas').toDataURL('image/webp',.82);}
  };

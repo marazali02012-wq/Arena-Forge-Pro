@@ -50,6 +50,7 @@ with sync_playwright() as pw:
        const cap=(n,ok)=>{if(ok&&!pic[n])pic[n]=qaPuppet.jpg();};
        cap('moving',r.drag&&r.glyph.length&&r.marks.some(m=>m.kind==='pull'&&m.p>.55));
        cap('settled',!r.drag&&r.glyph.length&&j>48);
+       if(scene==='cut'&&(j===34||j===35))pic['strict-t'+j]=qaPuppet.jpg();
        cap('idle',scene==='idle'&&fr?.state==='idle');
        cap('walk',scene==='walk'&&fr?.state==='walk'&&fr.frame>=2);
        cap('normal',scene==='normal'&&r.attacks[0]>0&&fr?.state==='attack');
