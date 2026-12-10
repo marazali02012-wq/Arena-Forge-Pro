@@ -1,0 +1,17 @@
+RNG 1000/1000 same-seed values match
+{
+  "exact_inputs": [
+    "4ede02f15b2936a894c277b66479ba7462f1e32c9ebaa38e318e9690655d51f0",
+    "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777"
+  ],
+  "unchanged_blocks": {
+    "function attack(u,target){": "37c0114d10cef6cad2711caa61c894e9c121404783227c4176fc6c217e9524bb",
+    "function af323ApplyHit(": "2dedc07af6826d053c2fcb3d48c784f7fc8006d904c1a0403bd1c869f52455e2",
+    "function af327AttackMods(": "15a76fb9446dec808b77acc2105f61988b83b39e7380bf2fef30096a0a3463cc",
+    "function tick(ts){": "d7d55ba734576f5b8c86c5ec7b7ffa165ed1fb09e4b6e8a5e630fadfdda7dc5e",
+    "function af330SeedRng(": "84afbb39d2305a26b2c39c53f4f00d7c87ceeea013d713a20e99e42636fd7c27"
+  },
+  "changed_hunks": 7,
+  "direct_rng_call_changes": 0,
+  "scope": "static source + isolated RNG; no real match proof"
+}
