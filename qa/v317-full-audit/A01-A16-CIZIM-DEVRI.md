@@ -58,3 +58,7 @@ A01–A05 **4×2 ×80px hücre, 320×160**; A08–A12 **4×2 ×256px hücre, 102
 | A16 | [M47](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/228d032538938460a4bc9d321f2f8081afe55c32/qa/v310/m47-fbx-taze-filiz/REPORT.md) | Sağ | 63.76 / 63.76 | 524×576 | Orman gövdesi ve bağımsız filiz; yeni silah yok |
 
 Stok/çizim ayrımı: A15 Taş Devi’nin eski açıklamasında taş sopa geçse de V320 gövde rig’i **boş yumruk** kullanır; oyuna eklenecek kaynak görselde yeni silah talep edilmiyor. A01/A08/A09/A10/A12 özel FBX izlerinin bir kısmı ayrı efekt/geometri yardımcılarıdır; bedene uygulanmış tam animasyon olarak sayılmaz.
+
+### Onaylı dosya geldiğinde — ilk kapı, kurulum değil
+
+[Salt okunur dosya ön kontrolü](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/7f13e7963288a8ebb8da7f4ce8e0a5d92b860e2a/qa/v317-full-audit/parallel-fbx/approved-art-gate/APPROVAL-GATE.md) bağımsız olarak 4/4 RED kontrolünden geçti: paket içi makbuz, yanlış exact kaynak SHA, yanlış manifest SHA ve kapatılmış Python kontrolleri reddedildi. Kullanıcı onayı **paketten veya sadece bir dosya yolundan gelmez**. Entegratör güvenilen, sabit rig şartnamesini kullanır; gerçek kullanıcı onayını aldıktan sonra kart ID’si, exact kaynak ve onaylanan manifest SHA bağını taşıyan makbuzu ayrı kontrollü konumda oluşturur. Bu makbuz, manifest ve varlık baytlarını eşler; görsel kalite, farklı gerçek hareketler veya motor kabulü vermez. Yeni A01 dosyası için olumlu paket testi, tüm oyun durumları ve görsel kabul henüz yapılmadı; 0/16.
