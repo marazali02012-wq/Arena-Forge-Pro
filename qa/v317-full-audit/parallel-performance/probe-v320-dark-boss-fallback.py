@@ -1,0 +1,181 @@
+#!/usr/bin/env python3
+"""TEST-ONLY exact V320 boss prewarm guard. Controlled levels and boss entry clock.
+The real engine owns spawn/draw; no synthetic images, units or damage. No release edits.
+"""
+from pathlib import Path
+from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
+from threading import Thread
+from playwright.sync_api import sync_playwright
+import base64,hashlib,json,os,sys
+src,out=map(Path,sys.argv[1:3]);kind=sys.argv[3]
+assert kind in ('stock','candidate')
+stock=src.read_bytes()
+def h(b):return hashlib.sha256(b).hexdigest()
+assert h(stock)=='585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777'
+def one(doc,old,new):
+ assert doc.count(old)==1,old[:120]
+ return doc.replace(old,new,1)
+timer=b"setTimeout(()=>{try{afp286Prewarm();}catch(e){AFP286_QA.errors.push('prewarm: '+e);}},1200);"
+old=b"if(playing&&gameMode!=='boss'&&af36BossPending()&&(elapsed>=(AF36_BOSS_ENTRY[gameMode]||30)||enemySharedHP<=1))af36ForceBoss();"
+new=b"""if(playing&&gameMode!=='boss'&&af36BossPending()){
+  if(afp286WarmMatch!==matchStats){
+   try{const d=afp286Ensure(af36BossArtForSpawn().key);if(!d||d.building||d.norm||d.failed)afp286WarmMatch=matchStats;}
+   catch(e){AFP286_QA.errors.push('prewarm-route: '+e);}
+  }
+  if(elapsed>=(AF36_BOSS_ENTRY[gameMode]||30)||enemySharedHP<=1)af36ForceBoss();
+ }"""
+candidate=one(one(stock,timer,b"let afp286WarmMatch=null; /* QA candidate: one actual upcoming boss per eligible non-raid match */"),old,new)
+selected=stock if kind=='stock' else candidate
+marker=b"window.__AFP295Debug={"
+fixture=b"""
+window.__qaFirstBoss={
+ install(){
+  if(this.installed)return;this.installed=true;
+  const m=this, original=af36DrawBossArtwork,origRig=afp286DrawBossRig,origDraw=draw,origHero=drawHero;
+  drawHero=function(u,...args){
+   const scoped=m.armed&&u?.isBoss&&!m.trueArt;
+   if(scoped){m.outer=true;m.outerSourceCalls=0;m.outerStack=null;}
+   try{return origHero.call(this,u,...args);}
+   finally{if(scoped){
+    if(m.marked&&!m.marked.ok){
+     m.marked.outerSourceCalls=m.outerSourceCalls;
+     m.marked.outerVisual=!!u._vis;
+     m.marked.outerStack=m.outerStack;
+     m.marked.outerKind=af320Resolve(u).kind;
+    }
+    m.outer=false;
+   }}
+  };
+  afp286DrawBossRig=function(u,...args){
+   const ok=origRig.call(this,u,...args);if(m.inside&&ok)m.positiveRig=true;return ok;
+  };
+  af36DrawBossArtwork=function(u,...args){
+   if(!m.armed||m.trueArt||!u?.isBoss)return original.call(this,u,...args);
+   m.inside=true;m.sourceCalls=0;m.positiveRig=false;
+   let ok;
+   try{ok=original.call(this,u,...args);}finally{m.inside=false;}
+   if(!m.marked){
+    const key=u._afpBossArtKey||u._afp263Boss||'';
+    const d=AFP286_BOSS_DEFS[key],K=d?.kind?AF321.get(d.kind):null;
+    m.marked={key,ok:ok===true,textured:m.sourceCalls>0,images:m.sourceCalls,rig:m.positiveRig,
+     kind:u._afp286?.last?.type||null,mode:gameMode,initialBossCount:units.filter(v=>v.isBoss).length,
+     x:u._vis?.x??laneX(u.x),y:u._vis?.y??laneY(u.lane,u.x),px:u._vis?.px??0,lane:u.lane,hp:u.hp,
+     norm:!!d?.norm,renderMode:af321Mode,atlasW:K?.img?.naturalWidth||0,atlasH:K?.img?.naturalHeight||0,
+     engineTime:elapsed,dispatchMs:performance.now()-m.armAt};
+   }
+   return ok;
+  };
+  const oldImage=CanvasRenderingContext2D.prototype.drawImage;
+  CanvasRenderingContext2D.prototype.drawImage=function(src,...args){
+   const ret=oldImage.call(this,src,...args);
+   if(this.canvas===canvas&&(src?.naturalWidth>0||src?.width>0)){
+    if(m.inside)m.sourceCalls++;
+    else if(m.outer){m.outerSourceCalls++;if(!m.outerStack)m.outerStack=new Error().stack.split('\\n').slice(2,5).map(s=>s.trim());}
+   }
+   return ret;
+  };
+  draw=function(...args){
+   m.marked=null;
+   const r=origDraw.apply(this,args);
+   if(m.marked&&!m.first){m.first=m.marked;m.canvas=canvas.toDataURL('image/png');}
+   if(m.marked&&!m.trueArt){
+    if(m.marked.ok&&m.marked.textured){
+     m.trueArt=m.marked;m.trueCanvas=canvas.toDataURL('image/png');
+     const d=AFP286_BOSS_DEFS[m.trueArt.key],K=d?.kind?AF321.get(d.kind):null;
+     m.atlas=K?.img?.src||null;
+    }else m.fallbackFrames=(m.fallbackFrames||0)+1;
+   }
+   return r;
+  };
+ },
+ boot(){
+  return {builds:Object.keys(AFP286_QA.builds),errors:AFP286_QA.errors.slice(),playing};
+ },
+ go(mode) {
+  this.armed=false;this.marked=null;this.first=null;this.canvas=null;this.atlas=null;this.trueArt=null;this.trueCanvas=null;this.fallbackFrames=0;
+  window.__AF321_FORCE_2D=true;window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;
+  let seed=817;Math.random=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
+  try{
+   if(mode==='tower'){profile.towerFloor=5;startGame('tower');}
+   else if(mode==='dark'){af35ForcedDiff='hard';af35ForcedKind='dark';startGame('duel');}
+   else throw Error('unsupported fixture');
+  }finally{window.__AFPQueueFallbackBypass=false;window.__afVsPass=false;}
+  if(!playing||!af36BossPending())throw Error('boss route not live: '+mode+'/'+gameMode);
+  const expected=af36BossArtForSpawn().key;
+  return {mode:gameMode,expected,playing};
+ },
+ routeReady(key){
+  const d=AFP286_BOSS_DEFS[key];
+  return {exists:!!d,normalized:!!d?.norm,rig:!!(d?.kind&&AF321.get(d.kind)),building:!!d?.building,
+   failed:!!d?.failed,full:Object.keys(AFP286_QA.builds),errors:AFP286_QA.errors.slice(),elapsed};
+ },
+ advance(){
+  if(!playing||!af36BossPending()||units.some(u=>u.isBoss))throw Error('boss no longer pending');
+  this.armed=true;this.armAt=performance.now();
+  elapsed=(AF36_BOSS_ENTRY[gameMode]||30)-.002;
+  // Do not call the renderer or force-spawn; the next scheduled real engine tick owns both.
+  return elapsed;
+ }
+};
+"""
+doc=one(selected,marker,fixture+marker)
+out.mkdir(exist_ok=True,parents=True)
+class Handler(BaseHTTPRequestHandler):
+ def log_message(self,*args):pass
+ def do_GET(self):
+  if self.path!='/':return self.send_error(404)
+  self.send_response(200);self.send_header('Content-Type','text/html; charset=utf-8')
+  self.send_header('Cache-Control','no-store');self.send_header('Content-Length',str(len(doc)))
+  self.end_headers();self.wfile.write(doc)
+srv=ThreadingHTTPServer(('127.0.0.1',0),Handler)
+Thread(target=srv.serve_forever,daemon=True).start()
+url=f'http://127.0.0.1:{srv.server_port}/'
+R={'stock_sha256':h(stock),'candidate_sha256':h(candidate),'tested_instrumented_sha256':h(doc),'kind':kind,'rows':[],'complete':False}
+def save():
+ f=out/'results.tmp';f.write_text(json.dumps(R,indent=2)+'\n');f.replace(out/'results.json')
+with sync_playwright() as pw:
+ for width in (740,800):
+  for mode in ('dark',):
+   b=pw.chromium.launch(executable_path=os.environ['CHROMIUM'],args=['--no-sandbox','--disable-dev-shm-usage'])
+   R['browser']=b.version
+   c=b.new_context(viewport={'width':width,'height':360},is_mobile=True,has_touch=True,device_scale_factor=1)
+   c.route('**/*',lambda route:route.continue_() if route.request.url==url else route.abort())
+   c.add_init_script("localStorage.setItem('afpFtueOffV1','1')")
+   p=c.new_page();err=[];p.on('pageerror',lambda e:err.append(str(e)))
+   p.goto(url,wait_until='commit',timeout=90000)
+   p.wait_for_function('window.afp309BootReady===true',timeout=30000)
+   # Observe same settled boot phase after completing the stock 1.2-second prewarm timer.
+   p.wait_for_timeout(1350)
+   boot=p.evaluate('window.__qaFirstBoss.boot()')
+   assert boot['playing'] is False and not boot['errors']
+   g=p.locator('button[data-act=guest]').first;g.tap();g.wait_for(state='hidden')
+   p.evaluate('window.__qaFirstBoss.install()')
+   route=p.evaluate('m=>window.__qaFirstBoss.go(m)',mode)
+   assert route['expected']==('boss.ancient_giant' if mode=='tower' else 'afp263:boss_kullerin_hukumdari'),route
+   p.wait_for_function("window.__AFPBattleSceneFrameReady&&window.__AFPBattleSceneArtReady",timeout=20000)
+   # Fixed preparation budget, not a wait-until-ready acceptance loophole.
+   p.wait_for_timeout(550)
+   prep=p.evaluate('k=>window.__qaFirstBoss.routeReady(k)',route['expected'])
+   p.evaluate('window.__qaFirstBoss.advance()')
+   p.wait_for_function('window.__qaFirstBoss.first!==null',timeout=12000)
+   first,durl=p.evaluate('()=>[window.__qaFirstBoss.first,window.__qaFirstBoss.canvas]')
+   try:p.wait_for_function('window.__qaFirstBoss.trueArt!==null',timeout=8500)
+   except Exception:pass
+   actual,actual_url,atlas,frames=p.evaluate('()=>[window.__qaFirstBoss.trueArt,window.__qaFirstBoss.trueCanvas,window.__qaFirstBoss.atlas,window.__qaFirstBoss.fallbackFrames]')
+   if actual_url:
+    exact=base64.b64decode(actual_url.split(',',1)[1],validate=True)
+    (out/f'{width}-{mode}-first-correct-canvas.png').write_bytes(exact)
+   else:exact=None
+   canvas=base64.b64decode(durl.split(',',1)[1],validate=True)
+   f=out/f'{width}-{mode}-first-canvas.png';f.write_bytes(canvas)
+   pic=out/f'{width}-{mode}-hud.png';p.screenshot(path=pic,timeout=10000)
+   row={'width':width,'mode':mode,'boot':boot,'route':route,'prep':prep,'first':first,
+        'canvas_sha256':h(canvas),'first_correct':actual,'fallback_before_correct_frames':frames,
+        'delay_to_correct_ms':round(actual['dispatchMs']-first['dispatchMs'],3) if actual else None,
+        'correct_canvas_sha256':h(exact) if exact else None,'first_rig_atlas_sha256':h(base64.b64decode(atlas.split(',',1)[1])) if atlas and atlas.startswith('data:') else None,
+        'hud_sha256':h(pic.read_bytes()),'page_errors':err}
+   row['first_frame_green']=first['ok'] and first['textured'] and first['rig'] and first['initialBossCount']==1 and first['key']==route['expected'] and first['norm'] and bool(row['first_rig_atlas_sha256']) and not err
+   R['rows'].append(row);save();print(width,mode,row['first_frame_green'],len(boot['builds']),first,flush=True)
+   b.close()
+srv.shutdown()
+R['complete']=True;R['green']=all(x['first_frame_green'] for x in R['rows']);save()
