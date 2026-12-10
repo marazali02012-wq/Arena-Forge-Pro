@@ -1,0 +1,475 @@
+{
+  "stock_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "candidate_sha256": "73a997fb1a114324790cf45c6dbc6a55eb4bb1772a602bd4683f81e679abd07b",
+  "tested_instrumented_sha256": "83da7e7e4ef0f3a04695f2687c812b2f97e8270cb3a3ce82c4ee083112d52c6a",
+  "kind": "candidate",
+  "rotation": 1,
+  "rows": [
+    {
+      "width": 740,
+      "index": 0,
+      "before": {
+        "js_heap_bytes": 65208444,
+        "dom_counts": {
+          "documents": 2,
+          "nodes": 8230,
+          "jsEventListeners": 691
+        },
+        "cache": {
+          "rows": [],
+          "idle": 0,
+          "bosses": 0
+        }
+      },
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_kullerin_hukumdari",
+        "playing": true,
+        "startClock": 0
+      },
+      "ingame": {
+        "js_heap_bytes": 64361388,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8230,
+          "jsEventListeners": 778
+        },
+        "cache": {
+          "rows": [
+            {
+              "key": "boss_kullerin_hukumdari|idle",
+              "id": 1,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            }
+          ],
+          "idle": 1,
+          "bosses": 0
+        }
+      },
+      "exited": {
+        "js_heap_bytes": 64640484,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8520,
+          "jsEventListeners": 779
+        },
+        "cache": {
+          "rows": [
+            {
+              "key": "boss_kullerin_hukumdari|idle",
+              "id": 1,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            }
+          ],
+          "idle": 1,
+          "bosses": 0
+        }
+      }
+    },
+    {
+      "width": 740,
+      "index": 1,
+      "before": null,
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_ucurum_ejderi",
+        "playing": true,
+        "startClock": 0
+      },
+      "ingame": {
+        "js_heap_bytes": 64616012,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8428,
+          "jsEventListeners": 789
+        },
+        "cache": {
+          "rows": [
+            {
+              "key": "boss_kullerin_hukumdari|idle",
+              "id": 1,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_ucurum_ejderi|idle",
+              "id": 2,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            }
+          ],
+          "idle": 2,
+          "bosses": 0
+        }
+      },
+      "exited": {
+        "js_heap_bytes": 64747772,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8528,
+          "jsEventListeners": 789
+        },
+        "cache": {
+          "rows": [
+            {
+              "key": "boss_kullerin_hukumdari|idle",
+              "id": 1,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_ucurum_ejderi|idle",
+              "id": 2,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            }
+          ],
+          "idle": 2,
+          "bosses": 0
+        }
+      }
+    },
+    {
+      "width": 740,
+      "index": 2,
+      "before": null,
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_bosluk_imparatoru",
+        "playing": true,
+        "startClock": 0
+      },
+      "ingame": {
+        "js_heap_bytes": 64490012,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8433,
+          "jsEventListeners": 797
+        },
+        "cache": {
+          "rows": [
+            {
+              "key": "boss_bosluk_imparatoru|idle",
+              "id": 3,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_kullerin_hukumdari|idle",
+              "id": 1,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_ucurum_ejderi|idle",
+              "id": 2,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            }
+          ],
+          "idle": 3,
+          "bosses": 0
+        }
+      },
+      "exited": {
+        "js_heap_bytes": 64561060,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8531,
+          "jsEventListeners": 797
+        },
+        "cache": {
+          "rows": [
+            {
+              "key": "boss_bosluk_imparatoru|idle",
+              "id": 3,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_kullerin_hukumdari|idle",
+              "id": 1,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_ucurum_ejderi|idle",
+              "id": 2,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            }
+          ],
+          "idle": 3,
+          "bosses": 0
+        }
+      }
+    },
+    {
+      "width": 740,
+      "index": 0,
+      "before": null,
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_kullerin_hukumdari",
+        "playing": true,
+        "startClock": 0
+      },
+      "ingame": {
+        "js_heap_bytes": 64620192,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8433,
+          "jsEventListeners": 797
+        },
+        "cache": {
+          "rows": [
+            {
+              "key": "boss_bosluk_imparatoru|idle",
+              "id": 3,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_kullerin_hukumdari|idle",
+              "id": 1,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_ucurum_ejderi|idle",
+              "id": 2,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            }
+          ],
+          "idle": 3,
+          "bosses": 0
+        }
+      },
+      "exited": {
+        "js_heap_bytes": 64716788,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8531,
+          "jsEventListeners": 797
+        },
+        "cache": {
+          "rows": [
+            {
+              "key": "boss_bosluk_imparatoru|idle",
+              "id": 3,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_kullerin_hukumdari|idle",
+              "id": 1,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_ucurum_ejderi|idle",
+              "id": 2,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            }
+          ],
+          "idle": 3,
+          "bosses": 0
+        }
+      }
+    },
+    {
+      "width": 740,
+      "index": 1,
+      "before": null,
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_ucurum_ejderi",
+        "playing": true,
+        "startClock": 0
+      },
+      "ingame": {
+        "js_heap_bytes": 64784980,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8434,
+          "jsEventListeners": 799
+        },
+        "cache": {
+          "rows": [
+            {
+              "key": "boss_bosluk_imparatoru|idle",
+              "id": 3,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_kullerin_hukumdari|idle",
+              "id": 1,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_ucurum_ejderi|idle",
+              "id": 2,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            }
+          ],
+          "idle": 3,
+          "bosses": 0
+        }
+      },
+      "exited": {
+        "js_heap_bytes": 64785476,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8532,
+          "jsEventListeners": 799
+        },
+        "cache": {
+          "rows": [
+            {
+              "key": "boss_bosluk_imparatoru|idle",
+              "id": 3,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_kullerin_hukumdari|idle",
+              "id": 1,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_ucurum_ejderi|idle",
+              "id": 2,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            }
+          ],
+          "idle": 3,
+          "bosses": 0
+        }
+      }
+    },
+    {
+      "width": 740,
+      "index": 2,
+      "before": null,
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_bosluk_imparatoru",
+        "playing": true,
+        "startClock": 0
+      },
+      "ingame": {
+        "js_heap_bytes": 64757564,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8438,
+          "jsEventListeners": 807
+        },
+        "cache": {
+          "rows": [
+            {
+              "key": "boss_bosluk_imparatoru|idle",
+              "id": 3,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_kullerin_hukumdari|idle",
+              "id": 1,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_ucurum_ejderi|idle",
+              "id": 2,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            }
+          ],
+          "idle": 3,
+          "bosses": 0
+        }
+      },
+      "exited": {
+        "js_heap_bytes": 64812948,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8536,
+          "jsEventListeners": 807
+        },
+        "cache": {
+          "rows": [
+            {
+              "key": "boss_bosluk_imparatoru|idle",
+              "id": 3,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_kullerin_hukumdari|idle",
+              "id": 1,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            },
+            {
+              "key": "boss_ucurum_ejderi|idle",
+              "id": 2,
+              "ready": true,
+              "width": 768,
+              "height": 384
+            }
+          ],
+          "idle": 3,
+          "bosses": 0
+        }
+      }
+    }
+  ],
+  "complete": true,
+  "browser": "142.0.7444.59",
+  "acceptance": [
+    {
+      "width": 740,
+      "stable": true,
+      "no_spawn": true,
+      "total_idle": 3
+    }
+  ]
+}
