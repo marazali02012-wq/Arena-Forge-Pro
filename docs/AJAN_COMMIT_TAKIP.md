@@ -148,6 +148,12 @@
 
 ## QA, test, paket aracı ve rapor kayıtları
 
+### 948db79 · M05 Alize Bıçaklı doğal özel saldırı
+- **TEST BEKLİYOR** · Yerel kapsam geçti; ikinci hedef ve fiziksel Android ayrı · Ajan 5 · 2026-12-10T23:44:54Z.
+- `dot/phase28-m05-alize-qa`; [`948db799f0642951ba0c15a41cc9a7f0a5202944`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/948db799f0642951ba0c15a41cc9a7f0a5202944), `qa/v317-full-audit/phase28-m05/M05-ALIZE-DOGAL.md`.
+- Girdi/çıktı HTML SHA-256 `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`. 740 ve 800 gerçek yerel kart sürükleme, iki −18 özel isabet, ilk hedefin 0,042 arkasına geçiş, turkuaz iz görülüyor. Altı kare denetlendi, oyun değişmedi.
+- Özel Drive ZIP SHA-256 `65332b5618301c4925e1bb7a69865c951cb8764b3b4cdff37da253d90a9a392e`. Entegrasyon yok.
+
 ### 13e8ad6 · Gizli Bölge: aynı hafta ödül bir kez
 - **TEST BEKLİYOR** · Yerel QA geçti; 800, hafta geçişi ve cihaz ayrı · Ajan 4 · 2026-12-10T23:42:41Z.
 - `dot/phase28-p0-nine-mode-qa`; [`13e8ad627af6132ec3199097518ede26ce603ffd`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/13e8ad627af6132ec3199097518ede26ce603ffd), `qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-12-GOLGE-WEEKLY.json`.
