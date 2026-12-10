@@ -1,0 +1,499 @@
+{
+  "before": "7dab89d32344c5fd25ce786825126e145da5fbbd4ad4f1dab20b0f1a79ac161a",
+  "after": "71e7ef104759e3c749576f60c3b3c0d0675f4dffa090b456370d126bb97f6b3b",
+  "equal_ticks": 4440,
+  "results": {
+    "740-ally-0-afn_alize_bicakli-special": {
+      "hpLoss": 15,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-ally-0-afn_bulut_dalgici-special": {
+      "hpLoss": 22,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-ally-0-afn_toprak_yarici-normal": {
+      "hpLoss": 50,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-ally-0-afn_toprak_yarici-special": {
+      "hpLoss": 24,
+      "buriedTicks": 26,
+      "emergePaints": 12,
+      "atlasFrames": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    "740-ally-0-afn_toprak_yarici-cut": {
+      "hpLoss": 0,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-ally-1-afn_alize_bicakli-special": {
+      "hpLoss": 15,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-ally-1-afn_bulut_dalgici-special": {
+      "hpLoss": 22,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-ally-1-afn_toprak_yarici-normal": {
+      "hpLoss": 50,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-ally-1-afn_toprak_yarici-special": {
+      "hpLoss": 24,
+      "buriedTicks": 26,
+      "emergePaints": 12,
+      "atlasFrames": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    "740-ally-1-afn_toprak_yarici-cut": {
+      "hpLoss": 0,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-ally-2-afn_alize_bicakli-special": {
+      "hpLoss": 15,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-ally-2-afn_bulut_dalgici-special": {
+      "hpLoss": 22,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-ally-2-afn_toprak_yarici-normal": {
+      "hpLoss": 50,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-ally-2-afn_toprak_yarici-special": {
+      "hpLoss": 24,
+      "buriedTicks": 26,
+      "emergePaints": 12,
+      "atlasFrames": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    "740-ally-2-afn_toprak_yarici-cut": {
+      "hpLoss": 0,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-enemy-0-afn_alize_bicakli-special": {
+      "hpLoss": 15,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-enemy-0-afn_bulut_dalgici-special": {
+      "hpLoss": 22,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-enemy-0-afn_toprak_yarici-normal": {
+      "hpLoss": 50,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-enemy-0-afn_toprak_yarici-special": {
+      "hpLoss": 24,
+      "buriedTicks": 26,
+      "emergePaints": 12,
+      "atlasFrames": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    "740-enemy-0-afn_toprak_yarici-cut": {
+      "hpLoss": 0,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-enemy-1-afn_alize_bicakli-special": {
+      "hpLoss": 15,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-enemy-1-afn_bulut_dalgici-special": {
+      "hpLoss": 22,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-enemy-1-afn_toprak_yarici-normal": {
+      "hpLoss": 50,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-enemy-1-afn_toprak_yarici-special": {
+      "hpLoss": 24,
+      "buriedTicks": 26,
+      "emergePaints": 12,
+      "atlasFrames": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    "740-enemy-1-afn_toprak_yarici-cut": {
+      "hpLoss": 0,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-enemy-2-afn_alize_bicakli-special": {
+      "hpLoss": 15,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-enemy-2-afn_bulut_dalgici-special": {
+      "hpLoss": 22,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-enemy-2-afn_toprak_yarici-normal": {
+      "hpLoss": 50,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "740-enemy-2-afn_toprak_yarici-special": {
+      "hpLoss": 24,
+      "buriedTicks": 26,
+      "emergePaints": 12,
+      "atlasFrames": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    "740-enemy-2-afn_toprak_yarici-cut": {
+      "hpLoss": 0,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-ally-0-afn_alize_bicakli-special": {
+      "hpLoss": 15,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-ally-0-afn_bulut_dalgici-special": {
+      "hpLoss": 22,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-ally-0-afn_toprak_yarici-normal": {
+      "hpLoss": 50,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-ally-0-afn_toprak_yarici-special": {
+      "hpLoss": 24,
+      "buriedTicks": 26,
+      "emergePaints": 12,
+      "atlasFrames": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    "800-ally-0-afn_toprak_yarici-cut": {
+      "hpLoss": 0,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-ally-1-afn_alize_bicakli-special": {
+      "hpLoss": 15,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-ally-1-afn_bulut_dalgici-special": {
+      "hpLoss": 22,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-ally-1-afn_toprak_yarici-normal": {
+      "hpLoss": 50,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-ally-1-afn_toprak_yarici-special": {
+      "hpLoss": 24,
+      "buriedTicks": 26,
+      "emergePaints": 12,
+      "atlasFrames": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    "800-ally-1-afn_toprak_yarici-cut": {
+      "hpLoss": 0,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-ally-2-afn_alize_bicakli-special": {
+      "hpLoss": 15,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-ally-2-afn_bulut_dalgici-special": {
+      "hpLoss": 22,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-ally-2-afn_toprak_yarici-normal": {
+      "hpLoss": 50,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-ally-2-afn_toprak_yarici-special": {
+      "hpLoss": 24,
+      "buriedTicks": 26,
+      "emergePaints": 12,
+      "atlasFrames": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    "800-ally-2-afn_toprak_yarici-cut": {
+      "hpLoss": 0,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-enemy-0-afn_alize_bicakli-special": {
+      "hpLoss": 15,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-enemy-0-afn_bulut_dalgici-special": {
+      "hpLoss": 22,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-enemy-0-afn_toprak_yarici-normal": {
+      "hpLoss": 50,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-enemy-0-afn_toprak_yarici-special": {
+      "hpLoss": 24,
+      "buriedTicks": 26,
+      "emergePaints": 12,
+      "atlasFrames": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    "800-enemy-0-afn_toprak_yarici-cut": {
+      "hpLoss": 0,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-enemy-1-afn_alize_bicakli-special": {
+      "hpLoss": 15,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-enemy-1-afn_bulut_dalgici-special": {
+      "hpLoss": 22,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-enemy-1-afn_toprak_yarici-normal": {
+      "hpLoss": 50,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-enemy-1-afn_toprak_yarici-special": {
+      "hpLoss": 24,
+      "buriedTicks": 26,
+      "emergePaints": 12,
+      "atlasFrames": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    "800-enemy-1-afn_toprak_yarici-cut": {
+      "hpLoss": 0,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-enemy-2-afn_alize_bicakli-special": {
+      "hpLoss": 15,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-enemy-2-afn_bulut_dalgici-special": {
+      "hpLoss": 22,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-enemy-2-afn_toprak_yarici-normal": {
+      "hpLoss": 50,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    },
+    "800-enemy-2-afn_toprak_yarici-special": {
+      "hpLoss": 24,
+      "buriedTicks": 26,
+      "emergePaints": 12,
+      "atlasFrames": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ]
+    },
+    "800-enemy-2-afn_toprak_yarici-cut": {
+      "hpLoss": 0,
+      "buriedTicks": 0,
+      "emergePaints": 0,
+      "atlasFrames": []
+    }
+  }
+}
