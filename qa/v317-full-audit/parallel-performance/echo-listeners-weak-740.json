@@ -1,0 +1,198 @@
+{
+  "source": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "instrumented": "eafa28a6288139888a1d15127cf21b7deadf3939064b4fb816f7e84c2c03300e",
+  "browser": "142.0.7444.59",
+  "width": 740,
+  "completed": 5,
+  "errors": [],
+  "rows": [
+    {
+      "name": "menu-cold",
+      "doc": {
+        "documents": 2,
+        "nodes": 8228,
+        "jsEventListeners": 691
+      },
+      "heap": 65580292,
+      "globals": 160,
+      "locals": 207,
+      "detached": 17,
+      "local_deck": {}
+    },
+    {
+      "name": "menu-1-gc",
+      "doc": {
+        "documents": 1,
+        "nodes": 8556,
+        "jsEventListeners": 791
+      },
+      "heap": 67847100,
+      "globals": 170,
+      "locals": 223,
+      "detached": 17,
+      "local_deck": {
+        "BUTTON|null|pointerdown|false|at http://127.0.0.1:44801/:14402:7 / at Array.forEach (<anonymous>)": {
+          "count": 4,
+          "detached": 0,
+          "phases": {
+            "play-1": 4
+          }
+        },
+        "BUTTON|null|click|false|at http://127.0.0.1:44801/:14405:7 / at Array.forEach (<anonymous>)": {
+          "count": 4,
+          "detached": 0,
+          "phases": {
+            "play-1": 4
+          }
+        },
+        "BUTTON|null|contextmenu|false|at http://127.0.0.1:44801/:14406:7 / at Array.forEach (<anonymous>)": {
+          "count": 4,
+          "detached": 0,
+          "phases": {
+            "play-1": 4
+          }
+        }
+      }
+    },
+    {
+      "name": "menu-2-gc",
+      "doc": {
+        "documents": 1,
+        "nodes": 8561,
+        "jsEventListeners": 805
+      },
+      "heap": 67899980,
+      "globals": 170,
+      "locals": 223,
+      "detached": 17,
+      "local_deck": {
+        "BUTTON|null|pointerdown|false|at http://127.0.0.1:44801/:14402:7 / at Array.forEach (<anonymous>)": {
+          "count": 4,
+          "detached": 0,
+          "phases": {
+            "play-2": 4
+          }
+        },
+        "BUTTON|null|click|false|at http://127.0.0.1:44801/:14405:7 / at Array.forEach (<anonymous>)": {
+          "count": 4,
+          "detached": 0,
+          "phases": {
+            "play-2": 4
+          }
+        },
+        "BUTTON|null|contextmenu|false|at http://127.0.0.1:44801/:14406:7 / at Array.forEach (<anonymous>)": {
+          "count": 4,
+          "detached": 0,
+          "phases": {
+            "play-2": 4
+          }
+        }
+      }
+    },
+    {
+      "name": "menu-3-gc",
+      "doc": {
+        "documents": 1,
+        "nodes": 8564,
+        "jsEventListeners": 811
+      },
+      "heap": 68107128,
+      "globals": 170,
+      "locals": 223,
+      "detached": 17,
+      "local_deck": {
+        "BUTTON|null|pointerdown|false|at http://127.0.0.1:44801/:14402:7 / at Array.forEach (<anonymous>)": {
+          "count": 4,
+          "detached": 0,
+          "phases": {
+            "play-3": 4
+          }
+        },
+        "BUTTON|null|click|false|at http://127.0.0.1:44801/:14405:7 / at Array.forEach (<anonymous>)": {
+          "count": 4,
+          "detached": 0,
+          "phases": {
+            "play-3": 4
+          }
+        },
+        "BUTTON|null|contextmenu|false|at http://127.0.0.1:44801/:14406:7 / at Array.forEach (<anonymous>)": {
+          "count": 4,
+          "detached": 0,
+          "phases": {
+            "play-3": 4
+          }
+        }
+      }
+    },
+    {
+      "name": "menu-4-gc",
+      "doc": {
+        "documents": 1,
+        "nodes": 8567,
+        "jsEventListeners": 817
+      },
+      "heap": 68172860,
+      "globals": 170,
+      "locals": 223,
+      "detached": 17,
+      "local_deck": {
+        "BUTTON|null|pointerdown|false|at http://127.0.0.1:44801/:14402:7 / at Array.forEach (<anonymous>)": {
+          "count": 4,
+          "detached": 0,
+          "phases": {
+            "play-4": 4
+          }
+        },
+        "BUTTON|null|click|false|at http://127.0.0.1:44801/:14405:7 / at Array.forEach (<anonymous>)": {
+          "count": 4,
+          "detached": 0,
+          "phases": {
+            "play-4": 4
+          }
+        },
+        "BUTTON|null|contextmenu|false|at http://127.0.0.1:44801/:14406:7 / at Array.forEach (<anonymous>)": {
+          "count": 4,
+          "detached": 0,
+          "phases": {
+            "play-4": 4
+          }
+        }
+      }
+    },
+    {
+      "name": "menu-5-gc",
+      "doc": {
+        "documents": 1,
+        "nodes": 8567,
+        "jsEventListeners": 817
+      },
+      "heap": 68263272,
+      "globals": 170,
+      "locals": 223,
+      "detached": 17,
+      "local_deck": {
+        "BUTTON|null|pointerdown|false|at http://127.0.0.1:44801/:14402:7 / at Array.forEach (<anonymous>)": {
+          "count": 4,
+          "detached": 0,
+          "phases": {
+            "play-5": 4
+          }
+        },
+        "BUTTON|null|click|false|at http://127.0.0.1:44801/:14405:7 / at Array.forEach (<anonymous>)": {
+          "count": 4,
+          "detached": 0,
+          "phases": {
+            "play-5": 4
+          }
+        },
+        "BUTTON|null|contextmenu|false|at http://127.0.0.1:44801/:14406:7 / at Array.forEach (<anonymous>)": {
+          "count": 4,
+          "detached": 0,
+          "phases": {
+            "play-5": 4
+          }
+        }
+      }
+    }
+  ]
+}
