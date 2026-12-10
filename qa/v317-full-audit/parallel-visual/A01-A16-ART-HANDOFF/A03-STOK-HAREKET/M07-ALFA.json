@@ -1,0 +1,589 @@
+{
+  "atlas": {
+    "m": 7,
+    "file": "m07-fbx-earth/earth-fbx.webp",
+    "sha256": "1e09fad0195941adea3e7b13408795c4f32725452b06d7eaf9655e0344aa11bc",
+    "cell": 80,
+    "normal": [
+      9,
+      15
+    ],
+    "phases": [
+      [
+        24,
+        6
+      ],
+      null,
+      null
+    ],
+    "anchor": 0
+  },
+  "nativeSize": [
+    640,
+    400
+  ],
+  "registeredBase": 63,
+  "referenceHeight": 49,
+  "frames": {
+    "0": {
+      "boundsAlpha64": [
+        17,
+        14,
+        64,
+        63
+      ],
+      "recordedAtlasBounds": [
+        17,
+        14,
+        64,
+        63
+      ]
+    },
+    "1": {
+      "boundsAlpha64": [
+        17,
+        14,
+        64,
+        63
+      ],
+      "recordedAtlasBounds": [
+        17,
+        14,
+        64,
+        63
+      ]
+    },
+    "2": {
+      "boundsAlpha64": [
+        15,
+        13,
+        71,
+        63
+      ],
+      "recordedAtlasBounds": [
+        14,
+        13,
+        71,
+        63
+      ]
+    },
+    "3": {
+      "boundsAlpha64": [
+        14,
+        13,
+        71,
+        63
+      ],
+      "recordedAtlasBounds": [
+        14,
+        13,
+        71,
+        63
+      ]
+    },
+    "4": {
+      "boundsAlpha64": [
+        14,
+        13,
+        71,
+        63
+      ],
+      "recordedAtlasBounds": [
+        14,
+        13,
+        71,
+        63
+      ]
+    },
+    "5": {
+      "boundsAlpha64": [
+        15,
+        13,
+        72,
+        63
+      ],
+      "recordedAtlasBounds": [
+        15,
+        13,
+        72,
+        63
+      ]
+    },
+    "6": {
+      "boundsAlpha64": [
+        15,
+        13,
+        72,
+        63
+      ],
+      "recordedAtlasBounds": [
+        15,
+        13,
+        72,
+        63
+      ]
+    },
+    "7": {
+      "boundsAlpha64": [
+        15,
+        13,
+        71,
+        63
+      ],
+      "recordedAtlasBounds": [
+        15,
+        13,
+        72,
+        63
+      ]
+    },
+    "8": {
+      "boundsAlpha64": [
+        16,
+        13,
+        70,
+        63
+      ],
+      "recordedAtlasBounds": [
+        16,
+        13,
+        70,
+        63
+      ]
+    },
+    "9": {
+      "boundsAlpha64": [
+        5,
+        15,
+        69,
+        63
+      ],
+      "recordedAtlasBounds": [
+        5,
+        15,
+        69,
+        63
+      ]
+    },
+    "10": {
+      "boundsAlpha64": [
+        5,
+        16,
+        69,
+        63
+      ],
+      "recordedAtlasBounds": [
+        5,
+        16,
+        69,
+        63
+      ]
+    },
+    "11": {
+      "boundsAlpha64": [
+        5,
+        16,
+        69,
+        63
+      ],
+      "recordedAtlasBounds": [
+        5,
+        16,
+        69,
+        63
+      ]
+    },
+    "12": {
+      "boundsAlpha64": [
+        5,
+        16,
+        67,
+        63
+      ],
+      "recordedAtlasBounds": [
+        4,
+        16,
+        67,
+        63
+      ]
+    },
+    "13": {
+      "boundsAlpha64": [
+        5,
+        15,
+        67,
+        63
+      ],
+      "recordedAtlasBounds": [
+        5,
+        15,
+        67,
+        63
+      ]
+    },
+    "14": {
+      "boundsAlpha64": [
+        5,
+        15,
+        67,
+        63
+      ],
+      "recordedAtlasBounds": [
+        5,
+        15,
+        67,
+        63
+      ]
+    },
+    "15": {
+      "boundsAlpha64": [
+        4,
+        15,
+        65,
+        63
+      ],
+      "recordedAtlasBounds": [
+        4,
+        14,
+        65,
+        63
+      ]
+    },
+    "16": {
+      "boundsAlpha64": [
+        4,
+        14,
+        65,
+        63
+      ],
+      "recordedAtlasBounds": [
+        4,
+        14,
+        65,
+        63
+      ]
+    },
+    "17": {
+      "boundsAlpha64": [
+        4,
+        14,
+        65,
+        63
+      ],
+      "recordedAtlasBounds": [
+        4,
+        14,
+        65,
+        63
+      ]
+    },
+    "18": {
+      "boundsAlpha64": [
+        15,
+        14,
+        62,
+        63
+      ],
+      "recordedAtlasBounds": [
+        15,
+        13,
+        62,
+        63
+      ]
+    },
+    "19": {
+      "boundsAlpha64": [
+        15,
+        14,
+        62,
+        63
+      ],
+      "recordedAtlasBounds": [
+        15,
+        13,
+        62,
+        63
+      ]
+    },
+    "20": {
+      "boundsAlpha64": [
+        16,
+        13,
+        63,
+        63
+      ],
+      "recordedAtlasBounds": [
+        16,
+        13,
+        63,
+        63
+      ]
+    },
+    "21": {
+      "boundsAlpha64": [
+        17,
+        14,
+        64,
+        63
+      ],
+      "recordedAtlasBounds": [
+        17,
+        14,
+        64,
+        63
+      ]
+    },
+    "22": {
+      "boundsAlpha64": [
+        17,
+        14,
+        64,
+        63
+      ],
+      "recordedAtlasBounds": [
+        17,
+        14,
+        64,
+        63
+      ]
+    },
+    "23": {
+      "boundsAlpha64": [
+        17,
+        14,
+        64,
+        63
+      ],
+      "recordedAtlasBounds": [
+        17,
+        14,
+        64,
+        63
+      ]
+    },
+    "24": {
+      "boundsAlpha64": [
+        17,
+        14,
+        64,
+        63
+      ],
+      "recordedAtlasBounds": [
+        17,
+        14,
+        64,
+        63
+      ]
+    },
+    "25": {
+      "boundsAlpha64": [
+        17,
+        14,
+        64,
+        63
+      ],
+      "recordedAtlasBounds": [
+        17,
+        14,
+        64,
+        63
+      ]
+    },
+    "26": {
+      "boundsAlpha64": [
+        15,
+        13,
+        71,
+        63
+      ],
+      "recordedAtlasBounds": [
+        14,
+        13,
+        71,
+        63
+      ]
+    },
+    "27": {
+      "boundsAlpha64": [
+        14,
+        13,
+        71,
+        63
+      ],
+      "recordedAtlasBounds": [
+        14,
+        13,
+        71,
+        63
+      ]
+    },
+    "28": {
+      "boundsAlpha64": [
+        14,
+        13,
+        72,
+        63
+      ],
+      "recordedAtlasBounds": [
+        14,
+        13,
+        72,
+        63
+      ]
+    },
+    "29": {
+      "boundsAlpha64": [
+        15,
+        13,
+        71,
+        63
+      ],
+      "recordedAtlasBounds": [
+        15,
+        13,
+        72,
+        63
+      ]
+    },
+    "30": {
+      "boundsAlpha64": [
+        18,
+        27,
+        63,
+        64
+      ],
+      "recordedAtlasBounds": [
+        17,
+        26,
+        63,
+        64
+      ]
+    },
+    "31": {
+      "boundsAlpha64": [
+        15,
+        27,
+        63,
+        64
+      ],
+      "recordedAtlasBounds": [
+        15,
+        27,
+        63,
+        64
+      ]
+    },
+    "32": {
+      "boundsAlpha64": [
+        13,
+        25,
+        68,
+        64
+      ],
+      "recordedAtlasBounds": [
+        12,
+        25,
+        68,
+        64
+      ]
+    },
+    "33": {
+      "boundsAlpha64": [
+        11,
+        23,
+        66,
+        64
+      ],
+      "recordedAtlasBounds": [
+        11,
+        23,
+        66,
+        64
+      ]
+    },
+    "34": {
+      "boundsAlpha64": [
+        11,
+        18,
+        66,
+        64
+      ],
+      "recordedAtlasBounds": [
+        11,
+        18,
+        66,
+        64
+      ]
+    },
+    "35": {
+      "boundsAlpha64": [
+        13,
+        14,
+        69,
+        63
+      ],
+      "recordedAtlasBounds": [
+        13,
+        14,
+        69,
+        63
+      ]
+    },
+    "36": {
+      "boundsAlpha64": [
+        15,
+        14,
+        61,
+        63
+      ],
+      "recordedAtlasBounds": [
+        14,
+        14,
+        61,
+        63
+      ]
+    },
+    "37": {
+      "boundsAlpha64": [
+        16,
+        14,
+        62,
+        63
+      ],
+      "recordedAtlasBounds": [
+        15,
+        13,
+        62,
+        63
+      ]
+    },
+    "38": {
+      "boundsAlpha64": [
+        17,
+        14,
+        64,
+        63
+      ],
+      "recordedAtlasBounds": [
+        17,
+        14,
+        64,
+        63
+      ]
+    },
+    "39": {
+      "boundsAlpha64": [
+        17,
+        14,
+        64,
+        63
+      ],
+      "recordedAtlasBounds": [
+        17,
+        14,
+        64,
+        63
+      ]
+    }
+  }
+}

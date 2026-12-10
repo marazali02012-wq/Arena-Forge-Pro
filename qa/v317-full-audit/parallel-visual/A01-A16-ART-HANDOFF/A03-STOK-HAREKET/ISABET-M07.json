@@ -1,0 +1,190 @@
+{
+  "sourceSHA": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "24Impacts": [
+    {
+      "run": "740-ally-L0-normal",
+      "impacts": [
+        {
+          "t": 10.32,
+          "frame": 9,
+          "hp": 2969
+        },
+        {
+          "t": 11.456,
+          "frame": 9,
+          "hp": 2938
+        }
+      ]
+    },
+    {
+      "run": "740-ally-L1-normal",
+      "impacts": [
+        {
+          "t": 10.32,
+          "frame": 9,
+          "hp": 2969
+        },
+        {
+          "t": 11.456,
+          "frame": 9,
+          "hp": 2938
+        }
+      ]
+    },
+    {
+      "run": "740-ally-L2-normal",
+      "impacts": [
+        {
+          "t": 10.32,
+          "frame": 9,
+          "hp": 2969
+        },
+        {
+          "t": 11.456,
+          "frame": 9,
+          "hp": 2938
+        }
+      ]
+    },
+    {
+      "run": "740-enemy-L0-normal",
+      "impacts": [
+        {
+          "t": 10.32,
+          "frame": 9,
+          "hp": 2969
+        },
+        {
+          "t": 11.456,
+          "frame": 9,
+          "hp": 2938
+        }
+      ]
+    },
+    {
+      "run": "740-enemy-L1-normal",
+      "impacts": [
+        {
+          "t": 10.32,
+          "frame": 9,
+          "hp": 2969
+        },
+        {
+          "t": 11.456,
+          "frame": 9,
+          "hp": 2938
+        }
+      ]
+    },
+    {
+      "run": "740-enemy-L2-normal",
+      "impacts": [
+        {
+          "t": 10.32,
+          "frame": 9,
+          "hp": 2969
+        },
+        {
+          "t": 11.456,
+          "frame": 9,
+          "hp": 2938
+        }
+      ]
+    },
+    {
+      "run": "800-ally-L0-normal",
+      "impacts": [
+        {
+          "t": 10.32,
+          "frame": 9,
+          "hp": 2969
+        },
+        {
+          "t": 11.456,
+          "frame": 9,
+          "hp": 2938
+        }
+      ]
+    },
+    {
+      "run": "800-ally-L1-normal",
+      "impacts": [
+        {
+          "t": 10.32,
+          "frame": 9,
+          "hp": 2969
+        },
+        {
+          "t": 11.456,
+          "frame": 9,
+          "hp": 2938
+        }
+      ]
+    },
+    {
+      "run": "800-ally-L2-normal",
+      "impacts": [
+        {
+          "t": 10.32,
+          "frame": 9,
+          "hp": 2969
+        },
+        {
+          "t": 11.456,
+          "frame": 9,
+          "hp": 2938
+        }
+      ]
+    },
+    {
+      "run": "800-enemy-L0-normal",
+      "impacts": [
+        {
+          "t": 10.32,
+          "frame": 9,
+          "hp": 2969
+        },
+        {
+          "t": 11.456,
+          "frame": 9,
+          "hp": 2938
+        }
+      ]
+    },
+    {
+      "run": "800-enemy-L1-normal",
+      "impacts": [
+        {
+          "t": 10.32,
+          "frame": 9,
+          "hp": 2969
+        },
+        {
+          "t": 11.456,
+          "frame": 9,
+          "hp": 2938
+        }
+      ]
+    },
+    {
+      "run": "800-enemy-L2-normal",
+      "impacts": [
+        {
+          "t": 10.32,
+          "frame": 9,
+          "hp": 2969
+        },
+        {
+          "t": 11.456,
+          "frame": 9,
+          "hp": 2938
+        }
+      ]
+    }
+  ],
+  "actualModeDraws": {
+    "walk_False": 2280,
+    "normal_True": 828,
+    "hurt_False": 72
+  }
+}

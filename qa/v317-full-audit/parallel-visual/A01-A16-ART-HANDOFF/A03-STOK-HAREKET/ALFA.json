@@ -1,0 +1,480 @@
+{
+  "meta": {
+    "width": 47.0,
+    "height": 49.0,
+    "hover": 0
+  },
+  "states": {
+    "walk": {
+      "sha": "dde3086e6c11b7f4b35d75b157d914db18544f809bca6d56aedd2d3458ec9a42",
+      "frames": [
+        {
+          "frame": 0,
+          "bbox64": [
+            14,
+            15,
+            67,
+            63
+          ],
+          "alphaHalfBottom64": [
+            63,
+            63
+          ],
+          "engineAnchors": [
+            15,
+            63,
+            21,
+            38
+          ]
+        },
+        {
+          "frame": 1,
+          "bbox64": [
+            13,
+            15,
+            68,
+            63
+          ],
+          "alphaHalfBottom64": [
+            63,
+            63
+          ],
+          "engineAnchors": [
+            15,
+            63,
+            20,
+            38
+          ]
+        },
+        {
+          "frame": 2,
+          "bbox64": [
+            17,
+            12,
+            64,
+            62
+          ],
+          "alphaHalfBottom64": [
+            62,
+            62
+          ],
+          "engineAnchors": [
+            12,
+            62,
+            24,
+            38
+          ]
+        },
+        {
+          "frame": 3,
+          "bbox64": [
+            17,
+            13,
+            63,
+            63
+          ],
+          "alphaHalfBottom64": [
+            63,
+            63
+          ],
+          "engineAnchors": [
+            13,
+            63,
+            24,
+            38
+          ]
+        },
+        {
+          "frame": 4,
+          "bbox64": [
+            17,
+            14,
+            64,
+            63
+          ],
+          "alphaHalfBottom64": [
+            63,
+            62
+          ],
+          "engineAnchors": [
+            14,
+            63,
+            24,
+            38
+          ]
+        },
+        {
+          "frame": 5,
+          "bbox64": [
+            17,
+            14,
+            64,
+            63
+          ],
+          "alphaHalfBottom64": [
+            63,
+            61
+          ],
+          "engineAnchors": [
+            14,
+            62,
+            24,
+            38
+          ]
+        },
+        {
+          "frame": 6,
+          "bbox64": [
+            17,
+            12,
+            64,
+            62
+          ],
+          "alphaHalfBottom64": [
+            62,
+            62
+          ],
+          "engineAnchors": [
+            12,
+            62,
+            24,
+            38
+          ]
+        },
+        {
+          "frame": 7,
+          "bbox64": [
+            17,
+            13,
+            63,
+            63
+          ],
+          "alphaHalfBottom64": [
+            63,
+            63
+          ],
+          "engineAnchors": [
+            13,
+            63,
+            24,
+            38
+          ]
+        }
+      ]
+    },
+    "attack": {
+      "sha": "2dad5533d3079a80d9bc3f87945f967cdb9682cdaff329dffac713cd9af87e18",
+      "frames": [
+        {
+          "frame": 0,
+          "bbox64": [
+            17,
+            14,
+            64,
+            63
+          ],
+          "alphaHalfBottom64": [
+            63,
+            63
+          ],
+          "engineAnchors": [
+            14,
+            63,
+            24,
+            38
+          ]
+        },
+        {
+          "frame": 1,
+          "bbox64": [
+            15,
+            13,
+            71,
+            63
+          ],
+          "alphaHalfBottom64": [
+            62,
+            63
+          ],
+          "engineAnchors": [
+            13,
+            63,
+            22,
+            38
+          ]
+        },
+        {
+          "frame": 2,
+          "bbox64": [
+            16,
+            13,
+            72,
+            63
+          ],
+          "alphaHalfBottom64": [
+            62,
+            63
+          ],
+          "engineAnchors": [
+            13,
+            63,
+            23,
+            38
+          ]
+        },
+        {
+          "frame": 3,
+          "bbox64": [
+            8,
+            14,
+            69,
+            63
+          ],
+          "alphaHalfBottom64": [
+            62,
+            63
+          ],
+          "engineAnchors": [
+            14,
+            63,
+            15,
+            38
+          ]
+        },
+        {
+          "frame": 4,
+          "bbox64": [
+            5,
+            14,
+            67,
+            63
+          ],
+          "alphaHalfBottom64": [
+            62,
+            63
+          ],
+          "engineAnchors": [
+            14,
+            63,
+            12,
+            38
+          ]
+        },
+        {
+          "frame": 5,
+          "bbox64": [
+            4,
+            14,
+            65,
+            63
+          ],
+          "alphaHalfBottom64": [
+            62,
+            63
+          ],
+          "engineAnchors": [
+            14,
+            63,
+            10,
+            38
+          ]
+        },
+        {
+          "frame": 6,
+          "bbox64": [
+            16,
+            13,
+            63,
+            63
+          ],
+          "alphaHalfBottom64": [
+            63,
+            63
+          ],
+          "engineAnchors": [
+            13,
+            63,
+            23,
+            38
+          ]
+        },
+        {
+          "frame": 7,
+          "bbox64": [
+            17,
+            14,
+            64,
+            63
+          ],
+          "alphaHalfBottom64": [
+            63,
+            63
+          ],
+          "engineAnchors": [
+            14,
+            63,
+            24,
+            38
+          ]
+        }
+      ]
+    },
+    "hurt": {
+      "sha": "9163eea6edd9066b9c118d9fe7834076cbbe6b874ab24ce741fd1ca3cf745312",
+      "frames": [
+        {
+          "frame": 0,
+          "bbox64": [
+            17,
+            14,
+            64,
+            63
+          ],
+          "alphaHalfBottom64": [
+            63,
+            63
+          ],
+          "engineAnchors": [
+            14,
+            63,
+            24,
+            38
+          ]
+        },
+        {
+          "frame": 1,
+          "bbox64": [
+            14,
+            12,
+            70,
+            63
+          ],
+          "alphaHalfBottom64": [
+            63,
+            60
+          ],
+          "engineAnchors": [
+            12,
+            63,
+            21,
+            38
+          ]
+        },
+        {
+          "frame": 2,
+          "bbox64": [
+            18,
+            12,
+            75,
+            63
+          ],
+          "alphaHalfBottom64": [
+            63,
+            62
+          ],
+          "engineAnchors": [
+            11,
+            62,
+            25,
+            38
+          ]
+        },
+        {
+          "frame": 3,
+          "bbox64": [
+            17,
+            12,
+            74,
+            63
+          ],
+          "alphaHalfBottom64": [
+            63,
+            63
+          ],
+          "engineAnchors": [
+            12,
+            63,
+            24,
+            38
+          ]
+        },
+        {
+          "frame": 4,
+          "bbox64": [
+            15,
+            12,
+            71,
+            63
+          ],
+          "alphaHalfBottom64": [
+            63,
+            61
+          ],
+          "engineAnchors": [
+            12,
+            63,
+            22,
+            38
+          ]
+        },
+        {
+          "frame": 5,
+          "bbox64": [
+            13,
+            12,
+            69,
+            63
+          ],
+          "alphaHalfBottom64": [
+            63,
+            58
+          ],
+          "engineAnchors": [
+            12,
+            63,
+            19,
+            38
+          ]
+        },
+        {
+          "frame": 6,
+          "bbox64": [
+            18,
+            14,
+            66,
+            63
+          ],
+          "alphaHalfBottom64": [
+            63,
+            63
+          ],
+          "engineAnchors": [
+            14,
+            63,
+            25,
+            38
+          ]
+        },
+        {
+          "frame": 7,
+          "bbox64": [
+            17,
+            14,
+            65,
+            63
+          ],
+          "alphaHalfBottom64": [
+            63,
+            63
+          ],
+          "engineAnchors": [
+            14,
+            63,
+            24,
+            38
+          ]
+        }
+      ]
+    }
+  }
+}
