@@ -7,6 +7,7 @@ assert len(d['runs'])==12
 report=[]
 for a in d['runs']:
  w,t,l=a['width'],a['team'],a['lane']
+ assert (a['rows'][-1]['unit'][0]-a['rows'][0]['unit'][0])*(1 if t=='ally' else -1)>.3,(w,t,l,'wrong signed movement')
  pose=[]
  for i,r in enumerate(a['rows']):
   p=r['paint']

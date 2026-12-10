@@ -7,7 +7,7 @@ def edit(s,a,b):
  assert s.count(a)==1,a
  return s.replace(a,b)
 js=edit(js,"const u=spawn(id,team,lane,.5-dir*.10,701)","const u=spawn(id,team,lane,.5-dir*.39,701)")
-js=edit(js,"units=[u,v,w];const rows=[],frames=[];","units=[u];const rows=[],frames=[];")
+js=edit(js,"units=[u,v,w];const rows=[],frames=[];","u.speed=dir*Math.abs(u.speed);units=[u];const rows=[],frames=[];")
 js=edit(js,"for(let i=1;i<=240;i++){","for(let i=1;i<=150;i++){")
 js=edit(js,"enemyClock=eventClock=enemyEnergy=enemyGoldClock=0;tick(last+40);stop();","window.__qaA01Stride=[];enemyClock=eventClock=enemyEnergy=enemyGoldClock=0;tick(last+40);stop();")
 js=edit(js,"p:[allySharedHP,enemySharedHP],e:window.__afLastDrawError||null","p:[allySharedHP,enemySharedHP],paint:window.__qaA01Stride.slice(),e:window.__afLastDrawError||null")
