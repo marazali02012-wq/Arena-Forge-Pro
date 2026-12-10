@@ -1,0 +1,568 @@
+{
+  "cases": {
+    "740-stock": {
+      "source_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+      "test_copy_sha256": "36583994a70fb20bed6a60564abd6cbf0d2aebca12d31b44a5f8a2cd60bc37b0",
+      "rows": [
+        {
+          "width": 740,
+          "mode": "canvas",
+          "load_ms": 462.5,
+          "draw_med_ms": 3.7,
+          "draw_p95_ms": 14.4,
+          "count": 24,
+          "orders": 43,
+          "baked": [
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715,
+            716,
+            717,
+            718,
+            719,
+            720,
+            721,
+            722,
+            723,
+            724
+          ],
+          "used": [
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715,
+            716,
+            717,
+            718,
+            719,
+            720,
+            721,
+            722,
+            723,
+            724
+          ],
+          "cpu_skin_draws": 1428,
+          "cpu_skin_bakes": 161,
+          "fallback": 12,
+          "diag": {
+            "version": "3.24.0",
+            "pendingShots": 0,
+            "dpr": 1.5,
+            "deviceDpr": 1,
+            "canvas": [
+              1110,
+              540
+            ],
+            "css": [
+              740,
+              360
+            ],
+            "mode": "2d",
+            "engine": {
+              "gl": false,
+              "glError": "",
+              "lost": false,
+              "kinds": 71,
+              "failed": [],
+              "drawCalls": 0,
+              "frames": 0,
+              "fallback2d": 106,
+              "lastFlushMs": 0,
+              "verts": 114632,
+              "cpuSkinBakes": 184,
+              "cpuSkinDraws": 1502,
+              "ready": 71
+            },
+            "projectiles": 0,
+            "lowPower": false
+          },
+          "gl_flush_max_ms": 0,
+          "process": [
+            {
+              "type": "browser",
+              "cpu_ms": 10.0,
+              "rss_kib": 88300
+            },
+            {
+              "type": "zygote",
+              "cpu_ms": 0.0,
+              "rss_kib": 34768
+            },
+            {
+              "type": "zygote",
+              "cpu_ms": 0.0,
+              "rss_kib": 35000
+            },
+            {
+              "type": "utility",
+              "cpu_ms": 10.0,
+              "rss_kib": 60656
+            },
+            {
+              "type": "utility",
+              "cpu_ms": 510.0,
+              "rss_kib": 51492
+            },
+            {
+              "type": "renderer",
+              "cpu_ms": 1400.0,
+              "rss_kib": 547624
+            },
+            {
+              "type": "gpu-process",
+              "cpu_ms": 73820.0,
+              "rss_kib": 267744
+            }
+          ]
+        }
+      ],
+      "arena_sha256": "895ca31ed7d14bd4ce007ad2affc629ead51fb2e8ded009eb200f37444928333"
+    },
+    "740-keys": {
+      "source_sha256": "1158c34158d6d7a89bada08845776cf3cd8080fcfd3211528eb9e13f9ce2c9b8",
+      "test_copy_sha256": "43b880186e4698e30cb791a1ffc00fbf5a5854b9d0ca16f594a5a6a1035c3518",
+      "rows": [
+        {
+          "width": 740,
+          "mode": "canvas",
+          "load_ms": 709.1,
+          "draw_med_ms": 3.4,
+          "draw_p95_ms": 100.3,
+          "count": 24,
+          "orders": 43,
+          "baked": [
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715,
+            716,
+            717,
+            718,
+            719,
+            720,
+            721,
+            722,
+            723,
+            724
+          ],
+          "used": [
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715,
+            716,
+            717,
+            718,
+            719,
+            720,
+            721,
+            722,
+            723,
+            724
+          ],
+          "cpu_skin_draws": 1440,
+          "cpu_skin_bakes": 121,
+          "fallback": 0,
+          "diag": {
+            "version": "3.24.0",
+            "pendingShots": 0,
+            "dpr": 1.5,
+            "deviceDpr": 1,
+            "canvas": [
+              1110,
+              540
+            ],
+            "css": [
+              740,
+              360
+            ],
+            "mode": "2d",
+            "engine": {
+              "gl": false,
+              "glError": "",
+              "lost": false,
+              "kinds": 71,
+              "failed": [],
+              "drawCalls": 0,
+              "frames": 0,
+              "fallback2d": 78,
+              "lastFlushMs": 0,
+              "verts": 114632,
+              "cpuSkinBakes": 145,
+              "cpuSkinDraws": 1530,
+              "ready": 71
+            },
+            "projectiles": 0,
+            "lowPower": false
+          },
+          "gl_flush_max_ms": 0,
+          "process": [
+            {
+              "type": "browser",
+              "cpu_ms": 20.0,
+              "rss_kib": 89152
+            },
+            {
+              "type": "zygote",
+              "cpu_ms": 0.0,
+              "rss_kib": 35268
+            },
+            {
+              "type": "zygote",
+              "cpu_ms": 0.0,
+              "rss_kib": 35216
+            },
+            {
+              "type": "utility",
+              "cpu_ms": 0.0,
+              "rss_kib": 60284
+            },
+            {
+              "type": "utility",
+              "cpu_ms": 780.0,
+              "rss_kib": 51844
+            },
+            {
+              "type": "renderer",
+              "cpu_ms": 3010.0,
+              "rss_kib": 581376
+            },
+            {
+              "type": "gpu-process",
+              "cpu_ms": 84610.0,
+              "rss_kib": 243344
+            }
+          ]
+        }
+      ],
+      "arena_sha256": "b6a8688262dabf37ed4f0713e306dc8633ff6e1109aadc7a034f0460440a494a"
+    },
+    "800-stock": {
+      "source_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+      "test_copy_sha256": "36583994a70fb20bed6a60564abd6cbf0d2aebca12d31b44a5f8a2cd60bc37b0",
+      "rows": [
+        {
+          "width": 800,
+          "mode": "canvas",
+          "load_ms": 346.0,
+          "draw_med_ms": 2.6,
+          "draw_p95_ms": 6.6,
+          "count": 24,
+          "orders": 43,
+          "baked": [
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715,
+            716,
+            717,
+            718,
+            719,
+            720,
+            721,
+            722,
+            723,
+            724
+          ],
+          "used": [
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715,
+            716,
+            717,
+            718,
+            719,
+            720,
+            721,
+            722,
+            723,
+            724
+          ],
+          "cpu_skin_draws": 1439,
+          "cpu_skin_bakes": 139,
+          "fallback": 1,
+          "diag": {
+            "version": "3.24.0",
+            "pendingShots": 0,
+            "dpr": 1.5,
+            "deviceDpr": 1,
+            "canvas": [
+              1200,
+              540
+            ],
+            "css": [
+              800,
+              360
+            ],
+            "mode": "2d",
+            "engine": {
+              "gl": false,
+              "glError": "",
+              "lost": false,
+              "kinds": 71,
+              "failed": [],
+              "drawCalls": 0,
+              "frames": 0,
+              "fallback2d": 89,
+              "lastFlushMs": 0,
+              "verts": 114632,
+              "cpuSkinBakes": 163,
+              "cpuSkinDraws": 1519,
+              "ready": 71
+            },
+            "projectiles": 0,
+            "lowPower": false
+          },
+          "gl_flush_max_ms": 0,
+          "process": [
+            {
+              "type": "browser",
+              "cpu_ms": 10.0,
+              "rss_kib": 87812
+            },
+            {
+              "type": "zygote",
+              "cpu_ms": 0.0,
+              "rss_kib": 35324
+            },
+            {
+              "type": "zygote",
+              "cpu_ms": 0.0,
+              "rss_kib": 34764
+            },
+            {
+              "type": "utility",
+              "cpu_ms": 0.0,
+              "rss_kib": 59600
+            },
+            {
+              "type": "utility",
+              "cpu_ms": 140.0,
+              "rss_kib": 51832
+            },
+            {
+              "type": "renderer",
+              "cpu_ms": 540.0,
+              "rss_kib": 554460
+            },
+            {
+              "type": "gpu-process",
+              "cpu_ms": 71960.0,
+              "rss_kib": 266588
+            }
+          ]
+        }
+      ],
+      "arena_sha256": "ac0a24a6826063e7c6936e0344c37111c45a3670344de3419d0de113697291eb"
+    },
+    "800-keys": {
+      "source_sha256": "1158c34158d6d7a89bada08845776cf3cd8080fcfd3211528eb9e13f9ce2c9b8",
+      "test_copy_sha256": "43b880186e4698e30cb791a1ffc00fbf5a5854b9d0ca16f594a5a6a1035c3518",
+      "rows": [
+        {
+          "width": 800,
+          "mode": "canvas",
+          "load_ms": 360.0,
+          "draw_med_ms": 3.9,
+          "draw_p95_ms": 11.5,
+          "count": 24,
+          "orders": 43,
+          "baked": [
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715,
+            716,
+            717,
+            718,
+            719,
+            720,
+            721,
+            722,
+            723,
+            724
+          ],
+          "used": [
+            701,
+            702,
+            703,
+            704,
+            705,
+            706,
+            707,
+            708,
+            709,
+            710,
+            711,
+            712,
+            713,
+            714,
+            715,
+            716,
+            717,
+            718,
+            719,
+            720,
+            721,
+            722,
+            723,
+            724
+          ],
+          "cpu_skin_draws": 1440,
+          "cpu_skin_bakes": 158,
+          "fallback": 0,
+          "diag": {
+            "version": "3.24.0",
+            "pendingShots": 0,
+            "dpr": 1.5,
+            "deviceDpr": 1,
+            "canvas": [
+              1200,
+              540
+            ],
+            "css": [
+              800,
+              360
+            ],
+            "mode": "2d",
+            "engine": {
+              "gl": false,
+              "glError": "",
+              "lost": false,
+              "kinds": 77,
+              "failed": [],
+              "drawCalls": 0,
+              "frames": 0,
+              "fallback2d": 94,
+              "lastFlushMs": 0,
+              "verts": 128533,
+              "cpuSkinBakes": 180,
+              "cpuSkinDraws": 1514,
+              "ready": 77
+            },
+            "projectiles": 0,
+            "lowPower": false
+          },
+          "gl_flush_max_ms": 0,
+          "process": [
+            {
+              "type": "browser",
+              "cpu_ms": 10.0,
+              "rss_kib": 88108
+            },
+            {
+              "type": "zygote",
+              "cpu_ms": 0.0,
+              "rss_kib": 34352
+            },
+            {
+              "type": "zygote",
+              "cpu_ms": 0.0,
+              "rss_kib": 34480
+            },
+            {
+              "type": "utility",
+              "cpu_ms": 0.0,
+              "rss_kib": 60296
+            },
+            {
+              "type": "utility",
+              "cpu_ms": 300.0,
+              "rss_kib": 51936
+            },
+            {
+              "type": "renderer",
+              "cpu_ms": 910.0,
+              "rss_kib": 564376
+            },
+            {
+              "type": "gpu-process",
+              "cpu_ms": 81280.0,
+              "rss_kib": 259868
+            }
+          ]
+        }
+      ],
+      "arena_sha256": "0466738b7641922e0aa76268d0a639d52818fcd7c9931e91e1f7061af25fc89d"
+    }
+  }
+}
