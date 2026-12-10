@@ -1,0 +1,22 @@
+{
+  "740-ally-0": {
+    "before": {
+      "count": 31,
+      "min_css": 13.47,
+      "scale": 42.05
+    },
+    "after": {
+      "count": 31,
+      "min_css": 13.47,
+      "scale": 42.05
+    },
+    "delta_css": 0.0,
+    "hp_delta_ally": 92,
+    "hp_delta_opp": 92
+  }
+}
+Traceback (most recent call last):
+  File "/workspace/shared/parallel-combat/compare.py", line 20, in <module>
+    assert all(m['delta_css']>=m['before']['scale']*.10 for m in out.values()),'G01: opposed normal strike did not increase head separation'
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: G01: opposed normal strike did not increase head separation

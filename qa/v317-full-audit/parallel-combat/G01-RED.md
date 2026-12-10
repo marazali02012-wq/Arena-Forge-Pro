@@ -1,0 +1,7 @@
+# G01 · V320 M01 karşı karşıya normal saldırı tekrarı
+
+- Exact V320 HTML SHA256 `585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777`, ana çalışma başı `8434410ec2164a8317757ee9ebc11161623616b2`. Önceki V317 ZIP iç HTML 062050b4… → mevcut `apply_v319_exact.py` → mevcut `patch_v320.py`; hash kapısı kaldırılmadı.
+- Durum **RED**: 740×360 Canvas, mavi başlangıç, üst koridor, seed 4225. İki M01 birbirini doğal motor adımlarıyla hedefliyor ve yaşıyor. 110 × 40 ms ileri alma. Her iki tarafta dört isabet ve toplam 92 HP kaybı, görsel hatasız koşum. Sadece yakınlaşma hatası: birlikte öne taşan vuruşlarda 31 kare, baş merkezleri en az 13,47 CSS px (ölçek 42,05 px). Gerçek motor merkezleri yaklaşık 40,41 CSS px; görsel iskeletin `lungeX` değeri iki tarafta 0,198'e yakın. Bu normal durumda oyun koordinatında içinden geçme gözlenmedi.
+- [51. kare](G01-RED.webp): gerçek tarayıcı Canvas karesi, görüş alanı 740×360, dahili DPR 1,5. Kontrollü offline testtir; doğal maç, fiziksel Android ve WebGL değil. Kılıç ve gövde katmanları aynı alana giriyor. Sıçrama/özel hareket ve düşman denge kuralları değişmedi.
+- Üç tarayıcı aynı anda başlatıldığında V319, V320 ve aday yüklemesi 90 s içinde bitmedi; o deneme çalışmış savaş veya G02 paritesi değildir. G02'nin önceki 88/89 bulgusu açık. G01 için daha geniş aday doğrulaması bekleniyor.
+- Üretim/merge yok. `CHROMIUM=/.../chrome-headless-shell QUICK=1 python verify.py v320.html quick` yeniden üretir; `python compare.py quick quick red` beklenen RED. 
