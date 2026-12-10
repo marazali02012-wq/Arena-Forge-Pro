@@ -11,7 +11,7 @@ Sahip: Visual. Diğer ajanların mekanik/teknik testleri kanıt olarak kullanıl
 | A05 | Sıçrayan Koçbaşı | Stok kimlik referansı; tam sıçrama/iniş ve gövde estetiği kabulü açık. |
 | A06 | Ateş Elementali | Motor/mesh teknik kanıt ve stok kaynak ayrı; gerçek beden ve animasyon kabulü açık. |
 | A07 | Buz Elementali | Normal/hurt/mezar verisi mevcut; yumruk ve torso tonları karışıyor [2199b4e]; yeni çizim yok. |
-| A08 | Zincir Kıran | Sonraki öncelik: stok el/zincir/torso–diz silueti, normal vuruş ayrımı. Önce var olan mekanik adayı ayır. |
+| A08 | Zincir Kıran | [Stok el/zincir/diz ve normal isabet denetlendi](A08-ZINCIR-KIRAN-STOK-GORSEL.md); ana siluet sağlam ancak metal el/diz koyu kütleye karışıyor. Yeni çizim kabulü açık. |
 | A09 | Kırık Kuklacı | Mor hedef işareti için dar V2 öncesi/sonrası kontrolü var [84e3edb]; yenilenmiş gövde kabulü yok. |
 | A10 | Kırık Saat Efendisi | Stok havada duruş/silah-yüz referansı mevcut; yeni görsel yok. |
 | A11 | Donuk Mızrakçı | Stok gerçek hasar tepkisinde F0 görünür; F1–F5 stokta kullanılamıyor [516cf28]; tamamen yenilenmedi. |
