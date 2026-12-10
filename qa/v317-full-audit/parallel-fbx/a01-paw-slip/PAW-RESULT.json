@@ -1,0 +1,143 @@
+{
+  "candidate_sha256": "d14bde9285703c804d2bc13d0a172b98a91c107b157fafe464a28e0bcc26cee7",
+  "walk_asset_sha256": "4aa58e72ea2a03c6725db6e47023f8f800c9ba53539aeed4419a932660ac0eab",
+  "atlas_frame": 1,
+  "source_xy": [
+    49,
+    181
+  ],
+  "cases": [
+    {
+      "case": "740-ally-L0-walk",
+      "frame": 1,
+      "ticks": [
+        9,
+        18
+      ],
+      "interval_ms": 144,
+      "css_paw_dx": 8.951,
+      "css_above_lane": 1.0644
+    },
+    {
+      "case": "740-ally-L1-walk",
+      "frame": 1,
+      "ticks": [
+        9,
+        18
+      ],
+      "interval_ms": 144,
+      "css_paw_dx": 8.951,
+      "css_above_lane": 1.1088
+    },
+    {
+      "case": "740-ally-L2-walk",
+      "frame": 1,
+      "ticks": [
+        9,
+        18
+      ],
+      "interval_ms": 144,
+      "css_paw_dx": 8.951,
+      "css_above_lane": 1.1532
+    },
+    {
+      "case": "740-enemy-L0-walk",
+      "frame": 1,
+      "ticks": [
+        9,
+        18
+      ],
+      "interval_ms": 144,
+      "css_paw_dx": -8.951,
+      "css_above_lane": 1.0644
+    },
+    {
+      "case": "740-enemy-L1-walk",
+      "frame": 1,
+      "ticks": [
+        9,
+        18
+      ],
+      "interval_ms": 144,
+      "css_paw_dx": -8.951,
+      "css_above_lane": 1.1088
+    },
+    {
+      "case": "740-enemy-L2-walk",
+      "frame": 1,
+      "ticks": [
+        9,
+        18
+      ],
+      "interval_ms": 144,
+      "css_paw_dx": -8.951,
+      "css_above_lane": 1.1532
+    },
+    {
+      "case": "800-ally-L0-walk",
+      "frame": 1,
+      "ticks": [
+        9,
+        18
+      ],
+      "interval_ms": 144,
+      "css_paw_dx": 9.6768,
+      "css_above_lane": 1.0644
+    },
+    {
+      "case": "800-ally-L1-walk",
+      "frame": 1,
+      "ticks": [
+        9,
+        18
+      ],
+      "interval_ms": 144,
+      "css_paw_dx": 9.6768,
+      "css_above_lane": 1.1088
+    },
+    {
+      "case": "800-ally-L2-walk",
+      "frame": 1,
+      "ticks": [
+        9,
+        18
+      ],
+      "interval_ms": 144,
+      "css_paw_dx": 9.6768,
+      "css_above_lane": 1.1532
+    },
+    {
+      "case": "800-enemy-L0-walk",
+      "frame": 1,
+      "ticks": [
+        9,
+        18
+      ],
+      "interval_ms": 144,
+      "css_paw_dx": -9.6768,
+      "css_above_lane": 1.0644
+    },
+    {
+      "case": "800-enemy-L1-walk",
+      "frame": 1,
+      "ticks": [
+        9,
+        18
+      ],
+      "interval_ms": 144,
+      "css_paw_dx": -9.6768,
+      "css_above_lane": 1.1088
+    },
+    {
+      "case": "800-enemy-L2-walk",
+      "frame": 1,
+      "ticks": [
+        9,
+        18
+      ],
+      "interval_ms": 144,
+      "css_paw_dx": -9.6768,
+      "css_above_lane": 1.1532
+    }
+  ]
+}
