@@ -1,0 +1,4 @@
+740-ally-2 {'n0': 55, 'n1': 6, 'step0': 46, 'step1': 6, 'paintsBefore': 390, 'paintsAfter': 390, 'paintCountDifFrame': 0, 'moved': 118, 'maxDeltaPx': 24.0, 'clipped': 0, 'labelOverlap': 0}
+740-enemy-2 {'n0': 0, 'n1': 0, 'step0': 0, 'step1': 0, 'paintsBefore': 8, 'paintsAfter': 8, 'paintCountDifFrame': 0, 'moved': 0, 'maxDeltaPx': 0, 'clipped': 0, 'labelOverlap': 0}
+800-ally-2 {'n0': 53, 'n1': 10, 'step0': 46, 'step1': 10, 'paintsBefore': 390, 'paintsAfter': 390, 'paintCountDifFrame': 0, 'moved': 175, 'maxDeltaPx': 28.0, 'clipped': 0, 'labelOverlap': 0}
+800-enemy-2 {'n0': 0, 'n1': 0, 'step0': 0, 'step1': 0, 'paintsBefore': 8, 'paintsAfter': 8, 'paintCountDifFrame': 0, 'moved': 0, 'maxDeltaPx': 0, 'clipped': 0, 'labelOverlap': 0}
