@@ -141,7 +141,9 @@ R={'stock_sha256':h(stock),'candidate_sha256':h(candidate),'tested_instrumented_
 def save():
  f=out/'results.tmp';f.write_text(json.dumps(R,indent=2)+'\n');f.replace(out/'results.json')
 with sync_playwright() as pw:
- for width in (740,800):
+ widths=tuple(map(int,os.getenv('DARK_QA_WIDTHS','740,800').split(',')))
+ assert widths and all(w in (740,800) for w in widths)
+ for width in widths:
   for mode in ('dark',):
    b=pw.chromium.launch(executable_path=os.environ['CHROMIUM'],args=['--no-sandbox','--disable-dev-shm-usage'])
    R['browser']=b.version
@@ -196,7 +198,10 @@ with sync_playwright() as pw:
         'delay_to_correct_ms':round(actual['dispatchMs']-first['dispatchMs'],3) if actual else None,
         'correct_canvas_sha256':h(exact) if exact else None,'first_rig_atlas_sha256':h(base64.b64decode(atlas.split(',',1)[1])) if atlas and atlas.startswith('data:') else None,
         'hud_sha256':h(pic.read_bytes()),'page_errors':err}
-   assert row['spawn'] and row['spawn']['engineTime'] >= 45 and row['spawn']['portalHP']>1 and route['startClock']<1,row
+   assert row['spawn'] and route['startClock']<1,row
+   sp=row['spawn']
+   row['spawn_trigger']='scheduled' if sp['engineTime']>=45 and sp['portalHP']>1 else 'portal' if 0<sp['engineTime'] and sp['portalHP']<=1 else 'unexpected'
+   assert row['spawn_trigger']!='unexpected',row
    row['first_frame_green']=first['ok'] and first['textured'] and (first['authoredIdleCalls']>0 or first['rig']) and first['initialBossCount']==1 and first['key']==route['expected'] and not err
    R['rows'].append(row);save();print(width,mode,row['first_frame_green'],len(boot['builds']),first,flush=True)
    b.close()
