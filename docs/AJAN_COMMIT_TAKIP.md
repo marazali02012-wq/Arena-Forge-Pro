@@ -24,7 +24,7 @@
 | 2 / A03–A14, Deste | `dot/phase28-art` | TEST BEKLİYOR: yalnız seçili grup kartı dar adayı; A14 düşük okunurluk RED |
 | 3 / savaş | `dot/phase28-combat` | TEST BEKLİYOR: G03 refakatçi sırası gerçek çizim; G09 adayları RED |
 | 4 / ödüller, UI birleşimi | `dot/phase28-systems`; `dot/phase28-ui-followup-merge` planlı | GELİŞTİRİLİYOR: birleşik UI smoke; aday `a3fb7defeb4084006684f3438ce3f964bbcb7a198d4ac1b878b8c68de7b5c2e0` |
-| 5 / modlar | `dot/phase28-online-modes` | GELİŞTİRİLİYOR: Karanlık Geçit QA teslimi; canlı kabul değil |
+| 5 / modlar | `dot/phase28-online-modes` | GELİŞTİRİLİYOR: Karanlık Geçit QA teslim edildi; sonraki mod hazırlanıyor |
 | 6 / Android, birleşim | `dot/phase28-android-performance`; `dot/phase28-verified-merge`; `dot/phase28-android-package-gate` | TEKNİK ENGEL: onaylı sürüm ve özel yerel cihaz paketi yok |
 
 ## Oyun yamaları ve birleşik adaylar
@@ -86,6 +86,14 @@
 - Dosyalar: `qa/v317-full-audit/phase28-systems/README.md`, `qa/v317-full-audit/phase28-systems/apply.py`, `qa/v317-full-audit/phase28-systems/run-pair.sh`, `qa/v317-full-audit/phase28-systems/summarize.py`, `qa/v317-full-audit/phase28-systems/summary-740.json`, `qa/v317-full-audit/phase28-systems/summary-800.json`, `qa/v317-full-audit/phase28-systems/verify-native-800-observed.py`, `qa/v317-full-audit/phase28-systems/verify-native.py`, `qa/v317-full-audit/phase28-systems/verify-rollover.cjs`, `qa/v317-full-audit/phase28-systems/verify-source.py`, `qa/v317-full-audit/phase28-systems/verify-weekly-ach.cjs`.
 
 ## QA, test, paket aracı ve rapor kayıtları
+
+### dbfc346 · Karanlık Geçit doğal sonuç QA
+- **TEST BEKLİYOR** · QA / rapor · 5 / Çevrim içi ve modlar · 2026-12-10 21:47:40 UTC
+- Dal: `dot/phase28-online-modes`; commit: [`dbfc346ddb1c0517d4f0ce4fed95b000157ba7fe`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/dbfc346ddb1c0517d4f0ce4fed95b000157ba7fe).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML yok.
+- Test / entegrasyon: 740×360 doğal 55,63 sn zafer; +550 kredi/+32 kupa/+2 mühür, iki açılışta tek kayıt. 800 ve doğal kayıp açık; oyun yaması yok.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/phase28-online-modes/KARANLIK-GECIT-STOK.md`.
 
 ### 4fb1432 · Özel telefon testi ve paket teslim planı
 - **TEKNİK ENGEL** · QA / rapor · 6 · Android paket kapısı · 2026-12-10 21:42:06 UTC
