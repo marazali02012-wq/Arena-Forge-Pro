@@ -1,0 +1,176 @@
+{
+  "sha256": "205362b2842ffef77a902a3356b0f8d413528ff30bb37c373d4b4268ed7e1ddc",
+  "rows": [
+    {
+      "width": 740,
+      "before": {
+        "raid": {
+          "level": 1,
+          "highest": 0
+        },
+        "coins": 250,
+        "cups": 0,
+        "chests": 0,
+        "ledger": {
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 0,
+          "streak": 0,
+          "best": 0,
+          "history": [],
+          "definition": {
+            "name": "Kule M\u00fchr\u00fc",
+            "icon": "\ud83d\uddfc",
+            "win": 1,
+            "rule": "Kule kat\u0131 ba\u015f\u0131na +1 Kule M\u00fchr\u00fc; her 5. katta +3 m\u00fch\u00fcr.",
+            "stageEvery": 5,
+            "bonus": 3
+          }
+        }
+      },
+      "after": {
+        "raid": {
+          "level": 2,
+          "highest": 1
+        },
+        "coins": 494,
+        "cups": 0,
+        "chests": 1,
+        "ledger": {
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 1,
+          "streak": 1,
+          "best": 1,
+          "history": [
+            {
+              "at": 1796877719523,
+              "result": "win",
+              "stage": 1,
+              "tokens": 1,
+              "bonus": 0
+            }
+          ],
+          "lastResult": "win",
+          "lastStage": 1,
+          "lastTokens": 1,
+          "definition": {
+            "name": "Kule M\u00fchr\u00fc",
+            "icon": "\ud83d\uddfc",
+            "win": 1,
+            "rule": "Kule kat\u0131 ba\u015f\u0131na +1 Kule M\u00fchr\u00fc; her 5. katta +3 m\u00fch\u00fcr.",
+            "stageEvery": 5,
+            "bonus": 3
+          }
+        }
+      },
+      "reopen": [
+        {
+          "raid": {
+            "level": 2,
+            "highest": 1
+          },
+          "coins": 494,
+          "cups": 0,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 1,
+            "streak": 1,
+            "best": 1,
+            "history": [
+              {
+                "at": 1796877719523,
+                "result": "win",
+                "stage": 1,
+                "tokens": 1,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 1,
+            "lastTokens": 1,
+            "definition": {
+              "name": "Kule M\u00fchr\u00fc",
+              "icon": "\ud83d\uddfc",
+              "win": 1,
+              "rule": "Kule kat\u0131 ba\u015f\u0131na +1 Kule M\u00fchr\u00fc; her 5. katta +3 m\u00fch\u00fcr.",
+              "stageEvery": 5,
+              "bonus": 3
+            }
+          }
+        },
+        {
+          "raid": {
+            "level": 2,
+            "highest": 1
+          },
+          "coins": 494,
+          "cups": 0,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 1,
+            "streak": 1,
+            "best": 1,
+            "history": [
+              {
+                "at": 1796877719523,
+                "result": "win",
+                "stage": 1,
+                "tokens": 1,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 1,
+            "lastTokens": 1,
+            "definition": {
+              "name": "Kule M\u00fchr\u00fc",
+              "icon": "\ud83d\uddfc",
+              "win": 1,
+              "rule": "Kule kat\u0131 ba\u015f\u0131na +1 Kule M\u00fchr\u00fc; her 5. katta +3 m\u00fch\u00fcr.",
+              "stageEvery": 5,
+              "bonus": 3
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "v": "win",
+          "mode": "tower",
+          "resultMode": "",
+          "kind": "tower",
+          "sec": 45,
+          "gain": {
+            "cups": 0,
+            "credits": 244,
+            "tp": 100,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 10,
+            "kills": 4,
+            "damage": 428,
+            "towerDamage": 39819,
+            "portalTaken": 14904,
+            "spells": 0,
+            "lost": 3
+          }
+        }
+      ],
+      "errors": [],
+      "drags": 10,
+      "spawn_seen": false,
+      "attack_visible": false
+    }
+  ]
+}
