@@ -1,0 +1,24 @@
+# A01–A16 — tek görsel kabul listesi
+
+Sahip: Visual. Diğer ajanların mekanik/teknik testleri kanıt olarak kullanılır; test geçmesi tek başına yeni görselin kabulü değildir. **Tam görsel teslim olarak kabul edilmiş: 0/16.** Stok referans denetimleri yeni çizim değildir. Yeni çizim beklenirken uygun bağımsız teknik/görsel denetim yürütülebilir.
+
+| ID | Minyon | Son görsel kayıt / bir sonraki kabul |
+|---|---|---|
+| A01 | Gece Yırtıcısı | 32 kare + sınırlı baş köprüsü ölçüldü; kuyruk/palet/uzak pati açık, [devir](A01-SANATCI-DEVRI.md). |
+| A02 | Kök Titanı | Stok ayak/kök referansı mevcut; teknik hareket kanıtı tam yeniden çizim sayılmaz. |
+| A03 | Toprak Yarıcı | Stok hareket/gerçek vuruş referansı mevcut; yeni görsel yok. |
+| A04 | Kehribar Şövalye | Stok el/silah/hasar referansı mevcut; yeni görsel yok. |
+| A05 | Sıçrayan Koçbaşı | Stok kimlik referansı; tam sıçrama/iniş ve gövde estetiği kabulü açık. |
+| A06 | Ateş Elementali | Motor/mesh teknik kanıt ve stok kaynak ayrı; gerçek beden ve animasyon kabulü açık. |
+| A07 | Buz Elementali | Normal/hurt/mezar verisi mevcut; yumruk ve torso tonları karışıyor [2199b4e]; yeni çizim yok. |
+| A08 | Zincir Kıran | Sonraki öncelik: stok el/zincir/torso–diz silueti, normal vuruş ayrımı. Önce var olan mekanik adayı ayır. |
+| A09 | Kırık Kuklacı | Mor hedef işareti için dar V2 öncesi/sonrası kontrolü var [84e3edb]; yenilenmiş gövde kabulü yok. |
+| A10 | Kırık Saat Efendisi | Stok havada duruş/silah-yüz referansı mevcut; yeni görsel yok. |
+| A11 | Donuk Mızrakçı | Stok gerçek hasar tepkisinde F0 görünür; F1–F5 stokta kullanılamıyor [516cf28]; tamamen yenilenmedi. |
+| A12 | Kapı Ustası | Teknik aday mekanik kanıttır; görsel tam kabul ayrı. |
+| A13 | İskelet Savaşçı | Stok mesh referansı; el/silah ve gövde yürüyüşü tam kabulü açık. |
+| A14 | İskelet Kalkanlı | Kemik Duvarı emilimi ve mezar görüldü; eller/kılıç küçük [b79cb26]; tam kabul açık. |
+| A15 | Taş Devi | Stok çıplak taş yumruk; özel temas havada kalıyor, yalnız retime çözmedi [04a601f / Combat]; çizim/rig açık. |
+| A16 | Orman Ruhu | +6/+24 destek işliyor; yumrukvari duruş desteği iyi anlatmıyor [1bf19a]; yeni görsel yok. |
+
+A01–A16 dışında kalan 43 minyona ve onaylı varlıklara bu kabul çalışması müdahale etmez. Kod veya varlık birleşimi yalnızca doğrulanmış hedef ve ayrı entegrasyon kararıyla yapılır.

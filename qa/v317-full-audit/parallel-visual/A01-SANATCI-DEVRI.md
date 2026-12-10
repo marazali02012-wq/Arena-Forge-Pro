@@ -1,0 +1,14 @@
+# A01 Gece Yırtıcısı — çizim devri ve kabul kapısı
+
+**Karar:** 32 kare yürüyüşü koru. Baş/omuz için doğrulanan kısa motor geçişi geliştirme kapsamında yeşil; tam görsel kabul **açık**. Bu belge çizim üretmez ve oyunu değiştirmez.
+
+**Referans:** Kullanıcı kaynak paketi commit `05d7838c8040afd67305b155598634aebfc02ad0`; 240×240 hücre, 32 yürüyüş karesi. Eski motor `fdba4d5f…`, geçiş adayı `ece79020…`. Gerçek kontrollü oyun: 8 eşli senaryo, 740/800×360, iki takım/orta koridor, normal/özel geçiş. [Yavaş A/B oyun kaydı](https://drive.google.com/file/d/12VpBa0B2qh3VpTxdcsP58F49GhvSBzfp/view) · [Tam QA kanıtı](https://drive.google.com/file/d/1JRTqYTqFYqf8qHbWVPSm3p9Qok0_UBI2/view).
+
+| Öncelik | Sorun ve kanıt | Çizim teslim şartı |
+|---|---|---|
+| 1 | Kuyruk üst sınırı, son yürüyüş→ilk normalde 84→75, özelde 84→69 kaynak piksel: oyunda yaklaşık 4,99/8,32 CSS px sıçrama. Gerçek normal t172 (yürüyüş F30), özel t62 (F16). | Normal ve özel için giriş pozlarını yürüyüş fazına bağla; kuyruk kökü gövdeyle geçsin. Baş ve kuyruğa ayrı işaret ver. Mevcut kareleri sırasız serpiştirme. |
+| 2 | Arka bölgedeki mor yarı-opak alan %44,24→%66,53 normal / %44,33→%74,04 özel. Komşu yürüyüş kareleri en çok 0,51 yüzde puan farklı. Morun medyan L* değeri 26,27→25,49/22,75; yalnızca doygunluk sorunu değil, alan/ışık deseni de sıçrıyor. | Aynı malzeme, ana ışık ve gölgeyi başlangıç karesine taşı. Özel saldırı ışığı hazırlık/isabet anına kademeli girsin; hedefe isabet efekti gövde atlasına gömülmesin. |
+| 3 | Uzak arka pati 32 kaynak karenin hiçbirinde ayrı izlenemiyor; 1.728 canlı ölçüm o bölgenin örtülü kaldığını gösterdi. Aynalama yeni perspektif değildir. | Şeffaf ayrı uzak arka pati katmanı veya görünür temiz kontak/lift işaretleri; gövdeyi delmeden ve silueti değiştirmeden. Kaynak ve ayrık alfa/landmark ver. Gizli patiye sahte onay verme. |
+| 4 | Durağan baş/omuz ve hafif gövde ağırlık aktarımı hâlâ sınırlı. Köprüde y144 kaynak pikseli birleşim hattı gerçek karede görünür dikiş/çift çizim üretmedi; bu bir tam rig onayı değildir. | Adım altında omuz/kalça ağırlık yönü ve vuruş beklentisi okunmalı. Yeni sıkıştırma ile değil çizim/poz ile iyileştir. |
+ 
+Şeffaf kaynağı, kare dizinini, ayak/çene/kuyruk kökü işaretlerini ve geçiş eşlemesini birlikte ver. Sol yönlü orijinal 2.5D gövde, yere basış ölçeği, mevcut tekil Gölge Çenesi efektinin mekanik zamanı ve **eski mezar taşı birebir kalacak**. Yeni altlık, yapay çizgi, renk filtresi veya modernize edilmiş mezar istemiyoruz. Vuruş anında normal −26, ilk özel −16 ve HP akışı mevcut kontrolde değişmedi; bunlar çizim parametresi değil regresyon referansıdır. Son kabul: 740/800, iki takım × üç koridor, karşılaştırmalı gerçek oyun kareleri; boş hedefte sahte isabet yok, ayağa kayma yok, tavan/layer kesilmesi ve eski mezar regresyonu yok. Fiziksel cihaz, WebGL ve doğal maç bu kontrollü A/B kapsamı değildir.
