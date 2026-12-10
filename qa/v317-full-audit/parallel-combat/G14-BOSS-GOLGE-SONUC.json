@@ -1,0 +1,52 @@
+{
+  "740": {
+    "primaryBossShadowCounts": [
+      2,
+      1
+    ],
+    "allPrimaryPass": [
+      4,
+      3
+    ],
+    "fallbackDedicatedCounts": [
+      1,
+      1
+    ],
+    "contactCenterDifferenceY": 0.5771969425418604,
+    "sameDeathAndCombatTicks": 48,
+    "hit": [
+      {
+        "t": 42.07999999999959,
+        "kind": "player-hit",
+        "loss": 130,
+        "range": 0.066,
+        "dx": 0.05610000000000004
+      }
+    ]
+  },
+  "800": {
+    "primaryBossShadowCounts": [
+      2,
+      1
+    ],
+    "allPrimaryPass": [
+      4,
+      3
+    ],
+    "fallbackDedicatedCounts": [
+      1,
+      1
+    ],
+    "contactCenterDifferenceY": 0.5771969425418604,
+    "sameDeathAndCombatTicks": 48,
+    "hit": [
+      {
+        "t": 42.07999999999959,
+        "kind": "player-hit",
+        "loss": 130,
+        "range": 0.066,
+        "dx": 0.05610000000000004
+      }
+    ]
+  }
+}
