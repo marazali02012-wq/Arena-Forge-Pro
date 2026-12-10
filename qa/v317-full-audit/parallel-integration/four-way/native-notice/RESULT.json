@@ -1,0 +1,117 @@
+{
+  "source": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "candidate": "866ca6b6d535eb203047b46f1b79b0dc05895fbb500a4e681e266f16ff51f249",
+  "scenario": "Actual showNotice called under native compact CSS; controlled simultaneous Canvas playback, not natural matches",
+  "rows": {
+    "740-True-True": {
+      "matched": 64,
+      "identical": [
+        "ts",
+        "game",
+        "portal",
+        "units",
+        "placement",
+        "energy",
+        "err",
+        "native"
+      ],
+      "stock_actual": {
+        "drawn": 41,
+        "visible_ordinary_rects": 26,
+        "native_panel_and_caption_ticks": 8,
+        "event_pill_shown": 0,
+        "first_native_rect": [
+          {
+            "id": "battleProMode",
+            "l": 325.0078125,
+            "r": 414.9921875,
+            "t": 48.390625,
+            "b": 60.390625
+          }
+        ],
+        "guide_overlap": {
+          "ÜST": 0,
+          "ORTA": 0,
+          "ALT": 0
+        },
+        "caption_overlap": 0
+      },
+      "candidate_actual": {
+        "drawn": 41,
+        "visible_ordinary_rects": 26,
+        "native_panel_and_caption_ticks": 8,
+        "event_pill_shown": 0,
+        "first_native_rect": [
+          {
+            "id": "battleProMode",
+            "l": 325.0078125,
+            "r": 414.9921875,
+            "t": 48.390625,
+            "b": 60.390625
+          }
+        ],
+        "guide_overlap": {
+          "ÜST": 0,
+          "ORTA": 0,
+          "ALT": 0
+        },
+        "caption_overlap": 0
+      }
+    },
+    "800-True-True": {
+      "matched": 64,
+      "identical": [
+        "ts",
+        "game",
+        "portal",
+        "units",
+        "placement",
+        "energy",
+        "err",
+        "native"
+      ],
+      "stock_actual": {
+        "drawn": 41,
+        "visible_ordinary_rects": 26,
+        "native_panel_and_caption_ticks": 8,
+        "event_pill_shown": 0,
+        "first_native_rect": [
+          {
+            "id": "battleProMode",
+            "l": 355.0078125,
+            "r": 444.9921875,
+            "t": 48.390625,
+            "b": 60.390625
+          }
+        ],
+        "guide_overlap": {
+          "ÜST": 0,
+          "ORTA": 0,
+          "ALT": 0
+        },
+        "caption_overlap": 0
+      },
+      "candidate_actual": {
+        "drawn": 41,
+        "visible_ordinary_rects": 26,
+        "native_panel_and_caption_ticks": 8,
+        "event_pill_shown": 0,
+        "first_native_rect": [
+          {
+            "id": "battleProMode",
+            "l": 355.0078125,
+            "r": 444.9921875,
+            "t": 48.390625,
+            "b": 60.390625
+          }
+        ],
+        "guide_overlap": {
+          "ÜST": 0,
+          "ORTA": 0,
+          "ALT": 0
+        },
+        "caption_overlap": 0
+      }
+    }
+  }
+}
