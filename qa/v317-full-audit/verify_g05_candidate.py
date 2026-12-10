@@ -2,6 +2,7 @@
 """Exact Phase28 G05 clipping metadata candidate and independent asset audit, source-only."""
 import argparse,base64,hashlib,io,json,shutil,subprocess,sys,tempfile
 from pathlib import Path
+from candidate_gate import run_candidate_gate
 from PIL import Image
 p=argparse.ArgumentParser(description=__doc__);p.add_argument('base',type=Path);p.add_argument('--output',type=Path);p.add_argument('--candidate',type=Path);a=p.parse_args()
 root=Path(__file__).resolve().parent
@@ -17,18 +18,10 @@ for name,d in atlases.items():
  assets.append({'id':name,'frames':len(bounds[name]['bounds']),'max_alpha32_bbox_difference_px':maxerr,'edge_touching_frames':edge})
 assert len(assets)==5 and sum(x['frames'] for x in assets)==224
 print('Asset audit:',json.dumps(assets),flush=True)
-probes=['q06-hit-truth/g04-source-regression.cjs','v319-visual-candidate/g02-phase-trace.cjs','g08-edge-death.cjs','g07_paw_metadata.py','g03-depth-gate.cjs','method_r12_pilot.cjs','method_r11_pilot.cjs','method_asset_pilot.py','method_explorer_pilot.cjs','method_network_economy.cjs','method_reward_routing.cjs']
-def locate(name):
- x=root/name;return x if x.is_file() else root/x.name
 with tempfile.TemporaryDirectory(prefix='g05-candidate-') as d:
  tmp=Path(d);candidate=tmp/'candidate.html';r=subprocess.run(['node',str(root/'g05_sink_candidate.cjs'),str(a.base.resolve()),str(candidate)],check=True,text=True,capture_output=True);primary=json.loads(r.stdout);print('G05 candidate:',json.dumps(primary),flush=True)
  assert primary['candidateHash']==CAND and (primary['unchanged'],primary['selected'],primary['changed'],primary['complete'],primary['selectionParity'],primary['fallback'])==(1344,606,282,6,240,240)
- for name in probes:
-  src=locate(name).read_text();assert src.count(BASE)==(0 if name.endswith('g04-source-regression.cjs') else 1),name
-  target=tmp/Path(name).name;target.write_text(src.replace(BASE,CAND));assert target.read_text().replace(CAND,BASE)==src
- gate=(root/'run_source_gate.py').read_text();assert gate.count(BASE)==1;(tmp/'run_source_gate.py').write_text(gate.replace(BASE,CAND));report=tmp/'other.json'
- subprocess.run([sys.executable,str(tmp/'run_source_gate.py'),str(candidate),'--output',str(report)],check=True)
- other=json.loads(report.read_text());assert len(other['checks'])==11 and other['probe_gate_pass']
+ other=run_candidate_gate(root,tmp,candidate,BASE,CAND,())
  result={'candidate':primary,'assets':assets,'unrelated_source_gate':other,'visual_gate':'NOT_RUN','release_gate':'NOT_APPROVED','shared_build_changed':False}
  if a.output:
   with a.output.open('x') as f:json.dump(result,f,indent=2)
