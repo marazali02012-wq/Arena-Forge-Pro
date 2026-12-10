@@ -232,3 +232,9 @@ Kaynak kimlik sırası M numarası değildir. Her satır tüm bireysel kabul ko�
 ### G04 · 6.2 Sol Faz 26 darbe tepkisi adayı
 
 - Doğrulanan Faz 26 üzerinde kaçınma, bağışıklık ve tam kalkan emilimindeki sahte hasar tepkisi giderildi. 144 eşli kontrollü Canvas vakasında HP ve kalkan tüketimi aynı. [Yama, sınırlar ve geri dönüş](q06-hit-truth/RAPOR.md). Aday ayrı dalda, ortak kurucu işaretçisi entegrasyon değerlendirmesinde Faz 26'da.
+
+
+### 10.12.2026 — G04 / Faz 28 kaynak regresyon kapısı (GPT)
+- Taban: Faz 28 Drive HTML SHA256 `c6d1b0db05a27bb5708ed4a031a57b2329aa3764f269d197eafea76148106e2c`. G04 önceki Faz 27 entegrasyonunda mevcuttur; oyun HTML değiştirilmedi.
+- [Kaynak regresyon testi](q06-hit-truth/g04-source-regression.cjs), commit `4c7aa9744cf73a51cb89d0b6b553ac640c58a99f`: `node qa/v317-full-audit/q06-hit-truth/g04-source-regression.cjs index.html` — yerelde 360/360 geçti, eski koşulsuz hitFlash yazımını geri getiren mutasyon 72/72 emilim vakasında reddedildi. İki takım, üç koridor, üç hasar değeri, iki HP değeri, beş savunma durumu, iki eski tepki değeri. Gerçek kaynak af323ApplyHit, af327Incoming ve af330Rand Node VM içinde çalıştırıldı; diğer bağımlılıklar stub. HP, hitFlash, hasar olayı, isabet efekt çağrısı ve ally hasar istatistiği denetlendi.
+- REGRESSION-GATE / mutation RED-TEST: FAYDALI (izole kaynak kapsamı); COMBAT-LAB ve FRAME-AUDIT: BLOKE, Chromium localhost ERR_BLOCKED_BY_ADMINISTRATOR. Git CLI DNS hatası; GitHub bağlayıcısı yazma/okuma çalıştı. Tam savaş, görsel önce/sonra, cihaz FPS/RAM, süre kazanımı ölçülmedi. G02/G03/G07 açık; yeni oyun düzeltmesi veya yayın kabulü yok. Faz 28 mevcut Drive ZIP korunuyor; yeni oyun paketi üretilmedi.
