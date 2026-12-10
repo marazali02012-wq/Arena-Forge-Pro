@@ -19,6 +19,8 @@ fixture=fixture.replace(b"  setup(team,lane,kind){",b"""  crowd(n){
      if(start===null)start=t;
      if(at!==null)gaps.push(t-at);
      at=t;elapsed=10+(t-start)/1000;
+     // Controlled motion, same deterministic positions for both builds; real walking selector needs nonzero dx.
+     for(let i=0;i<units.length;i++)units[i].x=.19+i*.027+Math.sin((t-start)/700+i*.08)*.025;
      const s=performance.now();draw(t);draws.push(performance.now()-s);
      if(t-start<duration){requestAnimationFrame(sample);return;}
      const sum=a=>a.reduce((x,y)=>x+y,0), per=(a,q)=>a.slice().sort((x,y)=>x-y)[Math.min(a.length-1,Math.ceil(a.length*q)-1)];
@@ -72,7 +74,7 @@ with sync_playwright() as pw:
    ih=b"   img.onerror = () => { img.failed = true; };"
    assert src.count(ih)==1
    it=b"if(type==='afn_gece_yirticisi'){const m=window.__afBench,t=performance.now();img.addEventListener('load',()=>{m.starts[state]={loadMs:performance.now()-t,width:img.naturalWidth,height:img.naturalHeight,base64Chars:src.length-src.indexOf(',')-1}},{once:true});}"
-   doc=src.replace(ih,ih+it).replace(marker,fixture+marker).replace(hook,hook+b"if(type==='afn_gece_yirticisi')window.__afBench.wolf(state,frame,img);")
+   doc=src.replace(ih,ih+it).replace(marker,fixture+marker).replace(hook,hook+b"if(type==='afn_gece_yirticisi')window.__afBench.wolf(state,typeof pawFrame==='number' && img.naturalWidth===1920 && state==='walk'?pawFrame:frame,img);")
    class Server(BaseHTTPRequestHandler):
     def log_message(self,*a): pass
     def do_GET(self):
@@ -102,7 +104,7 @@ with sync_playwright() as pw:
      }"""))
     shot=out.parent/f'a01-{label}-{width}.png';p.screenshot(path=shot)
     report['runs'].append(dict(width=width,label=label,inputSHA=sha,instrumentedSHA=hashlib.sha256(doc).hexdigest(),browser=b.version,dims=p.evaluate('qaWolf.dims()'),gpu=gpu['devices'],gfx=gpu['featureStatus'],samples=rows,atlasLoad=p.evaluate('window.__afBench.starts'),errors=errs,screenSHA=hashlib.sha256(shot.read_bytes()).hexdigest()));save()
-    assert not errs and all(x['wolfCanvasDraws']>0 and x['samples']>5 for x in rows),(errs,rows)
+    assert not errs and all(x['wolfCanvasDraws']>0 and x['samples']>5 and x['wolfAtlas'].get('walk',[0])[0]==(960 if label=='control' else 1920) for x in rows),(errs,rows)
    finally:
     b.close()
     srv.shutdown()
