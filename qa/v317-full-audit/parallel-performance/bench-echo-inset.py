@@ -75,7 +75,9 @@ with sync_playwright() as pw:
    stock,bad,fix=block
    assert stock['overlay']==fix['overlay']==[0,0,width,360],block
    assert stock['button']==fix['button'] and stock['buttonHit'] and fix['buttonHit'],block
-   assert all(stock['edges']) and all(fix['edges']) and not all(bad['edges']),block
+   assert all(stock['edges']) and all(fix['edges']),block
+   # A legacy defect can be overflow (while all four hit probes still cover), not just undercoverage.
+   assert bad['overlay']!=stock['overlay'] or bad['button']!=stock['button'] or not all(bad['edges']),block
    if i==0:
     p.locator('[data-echo="start"]').tap(timeout=9000)
     p.wait_for_function("window.__AF39.mode()==='echo'&&window.__AF39.playing()&&window.__AFPBattleSceneArtReady",timeout=30000)
