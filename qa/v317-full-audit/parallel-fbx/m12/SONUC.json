@@ -1,0 +1,355 @@
+{
+  "before": "aba8dd7c23786ec453d6f9b9aaa46504dd9240e42cd78d2cb9c7ee2c8f6c3a37",
+  "after": "1fea08d0760f60f6d0e26c0819826e6c5727ada55b0a99d67a83dba25b226b9a",
+  "mechanicalTicks": 1248,
+  "cases": {
+    "740-ally-0-af37_dovus_ustasi_ii-special": {
+      "hits": [
+        [
+          30,
+          15
+        ],
+        [
+          36,
+          13
+        ]
+      ],
+      "changedPose": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    "740-ally-0-af37_dovus_ustasi_ii-afterFirst": {
+      "hits": [
+        [
+          30,
+          15
+        ]
+      ],
+      "changedPose": []
+    },
+    "740-ally-1-af37_dovus_ustasi_ii-special": {
+      "hits": [
+        [
+          30,
+          15
+        ],
+        [
+          36,
+          13
+        ]
+      ],
+      "changedPose": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    "740-ally-1-af37_dovus_ustasi_ii-afterFirst": {
+      "hits": [
+        [
+          30,
+          15
+        ]
+      ],
+      "changedPose": []
+    },
+    "740-ally-2-af37_dovus_ustasi_ii-special": {
+      "hits": [
+        [
+          30,
+          15
+        ],
+        [
+          36,
+          13
+        ]
+      ],
+      "changedPose": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    "740-ally-2-af37_dovus_ustasi_ii-afterFirst": {
+      "hits": [
+        [
+          30,
+          15
+        ]
+      ],
+      "changedPose": []
+    },
+    "740-enemy-0-af37_dovus_ustasi_ii-special": {
+      "hits": [
+        [
+          30,
+          15
+        ],
+        [
+          36,
+          13
+        ]
+      ],
+      "changedPose": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    "740-enemy-0-af37_dovus_ustasi_ii-afterFirst": {
+      "hits": [
+        [
+          30,
+          15
+        ]
+      ],
+      "changedPose": []
+    },
+    "740-enemy-1-af37_dovus_ustasi_ii-special": {
+      "hits": [
+        [
+          30,
+          15
+        ],
+        [
+          36,
+          13
+        ]
+      ],
+      "changedPose": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    "740-enemy-1-af37_dovus_ustasi_ii-afterFirst": {
+      "hits": [
+        [
+          30,
+          15
+        ]
+      ],
+      "changedPose": []
+    },
+    "740-enemy-2-af37_dovus_ustasi_ii-special": {
+      "hits": [
+        [
+          30,
+          15
+        ],
+        [
+          36,
+          13
+        ]
+      ],
+      "changedPose": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    "740-enemy-2-af37_dovus_ustasi_ii-afterFirst": {
+      "hits": [
+        [
+          30,
+          15
+        ]
+      ],
+      "changedPose": []
+    },
+    "800-ally-0-af37_dovus_ustasi_ii-special": {
+      "hits": [
+        [
+          30,
+          15
+        ],
+        [
+          36,
+          13
+        ]
+      ],
+      "changedPose": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    "800-ally-0-af37_dovus_ustasi_ii-afterFirst": {
+      "hits": [
+        [
+          30,
+          15
+        ]
+      ],
+      "changedPose": []
+    },
+    "800-ally-1-af37_dovus_ustasi_ii-special": {
+      "hits": [
+        [
+          30,
+          15
+        ],
+        [
+          36,
+          13
+        ]
+      ],
+      "changedPose": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    "800-ally-1-af37_dovus_ustasi_ii-afterFirst": {
+      "hits": [
+        [
+          30,
+          15
+        ]
+      ],
+      "changedPose": []
+    },
+    "800-ally-2-af37_dovus_ustasi_ii-special": {
+      "hits": [
+        [
+          30,
+          15
+        ],
+        [
+          36,
+          13
+        ]
+      ],
+      "changedPose": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    "800-ally-2-af37_dovus_ustasi_ii-afterFirst": {
+      "hits": [
+        [
+          30,
+          15
+        ]
+      ],
+      "changedPose": []
+    },
+    "800-enemy-0-af37_dovus_ustasi_ii-special": {
+      "hits": [
+        [
+          30,
+          15
+        ],
+        [
+          36,
+          13
+        ]
+      ],
+      "changedPose": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    "800-enemy-0-af37_dovus_ustasi_ii-afterFirst": {
+      "hits": [
+        [
+          30,
+          15
+        ]
+      ],
+      "changedPose": []
+    },
+    "800-enemy-1-af37_dovus_ustasi_ii-special": {
+      "hits": [
+        [
+          30,
+          15
+        ],
+        [
+          36,
+          13
+        ]
+      ],
+      "changedPose": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    "800-enemy-1-af37_dovus_ustasi_ii-afterFirst": {
+      "hits": [
+        [
+          30,
+          15
+        ]
+      ],
+      "changedPose": []
+    },
+    "800-enemy-2-af37_dovus_ustasi_ii-special": {
+      "hits": [
+        [
+          30,
+          15
+        ],
+        [
+          36,
+          13
+        ]
+      ],
+      "changedPose": [
+        36,
+        37,
+        38,
+        39,
+        40,
+        41
+      ]
+    },
+    "800-enemy-2-af37_dovus_ustasi_ii-afterFirst": {
+      "hits": [
+        [
+          30,
+          15
+        ]
+      ],
+      "changedPose": []
+    }
+  }
+}

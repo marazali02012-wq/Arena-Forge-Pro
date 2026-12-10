@@ -1,0 +1,10 @@
+# V317 FBX · M12 İkinci Basış
+
+**QA adayı, entegrasyon ve fiziksel cihaz kabulü değildir.** V317 tabanı M08 `aba8dd7c23786ec453d6f9b9aaa46504dd9240e42cd78d2cb9c7ee2c8f6c3a37`; aday SHA256: **1fea08d0760f60f6d0e26c0819826e6c5727ada55b0a99d67a83dba25b226b9a**.
+
+- Mızrak Ustası normal ve özel hareketleri arşivde vardı, ancak toplu pakette yalnız özelin `first` örnekleri yükleniyordu. İkinci gerçek HP kaybı meydana geldiğinde ilk klibin toparlanması sürüyordu. Bu yama, yalnız pozitif ikinci darbe geldiği anda mevcut kolla arşivdeki ikinci mızrak pozunu eşler.
+- Kullanılan [özgün arşiv](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/228d032538938460a4bc9d321f2f8081afe55c32/qa/v310/m12-fbx-spear/REPORT.md) anahtar dosyası bayt karşılığı: Git blob `99daa23a150798de84c984b11ed58b806ebfebc4`, SHA256 `2f74ae8c5d29701cfe35af762c14f6520a699d8fb7ebe8ec1a160fa282dd67b5`. KayKit/Quaternius kaynakları CC0; bu çalışma eski poz örneklerini kullanır, FBX'i yeniden örneklediğini iddia etmez. Yeni efekt/varlık yok.
+- Yama iki HP hesabını, hedef, zaman, konum, itme, enerji, normal klip, ölüm ve mezarı değiştirmiyor. İkinci hareket ilk temastan veya kesilmiş saldırıdan görünür hale gelmez. Eski dosyayı yerinde değiştirmez, ters yama SHA eşit.
+- RED eski ikinci poz yok; GREEN aday, 740×360 ve 800×360, iki takım ve üç koridor. 12 tam özel ve ilk vuruştan sonra sersemletilen 12 örnek. 1.248 eşli adımın can, pozisyon, faz ve portal çıktıları aynı. Tam özelde 15 ve 13 HP ayrı zamanlar; kesintide yalnız ilk 15 HP. [Test](SONUC.json), [gerçek Canvas kareleri](KANIT.webp). Mekanikler/oyun görseli kapsamı dışındaki 59/59, kullanıcı onayı, doğal maç, WebGL ve fiziksel Android açık.
+- Yeniden üretim: `python apply-m12.py M08_EXACT.html candidate.html`. `CHROMIUM=... python verify.py M08_EXACT.html before` beklenen RED; `CHROMIUM=... python verify.py candidate.html after` GREEN; `python compare.py`. Geri dönüşte yalnız son küçük adımı atla. Ana dal, önceki kullanıcı ZIP'i, Play ve canlı değiştirilmedi.
+
