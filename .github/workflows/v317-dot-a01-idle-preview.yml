@@ -1,0 +1,49 @@
+name: V317 Dot visual D01 A01 idle candidate (not release)
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths:
+      - '.github/workflows/v317-dot-a01-idle-preview.yml'
+      - 'qa/v317-full-audit/dot-visual-a01/make-idle-preview.py'
+      - 'qa/v317-full-audit/dot-visual-a01/compare-preview.py'
+permissions:
+  actions: read
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Download pinned pre-existing V317 QA candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p base evidence
+          gh run download 48434342590 -R "$GITHUB_REPOSITORY" -n v317-rarity-visual-source-not-release --dir base
+          printf 'a7fdae97556be7ac9c592bb3980f68471e61dc9d9b082de16b1eb7a6664c987f  %s\n' base/index.html | sha256sum -c -
+      - name: Build reversible idle candidate, no source modification
+        run: |
+          set -euo pipefail
+          qa=qa/v317-full-audit/dot-visual-a01
+          python3 -m pip install playwright==1.56.0 Pillow==11.3.0
+          python3 -m playwright install --with-deps chromium
+          printf 'f4d30625b147a7846a32a24a7a1fd3f982a7103cf50a737145a77b998bf835a1  %s\n' "$qa/gece-yirticisi-concept.webp" | sha256sum -c -
+          python3 "$qa/make-idle-preview.py" base/index.html candidate.html "$qa/gece-yirticisi-concept.webp" | tee evidence/build.txt
+      - name: Compare real V317 screenshots and exact simulation records
+        run: |
+          set -euo pipefail
+          qa=qa/v317-full-audit/dot-visual-a01
+          trap 'cp before/checks.json evidence/before.json 2>/dev/null || true; cp after/checks.json evidence/after.json 2>/dev/null || true; cp before/*failure.png after/*failure.png evidence/ 2>/dev/null || true' EXIT
+          python3 "$qa/verify.py" base/index.html before a7fdae97556be7ac9c592bb3980f68471e61dc9d9b082de16b1eb7a6664c987f
+          python3 "$qa/verify.py" candidate.html after
+          python3 "$qa/compare-preview.py" before after evidence | tee evidence/parity.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-dot-a01-idle-a-b-no-release
+          path: evidence/
+          retention-days: 14
