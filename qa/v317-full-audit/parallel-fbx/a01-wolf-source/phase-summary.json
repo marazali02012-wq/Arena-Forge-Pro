@@ -1,0 +1,71 @@
+{
+  "sample_count": 246,
+  "scope": "Quaternius Wolf source only; no A01 atlas, footage, retargeting or approval",
+  "source_sha256": "91d5c31678fa291571f82abb029fde5c14fdd5932a1569c3afaa5e9602bebf94",
+  "source_fps": 30.0,
+  "space": "position relative to Body, [forward, lateral, world-up] normalized by rest Head\u2192Back distance",
+  "joints": {
+    "fore_left": "FrontLowerLeg.L",
+    "fore_right": "FrontLowerLeg.R",
+    "rear_left": "BackLowerLeg.L",
+    "rear_right": "BackLowerLeg.R",
+    "head": "Head",
+    "tail": "Tail8"
+  },
+  "clips": {
+    "Idle": {
+      "samples": 101,
+      "paw_vertical_motion": {
+        "fore_left": 0.00651,
+        "fore_right": 0.00651,
+        "rear_left": 0.00793,
+        "rear_right": 0.00793
+      }
+    },
+    "Walk": {
+      "samples": 33,
+      "paw_vertical_motion": {
+        "fore_left": 0.09549,
+        "fore_right": 0.1065,
+        "rear_left": 0.10117,
+        "rear_right": 0.10263
+      }
+    },
+    "Attack": {
+      "samples": 41,
+      "paw_vertical_motion": {
+        "fore_left": 0.24382,
+        "fore_right": 0.24245,
+        "rear_left": 0.14172,
+        "rear_right": 0.14172
+      }
+    },
+    "Gallop_Jump": {
+      "samples": 29,
+      "paw_vertical_motion": {
+        "fore_left": 0.35928,
+        "fore_right": 0.34552,
+        "rear_left": 0.56504,
+        "rear_right": 0.52291
+      }
+    },
+    "Idle_HitReact_Left": {
+      "samples": 21,
+      "paw_vertical_motion": {
+        "fore_left": 0.04119,
+        "fore_right": 0.04123,
+        "rear_left": 0.04159,
+        "rear_right": 0.04147
+      }
+    },
+    "Idle_HitReact_Right": {
+      "samples": 21,
+      "paw_vertical_motion": {
+        "fore_left": 0.04123,
+        "fore_right": 0.0412,
+        "rear_left": 0.04147,
+        "rear_right": 0.04159
+      }
+    }
+  }
+}
