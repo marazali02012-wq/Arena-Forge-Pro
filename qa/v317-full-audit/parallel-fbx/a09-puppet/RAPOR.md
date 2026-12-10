@@ -1,0 +1,8 @@
+# A09 Kırık Kuklacı · sersemlemede sahte ipi kaldırma
+
+Exact V320: `585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777`; ayrı aday: `8d2f525c250ce5496871cd5fb25509d0929dfb98f821d1dd16126b8fec4338e9`. Yalnız Kırık İp'in mevcut örgü/işaret çizim yolu. Çizimler ve Fishing_Tug hareket eğrisi aynı; genel stok büyü efekti korunur.
+
+- Kök neden: geçici örgü kaydında cast kimliği veya sersemleme filtresi yoktu, çekiş çizicisi de sahibin serbestliğine bakmıyordu. Oyun motorunun kendi `af285Stun` çağrısı, hedefi yerinden oynatmadan 9 sahte örgü karesi ve 1 geçici sahte çekiş işareti bırakıyordu. Yama yalnız sunumda mevcut cast/çekiş kimliğini ve serbestliği kontrol eder; hiçbir mekanik alanı değiştirmez.
+- 36/36 yerel gerçek Chromium senaryosu, 3.024 eş motor adımı: 740×360 ve 800×360, iki takım, üç koridor. 12 başarıda mevcut .063 mesafeli hasarsız çekiş ve işaret aynen. 12 şerit değişimi boşa gider, çekiş yok. 12 sersemletmede sahte örgü/işaret 108/12 → 0/0; hedef HP/konumu aynı. Oyun içinde bir adımlık geçici çekiş bayrağı stoktan farklı değil, fiilî yer değiştirme yok. İlk fixture bu işareti hesaba katmıyordu; başarısız kayıt daha sonra gerçek sonuca göre ayrıldı.
+- Görsel seçki `KANIT.webp`. Uzaktan/online, yeni çizim, doğal tam maç ve fiziksel Android doğrulanmadı. Ana/kurtarma dalı, canlı ve Play değişmedi.
+- Tekrar: `python apply-a09.py exact-V320.html candidate.html`; `CHROMIUM=/path/to/chromium python verify.py exact-V320.html before`; aday için `STRICT_PUPPET=1` ekleyerek `candidate.html after`; `python compare.py before after`. Geri dönüş: ayrı yamayı uygulama.
