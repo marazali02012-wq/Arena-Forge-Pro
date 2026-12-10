@@ -1,0 +1,10 @@
+'use strict';
+const {test}=require('node:test'),a=require('node:assert/strict');const path=process.env.EXACT_HTML;
+const {FieldPilot}=require('./colossus-field.cjs').loadField(path);
+const {plan}=require('./colossus-deploy.cjs').loadDeployment(path);
+const stats={hp:100,atk:20,speed:.08,mass:100,power:20,period:1,level:1};
+function u(seat,lane,x,id){const p=plan({units:[],type:'af37_kilicli_asker',seat,lane,x:.2,stats})[0];return {...p,unitId:id,x,cd:0};}
+function step(initial,n){const f=new FieldPilot('parity');let units=initial,events=[];for(let i=0;i<n;i++){const v=f.step(units);units=v.units;events.push(...v.events);}return {units,events};}
+test('already passed opponents keep marching forward, do not turn to fight',()=>{for(const [as,bs] of [[1,3],[2,4]])for(let lane=0;lane<3;lane++){const r=step([u(as,lane,.53,'a'),u(bs,lane,.47,'b')],10);a.equal(r.events.filter(e=>e.kind==='hit').length,0);a(r.units.find(q=>q.unitId==='a').x>.53);a(r.units.find(q=>q.unitId==='b').x<.47);}});
+test('in-range engaged target is retained through a closer newcomer during wind-up',()=>{for(const seat of [1,2,3,4]){const f=new FieldPilot('retain'),dir=seat<=2?1:-1,opp=seat<=2?3:1;let actor=u(seat,1,.5,'actor'),target=u(opp,1,.5+dir*.05,'first');let r=f.step([actor,target]);actor=r.units.find(q=>q.unitId==='actor');target=r.units.find(q=>q.unitId==='first');a.equal(actor._af290Target?.unitId,'first');let closer=u(opp,1,.5+dir*.015,'closer');r=f.step([...r.units,closer]);a.equal(r.units.find(q=>q.unitId==='actor')._af290Target?.unitId,'first');}});
+test('hidden or removed target is not selected or retained',()=>{for(const seat of [1,2,3,4]){const dir=seat<=2?1:-1,opp=seat<=2?3:1;const actor=u(seat,1,.5,'actor'),hidden=u(opp,1,.5+dir*.018,'hidden'),visible=u(opp,1,.5+dir*.052,'visible');hidden._af285AirUntil=100;const f=new FieldPilot('hidden');let r=f.step([actor,hidden,visible]);a.equal(r.units.find(q=>q.unitId==='actor')._af290Target?.unitId,'visible');r=f.step(r.units.filter(q=>q.unitId!=='visible'));a.equal(r.units.find(q=>q.unitId==='actor')._afTgt,null);}});
