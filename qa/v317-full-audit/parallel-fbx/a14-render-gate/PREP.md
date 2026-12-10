@@ -1,0 +1,8 @@
+# A14 İskelet Kalkanlı — aktif kalkan ve el/kalkan kabul düzeneği
+Durum: statik kaynak/QA kurulumu; gerçek tarayıcı çalıştırılmadı, görsel onay açık. Baştan dokuzlu spawn kalkanı/mezar testini tekrar etmez. Oyuna kod veya varlık yaması yok.
+
+Çalışma adayı 3e2aed20a61e7880b29fc126fbcddd3564f0d23cc95be18b99d441dfc7fb749c. Aktif Kemik Duvarı önceden kalkan yokken aynı koridorda öndeki vurulabilir rakibi .185 içinde arar; cast öncesi .205 ile tekrar bakar ve kendi max HP değerinin %22'si (yukarı yuvarlanan) kadar kalkanı 2.8 sn uygular. Önceki spawn pasifi ayrı. Cast içi ayrılma üçüncü doğrulama olmadığı için ayrı davranış kaydı; kural kararı verilmeden hata veya geçer denmez.
+
+84 planlı tekrar (740/800, 2 takım, 3 koridor, 7 vaka): gerçek normal kılıç HP isabeti, doğal aktif kalkan ve emilim, hazırlık sırasında koridor terk ve kesinti, cast sırasında koridor terk, başlangıç eşiği ve arkadaki/komşu koridordaki rakip. Vuruş testinin yanında gerçek düşük hasar ile kalkan emilimi tetiklenir; bu hasar normal saldırı kanıtı sayılmaz. Kök pozdan Canvas matrisi + sağ/sol dışbükey pivot ölçülür; skin, parmak kapanması ve kalkan kenarının gövde kesişimi görsel karar ister. Pivot yakınlığı tek başına rigid katman veya temiz el değildir. Visual orijinal idle/wind/grip/cast/ward/hit karelerinde kabul verir; Canvas onayı WebGL ya da telefon onayı değildir.
+
+Kontrol: python source-check.py ENGINE.html; node --check battle-fixture.js. Tarayıcı kuyruğu geldikten sonra A14_SHA=exact CHROMIUM=path python run.py ENGINE.html QA_OUTPUT, ardından python verify.py QA_OUTPUT exact. QA_QUICK=1 isteğe bağlı ilk geliştirme kontrolüdür ve 84 koşulun yerine geçmez.
