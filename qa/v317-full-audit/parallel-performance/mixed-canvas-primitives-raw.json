@@ -1,0 +1,113 @@
+{
+  "finished": true,
+  "runs": [
+    {
+      "tag": "pure",
+      "sample": {
+        "raf": {
+          "samples": 46,
+          "frameHz": 60.01304631441618,
+          "rafP50": 16.699999999999818,
+          "rafP95": 16.799999999999272,
+          "drawP50": 0.6000000005587935,
+          "drawP95": 0.7999999998137355,
+          "drawMax": 0.900000000372529,
+          "rafMax": 16.800000000000182,
+          "af321Mode": "2d",
+          "hasGL": false
+        },
+        "commands": {
+          "drawImage|HTMLCanvasElement:1200\u00d7540|none|0": 47,
+          "fillRect|paint|none|0": 94,
+          "drawImage|HTMLCanvasElement:64\u00d764|none|0": 282,
+          "fill|paint|none|0": 470,
+          "drawImage|HTMLCanvasElement:128\u00d732|none|0": 1128,
+          "drawImage|HTMLImageElement:960\u00d7480|none|0": 550,
+          "drawImage|HTMLImageElement:1920\u00d7960|none|0": 578,
+          "drawImage|HTMLImageElement:768\u00d796|none|0": 888
+        },
+        "diagnostics": {
+          "kinds": 0,
+          "drawCalls": 0,
+          "frames": 0,
+          "fallback2d": 0,
+          "lastFlushMs": 0,
+          "verts": 0
+        }
+      }
+    },
+    {
+      "tag": "mixed",
+      "sample": {
+        "raf": {
+          "samples": 6,
+          "frameHz": 7.9989334755365915,
+          "rafP50": 116.80000000000018,
+          "rafP95": 133.30000000000018,
+          "drawP50": 1.400000000372529,
+          "drawP95": 1.900000000372529,
+          "drawMax": 1.900000000372529,
+          "rafMax": 133.30000000000018,
+          "af321Mode": "2d",
+          "hasGL": false
+        },
+        "commands": {
+          "drawImage|HTMLCanvasElement:1200\u00d7540|none|0": 7,
+          "fillRect|paint|none|0": 14,
+          "drawImage|HTMLCanvasElement:64\u00d764|none|0": 42,
+          "fill|paint|none|0": 112,
+          "drawImage|HTMLCanvasElement:128\u00d732|none|0": 168,
+          "stroke|paint|none|0": 42,
+          "drawImage|HTMLImageElement:512\u00d7256|saturate(1.18) contrast(1.025)|1.25": 84,
+          "drawImage|HTMLImageElement:1920\u00d7960|none|0": 63,
+          "drawImage|HTMLImageElement:960\u00d7480|none|0": 63,
+          "drawImage|HTMLImageElement:768\u00d796|none|0": 120
+        },
+        "diagnostics": {
+          "kinds": 0,
+          "drawCalls": 0,
+          "frames": 0,
+          "fallback2d": 42,
+          "lastFlushMs": 0,
+          "verts": 0
+        }
+      }
+    },
+    {
+      "tag": "return_pure",
+      "sample": {
+        "raf": {
+          "samples": 46,
+          "frameHz": 59.99739141776439,
+          "rafP50": 16.69999999999891,
+          "rafP95": 16.700000000000728,
+          "drawP50": 0.7000000001862645,
+          "drawP95": 0.900000000372529,
+          "drawMax": 1.599999999627471,
+          "rafMax": 16.80000000000109,
+          "af321Mode": "2d",
+          "hasGL": false
+        },
+        "commands": {
+          "drawImage|HTMLCanvasElement:1200\u00d7540|none|0": 47,
+          "fillRect|paint|none|0": 94,
+          "drawImage|HTMLCanvasElement:64\u00d764|none|0": 282,
+          "fill|paint|none|0": 470,
+          "drawImage|HTMLCanvasElement:128\u00d732|none|0": 1128,
+          "drawImage|HTMLImageElement:960\u00d7480|none|0": 550,
+          "drawImage|HTMLImageElement:1920\u00d7960|none|0": 578,
+          "drawImage|HTMLImageElement:768\u00d796|none|0": 888
+        },
+        "diagnostics": {
+          "kinds": 0,
+          "drawCalls": 0,
+          "frames": 0,
+          "fallback2d": 0,
+          "lastFlushMs": 0,
+          "verts": 0
+        }
+      }
+    }
+  ],
+  "inputSHA": "c5c6bc98499926379536bb054fef7d755637fdf150f8ad5eae96e6d9accafd49"
+}
