@@ -1,0 +1,9 @@
+# A09 Kırık Kuklacı — ilk atış, poz ve hedef izi
+
+Kesin güncel aday `c5c6bc98499926379536bb054fef7d755637fdf150f8ad5eae96e6d9accafd49`; `afn_kirik_kuklaci`. Canvas2D 740×360/800×360, iki yön ve üç koridor; 48 kontrollü koşu / 4.728 adet 16 ms adım. Bu görev daha önceki ip iptali regresyonunu tekrarlamadı. Fiziksel Android, WebGL, doğal tam maç ve ölüm dahil değildir.
+
+- 1024×512 stok alfa gövde atlası, 256 px hücre; sol yerleşimli kapüşon/kafatası ve elde kafataslı odak. İlk 72 tikte walk F0–F5 tüm 12 koşuda; stokta F6/F7 var ama bu kısa yürüyüşte test edilmedi. Bileşik alfa-64 taban farkı −0,313…+0,470 CSS px, ayakların tek tek kilitlenmesi değil. t045→t048 yürüyüşten kontrollü yüz/kol hazırlığına geçiş, t069’de odak geride yukarıda, t072’de uzayan ön kol ayırt edilebilir; küçük boyutta odak sapı ve ön el birbiriyle karışabiliyor.
+- Normal 12/12 t024 −21; gelen darbe 12/12 t012 −22 ve yalnız hurt F0. Kırık İp 12/12 t048 hazırlık, t070–89 uçuş, t090–107 çekme; aynı koridorda hedef ±.063 hareket eder ve HP değişmez. İp ucu hedefle 740’ta 39,10/800’de 42,27 CSS px taşınır.
+- **Görsel açık, ip motorundan ayrı:** gerçek 740 dost ve 800 rakip t090 hedef üstünde mor kukla işareti, t099 hedefle hareket eden ip ama ilk x’te kalan işaret, t117 ip biterken işaret eski boş yerde. Kaynak A09 impact s28 `over/tgt` konumu başlangıçta bir kez okuyor, sonraki görsele canlı hedef bağı olmuyor; görsel kontrol yanıltıyor. İpi/hasarı/kontrolü yeniden yazma; işaret hedef ikonu olarak kalacaksa gerçek hedef takibi ve emniyetli ömür olmalı. Yer işareti ise hedef işareti gibi görünmemeli. Bu QA değişikliği yapmaz.
+
+[Özel kanıt](https://drive.google.com/file/d/1XsbUWIEMnSMedrUewpxfZe7bmzx72SH0/view) CRC, SHA `403cea72d275e18b9c129890acab550c0c6cfa2fc0fd4e55692d31d52a6e13e3` ve 430.135 bayt geri okundu. Mevcut atlas, gerçek ekran saatleri ve ham izler. Oyun dosyaları, recovery ve yayın değişmedi.
