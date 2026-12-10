@@ -1,0 +1,136 @@
+{
+  "stress": {
+    "740-True-True": {
+      "steps": 64,
+      "calls": 41,
+      "oldOverlap": 41,
+      "candidateOverlap": 0,
+      "omitted": 0,
+      "firstCandidateRect": {
+        "l": 400.05762048,
+        "r": 499.3702425503125,
+        "t": 119,
+        "b": 135
+      }
+    },
+    "800-True-True": {
+      "steps": 64,
+      "calls": 41,
+      "oldOverlap": 41,
+      "candidateOverlap": 0,
+      "omitted": 0,
+      "firstCandidateRect": {
+        "l": 427.03362048,
+        "r": 526.3462425503126,
+        "t": 119,
+        "b": 135
+      }
+    }
+  },
+  "control": {
+    "740-False-False": {
+      "steps": 64,
+      "calls": 41,
+      "oldOverlap": 0,
+      "candidateOverlap": 0,
+      "omitted": 0,
+      "firstCandidateRect": {
+        "l": 400.05762048,
+        "r": 499.3702425503125,
+        "t": 70.2,
+        "b": 86.2
+      }
+    },
+    "740-False-True": {
+      "steps": 64,
+      "calls": 41,
+      "oldOverlap": 0,
+      "candidateOverlap": 0,
+      "omitted": 0,
+      "firstCandidateRect": {
+        "l": 400.05762048,
+        "r": 499.3702425503125,
+        "t": 70.2,
+        "b": 86.2
+      }
+    },
+    "740-True-False": {
+      "steps": 64,
+      "calls": 41,
+      "oldOverlap": 0,
+      "candidateOverlap": 0,
+      "omitted": 0,
+      "firstCandidateRect": {
+        "l": 310.4920654296875,
+        "r": 409.8046875,
+        "t": 70.2,
+        "b": 86.2
+      }
+    },
+    "740-True-True": {
+      "steps": 64,
+      "calls": 18,
+      "oldOverlap": 0,
+      "candidateOverlap": 0,
+      "omitted": 0,
+      "firstCandidateRect": {
+        "l": 310.4920654296875,
+        "r": 409.8046875,
+        "t": 70.2,
+        "b": 86.2
+      }
+    },
+    "800-False-False": {
+      "steps": 64,
+      "calls": 41,
+      "oldOverlap": 0,
+      "candidateOverlap": 0,
+      "omitted": 0,
+      "firstCandidateRect": {
+        "l": 427.03362048,
+        "r": 526.3462425503126,
+        "t": 70.2,
+        "b": 86.2
+      }
+    },
+    "800-False-True": {
+      "steps": 64,
+      "calls": 41,
+      "oldOverlap": 0,
+      "candidateOverlap": 0,
+      "omitted": 0,
+      "firstCandidateRect": {
+        "l": 427.03362048,
+        "r": 526.3462425503126,
+        "t": 70.2,
+        "b": 86.2
+      }
+    },
+    "800-True-False": {
+      "steps": 64,
+      "calls": 41,
+      "oldOverlap": 0,
+      "candidateOverlap": 0,
+      "omitted": 0,
+      "firstCandidateRect": {
+        "l": 347.6951904296875,
+        "r": 447.0078125,
+        "t": 70.2,
+        "b": 86.2
+      }
+    },
+    "800-True-True": {
+      "steps": 64,
+      "calls": 20,
+      "oldOverlap": 0,
+      "candidateOverlap": 0,
+      "omitted": 0,
+      "firstCandidateRect": {
+        "l": 347.6951904296875,
+        "r": 447.0078125,
+        "t": 70.2,
+        "b": 86.2
+      }
+    }
+  }
+}

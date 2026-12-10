@@ -1,0 +1,32 @@
+window.qaG12=(()=>{
+ const stop=()=>{if(af316Raf)cancelAnimationFrame(af316Raf)};
+ let records=[],seed=0;
+ const original=afV320CaptionSlot;
+ afV320CaptionSlot=function(x,y,h,s,t){
+  const q=original(x,y,h,s,t),p=(af310AbilityPillRects||[]).slice();
+  const overlap=!!q&&q.y<=H*.31&&p.some(r=>r.t<q.y+6&&r.b>q.y-s-6&&q.x+h+4>r.l&&q.x-h-4<r.r);
+  records.push({q,overlap,p,w:W,h:H,t});return q;
+ };
+ const make=(type,team,lane,x,uid)=>{
+  const st=heroStats(type);
+  return {uid,heroType:type,team,lane,x,hp:3000,maxHp:3000,atk:st.atk,cd:.22,attackPeriod:st.period,isRoster:true,speed:0,power:st.power,mass:st.mass,dots:{},showLabelUntil:0,spawnedAt:-20,facingDir:team==='ally'?1:-1,_af285R:10.2};
+ };
+ return {
+  start(){window.__AFPOnlineContext=null;window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;
+    try{startGame('arena')}finally{window.__afVsPass=false;window.__AFPQueueFallbackBypass=false}stop();window.__AF321_FORCE_2D=true;af321Mode='2d';},
+  ready(){draw(0);return window.__AFPBattleSceneArtReady===true;},
+  setup(wide,crowded){
+   stop();elapsed=10;last=performance.now();lastPresentedFrame=last;af285ResetBattleEffects();AFX.clear();fallenUnits=[];shots=[];af323Shots=[];af323Resolved=[];combatTexts=[];
+   if(af332B?.ally&&af332B?.enemy)af332B.ally.hero=af332B.enemy.hero='valen';
+   af330SeedRng(8434);seed=8434;Math.random=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);
+   const pill=document.getElementById('battleProEvent'); if(!pill)throw Error('missing battleProEvent');
+   pill.style.cssText=wide?'position:fixed!important;left:12vw!important;top:0!important;width:76vw!important;height:115px!important;transform:none!important;visibility:visible!important;display:flex!important;z-index:99999!important;background:rgba(12,22,57,.9)!important;':'';
+   if(wide)pill.textContent='QA · YOĞUN ETKİNLİK BAŞLIĞI'; 
+   units=[make('afn_toprak_yarici','ally',0,.44,701),make('af37_tas_devi','enemy',0,.56,702)];
+   if(crowded)for(let j=0;j<8;j++)units.push(make(j%2?'af37_buz_muhafizi':'af37_kizil_duellocu',j%2?'enemy':'ally',j<4?0:j%3,.22+j*.08,710+j));
+   draw(0);stop();
+  },
+  step(){stop();records=[];enemyClock=eventClock=enemyEnergy=enemyGoldClock=0;tick(last+40);stop();return {ts:elapsed,seed,game:af330State,portal:[allySharedHP,enemySharedHP],units:units.map(u=>[u.uid,u.hp,u.x,u.lane,u._af285S||0,u._afHits||0]),rec:records.slice(),err:window.__afLastDrawError||null}},
+  shot(){return canvas.toDataURL('image/webp',.79)}
+ };
+})();
