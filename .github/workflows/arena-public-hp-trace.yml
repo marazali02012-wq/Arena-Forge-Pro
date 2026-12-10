@@ -1,0 +1,46 @@
+name: Arena public baseline HP origin trace
+on:
+  workflow_dispatch:
+  push:
+    branches: [recovery/v317-full-audit]
+    paths: [.github/workflows/arena-public-hp-trace.yml]
+permissions:
+  contents: read
+jobs:
+  battle-capture:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: qa/v317-full-audit/remote_hp_trace.cjs
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 37a1002fe5474f1179958750b0b7a095a5ddbe18
+          path: public-baseline
+          sparse-checkout: v310-source/index.html
+          sparse-checkout-cone-mode: false
+          persist-credentials: false
+      - name: Check exact public source and QA insertion
+        run: |
+          echo 'e36a3a2f0f3ef1cd61ee77fb4e55a0458fdb5247f5bc44881b366cec51a03be2  public-baseline/v310-source/index.html' | sha256sum -c -
+          node qa/v317-full-audit/remote_hp_trace.cjs public-baseline/v310-source/index.html unused static
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install isolated browser
+        run: |
+          npm install --prefix "$RUNNER_TEMP/arena-qa" playwright@1.52.0 --no-save --no-audit --no-fund
+          "$RUNNER_TEMP/arena-qa/node_modules/.bin/playwright" install --with-deps chromium
+          echo "NODE_PATH=$RUNNER_TEMP/arena-qa/node_modules" >> "$GITHUB_ENV"
+      - name: Capture controlled actual M01 combat on public V310 only
+        run: node qa/v317-full-audit/remote_hp_trace.cjs public-baseline/v310-source/index.html evidence smoke
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: arena-public-v310-hp-trace
+          path: evidence/
+          retention-days: 3
+          if-no-files-found: warn
