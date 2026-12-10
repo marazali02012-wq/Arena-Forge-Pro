@@ -1,0 +1,2 @@
+# Shared c5 Sefer inventory
+Exact c5c6bc98499926379536bb054fef7d755637fdf150f8ad5eae96e6d9accafd49; local Chromium 800×360, native first-stage win at 44 game seconds, two new pages retain entire measured inventory and progress. 2 hero shards and one unique equipment item. Exit 0, no JS errors. Older 740 evidence 8980d308… is different candidate and is not a c5 two-width gate. No shared runtime or production change.
