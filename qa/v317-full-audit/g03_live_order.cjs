@@ -1,0 +1,19 @@
+// Exact Phase28 live draw-loop and actual flush wrappers; synthetic renderer, not raster.
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),crypto=require('node:crypto');
+const raw=fs.readFileSync(process.argv[2]);const sha=crypto.createHash('sha256').update(raw).digest('hex');assert.equal(sha,'c6d1b0db05a27bb5708ed4a031a57b2329aa3764f269d197eafea76148106e2c');const s=raw.toString('utf8');
+function cut(a,b){const i=s.indexOf(a),j=s.indexOf(b,i+a.length);assert(i>=0&&j>i);return s.slice(i,j);}
+const loop=cut('const af320Order=units.slice().sort','afBattleDrawGhost();');
+const flush=cut('function af316FlushLaneDepth(){','// Keep every stone');
+const inner=cut('function af321Flush(){','\nfunction ');
+const depth=cut('function af316DepthOrdinary(u){','// WebGL bodies are composited');
+const atlas=cut('const custom=window.AFNewMinions.has(u.heroType);','\n  let K=');
+// Route the actual atlas branch, while replacing the remainder of drawHero with a synthetic queue/direct renderer.
+function trial(units,start,fail,mutant=false){let queue=[],out=[],flushCount=0;const z={units:units.map(u=>({...u})),af321Mode:start,af321Band:[0,360],H:360,W:800,DPR:1,LOW_POWER_DEVICE:false,canvas:{width:800,height:360},elapsed:10,gameMode:'arena',window:{AFNewMinions:{has:t=>t==='atlas'}},ctx:{save(){},restore(){},beginPath(){},ellipse(){},stroke(){}},console:{warn(){},error(){}},af264Hidden:()=>false,af264Buried:()=>false,afp179IsBuried:()=>false,af320Resolve:u=>u,af320BodyPx:r=>r.size,laneX:x=>x*800,laneY:l=>100+l*40,af334DrawBarrier:u=>out.push(u.id),AF321:{queueLength:()=>queue.length,begin(){queue=[];},flush(){flushCount++;if(fail&&flushCount===1)return false;out.push(...queue);queue=[];return true;},drawQueued2D(){out.push(...queue);queue=[];return true;}},afpDrawAtlasUnit:u=>{out.push(u.id);return true;}};vm.createContext(z);vm.runInContext(depth+'\n'+flush+'\n'+inner+'\nfunction drawHero(u){const R={},C={},x=0,y=0,px=0,k2=1;'+atlas+'\nif(af321Mode===\'gl\')AF321.testPush(u.id);else testDirect(u.id);}',z);z.AF321.testPush=id=>queue.push(id);z.testDirect=id=>out.push(id);
+let source=loop;if(mutant)source=source.replace("if(af321Mode==='gl'&&af316Lane>0)af316FlushLaneDepth();",'');vm.runInContext(source+'\naf321Flush();',z);return {out,flushCount};}
+const unit=(id,lane,x,heroType,size)=>({id,lane,x,heroType,size,hp:100,isRoster:true,team:'ally'});let checked=0,mutants=0;for(const start of ['2d','gl'])for(const fail of [false,true])for(const a of [0,1])for(const x of [.3,.5,.7])for(const delta of [-.03,0,.03])for(const front of ['atlas','rig'])for(const rear of ['atlas','rig']){const us=[unit('front',a+1,x+delta,front,45),unit('rear',a,x,rear,95)];const r=trial(us,start,fail);assert.deepEqual(r.out,['rear','front'],JSON.stringify({start,fail,a,x,delta,front,rear,r}));checked++;const bad=trial(us,start,fail,true);if(bad.out.join()!==r.out.join())mutants++;}
+let barrierChecks=0;for(const start of ['2d','gl'])for(const fail of [false,true])for(const a of [0,1])for(const x of [.3,.5,.7]){const us=[{...unit('front',a+1,x,'barrier',45),isBarrier:true},unit('rear',a,x,'rig',95)];const r=trial(us,start,fail);assert.deepEqual(r.out,['rear','front']);barrierChecks++;if(trial(us,start,fail,true).out.join()!==r.out.join())mutants++;}
+assert.equal(mutants,12);
+// Same-lane barrier is a direct Canvas path. Do not patch it under G03 without raster evidence.
+const barrier={...unit('barrier',1,.6,'barrier',45),isBarrier:true};const mixed=trial([unit('rig',1,.5,'rig',95),barrier],'gl',false);assert.deepEqual(mixed.out,['barrier','rig']);
+assert.equal((s.match(/\baf316Cuts\b/g)||[]).length,1);
+console.log(JSON.stringify({sha,checked,barrierChecks,mutants,sameLaneBarrierOrder:mixed.out,unusedDepthCuts:true,scope:'actual draw-loop and flush wrappers, synthetic queue and canvas renderer; not actual WebGL, silhouettes, normal match or visual acceptance'}));
