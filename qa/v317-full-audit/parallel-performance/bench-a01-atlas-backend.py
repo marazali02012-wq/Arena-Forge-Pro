@@ -7,9 +7,9 @@ from playwright.sync_api import sync_playwright
 import hashlib, json, sys, os
 fixture=Path(sys.argv[7]).read_text().encode()
 fixture=fixture.replace(b"stop();window.__AF321_FORCE_2D=true;af321Mode='2d';window.AFNewMinions.preload(ID,true);",b"stop();window.AFNewMinions.preload(ID,true);")
-fixture=fixture.replace(b"  setup(team,lane,kind){",b"""  crowd(n){
+fixture=fixture.replace(b"  setup(team,lane,kind){",b"""  crowd(n,mixed=false){
    stop();elapsed=10;last=performance.now();lastPresentedFrame=last;
-   units=Array.from({length:n},(_,i)=>unit(ID,i%2?'enemy':'ally',i%3,.19+i*.027,800+i,3000));
+   units=Array.from({length:n},(_,i)=>unit(mixed&&i%4===0?'warrior':ID,i%2?'enemy':'ally',i%3,.19+i*.027,800+i,3000));
    for(const x of units)x.speed=heroStats(ID).speed;
   },
   measured(duration){
@@ -21,7 +21,7 @@ fixture=fixture.replace(b"  setup(team,lane,kind){",b"""  crowd(n){
      at=t;elapsed=10+(t-start)/1000;
      // Controlled motion, same deterministic positions for both builds; real walking selector needs nonzero dx.
      for(let i=0;i<units.length;i++)units[i].x=.19+i*.027+Math.sin((t-start)/700+i*.08)*.025;
-     const s=performance.now();draw(t);draws.push(performance.now()-s);
+     const s=performance.now();draw(Math.min(.1,(gaps[gaps.length-1]||16.667)/1000));draws.push(performance.now()-s);
      if(t-start<duration){requestAnimationFrame(sample);return;}
      const sum=a=>a.reduce((x,y)=>x+y,0), per=(a,q)=>a.slice().sort((x,y)=>x-y)[Math.min(a.length-1,Math.ceil(a.length*q)-1)];
      resolve({samples:gaps.length,frameHz:1000*gaps.length/sum(gaps),rafP50:per(gaps,.5),rafP95:per(gaps,.95),drawP50:per(draws,.5),drawP95:per(draws,.95),drawMax:Math.max(...draws),rafMax:Math.max(...gaps),af321Mode,hasGL:AF321.hasGL()});
@@ -102,8 +102,10 @@ with sync_playwright() as pw:
         try{return {...await m.record(()=>qaWolf.measured(2000)),wolfCanvasDraws:m.draws,wolfFrameMax:m.maxFrame,wolfAtlas:m.atlasSize};}
         finally{m.active=false}
      }"""))
+    p.evaluate('qaWolf.crowd(24,true)')
+    mixed=p.evaluate('window.__afBench.record(()=>qaWolf.measured(1500))')
     shot=out.parent/f'a01-{label}-{width}.png';p.screenshot(path=shot)
-    report['runs'].append(dict(width=width,label=label,inputSHA=sha,instrumentedSHA=hashlib.sha256(doc).hexdigest(),browser=b.version,dims=p.evaluate('qaWolf.dims()'),gpu=gpu['devices'],gfx=gpu['featureStatus'],samples=rows,atlasLoad=p.evaluate('window.__afBench.starts'),errors=errs,screenSHA=hashlib.sha256(shot.read_bytes()).hexdigest()));save()
+    report['runs'].append(dict(width=width,label=label,inputSHA=sha,instrumentedSHA=hashlib.sha256(doc).hexdigest(),browser=b.version,dims=p.evaluate('qaWolf.dims()'),gpu=gpu['devices'],gfx=gpu['featureStatus'],samples=rows,mixedDefaultDiagnostic=mixed,atlasLoad=p.evaluate('window.__afBench.starts'),errors=errs,screenSHA=hashlib.sha256(shot.read_bytes()).hexdigest()));save()
     assert not errs and all(x['wolfCanvasDraws']>0 and x['samples']>5 and x['wolfAtlas'].get('walk',[0])[0]==(960 if label=='control' else 1920) for x in rows),(errs,rows)
    finally:
     b.close()
