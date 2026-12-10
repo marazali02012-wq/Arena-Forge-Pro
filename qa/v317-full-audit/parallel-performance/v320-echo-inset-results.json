@@ -1,0 +1,452 @@
+{
+  "source_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "qa_two_rule_patch_sha256": "cc08f2aa4f66155dbbb968de10e59b5f821368bc0371718110bc9f7ca23a649f",
+  "rows": [
+    {
+      "sel": "#af203Intro",
+      "mode": "stock",
+      "viewport": [
+        740,
+        360
+      ],
+      "overlay": [
+        0,
+        0,
+        740,
+        360
+      ],
+      "button": [
+        410.45,
+        206.92,
+        252.52,
+        39
+      ],
+      "buttonText": "SAVAŞA BAŞLA",
+      "buttonHit": true,
+      "edges": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "dimensions": [
+        740,
+        360,
+        740,
+        360
+      ],
+      "background": "rgba(3, 6, 18, 0.91)",
+      "width": 740,
+      "frame_sha256": "f7099800a6cb0d359ee52ff0ade1624d039add710438cc152c0b7ffac11ec1ba"
+    },
+    {
+      "sel": "#af203Intro",
+      "mode": "unsupported",
+      "viewport": [
+        740,
+        360
+      ],
+      "overlay": [
+        0,
+        0,
+        740,
+        368
+      ],
+      "button": [
+        410.45,
+        210.92,
+        252.52,
+        39
+      ],
+      "buttonText": "SAVAŞA BAŞLA",
+      "buttonHit": true,
+      "edges": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "dimensions": [
+        740,
+        368,
+        740,
+        368
+      ],
+      "background": "rgba(3, 6, 18, 0.91)",
+      "width": 740,
+      "frame_sha256": "401b6b2ba5d646d77ffa0947a2ce332d214f8fc68202247beb50042328e2b614"
+    },
+    {
+      "sel": "#af203Intro",
+      "mode": "fallback",
+      "viewport": [
+        740,
+        360
+      ],
+      "overlay": [
+        0,
+        0,
+        740,
+        360
+      ],
+      "button": [
+        410.45,
+        206.92,
+        252.52,
+        39
+      ],
+      "buttonText": "SAVAŞA BAŞLA",
+      "buttonHit": true,
+      "edges": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "dimensions": [
+        740,
+        360,
+        740,
+        360
+      ],
+      "background": "rgba(3, 6, 18, 0.91)",
+      "width": 740,
+      "frame_sha256": "72f3087c9efa135e14d83293d12ea483d0ce5a9c4d4452b7ba217d6b99418950"
+    },
+    {
+      "sel": "#af203Choice",
+      "mode": "stock",
+      "viewport": [
+        740,
+        360
+      ],
+      "overlay": [
+        0,
+        0,
+        740,
+        360
+      ],
+      "button": [
+        286.56,
+        184.5,
+        93.31,
+        44
+      ],
+      "buttonText": "DEVAM ET",
+      "buttonHit": true,
+      "edges": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "dimensions": [
+        740,
+        360,
+        740,
+        360
+      ],
+      "background": "rgba(5, 9, 28, 0.91)",
+      "width": 740,
+      "frame_sha256": "605ccb9bce91d24721713500889afd87991a52d4a31fbc3fc8527e1157504cca"
+    },
+    {
+      "sel": "#af203Choice",
+      "mode": "unsupported",
+      "viewport": [
+        740,
+        360
+      ],
+      "overlay": [
+        0,
+        0,
+        724,
+        141
+      ],
+      "button": [
+        278.56,
+        75,
+        93.31,
+        44
+      ],
+      "buttonText": "DEVAM ET",
+      "buttonHit": true,
+      "edges": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "dimensions": [
+        724,
+        141,
+        724,
+        141
+      ],
+      "background": "rgba(5, 9, 28, 0.91)",
+      "width": 740,
+      "frame_sha256": "0839a50d8a19453025e69d5f52b9aace2478580e4874b1d08168f8aac5ebfed4"
+    },
+    {
+      "sel": "#af203Choice",
+      "mode": "fallback",
+      "viewport": [
+        740,
+        360
+      ],
+      "overlay": [
+        0,
+        0,
+        740,
+        360
+      ],
+      "button": [
+        286.56,
+        184.5,
+        93.31,
+        44
+      ],
+      "buttonText": "DEVAM ET",
+      "buttonHit": true,
+      "edges": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "dimensions": [
+        740,
+        360,
+        740,
+        360
+      ],
+      "background": "rgba(5, 9, 28, 0.91)",
+      "width": 740,
+      "frame_sha256": "86a957239a76810893da860e39d3ce378f48d656b6d47a3a873207cf172ff2d5"
+    },
+    {
+      "sel": "#af203Intro",
+      "mode": "stock",
+      "viewport": [
+        800,
+        360
+      ],
+      "overlay": [
+        0,
+        0,
+        800,
+        360
+      ],
+      "button": [
+        442.94,
+        206.92,
+        280.03,
+        39
+      ],
+      "buttonText": "SAVAŞA BAŞLA",
+      "buttonHit": true,
+      "edges": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "dimensions": [
+        800,
+        360,
+        800,
+        360
+      ],
+      "background": "rgba(3, 6, 18, 0.91)",
+      "width": 800,
+      "frame_sha256": "1059ee3531d3f6460bffbac0a2a3109e06ce1cf58492ac61900ece326de06179"
+    },
+    {
+      "sel": "#af203Intro",
+      "mode": "unsupported",
+      "viewport": [
+        800,
+        360
+      ],
+      "overlay": [
+        0,
+        0,
+        800,
+        368
+      ],
+      "button": [
+        442.94,
+        210.92,
+        280.03,
+        39
+      ],
+      "buttonText": "SAVAŞA BAŞLA",
+      "buttonHit": true,
+      "edges": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "dimensions": [
+        800,
+        368,
+        800,
+        368
+      ],
+      "background": "rgba(3, 6, 18, 0.91)",
+      "width": 800,
+      "frame_sha256": "a4e3bcd6abf1992ee7695f3ef6f89ca763235643d116bb43c2f570c1a6ba8367"
+    },
+    {
+      "sel": "#af203Intro",
+      "mode": "fallback",
+      "viewport": [
+        800,
+        360
+      ],
+      "overlay": [
+        0,
+        0,
+        800,
+        360
+      ],
+      "button": [
+        442.94,
+        206.92,
+        280.03,
+        39
+      ],
+      "buttonText": "SAVAŞA BAŞLA",
+      "buttonHit": true,
+      "edges": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "dimensions": [
+        800,
+        360,
+        800,
+        360
+      ],
+      "background": "rgba(3, 6, 18, 0.91)",
+      "width": 800,
+      "frame_sha256": "da0ca4378e120a3d01ad6c9ec18584d88ca1f21056cbd0c351132b1f9edea082"
+    },
+    {
+      "sel": "#af203Choice",
+      "mode": "stock",
+      "viewport": [
+        800,
+        360
+      ],
+      "overlay": [
+        0,
+        0,
+        800,
+        360
+      ],
+      "button": [
+        316.56,
+        184.5,
+        93.31,
+        44
+      ],
+      "buttonText": "DEVAM ET",
+      "buttonHit": true,
+      "edges": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "dimensions": [
+        800,
+        360,
+        800,
+        360
+      ],
+      "background": "rgba(5, 9, 28, 0.91)",
+      "width": 800,
+      "frame_sha256": "38abbb7d88094f85319c1346b3745dd88d9c311ec881e57f82d450247fda3d30"
+    },
+    {
+      "sel": "#af203Choice",
+      "mode": "unsupported",
+      "viewport": [
+        800,
+        360
+      ],
+      "overlay": [
+        0,
+        0,
+        724,
+        141
+      ],
+      "button": [
+        278.56,
+        75,
+        93.31,
+        44
+      ],
+      "buttonText": "DEVAM ET",
+      "buttonHit": true,
+      "edges": [
+        true,
+        false,
+        false,
+        false
+      ],
+      "dimensions": [
+        724,
+        141,
+        724,
+        141
+      ],
+      "background": "rgba(5, 9, 28, 0.91)",
+      "width": 800,
+      "frame_sha256": "2b81ddb1af9d230c9acb9d8f9bff3120b878ac23da4915b5a71b3bc90f373691"
+    },
+    {
+      "sel": "#af203Choice",
+      "mode": "fallback",
+      "viewport": [
+        800,
+        360
+      ],
+      "overlay": [
+        0,
+        0,
+        800,
+        360
+      ],
+      "button": [
+        316.56,
+        184.5,
+        93.31,
+        44
+      ],
+      "buttonText": "DEVAM ET",
+      "buttonHit": true,
+      "edges": [
+        true,
+        true,
+        true,
+        true
+      ],
+      "dimensions": [
+        800,
+        360,
+        800,
+        360
+      ],
+      "background": "rgba(5, 9, 28, 0.91)",
+      "width": 800,
+      "frame_sha256": "d458c107a979c5143ffd74c16a5a0a33d7fd2d44c0223440537fafc9310405af"
+    }
+  ],
+  "browser": "142.0.7444.59",
+  "outcome": "CSS_SIMULATION_PASS_12"
+}
