@@ -25,7 +25,8 @@ jobs:
           python3 -m playwright install --with-deps chromium
           qa=qa/v317-full-audit/dot-visual-a01
           python3 "$qa/stride-harness.py" "$qa" harness
-          sed -i 's/extraPose:!!extraPose/extraPose:!!extraPose,plant:typeof plantPx===\"number\"?plantPx:0/' harness/verify.py
+          sed -i "s/extraPose:!!extraPose/extraPose:!!extraPose,plant:typeof plantPx==='number'?plantPx:0/" harness/verify.py
+          python3 -m py_compile harness/verify.py
           grep -F 'plant:typeof plantPx' harness/verify.py
           node --check harness/fixture.js
           python3 "$qa/make-idle-preview.py" base/index.html idle.html "$qa/gece-yirticisi-concept.webp"
