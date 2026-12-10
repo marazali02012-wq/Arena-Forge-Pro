@@ -4,6 +4,7 @@
 
 | Yama | Doğrulanmış commit | Kalan koşul |
 |---|---|---|
+| M04 Koçbaşı: yanlış arka hedefe sıçrama | [b1f8931](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b1f89310b7af1faf5c9c6c7f0c473c5936b97797) | Birleşik aday, doğal tam maç ve fiziksel Android |
 | M06 Bulut Dalgıcı: isabetli dalışın iniş animasyonu | [323e721](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/323e721afe7c6bc54213770d1c1d5953ca8c46e8) | Birleşik aday, tam maç ve fiziksel Android/WebGL |
 | M01 orta koridor: aynı komutlarda konum farkı | [63f44aa](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/63f44aaa55b5a5fa2be5197ff7bd85c568cf5601) | Birleşik aday regresyonu; eski 88/89 HP ayrı açık |
 | M01 V3: yalnız ayak basışı | [fea829e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fea829ee0c32be5ada62b46368e1251e7a59c828) | Gövde örtüşmesi ve tam M01 görsel kabulü ayrı açık; M02 yetkisi yok |
@@ -53,6 +54,13 @@
 **Görev devri:** 1, 2, 3 ve 6 numaralı işlerin eski ajan oturumu yeni oturumda görünmedi; yeni ajanlar önceki dalı ve aynı kanıtı devraldı. 4 ve 5 mevcut görevde kaldı. Kayıt dalı dışında birleştirme yapılmadı.
 
 ## Oyun yamaları ve birleşik adaylar
+
+### b1f8931 · M04 Koçbaşı: kalkışta ön hedefi doğrula
+- **ENTEGRASYONA HAZIR** · İzole oyun yaması · Ajan 3 · 2026-12-10 23:49:41 UTC · `dot/phase28-combat`.
+- [`b1f89310b7af1faf5c9c6c7f0c473c5936b97797`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b1f89310b7af1faf5c9c6c7f0c473c5936b97797) · `qa/v317-full-audit/phase28-combat/m04-launch-forward.cjs`.
+- Kaynak/geri dönüş `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday `2d3680229e83244aff5e10f32802eb87a167f4339e35d4cfd4fb9c15c49b0b3e`.
+- 740/800 gerçek yerel Canvas: 96 kontrollü koşu, 4.128 adım, iki yön/üç koridor. 12/12 arkaya kaçışta arka isabet ve sahte iniş yok; 12/12 geçerli ön hedefe aynı zamanda vuruldu. 24 geçerli ön hedef/kalkış sonrası yön değiştirme kontrolü korunuyor. Alize hareketi, mevcut hasar oranı ve iniş alanı değişmedi.
+- Özel Drive kanıtı SHA-256 `16711cc2877af37ac3f75d9fa262dbbdba69cc4b5e7c262f9a04ed7281e398c2`. Tam doğal maç/Android/WebGL/ortak sürüm ayrı.
 
 ### 323e721 · M06 Bulut Dalgıcı gerçek isabet inişi
 - **ENTEGRASYONA HAZIR** · İzole oyun yaması · Ajan 6 kaynak teşhisi, Dot yama/test · 2026-12-10T23:48:44Z · `dot/phase28-m06-landing`.
