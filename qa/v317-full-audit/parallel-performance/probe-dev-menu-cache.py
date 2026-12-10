@@ -5,7 +5,8 @@ from pathlib import Path
 from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
 from threading import Thread
 from playwright.sync_api import sync_playwright
-import os,sys,json
+import os,sys,json,gzip
+from collections import Counter
 raw=Path(sys.argv[1]).read_bytes();want=sys.argv[2];assert sha256(raw).hexdigest()==want
 out=Path(sys.argv[3]);out.mkdir(exist_ok=True)
 anchor=b" window.AFArt={version:'3.78.60'"
@@ -79,8 +80,29 @@ with sync_playwright() as pw:
   if gc:
    cdp.send('HeapProfiler.collectGarbage');d['heap']=cdp.send('Runtime.getHeapUsage');d['dom']=cdp.send('Memory.getDOMCounters')
   d.update(p.evaluate('__qaMenuCache()'));return d
+ trace=b.new_browser_cdp_session();trace_done=[]
+ trace.on('Tracing.tracingComplete',lambda e:trace_done.append(e))
+ def save_codec_trace(i):
+  trace.send('Tracing.end')
+  for _ in range(100):
+   if trace_done:break
+   p.wait_for_timeout(25)
+  if not trace_done or 'stream' not in trace_done[-1]:return {'blocked':'no trace stream'}
+  handle=trace_done.pop()['stream']; chunks=[]
+  while True:
+   r=trace.send('IO.read',{'handle':handle});chunks.append(r['data'])
+   if r['eof']:break
+  trace.send('IO.close',{'handle':handle});rawTrace=''.join(chunks).encode()
+  (out/f'{i+1:02}-decode-trace.json.gz').write_bytes(gzip.compress(rawTrace))
+  e=json.loads(rawTrace)['traceEvents'];q=Counter()
+  for x in e:
+   n=x.get('name','').lower()
+   if x.get('ph') in ('X','B') and 'decod' in n and ('image' in n or 'bitmap' in n):q[x['name']]+=1
+  return {'events':dict(q),'totalTraceEvents':len(e),'sha256':sha256(rawTrace).hexdigest()}
  report['width']=w;report['base']=measure(True);save()
  for i in range(20):
+  codec_probe=i in (0,1,18,19)
+  if codec_probe:trace.send('Tracing.start',{'transferMode':'ReturnAsStream','categories':'blink,cc,loading,devtools.timeline,disabled-by-default-devtools.timeline'})
   route='collection' if i%2==0 else 'deck'
   sel='#af36Col' if route=='collection' else '#battlePrepOverlay'
   p.locator(f'[data-home-action="{route}"]:visible').first.tap(timeout=10000)
@@ -92,7 +114,8 @@ with sync_playwright() as pw:
   p.locator(close).first.tap(timeout=10000);p.locator(sel).wait_for(state='hidden')
   p.wait_for_function('AFPHomeV207.state().visible')
   away=measure(i in {0,1,4,9,14,19})
-  report['rows'].append(dict(i=i+1,route=route,open=inside,home=away));save()
+  codec=save_codec_trace(i) if codec_probe else None
+  report['rows'].append(dict(i=i+1,route=route,open=inside,home=away,codecTrace=codec));save()
  report['final']=measure(True);report['errors']=errors;report['complete']=True;save()
  assert not errors
  b.close()
