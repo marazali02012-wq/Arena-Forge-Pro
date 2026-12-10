@@ -17,7 +17,7 @@ Sahip: Visual. Diğer ajanların mekanik/teknik testleri kanıt olarak kullanıl
 | A11 | Donuk Mızrakçı | Stok gerçek hasar tepkisinde F0 görünür; F1–F5 stokta kullanılamıyor [516cf28]. Ayrı #32 yanlış isabet görseli teknik RED [2cd09ce]; tamamen yenilenmedi. |
 | A12 | Kapı Ustası | Teknik aday mekanik kanıttır; görsel tam kabul ayrı. |
 | A13 | İskelet Savaşçı | [Eş kaynaklı kılıç/kalkan ve tarihî gerçek kare denetimi](A13-A09-GORSEL-KANIT.md); güncel gerçek kabza bağlı (0 px); isabette kılıç ucu 64 ms geç öne çıkıyor, animasyon fazı RED; [ilk zamanlama adayı da ani kılıç sıçraması nedeniyle RED](A13-FAZ-ADAYI-RED.md). Tam kabul açık. |
-| A14 | İskelet Kalkanlı | Kemik Duvarı emilimi ve mezar görüldü; eller/kılıç küçük [b79cb26]; tam kabul açık. |
+| A14 | İskelet Kalkanlı | [Güncel gerçek normal vuruş ve koşullu öz koruma](A14-KALKANLI-GORSEL-KABUL.md); sol kabza küçük, emilim hekzagonu fiziksel kalkanı kısmen örtüyor. Tam kabul açık. |
 | A15 | Taş Devi | Stok çıplak taş yumruk; özel temas havada kalıyor, yalnız retime çözmedi [04a601f / Combat]; çizim/rig açık. |
 | A16 | Orman Ruhu | +6/+24 destek işliyor; yumrukvari duruş desteği iyi anlatmıyor [1bf19a]; yeni görsel yok. |
 
