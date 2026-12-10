@@ -18,3 +18,10 @@ Tekrar: `python apply-v320-peer-hand.py v320.html v320-peer-hand.html`. Ardında
 - İki koltuk 14/16 gerçek kart harcaması (13/15 yeni çekim), en çok 13 birim, sıfır sayfa istisnası. Her profil iki kez yeniden yüklendi; aynı açık tarayıcı bağlamlarında dört sayfa yenilemesinde makbuz/kupa/kredi/geçmiş ve zafer-mağlubiyet sayacı birebir korunuyor. Tarayıcı süreci kapatılmadı; soğuk başlatma veya fiziksel disk kalıcılığı ölçülmedi.
 - [Sonuç ve yeniden açılış](V320-KARANLIK-SOGLUK.json), [çekim ölçümleri](V320-KARANLIK-METRIK.json), [yerel sunucu](V320-KARANLIK-SUNUCU.txt). Önceki RED kayıtları korunuyor. Yayın, ana dal ve diğer ajanların çalışması değişmedi. Diğer 8 modun bu tam adayda doğal regresyonu, gerçek 2v2, canlı ödül/sohbet ve fiziksel cihaz açık.
 - Tekrar: önceki bölümdeki exact aday üretiminden sonra `bash run-full-fixed.sh /tam/yol/v320-peer-hand.html`.
+
+## Sancak Hâkimiyeti aynı V320 adayında
+
+- Aynı SHA `205362b2842ffef77a902a3356b0f8d413528ff30bb37c373d4b4268ed7e1ddc`, 740×360 ve 800×360, ayrı tarayıcı bağlamları ve yalnız yerel WebSocket. Sancak, Karanlık Geçit'in tekrarı değildir; normal bitişi **bayraklar** oldu (58,34 sn), portal sonucun sebebi değil.
+- İki istemcide aynı kazanan (koltuk 2), 100→125 / 100→80 kupa, 250→685 / 250→365 kredi. Bir sonuç ve bir kayıt makbuzu/istemci; yerel taklit adaptörü maksimum bir RPC. 11/13 gerçek kart harcaması, 10/12 çekim, üç koridorda gerçek birim, sıfır sayfa hatası. Dört sayfa yenilemesinde aynı makbuz, kupa, kredi ve geçmiş. Soğuk süreç yeniden başlatma/gerçek veritabanı değil.
+- [Sonuç](V320-SANCAK-SONUC.json), [çekim/koridor ölçümleri](V320-SANCAK-METRIK.json), [yerel sunucu](V320-SANCAK-SUNUCU.txt). Tekrar: `bash run-flag-fixed.sh /tam/yol/v320-peer-hand.html`. Görsel kabul, 7 diğer modun aynı adayda regresyonu, canlı/2v2 ve fiziksel testler açık.
+- Karanlık Geçit [özel Drive QA yedeği](https://drive.google.com/file/d/1PzZwQbWmjxMSG-Yhp0Fk3hihdjVYcHKQ/view), 15.876 bayt, SHA256 `3a71c0e8c29b3e1d95faf43bef2be3eb5114f6b4a748eef53c8ac60b328b08be`, Drive ve yerel eşit, CRC temiz, yalnız hesap sahibi.
