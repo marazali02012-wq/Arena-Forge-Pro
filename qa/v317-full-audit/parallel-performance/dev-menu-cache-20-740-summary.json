@@ -1,0 +1,1751 @@
+{
+  "complete": true,
+  "input": "6126d7f6fd8ab65e4aff34c9d8a9db792c734f34588bd4aac4bf7c7dde8af930",
+  "width": 740,
+  "errors": [],
+  "base": {
+    "pack": {
+      "offsetKeys": 213,
+      "cacheKeys": 262,
+      "chars": 8285819,
+      "by": {
+        "minion.full": 59,
+        "minion.portrait": 32,
+        "unit.atlas": 68,
+        "chest.small": 1,
+        "chest.battle": 1,
+        "chest.epic": 1,
+        "chest.main": 1,
+        "chest.legendary": 1,
+        "minion.core": 8,
+        "equipment.sword": 1,
+        "equipment.shield": 1,
+        "equipment.helmet": 1,
+        "equipment.heavy_armor": 1,
+        "equipment.belt": 1,
+        "equipment.boots": 1,
+        "equipment.staff": 1,
+        "equipment.magic_book": 1,
+        "equipment.ring": 1,
+        "equipment.light_armor": 1,
+        "equipment.necklace": 1,
+        "equipment.bracelet": 1,
+        "equipment.hammer": 1,
+        "equipment.axe": 1,
+        "equipment.shoulder_armor": 1,
+        "equipment.gauntlet": 1,
+        "equipment.talisman": 1,
+        "equipment.spear": 1,
+        "equipment.bow": 1,
+        "equipment.crossbow": 1,
+        "equipment.cape": 1,
+        "equipment.rune_blue": 1,
+        "equipment.rune_green": 1,
+        "equipment.deck": 1,
+        "equipment.dual_swords": 1,
+        "commander.outfit": 20,
+        "commander.portrait": 5,
+        "commander.full": 5,
+        "boss.spider_queen_badge": 1,
+        "screen.background": 10,
+        "boss.scene": 1,
+        "cosmetic.ember_aura": 1,
+        "cosmetic.frost_glow": 1,
+        "cosmetic.void_glow": 1,
+        "cosmetic.royal_gold": 1,
+        "boss.portrait": 1,
+        "boss.lava_dragon": 1,
+        "boss.ancient_giant": 1,
+        "relic.wind_feather": 1,
+        "relic.life_core": 1,
+        "relic.moon_guard": 1,
+        "relic.war_seal": 1,
+        "equipment.health_potion": 1,
+        "equipment.energy_potion": 1,
+        "equipment.attack_potion": 1,
+        "equipment.defense_potion": 1,
+        "equipment.xp_scroll": 1,
+        "boss.spider_queen": 1,
+        "boss.death_lord": 1,
+        "boss.storm_dragon": 1,
+        "boss.forest_guardian": 1,
+        "boss.infernal_behemoth": 1,
+        "boss.venom_hydra": 1,
+        "boss.shadow_stalker": 1
+      },
+      "registered": 61
+    },
+    "counts": {
+      "contexts": {
+        "2d": 97
+      },
+      "decode": 34,
+      "decodeLoaded": 34,
+      "bitmap": 0,
+      "bitmapClosed": 0,
+      "blobs": 7,
+      "revoke": 0
+    },
+    "uniqueCanvasIDs": 97,
+    "canvasAlive": [
+      {
+        "id": 1,
+        "kind": "2d",
+        "width": 1110,
+        "height": 540,
+        "connected": true,
+        "tag": "game"
+      },
+      {
+        "id": 9,
+        "kind": "2d",
+        "width": 1110,
+        "height": 540,
+        "connected": false,
+        "tag": null
+      }
+    ],
+    "heap": {
+      "usedSize": 67281800,
+      "totalSize": 70098944,
+      "embedderHeapUsedSize": 18681072,
+      "backingStorageSize": 148142285
+    },
+    "dom": {
+      "documents": 2,
+      "nodes": 8230,
+      "jsEventListeners": 691
+    }
+  },
+  "final": {
+    "pack": {
+      "offsetKeys": 213,
+      "cacheKeys": 262,
+      "chars": 8285819,
+      "by": {
+        "minion.full": 59,
+        "minion.portrait": 32,
+        "unit.atlas": 68,
+        "chest.small": 1,
+        "chest.battle": 1,
+        "chest.epic": 1,
+        "chest.main": 1,
+        "chest.legendary": 1,
+        "minion.core": 8,
+        "equipment.sword": 1,
+        "equipment.shield": 1,
+        "equipment.helmet": 1,
+        "equipment.heavy_armor": 1,
+        "equipment.belt": 1,
+        "equipment.boots": 1,
+        "equipment.staff": 1,
+        "equipment.magic_book": 1,
+        "equipment.ring": 1,
+        "equipment.light_armor": 1,
+        "equipment.necklace": 1,
+        "equipment.bracelet": 1,
+        "equipment.hammer": 1,
+        "equipment.axe": 1,
+        "equipment.shoulder_armor": 1,
+        "equipment.gauntlet": 1,
+        "equipment.talisman": 1,
+        "equipment.spear": 1,
+        "equipment.bow": 1,
+        "equipment.crossbow": 1,
+        "equipment.cape": 1,
+        "equipment.rune_blue": 1,
+        "equipment.rune_green": 1,
+        "equipment.deck": 1,
+        "equipment.dual_swords": 1,
+        "commander.outfit": 20,
+        "commander.portrait": 5,
+        "commander.full": 5,
+        "boss.spider_queen_badge": 1,
+        "screen.background": 10,
+        "boss.scene": 1,
+        "cosmetic.ember_aura": 1,
+        "cosmetic.frost_glow": 1,
+        "cosmetic.void_glow": 1,
+        "cosmetic.royal_gold": 1,
+        "boss.portrait": 1,
+        "boss.lava_dragon": 1,
+        "boss.ancient_giant": 1,
+        "relic.wind_feather": 1,
+        "relic.life_core": 1,
+        "relic.moon_guard": 1,
+        "relic.war_seal": 1,
+        "equipment.health_potion": 1,
+        "equipment.energy_potion": 1,
+        "equipment.attack_potion": 1,
+        "equipment.defense_potion": 1,
+        "equipment.xp_scroll": 1,
+        "boss.spider_queen": 1,
+        "boss.death_lord": 1,
+        "boss.storm_dragon": 1,
+        "boss.forest_guardian": 1,
+        "boss.infernal_behemoth": 1,
+        "boss.venom_hydra": 1,
+        "boss.shadow_stalker": 1
+      },
+      "registered": 61
+    },
+    "counts": {
+      "contexts": {
+        "2d": 97
+      },
+      "decode": 34,
+      "decodeLoaded": 34,
+      "bitmap": 0,
+      "bitmapClosed": 0,
+      "blobs": 28,
+      "revoke": 0
+    },
+    "uniqueCanvasIDs": 97,
+    "canvasAlive": [
+      {
+        "id": 1,
+        "kind": "2d",
+        "width": 1110,
+        "height": 540,
+        "connected": true,
+        "tag": "game"
+      },
+      {
+        "id": 9,
+        "kind": "2d",
+        "width": 1110,
+        "height": 540,
+        "connected": false,
+        "tag": null
+      }
+    ],
+    "heap": {
+      "usedSize": 68563860,
+      "totalSize": 69836800,
+      "embedderHeapUsedSize": 29496712,
+      "backingStorageSize": 148201691
+    },
+    "dom": {
+      "documents": 3,
+      "nodes": 24789,
+      "jsEventListeners": 2265
+    }
+  },
+  "rows": [
+    {
+      "i": 1,
+      "route": "collection",
+      "codecTrace": {
+        "events": {
+          "SoftwareImageDecodeCache::ReduceCacheUsageUntilWithinLimit": 34,
+          "ResourceLoadPriorityOptimizer::UpdateImagePrioritiesAndSpeculativeDecodes": 3,
+          "SoftwareImageDecodeTaskImpl::RunOnWorkerThread": 31,
+          "ImageDecodeTask": 31,
+          "SoftwareImageDecodeCache::DecodeImageInTask": 31,
+          "DecodingImageGenerator::getPixels": 11,
+          "ImageFrameGenerator::decodeAndScale": 11,
+          "ImageFrameGenerator::decode": 11,
+          "ImageDecoder::DecodeFrameBufferAtIndex": 11,
+          "Decode Image": 11
+        },
+        "totalTraceEvents": 11451,
+        "sha256": "5ba834b2e30243eadd463df5d0d87c208f2045b48f3233e5eea35ec1e7923687"
+      },
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": true,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": {
+          "documents": 2,
+          "nodes": 9340,
+          "jsEventListeners": 692
+        },
+        "heap": {
+          "usedSize": 67572760,
+          "totalSize": 69050368,
+          "embedderHeapUsedSize": 19157680,
+          "backingStorageSize": 148143054
+        },
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 2,
+      "route": "deck",
+      "codecTrace": {
+        "events": {
+          "SoftwareImageDecodeCache::ReduceCacheUsageUntilWithinLimit": 221,
+          "ResourceLoadPriorityOptimizer::UpdateImagePrioritiesAndSpeculativeDecodes": 12,
+          "SoftwareImageDecodeTaskImpl::RunOnWorkerThread": 296,
+          "ImageDecodeTask": 296,
+          "SoftwareImageDecodeCache::DecodeImageInTask": 290,
+          "DecodingImageGenerator::getPixels": 34,
+          "ImageFrameGenerator::decodeAndScale": 34,
+          "ImageFrameGenerator::decode": 34,
+          "ImageDecoder::DecodeFrameBufferAtIndex": 34,
+          "Decode Image": 34,
+          "ImageController::ProcessNextImageDecodeOnWorkerThread": 9
+        },
+        "totalTraceEvents": 39240,
+        "sha256": "988f3e1fc35aff98cedd8d175828f16103b2b03620ae4968f744df16f05d4fc2"
+      },
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": {
+            "visible": true,
+            "nodes": 958,
+            "imgs": 78,
+            "loaded": 62,
+            "uniqueSource": 64,
+            "dimensions": {
+              "256x256": 9,
+              "0x0": 16,
+              "335x335": 1,
+              "512x512": 26,
+              "384x384": 25,
+              "260x390": 1
+            },
+            "canvas": 0
+          },
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": {
+          "documents": 3,
+          "nodes": 10893,
+          "jsEventListeners": 852
+        },
+        "heap": {
+          "usedSize": 67947844,
+          "totalSize": 69312512,
+          "embedderHeapUsedSize": 20018688,
+          "backingStorageSize": 148217262
+        },
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 3,
+      "route": "collection",
+      "codecTrace": null,
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": true,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": null,
+        "heap": null,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 4,
+      "route": "deck",
+      "codecTrace": null,
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": {
+            "visible": true,
+            "nodes": 958,
+            "imgs": 78,
+            "loaded": 62,
+            "uniqueSource": 64,
+            "dimensions": {
+              "256x256": 9,
+              "0x0": 16,
+              "335x335": 1,
+              "512x512": 26,
+              "384x384": 25,
+              "260x390": 1
+            },
+            "canvas": 0
+          },
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": null,
+        "heap": null,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 5,
+      "route": "collection",
+      "codecTrace": null,
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": true,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": {
+          "documents": 3,
+          "nodes": 12437,
+          "jsEventListeners": 1006
+        },
+        "heap": {
+          "usedSize": 68128784,
+          "totalSize": 69574656,
+          "embedderHeapUsedSize": 20701200,
+          "backingStorageSize": 148217323
+        },
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 6,
+      "route": "deck",
+      "codecTrace": null,
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": {
+            "visible": true,
+            "nodes": 958,
+            "imgs": 78,
+            "loaded": 62,
+            "uniqueSource": 64,
+            "dimensions": {
+              "256x256": 9,
+              "0x0": 16,
+              "335x335": 1,
+              "512x512": 26,
+              "384x384": 25,
+              "260x390": 1
+            },
+            "canvas": 0
+          },
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": null,
+        "heap": null,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 7,
+      "route": "collection",
+      "codecTrace": null,
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": true,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": null,
+        "heap": null,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 8,
+      "route": "deck",
+      "codecTrace": null,
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": {
+            "visible": true,
+            "nodes": 958,
+            "imgs": 78,
+            "loaded": 62,
+            "uniqueSource": 64,
+            "dimensions": {
+              "256x256": 9,
+              "0x0": 16,
+              "335x335": 1,
+              "512x512": 26,
+              "384x384": 25,
+              "260x390": 1
+            },
+            "canvas": 0
+          },
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": null,
+        "heap": null,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 9,
+      "route": "collection",
+      "codecTrace": null,
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": true,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": null,
+        "heap": null,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 10,
+      "route": "deck",
+      "codecTrace": null,
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": {
+            "visible": true,
+            "nodes": 958,
+            "imgs": 78,
+            "loaded": 62,
+            "uniqueSource": 64,
+            "dimensions": {
+              "256x256": 9,
+              "0x0": 16,
+              "335x335": 1,
+              "512x512": 26,
+              "384x384": 25,
+              "260x390": 1
+            },
+            "canvas": 0
+          },
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": {
+          "documents": 3,
+          "nodes": 17069,
+          "jsEventListeners": 1480
+        },
+        "heap": {
+          "usedSize": 68378172,
+          "totalSize": 69836800,
+          "embedderHeapUsedSize": 23831304,
+          "backingStorageSize": 148220267
+        },
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 11,
+      "route": "collection",
+      "codecTrace": null,
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": true,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": null,
+        "heap": null,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 12,
+      "route": "deck",
+      "codecTrace": null,
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": {
+            "visible": true,
+            "nodes": 958,
+            "imgs": 78,
+            "loaded": 62,
+            "uniqueSource": 64,
+            "dimensions": {
+              "256x256": 9,
+              "0x0": 16,
+              "335x335": 1,
+              "512x512": 26,
+              "384x384": 25,
+              "260x390": 1
+            },
+            "canvas": 0
+          },
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": null,
+        "heap": null,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 13,
+      "route": "collection",
+      "codecTrace": null,
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": true,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": null,
+        "heap": null,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 14,
+      "route": "deck",
+      "codecTrace": null,
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": {
+            "visible": true,
+            "nodes": 958,
+            "imgs": 78,
+            "loaded": 62,
+            "uniqueSource": 64,
+            "dimensions": {
+              "256x256": 9,
+              "0x0": 16,
+              "335x335": 1,
+              "512x512": 26,
+              "384x384": 25,
+              "260x390": 1
+            },
+            "canvas": 0
+          },
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": null,
+        "heap": null,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 15,
+      "route": "collection",
+      "codecTrace": null,
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": true,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": {
+          "documents": 3,
+          "nodes": 20157,
+          "jsEventListeners": 1791
+        },
+        "heap": {
+          "usedSize": 68479784,
+          "totalSize": 70098944,
+          "embedderHeapUsedSize": 26357160,
+          "backingStorageSize": 148212839
+        },
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 16,
+      "route": "deck",
+      "codecTrace": null,
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": {
+            "visible": true,
+            "nodes": 958,
+            "imgs": 78,
+            "loaded": 62,
+            "uniqueSource": 64,
+            "dimensions": {
+              "256x256": 9,
+              "0x0": 16,
+              "335x335": 1,
+              "512x512": 26,
+              "384x384": 25,
+              "260x390": 1
+            },
+            "canvas": 0
+          },
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": null,
+        "heap": null,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 17,
+      "route": "collection",
+      "codecTrace": null,
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": true,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": null,
+        "heap": null,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 18,
+      "route": "deck",
+      "codecTrace": null,
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": {
+            "visible": true,
+            "nodes": 958,
+            "imgs": 78,
+            "loaded": 62,
+            "uniqueSource": 64,
+            "dimensions": {
+              "256x256": 9,
+              "0x0": 16,
+              "335x335": 1,
+              "512x512": 26,
+              "384x384": 25,
+              "260x390": 1
+            },
+            "canvas": 0
+          },
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": null,
+        "heap": null,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 19,
+      "route": "collection",
+      "codecTrace": {
+        "events": {
+          "SoftwareImageDecodeCache::ReduceCacheUsageUntilWithinLimit": 30,
+          "ResourceLoadPriorityOptimizer::UpdateImagePrioritiesAndSpeculativeDecodes": 3,
+          "SoftwareImageDecodeTaskImpl::RunOnWorkerThread": 31,
+          "ImageDecodeTask": 31,
+          "SoftwareImageDecodeCache::DecodeImageInTask": 31
+        },
+        "totalTraceEvents": 10062,
+        "sha256": "f472a9294e70f4480e6181ec5d7748b15fd2d8ecff9a2ed740bbc22ffc317cd0"
+      },
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": true,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": null,
+        "heap": null,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    },
+    {
+      "i": 20,
+      "route": "deck",
+      "codecTrace": {
+        "events": {
+          "SoftwareImageDecodeCache::ReduceCacheUsageUntilWithinLimit": 163,
+          "ResourceLoadPriorityOptimizer::UpdateImagePrioritiesAndSpeculativeDecodes": 9,
+          "SoftwareImageDecodeTaskImpl::RunOnWorkerThread": 308,
+          "ImageDecodeTask": 308,
+          "SoftwareImageDecodeCache::DecodeImageInTask": 308
+        },
+        "totalTraceEvents": 38196,
+        "sha256": "c5a56afcffe26af5ce0329b308a8058a07be0b5d03b2cb4047c556a0c5bd0c27"
+      },
+      "open": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": {
+            "visible": true,
+            "nodes": 958,
+            "imgs": 78,
+            "loaded": 62,
+            "uniqueSource": 64,
+            "dimensions": {
+              "256x256": 9,
+              "0x0": 16,
+              "335x335": 1,
+              "512x512": 26,
+              "384x384": 25,
+              "260x390": 1
+            },
+            "canvas": 0
+          },
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      },
+      "home": {
+        "packKeys": 262,
+        "canvasIDs": 97,
+        "alive": 2,
+        "dom": {
+          "documents": 3,
+          "nodes": 24789,
+          "jsEventListeners": 2265
+        },
+        "heap": {
+          "usedSize": 68570164,
+          "totalSize": 69836800,
+          "embedderHeapUsedSize": 29937896,
+          "backingStorageSize": 148202004
+        },
+        "areas": {
+          "collection": {
+            "visible": false,
+            "nodes": 623,
+            "imgs": 36,
+            "loaded": 36,
+            "uniqueSource": 36,
+            "dimensions": {
+              "256x256": 36
+            },
+            "canvas": 0
+          },
+          "deck": null,
+          "battle": {
+            "visible": false,
+            "nodes": 0,
+            "imgs": 0,
+            "loaded": 0,
+            "uniqueSource": 0,
+            "dimensions": {},
+            "canvas": 0
+          }
+        }
+      }
+    }
+  ]
+}
