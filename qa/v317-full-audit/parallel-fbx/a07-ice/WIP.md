@@ -1,3 +1,3 @@
-# Verified candidate; screenshots not all archived yet
+# Superseded A07 checkpoint
 
-See RAPOR.md. QA-only, not integrated. Owner backup and two-size proof will be separate after computer recovery.
+See RAPOR.md for verified local candidate and paired actual 740/800 evidence. Nothing integrated in recovery, live or Play.

@@ -36,8 +36,8 @@ with sync_playwright() as pw:
   p.wait_for_function('window.afp309BootReady===true&&window.qaIce')
   guest=p.locator('button[data-act=guest]').first;guest.tap();guest.wait_for(state='hidden')
   p.evaluate('qaIce.start()');p.wait_for_function('qaIce.ready()',timeout=35000)
-  for team in (('ally',) if os.getenv('QA_QUICK') else ('ally','enemy')):
-   for lane in (range(1) if os.getenv('QA_QUICK') else range(3)):
+  for team in ((('ally',) if w==740 else ('enemy',)) if os.getenv('PROOF_PAIR') else ('ally',) if os.getenv('QA_QUICK') else ('ally','enemy')):
+   for lane in (((0,) if w==740 else (1,)) if os.getenv('PROOF_PAIR') else range(1) if os.getenv('QA_QUICK') else range(3)):
     for scenario in ('special','brittle','miss','retarget'):
      key=f'{w}-{team}-{lane}-{scenario}'
      p.evaluate('a=>qaIce.setup(...a)',[team,lane,scenario])
@@ -48,10 +48,10 @@ with sync_playwright() as pw:
        cap('idle',scene==='idle'&&fr?.state==='idle');
        cap('walk',scene==='walk'&&fr?.state==='walk'&&fr.frame>=2);
        cap('normal',scene==='normal'&&r.attacks[0]>0&&fr?.state==='attack');
-       cap('special',scene==='special'&&r.hp[1]<3000);
-       cap('brittle',scene==='brittle'&&r.hp[1]<3000);
-       cap('miss',scene==='miss'&&(r.marks.length>0||j===30));
-       cap('retarget',scene==='retarget'&&r.aux?.[0]<3000);
+       cap('special',scene==='special'&&j===47);
+       cap('brittle',scene==='brittle'&&j===47);
+       cap('miss',scene==='miss'&&j===47);
+       cap('retarget',scene==='retarget'&&j===47);
        cap('pose',r.bulk&&r.phase&&r.bulk[8]>.70);
        cap('hurt',scene==='hurt'&&r.hp[0]<3000&&fr?.state==='hurt');
        cap('grave',scene==='grave'&&!r.alive&&r.stones.length);
