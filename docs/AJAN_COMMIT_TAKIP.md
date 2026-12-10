@@ -20,6 +20,15 @@
 - Gerçek 2v2 **TEKNİK ENGEL**: exact adayın kuyruğu `partySize:2`; mevcut yerel test sunucusu iki koltuklu. Eski dört koltuk düzeneği farklı HTML ve insan eşleşmesi kanıtı değil.
 - Ortak/ana dal, canlı ve Play korunuyor. Fiziksel Android, gerçek GPU ve canlı test yerel sonuçtan ayrı.
 
+### Dokuz yamalı P0 özel HTML yedeği
+
+`79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`, 87.515.930 bayt: üç ZIP ve birleştirme aracı. Dört uzak Drive SHA ve boyutu yerelle eş, izin yalnız sahip, yerel ZIP CRC ve birleşen HTML hash doğrulandı. Bağlantılar özel dizinde; APK/AAB veya fiziksel cihaz kabulü değil. Ayrı A11 ve orta koridor adayları bu yedekte yok.
+
+- `Arena_Faz28_Dokuz_P0_Birlestirme.zip` · 7.396 bayt · `56b0fcfbde20692fdf989de23c7caf78f2ceaa1d1007d2fc059505f7b0f6dac7`
+- `Arena_Faz28_Dokuz_P0_Part_01.zip` · 21.316.008 bayt · `29e0ccbfd87784bf2f7b9803eab20ac4d0832d332e7d1fe86f97653113169f08`
+- `Arena_Faz28_Dokuz_P0_Part_02.zip` · 21.805.098 bayt · `802653d35d492e43bc227618ede5deddcfa824658ae38ee18228c2e4ab25f946`
+- `Arena_Faz28_Dokuz_P0_Part_03.zip` · 20.348.094 bayt · `de0dab8fef0caf1b389ea88716211009d0e29cc0c743659b4d1524289a30c8c4`
+
 ## Önceki Faz 28 iş takibi
 
 **Taban HTML SHA-256:** `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`. Sefer + Yankı bileşimi: `dc9d0b224eb436cb062794b463ead9ab18cde58fd3bb3b8871e84929d0422d2b`.
@@ -127,6 +136,14 @@
 - Dosyalar: `qa/v317-full-audit/phase28-systems/README.md`, `qa/v317-full-audit/phase28-systems/apply.py`, `qa/v317-full-audit/phase28-systems/run-pair.sh`, `qa/v317-full-audit/phase28-systems/summarize.py`, `qa/v317-full-audit/phase28-systems/summary-740.json`, `qa/v317-full-audit/phase28-systems/summary-800.json`, `qa/v317-full-audit/phase28-systems/verify-native-800-observed.py`, `qa/v317-full-audit/phase28-systems/verify-native.py`, `qa/v317-full-audit/phase28-systems/verify-rollover.cjs`, `qa/v317-full-audit/phase28-systems/verify-source.py`, `qa/v317-full-audit/phase28-systems/verify-weekly-ach.cjs`.
 
 ## QA, test, paket aracı ve rapor kayıtları
+
+### a86b052 · P0 tek kişilik Kolosus 800×360 doğal zafer
+- **TEST BEKLİYOR** · QA / rapor · Ajan 4 · 2026-12-10 22:50:59 UTC
+- Dal: `dot/phase28-p0-nine-mode-qa`; commit: [`a86b052a791eef6aca13c199abf5db34beed05db`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a86b052a791eef6aca13c199abf5db34beed05db).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; oyun yaması yok.
+- Test: 800×360 normal solo giriş, 26,4 sn doğal zafer, +1 Titan Çekirdeği ve +200 kredi sonuç ekranında; kayıt iki açılışta korundu. 740 solo önceki kayıtta; gerçek 2v2 değil.
+- Özel Drive kanıtı: `6bd1bab12a5a065bc57a62488b347d186e2985af624d752f5f296b308eb09297`.
+- Dosya: `qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-08-SOLO-KOLOSUS.json`.
 
 ### b8391ab · P0 Sefer masaüstü Canvas ilk darbe ve bellek örneği
 - **TEST BEKLİYOR** · QA / ölçüm · Ajan 4 · 2026-12-10 22:48:42 UTC
