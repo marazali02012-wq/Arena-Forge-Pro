@@ -1,0 +1,174 @@
+{
+  "stock_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "candidate_sha256": "73a997fb1a114324790cf45c6dbc6a55eb4bb1772a602bd4683f81e679abd07b",
+  "tested_instrumented_sha256": "33b90a091b343ee15c27adecf9fbdf31ee348d0b0884055396a2be5d120536f9",
+  "kind": "candidate",
+  "rows": [
+    {
+      "width": 800,
+      "mode": "dark",
+      "boot": {
+        "builds": [
+          "boss.ancient_giant",
+          "boss.death_lord",
+          "boss.forest_guardian",
+          "boss.infernal_behemoth",
+          "boss.shadow_stalker",
+          "boss.lava_dragon",
+          "boss.storm_dragon",
+          "boss.venom_hydra",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "playing": false
+      },
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_kullerin_hukumdari",
+        "playing": true,
+        "startClock": 0
+      },
+      "prep": {
+        "assetRequested": true,
+        "assetReady": true,
+        "exists": true,
+        "normalized": false,
+        "rig": false,
+        "building": false,
+        "failed": false,
+        "full": [
+          "boss.ancient_giant",
+          "boss.death_lord",
+          "boss.forest_guardian",
+          "boss.infernal_behemoth",
+          "boss.shadow_stalker",
+          "boss.lava_dragon",
+          "boss.storm_dragon",
+          "boss.venom_hydra",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "elapsed": 0.6548999999999072
+      },
+      "first": {
+        "key": "afp263:boss_kullerin_hukumdari",
+        "ok": true,
+        "textured": true,
+        "images": 1,
+        "authoredIdleCalls": 1,
+        "rig": false,
+        "kind": null,
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 667.8815587839997,
+        "y": 101.65875310042667,
+        "px": 96.96959999999999,
+        "lane": 0,
+        "hp": 118,
+        "norm": false,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.01980000000021,
+        "dispatchMs": 45136.10000000009
+      },
+      "canvas_sha256": "a6fa91c472db7635b3487ee4102e63c5e367367c0df1b7d8c247cc7718070697",
+      "actions": [
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 37413,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 32785,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 24269,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 21029,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 20381,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 17048,
+          "allyPortalHP": 39819
+        }
+      ],
+      "spawn": {
+        "engineTime": 45.0031000000002,
+        "key": "afp263:boss_kullerin_hukumdari",
+        "portalHP": 14270,
+        "lane": 0,
+        "hp": 118,
+        "atk": 15,
+        "speed": -0.0775,
+        "period": 1.35,
+        "camera": "duel"
+      },
+      "first_correct": {
+        "key": "afp263:boss_kullerin_hukumdari",
+        "ok": true,
+        "textured": true,
+        "images": 1,
+        "authoredIdleCalls": 1,
+        "rig": false,
+        "kind": null,
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 667.8815587839997,
+        "y": 101.65875310042667,
+        "px": 96.96959999999999,
+        "lane": 0,
+        "hp": 118,
+        "norm": false,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.01980000000021,
+        "dispatchMs": 45136.10000000009
+      },
+      "fallback_before_correct_frames": 0,
+      "delay_to_correct_ms": 0,
+      "correct_canvas_sha256": "a6fa91c472db7635b3487ee4102e63c5e367367c0df1b7d8c247cc7718070697",
+      "first_rig_atlas_sha256": null,
+      "hud_sha256": "475d4aca36139018349c241937ff7ddbd4737191d8b1d8c2077536d6968f1b8c",
+      "page_errors": [],
+      "spawn_trigger": "scheduled",
+      "first_frame_green": true
+    }
+  ],
+  "complete": true,
+  "browser": "142.0.7444.59",
+  "green": true
+}
