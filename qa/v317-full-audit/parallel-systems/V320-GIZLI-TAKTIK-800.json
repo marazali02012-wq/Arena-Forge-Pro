@@ -1,0 +1,173 @@
+{
+  "sha256": "205362b2842ffef77a902a3356b0f8d413528ff30bb37c373d4b4268ed7e1ddc",
+  "rows": [
+    {
+      "width": 800,
+      "before": {
+        "raid": {
+          "level": 1,
+          "darkWins": 3
+        },
+        "coins": 250,
+        "cups": 400,
+        "chests": 0,
+        "ledger": {
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 0,
+          "streak": 0,
+          "best": 0,
+          "history": [],
+          "definition": {
+            "name": "G\u00f6lge M\u00fchr\u00fc",
+            "icon": "\ud83c\udf11",
+            "win": 1,
+            "rule": "G\u00f6lge Yolu a\u015famas\u0131 ba\u015f\u0131na +1 G\u00f6lge M\u00fchr\u00fc; 3 a\u015famal\u0131 yol tamamlan\u0131nca +5 m\u00fch\u00fcr.",
+            "secretClearBonus": 5
+          }
+        }
+      },
+      "after": {
+        "raid": {
+          "level": 2,
+          "darkWins": 3
+        },
+        "coins": 800,
+        "cups": 432,
+        "chests": 1,
+        "ledger": {
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 1,
+          "streak": 1,
+          "best": 1,
+          "history": [
+            {
+              "at": 1796878843088,
+              "result": "win",
+              "stage": 1,
+              "tokens": 1,
+              "bonus": 0
+            }
+          ],
+          "lastResult": "win",
+          "lastStage": 1,
+          "lastTokens": 1,
+          "definition": {
+            "name": "G\u00f6lge M\u00fchr\u00fc",
+            "icon": "\ud83c\udf11",
+            "win": 1,
+            "rule": "G\u00f6lge Yolu a\u015famas\u0131 ba\u015f\u0131na +1 G\u00f6lge M\u00fchr\u00fc; 3 a\u015famal\u0131 yol tamamlan\u0131nca +5 m\u00fch\u00fcr.",
+            "secretClearBonus": 5
+          }
+        }
+      },
+      "reopen": [
+        {
+          "raid": {
+            "level": 2,
+            "darkWins": 3
+          },
+          "coins": 800,
+          "cups": 432,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 1,
+            "streak": 1,
+            "best": 1,
+            "history": [
+              {
+                "at": 1796878843088,
+                "result": "win",
+                "stage": 1,
+                "tokens": 1,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 1,
+            "lastTokens": 1,
+            "definition": {
+              "name": "G\u00f6lge M\u00fchr\u00fc",
+              "icon": "\ud83c\udf11",
+              "win": 1,
+              "rule": "G\u00f6lge Yolu a\u015famas\u0131 ba\u015f\u0131na +1 G\u00f6lge M\u00fchr\u00fc; 3 a\u015famal\u0131 yol tamamlan\u0131nca +5 m\u00fch\u00fcr.",
+              "secretClearBonus": 5
+            }
+          }
+        },
+        {
+          "raid": {
+            "level": 2,
+            "darkWins": 3
+          },
+          "coins": 800,
+          "cups": 432,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 1,
+            "streak": 1,
+            "best": 1,
+            "history": [
+              {
+                "at": 1796878843088,
+                "result": "win",
+                "stage": 1,
+                "tokens": 1,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 1,
+            "lastTokens": 1,
+            "definition": {
+              "name": "G\u00f6lge M\u00fchr\u00fc",
+              "icon": "\ud83c\udf11",
+              "win": 1,
+              "rule": "G\u00f6lge Yolu a\u015famas\u0131 ba\u015f\u0131na +1 G\u00f6lge M\u00fchr\u00fc; 3 a\u015famal\u0131 yol tamamlan\u0131nca +5 m\u00fch\u00fcr.",
+              "secretClearBonus": 5
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "v": "win",
+          "mode": "duel",
+          "resultMode": "",
+          "kind": "secret",
+          "sec": 49,
+          "gain": {
+            "cups": 32,
+            "credits": 550,
+            "tp": 125,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 12,
+            "kills": 12,
+            "damage": 1930,
+            "towerDamage": 39819,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 10
+          }
+        }
+      ],
+      "errors": [],
+      "fixture_card_level": 30,
+      "drags": 12,
+      "spawn_seen": false,
+      "attack_visible": false
+    }
+  ]
+}
