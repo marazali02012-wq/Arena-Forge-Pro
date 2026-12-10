@@ -1,0 +1,162 @@
+{
+  "740-ally-L1-overlap": {
+    "paired": 130,
+    "incomingAt": [
+      23,
+      85
+    ],
+    "poseAtIncoming": [
+      [
+        [
+          "attack",
+          4
+        ]
+      ],
+      [
+        [
+          "attack",
+          2
+        ]
+      ]
+    ],
+    "attacks": [
+      2,
+      2
+    ],
+    "HP": [
+      2956,
+      2952,
+      3000
+    ]
+  },
+  "740-ally-L1-compare": {
+    "paired": 40,
+    "hurtIndices": [
+      12,
+      13,
+      14
+    ],
+    "stock": "F0",
+    "alternative": "F1"
+  },
+  "740-enemy-L1-overlap": {
+    "paired": 130,
+    "incomingAt": [
+      23,
+      85
+    ],
+    "poseAtIncoming": [
+      [
+        [
+          "attack",
+          4
+        ]
+      ],
+      [
+        [
+          "attack",
+          2
+        ]
+      ]
+    ],
+    "attacks": [
+      2,
+      2
+    ],
+    "HP": [
+      2956,
+      2952,
+      3000
+    ]
+  },
+  "740-enemy-L1-compare": {
+    "paired": 40,
+    "hurtIndices": [
+      12,
+      13,
+      14
+    ],
+    "stock": "F0",
+    "alternative": "F1"
+  },
+  "800-ally-L1-overlap": {
+    "paired": 130,
+    "incomingAt": [
+      23,
+      85
+    ],
+    "poseAtIncoming": [
+      [
+        [
+          "attack",
+          4
+        ]
+      ],
+      [
+        [
+          "attack",
+          2
+        ]
+      ]
+    ],
+    "attacks": [
+      2,
+      2
+    ],
+    "HP": [
+      2956,
+      2952,
+      3000
+    ]
+  },
+  "800-ally-L1-compare": {
+    "paired": 40,
+    "hurtIndices": [
+      12,
+      13,
+      14
+    ],
+    "stock": "F0",
+    "alternative": "F1"
+  },
+  "800-enemy-L1-overlap": {
+    "paired": 130,
+    "incomingAt": [
+      23,
+      85
+    ],
+    "poseAtIncoming": [
+      [
+        [
+          "attack",
+          4
+        ]
+      ],
+      [
+        [
+          "attack",
+          2
+        ]
+      ]
+    ],
+    "attacks": [
+      2,
+      2
+    ],
+    "HP": [
+      2956,
+      2952,
+      3000
+    ]
+  },
+  "800-enemy-L1-compare": {
+    "paired": 40,
+    "hurtIndices": [
+      12,
+      13,
+      14
+    ],
+    "stock": "F0",
+    "alternative": "F1"
+  }
+}
