@@ -32,7 +32,7 @@ with sync_playwright() as pw:
    for l in (range(1) if os.getenv('QUICK') else range(3)):
     k=f'{w}-{t}-{l}'
     p.evaluate('a=>qaG01G02.setup(...a)',[t,l,4225])
-    tr,pic=p.evaluate("""()=>{const r=[],pics=[];for(let j=0;j<110;j++){r.push(qaG01G02.step());if(j>=30&&j<=59&&j%3===0)pics.push([j,qaG01G02.shot()])}return [r,pics]}""")
+    tr,pic=p.evaluate("""()=>{const r=[],pics=[];for(let j=0;j<110;j++){r.push(qaG01G02.step());if([25,27,36,51].includes(j))pics.push([j,qaG01G02.shot()])}return [r,pics]}""")
     for i,im in pic:(out/f'{k}-{i}.webp').write_bytes(b64decode(im.split(',')[1]))
     res['rows'][k]=tr; assert not errors and not any(a['err'] for a in tr),(errors,[a['err'] for a in tr if a['err']][:4])
     assert any(a['a']['hit'] for a in tr) and any(a['b']['hit'] for a in tr),k

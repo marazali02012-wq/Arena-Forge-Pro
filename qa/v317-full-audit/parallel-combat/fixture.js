@@ -1,7 +1,7 @@
 /* Controlled offline fixture. No mutation outside its disposable battle. */
 window.qaG01G02=(()=>{
  const stop=()=>{if(af316Raf)cancelAnimationFrame(af316Raf)};
- let a,b,seed=0,rngCalls=0;
+ let a,b,seed=0,rngCalls=0,randomSources={};
  function make(type,team,lane,x,uid){
   const st=heroStats(type);
   return {uid,heroType:type,team,lane,x,hp:3000,maxHp:3000,atk:st.atk,cd:.20,attackPeriod:st.period,isRoster:true,speed:(team==='ally'?1:-1)*Math.abs(st.speed||.052),power:st.power,mass:st.mass,dots:{},showLabelUntil:0,spawnedAt:-20,facingDir:team==='ally'?1:-1,_af285R:10.9};
@@ -21,12 +21,12 @@ window.qaG01G02=(()=>{
    stop();elapsed=10;last=performance.now();lastPresentedFrame=last;
    af285ResetBattleEffects();AFX.clear();fallenUnits=[];shots=[];af323Shots=[];af323Resolved=[];combatTexts=[];
    if(af332B?.ally&&af332B?.enemy)af332B.ally.hero=af332B.enemy.hero='valen';
-   af330SeedRng(s);seed=s;rngCalls=0;Math.random=()=>{rngCalls++;seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
+   af330SeedRng(s);seed=s;rngCalls=0;randomSources={};Math.random=()=>{rngCalls++;const raw=(Error().stack||'').split('\n')[2]||'';const k=raw.trim().split(' (')[0].replace(/:\d+:\d+$/, '');randomSources[k]=(randomSources[k]||0)+1;seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};
    const dir=team==='ally'?1:-1,opp=team==='ally'?'enemy':'ally';
    a=make('af37_kilicli_asker',team,lane,.50-dir*.105,701);b=make('af37_kilicli_asker',opp,lane,.50+dir*.105,702);
    units=[a,b]; draw(0);stop();
  },
- sample(){return {ts:elapsed,gameRng:af330State,mathRng:seed,rngCalls,a:sample(a),b:sample(b),portal:[allySharedHP,enemySharedHP],err:window.__afLastDrawError||null}},
+ sample(){return {ts:elapsed,gameRng:af330State,mathRng:seed,rngCalls,randomSources:{...randomSources},a:sample(a),b:sample(b),portal:[allySharedHP,enemySharedHP],err:window.__afLastDrawError||null}},
  step(){stop();enemyClock=eventClock=enemyEnergy=enemyGoldClock=0;tick(last+40);stop();return this.sample()},
  shot(){return document.querySelector('canvas').toDataURL('image/webp',.81)}
  };
