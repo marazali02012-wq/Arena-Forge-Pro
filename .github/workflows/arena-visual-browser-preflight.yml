@@ -1,0 +1,33 @@
+name: Arena isolated visual browser preflight
+on:
+  workflow_dispatch:
+  push:
+    branches: [recovery/v317-full-audit]
+    paths: [.github/workflows/arena-visual-browser-preflight.yml]
+permissions:
+  contents: read
+jobs:
+  browser-preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install isolated Playwright
+        run: |
+          npm install --no-audit --no-fund --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Verify local browser rendering only
+        run: |
+          mkdir -p evidence
+          node <<'JS'
+          const {chromium}=require('playwright');
+          (async()=>{const browser=await chromium.launch();try{const page=await browser.newPage({viewport:{width:800,height:360}});await page.setContent('<canvas width="800" height="360"></canvas><script>const x=document.querySelector("canvas").getContext("2d");x.fillStyle="#194f77";x.fillRect(0,0,800,360);x.fillStyle="#fff";x.font="24px sans-serif";x.fillText("Browser preflight only",24,60);</script>');const pixel=await page.evaluate(()=>Array.from(document.querySelector('canvas').getContext('2d').getImageData(10,10,1,1).data));if(pixel.join(',')!=='25,79,119,255')throw Error('render failed '+pixel);await page.screenshot({path:'evidence/browser-preflight.png'});require('fs').writeFileSync('evidence/result.json',JSON.stringify({browser:browser.version(),pixel,scope:'synthetic browser preflight; NOT Arena battle evidence'}));}finally{await browser.close();}})().catch(e=>{console.error(e);process.exit(1)});
+          JS
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: arena-browser-preflight
+          path: evidence/
+          retention-days: 3
