@@ -119,7 +119,7 @@ const sourceHtml=old.replace(marker,hook+marker);
      }
      row.history=hist; row.shadow=await p.evaluate(()=>BossMotionAudit.shadow(false));await p.screenshot({path:out+'/'+width+'-shadow.png'});row.fallback=await p.evaluate(()=>BossMotionAudit.shadow(true));await p.screenshot({path:out+'/'+width+'-no-global.png'});row.missing=await p.evaluate(()=>BossMotionAudit.shadow('missing'));
      await p.evaluate(()=>BossMotionAudit.finish());
-     const steps=[];let k0=null;for(let i=0;i<70;i++){const q=await p.evaluate(()=>BossMotionAudit.deathFrame());steps.push(q);if(k0===null&&!q.live)k0=i;if(k0!==null&&[0,4,12,22,35,41].includes(i-k0))await p.screenshot({path:out+'/'+width+'-death-'+(i-k0)+'.png'});if(k0!==null&&i-k0>43)break;}
+     const steps=[];let k0=null;for(let i=0;i<70;i++){const q=await p.evaluate(()=>BossMotionAudit.deathFrame());steps.push(q);if(i===1)await p.screenshot({path:out+'/'+width+'-close.png'});if(k0===null&&!q.live)k0=i;if(k0!==null&&[0,4,12,22,35,41].includes(i-k0))await p.screenshot({path:out+'/'+width+'-death-'+(i-k0)+'.png'});if(k0!==null&&i-k0>43)break;}
      row={...row,steps,k0}; const post=await p.evaluate(()=>BossMotionAudit.run(1));
      await p.screenshot({path:out+'/'+width+'-'+mode+'-defeat.png'});
      row={...row,travel:Math.max(...hist.map(o=>Math.abs(o.x-start.startX)),0),walkPeak:Math.max(...hist.map(o=>o.walk),0),

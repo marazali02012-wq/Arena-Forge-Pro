@@ -1,0 +1,106 @@
+{
+  "740": {
+    "liveBossShadows": [
+      2,
+      1
+    ],
+    "allLiveShadowCalls": [
+      {
+        "global": 3,
+        "col": 1,
+        "rig": 0
+      },
+      {
+        "global": 2,
+        "col": 1,
+        "rig": 0
+      }
+    ],
+    "removedOnlyOneSource": true,
+    "sharedDisabled": [
+      {
+        "global": 0,
+        "col": 1,
+        "rig": 0
+      },
+      {
+        "global": 0,
+        "col": 1,
+        "rig": 0
+      }
+    ],
+    "missingAtlas": [
+      {
+        "global": 3,
+        "col": 0,
+        "rig": 0
+      },
+      {
+        "global": 3,
+        "col": 0,
+        "rig": 0
+      }
+    ],
+    "bossArtRealPathAndOrderIntact": true,
+    "pairedMechanicsRows": 82,
+    "sameLaneTooCloseHeadCoverageUnchanged": 2,
+    "nativeBossRangeHeadCoverage": 0,
+    "damage": [
+      18,
+      21,
+      336
+    ]
+  },
+  "800": {
+    "liveBossShadows": [
+      2,
+      1
+    ],
+    "allLiveShadowCalls": [
+      {
+        "global": 3,
+        "col": 1,
+        "rig": 0
+      },
+      {
+        "global": 2,
+        "col": 1,
+        "rig": 0
+      }
+    ],
+    "removedOnlyOneSource": true,
+    "sharedDisabled": [
+      {
+        "global": 0,
+        "col": 1,
+        "rig": 0
+      },
+      {
+        "global": 0,
+        "col": 1,
+        "rig": 0
+      }
+    ],
+    "missingAtlas": [
+      {
+        "global": 3,
+        "col": 0,
+        "rig": 0
+      },
+      {
+        "global": 3,
+        "col": 0,
+        "rig": 0
+      }
+    ],
+    "bossArtRealPathAndOrderIntact": true,
+    "pairedMechanicsRows": 82,
+    "sameLaneTooCloseHeadCoverageUnchanged": 2,
+    "nativeBossRangeHeadCoverage": 0,
+    "damage": [
+      18,
+      21,
+      336
+    ]
+  }
+}

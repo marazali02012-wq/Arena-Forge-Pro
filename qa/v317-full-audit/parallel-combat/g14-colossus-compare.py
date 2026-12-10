@@ -2,7 +2,7 @@ from pathlib import Path
 import json,sys,math
 a,b=[json.loads((Path(d)/'results.json').read_text()) for d in sys.argv[1:]]
 assert a['sha']=='fdba4d5f0c1fe1bcce6b73977f3d9c0df3a53b1dade51bbe05825df57c713fa6'
-assert b['sha']=='284e1b73b12a469b4d9202b4314e78c8af50f8256323c9be68018e67bbae6d4f'
+assert b['sha']=='bbeae555cb0cf6017e4efe2e92f7fc01100f91269f9ded70d5053139d774ceed'
 assert len(a['rows'])==len(b['rows'])==2 and not (a['errors'] or b['errors'])
 out={}
 def types(r):return {k:sum(s[0]==k for s in r['sh']) for k in ('global','col','rig')}

@@ -7,7 +7,7 @@ a=b"""    let px=0;try{px=af320BodyPx(af320Resolve(u),u.lane);}catch(_){px=0;}if
 b=b"""    // Kolosus's own atlas contact shadow follows the clamped sprite anchor, even at spawn.
     // Keep the global fallback until every live atlas state is ready.
     if((u.isBoss||u.enemyType==='boss')&&
-      (u._afpBossArtKey==='colossus.stone_golem'||gameMode==='boss'&&u.team==='enemy'&&window.__AFPColossusPvEContext?.active&&!af290Unit(u))&&
+      gameMode==='boss'&&u.team==='enemy'&&!window.__AFPOnlineContext?.active&&window.__AFPColossusPvEContext?.active&&!af290Unit(u)&&
       afpColossusAtlasImageV36074('idle')&&afpColossusAtlasImageV36074('walk')&&afpColossusAtlasImageV36074('attack')&&afpColossusAtlasImageV36074('hurt'))continue;
 """+a
 assert src.count(a)==1
