@@ -1,0 +1,3 @@
+740-ally-2 {'n0': 134, 'n1': 11, 'step0': 113, 'step1': 11, 'paintsBefore': 988, 'paintsAfter': 988, 'paintCountDifFrame': 0, 'moved': 461, 'maxDeltaPx': 16.0, 'clipped': 0, 'labelOverlap': 0}
+740-ally-2 max deviation 16.0 max induced transition 3.1999999999999886 raw stock/after max 0 3.1999999999999886
+temporal > 3.25 px / 16ms while visible: [] count 0
