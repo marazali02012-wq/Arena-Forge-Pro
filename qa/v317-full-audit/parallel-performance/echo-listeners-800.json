@@ -1,0 +1,1357 @@
+{
+  "width": 800,
+  "source_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "qa_sha256": "eafa28a6288139888a1d15127cf21b7deadf3939064b4fb816f7e84c2c03300e",
+  "version": "142.0.7444.59",
+  "complete": 5,
+  "page_errors": [],
+  "rows": [
+    {
+      "name": "menu-cold",
+      "forcedGc": true,
+      "heap": {
+        "usedSize": 65396324,
+        "totalSize": 67178496,
+        "embedderHeapUsedSize": 18660664,
+        "backingStorageSize": 144235929
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 8228,
+        "jsEventListeners": 691
+      },
+      "playing": false,
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "tracked_global_count": 160,
+      "tracked_adds": [],
+      "tracked_removed": []
+    },
+    {
+      "name": "battle-1",
+      "forcedGc": false,
+      "heap": {
+        "usedSize": 70154804,
+        "totalSize": 79257600,
+        "embedderHeapUsedSize": 22791128,
+        "backingStorageSize": 152231023
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8382,
+        "jsEventListeners": 789
+      },
+      "playing": true,
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "tracked_global_count": 170,
+      "tracked_adds": [
+        [
+          "document|click|true",
+          "at build (http://127.0.0.1:34925/:53011:11) / at Object.open (http://127.0.0.1:34925/:53015:17) / at eval (eval at evaluate (:311:30), <anonymous>:1:138)",
+          "enter-1",
+          1
+        ],
+        [
+          "window|pointermove|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14459:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointerup|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14460:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointercancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14461:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchcancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14463:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchend|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14464:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|blur|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14469:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pagehide|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14470:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|visibilitychange|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14471:12) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|pointerdown|true",
+          "at build (http://127.0.0.1:34925/:51159:11) / at tick (http://127.0.0.1:34925/:51191:54)",
+          "play-1",
+          1
+        ]
+      ],
+      "tracked_removed": []
+    },
+    {
+      "name": "menu-1-natural",
+      "forcedGc": false,
+      "heap": {
+        "usedSize": 67888420,
+        "totalSize": 78544896,
+        "embedderHeapUsedSize": 20358384,
+        "backingStorageSize": 261776510
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8563,
+        "jsEventListeners": 789
+      },
+      "playing": false,
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "tracked_global_count": 170,
+      "tracked_adds": [
+        [
+          "document|click|true",
+          "at build (http://127.0.0.1:34925/:53011:11) / at Object.open (http://127.0.0.1:34925/:53015:17) / at eval (eval at evaluate (:311:30), <anonymous>:1:138)",
+          "enter-1",
+          1
+        ],
+        [
+          "window|pointermove|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14459:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointerup|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14460:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointercancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14461:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchcancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14463:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchend|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14464:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|blur|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14469:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pagehide|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14470:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|visibilitychange|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14471:12) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|pointerdown|true",
+          "at build (http://127.0.0.1:34925/:51159:11) / at tick (http://127.0.0.1:34925/:51191:54)",
+          "play-1",
+          1
+        ]
+      ],
+      "tracked_removed": []
+    },
+    {
+      "name": "menu-1-gc",
+      "forcedGc": true,
+      "heap": {
+        "usedSize": 67680896,
+        "totalSize": 69107712,
+        "embedderHeapUsedSize": 19525512,
+        "backingStorageSize": 149710176
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8553,
+        "jsEventListeners": 789
+      },
+      "playing": false,
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "tracked_global_count": 170,
+      "tracked_adds": [
+        [
+          "document|click|true",
+          "at build (http://127.0.0.1:34925/:53011:11) / at Object.open (http://127.0.0.1:34925/:53015:17) / at eval (eval at evaluate (:311:30), <anonymous>:1:138)",
+          "enter-1",
+          1
+        ],
+        [
+          "window|pointermove|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14459:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointerup|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14460:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointercancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14461:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchcancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14463:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchend|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14464:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|blur|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14469:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pagehide|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14470:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|visibilitychange|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14471:12) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|pointerdown|true",
+          "at build (http://127.0.0.1:34925/:51159:11) / at tick (http://127.0.0.1:34925/:51191:54)",
+          "play-1",
+          1
+        ]
+      ],
+      "tracked_removed": []
+    },
+    {
+      "name": "battle-2",
+      "forcedGc": false,
+      "heap": {
+        "usedSize": 69007148,
+        "totalSize": 73826304,
+        "embedderHeapUsedSize": 21365976,
+        "backingStorageSize": 151312280
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8511,
+        "jsEventListeners": 800
+      },
+      "playing": true,
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "tracked_global_count": 170,
+      "tracked_adds": [
+        [
+          "document|click|true",
+          "at build (http://127.0.0.1:34925/:53011:11) / at Object.open (http://127.0.0.1:34925/:53015:17) / at eval (eval at evaluate (:311:30), <anonymous>:1:138)",
+          "enter-1",
+          1
+        ],
+        [
+          "window|pointermove|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14459:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointerup|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14460:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointercancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14461:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchcancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14463:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchend|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14464:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|blur|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14469:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pagehide|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14470:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|visibilitychange|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14471:12) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|pointerdown|true",
+          "at build (http://127.0.0.1:34925/:51159:11) / at tick (http://127.0.0.1:34925/:51191:54)",
+          "play-1",
+          1
+        ]
+      ],
+      "tracked_removed": []
+    },
+    {
+      "name": "menu-2-natural",
+      "forcedGc": false,
+      "heap": {
+        "usedSize": 68040624,
+        "totalSize": 74874880,
+        "embedderHeapUsedSize": 24268480,
+        "backingStorageSize": 151731332
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8754,
+        "jsEventListeners": 800
+      },
+      "playing": false,
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "tracked_global_count": 170,
+      "tracked_adds": [
+        [
+          "document|click|true",
+          "at build (http://127.0.0.1:34925/:53011:11) / at Object.open (http://127.0.0.1:34925/:53015:17) / at eval (eval at evaluate (:311:30), <anonymous>:1:138)",
+          "enter-1",
+          1
+        ],
+        [
+          "window|pointermove|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14459:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointerup|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14460:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointercancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14461:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchcancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14463:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchend|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14464:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|blur|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14469:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pagehide|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14470:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|visibilitychange|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14471:12) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|pointerdown|true",
+          "at build (http://127.0.0.1:34925/:51159:11) / at tick (http://127.0.0.1:34925/:51191:54)",
+          "play-1",
+          1
+        ]
+      ],
+      "tracked_removed": []
+    },
+    {
+      "name": "menu-2-gc",
+      "forcedGc": true,
+      "heap": {
+        "usedSize": 67722408,
+        "totalSize": 69632000,
+        "embedderHeapUsedSize": 19139088,
+        "backingStorageSize": 149822443
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8558,
+        "jsEventListeners": 799
+      },
+      "playing": false,
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "tracked_global_count": 170,
+      "tracked_adds": [
+        [
+          "document|click|true",
+          "at build (http://127.0.0.1:34925/:53011:11) / at Object.open (http://127.0.0.1:34925/:53015:17) / at eval (eval at evaluate (:311:30), <anonymous>:1:138)",
+          "enter-1",
+          1
+        ],
+        [
+          "window|pointermove|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14459:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointerup|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14460:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointercancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14461:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchcancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14463:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchend|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14464:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|blur|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14469:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pagehide|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14470:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|visibilitychange|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14471:12) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|pointerdown|true",
+          "at build (http://127.0.0.1:34925/:51159:11) / at tick (http://127.0.0.1:34925/:51191:54)",
+          "play-1",
+          1
+        ]
+      ],
+      "tracked_removed": []
+    },
+    {
+      "name": "battle-3",
+      "forcedGc": false,
+      "heap": {
+        "usedSize": 68607608,
+        "totalSize": 72253440,
+        "embedderHeapUsedSize": 20459088,
+        "backingStorageSize": 150732236
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8485,
+        "jsEventListeners": 804
+      },
+      "playing": true,
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "tracked_global_count": 170,
+      "tracked_adds": [
+        [
+          "document|click|true",
+          "at build (http://127.0.0.1:34925/:53011:11) / at Object.open (http://127.0.0.1:34925/:53015:17) / at eval (eval at evaluate (:311:30), <anonymous>:1:138)",
+          "enter-1",
+          1
+        ],
+        [
+          "window|pointermove|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14459:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointerup|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14460:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointercancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14461:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchcancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14463:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchend|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14464:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|blur|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14469:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pagehide|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14470:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|visibilitychange|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14471:12) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|pointerdown|true",
+          "at build (http://127.0.0.1:34925/:51159:11) / at tick (http://127.0.0.1:34925/:51191:54)",
+          "play-1",
+          1
+        ]
+      ],
+      "tracked_removed": []
+    },
+    {
+      "name": "menu-3-natural",
+      "forcedGc": false,
+      "heap": {
+        "usedSize": 68349292,
+        "totalSize": 72777728,
+        "embedderHeapUsedSize": 24588336,
+        "backingStorageSize": 151041758
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8773,
+        "jsEventListeners": 804
+      },
+      "playing": false,
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "tracked_global_count": 170,
+      "tracked_adds": [
+        [
+          "document|click|true",
+          "at build (http://127.0.0.1:34925/:53011:11) / at Object.open (http://127.0.0.1:34925/:53015:17) / at eval (eval at evaluate (:311:30), <anonymous>:1:138)",
+          "enter-1",
+          1
+        ],
+        [
+          "window|pointermove|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14459:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointerup|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14460:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointercancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14461:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchcancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14463:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchend|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14464:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|blur|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14469:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pagehide|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14470:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|visibilitychange|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14471:12) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|pointerdown|true",
+          "at build (http://127.0.0.1:34925/:51159:11) / at tick (http://127.0.0.1:34925/:51191:54)",
+          "play-1",
+          1
+        ]
+      ],
+      "tracked_removed": []
+    },
+    {
+      "name": "menu-3-gc",
+      "forcedGc": true,
+      "heap": {
+        "usedSize": 68008480,
+        "totalSize": 69894144,
+        "embedderHeapUsedSize": 19037096,
+        "backingStorageSize": 149822782
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8560,
+        "jsEventListeners": 803
+      },
+      "playing": false,
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "tracked_global_count": 170,
+      "tracked_adds": [
+        [
+          "document|click|true",
+          "at build (http://127.0.0.1:34925/:53011:11) / at Object.open (http://127.0.0.1:34925/:53015:17) / at eval (eval at evaluate (:311:30), <anonymous>:1:138)",
+          "enter-1",
+          1
+        ],
+        [
+          "window|pointermove|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14459:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointerup|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14460:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointercancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14461:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchcancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14463:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchend|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14464:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|blur|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14469:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pagehide|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14470:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|visibilitychange|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14471:12) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|pointerdown|true",
+          "at build (http://127.0.0.1:34925/:51159:11) / at tick (http://127.0.0.1:34925/:51191:54)",
+          "play-1",
+          1
+        ]
+      ],
+      "tracked_removed": []
+    },
+    {
+      "name": "battle-4",
+      "forcedGc": false,
+      "heap": {
+        "usedSize": 68937628,
+        "totalSize": 72253440,
+        "embedderHeapUsedSize": 20458632,
+        "backingStorageSize": 150972353
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8499,
+        "jsEventListeners": 811
+      },
+      "playing": true,
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "tracked_global_count": 170,
+      "tracked_adds": [
+        [
+          "document|click|true",
+          "at build (http://127.0.0.1:34925/:53011:11) / at Object.open (http://127.0.0.1:34925/:53015:17) / at eval (eval at evaluate (:311:30), <anonymous>:1:138)",
+          "enter-1",
+          1
+        ],
+        [
+          "window|pointermove|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14459:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointerup|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14460:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointercancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14461:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchcancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14463:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchend|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14464:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|blur|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14469:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pagehide|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14470:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|visibilitychange|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14471:12) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|pointerdown|true",
+          "at build (http://127.0.0.1:34925/:51159:11) / at tick (http://127.0.0.1:34925/:51191:54)",
+          "play-1",
+          1
+        ]
+      ],
+      "tracked_removed": []
+    },
+    {
+      "name": "menu-4-natural",
+      "forcedGc": false,
+      "heap": {
+        "usedSize": 68439112,
+        "totalSize": 73302016,
+        "embedderHeapUsedSize": 24814800,
+        "backingStorageSize": 151282895
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8775,
+        "jsEventListeners": 812
+      },
+      "playing": false,
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "tracked_global_count": 170,
+      "tracked_adds": [
+        [
+          "document|click|true",
+          "at build (http://127.0.0.1:34925/:53011:11) / at Object.open (http://127.0.0.1:34925/:53015:17) / at eval (eval at evaluate (:311:30), <anonymous>:1:138)",
+          "enter-1",
+          1
+        ],
+        [
+          "window|pointermove|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14459:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointerup|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14460:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointercancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14461:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchcancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14463:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchend|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14464:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|blur|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14469:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pagehide|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14470:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|visibilitychange|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14471:12) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|pointerdown|true",
+          "at build (http://127.0.0.1:34925/:51159:11) / at tick (http://127.0.0.1:34925/:51191:54)",
+          "play-1",
+          1
+        ]
+      ],
+      "tracked_removed": []
+    },
+    {
+      "name": "menu-4-gc",
+      "forcedGc": true,
+      "heap": {
+        "usedSize": 68092284,
+        "totalSize": 69894144,
+        "embedderHeapUsedSize": 19083768,
+        "backingStorageSize": 149942807
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8564,
+        "jsEventListeners": 811
+      },
+      "playing": false,
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "tracked_global_count": 170,
+      "tracked_adds": [
+        [
+          "document|click|true",
+          "at build (http://127.0.0.1:34925/:53011:11) / at Object.open (http://127.0.0.1:34925/:53015:17) / at eval (eval at evaluate (:311:30), <anonymous>:1:138)",
+          "enter-1",
+          1
+        ],
+        [
+          "window|pointermove|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14459:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointerup|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14460:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointercancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14461:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchcancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14463:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchend|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14464:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|blur|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14469:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pagehide|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14470:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|visibilitychange|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14471:12) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|pointerdown|true",
+          "at build (http://127.0.0.1:34925/:51159:11) / at tick (http://127.0.0.1:34925/:51191:54)",
+          "play-1",
+          1
+        ]
+      ],
+      "tracked_removed": []
+    },
+    {
+      "name": "battle-5",
+      "forcedGc": false,
+      "heap": {
+        "usedSize": 69024076,
+        "totalSize": 72253440,
+        "embedderHeapUsedSize": 20974152,
+        "backingStorageSize": 151144657
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8520,
+        "jsEventListeners": 818
+      },
+      "playing": true,
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "tracked_global_count": 170,
+      "tracked_adds": [
+        [
+          "document|click|true",
+          "at build (http://127.0.0.1:34925/:53011:11) / at Object.open (http://127.0.0.1:34925/:53015:17) / at eval (eval at evaluate (:311:30), <anonymous>:1:138)",
+          "enter-1",
+          1
+        ],
+        [
+          "window|pointermove|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14459:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointerup|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14460:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointercancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14461:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchcancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14463:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchend|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14464:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|blur|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14469:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pagehide|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14470:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|visibilitychange|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14471:12) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|pointerdown|true",
+          "at build (http://127.0.0.1:34925/:51159:11) / at tick (http://127.0.0.1:34925/:51191:54)",
+          "play-1",
+          1
+        ]
+      ],
+      "tracked_removed": []
+    },
+    {
+      "name": "menu-5-natural",
+      "forcedGc": false,
+      "heap": {
+        "usedSize": 68426296,
+        "totalSize": 72253440,
+        "embedderHeapUsedSize": 25238264,
+        "backingStorageSize": 151407304
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8783,
+        "jsEventListeners": 818
+      },
+      "playing": false,
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "tracked_global_count": 170,
+      "tracked_adds": [
+        [
+          "document|click|true",
+          "at build (http://127.0.0.1:34925/:53011:11) / at Object.open (http://127.0.0.1:34925/:53015:17) / at eval (eval at evaluate (:311:30), <anonymous>:1:138)",
+          "enter-1",
+          1
+        ],
+        [
+          "window|pointermove|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14459:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointerup|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14460:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointercancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14461:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchcancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14463:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchend|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14464:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|blur|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14469:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pagehide|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14470:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|visibilitychange|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14471:12) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|pointerdown|true",
+          "at build (http://127.0.0.1:34925/:51159:11) / at tick (http://127.0.0.1:34925/:51191:54)",
+          "play-1",
+          1
+        ]
+      ],
+      "tracked_removed": []
+    },
+    {
+      "name": "menu-5-gc",
+      "forcedGc": true,
+      "heap": {
+        "usedSize": 68125092,
+        "totalSize": 69894144,
+        "embedderHeapUsedSize": 19225200,
+        "backingStorageSize": 150060594
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 8567,
+        "jsEventListeners": 817
+      },
+      "playing": false,
+      "pool": {
+        "bytes": 0,
+        "peak": 0,
+        "pending": 0,
+        "evictions": 0,
+        "ready": 0,
+        "limit": 6000000
+      },
+      "tracked_global_count": 170,
+      "tracked_adds": [
+        [
+          "document|click|true",
+          "at build (http://127.0.0.1:34925/:53011:11) / at Object.open (http://127.0.0.1:34925/:53015:17) / at eval (eval at evaluate (:311:30), <anonymous>:1:138)",
+          "enter-1",
+          1
+        ],
+        [
+          "window|pointermove|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14459:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointerup|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14460:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pointercancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14461:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchcancel|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14463:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|touchend|true",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14464:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|blur|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14469:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "window|pagehide|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14470:10) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|visibilitychange|false",
+          "at afBattleDragBindGlobal (http://127.0.0.1:34925/:14471:12) / at afBattleDragStart (http://127.0.0.1:34925/:14476:3) / at HTMLButtonElement.<anonymous> (http://127.0.0.1:34925/:14402:42)",
+          "play-1",
+          1
+        ],
+        [
+          "document|pointerdown|true",
+          "at build (http://127.0.0.1:34925/:51159:11) / at tick (http://127.0.0.1:34925/:51191:54)",
+          "play-1",
+          1
+        ]
+      ],
+      "tracked_removed": []
+    }
+  ]
+}
