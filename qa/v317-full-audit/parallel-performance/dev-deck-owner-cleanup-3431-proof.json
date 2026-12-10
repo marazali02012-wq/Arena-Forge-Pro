@@ -1,0 +1,767 @@
+{
+  "stock": {
+    "input": "3431e70d77d682509dd8bb276f784a2d243b0be80d29bb82c6e909ff7d6e5b63",
+    "complete": true,
+    "errors": [],
+    "base": {
+      "documents": 2,
+      "nodes": 8226,
+      "jsEventListeners": 679
+    },
+    "final": {
+      "documents": 3,
+      "nodes": 9766,
+      "jsEventListeners": 839
+    },
+    "cycles": [
+      {
+        "dom": {
+          "documents": 3,
+          "nodes": 9764,
+          "jsEventListeners": 839
+        },
+        "beforeGC": [
+          [
+            true,
+            true
+          ]
+        ],
+        "weak": [
+          [
+            "qaRetainerDeckMenu__deck_0",
+            true,
+            true
+          ]
+        ],
+        "pointerOwnerAndSlots": {
+          "pointerOwner": true,
+          "renderOwner": true,
+          "slots": false
+        },
+        "lastSlots": [
+          [
+            "Kılıçlı Asker · 2 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Orman Okçusu · 2 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Işık Şifacısı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Cüce Savaşçı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Dövüş Ustası · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Zehirci · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "İskelet Kalkanlı · 9 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "İskelet Savaşçı · 3 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Büyücü · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Alize Bıçaklı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ],
+          [
+            "Donuk Mızrakçı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ],
+          [
+            "El Arabalı Topçu · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ]
+        ]
+      },
+      {
+        "dom": {
+          "documents": 3,
+          "nodes": 9764,
+          "jsEventListeners": 839
+        },
+        "beforeGC": [
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "weak": [
+          [
+            "qaRetainerDeckMenu__deck_0",
+            false,
+            false
+          ],
+          [
+            "qaRetainerDeckMenu__deck_1",
+            true,
+            true
+          ]
+        ],
+        "pointerOwnerAndSlots": {
+          "pointerOwner": true,
+          "renderOwner": true,
+          "slots": false
+        },
+        "lastSlots": [
+          [
+            "Kılıçlı Asker · 2 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Orman Okçusu · 2 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Işık Şifacısı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Cüce Savaşçı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Dövüş Ustası · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Zehirci · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "İskelet Kalkanlı · 9 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "İskelet Savaşçı · 3 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Büyücü · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Alize Bıçaklı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ],
+          [
+            "Donuk Mızrakçı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ],
+          [
+            "El Arabalı Topçu · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ]
+        ]
+      },
+      {
+        "dom": {
+          "documents": 3,
+          "nodes": 9764,
+          "jsEventListeners": 839
+        },
+        "beforeGC": [
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "weak": [
+          [
+            "qaRetainerDeckMenu__deck_0",
+            false,
+            false
+          ],
+          [
+            "qaRetainerDeckMenu__deck_1",
+            false,
+            false
+          ],
+          [
+            "qaRetainerDeckMenu__deck_2",
+            true,
+            true
+          ]
+        ],
+        "pointerOwnerAndSlots": {
+          "pointerOwner": true,
+          "renderOwner": true,
+          "slots": false
+        },
+        "lastSlots": [
+          [
+            "Kılıçlı Asker · 2 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Orman Okçusu · 2 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Işık Şifacısı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Cüce Savaşçı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Dövüş Ustası · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Zehirci · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "İskelet Kalkanlı · 9 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "İskelet Savaşçı · 3 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Büyücü · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Alize Bıçaklı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ],
+          [
+            "Donuk Mızrakçı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ],
+          [
+            "El Arabalı Topçu · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ]
+        ]
+      },
+      {
+        "dom": {
+          "documents": 3,
+          "nodes": 9764,
+          "jsEventListeners": 839
+        },
+        "beforeGC": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "weak": [
+          [
+            "qaRetainerDeckMenu__deck_0",
+            false,
+            false
+          ],
+          [
+            "qaRetainerDeckMenu__deck_1",
+            false,
+            false
+          ],
+          [
+            "qaRetainerDeckMenu__deck_2",
+            false,
+            false
+          ],
+          [
+            "qaRetainerDeckMenu__deck_3",
+            true,
+            true
+          ]
+        ],
+        "pointerOwnerAndSlots": {
+          "pointerOwner": true,
+          "renderOwner": true,
+          "slots": false
+        },
+        "lastSlots": [
+          [
+            "Kılıçlı Asker · 2 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Orman Okçusu · 2 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Işık Şifacısı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Cüce Savaşçı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Dövüş Ustası · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Zehirci · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "İskelet Kalkanlı · 9 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "İskelet Savaşçı · 3 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Büyücü · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Alize Bıçaklı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ],
+          [
+            "Donuk Mızrakçı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ],
+          [
+            "El Arabalı Topçu · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ]
+        ]
+      }
+    ],
+    "heap_markers": [
+      {
+        "kind": "body",
+        "detached": 2,
+        "owner_edges": [
+          "context:deckHooked",
+          "context:slots",
+          "property:__afDeckDocOff",
+          "property:document"
+        ]
+      },
+      {
+        "kind": "root",
+        "detached": 2,
+        "owner_edges": [
+          "context:wrap",
+          "property:__afDeckDocOff",
+          "property:document"
+        ]
+      }
+    ]
+  },
+  "candidate": {
+    "input": "a371fe8b3441e6c64cf68823df2ab179a1d80e7a20766c500293b1cb0599abb8",
+    "complete": true,
+    "errors": [],
+    "base": {
+      "documents": 2,
+      "nodes": 8232,
+      "jsEventListeners": 691
+    },
+    "final": {
+      "documents": 3,
+      "nodes": 8235,
+      "jsEventListeners": 691
+    },
+    "cycles": [
+      {
+        "dom": {
+          "documents": 3,
+          "nodes": 8235,
+          "jsEventListeners": 691
+        },
+        "beforeGC": [
+          [
+            false,
+            false
+          ]
+        ],
+        "weak": [
+          [
+            "qaRetainerDeckMenu__deck_0",
+            false,
+            false
+          ]
+        ],
+        "pointerOwnerAndSlots": {
+          "pointerOwner": false,
+          "renderOwner": false,
+          "slots": false
+        },
+        "lastSlots": [
+          [
+            "Kılıçlı Asker · 2 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Orman Okçusu · 2 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Işık Şifacısı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Cüce Savaşçı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Dövüş Ustası · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Zehirci · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "İskelet Kalkanlı · 9 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "İskelet Savaşçı · 3 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Büyücü · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Alize Bıçaklı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ],
+          [
+            "Donuk Mızrakçı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ],
+          [
+            "El Arabalı Topçu · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ]
+        ]
+      },
+      {
+        "dom": {
+          "documents": 3,
+          "nodes": 8235,
+          "jsEventListeners": 691
+        },
+        "beforeGC": [
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "weak": [
+          [
+            "qaRetainerDeckMenu__deck_0",
+            false,
+            false
+          ],
+          [
+            "qaRetainerDeckMenu__deck_1",
+            false,
+            false
+          ]
+        ],
+        "pointerOwnerAndSlots": {
+          "pointerOwner": false,
+          "renderOwner": false,
+          "slots": false
+        },
+        "lastSlots": [
+          [
+            "Kılıçlı Asker · 2 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Orman Okçusu · 2 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Işık Şifacısı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Cüce Savaşçı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Dövüş Ustası · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Zehirci · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "İskelet Kalkanlı · 9 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "İskelet Savaşçı · 3 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Büyücü · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Alize Bıçaklı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ],
+          [
+            "Donuk Mızrakçı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ],
+          [
+            "El Arabalı Topçu · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ]
+        ]
+      },
+      {
+        "dom": {
+          "documents": 3,
+          "nodes": 8235,
+          "jsEventListeners": 691
+        },
+        "beforeGC": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "weak": [
+          [
+            "qaRetainerDeckMenu__deck_0",
+            false,
+            false
+          ],
+          [
+            "qaRetainerDeckMenu__deck_1",
+            false,
+            false
+          ],
+          [
+            "qaRetainerDeckMenu__deck_2",
+            false,
+            false
+          ]
+        ],
+        "pointerOwnerAndSlots": {
+          "pointerOwner": false,
+          "renderOwner": false,
+          "slots": false
+        },
+        "lastSlots": [
+          [
+            "Kılıçlı Asker · 2 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Orman Okçusu · 2 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Işık Şifacısı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Cüce Savaşçı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Dövüş Ustası · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Zehirci · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "İskelet Kalkanlı · 9 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "İskelet Savaşçı · 3 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Büyücü · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Alize Bıçaklı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ],
+          [
+            "Donuk Mızrakçı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ],
+          [
+            "El Arabalı Topçu · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ]
+        ]
+      },
+      {
+        "dom": {
+          "documents": 3,
+          "nodes": 8235,
+          "jsEventListeners": 691
+        },
+        "beforeGC": [
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            false,
+            false
+          ],
+          [
+            true,
+            true
+          ]
+        ],
+        "weak": [
+          [
+            "qaRetainerDeckMenu__deck_0",
+            false,
+            false
+          ],
+          [
+            "qaRetainerDeckMenu__deck_1",
+            false,
+            false
+          ],
+          [
+            "qaRetainerDeckMenu__deck_2",
+            false,
+            false
+          ],
+          [
+            "qaRetainerDeckMenu__deck_3",
+            false,
+            false
+          ]
+        ],
+        "pointerOwnerAndSlots": {
+          "pointerOwner": false,
+          "renderOwner": false,
+          "slots": false
+        },
+        "lastSlots": [
+          [
+            "Kılıçlı Asker · 2 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Orman Okçusu · 2 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Işık Şifacısı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Cüce Savaşçı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Dövüş Ustası · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Zehirci · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "İskelet Kalkanlı · 9 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "İskelet Savaşçı · 3 birlik · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            0
+          ],
+          [
+            "Büyücü · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            512
+          ],
+          [
+            "Alize Bıçaklı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ],
+          [
+            "Donuk Mızrakçı · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ],
+          [
+            "El Arabalı Topçu · Sürükleyerek yerini değiştir veya ayrıntıyı aç.",
+            384
+          ]
+        ]
+      }
+    ],
+    "heap_markers": []
+  },
+  "cardsMatchedAllCycles": true
+}
