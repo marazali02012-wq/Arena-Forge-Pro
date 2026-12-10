@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Arena Forge Pro / recovery development shared playable. Not an app release.
 
-Phase 23: ten verified patches (G01, G12v2, peer hand draw, G18, G10 Gold,
+Phase 24: ten verified patches (G01, G12v2, peer hand draw, G18, G10 Gold,
 A08, A09, Q08, A07, A12), supplied A01 V2, then overlapping gold-dome opacity and G06 Frozen Arrow receiver compatibility; restore the pre-Q04 chest reveal, then suppress the redundant living Kule boss shadow, then A02 root-vine target a scoped A01 transition bridge, reward overlay disposal, and bind the A09 puppet glyph to its actual live pull target only, then correct chest-guide wording after an eligible defeat.
 Exact original V320 can be restored from its verified owner-only ZIP. The
-current playable is available to the owner as Arena_Forge_Pro_Gelistirme_A10.zip.
+current playable is available to the owner as Arena_Forge_Pro_Gelistirme_Tekrar.zip.
 Neither complete game nor proprietary art is published here. Run with Python 3.11+ and zstd installed:
   python build_current.py exact-v320.html index.html Arena_Forge_Pro_A01_V2_Rebuild.zst
   python build_current.py exact-v320.html rollback-ten.html --ten
@@ -20,6 +20,7 @@ Neither complete game nor proprietary art is published here. Run with Python 3.1
   python build_current.py exact-v320.html rollback-colossus-shadow.html Arena_Forge_Pro_A01_V2_Rebuild.zst --colossus-shadow-rollback
   python build_current.py exact-v320.html rollback-colossus-m01.html Arena_Forge_Pro_A01_V2_Rebuild.zst --colossus-m01-rollback
   python build_current.py exact-v320.html rollback-a10.html Arena_Forge_Pro_A01_V2_Rebuild.zst --a10-rollback
+  python build_current.py exact-v320.html rollback-new.html Arena_Forge_Pro_A01_V2_Rebuild.zst --replay-scope-rollback
 """
 import base64
 import hashlib
@@ -62,8 +63,10 @@ KOLOSUS_SHADOW='fc9cc97f08b2367dcee6b1a9ff73ab2024545d75ae69bcfc1265d166092c06bb
 KOLOSUS_SHADOW_BYTES=86451103
 KOLOSUS_M01='bdf9f635a041ec7b407bfb97e6718c877b184823abbc0e52303129c9e923c7c8'
 KOLOSUS_M01_BYTES=86451984
-CURRENT='3e2aed20a61e7880b29fc126fbcddd3564f0d23cc95be18b99d441dfc7fb749c'
-CURRENT_BYTES=86452178
+A10='3e2aed20a61e7880b29fc126fbcddd3564f0d23cc95be18b99d441dfc7fb749c'
+A10_BYTES=86452178
+CURRENT='9d635e082656b0492e4b5ce394fe8e695b53ae11c01520406441d3d647fee666'
+CURRENT_BYTES=86452235
 A09_ROLLBACK_ZIP_SHA='620cc595dc506159ddc1855119f9d7b2519b903237d64ceddbc876486058242e'
 Q08_TEXT_ROLLBACK_ZIP_SHA='d670fb81c5450222eb12ee819aaaa60e094bb1b9f97c50e9352eeae17d2edc82'
 CLEANUP_PATCH=tuple(tuple(x.encode() for x in p) for p in [["  const old=document.getElementById('chestRevealBackdrop');if(old)old.remove();try{af274Beep","  const old=document.getElementById('chestRevealBackdrop');if(old){if(typeof old.afpDismissReveal==='function')old.afpDismissReveal();else old.remove();}try{af274Beep"],["  panel.querySelector('.chestRevealClose').addEventListener('click',close);","  backdrop.afpDismissReveal=close;\n  panel.querySelector('.chestRevealClose').addEventListener('click',close);"]])
@@ -139,7 +142,8 @@ AF285_VFX.sheetfx"""),
 KOLOSUS_SHADOW_ROLLBACK_ZIP_SHA='82e2b3d630b105877a8d3c7a1d801670ee04dc335048b9283b104c97975703df'
 KOLOSUS_M01_ROLLBACK_ZIP_SHA='d8c9763c66466f2906f57372e6e09b25856a6867ef542b7a426dadc96db6fa79'
 A10_ROLLBACK_ZIP_SHA='d5341ae69031d96996402cbacfdd151910fe7adf5e00de9dadd5ffae4aaee9dc'
-PRIVATE_ZIP_SHA='e720add78694224881945b23624bf97f5d6fef5dcf8d5c7c42e5f2c695bed14a'
+PHASE24_ROLLBACK_ZIP_SHA='e720add78694224881945b23624bf97f5d6fef5dcf8d5c7c42e5f2c695bed14a'
+PRIVATE_ZIP_SHA='7551edaf59cd19b3ee0708e45d508f62cbee3e5d2a884ed4f308511e6da1f7af'
 Q08_TEXT_OLD=r"Portalı yıktın, ilk zaferin! İlk sandığın hazır: SANDIKLAR\'a gir ve aç.".encode()
 Q08_TEXT_NEW=r"Sandığını açmak için SANDIKLAR\'a gir.".encode()
 
@@ -181,6 +185,8 @@ A10_CLOCK_PATCH=[
     const gateAtlas="""),
 ]
 
+PHASE24_PATCH=[(b'||!af36IsCustom(af36Run.lastMode)||playing)return;', b'||!(af36IsCustom(gameMode)&&af36Run.lastMode===gameMode)||playing)return;'), (b'if(af36IsCustom(af36Run.lastMode))return true;const k=', b'if(af36IsCustom(gameMode)&&af36Run.lastMode===gameMode)return true;const k='), (b"if(af36IsCustom(af36Run.lastMode)){end.classList.add('hide');af36Start(af36Run.lastMode);return true;}", b"if(af36IsCustom(gameMode)&&af36Run.lastMode===gameMode){end.classList.add('hide');af36Start(gameMode);return true;}")]
+
 def digest(path):
     with path.open('rb') as file:
         return hashlib.file_digest(file,'sha256').hexdigest()
@@ -192,12 +198,12 @@ def apply(base,delta,target,pinned):
         raise ValueError('Reconstructed HTML SHA256 mismatch')
 
 def main():
-    if not (len(sys.argv)==4 or len(sys.argv)==5 and sys.argv[4] in ('--a01-rollback','--gold-rollback','--chest-rollback','--shadow-rollback','--a02-rollback','--bridge-rollback','--cleanup-rollback','--a09-rollback','--q08-text-rollback','--colossus-shadow-rollback','--colossus-m01-rollback','--a10-rollback') and sys.argv[3]!='--ten'):
+    if not (len(sys.argv)==4 or len(sys.argv)==5 and sys.argv[4] in ('--a01-rollback','--gold-rollback','--chest-rollback','--shadow-rollback','--a02-rollback','--bridge-rollback','--cleanup-rollback','--a09-rollback','--q08-text-rollback','--colossus-shadow-rollback','--colossus-m01-rollback','--a10-rollback','--replay-scope-rollback') and sys.argv[3]!='--ten'):
         sys.exit(__doc__)
     base,output=[pathlib.Path(x).resolve() for x in sys.argv[1:3]]
     a01=sys.argv[3]
     roll=sys.argv[4] if len(sys.argv)==5 else ''
-    target,expected_size=(TEN,TEN_BYTES) if a01=='--ten' else (A01,A01_BYTES) if roll=='--a01-rollback' else (GOLD,GOLD_BYTES) if roll=='--gold-rollback' else (ARROWS,ARROWS_BYTES) if roll=='--chest-rollback' else (CHEST,CHEST_BYTES) if roll=='--shadow-rollback' else (SHADOW,SHADOW_BYTES) if roll=='--a02-rollback' else (A02,A02_BYTES) if roll=='--bridge-rollback' else (BRIDGE,BRIDGE_BYTES) if roll=='--cleanup-rollback' else (CLEANUP,CLEANUP_BYTES) if roll=='--a09-rollback' else (PUPPET,PUPPET_BYTES) if roll=='--q08-text-rollback' else (Q08_TEXT,Q08_TEXT_BYTES) if roll=='--colossus-shadow-rollback' else (KOLOSUS_SHADOW,KOLOSUS_SHADOW_BYTES) if roll=='--colossus-m01-rollback' else (KOLOSUS_M01,KOLOSUS_M01_BYTES) if roll=='--a10-rollback' else (CURRENT,CURRENT_BYTES)
+    target,expected_size=(TEN,TEN_BYTES) if a01=='--ten' else (A01,A01_BYTES) if roll=='--a01-rollback' else (GOLD,GOLD_BYTES) if roll=='--gold-rollback' else (ARROWS,ARROWS_BYTES) if roll=='--chest-rollback' else (CHEST,CHEST_BYTES) if roll=='--shadow-rollback' else (SHADOW,SHADOW_BYTES) if roll=='--a02-rollback' else (A02,A02_BYTES) if roll=='--bridge-rollback' else (BRIDGE,BRIDGE_BYTES) if roll=='--cleanup-rollback' else (CLEANUP,CLEANUP_BYTES) if roll=='--a09-rollback' else (PUPPET,PUPPET_BYTES) if roll=='--q08-text-rollback' else (Q08_TEXT,Q08_TEXT_BYTES) if roll=='--colossus-shadow-rollback' else (KOLOSUS_SHADOW,KOLOSUS_SHADOW_BYTES) if roll=='--colossus-m01-rollback' else (KOLOSUS_M01,KOLOSUS_M01_BYTES) if roll=='--a10-rollback' else (A10,A10_BYTES) if roll=='--replay-scope-rollback' else (CURRENT,CURRENT_BYTES)
     if digest(base)!=STOCK:
         raise ValueError('Wrong exact V320 input')
     with tempfile.TemporaryDirectory(prefix='arena-recovery-') as tmp:
@@ -358,7 +364,7 @@ def main():
                                                         built.write_bytes(adjusted)
                                                         if digest(built)!=KOLOSUS_M01:
                                                             raise ValueError('Unexpected exact A10 input')
-                                                        if not roll:
+                                                        if roll!='--a10-rollback':
                                                             clocked=adjusted
                                                             for before,after in A10_CLOCK_PATCH:
                                                                 if clocked.count(before)!=1:
@@ -373,6 +379,23 @@ def main():
                                                                 raise ValueError('A10 reverse integrity mismatch')
                                                             built=root/'a10-clock.html'
                                                             built.write_bytes(clocked)
+                                                            if digest(built)!=A10:
+                                                                raise ValueError('Unexpected exact A10 base')
+                                                            if not roll:
+                                                                edited=clocked
+                                                                for before,after in PHASE24_PATCH:
+                                                                    if edited.count(before)!=1 or after in edited:
+                                                                        raise ValueError('Phase 24 source anchor changed')
+                                                                    edited=edited.replace(before,after,1)
+                                                                prior=edited
+                                                                for before,after in reversed(PHASE24_PATCH):
+                                                                    if prior.count(after)!=1:
+                                                                        raise ValueError('Phase 24 reverse anchor changed')
+                                                                    prior=prior.replace(after,before,1)
+                                                                if prior!=clocked:
+                                                                    raise ValueError('Phase 24 reverse integrity mismatch')
+                                                                built=root/'phase24.html'
+                                                                built.write_bytes(edited)
         if digest(built)!=target or built.stat().st_size!=expected_size:
             raise ValueError('Canonical output integrity mismatch')
         with built.open('rb') as source,output.open('xb') as sink:
@@ -489,3 +512,11 @@ if __name__=='__main__':
 # Latest image pairs independently reviewed (no fake purple, genuine field).
 # Summary SHA 952b859220ffa32e8f744d42e4140123bbe488dd1832988aad1cca27860a9aaa.
 # Full 60/9300 isolated on earlier exact fc9 only. Android/online not tested.
+
+# Phase 24: prevent stale offline Sky/Flag context hijacking Sefer replay.
+# Three result handlers verify the played mode before choosing native replay.
+# Exact 800 on 3e2→9d635: Sky and Sefer genuine wins; Tekrar opens Sky #2
+# before, Sefer #2 after; one record each, 697 credits both, no JS errors.
+# At 740 prior exact bdf9→ebed69 separately agrees; mode timing was natural
+# and not identical. QA commit 0325b8393b8aece2136955da11343a5dbde624fb.
+# No reward, network, Play or general release claim.
