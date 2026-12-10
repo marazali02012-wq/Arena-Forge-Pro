@@ -1,0 +1,129 @@
+{
+  "before": "1fea08d0760f60f6d0e26c0819826e6c5727ada55b0a99d67a83dba25b226b9a",
+  "candidate": "a2ebb48f2fddacc9f0971578768a70915e78414fdb75c8106c7e36a86225ddd6",
+  "contexts": 12,
+  "unchangedTicks": 1872,
+  "controlScenariosWithoutM10Overlay": 24,
+  "special": [
+    {
+      "case": "740-ally-0-af37_kizil_duellocu-special",
+      "hit": [
+        [
+          27,
+          2984
+        ]
+      ],
+      "duelUntil": 13.67500000000001
+    },
+    {
+      "case": "740-ally-1-af37_kizil_duellocu-special",
+      "hit": [
+        [
+          27,
+          2984
+        ]
+      ],
+      "duelUntil": 13.67500000000001
+    },
+    {
+      "case": "740-ally-2-af37_kizil_duellocu-special",
+      "hit": [
+        [
+          27,
+          2984
+        ]
+      ],
+      "duelUntil": 13.67500000000001
+    },
+    {
+      "case": "740-enemy-0-af37_kizil_duellocu-special",
+      "hit": [
+        [
+          27,
+          2984
+        ]
+      ],
+      "duelUntil": 13.67500000000001
+    },
+    {
+      "case": "740-enemy-1-af37_kizil_duellocu-special",
+      "hit": [
+        [
+          27,
+          2984
+        ]
+      ],
+      "duelUntil": 13.67500000000001
+    },
+    {
+      "case": "740-enemy-2-af37_kizil_duellocu-special",
+      "hit": [
+        [
+          27,
+          2984
+        ]
+      ],
+      "duelUntil": 13.67500000000001
+    },
+    {
+      "case": "800-ally-0-af37_kizil_duellocu-special",
+      "hit": [
+        [
+          27,
+          2984
+        ]
+      ],
+      "duelUntil": 13.67500000000001
+    },
+    {
+      "case": "800-ally-1-af37_kizil_duellocu-special",
+      "hit": [
+        [
+          27,
+          2984
+        ]
+      ],
+      "duelUntil": 13.67500000000001
+    },
+    {
+      "case": "800-ally-2-af37_kizil_duellocu-special",
+      "hit": [
+        [
+          27,
+          2984
+        ]
+      ],
+      "duelUntil": 13.67500000000001
+    },
+    {
+      "case": "800-enemy-0-af37_kizil_duellocu-special",
+      "hit": [
+        [
+          27,
+          2984
+        ]
+      ],
+      "duelUntil": 13.67500000000001
+    },
+    {
+      "case": "800-enemy-1-af37_kizil_duellocu-special",
+      "hit": [
+        [
+          27,
+          2984
+        ]
+      ],
+      "duelUntil": 13.67500000000001
+    },
+    {
+      "case": "800-enemy-2-af37_kizil_duellocu-special",
+      "hit": [
+        [
+          27,
+          2984
+        ]
+      ],
+      "duelUntil": 13.67500000000001
+    }
+  ]
+}
