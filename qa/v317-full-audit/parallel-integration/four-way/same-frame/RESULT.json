@@ -1,0 +1,71 @@
+{
+  "source_sha": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "candidate_sha": "866ca6b6d535eb203047b46f1b79b0dc05895fbb500a4e681e266f16ff51f249",
+  "rows": {
+    "740-True-True": {
+      "steps": 64,
+      "exact_equal_fields": [
+        "ts",
+        "game",
+        "portal",
+        "units",
+        "placement",
+        "energy",
+        "err"
+      ],
+      "stock": {
+        "captionFrames": 41,
+        "captionOverPill": 41,
+        "guideOverPill": {
+          "ALT": 0,
+          "ORTA": 0,
+          "ÜST": 41
+        },
+        "captionOverGuide": 0
+      },
+      "candidate": {
+        "captionFrames": 41,
+        "captionOverPill": 0,
+        "guideOverPill": {
+          "ALT": 0,
+          "ORTA": 0,
+          "ÜST": 41
+        },
+        "captionOverGuide": 0
+      }
+    },
+    "800-True-True": {
+      "steps": 64,
+      "exact_equal_fields": [
+        "ts",
+        "game",
+        "portal",
+        "units",
+        "placement",
+        "energy",
+        "err"
+      ],
+      "stock": {
+        "captionFrames": 41,
+        "captionOverPill": 41,
+        "guideOverPill": {
+          "ALT": 0,
+          "ORTA": 0,
+          "ÜST": 41
+        },
+        "captionOverGuide": 0
+      },
+      "candidate": {
+        "captionFrames": 41,
+        "captionOverPill": 0,
+        "guideOverPill": {
+          "ALT": 0,
+          "ORTA": 0,
+          "ÜST": 41
+        },
+        "captionOverGuide": 0
+      }
+    }
+  },
+  "fixture": "Forced 115 CSS px QA DOM pill; real browser drawing, controlled simultaneous drag and stock-engine special, not natural UI."
+}
