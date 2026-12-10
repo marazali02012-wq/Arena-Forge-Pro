@@ -14,3 +14,5 @@ Kaynak SHA256 `585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777`
 Önceki [iki kuralın legacy CSS kanıtı](V320-ECHO-ANDROID-INSET-PARITY.md) aynen duruyor; 12 tarayıcı matrisi tekrarlanmadı. Bu yürütücüde /dev/kvm, Android SDK/emülatör ve ADB yok. Mevcut V317 workflow'u hem tetik hem görev düzeyinde recovery dalına bağlı ve arşivden V317 kuruyor; bu QA dalındaki V320 adayıyla güvenli yeniden çalıştırılamaz. V320'nin stok ve CSS aday SHA'larını debug APK içinden doğrulayan ayrı, yetkili WebView 83 emülatör girişi gerekiyor. Canlı, Play, recovery ve paketler değiştirilmedi.
 
 [QA koşucusu](bench-v320-cold-echo.py) · [Dört koşunun ham özetleri](v320-cold-echo-results.json)
+
+Özel [Drive kanıt ZIP'i](https://drive.google.com/file/d/1b4Mx3W_zEfV4H_-8mbrG90S6mdiC4AWS/view): 2.159.865 B, SHA256 `ba9a00cf07d70d6176f6061554d2852c428f377f62b61c273291ec611da03cfd`, dört kare, ham JSON ve koşucu. ZIP CRC ve Drive owner-only hash eşleşmesi doğrulandı.
