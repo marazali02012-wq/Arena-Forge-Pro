@@ -1,0 +1,425 @@
+{
+  "exact_stock": "556fbd30d24e5ad427c405631aba9fd501e20313dc3f6789dc5d3d63104ed269",
+  "exact_candidate": "0afefdefa8eb968532fd1e7deeb758aef74cae1b0047e994658e632654ac94eb",
+  "rows": [
+    {
+      "variant": "stock",
+      "width": 740,
+      "real_small_reward": {
+        "before": {
+          "credits": 250,
+          "opened": 0,
+          "remaining": "qa-dispose-real"
+        },
+        "after": {
+          "credits": 325,
+          "opened": 1,
+          "remaining": null
+        }
+      },
+      "real_daily_reward_offline": {
+        "credits": 425,
+        "opened": 1,
+        "remaining": null
+      },
+      "openedImageWHAndMatch": [
+        287,
+        315,
+        true
+      ],
+      "listener_history": [
+        {
+          "live": [
+            1
+          ],
+          "added": 1,
+          "removed": 0
+        },
+        {
+          "live": [
+            1,
+            2
+          ],
+          "added": 2,
+          "removed": 0
+        },
+        {
+          "live": [
+            1,
+            2,
+            3
+          ],
+          "added": 3,
+          "removed": 0
+        },
+        {
+          "live": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "added": 4,
+          "removed": 0
+        },
+        {
+          "live": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "added": 5,
+          "removed": 0
+        },
+        {
+          "live": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "added": 6,
+          "removed": 0
+        }
+      ],
+      "after_button": {
+        "live": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "added": 6,
+        "removed": 1
+      },
+      "after_key_drain": {
+        "live": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "added": 6,
+        "removed": 1
+      },
+      "after_escape": {
+        "live": [],
+        "added": 7,
+        "removed": 7
+      },
+      "after_backdrop": {
+        "live": [],
+        "added": 8,
+        "removed": 8
+      },
+      "errors": []
+    },
+    {
+      "variant": "stock",
+      "width": 800,
+      "real_small_reward": {
+        "before": {
+          "credits": 250,
+          "opened": 0,
+          "remaining": "qa-dispose-real"
+        },
+        "after": {
+          "credits": 325,
+          "opened": 1,
+          "remaining": null
+        }
+      },
+      "real_daily_reward_offline": {
+        "credits": 425,
+        "opened": 1,
+        "remaining": null
+      },
+      "openedImageWHAndMatch": [
+        287,
+        315,
+        true
+      ],
+      "listener_history": [
+        {
+          "live": [
+            1
+          ],
+          "added": 1,
+          "removed": 0
+        },
+        {
+          "live": [
+            1,
+            2
+          ],
+          "added": 2,
+          "removed": 0
+        },
+        {
+          "live": [
+            1,
+            2,
+            3
+          ],
+          "added": 3,
+          "removed": 0
+        },
+        {
+          "live": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "added": 4,
+          "removed": 0
+        },
+        {
+          "live": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "added": 5,
+          "removed": 0
+        },
+        {
+          "live": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "added": 6,
+          "removed": 0
+        }
+      ],
+      "after_button": {
+        "live": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "added": 6,
+        "removed": 1
+      },
+      "after_key_drain": {
+        "live": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "added": 6,
+        "removed": 1
+      },
+      "after_escape": {
+        "live": [],
+        "added": 7,
+        "removed": 7
+      },
+      "after_backdrop": {
+        "live": [],
+        "added": 8,
+        "removed": 8
+      },
+      "errors": []
+    },
+    {
+      "variant": "candidate",
+      "width": 740,
+      "real_small_reward": {
+        "before": {
+          "credits": 250,
+          "opened": 0,
+          "remaining": "qa-dispose-real"
+        },
+        "after": {
+          "credits": 325,
+          "opened": 1,
+          "remaining": null
+        }
+      },
+      "real_daily_reward_offline": {
+        "credits": 425,
+        "opened": 1,
+        "remaining": null
+      },
+      "openedImageWHAndMatch": [
+        287,
+        315,
+        true
+      ],
+      "listener_history": [
+        {
+          "live": [
+            1
+          ],
+          "added": 1,
+          "removed": 0
+        },
+        {
+          "live": [
+            2
+          ],
+          "added": 2,
+          "removed": 1
+        },
+        {
+          "live": [
+            3
+          ],
+          "added": 3,
+          "removed": 2
+        },
+        {
+          "live": [
+            4
+          ],
+          "added": 4,
+          "removed": 3
+        },
+        {
+          "live": [
+            5
+          ],
+          "added": 5,
+          "removed": 4
+        },
+        {
+          "live": [
+            6
+          ],
+          "added": 6,
+          "removed": 5
+        }
+      ],
+      "after_button": {
+        "live": [],
+        "added": 6,
+        "removed": 6
+      },
+      "after_key_drain": {
+        "live": [],
+        "added": 6,
+        "removed": 6
+      },
+      "after_escape": {
+        "live": [],
+        "added": 7,
+        "removed": 7
+      },
+      "after_backdrop": {
+        "live": [],
+        "added": 8,
+        "removed": 8
+      },
+      "errors": []
+    },
+    {
+      "variant": "candidate",
+      "width": 800,
+      "real_small_reward": {
+        "before": {
+          "credits": 250,
+          "opened": 0,
+          "remaining": "qa-dispose-real"
+        },
+        "after": {
+          "credits": 325,
+          "opened": 1,
+          "remaining": null
+        }
+      },
+      "real_daily_reward_offline": {
+        "credits": 425,
+        "opened": 1,
+        "remaining": null
+      },
+      "openedImageWHAndMatch": [
+        287,
+        315,
+        true
+      ],
+      "listener_history": [
+        {
+          "live": [
+            1
+          ],
+          "added": 1,
+          "removed": 0
+        },
+        {
+          "live": [
+            2
+          ],
+          "added": 2,
+          "removed": 1
+        },
+        {
+          "live": [
+            3
+          ],
+          "added": 3,
+          "removed": 2
+        },
+        {
+          "live": [
+            4
+          ],
+          "added": 4,
+          "removed": 3
+        },
+        {
+          "live": [
+            5
+          ],
+          "added": 5,
+          "removed": 4
+        },
+        {
+          "live": [
+            6
+          ],
+          "added": 6,
+          "removed": 5
+        }
+      ],
+      "after_button": {
+        "live": [],
+        "added": 6,
+        "removed": 6
+      },
+      "after_key_drain": {
+        "live": [],
+        "added": 6,
+        "removed": 6
+      },
+      "after_escape": {
+        "live": [],
+        "added": 7,
+        "removed": 7
+      },
+      "after_backdrop": {
+        "live": [],
+        "added": 8,
+        "removed": 8
+      },
+      "errors": []
+    }
+  ],
+  "complete": true
+}
