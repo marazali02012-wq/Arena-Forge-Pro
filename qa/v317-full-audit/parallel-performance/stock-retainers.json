@@ -1,0 +1,328 @@
+{
+  "nodes": 192129,
+  "edges": 745245,
+  "marked": [
+    {
+      "marker": "qaRetainerDeckMenu__deck_1_root",
+      "type": "native <div id=\"battlePrepOverlay\" class=\"battlePrepOverlay hmdDeckOverlay af324Dock\" data-af175-spell-observer=\"1\" data-af175-art-observer=\"1\" data-af175-rail-observer=\"1\">",
+      "detachedness": 2,
+      "retainers": [
+        [
+          [
+            "internal:2 / DevTools console",
+            "synthetic (Global handles)"
+          ]
+        ]
+      ],
+      "seen": 3895
+    },
+    {
+      "marker": "qaRetainerDeckMenu__deck_3_root",
+      "type": "native <div id=\"battlePrepOverlay\" class=\"battlePrepOverlay hmdDeckOverlay af324Dock\" data-af175-spell-observer=\"1\" data-af175-art-observer=\"1\" data-af175-rail-observer=\"1\">",
+      "detachedness": 2,
+      "retainers": [
+        [
+          [
+            "internal:12 / DevTools console",
+            "synthetic (Global handles)"
+          ]
+        ],
+        [
+          [
+            "context:wrap",
+            "object system / Context"
+          ],
+          [
+            "internal:context",
+            "closure afDeckDocOff"
+          ],
+          [
+            "property:__afDeckDocOff",
+            "object Window (global*) / http://127.0.0.1:41617"
+          ]
+        ]
+      ],
+      "seen": 25898
+    },
+    {
+      "marker": "qaRetainerDeckMenu__deck_2_root",
+      "type": "native <div id=\"battlePrepOverlay\" class=\"battlePrepOverlay hmdDeckOverlay af324Dock\" data-af175-spell-observer=\"1\" data-af175-art-observer=\"1\" data-af175-rail-observer=\"1\">",
+      "detachedness": 2,
+      "retainers": [
+        [
+          [
+            "internal:23 / DevTools console",
+            "synthetic (Global handles)"
+          ]
+        ]
+      ],
+      "seen": 3895
+    },
+    {
+      "marker": "qaRetainerDeckMenu__deck_0_root",
+      "type": "native <div id=\"battlePrepOverlay\" class=\"battlePrepOverlay hmdDeckOverlay af324Dock\" data-af175-spell-observer=\"1\" data-af175-art-observer=\"1\" data-af175-rail-observer=\"1\">",
+      "detachedness": 2,
+      "retainers": [
+        [
+          [
+            "internal:26 / DevTools console",
+            "synthetic (Global handles)"
+          ]
+        ]
+      ],
+      "seen": 3895
+    },
+    {
+      "marker": "qaRetainerDeckMenu__deck_2_body",
+      "type": "native <div id=\"hmdDeckSlots\" class=\"hmdDeckSlots\">",
+      "detachedness": 2,
+      "retainers": [
+        [
+          [
+            "context:slots",
+            "object system / Context"
+          ],
+          [
+            "internal:context",
+            "closure "
+          ],
+          [
+            "element:1",
+            "native V8EventListener"
+          ],
+          [
+            "element:1",
+            "native EventListener"
+          ],
+          [
+            "element:1",
+            "native InternalNode"
+          ],
+          [
+            "element:1",
+            "native InternalNode"
+          ],
+          [
+            "element:1",
+            "native InternalNode"
+          ],
+          [
+            "element:10",
+            "native <div id=\"battlePrepOverlay\" class=\"battlePrepOverlay hmdDeckOverlay af324Dock\" data-af175-spell-observer=\"1\" data-af175-art-observer=\"1\" data-af175-rail-observer=\"1\">"
+          ],
+          [
+            "internal:23 / DevTools console",
+            "synthetic (Global handles)"
+          ]
+        ]
+      ],
+      "seen": 2762
+    },
+    {
+      "marker": "qaRetainerDeckMenu__deck_3_body",
+      "type": "native <div id=\"hmdDeckSlots\" class=\"hmdDeckSlots\">",
+      "detachedness": 2,
+      "retainers": [
+        [
+          [
+            "context:slots",
+            "object system / Context"
+          ],
+          [
+            "internal:context",
+            "closure afDeckDocOff"
+          ],
+          [
+            "property:__afDeckDocOff",
+            "object Window (global*) / http://127.0.0.1:41617"
+          ]
+        ],
+        [
+          [
+            "context:slots",
+            "object system / Context"
+          ],
+          [
+            "internal:context",
+            "closure "
+          ],
+          [
+            "element:1",
+            "native V8EventListener"
+          ],
+          [
+            "element:1",
+            "native EventListener"
+          ],
+          [
+            "element:1",
+            "native InternalNode"
+          ],
+          [
+            "element:1",
+            "native InternalNode"
+          ],
+          [
+            "element:1",
+            "native InternalNode"
+          ],
+          [
+            "element:10",
+            "native <div id=\"battlePrepOverlay\" class=\"battlePrepOverlay hmdDeckOverlay af324Dock\" data-af175-spell-observer=\"1\" data-af175-art-observer=\"1\" data-af175-rail-observer=\"1\">"
+          ],
+          [
+            "internal:12 / DevTools console",
+            "synthetic (Global handles)"
+          ]
+        ],
+        [
+          [
+            "context:deckHooked",
+            "object system / Context"
+          ],
+          [
+            "internal:context",
+            "closure "
+          ],
+          [
+            "element:1",
+            "native V8EventListener"
+          ],
+          [
+            "element:1",
+            "native EventListener"
+          ],
+          [
+            "element:1",
+            "native InternalNode"
+          ],
+          [
+            "element:11",
+            "native InternalNode"
+          ],
+          [
+            "element:1",
+            "native InternalNode"
+          ],
+          [
+            "element:5",
+            "native InternalNode"
+          ],
+          [
+            "element:1",
+            "native InternalNode"
+          ],
+          [
+            "element:54",
+            "native HTMLDocument"
+          ],
+          [
+            "element:5",
+            "native Window / http://127.0.0.1:41617"
+          ],
+          [
+            "internal:global_proxy_object",
+            "hidden system / NativeContext / http://127.0.0.1:41617"
+          ],
+          [
+            "shortcut:2",
+            "synthetic "
+          ]
+        ]
+      ],
+      "seen": 36255
+    },
+    {
+      "marker": "qaRetainerDeckMenu__deck_1_body",
+      "type": "native <div id=\"hmdDeckSlots\" class=\"hmdDeckSlots\">",
+      "detachedness": 2,
+      "retainers": [
+        [
+          [
+            "context:slots",
+            "object system / Context"
+          ],
+          [
+            "internal:context",
+            "closure "
+          ],
+          [
+            "element:1",
+            "native V8EventListener"
+          ],
+          [
+            "element:1",
+            "native EventListener"
+          ],
+          [
+            "element:1",
+            "native InternalNode"
+          ],
+          [
+            "element:1",
+            "native InternalNode"
+          ],
+          [
+            "element:1",
+            "native InternalNode"
+          ],
+          [
+            "element:10",
+            "native <div id=\"battlePrepOverlay\" class=\"battlePrepOverlay hmdDeckOverlay af324Dock\" data-af175-spell-observer=\"1\" data-af175-art-observer=\"1\" data-af175-rail-observer=\"1\">"
+          ],
+          [
+            "internal:2 / DevTools console",
+            "synthetic (Global handles)"
+          ]
+        ]
+      ],
+      "seen": 2762
+    },
+    {
+      "marker": "qaRetainerDeckMenu__deck_0_body",
+      "type": "native <div id=\"hmdDeckSlots\" class=\"hmdDeckSlots\">",
+      "detachedness": 2,
+      "retainers": [
+        [
+          [
+            "context:slots",
+            "object system / Context"
+          ],
+          [
+            "internal:context",
+            "closure "
+          ],
+          [
+            "element:1",
+            "native V8EventListener"
+          ],
+          [
+            "element:1",
+            "native EventListener"
+          ],
+          [
+            "element:1",
+            "native InternalNode"
+          ],
+          [
+            "element:1",
+            "native InternalNode"
+          ],
+          [
+            "element:1",
+            "native InternalNode"
+          ],
+          [
+            "element:10",
+            "native <div id=\"battlePrepOverlay\" class=\"battlePrepOverlay hmdDeckOverlay af324Dock\" data-af175-spell-observer=\"1\" data-af175-art-observer=\"1\" data-af175-rail-observer=\"1\">"
+          ],
+          [
+            "internal:26 / DevTools console",
+            "synthetic (Global handles)"
+          ]
+        ]
+      ],
+      "seen": 2762
+    }
+  ]
+}
