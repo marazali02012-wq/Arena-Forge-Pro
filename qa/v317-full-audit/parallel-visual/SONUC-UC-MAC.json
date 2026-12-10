@@ -1,0 +1,275 @@
+[
+  {
+    "version": "v319.html",
+    "width": 740,
+    "height": 360,
+    "sha": "4ede02f15b2936a894c277b66479ba7462f1e32c9ebaa38e318e9690655d51f0",
+    "entrySeconds": 15.231,
+    "recordedFrames": 2169,
+    "engine": {
+      "v": "win",
+      "mode": "arena",
+      "resultMode": "",
+      "kind": "ranked",
+      "sec": 45,
+      "gain": {
+        "cups": 25,
+        "credits": 275,
+        "tp": 100,
+        "dust": 0,
+        "levels": 1
+      },
+      "stats": {
+        "deployed": 9,
+        "kills": 3,
+        "damage": 390,
+        "towerDamage": 39819,
+        "portalTaken": 2590,
+        "spells": 0,
+        "lost": 7
+      }
+    },
+    "finalPortalHp": [
+      "37229",
+      "0"
+    ],
+    "startPortalHp": [
+      "39819",
+      "39819"
+    ],
+    "initialScore": [
+      0,
+      null,
+      250,
+      0
+    ],
+    "finalScore": [
+      1,
+      null,
+      525,
+      25
+    ],
+    "actualCardDrags": 10,
+    "distinctTimerSamples": 36,
+    "missingSeconds": [
+      "02:56",
+      "02:51",
+      "02:47",
+      "02:45",
+      "02:43",
+      "02:39",
+      "02:34",
+      "02:19",
+      "02:18"
+    ],
+    "maxObservedUnits": 10,
+    "medianPositiveCaptureMs": 18.37,
+    "largestWallGaps": [
+      {
+        "seconds": 98.972,
+        "afterFrame": 1466,
+        "beforeFrame": 1467
+      },
+      {
+        "seconds": 27.13,
+        "afterFrame": 1427,
+        "beforeFrame": 1428
+      },
+      {
+        "seconds": 0.774,
+        "afterFrame": 2017,
+        "beforeFrame": 2018
+      }
+    ],
+    "countGapsOver100ms": 69,
+    "pageErrors": [],
+    "captureErrors": []
+  },
+  {
+    "version": "v320.html",
+    "width": 740,
+    "height": 360,
+    "sha": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+    "entrySeconds": 15.169,
+    "recordedFrames": 1881,
+    "engine": {
+      "v": "win",
+      "mode": "arena",
+      "resultMode": "",
+      "kind": "ranked",
+      "sec": 41,
+      "gain": {
+        "cups": 25,
+        "credits": 275,
+        "tp": 100,
+        "dust": 0,
+        "levels": 1
+      },
+      "stats": {
+        "deployed": 8,
+        "kills": 3,
+        "damage": 368,
+        "towerDamage": 40930,
+        "portalTaken": 15910,
+        "spells": 0,
+        "lost": 5
+      }
+    },
+    "finalPortalHp": [
+      "23909",
+      "0"
+    ],
+    "startPortalHp": [
+      "39819",
+      "39819"
+    ],
+    "initialScore": [
+      0,
+      null,
+      250,
+      0
+    ],
+    "finalScore": [
+      1,
+      null,
+      525,
+      25
+    ],
+    "actualCardDrags": 8,
+    "distinctTimerSamples": 27,
+    "missingSeconds": [
+      "02:56",
+      "02:53",
+      "02:52",
+      "02:48",
+      "02:47",
+      "02:46",
+      "02:45",
+      "02:44",
+      "02:43",
+      "02:39",
+      "02:38",
+      "02:32",
+      "02:24",
+      "02:23"
+    ],
+    "maxObservedUnits": 12,
+    "medianPositiveCaptureMs": 18.48,
+    "largestWallGaps": [
+      {
+        "seconds": 98.53,
+        "afterFrame": 1298,
+        "beforeFrame": 1299
+      },
+      {
+        "seconds": 27.35,
+        "afterFrame": 1274,
+        "beforeFrame": 1275
+      },
+      {
+        "seconds": 1.205,
+        "afterFrame": 1790,
+        "beforeFrame": 1791
+      }
+    ],
+    "countGapsOver100ms": 71,
+    "pageErrors": [],
+    "captureErrors": []
+  },
+  {
+    "version": "v320.html",
+    "width": 800,
+    "height": 360,
+    "sha": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+    "entrySeconds": 14.999,
+    "recordedFrames": 2318,
+    "engine": {
+      "v": "win",
+      "mode": "arena",
+      "resultMode": "",
+      "kind": "ranked",
+      "sec": 55,
+      "gain": {
+        "cups": 25,
+        "credits": 275,
+        "tp": 100,
+        "dust": 0,
+        "levels": 1
+      },
+      "stats": {
+        "deployed": 10,
+        "kills": 4,
+        "damage": 540,
+        "towerDamage": 39819,
+        "portalTaken": 22128,
+        "spells": 0,
+        "lost": 18
+      }
+    },
+    "finalPortalHp": [
+      "17691",
+      "0"
+    ],
+    "startPortalHp": [
+      "39819",
+      "39819"
+    ],
+    "initialScore": [
+      0,
+      null,
+      250,
+      0
+    ],
+    "finalScore": [
+      1,
+      null,
+      525,
+      25
+    ],
+    "actualCardDrags": 11,
+    "distinctTimerSamples": 37,
+    "missingSeconds": [
+      "02:59",
+      "02:51",
+      "02:46",
+      "02:41",
+      "02:40",
+      "02:39",
+      "02:36",
+      "02:31",
+      "02:30",
+      "02:29",
+      "02:28",
+      "02:27",
+      "02:26",
+      "02:25",
+      "02:24",
+      "02:23",
+      "02:17",
+      "02:09",
+      "02:06"
+    ],
+    "maxObservedUnits": 14,
+    "medianPositiveCaptureMs": 18.98,
+    "largestWallGaps": [
+      {
+        "seconds": 0.739,
+        "afterFrame": 1755,
+        "beforeFrame": 1756
+      },
+      {
+        "seconds": 0.635,
+        "afterFrame": 2142,
+        "beforeFrame": 2143
+      },
+      {
+        "seconds": 0.547,
+        "afterFrame": 1736,
+        "beforeFrame": 1737
+      }
+    ],
+    "countGapsOver100ms": 94,
+    "pageErrors": [],
+    "captureErrors": []
+  }
+]
