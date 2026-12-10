@@ -1,0 +1,7 @@
+# A09 + altılı: izinli ayrı QA kaynak kapısı
+
+Exact V320 585578e4… ve exact altılı 0be1f941… girdileri ile [A09 yayınlanmış kaynak yaması](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/40294dcb93645f41a7868c27b9a043d48968b95b/qa/v317-full-audit/parallel-fbx/a09-puppet/apply-a09.py) SHA256 05b1e10c8c26fdb81fa6794faadbad133d74091d5cdb424329a765aad8d4b455. Üç tekil literal değişiklik; orijinal scripti yürütmeden exact tekli 8d2f525c… ve ayrı yedili QA `d159429acc5be36a690835a61e3078fb202228d044fbcb36a0536284ba33daa8` bağımsız olarak doğrulandı. Ayrı yama üreteçleri aynı baytları verdi. Ters dönüş iki tabana da birebir.
+
+- Stok→altılı kontrol: `af285Free/af285Stun/af285Emit/af285At/af285Pos/af285Dir` ve `afM54Fly/afM54Cord` metni birebir. Altılı→yedili: aynı altı ortak yardımcı ve A08'e özgü `afM59Draw/afM59FlightTip/afM59RasterSocket` birebir. A08-A09 aynı cast yaşam döngüsü verisini okur ama farklı sunum yolları ve farklı görsel sahip kayıtları. Birlikte doğal kullanım bu static kontrolle onaylanmaz.
+- `python -B compose-seven.py v320.html six.html apply-a09.py seven.html`. Yerel A09 run seri; yalnız normal başarı/cut/miss ve iki genişlik. G08/G10/A08/diğer mod veya tam maç gereksiz tekrar edilmiyor. Exact yedili runtime kabulü, 36 vaka bağımsız eş test sonucu gelmeden verilmez.
+- A07, yeni çizimler, kaynak dalı, canlı, Google Play, güvenlik ve fiziksel telefon bu işlemin dışında. Bu commit yalnız kaynak kanıtıdır, ürün değişikliği değildir.
