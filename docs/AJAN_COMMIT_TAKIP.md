@@ -16,6 +16,7 @@
 - Ajan 1 M01 tam hareket/görsel kabulü; 2 savaşta okunur minyon/atlas; 3 savaş motoru/çizim; 4 dokuz mod ve exact aday; 5 yerel gerçek istemci eşleşme/rejoin/sonuç; 6 Android özel derleme/cihaz performansı.
 - Bağımsız dalın yeni ucu [67d3f29](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/67d3f299a6e58abcf82c81deb5da3774e0efd288): G08 kaynak QA (180+18 kontrollü vaka); HTML kimliği aynı, yeni oyun yaması veya görsel onay değil.
 - Ajan 5 iş dalı: `dot/phase28-p0-online`, bağımsız Git tabanından açıldı. Yeni yama commit’i henüz yok.
+- Gerçek 2v2 **TEKNİK ENGEL**: exact adayın kuyruğu `partySize:2`; mevcut yerel test sunucusu iki koltuklu. Eski dört koltuk düzeneği farklı HTML ve insan eşleşmesi kanıtı değil.
 - Ortak/ana dal, canlı ve Play korunuyor. Fiziksel Android, gerçek GPU ve canlı test yerel sonuçtan ayrı.
 
 ## Önceki Faz 28 iş takibi
@@ -125,6 +126,14 @@
 - Dosyalar: `qa/v317-full-audit/phase28-systems/README.md`, `qa/v317-full-audit/phase28-systems/apply.py`, `qa/v317-full-audit/phase28-systems/run-pair.sh`, `qa/v317-full-audit/phase28-systems/summarize.py`, `qa/v317-full-audit/phase28-systems/summary-740.json`, `qa/v317-full-audit/phase28-systems/summary-800.json`, `qa/v317-full-audit/phase28-systems/verify-native-800-observed.py`, `qa/v317-full-audit/phase28-systems/verify-native.py`, `qa/v317-full-audit/phase28-systems/verify-rollover.cjs`, `qa/v317-full-audit/phase28-systems/verify-source.py`, `qa/v317-full-audit/phase28-systems/verify-weekly-ach.cjs`.
 
 ## QA, test, paket aracı ve rapor kayıtları
+
+### 8d55509 · P0 Karanlık Geçit doğal mağlubiyet
+- **TEST BEKLİYOR** · QA / rapor · Ajan 4 · 2026-12-10 22:32:22 UTC
+- Dal: `dot/phase28-p0-nine-mode-qa`; commit: [`8d55509bc00f4f6b4b275df60c8773149eb26996`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8d55509bc00f4f6b4b275df60c8773149eb26996).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; oyun adayı yok.
+- 740×360 gerçek kilit/açma; açıklanmış test profili; 49 sn doğal yenilgi, −10 kupa, mod jetonu yok, tek makbuz ve iki açılış. Galibiyet ve 800 bu kayıtta yok.
+- Özel Drive kanıtı: `9c12c3ef1199e513441e759e4dfc7338659051aecc7fb7b8336f5673c75eb2e7`.
+- Dosyalar: `qa/v317-full-audit/phase28-p0-nine-mode-qa/README-03.md`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-03.json`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/dark.py`.
 
 ### 49499ed · P0 yerel Sancak gerçek maç kanıtı
 - **TEST BEKLİYOR** · QA / rapor · Ajan 5 · 2026-12-10 22:29:40 UTC
