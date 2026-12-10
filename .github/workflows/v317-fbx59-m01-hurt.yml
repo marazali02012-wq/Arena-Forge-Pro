@@ -1,0 +1,45 @@
+name: V317 M01 FBX incoming hurt and existing grave
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-fbx59-m01-hurt.yml','qa/v317-full-audit/fbx59-tam-kapsam/m01-own-hurt.py','qa/v317-full-audit/fbx59-tam-kapsam/m01-grave-harness.py','qa/v317-full-audit/fbx59-tam-kapsam/verify-m01-grave.py']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  m01:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build isolated source-verified FBX gait preview
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p base evidence
+          gh run download 48434342590 -R "$GITHUB_REPOSITORY" -n v317-rarity-visual-source-not-release --dir base
+          python3 -m pip install playwright==1.56.0 Pillow==11.3.0
+          python3 -m playwright install --with-deps chromium
+          qa=qa/v317-full-audit/fbx59-tam-kapsam
+          python3 "$qa/m01-grave-harness.py" qa/v317-full-audit/dot-visual-a01 harness
+          python3 -m py_compile harness/verify.py
+          node --check harness/fixture.js
+          python3 "$qa/m01-walk.py" base/index.html gait.html "$qa/m01-source-motion.json" a7fdae97556be7ac9c592bb3980f68471e61dc9d9b082de16b1eb7a6664c987f | tee evidence/gait-build.txt
+          python3 "$qa/m01-idle.py" gait.html idle.html "$qa/m01-source-motion.json" 668c5a1b6efc70f59de9f9727e195e4c35ea7d793b65de2e181c7d350c21458a | tee evidence/build.txt
+          python3 "$qa/m01-own-hurt.py" idle.html candidate.html "$qa/m01-source-motion.json" 8621b8e50eac8afed8132fe12aa739bc8410fbb36701ef3f16e1ca083f7ca342 | tee evidence/hurt-build.txt
+      - name: Compare real incoming hits and unmodified grave
+        run: |
+          set -euo pipefail
+          trap 'cp before/checks.json evidence/before.json 2>/dev/null || true; cp after/checks.json evidence/after.json 2>/dev/null || true; cp before/*failure.png after/*failure.png evidence/ 2>/dev/null || true' EXIT
+          python3 harness/verify.py idle.html before 8621b8e50eac8afed8132fe12aa739bc8410fbb36701ef3f16e1ca083f7ca342
+          python3 harness/verify.py candidate.html after
+          python3 qa/v317-full-audit/fbx59-tam-kapsam/verify-m01-grave.py before after evidence | tee evidence/parity.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-fbx59-m01-hurt-grave-no-release
+          path: evidence/
+          retention-days: 14
