@@ -15,6 +15,8 @@ function loadField(path){
  class FieldPilot{
   #c;#objective;#tick=0;
   constructor(roomId){this.#c=vm.createContext({structuredClone});boot.runInContext(this.#c);this.#objective=new Objective(roomId);}
+  objectiveState(){return this.#objective.state();}
+  timeout(){return this.#objective.timeout();}
   step(input){
    if(this.#objective.state().result)throw Error('ended');
    if(!Array.isArray(input)||input.length>36||input.some(u=>u.heroType!=='af37_kilicli_asker'||!Number.isInteger(u.seat)||u.seat<1||u.seat>4||u.team!==(u.seat<=2?'ally':'enemy')))throw Error('pilot_m01_only');
