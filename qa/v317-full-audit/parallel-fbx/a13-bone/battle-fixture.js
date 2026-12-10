@@ -22,7 +22,7 @@ window.qaBone=(()=>{
    const sx=kind==='twin'?[.5,.5-d*.052,.5-d*.105]:[.5,.5-d*.11,.5-d*.18];
    const s=heroStats(ID);
    units=[];G=af214SpawnSquad(ID,team,lane,sx,s,s.level);
-   G.forEach((g,i)=>{g.uid=710+i;g.speed=0;g.cd=99;g._af285R=9999;});
+   G.forEach((g,i)=>{g.uid=710+i;g.spawnedAt=-20;g.speed=0;g.cd=99;g._af285R=9999;});
    near=target(op,kind==='empty'?(lane+1)%3:lane,.5+(kind==='behind'?-d:d)*.043,720);
    other=target(op,lane,.5-d*.222,721);
    if(kind==='twin')near.x=.5-d*.026;
@@ -37,7 +37,7 @@ window.qaBone=(()=>{
    }
    enemyClock=eventClock=enemyEnergy=enemyGoldClock=0;tick(last+25);STOP();
    events=af285Fx.filter(f=>f.k==='bone_wall'&&f.card===ID).map(f=>[f.id,f.x0,f.lane,f.team,f.t0]);
-   return {t:elapsed,graves,marks,events,members:G.map(u=>[u.uid,u.hp,u.x,u.lane,u.atk,units.includes(u),!!u._af285DeathDone,u._afHits||0,!!u._af321?.P?.m16Pose]),target:[near.hp,near.x,near.lane,other.hp],portal:[allySharedHP,enemySharedHP],err:window.__afLastDrawError||null};
+   return {t:elapsed,graves,marks,events,members:G.map(u=>[u.uid,u.hp,u.x,u.lane,u.atk,units.includes(u),!!u._af285DeathDone,u._afHits||0,u._af321?.P?.bulkGrip||null]),target:[near.hp,near.x,near.lane,other.hp],portal:[allySharedHP,enemySharedHP],err:window.__afLastDrawError||null};
   },
   jpg(){return document.querySelector('canvas').toDataURL('image/webp',.86);}
  };
