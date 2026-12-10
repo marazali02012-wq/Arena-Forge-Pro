@@ -1,0 +1,98 @@
+{
+  "740-ally-1": {
+    "framesCompared": 110,
+    "visibleFrames": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "stockFrames": 0,
+    "launch": 11.36,
+    "impact": 11.72,
+    "realHpLoss": 12,
+    "slowSeconds": 2.8,
+    "launchGapCSS": 0.0,
+    "drawHandSeparationCSS": [
+      29.46063084469459,
+      15.995022324554569
+    ]
+  },
+  "740-enemy-1": {
+    "framesCompared": 110,
+    "visibleFrames": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "stockFrames": 0,
+    "launch": 11.36,
+    "impact": 11.72,
+    "realHpLoss": 12,
+    "slowSeconds": 2.8,
+    "launchGapCSS": 0.0,
+    "drawHandSeparationCSS": [
+      29.46063085891762,
+      15.995021471879806
+    ]
+  },
+  "800-ally-1": {
+    "framesCompared": 110,
+    "visibleFrames": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "stockFrames": 0,
+    "launch": 11.36,
+    "impact": 11.72,
+    "realHpLoss": 12,
+    "slowSeconds": 2.8,
+    "launchGapCSS": 0.0,
+    "drawHandSeparationCSS": [
+      29.460629328047997,
+      15.995021736056167
+    ]
+  },
+  "800-enemy-1": {
+    "framesCompared": 110,
+    "visibleFrames": [
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41
+    ],
+    "stockFrames": 0,
+    "launch": 11.36,
+    "impact": 11.72,
+    "realHpLoss": 12,
+    "slowSeconds": 2.8,
+    "launchGapCSS": 0.0,
+    "drawHandSeparationCSS": [
+      29.460630895703414,
+      15.995020188587317
+    ]
+  }
+}
