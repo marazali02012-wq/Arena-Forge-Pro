@@ -1,0 +1,369 @@
+{
+  "stock_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "candidate_sha256": "73a997fb1a114324790cf45c6dbc6a55eb4bb1772a602bd4683f81e679abd07b",
+  "tested_instrumented_sha256": "35888a184ff02d45ea84aff882ed78d38038e424e5313e4a2b274b32d5dddfd9",
+  "kind": "stock",
+  "rotation": 1,
+  "rows": [
+    {
+      "width": 740,
+      "mode": "dark",
+      "boot": {
+        "builds": [
+          "boss.ancient_giant",
+          "boss.death_lord",
+          "boss.forest_guardian",
+          "boss.infernal_behemoth",
+          "boss.shadow_stalker",
+          "boss.lava_dragon",
+          "boss.storm_dragon",
+          "boss.venom_hydra",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "playing": false
+      },
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_ucurum_ejderi",
+        "playing": true,
+        "startClock": 0
+      },
+      "prep": {
+        "assetRequested": false,
+        "assetReady": false,
+        "exists": true,
+        "normalized": false,
+        "rig": false,
+        "building": false,
+        "failed": false,
+        "full": [
+          "boss.ancient_giant",
+          "boss.death_lord",
+          "boss.forest_guardian",
+          "boss.infernal_behemoth",
+          "boss.shadow_stalker",
+          "boss.lava_dragon",
+          "boss.storm_dragon",
+          "boss.venom_hydra",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "elapsed": 0.6627000000001392
+      },
+      "first": {
+        "key": "afp263:boss_ucurum_ejderi",
+        "ok": false,
+        "textured": false,
+        "images": 0,
+        "authoredIdleCalls": 0,
+        "rig": false,
+        "kind": null,
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 618.6400000000001,
+        "y": 100.68822916666666,
+        "px": 0,
+        "lane": 0,
+        "hp": 118,
+        "norm": false,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.060900000000295,
+        "dispatchMs": 45188.39999999991,
+        "outerSourceCalls": 1,
+        "outerVisual": true,
+        "outerStack": [
+          "at afPartDraw (http://127.0.0.1:43707/:11839:7)",
+          "at Object.draw2D (http://127.0.0.1:43707/:11917:12)",
+          "at drawHero (http://127.0.0.1:43707/:17957:198)"
+        ],
+        "outerKind": "golem"
+      },
+      "canvas_sha256": "957ad60c0a1709afa7b72932b185157c834ec3bb3e0dd2c6a53e2f3ff02105d8",
+      "actions": [
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 34705,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 33780,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 33780,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 33224,
+          "allyPortalHP": 38523
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 31002,
+          "allyPortalHP": 35283
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 29336,
+          "allyPortalHP": 33987
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 28040,
+          "allyPortalHP": 33987
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 27392,
+          "allyPortalHP": 33987
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 26559,
+          "allyPortalHP": 33987
+        }
+      ],
+      "spawn": {
+        "engineTime": 45.0109000000003,
+        "key": "afp263:boss_ucurum_ejderi",
+        "portalHP": 24893,
+        "lane": 0,
+        "hp": 118,
+        "atk": 15,
+        "speed": -0.0775,
+        "period": 1.35,
+        "camera": "duel"
+      },
+      "first_correct": {
+        "key": "afp263:boss_ucurum_ejderi",
+        "ok": true,
+        "textured": true,
+        "images": 1,
+        "authoredIdleCalls": 1,
+        "rig": false,
+        "kind": null,
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 618.6400000000001,
+        "y": 101.66022916666667,
+        "px": 96.96959999999999,
+        "lane": 0,
+        "hp": 118,
+        "norm": true,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.144200000000296,
+        "dispatchMs": 45299.59999999986
+      },
+      "fallback_before_correct_frames": 1,
+      "delay_to_correct_ms": 111.2,
+      "correct_canvas_sha256": "517d6ba1588a93759c363cfeee5d18882c2651e61917b2617ce684116977a2bf",
+      "first_rig_atlas_sha256": null,
+      "hud_sha256": "f59e67df0882e111ca2969bc655912025bef08aeeb27beb4c0fa671a4ac66f3d",
+      "page_errors": [],
+      "spawn_trigger": "scheduled",
+      "first_frame_green": false
+    },
+    {
+      "width": 800,
+      "mode": "dark",
+      "boot": {
+        "builds": [
+          "boss.ancient_giant",
+          "boss.death_lord",
+          "boss.forest_guardian",
+          "boss.infernal_behemoth",
+          "boss.shadow_stalker",
+          "boss.lava_dragon",
+          "boss.storm_dragon",
+          "boss.venom_hydra",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "playing": false
+      },
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_ucurum_ejderi",
+        "playing": true,
+        "startClock": 0
+      },
+      "prep": {
+        "assetRequested": false,
+        "assetReady": false,
+        "exists": true,
+        "normalized": false,
+        "rig": false,
+        "building": false,
+        "failed": false,
+        "full": [
+          "boss.ancient_giant",
+          "boss.death_lord",
+          "boss.forest_guardian",
+          "boss.infernal_behemoth",
+          "boss.shadow_stalker",
+          "boss.lava_dragon",
+          "boss.storm_dragon",
+          "boss.venom_hydra",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "elapsed": 0.6713000000000934
+      },
+      "first": {
+        "key": "afp263:boss_ucurum_ejderi",
+        "ok": false,
+        "textured": false,
+        "images": 0,
+        "authoredIdleCalls": 0,
+        "rig": false,
+        "kind": null,
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 668.8000000000001,
+        "y": 100.68822916666666,
+        "px": 0,
+        "lane": 0,
+        "hp": 118,
+        "norm": false,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.01950000000017,
+        "dispatchMs": 45147.19999999995,
+        "outerSourceCalls": 1,
+        "outerVisual": true,
+        "outerStack": [
+          "at afPartDraw (http://127.0.0.1:43707/:11839:7)",
+          "at Object.draw2D (http://127.0.0.1:43707/:11917:12)",
+          "at drawHero (http://127.0.0.1:43707/:17957:198)"
+        ],
+        "outerKind": "golem"
+      },
+      "canvas_sha256": "a317a3200d8625eb035fa3d13131584e14f766de2079fb45fe9ece3d7b12c003",
+      "actions": [
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 35931
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 32043
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 31395
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 31395
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 31395
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 36347,
+          "allyPortalHP": 31395
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 31647,
+          "allyPortalHP": 31395
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 27070,
+          "allyPortalHP": 31395
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 25319,
+          "allyPortalHP": 31395
+        }
+      ],
+      "spawn": {
+        "engineTime": 45.002800000000164,
+        "key": "afp263:boss_ucurum_ejderi",
+        "portalHP": 22862,
+        "lane": 0,
+        "hp": 118,
+        "atk": 15,
+        "speed": -0.0775,
+        "period": 1.35,
+        "camera": "duel"
+      },
+      "first_correct": {
+        "key": "afp263:boss_ucurum_ejderi",
+        "ok": true,
+        "textured": true,
+        "images": 1,
+        "authoredIdleCalls": 1,
+        "rig": false,
+        "kind": null,
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 668.8000000000001,
+        "y": 101.66022916666667,
+        "px": 96.96959999999999,
+        "lane": 0,
+        "hp": 118,
+        "norm": true,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.06950000000017,
+        "dispatchMs": 45227.30000000005
+      },
+      "fallback_before_correct_frames": 1,
+      "delay_to_correct_ms": 80.1,
+      "correct_canvas_sha256": "6e42d807f9a6834302a28fda599441dc6e0c0fe9989a5fe1ce840a238ed11857",
+      "first_rig_atlas_sha256": null,
+      "hud_sha256": "d5db721c016e22f984f2cb6e71042df9b1996cad4b374db2197ae197cdd60d30",
+      "page_errors": [],
+      "spawn_trigger": "scheduled",
+      "first_frame_green": false
+    }
+  ],
+  "complete": true,
+  "browser": "142.0.7444.59",
+  "green": false
+}
