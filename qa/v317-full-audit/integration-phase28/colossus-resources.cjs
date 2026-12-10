@@ -2,7 +2,7 @@
 // QA prototype: extract resource rules from the pinned private HTML, isolate one VM state per player.
 // Not a sandbox for arbitrary source, not a combat engine, not a production authorization layer.
 const fs=require('node:fs'), vm=require('node:vm'), crypto=require('node:crypto'), a=require('node:assert/strict');
-const PIN='af196cb3808279c67ee2fc7ecacfeb3ed66e47580180dd2af197fa2dcd234832';
+const PIN='6857567ac26df82a1c6f702b8430fa7173b737277eb9ee34a62a05185966dc1c';
 function loadRules(path){
  const raw=fs.readFileSync(path);a.equal(crypto.createHash('sha256').update(raw).digest('hex'),PIN);
  const s=raw.toString('utf8');
