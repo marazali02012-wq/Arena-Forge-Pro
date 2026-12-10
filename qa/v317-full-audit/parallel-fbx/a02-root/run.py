@@ -23,6 +23,7 @@ class H(BaseHTTPRequestHandler):
   except BrokenPipeError:pass
 sv=ThreadingHTTPServer(('127.0.0.1',0),H);Thread(target=sv.serve_forever,daemon=True).start();url=f'http://127.0.0.1:{sv.server_port}/'
 res={'sha':hashlib.sha256(src).hexdigest(),'rows':{}}
+assert res['sha']==os.environ.get('A02_SHA','c5c6bc98499926379536bb054fef7d755637fdf150f8ad5eae96e6d9accafd49')
 with sync_playwright() as pw:
  b=pw.chromium.launch(executable_path=os.environ['CHROMIUM'],args=['--no-sandbox','--disable-dev-shm-usage'])
  for w in ((740,) if os.getenv('QA_QUICK') else (740,800)):
@@ -42,7 +43,7 @@ with sync_playwright() as pw:
      p.evaluate('a=>qaRoot.setup(...a)',[team,lane,scenario])
      rows,pics=p.evaluate('''()=>{const rows=[],pic={};for(let j=0;j<76;j++){
        const r=qaRoot.step();rows.push(r);
-       if(r.marks.some(x=>x.from===4)&&!pic.impact)pic.impact=qaRoot.jpg();
+       if(r.marks.some(x=>x.from===4&&x.frame>=7)&&!pic.impact)pic.impact=qaRoot.jpg();
        if(r.marks.some(x=>x.from===0)&&!pic.cast)pic.cast=qaRoot.jpg();
      }return [rows,pic];}''')
      assert not errors and not any(r['err'] for r in rows),(key,errors)

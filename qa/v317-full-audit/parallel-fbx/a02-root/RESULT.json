@@ -1,0 +1,203 @@
+{
+  "before_sha": "c5c6bc98499926379536bb054fef7d755637fdf150f8ad5eae96e6d9accafd49",
+  "candidate_sha": "26f383f5919e4ab15811f934289704eb5fa7ec64f4e392f6e2ec52b61fd745fc",
+  "checks": 48,
+  "exact_mechanical_ticks": 3648,
+  "foreign_attachment_before": 288,
+  "foreign_attachment_after": 0,
+  "bound_body_pose_ticks": 2016,
+  "samples": [
+    {
+      "case": "740-ally-0-overlap",
+      "tick": 36,
+      "old_uid": 710,
+      "new_uid": 702,
+      "old_position_css": [
+        375.5944,
+        101.23794916666667,
+        47.1744
+      ],
+      "new_position_css": [
+        375.5944,
+        101.23794916666667,
+        42.045696
+      ]
+    },
+    {
+      "case": "740-ally-1-overlap",
+      "tick": 36,
+      "old_uid": 710,
+      "new_uid": 702,
+      "old_position_css": [
+        375.5944,
+        152.4944075,
+        49.14
+      ],
+      "new_position_css": [
+        375.5944,
+        152.4944075,
+        43.7976
+      ]
+    },
+    {
+      "case": "740-ally-2-overlap",
+      "tick": 36,
+      "old_uid": 710,
+      "new_uid": 702,
+      "old_position_css": [
+        375.5944,
+        203.75086583333328,
+        51.1056
+      ],
+      "new_position_css": [
+        375.5944,
+        203.75086583333328,
+        45.549504000000006
+      ]
+    },
+    {
+      "case": "740-enemy-0-overlap",
+      "tick": 36,
+      "old_uid": 710,
+      "new_uid": 702,
+      "old_position_css": [
+        364.4056,
+        101.21850916666666,
+        47.1744
+      ],
+      "new_position_css": [
+        364.4056,
+        93.6846548135229,
+        42.045696
+      ]
+    },
+    {
+      "case": "740-enemy-1-overlap",
+      "tick": 36,
+      "old_uid": 710,
+      "new_uid": 702,
+      "old_position_css": [
+        364.4056,
+        152.47496750000002,
+        49.14
+      ],
+      "new_position_css": [
+        364.4056,
+        160.0088218531438,
+        43.7976
+      ]
+    },
+    {
+      "case": "740-enemy-2-overlap",
+      "tick": 36,
+      "old_uid": 710,
+      "new_uid": 702,
+      "old_position_css": [
+        364.4056,
+        203.7314258333333,
+        51.1056
+      ],
+      "new_position_css": [
+        364.4056,
+        211.26528018647707,
+        45.549504000000006
+      ]
+    },
+    {
+      "case": "800-ally-0-overlap",
+      "tick": 36,
+      "old_uid": 710,
+      "new_uid": 702,
+      "old_position_css": [
+        406.048,
+        101.23794916666667,
+        47.1744
+      ],
+      "new_position_css": [
+        406.048,
+        101.23794916666667,
+        42.045696
+      ]
+    },
+    {
+      "case": "800-ally-1-overlap",
+      "tick": 36,
+      "old_uid": 710,
+      "new_uid": 702,
+      "old_position_css": [
+        406.048,
+        152.4944075,
+        49.14
+      ],
+      "new_position_css": [
+        406.048,
+        152.4944075,
+        43.7976
+      ]
+    },
+    {
+      "case": "800-ally-2-overlap",
+      "tick": 36,
+      "old_uid": 710,
+      "new_uid": 702,
+      "old_position_css": [
+        406.048,
+        203.75086583333328,
+        51.1056
+      ],
+      "new_position_css": [
+        406.048,
+        203.75086583333328,
+        45.549504000000006
+      ]
+    },
+    {
+      "case": "800-enemy-0-overlap",
+      "tick": 36,
+      "old_uid": 710,
+      "new_uid": 702,
+      "old_position_css": [
+        393.952,
+        101.21850916666666,
+        47.1744
+      ],
+      "new_position_css": [
+        393.952,
+        93.6846548135229,
+        42.045696
+      ]
+    },
+    {
+      "case": "800-enemy-1-overlap",
+      "tick": 36,
+      "old_uid": 710,
+      "new_uid": 702,
+      "old_position_css": [
+        393.952,
+        152.47496750000002,
+        49.14
+      ],
+      "new_position_css": [
+        393.952,
+        160.0088218531438,
+        43.7976
+      ]
+    },
+    {
+      "case": "800-enemy-2-overlap",
+      "tick": 36,
+      "old_uid": 710,
+      "new_uid": 702,
+      "old_position_css": [
+        393.952,
+        203.7314258333333,
+        51.1056
+      ],
+      "new_position_css": [
+        393.952,
+        211.26528018647707,
+        45.549504000000006
+      ]
+    }
+  ]
+}
