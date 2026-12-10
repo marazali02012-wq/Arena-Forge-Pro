@@ -1,0 +1,82 @@
+{
+  "sha": [
+    "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+    "d42ea2bea6b5dd7fb89d1d5d45f06c26b1ce6dc722fe0909308c51d8363335bf"
+  ],
+  "cases": {
+    "740": {
+      "pauseStep": 34,
+      "fightPauseStep": 34,
+      "breakout": {
+        "groundedDriftCSS": 5.0234473633281596e-05,
+        "footLiftCounts": [
+          4,
+          4
+        ],
+        "framesBothLifted": 0
+      },
+      "historicGateOff": {
+        "groundedDriftCSS": 4.369151255205907,
+        "footLiftCounts": [
+          0,
+          0
+        ],
+        "framesBothLifted": 0
+      },
+      "normalContacts": [
+        [
+          42,
+          11.719999999999963,
+          1,
+          0
+        ],
+        [
+          78,
+          13.159999999999933,
+          2,
+          0
+        ]
+      ],
+      "firstContactWindowMaxSmallestStepDisplacement": 5.271918951166299e-06,
+      "firstContactWindowMaxLungeRig": 0,
+      "pairedRows": 162
+    },
+    "800": {
+      "pauseStep": 34,
+      "fightPauseStep": 34,
+      "breakout": {
+        "groundedDriftCSS": 0.0074520086893699045,
+        "footLiftCounts": [
+          5,
+          3
+        ],
+        "framesBothLifted": 0
+      },
+      "historicGateOff": {
+        "groundedDriftCSS": 5.981521906234548,
+        "footLiftCounts": [
+          1,
+          0
+        ],
+        "framesBothLifted": 0
+      },
+      "normalContacts": [
+        [
+          42,
+          11.719999999999963,
+          1,
+          0.014608752606912733
+        ],
+        [
+          78,
+          13.159999999999933,
+          2,
+          0.014608752606912733
+        ]
+      ],
+      "firstContactWindowMaxSmallestStepDisplacement": 7.951090879032563e-06,
+      "firstContactWindowMaxLungeRig": 0.014608752606912733,
+      "pairedRows": 162
+    }
+  }
+}
