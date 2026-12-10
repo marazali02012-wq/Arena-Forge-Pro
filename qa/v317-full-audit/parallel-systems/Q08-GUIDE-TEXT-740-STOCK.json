@@ -1,0 +1,221 @@
+{
+  "sha256": "556fbd30d24e5ad427c405631aba9fd501e20313dc3f6789dc5d3d63104ed269",
+  "rows": [
+    {
+      "boot": {
+        "installed": true,
+        "hiddenGate": false
+      },
+      "readback": {
+        "guide": {
+          "step": 1,
+          "done": false,
+          "skip": [],
+          "ok": [],
+          "bonus": false
+        },
+        "raid": {
+          "level": 1,
+          "darkWins": 3
+        },
+        "coins": 575,
+        "cups": 390,
+        "chests": 1,
+        "ledger": {
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "tokens": 0,
+          "streak": 0,
+          "best": 0,
+          "history": [
+            {
+              "at": 1796884738522,
+              "result": "loss",
+              "stage": 1,
+              "tokens": 0,
+              "bonus": 0
+            }
+          ],
+          "lastResult": "loss",
+          "lastStage": 1,
+          "lastTokens": 0,
+          "definition": {
+            "name": "G\u00f6lge M\u00fchr\u00fc",
+            "icon": "\ud83c\udf11",
+            "win": 1,
+            "rule": "G\u00f6lge Yolu a\u015famas\u0131 ba\u015f\u0131na +1 G\u00f6lge M\u00fchr\u00fc; 3 a\u015famal\u0131 yol tamamlan\u0131nca +5 m\u00fch\u00fcr.",
+            "secretClearBonus": 5
+          }
+        }
+      },
+      "native_result": {
+        "v": "loss",
+        "mode": "duel",
+        "resultMode": "",
+        "kind": "secret",
+        "sec": 34,
+        "gain": {
+          "cups": -10,
+          "credits": 325,
+          "tp": 0,
+          "dust": 0,
+          "levels": 0
+        },
+        "stats": {
+          "deployed": 0,
+          "kills": 0,
+          "damage": 0,
+          "towerDamage": 0,
+          "portalTaken": 39819,
+          "spells": 0,
+          "lost": 0
+        }
+      },
+      "width": 740,
+      "goal": "stock",
+      "before": {
+        "guide": {
+          "step": 0,
+          "done": false,
+          "skip": [],
+          "ok": [],
+          "bonus": false
+        },
+        "raid": {
+          "level": 1,
+          "darkWins": 3
+        },
+        "coins": 250,
+        "cups": 400,
+        "chests": 0,
+        "ledger": {
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 0,
+          "streak": 0,
+          "best": 0,
+          "history": [],
+          "definition": {
+            "name": "G\u00f6lge M\u00fchr\u00fc",
+            "icon": "\ud83c\udf11",
+            "win": 1,
+            "rule": "G\u00f6lge Yolu a\u015famas\u0131 ba\u015f\u0131na +1 G\u00f6lge M\u00fchr\u00fc; 3 a\u015famal\u0131 yol tamamlan\u0131nca +5 m\u00fch\u00fcr.",
+            "secretClearBonus": 5
+          }
+        }
+      },
+      "settled": {
+        "guide": {
+          "step": 1,
+          "done": false,
+          "skip": [],
+          "ok": [],
+          "bonus": false
+        },
+        "raid": {
+          "level": 1,
+          "darkWins": 3
+        },
+        "coins": 575,
+        "cups": 390,
+        "chests": 1,
+        "ledger": {
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "tokens": 0,
+          "streak": 0,
+          "best": 0,
+          "history": [
+            {
+              "at": 1796884738522,
+              "result": "loss",
+              "stage": 1,
+              "tokens": 0,
+              "bonus": 0
+            }
+          ],
+          "lastResult": "loss",
+          "lastStage": 1,
+          "lastTokens": 0,
+          "definition": {
+            "name": "G\u00f6lge M\u00fchr\u00fc",
+            "icon": "\ud83c\udf11",
+            "win": 1,
+            "rule": "G\u00f6lge Yolu a\u015famas\u0131 ba\u015f\u0131na +1 G\u00f6lge M\u00fchr\u00fc; 3 a\u015famal\u0131 yol tamamlan\u0131nca +5 m\u00fch\u00fcr.",
+            "secretClearBonus": 5
+          }
+        }
+      },
+      "after": {
+        "guide": {
+          "step": 1,
+          "done": false,
+          "skip": [],
+          "ok": [],
+          "bonus": false
+        },
+        "raid": {
+          "level": 1,
+          "darkWins": 3
+        },
+        "coins": 575,
+        "cups": 390,
+        "chests": 1,
+        "ledger": {
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "tokens": 0,
+          "streak": 0,
+          "best": 0,
+          "history": [
+            {
+              "at": 1796884738522,
+              "result": "loss",
+              "stage": 1,
+              "tokens": 0,
+              "bonus": 0
+            }
+          ],
+          "lastResult": "loss",
+          "lastStage": 1,
+          "lastTokens": 0,
+          "definition": {
+            "name": "G\u00f6lge M\u00fchr\u00fc",
+            "icon": "\ud83c\udf11",
+            "win": 1,
+            "rule": "G\u00f6lge Yolu a\u015famas\u0131 ba\u015f\u0131na +1 G\u00f6lge M\u00fchr\u00fc; 3 a\u015famal\u0131 yol tamamlan\u0131nca +5 m\u00fch\u00fcr.",
+            "secretClearBonus": 5
+          }
+        }
+      },
+      "state": {
+        "guide_display": "none",
+        "guide_text": "1/4 \u00b7 SANDIK A\u00c7ADIMI ATLAKAPATAna ekrana d\u00f6n (DEVAM, GER\u0130 ya da \u2715); sand\u0131klara oradan girece\u011fiz.",
+        "overlap": 0,
+        "center_hits_button": true,
+        "btn": [
+          275.8873596191406,
+          305.292236328125,
+          187.46014404296875,
+          42.0828857421875
+        ],
+        "guide": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "restored": {
+        "visible": true,
+        "text": "1/4 \u00b7 SANDIK A\u00c7ADIMI ATLAKAPATPortal\u0131 y\u0131kt\u0131n, ilk zaferin! \u0130lk sand\u0131\u011f\u0131n haz\u0131r: SANDIKLAR'a gir ve a\u00e7.",
+        "gate": false
+      },
+      "errors": []
+    }
+  ]
+}
