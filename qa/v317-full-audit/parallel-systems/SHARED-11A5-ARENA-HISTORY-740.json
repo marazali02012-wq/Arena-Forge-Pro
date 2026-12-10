@@ -1,0 +1,240 @@
+{
+  "sha256": "11a5f25f1a96384e813a81fbe46281ae457ce90c9e7fa6f3dfdaef1253968e62",
+  "rows": [
+    {
+      "width": 740,
+      "before": {
+        "timeline": [],
+        "stats": {
+          "wins": 0,
+          "losses": 0
+        },
+        "raid": {
+          "wins": 0
+        },
+        "coins": 250,
+        "cups": 0,
+        "chests": 0,
+        "ledger": {
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 0,
+          "streak": 0,
+          "best": 0,
+          "history": [],
+          "definition": {
+            "name": "Arena Armas\u0131",
+            "icon": "\ud83c\udfc6",
+            "win": 2,
+            "rule": "Dereceli zafer ba\u015f\u0131na +2 Arena Armas\u0131; 5 zaferde +4 arma.",
+            "milestone": 5,
+            "bonus": 4
+          }
+        }
+      },
+      "after": {
+        "timeline": [
+          {
+            "t": 1796885252164,
+            "mode": "arena",
+            "res": "W",
+            "sec": 27,
+            "cups": 25,
+            "mvp": "af37_zehirci",
+            "kills": 4,
+            "portals": 1,
+            "lost": 0,
+            "ot": false,
+            "cmd": "ruul",
+            "enemy": "terrin",
+            "floor": null
+          }
+        ],
+        "stats": {
+          "wins": 1,
+          "losses": 0
+        },
+        "raid": {
+          "wins": 1
+        },
+        "coins": 525,
+        "cups": 25,
+        "chests": 1,
+        "ledger": {
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 2,
+          "streak": 1,
+          "best": 1,
+          "history": [
+            {
+              "at": 1796885252255,
+              "result": "win",
+              "stage": 1,
+              "tokens": 2,
+              "bonus": 0
+            }
+          ],
+          "lastResult": "win",
+          "lastStage": 1,
+          "lastTokens": 2,
+          "definition": {
+            "name": "Arena Armas\u0131",
+            "icon": "\ud83c\udfc6",
+            "win": 2,
+            "rule": "Dereceli zafer ba\u015f\u0131na +2 Arena Armas\u0131; 5 zaferde +4 arma.",
+            "milestone": 5,
+            "bonus": 4
+          }
+        }
+      },
+      "reopen": [
+        {
+          "timeline": [
+            {
+              "t": 1796885252164,
+              "mode": "arena",
+              "res": "W",
+              "sec": 27,
+              "cups": 25,
+              "mvp": "af37_zehirci",
+              "kills": 4,
+              "portals": 1,
+              "lost": 0,
+              "ot": false,
+              "cmd": "ruul",
+              "enemy": "terrin",
+              "floor": null
+            }
+          ],
+          "stats": {
+            "wins": 1,
+            "losses": 0
+          },
+          "raid": {
+            "wins": 1
+          },
+          "coins": 525,
+          "cups": 25,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 2,
+            "streak": 1,
+            "best": 1,
+            "history": [
+              {
+                "at": 1796885252255,
+                "result": "win",
+                "stage": 1,
+                "tokens": 2,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 1,
+            "lastTokens": 2,
+            "definition": {
+              "name": "Arena Armas\u0131",
+              "icon": "\ud83c\udfc6",
+              "win": 2,
+              "rule": "Dereceli zafer ba\u015f\u0131na +2 Arena Armas\u0131; 5 zaferde +4 arma.",
+              "milestone": 5,
+              "bonus": 4
+            }
+          }
+        },
+        {
+          "timeline": [
+            {
+              "t": 1796885252164,
+              "mode": "arena",
+              "res": "W",
+              "sec": 27,
+              "cups": 25,
+              "mvp": "af37_zehirci",
+              "kills": 4,
+              "portals": 1,
+              "lost": 0,
+              "ot": false,
+              "cmd": "ruul",
+              "enemy": "terrin",
+              "floor": null
+            }
+          ],
+          "stats": {
+            "wins": 1,
+            "losses": 0
+          },
+          "raid": {
+            "wins": 1
+          },
+          "coins": 525,
+          "cups": 25,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 2,
+            "streak": 1,
+            "best": 1,
+            "history": [
+              {
+                "at": 1796885252255,
+                "result": "win",
+                "stage": 1,
+                "tokens": 2,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 1,
+            "lastTokens": 2,
+            "definition": {
+              "name": "Arena Armas\u0131",
+              "icon": "\ud83c\udfc6",
+              "win": 2,
+              "rule": "Dereceli zafer ba\u015f\u0131na +2 Arena Armas\u0131; 5 zaferde +4 arma.",
+              "milestone": 5,
+              "bonus": 4
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "v": "win",
+          "mode": "arena",
+          "resultMode": "",
+          "kind": "ranked",
+          "sec": 27,
+          "gain": {
+            "cups": 25,
+            "credits": 275,
+            "tp": 100,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 7,
+            "kills": 4,
+            "damage": 411,
+            "towerDamage": 39819,
+            "portalTaken": 24157,
+            "spells": 0,
+            "lost": 0
+          }
+        }
+      ],
+      "errors": [],
+      "drags": 7,
+      "spawn_seen": false,
+      "attack_visible": false
+    }
+  ]
+}
