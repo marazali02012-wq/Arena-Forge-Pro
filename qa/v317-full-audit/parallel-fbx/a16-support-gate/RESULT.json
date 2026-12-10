@@ -1,0 +1,967 @@
+{
+  "sha": "0685df29a213725cb26119a350a96996b7fbd88c83ba122a91f3dd05784b6b29",
+  "cases": 48,
+  "ticks": 8448,
+  "result": {
+    "740-ally-L0-priority": {
+      "heal_delta": {
+        "702": 100,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        702
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-ally-L0-wind-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 28,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        703
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        703
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-ally-L0-cast-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-ally-L0-none": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [],
+      "cast_ids": [],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-ally-L1-priority": {
+      "heal_delta": {
+        "702": 100,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        702
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-ally-L1-wind-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 28,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        703
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        703
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-ally-L1-cast-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-ally-L1-none": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [],
+      "cast_ids": [],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-ally-L2-priority": {
+      "heal_delta": {
+        "702": 100,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        702
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-ally-L2-wind-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 28,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        703
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        703
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-ally-L2-cast-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-ally-L2-none": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [],
+      "cast_ids": [],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-enemy-L0-priority": {
+      "heal_delta": {
+        "702": 100,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        702
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-enemy-L0-wind-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 28,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        703
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        703
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-enemy-L0-cast-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-enemy-L0-none": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [],
+      "cast_ids": [],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-enemy-L1-priority": {
+      "heal_delta": {
+        "702": 100,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        702
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-enemy-L1-wind-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 28,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        703
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        703
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-enemy-L1-cast-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-enemy-L1-none": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [],
+      "cast_ids": [],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-enemy-L2-priority": {
+      "heal_delta": {
+        "702": 100,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        702
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-enemy-L2-wind-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 28,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        703
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        703
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-enemy-L2-cast-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "740-enemy-L2-none": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [],
+      "cast_ids": [],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-ally-L0-priority": {
+      "heal_delta": {
+        "702": 100,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        702
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-ally-L0-wind-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 28,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        703
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        703
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-ally-L0-cast-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-ally-L0-none": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [],
+      "cast_ids": [],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-ally-L1-priority": {
+      "heal_delta": {
+        "702": 100,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        702
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-ally-L1-wind-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 28,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        703
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        703
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-ally-L1-cast-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-ally-L1-none": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [],
+      "cast_ids": [],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-ally-L2-priority": {
+      "heal_delta": {
+        "702": 100,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        702
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-ally-L2-wind-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 28,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        703
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        703
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-ally-L2-cast-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-ally-L2-none": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [],
+      "cast_ids": [],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-enemy-L0-priority": {
+      "heal_delta": {
+        "702": 100,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        702
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-enemy-L0-wind-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 28,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        703
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        703
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-enemy-L0-cast-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-enemy-L0-none": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [],
+      "cast_ids": [],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-enemy-L1-priority": {
+      "heal_delta": {
+        "702": 100,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        702
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-enemy-L1-wind-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 28,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        703
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        703
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-enemy-L1-cast-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-enemy-L1-none": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [],
+      "cast_ids": [],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-enemy-L2-priority": {
+      "heal_delta": {
+        "702": 100,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        702
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-enemy-L2-wind-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 28,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [
+        703
+      ],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        703
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-enemy-L2-cast-depart": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [
+        702
+      ],
+      "cast_ids": [
+        702
+      ],
+      "source_modes": [
+        "2d"
+      ]
+    },
+    "800-enemy-L2-none": {
+      "heal_delta": {
+        "702": 0,
+        "703": 0,
+        "704": 0,
+        "705": 0,
+        "706": 0,
+        "707": 0
+      },
+      "vines": [],
+      "wind_ids": [],
+      "cast_ids": [],
+      "source_modes": [
+        "2d"
+      ]
+    }
+  }
+}

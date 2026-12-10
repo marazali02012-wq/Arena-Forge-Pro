@@ -8,7 +8,7 @@ root=Path(__file__).parent;sha=sys.argv[2];src=Path(sys.argv[1]).read_bytes();as
 out=Path(sys.argv[3]);out.mkdir(exist_ok=True)
 m=b'})();\n\n\n\n</script>\n<script id="v246HeroicHomeLayout">'
 assert src.count(m)==1
-doc=src.replace(m,(root/'fixture.js').read_bytes()+m)
+doc=src.replace(m,(root/'battle-fixture.js').read_bytes()+m)
 drawhook=b"  af285PoseEnv(u,env);const M=AF321.pose(poseK,st,env);"
 grave=b'    af311DrawGrave(f,x,y,alpha);'
 assert doc.count(drawhook)==doc.count(grave)==1
