@@ -4,6 +4,7 @@
 
 | Yama | Doğrulanmış commit | Kalan koşul |
 |---|---|---|
+| M06 Bulut Dalgıcı: isabetli dalışın iniş animasyonu | [323e721](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/323e721afe7c6bc54213770d1c1d5953ca8c46e8) | Birleşik aday, tam maç ve fiziksel Android/WebGL |
 | M01 orta koridor: aynı komutlarda konum farkı | [63f44aa](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/63f44aaa55b5a5fa2be5197ff7bd85c568cf5601) | Birleşik aday regresyonu; eski 88/89 HP ayrı açık |
 | M01 V3: yalnız ayak basışı | [fea829e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fea829ee0c32be5ada62b46368e1251e7a59c828) | Gövde örtüşmesi ve tam M01 görsel kabulü ayrı açık; M02 yetkisi yok |
 | P0 orta koridor: dost engel yüzünden vuramayan yakın dövüşçü | [e815784](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e815784246e2691dadc0520e9e996b8ac2658f03) | Tam maç ve yeni birleşik aday regresyonu |
@@ -52,6 +53,13 @@
 **Görev devri:** 1, 2, 3 ve 6 numaralı işlerin eski ajan oturumu yeni oturumda görünmedi; yeni ajanlar önceki dalı ve aynı kanıtı devraldı. 4 ve 5 mevcut görevde kaldı. Kayıt dalı dışında birleştirme yapılmadı.
 
 ## Oyun yamaları ve birleşik adaylar
+
+### 323e721 · M06 Bulut Dalgıcı gerçek isabet inişi
+- **ENTEGRASYONA HAZIR** · İzole oyun yaması · Ajan 6 kaynak teşhisi, Dot yama/test · 2026-12-10T23:48:44Z · `dot/phase28-m06-landing`.
+- [`323e721afe7c6bc54213770d1c1d5953ca8c46e8`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/323e721afe7c6bc54213770d1c1d5953ca8c46e8) · `qa/v317-full-audit/phase28-m06/m06-confirmed-landing.py`.
+- Kaynak/geri dönüş `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday `ce02f6280bb76517dbbfcbba6e01b8cf24e2bc109ab77fee350fa19836690a8b`.
+- 740/800 gerçek masaüstü Canvas kontrollü savaş, iki takım ve üç koridor: 48 eşli senaryo, 2.112 adım, 12 pozitif isabetin her birinde 41–47 kareleri, 36 olumsuz kontrolde yeni kare yok. Hasar, hedef, konum ve mevcut görseller korunuyor; ortak sürüm, tam maç, fiziksel Android/WebGL açık.
+- Özel Drive yedeği doğrulandı; SHA-256 `8cf5e555989777d2a16a19c69f210ae57f5219d6513ec582508fa9db6cda641f`.
 
 ### 63f44aa · Orta koridor M01 konumunun tekrarlanabilirliği
 - **ENTEGRASYONA HAZIR** · İzole oyun yaması tarifi, ortak adayda değil · Ajan 3 · 2026-12-10 23:32:14 UTC.
