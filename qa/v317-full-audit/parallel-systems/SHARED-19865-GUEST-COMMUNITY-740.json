@@ -1,0 +1,44 @@
+{
+  "sha256": "19865bae4dbfaa2938ab7c476e9dae027c40a937164dc224d4afb28c1f81db29",
+  "rows": [
+    {
+      "width": 740,
+      "before": {
+        "credits": 250,
+        "cups": 0,
+        "opened": 0,
+        "history": 0,
+        "playing": false
+      },
+      "after": {
+        "credits": 250,
+        "cups": 0,
+        "opened": 0,
+        "history": 0,
+        "playing": false
+      },
+      "panels": {
+        "raid": {
+          "state": {
+            "guildId": null,
+            "season": null,
+            "activeTab": "raid",
+            "lhsState": null
+          },
+          "text": "ARENA FORGE PRO · TOPLULUK\nLONCA & ETKİNLİK MERKEZİ\n×\nLONCA\nLONCA DEV AVI\n28 GÜNLÜK SEZON\nKOLOSUS\nSON KAHRAMAN\n🔒 GİRİŞ GEREKLİ\nLonca ve ortak etkinlikler için önce oyundaki hesabına giriş yap.\nGİRİŞ YAP\nYENİDEN DENE"
+        },
+        "lhs": {
+          "state": {
+            "guildId": null,
+            "season": null,
+            "activeTab": "lhs",
+            "lhsState": null
+          },
+          "text": "ARENA FORGE PRO · TOPLULUK\nLONCA & ETKİNLİK MERKEZİ\n×\nLONCA\nLONCA DEV AVI\n28 GÜNLÜK SEZON\nKOLOSUS\nSON KAHRAMAN\nSEKİZLERİN SON SINAVI · 8 OYUNCU\n\nSekiz oyuncu tamamlanınca turnuva başlar. İlk tur 4 maç, yarı final 2 maç, final tek maçtır.\n\nTurnuva şu anda deneme aşamasında. Ödül dağıtımı kapalı.\n8 KİŞİLİK TURNUVA KUYRUĞUNA KATIL\n🔒 GİRİŞ GEREKLİ\nLonca ve ortak etkinlikler için önce oyundaki hesabına giriş yap.\nGİRİŞ YAP"
+        }
+      },
+      "errors": [],
+      "opened_sockets": []
+    }
+  ]
+}
