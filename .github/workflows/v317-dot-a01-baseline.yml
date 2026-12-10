@@ -4,7 +4,8 @@ on:
     branches: ['recovery/v317-full-audit']
     paths:
       - '.github/workflows/v317-dot-a01-baseline.yml'
-      - 'qa/v317-full-audit/dot-visual-a01/**'
+      - 'qa/v317-full-audit/dot-visual-a01/verify.py'
+      - 'qa/v317-full-audit/dot-visual-a01/fixture.js'
 permissions:
   actions: read
   contents: read
