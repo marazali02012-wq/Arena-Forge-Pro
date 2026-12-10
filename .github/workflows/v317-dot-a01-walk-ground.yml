@@ -1,0 +1,44 @@
+name: V317 Dot visual D01 A01 walk ground contact (not release)
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-dot-a01-walk-ground.yml','qa/v317-full-audit/dot-visual-a01/align-ground.py']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Recover exact isolated baseline
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p base evidence
+          gh run download 48434342590 -R "$GITHUB_REPOSITORY" -n v317-rarity-visual-source-not-release --dir base
+          python3 -m pip install playwright==1.56.0 Pillow==11.3.0
+          python3 -m playwright install --with-deps chromium
+          qa=qa/v317-full-audit/dot-visual-a01
+          python3 "$qa/make-idle-preview.py" base/index.html idle.html "$qa/gece-yirticisi-concept.webp"
+          python3 "$qa/patch-walk.py" idle.html previous.html "$qa/walk-atlas.webp" | tee evidence/previous-build.txt
+          python3 "$qa/align-ground.py" idle.html "$qa/walk-atlas.webp" walk-ground.webp | tee evidence/ground.json
+          python3 "$qa/patch-walk.py" idle.html walk.html walk-ground.webp --grounded | tee evidence/build.txt
+      - name: Compare identical two-width two-team three-lane combat
+        run: |
+          set -euo pipefail
+          qa=qa/v317-full-audit/dot-visual-a01
+          trap 'cp before/checks.json evidence/before.json 2>/dev/null || true; cp after/checks.json evidence/after.json 2>/dev/null || true; cp before/*failure.png after/*failure.png evidence/ 2>/dev/null || true' EXIT
+          python3 "$qa/verify.py" previous.html before ca384522330aff66b44e74b965ec28925d77dc82b61f1b88e7354ce2854f4fb6
+          python3 "$qa/verify.py" walk.html after
+          python3 "$qa/compare-walk.py" before after evidence | tee evidence/parity.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-dot-a01-walk-ground-a-b-no-release
+          path: evidence/
+          retention-days: 14

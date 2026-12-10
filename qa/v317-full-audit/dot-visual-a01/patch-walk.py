@@ -5,11 +5,13 @@ from io import BytesIO
 from pathlib import Path
 from PIL import Image
 import re,sys
-src,dst,asset=map(Path,sys.argv[1:])
+assert len(sys.argv) in (4,5) and (len(sys.argv)==4 or sys.argv[4]=='--grounded')
+src,dst,asset=map(Path,sys.argv[1:4])
+expect='5affd42ec2167c8c90b922a8a04c10f8d47f6c29c35816f22025636dc943841f' if len(sys.argv)==5 else 'a508c9789a1461e5c52cef358173833dbc4d0d28f2ef9bddd628bc664ba198c8'
 raw=src.read_bytes()
 assert sha256(raw).hexdigest()=='c0e10abd081d6f0bfa7c207926f531500586628f7cc113b9f564b0a4d19095d4' and not dst.exists()
 atlas=asset.read_bytes()
-assert sha256(atlas).hexdigest()=='a508c9789a1461e5c52cef358173833dbc4d0d28f2ef9bddd628bc664ba198c8'
+assert sha256(atlas).hexdigest()==expect
 im=Image.open(BytesIO(atlas)).convert('RGBA')
 assert im.size==(640,320)
 boxes=[im.crop((x,y,x+160,y+160)).getbbox() for y in (0,160) for x in (0,160,320,480)]
