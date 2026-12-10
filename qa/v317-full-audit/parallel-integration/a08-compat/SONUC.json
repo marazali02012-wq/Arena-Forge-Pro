@@ -1,0 +1,226 @@
+{
+  "stock": "866ca6b6d535eb203047b46f1b79b0dc05895fbb500a4e681e266f16ff51f249",
+  "candidate": "b8b3004169a3375143d9285626a16f7bb66bdbeccc4956c20b9b26ac017cc3bb",
+  "cases": 36,
+  "ticks": 3024,
+  "stockReverse": 72,
+  "candidateReverse": 0,
+  "casesDetailed": [
+    {
+      "case": "740-ally-0-special",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 2973
+    },
+    {
+      "case": "740-ally-0-cut",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "740-ally-0-miss",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "740-ally-1-special",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 2973
+    },
+    {
+      "case": "740-ally-1-cut",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "740-ally-1-miss",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "740-ally-2-special",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 2973
+    },
+    {
+      "case": "740-ally-2-cut",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "740-ally-2-miss",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "740-enemy-0-special",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 2973
+    },
+    {
+      "case": "740-enemy-0-cut",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "740-enemy-0-miss",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "740-enemy-1-special",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 2973
+    },
+    {
+      "case": "740-enemy-1-cut",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "740-enemy-1-miss",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "740-enemy-2-special",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 2973
+    },
+    {
+      "case": "740-enemy-2-cut",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "740-enemy-2-miss",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "800-ally-0-special",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 2973
+    },
+    {
+      "case": "800-ally-0-cut",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "800-ally-0-miss",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "800-ally-1-special",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 2973
+    },
+    {
+      "case": "800-ally-1-cut",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "800-ally-1-miss",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "800-ally-2-special",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 2973
+    },
+    {
+      "case": "800-ally-2-cut",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "800-ally-2-miss",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "800-enemy-0-special",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 2973
+    },
+    {
+      "case": "800-enemy-0-cut",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "800-enemy-0-miss",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "800-enemy-1-special",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 2973
+    },
+    {
+      "case": "800-enemy-1-cut",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "800-enemy-1-miss",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "800-enemy-2-special",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 2973
+    },
+    {
+      "case": "800-enemy-2-cut",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    },
+    {
+      "case": "800-enemy-2-miss",
+      "stockReverse": 2,
+      "candidateReverse": 0,
+      "minTargetHP": 3000
+    }
+  ]
+}

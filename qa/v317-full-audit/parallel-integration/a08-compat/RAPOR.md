@@ -1,0 +1,5 @@
+# A08 kanca ucu — ayrı aday uyum kontrolü
+
+[FBX kaynak onarımı ve gerçek kareleri](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a90c2a8ceda641b7cd549ff4b8eab2dd77bd8c81). İşçi yaması exact V320 üzerinde aynı 6061af3cd11b921ed8d946fb2e95cd32b07fbb89590981a71f54fbe333ee0e31 adayını yeniden üretti. Ayrı dörtlü HTML’ye aynı dört benzersiz ankraj yalnız tam girdi SHA pini değiştirilerek uygulandı: 866ca6b6d535eb203047b46f1b79b0dc05895fbb500a4e681e266f16ff51f249 → b8b3004169a3375143d9285626a16f7bb66bdbeccc4956c20b9b26ac017cc3bb. Ters dönüş birebir. G10 bu adaya dahil değil; G10+quadriple ayrı aday. Ürün HTML’ye birleştirme yok.
+
+İki gerçek Chromium Canvas koşusu, 740/800, iki yön, üç koridor, gerçek özel isabet/kesilen atak/koridor dışı boşa atış: 36/36, 3.024 eş mekanik adımı. Geriye çıkan görüntü 72→0; gerçek başarı 27 HP, kesilme/kaçış hasarı 0. [Makine özeti](SONUC.json). A08 el kanca bağlantısı görseli düzenlendi; yeni çizim veya A08/A01 genel görsel kabulü değildir. Canlı/yoğun doğal maç, diğer sistemlerle aynı anda, WebGL ve fiziksel cihaz açık. En az değişiklikli geri dönüş yamanın uygulanmamasıdır.
