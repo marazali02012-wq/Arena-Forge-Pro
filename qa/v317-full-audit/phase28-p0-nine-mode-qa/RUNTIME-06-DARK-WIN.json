@@ -1,0 +1,327 @@
+{
+  "scope": "Private local Chromium 800×360, exact Phase28 baseline; complements 740 natural LOSS. No product changes, no Android/2v2/live claim.",
+  "proof": {
+    "id": "1XIQLQt43o7mVGQEPWoGaFl4o6Kz5-fz5",
+    "sha256": "3c35cac1210dd878dcf25e3636a7df32761995a111eebb5ff53b5de19138b148",
+    "rawResultSha256": "ad1f1d41f65bcd8cbd6761a061d5a9a5873debfde59bdd7a1f18da078312acdf"
+  },
+  "sha256": "79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73",
+  "width": 800,
+  "kind": "local Chromium solo Dark Passage natural mode result",
+  "lockedGate": {
+    "before": {
+      "unlocked": false,
+      "darkWins": 0,
+      "secretStage": 0,
+      "credits": 250,
+      "cups": 0,
+      "battles": 0,
+      "tokens": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "receipts": []
+    },
+    "after": {
+      "unlocked": false,
+      "darkWins": 0,
+      "secretStage": 0,
+      "credits": 250,
+      "cups": 0,
+      "battles": 0,
+      "tokens": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "receipts": []
+    },
+    "started": false
+  },
+  "disclosedFixture": [
+    "400 cups",
+    "floor 5",
+    "5 prior wins",
+    "all 59 active minions unlocked at level 20 as late-game test loadout"
+  ],
+  "unlock": {
+    "before": {
+      "unlocked": false,
+      "darkWins": 0,
+      "secretStage": 0,
+      "credits": 250,
+      "cups": 400,
+      "battles": 0,
+      "tokens": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "receipts": []
+    },
+    "after": {
+      "unlocked": true,
+      "darkWins": 0,
+      "secretStage": 0,
+      "credits": 250,
+      "cups": 400,
+      "battles": 0,
+      "tokens": 0,
+      "wins": 0,
+      "losses": 0,
+      "draws": 0,
+      "receipts": []
+    },
+    "requirements": [
+      {
+        "key": "trophies",
+        "label": "Kupa",
+        "cur": 400,
+        "need": 400,
+        "ok": true
+      },
+      {
+        "key": "bestFloor",
+        "label": "Doruk Kulesi en iyi kat",
+        "cur": 5,
+        "need": 5,
+        "ok": true
+      },
+      {
+        "key": "wins",
+        "label": "Toplam zafer",
+        "cur": 5,
+        "need": 5,
+        "ok": true
+      }
+    ]
+  },
+  "lobby": "GERİ\nKARANLIK GEÇİT\nZOR DÜELLO\nKARANLIK GEÇİT\nMEYDAN OKUMA\nRakip daha hızlı karar verir\nDaha erken savunur\nKarşı kart seçer\nÖDÜL\nZafer +32 kupa · ödül ×1,25\nKOMUTAN\nKorvayn · SV 1\nDESTEYİ DÜZENLE\nDESTE 1 · 12/12\nGEÇİDE GİR\nZORLUK: ZOR\n🌘 Karanlık Mühür\nKaranlık Geçit zaferi başına +2 Karanlık Mühür; 3 galibiyetlik seride +3 mühür.\n0\nBİRİKMİŞ\nZAFER 0\nMAĞLUBİYET 0\nBERABERLİK 0",
+  "guide": "KARANLIK GEÇİT\nKapat\n\nAÇIK · +32 KUPA · 12/12 kart · Tek oyunculu savaş.\n\nNasıl kazanılır?\n\nDaha hızlı karar veren ve erken savunan güçlü rakibe karşı düello; ödül ×1,25.\n\nÖdül\n\nZafer +32 kupa, ödül ×1,25.\n\nİlk hamle\n\nRakip erken savunur. İlk hamlede bütün enerjini tek koridora harcamak yerine savunmasını yokla.",
+  "before": {
+    "unlocked": true,
+    "darkWins": 0,
+    "secretStage": 0,
+    "credits": 250,
+    "cups": 400,
+    "battles": 0,
+    "tokens": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "receipts": []
+  },
+  "startPath": "native direct local fight",
+  "seconds": 34.31,
+  "ends": [
+    {
+      "v": "win",
+      "mode": "duel",
+      "resultMode": "",
+      "kind": "dark",
+      "sec": 34,
+      "gain": {
+        "cups": 32,
+        "credits": 550,
+        "tp": 125,
+        "dust": 0,
+        "levels": 1
+      },
+      "stats": {
+        "deployed": 8,
+        "kills": 7,
+        "damage": 882,
+        "towerDamage": 39829,
+        "portalTaken": 37485,
+        "spells": 0,
+        "lost": 5
+      }
+    }
+  ],
+  "drags": 8,
+  "peakUnits": 12,
+  "healthStates": [
+    [
+      39819,
+      39819
+    ],
+    [
+      38986,
+      39819
+    ],
+    [
+      38153,
+      39819
+    ],
+    [
+      37320,
+      39819
+    ],
+    [
+      35654,
+      39819
+    ],
+    [
+      33988,
+      38986
+    ],
+    [
+      32322,
+      35931
+    ],
+    [
+      31489,
+      34931
+    ],
+    [
+      30656,
+      32098
+    ],
+    [
+      28990,
+      32098
+    ],
+    [
+      28157,
+      28376
+    ],
+    [
+      25658,
+      24209
+    ],
+    [
+      23992,
+      21917
+    ],
+    [
+      22326,
+      19903
+    ],
+    [
+      20660,
+      19070
+    ],
+    [
+      19827,
+      15089
+    ],
+    [
+      18994,
+      13330
+    ],
+    [
+      17328,
+      11941
+    ],
+    [
+      16495,
+      11108
+    ],
+    [
+      15662,
+      8516
+    ],
+    [
+      13163,
+      4799
+    ],
+    [
+      12330,
+      2252
+    ],
+    [
+      10664,
+      1012
+    ],
+    [
+      9831,
+      568
+    ],
+    [
+      8998,
+      6
+    ],
+    [
+      7332,
+      1
+    ],
+    [
+      5666,
+      1
+    ],
+    [
+      4833,
+      1
+    ],
+    [
+      3167,
+      1
+    ],
+    [
+      2334,
+      1
+    ]
+  ],
+  "errors": [],
+  "after": {
+    "unlocked": true,
+    "darkWins": 1,
+    "secretStage": 0,
+    "credits": 800,
+    "cups": 432,
+    "battles": 1,
+    "tokens": 2,
+    "wins": 1,
+    "losses": 0,
+    "draws": 0,
+    "receipts": [
+      {
+        "stage": 0,
+        "result": "win",
+        "tokens": 2
+      }
+    ]
+  },
+  "title": "ZAFER!",
+  "resultUi": "KARANLIK GEÇİT\nKupa\n+32\nTP\n+125\nSezon XP\n+120\nKazanılan Ödüller\n+550\nKredi\n+2\nKaranlık Mühür\n+1\nSandık\n+9\nKart parçası\nSavaş Detayı\nDEVAM »",
+  "nativeRewardDetail": "Zafer kazandın! Savaş raporundan birliklerini, hasarını ve ödüllerini inceleyebilirsin. · 🌘 MOD GANİMETİ: +2 Karanlık Mühür (TOPLAM 2)",
+  "reopened": [
+    {
+      "unlocked": true,
+      "darkWins": 1,
+      "secretStage": 0,
+      "credits": 800,
+      "cups": 432,
+      "battles": 1,
+      "tokens": 2,
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "receipts": [
+        {
+          "stage": 0,
+          "result": "win",
+          "tokens": 2
+        }
+      ]
+    },
+    {
+      "unlocked": true,
+      "darkWins": 1,
+      "secretStage": 0,
+      "credits": 800,
+      "cups": 432,
+      "battles": 1,
+      "tokens": 2,
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "receipts": [
+        {
+          "stage": 0,
+          "result": "win",
+          "tokens": 2
+        }
+      ]
+    }
+  ],
+  "status": "PASS"
+}
