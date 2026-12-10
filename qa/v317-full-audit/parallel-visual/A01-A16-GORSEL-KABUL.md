@@ -8,7 +8,7 @@ Sahip: Visual. Diğer ajanların mekanik/teknik testleri kanıt olarak kullanıl
 | A02 | Kök Titanı | Stok ayak/kök referansı mevcut; teknik hareket kanıtı tam yeniden çizim sayılmaz. |
 | A03 | Toprak Yarıcı | Stok hareket/gerçek vuruş referansı mevcut; yeni görsel yok. |
 | A04 | Kehribar Şövalye | Stok el/silah/hasar referansı mevcut; yeni görsel yok. |
-| A05 | Sıçrayan Koçbaşı | Stok kimlik referansı; tam sıçrama/iniş ve gövde estetiği kabulü açık. |
+| A05 | Sıçrayan Koçbaşı | [Stok, gerçek sıçrama ve iniş örneği](A05-KOCBASI-SICRAMA-INIS-GORSEL.md); yay/darbe uyumlu, ön toynak ve elmacık kesiti küçük ekranda bulanık. Yeni çizim kabulü açık. |
 | A06 | Ateş Elementali | [Stok beden: yürüyüş/normal/hasar/mezar denetimi](A06-ATES-ELEMENTALI-STOK-GORSEL.md); parıltı yüz/el ayrımını azaltıyor, yeni çizim kabulü açık. |
 | A07 | Buz Elementali | Normal/hurt/mezar verisi mevcut; yumruk ve torso tonları karışıyor [2199b4e]; yeni çizim yok. |
 | A08 | Zincir Kıran | [Stok el/zincir/diz ve normal isabet denetlendi](A08-ZINCIR-KIRAN-STOK-GORSEL.md); ana siluet sağlam ancak metal el/diz koyu kütleye karışıyor. Yeni çizim kabulü açık. |
