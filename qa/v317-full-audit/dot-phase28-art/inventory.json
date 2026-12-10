@@ -14,6 +14,7 @@
       "rig": null,
       "rig_normal": 0,
       "rig_special": 0,
+      "rig_phase_clips_frames": [],
       "visual_accepted": false
     },
     "A02": {
@@ -23,6 +24,7 @@
       "rig": null,
       "rig_normal": 0,
       "rig_special": 0,
+      "rig_phase_clips_frames": [],
       "visual_accepted": false
     },
     "A03": {
@@ -32,6 +34,7 @@
       "rig": null,
       "rig_normal": 0,
       "rig_special": 0,
+      "rig_phase_clips_frames": [],
       "visual_accepted": false
     },
     "A04": {
@@ -41,6 +44,7 @@
       "rig": null,
       "rig_normal": 0,
       "rig_special": 0,
+      "rig_phase_clips_frames": [],
       "visual_accepted": false
     },
     "A05": {
@@ -50,6 +54,7 @@
       "rig": null,
       "rig_normal": 0,
       "rig_special": 0,
+      "rig_phase_clips_frames": [],
       "visual_accepted": false
     },
     "A06": {
@@ -59,6 +64,7 @@
       "rig": "arms",
       "rig_normal": 0,
       "rig_special": 29,
+      "rig_phase_clips_frames": [],
       "visual_accepted": false
     },
     "A07": {
@@ -68,6 +74,7 @@
       "rig": "arms",
       "rig_normal": 0,
       "rig_special": 64,
+      "rig_phase_clips_frames": [],
       "visual_accepted": false
     },
     "A08": {
@@ -77,6 +84,7 @@
       "rig": null,
       "rig_normal": 0,
       "rig_special": 0,
+      "rig_phase_clips_frames": [],
       "visual_accepted": false
     },
     "A09": {
@@ -103,6 +111,7 @@
       "rig": null,
       "rig_normal": 0,
       "rig_special": 0,
+      "rig_phase_clips_frames": [],
       "visual_accepted": false
     },
     "A10": {
@@ -121,6 +130,7 @@
       "rig": null,
       "rig_normal": 0,
       "rig_special": 0,
+      "rig_phase_clips_frames": [],
       "visual_accepted": false
     },
     "A11": {
@@ -147,6 +157,7 @@
       "rig": null,
       "rig_normal": 0,
       "rig_special": 0,
+      "rig_phase_clips_frames": [],
       "visual_accepted": false
     },
     "A12": {
@@ -156,6 +167,7 @@
       "rig": null,
       "rig_normal": 0,
       "rig_special": 0,
+      "rig_phase_clips_frames": [],
       "visual_accepted": false
     },
     "A13": {
@@ -165,6 +177,7 @@
       "rig": "arms",
       "rig_normal": 14,
       "rig_special": 0,
+      "rig_phase_clips_frames": [],
       "visual_accepted": false
     },
     "A14": {
@@ -174,6 +187,7 @@
       "rig": "arms",
       "rig_normal": 12,
       "rig_special": 12,
+      "rig_phase_clips_frames": [],
       "visual_accepted": false
     },
     "A15": {
@@ -183,6 +197,7 @@
       "rig": "arms",
       "rig_normal": 27,
       "rig_special": 27,
+      "rig_phase_clips_frames": [],
       "visual_accepted": false
     },
     "A16": {
@@ -192,6 +207,7 @@
       "rig": "arms",
       "rig_normal": 0,
       "rig_special": 84,
+      "rig_phase_clips_frames": [],
       "visual_accepted": false
     }
   },

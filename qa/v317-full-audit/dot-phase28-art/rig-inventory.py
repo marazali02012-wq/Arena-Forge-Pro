@@ -36,7 +36,9 @@ for i,id in enumerate(FOCUS,1):
  rows[f'A{i:02}']={'id':id,'atlas_frames':sum(len(g['frames']) for g in rs),
    'flags':[[g['route'],g['state'],f['atlas_frame'],f['flags']] for g in rs for f in g['frames'] if f['flags']],
    'rig':r.get('model'),'rig_normal':len(r.get('normal',[])),
-   'rig_special':len(r.get('special',{}).get('keys',[])),'visual_accepted':False}
+   'rig_special':len(r.get('special',{}).get('keys',[])),
+   'rig_phase_clips_frames':[len(clip) for clip in r.get('phaseClips',[])],
+   'visual_accepted':False}
 out={'source_sha256':PIN,'atlas':len(atlas),'rig_objects':len(rigs),
     'union':len(atlas|set(rigs)),'neither':sorted(roster-atlas-set(rigs)),
     'A01_A16':rows,'A10_distinct_effect':'Altın Nöbet = af37_altin_muhafiz; not Kırık Saat Efendisi',

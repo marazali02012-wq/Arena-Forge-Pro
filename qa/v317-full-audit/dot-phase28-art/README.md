@@ -16,4 +16,4 @@ python rig-inventory.py PRIVATE_PHASE28.html OUT_BATCH/report.json inventory.jso
 python natural-a03.py PRIVATE_PHASE28.html PRIVATE_EVIDENCE
 ```
 
-Son komut yalnız yerel Chromium; A03 içeren test hesabı set edilir, kart gerçek DOM sürüklemesiyle bırakılır. Sonrasına minyon, isabet, fase veya adım zorlaması yapılmaz. A03 label, zemin ve mevcut hasar çizimi okunur; doğal PvP, çapraz oyuncu veya fiziksel cihaz sonucu değildir. Run çıktısı ayrıca raporlanacak.
+Son komut yalnız yerel Chromium; A03 içeren test hesabı set edilir, kart gerçek DOM sürüklemesiyle bırakılır. Sonrasına minyon, isabet, fase veya adım zorlaması yapılmaz. A03 label, zemin ve mevcut hasar çizimi okunur; doğal PvP, çapraz oyuncu veya fiziksel cihaz sonucu değildir. Dar kapsamlı gerçek koşu ve RED, NATURAL-RESULT.md içindedir.

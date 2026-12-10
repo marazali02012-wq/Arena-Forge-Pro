@@ -36,7 +36,7 @@ with sync_playwright() as p:
     for width in map(int,os.getenv('WIDTHS','740,800').split(',')):
         c=b.new_context(viewport={'width':width,'height':360},is_mobile=True,has_touch=True)
         c.add_init_script("""localStorage.setItem('afpFtueOffV1','1');
-            let s=88863;Math.random=()=>((s=Math.imul(s,1664525)+1013904223>>>0)/4294967296);""")
+            window.__afSeed=88863;let s=88863;Math.random=()=>((s=Math.imul(s,1664525)+1013904223>>>0)/4294967296);""")
         c.route('**/*',lambda r:r.continue_() if r.request.url.startswith(url) else r.abort())
         page=c.new_page(); errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
         page.goto(url,wait_until='load',timeout=90000)
@@ -45,7 +45,7 @@ with sync_playwright() as p:
         guest.tap();guest.wait_for(state='hidden')
         prep=page.evaluate('qaA03Natural.start()')
         print(width,'prep',prep,flush=True)
-        assert prep.get('playing') and T in prep['deck']
+        assert prep.get('playing') and T in prep['deck'] and T in prep['liveDeck']
         page.wait_for_function('window.__AFPBattleSceneArtReady===true',timeout=30000)
         start=time.monotonic(); attempts=[]
         limit=float(os.getenv('TIME_LIMIT','85'))
@@ -56,16 +56,16 @@ with sync_playwright() as p:
             a=page.locator(f'#battleRoster .battlePick[data-hero-type="{T}"]:visible').first
             other=page.locator('#battleRoster .battlePick.energy-ready:visible').first
             # If A03 is already in view, save its natural required energy.
-            if a.count():
+            if a.count() and status['energy'][1]>=prep['cost']:
                 card=a if 'energy-ready' in (a.get_attribute('class') or '') else None
             else:
                 card=other if other.count() else None
             spawns=status['events']
             if card is not None and (rect:=card.bounding_box(timeout=1500)):
-                lane=([1,0,2][len(spawns)%3] if card is a else (len(attempts)+1)%3)
+                lane=(min((1,0,2),key=lambda i:status['enemyFront'][i]) if card is a else (len(attempts)+1)%3)
                 x=rect['x']+rect['width']/2;y=rect['y']+rect['height']/2
                 token=card.get_attribute('data-hero-type')
-                page.mouse.move(x,y);page.mouse.down();page.mouse.move(width*.39,status['laneY'][lane],steps=9);page.mouse.up()
+                page.mouse.move(x,y);page.mouse.down();page.mouse.move(width*(.50 if card is a else .39),status['laneY'][lane],steps=9);page.mouse.up()
                 attempts.append([round(status['t'],2),token,lane])
             page.wait_for_timeout(360)
         status=page.evaluate('qaA03Natural.status()')
