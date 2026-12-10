@@ -1,0 +1,7 @@
+campaign 1 {'v': 'loss', 'mode': 'campaign', 'resultMode': '', 'kind': 'campaign', 'sec': 42, 'gain': {'cups': 0, 'credits': 0, 'tp': 0, 'dust': 0, 'levels': 0}, 'stats': {'deployed': 0, 'kills': 0, 'damage': 0, 'towerDamage': 0, 'portalTaken': 39819, 'spells': 0, 'lost': 0}}
+campaign 2 {'v': 'win', 'mode': 'campaign', 'resultMode': '', 'kind': 'campaign', 'sec': 27, 'gain': {'cups': 0, 'credits': 282, 'tp': 100, 'dust': 0, 'levels': 1}, 'stats': {'deployed': 6, 'kills': 2, 'damage': 224, 'towerDamage': 39819, 'portalTaken': 13328, 'spells': 0, 'lost': 1}}
+Traceback (most recent call last):
+  File "/tmp/afp-sefer-retry-loss/verify.py", line 97, in <module>
+    assert l['credits']-b1['credits']==40
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
