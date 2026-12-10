@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Arena Forge Pro / recovery development shared playable. Not an app release.
 
-Phase 19: ten verified patches (G01, G12v2, peer hand draw, G18, G10 Gold,
-A08, A09, Q08, A07, A12), supplied A01 V2, then overlapping gold-dome opacity and G06 Frozen Arrow receiver compatibility; restore the pre-Q04 chest reveal, then suppress the redundant living Kule boss shadow, then A02 root-vine target a scoped A01 transition bridge, reward overlay disposal, and bind the A09 puppet glyph to its actual live pull target only.
+Phase 20: ten verified patches (G01, G12v2, peer hand draw, G18, G10 Gold,
+A08, A09, Q08, A07, A12), supplied A01 V2, then overlapping gold-dome opacity and G06 Frozen Arrow receiver compatibility; restore the pre-Q04 chest reveal, then suppress the redundant living Kule boss shadow, then A02 root-vine target a scoped A01 transition bridge, reward overlay disposal, and bind the A09 puppet glyph to its actual live pull target only, then correct chest-guide wording after an eligible defeat.
 Exact original V320 can be restored from its verified owner-only ZIP. The
-current playable is available to the owner as Arena_Forge_Pro_Gelistirme_A09.zip.
+current playable is available to the owner as Arena_Forge_Pro_Gelistirme_Q08.zip.
 Neither complete game nor proprietary art is published here. Run with Python 3.11+ and zstd installed:
   python build_current.py exact-v320.html index.html Arena_Forge_Pro_A01_V2_Rebuild.zst
   python build_current.py exact-v320.html rollback-ten.html --ten
@@ -16,6 +16,7 @@ Neither complete game nor proprietary art is published here. Run with Python 3.1
   python build_current.py exact-v320.html rollback-a01-bridge.html Arena_Forge_Pro_A01_V2_Rebuild.zst --bridge-rollback
   python build_current.py exact-v320.html rollback-cleanup.html Arena_Forge_Pro_A01_V2_Rebuild.zst --cleanup-rollback
   python build_current.py exact-v320.html rollback-a09.html Arena_Forge_Pro_A01_V2_Rebuild.zst --a09-rollback
+  python build_current.py exact-v320.html rollback-q08.html Arena_Forge_Pro_A01_V2_Rebuild.zst --q08-text-rollback
 """
 import base64
 import hashlib
@@ -50,10 +51,12 @@ BRIDGE_BYTES=86449452
 CLEANUP_ROLLBACK_ZIP_SHA='1eedd523d6f1791119a849f0e04aed2cad05331a2ac6eb48a5d430c77ce46cf5'
 CLEANUP='0685df29a213725cb26119a350a96996b7fbd88c83ba122a91f3dd05784b6b29'
 CLEANUP_BYTES=86449561
-CURRENT='b837987d6893b283f7c65cd35db5b783bed51216c685c0e4f23e2e18c54c7c52'
-CURRENT_BYTES=86450635
+PUPPET='b837987d6893b283f7c65cd35db5b783bed51216c685c0e4f23e2e18c54c7c52'
+PUPPET_BYTES=86450635
+CURRENT='6126d7f6fd8ab65e4aff34c9d8a9db792c734f34588bd4aac4bf7c7dde8af930'
+CURRENT_BYTES=86450598
 A09_ROLLBACK_ZIP_SHA='620cc595dc506159ddc1855119f9d7b2519b903237d64ceddbc876486058242e'
-PRIVATE_ZIP_SHA='d670fb81c5450222eb12ee819aaaa60e094bb1b9f97c50e9352eeae17d2edc82'
+Q08_TEXT_ROLLBACK_ZIP_SHA='d670fb81c5450222eb12ee819aaaa60e094bb1b9f97c50e9352eeae17d2edc82'
 CLEANUP_PATCH=tuple(tuple(x.encode() for x in p) for p in [["  const old=document.getElementById('chestRevealBackdrop');if(old)old.remove();try{af274Beep","  const old=document.getElementById('chestRevealBackdrop');if(old){if(typeof old.afpDismissReveal==='function')old.afpDismissReveal();else old.remove();}try{af274Beep"],["  panel.querySelector('.chestRevealClose').addEventListener('click',close);","  backdrop.afpDismissReveal=close;\n  panel.querySelector('.chestRevealClose').addEventListener('click',close);"]])
 BRIDGE_PATCH=tuple(tuple(x.encode() for x in p) for p in [["candidateAtlas=null, extraPose=null, pawFrame=0) {","candidateAtlas=null, extraPose=null, pawFrame=0, bridge=0) {"],["   else if(type==='afn_gece_yirticisi' && state!=='death' && img.naturalWidth===960 && img.naturalHeight===480) ctx.drawImage(img,col*240,row*240,240,240,-size*.5,0,size,size);","   else if(type==='afn_gece_yirticisi' && state!=='death' && img.naturalWidth===960 && img.naturalHeight===480) {\n     const sx=col*240,sy=row*240;\n     if(bridge>0&&(state==='attack'||state==='skill')){\n       const cut=144, dstCut=size*cut/240, dstSquash=dstCut*(1-bridge);\n       ctx.drawImage(img,sx,sy,240,cut,-size*.5,dstCut-dstSquash,size,dstSquash);\n       ctx.drawImage(img,sx,sy+cut,240,240-cut,-size*.5,dstCut,size,size-dstCut);\n     }else ctx.drawImage(img,sx,sy,240,240,-size*.5,0,size,size);\n   }"],["   const sprite = drawFrame(ctx, type, useSpecial ? 'skill' : state, frame, x, y, px, u.team, alpha, u._afBattleGhostInvalid, u.facingDir,state==='attack'?candidateAtlas:null,extraPose,pawFrame);","   let bridge=0;\n   if(type==='afn_gece_yirticisi'&&!u._afBattleGhost){\n     const entering=state==='attack'||state==='skill';\n     if(entering&&st.a01LastState==='walk')st.a01BridgeAt=now;\n     if(!entering)st.a01BridgeAt=undefined;\n     const d=now-st.a01BridgeAt;\n     if(entering&&d>=0&&d<.096)bridge=.14*(1-d/.096);\n     st.a01LastState=state;\n   }\n   const sprite = drawFrame(ctx, type, useSpecial ? 'skill' : state, frame, x, y, px, u.team, alpha, u._afBattleGhostInvalid, u.facingDir,state==='attack'?candidateAtlas:null,extraPose,pawFrame,bridge);"]])
 A02_PATCH=tuple(tuple(x.encode() for x in p) for p in [["  const t=units.find(v=>v&&v.lane===f.lane&&Math.abs(v.x-f.x0)<.012&&v.hp>0);\n  const pos=f.card==='afn_sicrayan_kocbasi'&&name==='fx_302_ram'?c:(t?af285Pos(t):c);\n  af285FxFrame(name,frame,pos.x,pos.y+2,(pos.px||c.px)*sc,1,f.team==='enemy');","  const rootVines=f.card==='afn_kok_titani'&&name==='fx_vines12';\n  const bound=rootVines&&from===4?afA02VineVictims.get(f):null;\n  if(bound&&(!units.includes(bound)||bound.hp<=0||bound.lane!==f.lane||!(bound._af264RootUntil>elapsed)))return;\n  const t=rootVines?(bound||null):units.find(v=>v&&v.lane===f.lane&&Math.abs(v.x-f.x0)<.012&&v.hp>0);\n  const pos=f.card==='afn_sicrayan_kocbasi'&&name==='fx_302_ram'?c:(t?af285Pos(t):c);\n  af285FxFrame(name,frame,pos.x,pos.y+2,(pos.px||c.px)*sc,1,f.team==='enemy');"],["AF285_DEFS.afn_kok_titani={\n","const afA02VineVictims=new WeakMap();\nAF285_DEFS.afn_kok_titani={\n"],["      if(af264Root(t,1.2))af285LibEmit(u,'fx_vines12',t.x,u.lane,.60,4,11,1.42);","      if(af264Root(t,1.2)){\n        const effect=af285LibEmit(u,'fx_vines12',t.x,u.lane,.60,4,11,1.42);\n        if(effect)afA02VineVictims.set(effect,t);\n      }"]])
@@ -124,6 +127,10 @@ AF285_VFX.sheetfx"""),
     x0:afA09GlyphFX.get(f)?.t.x??f.x0,x1:Number.isFinite(f.x1)?f.x1:null,t0:f.t0,life:f.life,a:+f.a||0,b:+f.b||0,id:f.id}));""")
 ]
 
+PRIVATE_ZIP_SHA='82e2b3d630b105877a8d3c7a1d801670ee04dc335048b9283b104c97975703df'
+Q08_TEXT_OLD=r"Portalı yıktın, ilk zaferin! İlk sandığın hazır: SANDIKLAR\'a gir ve aç.".encode()
+Q08_TEXT_NEW=r"Sandığını açmak için SANDIKLAR\'a gir.".encode()
+
 def digest(path):
     with path.open('rb') as file:
         return hashlib.file_digest(file,'sha256').hexdigest()
@@ -135,12 +142,12 @@ def apply(base,delta,target,pinned):
         raise ValueError('Reconstructed HTML SHA256 mismatch')
 
 def main():
-    if not (len(sys.argv)==4 or len(sys.argv)==5 and sys.argv[4] in ('--a01-rollback','--gold-rollback','--chest-rollback','--shadow-rollback','--a02-rollback','--bridge-rollback','--cleanup-rollback','--a09-rollback') and sys.argv[3]!='--ten'):
+    if not (len(sys.argv)==4 or len(sys.argv)==5 and sys.argv[4] in ('--a01-rollback','--gold-rollback','--chest-rollback','--shadow-rollback','--a02-rollback','--bridge-rollback','--cleanup-rollback','--a09-rollback','--q08-text-rollback') and sys.argv[3]!='--ten'):
         sys.exit(__doc__)
     base,output=[pathlib.Path(x).resolve() for x in sys.argv[1:3]]
     a01=sys.argv[3]
     roll=sys.argv[4] if len(sys.argv)==5 else ''
-    target,expected_size=(TEN,TEN_BYTES) if a01=='--ten' else (A01,A01_BYTES) if roll=='--a01-rollback' else (GOLD,GOLD_BYTES) if roll=='--gold-rollback' else (ARROWS,ARROWS_BYTES) if roll=='--chest-rollback' else (CHEST,CHEST_BYTES) if roll=='--shadow-rollback' else (SHADOW,SHADOW_BYTES) if roll=='--a02-rollback' else (A02,A02_BYTES) if roll=='--bridge-rollback' else (BRIDGE,BRIDGE_BYTES) if roll=='--cleanup-rollback' else (CLEANUP,CLEANUP_BYTES) if roll=='--a09-rollback' else (CURRENT,CURRENT_BYTES)
+    target,expected_size=(TEN,TEN_BYTES) if a01=='--ten' else (A01,A01_BYTES) if roll=='--a01-rollback' else (GOLD,GOLD_BYTES) if roll=='--gold-rollback' else (ARROWS,ARROWS_BYTES) if roll=='--chest-rollback' else (CHEST,CHEST_BYTES) if roll=='--shadow-rollback' else (SHADOW,SHADOW_BYTES) if roll=='--a02-rollback' else (A02,A02_BYTES) if roll=='--bridge-rollback' else (BRIDGE,BRIDGE_BYTES) if roll=='--cleanup-rollback' else (CLEANUP,CLEANUP_BYTES) if roll=='--a09-rollback' else (PUPPET,PUPPET_BYTES) if roll=='--q08-text-rollback' else (CURRENT,CURRENT_BYTES)
     if digest(base)!=STOCK:
         raise ValueError('Wrong exact V320 input')
     with tempfile.TemporaryDirectory(prefix='arena-recovery-') as tmp:
@@ -254,7 +261,7 @@ def main():
                                         built.write_bytes(adapted)
                                         if digest(built)!=CLEANUP:
                                             raise ValueError('Unexpected A09 exact input')
-                                        if not roll:
+                                        if roll!='--a09-rollback':
                                             raw=adapted
                                             for before,after in A09_GLYPH_PATCH:
                                                 if adapted.count(before)!=1:
@@ -269,6 +276,16 @@ def main():
                                                 raise ValueError('A09 glyph reverse SHA mismatch')
                                             built=root/'a09.html'
                                             built.write_bytes(adapted)
+                                            if digest(built)!=PUPPET:
+                                                raise ValueError('Unexpected exact Q08 wording input')
+                                            if not roll:
+                                                if adapted.count(Q08_TEXT_OLD)!=1 or Q08_TEXT_NEW in adapted:
+                                                    raise ValueError('Q08 text anchor changed')
+                                                patched=adapted.replace(Q08_TEXT_OLD,Q08_TEXT_NEW,1)
+                                                if patched.replace(Q08_TEXT_NEW,Q08_TEXT_OLD,1)!=adapted:
+                                                    raise ValueError('Q08 text reverse anchor changed')
+                                                built=root/'q08-wording.html'
+                                                built.write_bytes(patched)
         if digest(built)!=target or built.stat().st_size!=expected_size:
             raise ValueError('Canonical output integrity mismatch')
         with built.open('rb') as source,output.open('xb') as sink:
@@ -356,3 +373,10 @@ if __name__=='__main__':
 # serializer test local only. Original atlas, ropes, damage, save unchanged.
 # Exact 740 Deluks actual open: old artwork, +350 and 3 prizes once, reload
 # and next slot equal; no errors. Nine-mode, physical/WebGL/live gates open.
+
+# Phase 20: one localized home chest-guide literal, neutral after a match.
+# No reward, result state, guide condition, chest-open visual or A01 writes.
+# Exact 740 local loss 29s, one eligible chest, +325 credits, -10 cups,
+# readable dismiss action, guide 1/4 neutral on return, profile exact on reopen,
+# zero JS errors. Runtime proof SHA 8a1d94199cfbf3f979c670025ebae46dfd5595284f1b018b1ae768c61229e4dc.
+# Prior isolated exact tests of the same literal were 740/800 (6623dcdd).
