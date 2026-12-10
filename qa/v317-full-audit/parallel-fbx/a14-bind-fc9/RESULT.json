@@ -1,0 +1,67 @@
+{
+  "engine_sha": "fc9cc97f08b2367dcee6b1a9ff73ab2024545d75ae69bcfc1265d166092c06bb",
+  "archived_keys_sha": "093d4349ce86b818daac81977727cb5e92598a9db57e0ed5ed48aeb1962e8c10",
+  "normal": 12,
+  "ward": 12,
+  "runtime": "generic weighted 2.5D arms, not archived rigid M17 item separation",
+  "blade": {
+    "hand": "L",
+    "anchor": [
+      98,
+      180
+    ],
+    "bone": 11,
+    "restPolylineDistance": 0.485071,
+    "region_weight_proxy": {
+      "alpha_points": 405,
+      "fully_targeted": 355,
+      "partially_targeted": 50,
+      "not_targeted": 0,
+      "mean": 0.96933
+    }
+  },
+  "shield": {
+    "hand": "R",
+    "anchor": [
+      156,
+      175
+    ],
+    "bone": 12,
+    "art_center": [
+      164,
+      170
+    ],
+    "centerOffsetRaw": 9.433981,
+    "region_weight_proxy": {
+      "alpha_points": 2100,
+      "fully_targeted": 1760,
+      "partially_targeted": 327,
+      "not_targeted": 13,
+      "mean": 0.935237
+    }
+  },
+  "rigid_items": 0,
+  "mesh_vertices": 958,
+  "body_tris": 1468,
+  "pivot_samples": 144,
+  "calculated_pivot_gap_source_px_max": 8.526512829121202e-14,
+  "arm_solver_unused_row_columns": [
+    3,
+    6,
+    7,
+    9
+  ],
+  "bounds": {
+    "b": {
+      "x": 75,
+      "y": 95,
+      "w": 107,
+      "h": 141
+    },
+    "coreTop": 102,
+    "base": 235,
+    "footX": 136,
+    "coreH": 134
+  },
+  "scope": "mathematical pivot and alpha region masks are source-level probes, not full weapon rigidity, rendered hilt or physical device acceptance"
+}

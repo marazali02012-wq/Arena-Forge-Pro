@@ -1,0 +1,25 @@
+{
+  "engine": "fc9cc97f08b2367dcee6b1a9ff73ab2024545d75ae69bcfc1265d166092c06bb",
+  "atlas": "53aef430a7f9ea16fe8ce6e69e52a62779c4b0bedfea76c737798d66f9230e43",
+  "size": [
+    512,
+    256
+  ],
+  "halves_alpha_gt2": [
+    9541,
+    0
+  ],
+  "halves_alpha_nonzero": [
+    9541,
+    0
+  ],
+  "halves_bbox": [
+    [
+      75,
+      95,
+      182,
+      236
+    ],
+    null
+  ]
+}

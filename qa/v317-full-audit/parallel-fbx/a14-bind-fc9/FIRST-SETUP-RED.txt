@@ -1,0 +1,1 @@
+Initial exact static fixture tried to read the A14 entry from base AF321_RIGS initializer. It is extended by the later per-minion table. Node threw TypeError at R.wh, before any assertion outcome. Preserved as setup failure; fix only the extract anchor, not expected behaviors.
