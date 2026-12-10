@@ -127,6 +127,14 @@
 
 ## QA, test, paket aracı ve rapor kayıtları
 
+### 2ef9d43 · P0 Gizli Bölge ve Gökyüzü doğal zaferleri
+- **TEST BEKLİYOR** · QA / rapor · Ajan 4 · 2026-12-10 22:38:29 UTC
+- Dal: `dot/phase28-p0-nine-mode-qa`; commit: [`2ef9d43e0ab8f52a474cc654c09f82d450fbdbeb`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2ef9d43e0ab8f52a474cc654c09f82d450fbdbeb).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; oyun yaması yok.
+- Test: 740×360 Gizli Bölge gerçek kilit/açma, 37 sn doğal zafer, +1 mühür/+32 kupa ve sonraki aşama. Gökyüzü 46 sn doğal zafer, +265 toplam kredi/+2 Gök Kristali. İki açılışta kayıt korundu. Gizli Bölge üç aşamalı haftalık tam tur, 800 ve fiziksel açık.
+- Özel Drive kanıtı SHA-256 `7e0b4f84ae4dd87edb8b706d0c19896f28ff7e8ae83c1e1f268769052fab6403`.
+- Dosyalar: `qa/v317-full-audit/phase28-p0-nine-mode-qa/README-04.md`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-04.json`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/secret.py`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/sky.py`.
+
 ### 8d55509 · P0 Karanlık Geçit doğal mağlubiyet
 - **TEST BEKLİYOR** · QA / rapor · Ajan 4 · 2026-12-10 22:32:22 UTC
 - Dal: `dot/phase28-p0-nine-mode-qa`; commit: [`8d55509bc00f4f6b4b275df60c8773149eb26996`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8d55509bc00f4f6b4b275df60c8773149eb26996).
