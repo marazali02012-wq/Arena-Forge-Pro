@@ -1,0 +1,59 @@
+{
+  "seconds": 36.3,
+  "placements": [
+    9,
+    5
+  ],
+  "measure": [
+    {
+      "peak": 9,
+      "peakUpper": 0,
+      "peakMixedUpper": 0,
+      "foreignNumbers": 39,
+      "damage": 4106,
+      "hud": 0,
+      "damagedByUpper": 0,
+      "shadowMisses": 0,
+      "lanes": [
+        0,
+        7142,
+        0
+      ],
+      "peakByTeam": [
+        5,
+        5
+      ],
+      "portalDrops": 18,
+      "topVisible": 1972,
+      "localPaidPlays": 8,
+      "lastElapsed": 37.24860000000014,
+      "netDamage": 0,
+      "cardDraws": 7
+    },
+    {
+      "peak": 9,
+      "peakUpper": 0,
+      "peakMixedUpper": 0,
+      "foreignNumbers": 39,
+      "damage": 3678,
+      "hud": 0,
+      "damagedByUpper": 0,
+      "shadowMisses": 0,
+      "lanes": [
+        0,
+        7734,
+        0
+      ],
+      "peakByTeam": [
+        5,
+        5
+      ],
+      "portalDrops": 16,
+      "topVisible": 2059,
+      "localPaidPlays": 5,
+      "lastElapsed": 36.96530000000014,
+      "netDamage": 100,
+      "cardDraws": 0
+    }
+  ]
+}
