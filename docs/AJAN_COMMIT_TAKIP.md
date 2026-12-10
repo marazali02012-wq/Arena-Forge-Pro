@@ -12,6 +12,7 @@
 
 - Küçük görsel/metin ve rapor işleri duraklatıldı. Çalışma referansı `qa/phase28-independent-integration` [`6337026eb12f6d9a9464bce14c4f6d1e4b1bbc28`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6337026eb12f6d9a9464bce14c4f6d1e4b1bbc28). Bu Git ucunun son adımı sosyal profil/kupa oturumu kontrolüdür; dokuz yamalı HTML SHA-256 `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73` (87.515.930 bayt) birebir yeniden üretildi; tam oyun ve cihaz kabulü açık. Sekiz yamalı öncül `a0ebe7da927b7ad358116b6f4578a3f4b0cf4da50bdd8539b38d85d53eca352d`; M01 denemesi ana adaya alınmış sayılmaz.
 - Ajan 1 M01 tam hareket/görsel kabulü; 2 savaşta okunur minyon/atlas; 3 savaş motoru/çizim; 4 dokuz mod ve exact aday; 5 yerel gerçek istemci eşleşme/rejoin/sonuç; 6 Android özel derleme/cihaz performansı.
+- Bağımsız dalın yeni ucu [67d3f29](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/67d3f299a6e58abcf82c81deb5da3774e0efd288): G08 kaynak QA (180+18 kontrollü vaka); HTML kimliği aynı, yeni oyun yaması veya görsel onay değil.
 - Ajan 5 iş dalı: `dot/phase28-p0-online`, bağımsız Git tabanından açıldı. Yeni yama commit’i henüz yok.
 - Ortak/ana dal, canlı ve Play korunuyor. Fiziksel Android, gerçek GPU ve canlı test yerel sonuçtan ayrı.
 
@@ -106,6 +107,14 @@
 - Dosyalar: `qa/v317-full-audit/phase28-systems/README.md`, `qa/v317-full-audit/phase28-systems/apply.py`, `qa/v317-full-audit/phase28-systems/run-pair.sh`, `qa/v317-full-audit/phase28-systems/summarize.py`, `qa/v317-full-audit/phase28-systems/summary-740.json`, `qa/v317-full-audit/phase28-systems/summary-800.json`, `qa/v317-full-audit/phase28-systems/verify-native-800-observed.py`, `qa/v317-full-audit/phase28-systems/verify-native.py`, `qa/v317-full-audit/phase28-systems/verify-rollover.cjs`, `qa/v317-full-audit/phase28-systems/verify-source.py`, `qa/v317-full-audit/phase28-systems/verify-weekly-ach.cjs`.
 
 ## QA, test, paket aracı ve rapor kayıtları
+
+### cd99853 · Dokuz yamalı kesin tabanda Sefer ve Yankı QA
+- **TEST BEKLİYOR** · QA / rapor · Ajan 4 · 2026-12-10 22:15:19 UTC
+- Dal: `dot/phase28-p0-nine-mode-qa`; commit: [`cd99853a951fc7d4e4c9b7abe74c1df2a001ab69`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/cd99853a951fc7d4e4c9b7abe74c1df2a001ab69).
+- Kaynak: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; yeni oyun adayı yok, test aynı baytlarda.
+- Test: 740/800 tam doğal Sefer kayıp → tekrar → zafer, gerçek +282/+100/+120, iki açılış; Yankı doğal 800 ilk dalga → ikinci, 740/800 panel, tam dört dalga ve sonuç henüz yok. Dokuz mod kabulü değil.
+- Drive: özel, sahip erişimli kanıt SHA-256 `b5102272bd686b7550693121a04fe76fbc41de44e4d4f8c6c1a925eead9bd9df`.
+- Dosyalar: `qa/v317-full-audit/phase28-p0-nine-mode-qa/MATRIX.md`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/README.md`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME.json`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/apply_profile_epoch.py`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/compose.py`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/manifest.json`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/merge_season.py`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/merge_sky.py`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/merge_trophy.py`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/merge_verified.py`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/prior_compose.py`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/echo.py`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/sefer-740.py`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/sefer-800.py`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/social_session.py`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/state_epoch.py`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/state_order.py`.
 
 ### dbfc346 · Karanlık Geçit doğal sonuç QA
 - **TEST BEKLİYOR** · QA / rapor · 5 / Çevrim içi ve modlar · 2026-12-10 21:47:40 UTC
