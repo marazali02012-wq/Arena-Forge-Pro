@@ -126,6 +126,14 @@
 
 ## QA, test, paket aracı ve rapor kayıtları
 
+### 74ea83f · P0 tam Yankı ve solo Kolosus maç sonuçları
+- **TEST BEKLİYOR** · QA / rapor · Ajan 4 · 2026-12-10 22:27:37 UTC
+- Dal: `dot/phase28-p0-nine-mode-qa`; commit: [`74ea83fb4dbb332656cd9b324f6003fec413799c`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/74ea83fb4dbb332656cd9b324f6003fec413799c).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; yeni oyun yaması yok.
+- Test: Yankı 800’de dört doğal dalga zaferi, +38 kredi/+2 Yankı Özü; solo Kolosus 740’ta 21 sn doğal boss zaferi, +200 kredi/+1 Titan Çekirdeği kayıtla doğrulandı. İkişer yeniden açılış ve tek ödül. Titan’ın sonuç ekranında tamamlanmış animasyonu, diğer çözünürlükler, gerçek 2v2 ve fiziksel açık.
+- Drive: özel sahip yedeği SHA-256 `c0b410c24a9657a5d83d0929be599808ba544d4179e3a0e59d802cede659f0d9`.
+- Dosyalar: `qa/v317-full-audit/phase28-p0-nine-mode-qa/README-02.md`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-02.json`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/checkpoint.py`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/colossus.py`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/echo-full.py`.
+
 ### 940c654 · P0 yerel Kupa Savaşı sonuç kanıtı
 - **TEST BEKLİYOR** · QA / rapor · Ajan 5 · 2026-12-10 22:17:36 UTC
 - Dal: `dot/phase28-p0-online`; commit: [`940c654f4ce8781befcc4931c77a1d76a57f1d7d`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/940c654f4ce8781befcc4931c77a1d76a57f1d7d).
