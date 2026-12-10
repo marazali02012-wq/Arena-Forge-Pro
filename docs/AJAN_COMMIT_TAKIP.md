@@ -17,6 +17,7 @@
 - Bağımsız dalın yeni ucu [67d3f29](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/67d3f299a6e58abcf82c81deb5da3774e0efd288): G08 kaynak QA (180+18 kontrollü vaka); HTML kimliği aynı, yeni oyun yaması veya görsel onay değil.
 - Ajan 5 iş dalı: `dot/phase28-p0-online`, bağımsız Git tabanından açıldı. Yeni yama commit’i henüz yok.
 - Dokuz modun her birinde en az bir doğal terminal sonuç var: 9/9 sınırlı kapsam. Bir kısmı tek genişlik ve tek sonuç, Kupa/Sancak yerel iki istemci ve benzetimli kupa, Kolosus solo. Android, 2v2, canlı, tüm sonuçlar ve yayına kabul ayrı.
+- Ajan 1 M01: `b36dba9a159cec5c60876cb0dd617f61eb36bff77d3cfedce65f3a5942173dbe` Canvas dar aday, tam kabul **TEST BEKLİYOR**. 740/800 eşli 202+146 = 348 oyun adımı aynı; eş kaybında poz yaklaşık 1 saniyede geri döndü. 800'de başa baş örtüşmesi kısmen azaldı, 740 farkı sınırlı, omuz/kalkan örtüşmesi açık. V1 kapsam hatası RED. V2 oyun commit'i/birleştirme yok; özel kanıt CRC/SHA doğrulandı (`e79e09d9f57d910dcc9dd13e3b1e6450690cddd3c754d533b17e6b173659d361`). M02’ye geçilmedi.
 - Gerçek 2v2 **TEKNİK ENGEL**: exact adayın kuyruğu `partySize:2`; mevcut yerel test sunucusu iki koltuklu. Eski dört koltuk düzeneği farklı HTML ve insan eşleşmesi kanıtı değil.
 - Ortak/ana dal, canlı ve Play korunuyor. Fiziksel Android, gerçek GPU ve canlı test yerel sonuçtan ayrı.
 
