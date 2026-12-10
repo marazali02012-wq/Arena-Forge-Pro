@@ -1,3 +1,3 @@
-# G05 WIP: M05 Alize atlas alfası
+# G05 çalışma kaydı
 
-Yalnız yeniden üretim aracı; görsel kabul veya oyun yaması değildir. İlk çalışma dondurulmuş `AFNewMinions` API'sine yazan QA kancası nedeniyle açılmadı. Sonraki kanca yalnız dış çağrıyı gözler. Bulut oturumu kopması ardından tekrar koşu bekliyor.
+Bu kontrol noktası kapatıldı; kesin kapsam ve sonuç için [G05-ALIZE.md](G05-ALIZE.md) dosyasını okuyun.

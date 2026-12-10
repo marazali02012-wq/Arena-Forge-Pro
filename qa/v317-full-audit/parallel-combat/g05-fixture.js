@@ -23,7 +23,7 @@ window.qaG01G02=(()=>{
   }
   if(!n)return null;
   const crop=[(left+ox)/DPR,(sky+oy)/DPR,(right+1+ox)/DPR,(ground+1+oy)/DPR];
-  return {crop,h:crop[3]-crop[1],w:crop[2]-crop[0],coreH:(cb+1-ct)/DPR,coreW:(cr+1-cl)/DPR,peripheralAlphaPx:n-m,bodyAlphaPx:n,footGap:crop[3]-v.y,groundDelta:v.y-laneY(a.lane,laneX(a.x)),ops:ops.map(o=>o[1].slice(0,4)),px:v.px};
+  return {crop,h:crop[3]-crop[1],w:crop[2]-crop[0],coreH:(cb+1-ct)/DPR,coreW:(cr+1-cl)/DPR,peripheralAlphaPx:n-m,bodyAlphaPx:n,footGap:crop[3]-v.y,groundDelta:v.y-laneY(a.lane,laneX(a.x)),ops:ops.map(o=>o[1].slice(0,4)),dst:ops.map(o=>[o[1][6],o[1][7],Math.abs(o[2][0])/DPR,Math.abs(o[2][3])/DPR,o[0].width,o[0].height]),px:v.px};
  }
  function make(type,team,lane,x,uid){
   const st=heroStats(type);

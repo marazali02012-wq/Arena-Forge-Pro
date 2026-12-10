@@ -34,7 +34,7 @@ with sync_playwright() as pw:
     p.evaluate('a=>qaG01G02.setup(...a)',[t,l,4225,1.10 if os.getenv('STAGGER') else .12])
     p.wait_for_function('qaG01G02.readyPair()',timeout=30000)
     tr,pic=p.evaluate("""()=>{const r=[],p=[];let normal=0,special=0;for(let i=0;i<112;i++){const n=qaG01G02.step();r.push(n);
-       if([3,18,28].includes(i)||n.log.some(x=>x[2]==='hit')&&normal++<2||n.log.some(x=>x[2]==='af285Physical')&&special++<2||n.phase===1&&r.at(-2)?.phase===0)p.push([i,qaG01G02.shot()]);}
+       if([3,18,28,45,46,47,49,50,51,52,58,63,64,69,71].includes(i)||n.log.some(x=>x[2]==='hit')&&normal++<2||n.log.some(x=>x[2]==='af285Physical')&&special++<2||n.phase===1&&r.at(-2)?.phase===0)p.push([i,qaG01G02.shot()]);}
        return [r,p]} """)
     for i,im in pic:(out/f'{k}-{i}.webp').write_bytes(b64decode(im.split(',')[1]))
     res['rows'][k]=tr
