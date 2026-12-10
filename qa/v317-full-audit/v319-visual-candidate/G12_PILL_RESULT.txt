@@ -1,0 +1,10 @@
+{
+  "forcedRed": 8,
+  "forcedGreen": 8,
+  "randomCases": 1000,
+  "unchangedValid": 966,
+  "overlappingOld": 34,
+  "emptyNewSlots": 0,
+  "scope": "actual extracted geometry; synthetic rectangles; no rendered match"
+}
+base 585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777 candidate 95a75541c67c76be8139445e9b009274d0335c5ce89443a2a6895158946929e7 reverse PASS
