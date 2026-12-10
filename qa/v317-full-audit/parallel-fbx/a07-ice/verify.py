@@ -38,7 +38,7 @@ with sync_playwright() as pw:
   p.evaluate('qaIce.start()');p.wait_for_function('qaIce.ready()',timeout=35000)
   for team in (('ally',) if os.getenv('QA_QUICK') else ('ally','enemy')):
    for lane in (range(1) if os.getenv('QA_QUICK') else range(3)):
-    for scenario in ('special','brittle','miss'):
+    for scenario in ('special','brittle','miss','retarget'):
      key=f'{w}-{team}-{lane}-{scenario}'
      p.evaluate('a=>qaIce.setup(...a)',[team,lane,scenario])
      rows,pics=p.evaluate('''scene=>{const rows=[],pic={};for(let j=0;j<84;j++){
@@ -51,6 +51,7 @@ with sync_playwright() as pw:
        cap('special',scene==='special'&&r.hp[1]<3000);
        cap('brittle',scene==='brittle'&&r.hp[1]<3000);
        cap('miss',scene==='miss'&&(r.marks.length>0||j===30));
+       cap('retarget',scene==='retarget'&&r.aux?.[0]<3000);
        cap('pose',r.bulk&&r.phase&&r.bulk[8]>.70);
        cap('hurt',scene==='hurt'&&r.hp[0]<3000&&fr?.state==='hurt');
        cap('grave',scene==='grave'&&!r.alive&&r.stones.length);
@@ -76,6 +77,11 @@ for key,rs in res['rows'].items():
   assert not hits and all(r['brittle']==0 for r in rs),key
   if os.getenv('STRICT_ICE'):assert not marks,key
   else:assert marks,key
+ elif scenario=='retarget':
+  assert not hits and marks and rs[-1]['aux'][0]==2990,key
+  for _,m in marks:
+   want=rs[-1]['aux'][1] if os.getenv('STRICT_ICE') else rs[0]['xs'][1]
+   assert m['lane']==int(lane) and abs(m['x']-want)<1e-5,(key,m,want)
  else:
   assert len(hits)==1 and marks and rs[-1]['hp'][1]<3000,key
   assert hits[0][0]['t']==marks[0][0]['t'],key
