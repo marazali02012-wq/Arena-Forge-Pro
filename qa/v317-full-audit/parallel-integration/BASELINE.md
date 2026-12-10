@@ -33,3 +33,7 @@ Diskteki orijinal teslim tabanından GitHub’daki sabit yama dosyalarını, gir
 | Performans/Android | İki renderer ölçümü ve cihaz ayrımı bekleniyor |
 
 Doğrulanmamış oyun değişikliği, başarısız aday, canlı/Play yayını, AAB veya önceki yedek silme yok. Geri dönüş: mevcut recovery HEAD’ini ve iki bağımsız zinciri koru; bu rapor runtime’ı değiştirmez.
+
+## Paralel dal envanteri
+
+GitHub ilk ve ikinci sayfa toplam **116 uzak dal**. Kayıtlı 109 tarihî dalın tamamı aynı HEAD’de; silinen 0, değişen 0. Ek 7: recovery dalı ve altı paralel çalışma dalı. Bu bir Git referans karşılaştırmasıdır; 116 dalda oyun çalıştırıldığı anlamına gelmez.
