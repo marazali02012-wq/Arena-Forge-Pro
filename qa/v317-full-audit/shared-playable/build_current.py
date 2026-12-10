@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Arena Forge Pro / recovery development shared playable. Not an app release.
 
-Phase 11: ten verified patches (G01, G12v2, peer hand draw, G18, G10 Gold,
-A08, A09, Q08, A07, A12), then supplied A01 art plus 32-frame walk V2.
+Phase 12: ten verified patches (G01, G12v2, peer hand draw, G18, G10 Gold,
+A08, A09, Q08, A07, A12), supplied A01 V2, then overlapping gold-dome opacity.
 Exact original V320 can be restored from its verified owner-only ZIP. The
-current playable is available to the owner as Arena_Forge_Pro_Gelistirme_10_Yama_A01_V2.zip.
+current playable is available to the owner as Arena_Forge_Pro_Gelistirme_A01_Altin_Kubbe.zip.
 Neither complete game nor proprietary art is published here. Run with Python 3.11+ and zstd installed:
   python build_current.py exact-v320.html index.html Arena_Forge_Pro_A01_V2_Rebuild.zst
   python build_current.py exact-v320.html rollback-ten.html --ten
+  python build_current.py exact-v320.html rollback-a01.html Arena_Forge_Pro_A01_V2_Rebuild.zst --a01-rollback
 """
 import base64
 import hashlib
@@ -19,9 +20,14 @@ import tempfile
 
 STOCK='585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777'
 TEN='8980d308e030e182d8d7ef7cdd3a08aac540cdc9cd06c2fd108dfb4c768c0351'
-CURRENT='c4e5166092458115ceda139239786023d073c0fefc1f26b1076b1a938a2d238e'
-CURRENT_BYTES=86449729
-PRIVATE_ZIP_SHA='e1b3df442387528819df35614a955b5e6c5161be1707484dfd6553b8b20da3d5'
+A01='c4e5166092458115ceda139239786023d073c0fefc1f26b1076b1a938a2d238e'
+A01_BYTES=86449729
+A01_ROLLBACK_ZIP_SHA='e1b3df442387528819df35614a955b5e6c5161be1707484dfd6553b8b20da3d5'
+CURRENT='0fd1a8f3b2d9bc984e03b9485e1b73cecf26ff827bdbaee86c96c26610c50f1e'
+CURRENT_BYTES=86450422
+PRIVATE_ZIP_SHA='edbbb3ee72e15aea65a974e41aedbb6b8f956a1703ded5f783970834a6699b5a'
+GOLD_BEFORE="  ctx.globalAlpha*=u.hp>0?.43:.30; // V319: shield remains visible without hiding the fighter\n".encode()
+GOLD_AFTER="  let alpha=u.hp>0?.43:.30;\n  // Altin Nobet's gold domes are individually transparent, but stacked sprites\n  // can hide fighters. Share the original opacity budget only where domes meet.\n  if((u._af285DomeC|0)===1){\n    let overlap=1;\n    const l=pos.x-Wf/2,r=pos.x+Wf/2,topY=pos.y+2-Hf*M.ground,botY=topY+Hf;\n    for(const v of units){\n      if(v===u||(v._af285DomeC|0)!==1||!(v._af285Dome>0)||v._af285DomeB>0&&elapsed-v._af285DomeB>=.42)continue;\n      const p=af285Pos(v),vh=Math.min(Math.max(p.top||0,p.px*.8)*1.24,Math.max(1,(p.y-Math.max(2,H*.145))/(M.ground-M.domeTop)));\n      const vx=vh*.66,vy=p.y+2-vh*M.ground;\n      if(p.x+vx>l&&p.x-vx<r&&vy+vh>topY&&vy<botY)overlap++;\n    }\n    if(overlap>1)alpha=Math.min(alpha,1-Math.pow(.57,1/overlap));\n  }\n  ctx.globalAlpha*=alpha;\n".encode()
 TEN_BYTES=84504301
 TEN_ROLLBACK_ZIP_SHA='885cde9c8d6f8a76e7046d192420ae170838dfb6eaeb322f463178a5626f2864'
 A01_DELTA_SHA='c2d2a4b34e288662f1d28a6373fc5d8554c2d2560ea389730cf3f8ad32554aed'
@@ -40,11 +46,12 @@ def apply(base,delta,target,pinned):
         raise ValueError('Reconstructed HTML SHA256 mismatch')
 
 def main():
-    if len(sys.argv)!=4:
+    if not (len(sys.argv)==4 or len(sys.argv)==5 and sys.argv[4]=='--a01-rollback' and sys.argv[3]!='--ten'):
         sys.exit(__doc__)
     base,output=[pathlib.Path(x).resolve() for x in sys.argv[1:3]]
     a01=sys.argv[3]
-    target,expected_size=(TEN,TEN_BYTES) if a01=='--ten' else (CURRENT,CURRENT_BYTES)
+    roll=len(sys.argv)==5
+    target,expected_size=(TEN,TEN_BYTES) if a01=='--ten' else (A01,A01_BYTES) if roll else (CURRENT,CURRENT_BYTES)
     if digest(base)!=STOCK:
         raise ValueError('Wrong exact V320 input')
     with tempfile.TemporaryDirectory(prefix='arena-recovery-') as tmp:
@@ -60,8 +67,17 @@ def main():
             if digest(delta)!=A01_DELTA_SHA:
                 raise ValueError('Wrong private A01 patch')
             final=root/'a01.html'
-            apply(built,delta,final,CURRENT)
+            apply(built,delta,final,A01)
             built=final
+            if not roll:
+                raw=final.read_bytes()
+                if raw.count(GOLD_BEFORE)!=1 or GOLD_AFTER in raw:
+                    raise ValueError('Gold dome source anchor mismatch')
+                fixed=raw.replace(GOLD_BEFORE,GOLD_AFTER,1)
+                if fixed.count(GOLD_AFTER)!=1 or fixed.replace(GOLD_AFTER,GOLD_BEFORE,1)!=raw:
+                    raise ValueError('Gold dome reverse mismatch')
+                built=root/'gold.html'
+                built.write_bytes(fixed)
         if digest(built)!=target or built.stat().st_size!=expected_size:
             raise ValueError('Canonical output integrity mismatch')
         with built.open('rb') as source,output.open('xb') as sink:
@@ -87,3 +103,11 @@ if __name__=='__main__':
 # Cloud Canvas cold decode rises, genuine render WebGL/Android/C55 30 FPS
 # and release visual acceptance remain open; no bundled AAB or deployment.
 # Full ten candidate and original V320 retained byte-identical as rollbacks.
+
+# Phase 12 dev increment: G10 Altin Nobet overlapping gold dome only. Shared
+# contrast changes 206 to 108-109/255; 580 paired actual mechanics and 290
+# single/blue control ticks equal (worker proof 62a01499c60b254ea550e638182fae672331ef5c).
+# 800x360 exact candidate real local guest -> Gizli 30s loss -> return -> reopen
+# single result, guide restored and profile equal, zero JS.
+# Exact smoke SHA256 706c3d0bcf663b2bc362a4a822d50c342f95cee0b32b431942cb45b79f916a49.
+# No G06, new live changes, WebGL or hardware clearance.
