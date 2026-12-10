@@ -1,0 +1,7 @@
+# G06 M03 Donduran Ok — ortak geliştirme koduna ön uyum
+
+- Güncel oyun: `c4e5166092458115ceda139239786023d073c0fefc1f26b1076b1a938a2d238e`. Kurucu/geri dönüş değişmedi.
+- Kaynaklar: `b80485af` özel ok, `f19dcfb75544f672ab043870a036bf0cc87dc458` ayna görünümü. Güncel kaynakta yalnız literal farklar incelendi; komut dosyalarındaki özgün SHA kapıları kaldırılmadı veya yürütülmedi.
+- SHA bağlı özgün yeniden üretim: 585578e4… → d708e4ce52391a949e084f8c02e1049e9d2760647a758d1862c75d8904f0766b → 5283f97c0e5f47a192ca0b186433bc225557cc1df655e809bd4b031ab7864413. Güncel kaynakta 7 tekil fark ve ters sırada bayt eşitliği. Denetimde oluşan eşlenmemiş olası çıktı `f84b037617dd52de3db786b981c3329a6570b8df86611e92a13f3897392ea2c2` (86.451.590 bayt); çalıştırılmadı, yayımlanmadı.
+- Mevcut `a/b` efekt alanlarına minyon kimlikleri ekleniyor; oyun durumu/hasar değişmesi amaçlanmıyor. Eski gönderici bu alanları sıfır bırakırsa yeni alıcıdaki özel dal erken çıkıyor. Kaynak minyon yoksa, koridor/takım değişirse veya hedef yoksa da ayrı sınırlar var. Eski/yeni eş koşulu yürütülmeden uygun kabul edilmez. Yerel eski testte iki ayrı tarayıcıda 9/9 görünüm gerçek snapshot uygulamasında, fakat taşımada soket yoktu.
+- En küçük sonraki sınama: aynı güncel adaydan ana/alıcı ve eski→yeni snapshot rolü; aynı kimlik, gerçek uçuş yayı, kopya/karışık panik durumları; her iki ölçüde darbe ve hedef HP eşit, normal ok ve eski sarı çizgi geri dönmez. Geçerliyse ayrı QA, doğrulanmadan ortak geliştirmeye dahi aktarılmaz. A01 ve yeni Altın Nöbet kubbe deneyiyle karıştırılmaz.
