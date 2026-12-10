@@ -1,0 +1,123 @@
+{
+  "sha256": "205362b2842ffef77a902a3356b0f8d413528ff30bb37c373d4b4268ed7e1ddc",
+  "fixture_card_level": 20,
+  "rows": [
+    {
+      "width": 800,
+      "before": {
+        "e": {
+          "stage": 1,
+          "wins": 0,
+          "losses": 0,
+          "dust": 0,
+          "best": 0
+        },
+        "coins": 250,
+        "settled": false,
+        "cups": 0,
+        "chests": 0
+      },
+      "after": {
+        "e": {
+          "stage": 2,
+          "wins": 1,
+          "losses": 0,
+          "dust": 2,
+          "best": 70
+        },
+        "coins": 288,
+        "settled": true,
+        "cups": 0,
+        "chests": 0
+      },
+      "reopen": [
+        {
+          "e": {
+            "stage": 2,
+            "wins": 1,
+            "losses": 0,
+            "dust": 2,
+            "best": 70
+          },
+          "coins": 288,
+          "settled": true,
+          "cups": 0,
+          "chests": 0
+        },
+        {
+          "e": {
+            "stage": 2,
+            "wins": 1,
+            "losses": 0,
+            "dust": 2,
+            "best": 70
+          },
+          "coins": 288,
+          "settled": true,
+          "cups": 0,
+          "chests": 0
+        }
+      ],
+      "results": [
+        {
+          "v": "win",
+          "mode": "echo",
+          "resultMode": "",
+          "kind": "echo",
+          "sec": 124,
+          "gain": {
+            "cups": 0,
+            "credits": 38,
+            "tp": 0,
+            "dust": 0,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 31,
+            "kills": 70,
+            "damage": 3051,
+            "towerDamage": 0,
+            "portalTaken": 7589,
+            "spells": 0,
+            "lost": 3
+          }
+        }
+      ],
+      "errors": [],
+      "drags": 31,
+      "waves": [
+        {
+          "label": "1. DALGA TEM\u0130ZLEND\u0130",
+          "hp_before": 38894,
+          "units_before": 5,
+          "hp_after": 38894,
+          "units_after": 5
+        },
+        {
+          "label": "2. DALGA TEM\u0130ZLEND\u0130",
+          "hp_before": 32230,
+          "units_before": 4,
+          "hp_after": 32230,
+          "units_after": 4
+        },
+        {
+          "label": "3. DALGA TEM\u0130ZLEND\u0130",
+          "hp_before": 32230,
+          "units_before": 2,
+          "hp_after": 32230,
+          "units_after": 2
+        }
+      ],
+      "last_battle": {
+        "playing": false,
+        "enemyHP": 0,
+        "allyHP": 32230,
+        "lanes": [
+          100.6,
+          150.5,
+          200.4
+        ]
+      }
+    }
+  ]
+}
