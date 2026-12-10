@@ -1,0 +1,1898 @@
+{
+  "before": "06fb34214e8a5029ea49b03edecba25033b167719fa2d78a37b4b7810e72efce",
+  "after": "c4e5166092458115ceda139239786023d073c0fefc1f26b1076b1a938a2d238e",
+  "runs": {
+    "800-ally-L1-idle": {
+      "before": {
+        "firstDamage": null,
+        "hpEnd": [
+          3000,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": null
+      },
+      "after": {
+        "firstDamage": null,
+        "hpEnd": [
+          3000,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": null
+      },
+      "mechanicalDiffs": []
+    },
+    "800-ally-L1-advance": {
+      "before": {
+        "firstDamage": [
+          179,
+          [
+            3000,
+            2974
+          ],
+          [
+            {
+              "state": "attack",
+              "frame": 3,
+              "facing": 1,
+              "team": "ally",
+              "x": 467.3344000000012,
+              "y": 150.5929035,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.5929035
+            }
+          ]
+        ],
+        "hpEnd": [
+          3000,
+          2974
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            7
+          ],
+          "walk": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "attack": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": 172
+      },
+      "after": {
+        "firstDamage": [
+          179,
+          [
+            3000,
+            2974
+          ],
+          [
+            {
+              "state": "attack",
+              "frame": 3,
+              "facing": 1,
+              "team": "ally",
+              "x": 467.3344000000012,
+              "y": 150.5929035,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.5929035
+            }
+          ]
+        ],
+        "hpEnd": [
+          3000,
+          2974
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            7
+          ],
+          "walk": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "attack": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": 172
+      },
+      "mechanicalDiffs": []
+    },
+    "800-ally-L1-charge": {
+      "before": {
+        "firstDamage": [
+          129,
+          [
+            3000,
+            2984
+          ],
+          [
+            {
+              "state": "skill",
+              "frame": 7,
+              "facing": 1,
+              "team": "ally",
+              "x": 349.0623999999996,
+              "y": 150.4028235,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.4028235
+            }
+          ]
+        ],
+        "hpEnd": [
+          3000,
+          2774
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "attack": [],
+          "skill": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": 62
+      },
+      "after": {
+        "firstDamage": [
+          129,
+          [
+            3000,
+            2984
+          ],
+          [
+            {
+              "state": "skill",
+              "frame": 7,
+              "facing": 1,
+              "team": "ally",
+              "x": 349.0623999999996,
+              "y": 150.4028235,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.4028235
+            }
+          ]
+        ],
+        "hpEnd": [
+          3000,
+          2774
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "attack": [],
+          "skill": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": 62
+      },
+      "mechanicalDiffs": []
+    },
+    "800-ally-L1-hurt": {
+      "before": {
+        "firstDamage": [
+          12,
+          [
+            2977,
+            3000
+          ],
+          [
+            {
+              "state": "hurt",
+              "frame": 0,
+              "facing": 1,
+              "team": "ally",
+              "x": 379.84,
+              "y": 150.4522875,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.4522875
+            }
+          ]
+        ],
+        "hpEnd": [
+          2977,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "graveTicks": 0,
+        "walkAttack": null
+      },
+      "after": {
+        "firstDamage": [
+          12,
+          [
+            2977,
+            3000
+          ],
+          [
+            {
+              "state": "hurt",
+              "frame": 0,
+              "facing": 1,
+              "team": "ally",
+              "x": 379.84,
+              "y": 150.4522875,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.4522875
+            }
+          ]
+        ],
+        "hpEnd": [
+          2977,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "graveTicks": 0,
+        "walkAttack": null
+      },
+      "mechanicalDiffs": []
+    },
+    "800-ally-L1-grave": {
+      "before": {
+        "firstDamage": [
+          12,
+          [
+            0,
+            3000
+          ],
+          []
+        ],
+        "hpEnd": [
+          0,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            4,
+            5
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 73,
+        "walkAttack": null
+      },
+      "after": {
+        "firstDamage": [
+          12,
+          [
+            0,
+            3000
+          ],
+          []
+        ],
+        "hpEnd": [
+          0,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            4,
+            5
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 73,
+        "walkAttack": null
+      },
+      "mechanicalDiffs": []
+    },
+    "800-enemy-L1-idle": {
+      "before": {
+        "firstDamage": null,
+        "hpEnd": [
+          3000,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": null
+      },
+      "after": {
+        "firstDamage": null,
+        "hpEnd": [
+          3000,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": null
+      },
+      "mechanicalDiffs": []
+    },
+    "800-enemy-L1-advance": {
+      "before": {
+        "firstDamage": [
+          179,
+          [
+            3000,
+            2974
+          ],
+          [
+            {
+              "state": "attack",
+              "frame": 3,
+              "facing": -1,
+              "team": "enemy",
+              "x": 332.6655999999971,
+              "y": 150.3764715,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.3764715
+            }
+          ]
+        ],
+        "hpEnd": [
+          3000,
+          2974
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            7
+          ],
+          "walk": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "attack": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": 172
+      },
+      "after": {
+        "firstDamage": [
+          179,
+          [
+            3000,
+            2974
+          ],
+          [
+            {
+              "state": "attack",
+              "frame": 3,
+              "facing": -1,
+              "team": "enemy",
+              "x": 332.6655999999971,
+              "y": 150.3764715,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.3764715
+            }
+          ]
+        ],
+        "hpEnd": [
+          3000,
+          2974
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            7
+          ],
+          "walk": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "attack": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": 172
+      },
+      "mechanicalDiffs": []
+    },
+    "800-enemy-L1-charge": {
+      "before": {
+        "firstDamage": [
+          129,
+          [
+            3000,
+            2984
+          ],
+          [
+            {
+              "state": "skill",
+              "frame": 7,
+              "facing": -1,
+              "team": "enemy",
+              "x": 450.9375999999981,
+              "y": 150.5665515,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.5665515
+            }
+          ]
+        ],
+        "hpEnd": [
+          3000,
+          2774
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "attack": [],
+          "skill": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": 62
+      },
+      "after": {
+        "firstDamage": [
+          129,
+          [
+            3000,
+            2984
+          ],
+          [
+            {
+              "state": "skill",
+              "frame": 7,
+              "facing": -1,
+              "team": "enemy",
+              "x": 450.9375999999981,
+              "y": 150.5665515,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.5665515
+            }
+          ]
+        ],
+        "hpEnd": [
+          3000,
+          2774
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "attack": [],
+          "skill": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": 62
+      },
+      "mechanicalDiffs": []
+    },
+    "800-enemy-L1-hurt": {
+      "before": {
+        "firstDamage": [
+          12,
+          [
+            2977,
+            3000
+          ],
+          [
+            {
+              "state": "hurt",
+              "frame": 0,
+              "facing": -1,
+              "team": "enemy",
+              "x": 420.16,
+              "y": 150.5170875,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.5170875
+            }
+          ]
+        ],
+        "hpEnd": [
+          2977,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "graveTicks": 0,
+        "walkAttack": null
+      },
+      "after": {
+        "firstDamage": [
+          12,
+          [
+            2977,
+            3000
+          ],
+          [
+            {
+              "state": "hurt",
+              "frame": 0,
+              "facing": -1,
+              "team": "enemy",
+              "x": 420.16,
+              "y": 150.5170875,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.5170875
+            }
+          ]
+        ],
+        "hpEnd": [
+          2977,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "graveTicks": 0,
+        "walkAttack": null
+      },
+      "mechanicalDiffs": []
+    },
+    "800-enemy-L1-grave": {
+      "before": {
+        "firstDamage": [
+          12,
+          [
+            0,
+            3000
+          ],
+          []
+        ],
+        "hpEnd": [
+          0,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            4,
+            5
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 73,
+        "walkAttack": null
+      },
+      "after": {
+        "firstDamage": [
+          12,
+          [
+            0,
+            3000
+          ],
+          []
+        ],
+        "hpEnd": [
+          0,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            4,
+            5
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 73,
+        "walkAttack": null
+      },
+      "mechanicalDiffs": []
+    },
+    "740-ally-L1-idle": {
+      "before": {
+        "firstDamage": null,
+        "hpEnd": [
+          3000,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": null
+      },
+      "after": {
+        "firstDamage": null,
+        "hpEnd": [
+          3000,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": null
+      },
+      "mechanicalDiffs": []
+    },
+    "740-ally-L1-advance": {
+      "before": {
+        "firstDamage": [
+          179,
+          [
+            3000,
+            2974
+          ],
+          [
+            {
+              "state": "attack",
+              "frame": 3,
+              "facing": 1,
+              "team": "ally",
+              "x": 432.2843200000012,
+              "y": 150.5929035,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.5929035
+            }
+          ]
+        ],
+        "hpEnd": [
+          3000,
+          2974
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            7
+          ],
+          "walk": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "attack": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": 172
+      },
+      "after": {
+        "firstDamage": [
+          179,
+          [
+            3000,
+            2974
+          ],
+          [
+            {
+              "state": "attack",
+              "frame": 3,
+              "facing": 1,
+              "team": "ally",
+              "x": 432.2843200000012,
+              "y": 150.5929035,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.5929035
+            }
+          ]
+        ],
+        "hpEnd": [
+          3000,
+          2974
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            7
+          ],
+          "walk": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "attack": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": 172
+      },
+      "mechanicalDiffs": []
+    },
+    "740-ally-L1-charge": {
+      "before": {
+        "firstDamage": [
+          129,
+          [
+            3000,
+            2984
+          ],
+          [
+            {
+              "state": "skill",
+              "frame": 7,
+              "facing": 1,
+              "team": "ally",
+              "x": 322.8827199999996,
+              "y": 150.4028235,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.4028235
+            }
+          ]
+        ],
+        "hpEnd": [
+          3000,
+          2774
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "attack": [],
+          "skill": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": 62
+      },
+      "after": {
+        "firstDamage": [
+          129,
+          [
+            3000,
+            2984
+          ],
+          [
+            {
+              "state": "skill",
+              "frame": 7,
+              "facing": 1,
+              "team": "ally",
+              "x": 322.8827199999996,
+              "y": 150.4028235,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.4028235
+            }
+          ]
+        ],
+        "hpEnd": [
+          3000,
+          2774
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "attack": [],
+          "skill": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": 62
+      },
+      "mechanicalDiffs": []
+    },
+    "740-ally-L1-hurt": {
+      "before": {
+        "firstDamage": [
+          12,
+          [
+            2977,
+            3000
+          ],
+          [
+            {
+              "state": "hurt",
+              "frame": 0,
+              "facing": 1,
+              "team": "ally",
+              "x": 351.352,
+              "y": 150.4522875,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.4522875
+            }
+          ]
+        ],
+        "hpEnd": [
+          2977,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "graveTicks": 0,
+        "walkAttack": null
+      },
+      "after": {
+        "firstDamage": [
+          12,
+          [
+            2977,
+            3000
+          ],
+          [
+            {
+              "state": "hurt",
+              "frame": 0,
+              "facing": 1,
+              "team": "ally",
+              "x": 351.352,
+              "y": 150.4522875,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.4522875
+            }
+          ]
+        ],
+        "hpEnd": [
+          2977,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "graveTicks": 0,
+        "walkAttack": null
+      },
+      "mechanicalDiffs": []
+    },
+    "740-ally-L1-grave": {
+      "before": {
+        "firstDamage": [
+          12,
+          [
+            0,
+            3000
+          ],
+          []
+        ],
+        "hpEnd": [
+          0,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            4,
+            5
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 73,
+        "walkAttack": null
+      },
+      "after": {
+        "firstDamage": [
+          12,
+          [
+            0,
+            3000
+          ],
+          []
+        ],
+        "hpEnd": [
+          0,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            4,
+            5
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 73,
+        "walkAttack": null
+      },
+      "mechanicalDiffs": []
+    },
+    "740-enemy-L1-idle": {
+      "before": {
+        "firstDamage": null,
+        "hpEnd": [
+          3000,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": null
+      },
+      "after": {
+        "firstDamage": null,
+        "hpEnd": [
+          3000,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": null
+      },
+      "mechanicalDiffs": []
+    },
+    "740-enemy-L1-advance": {
+      "before": {
+        "firstDamage": [
+          179,
+          [
+            3000,
+            2974
+          ],
+          [
+            {
+              "state": "attack",
+              "frame": 3,
+              "facing": -1,
+              "team": "enemy",
+              "x": 307.7156799999973,
+              "y": 150.3764715,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.3764715
+            }
+          ]
+        ],
+        "hpEnd": [
+          3000,
+          2974
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            7
+          ],
+          "walk": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "attack": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": 172
+      },
+      "after": {
+        "firstDamage": [
+          179,
+          [
+            3000,
+            2974
+          ],
+          [
+            {
+              "state": "attack",
+              "frame": 3,
+              "facing": -1,
+              "team": "enemy",
+              "x": 307.7156799999973,
+              "y": 150.3764715,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.3764715
+            }
+          ]
+        ],
+        "hpEnd": [
+          3000,
+          2974
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            7
+          ],
+          "walk": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "attack": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": 172
+      },
+      "mechanicalDiffs": []
+    },
+    "740-enemy-L1-charge": {
+      "before": {
+        "firstDamage": [
+          129,
+          [
+            3000,
+            2984
+          ],
+          [
+            {
+              "state": "skill",
+              "frame": 7,
+              "facing": -1,
+              "team": "enemy",
+              "x": 417.1172799999983,
+              "y": 150.5665515,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.5665515
+            }
+          ]
+        ],
+        "hpEnd": [
+          3000,
+          2774
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "attack": [],
+          "skill": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": 62
+      },
+      "after": {
+        "firstDamage": [
+          129,
+          [
+            3000,
+            2984
+          ],
+          [
+            {
+              "state": "skill",
+              "frame": 7,
+              "facing": -1,
+              "team": "enemy",
+              "x": 417.1172799999983,
+              "y": 150.5665515,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.5665515
+            }
+          ]
+        ],
+        "hpEnd": [
+          3000,
+          2774
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "attack": [],
+          "skill": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "hurt": []
+        },
+        "graveTicks": 0,
+        "walkAttack": 62
+      },
+      "mechanicalDiffs": []
+    },
+    "740-enemy-L1-hurt": {
+      "before": {
+        "firstDamage": [
+          12,
+          [
+            2977,
+            3000
+          ],
+          [
+            {
+              "state": "hurt",
+              "frame": 0,
+              "facing": -1,
+              "team": "enemy",
+              "x": 388.648,
+              "y": 150.5170875,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.5170875
+            }
+          ]
+        ],
+        "hpEnd": [
+          2977,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "graveTicks": 0,
+        "walkAttack": null
+      },
+      "after": {
+        "firstDamage": [
+          12,
+          [
+            2977,
+            3000
+          ],
+          [
+            {
+              "state": "hurt",
+              "frame": 0,
+              "facing": -1,
+              "team": "enemy",
+              "x": 388.648,
+              "y": 150.5170875,
+              "px": 68.1912,
+              "feet": 61,
+              "scale": 1.6631999999999998,
+              "hover": 0,
+              "nativeW": 960,
+              "groundY": 150.5170875
+            }
+          ]
+        ],
+        "hpEnd": [
+          2977,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            0,
+            1,
+            2,
+            4,
+            5,
+            6,
+            7
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        "graveTicks": 0,
+        "walkAttack": null
+      },
+      "mechanicalDiffs": []
+    },
+    "740-enemy-L1-grave": {
+      "before": {
+        "firstDamage": [
+          12,
+          [
+            0,
+            3000
+          ],
+          []
+        ],
+        "hpEnd": [
+          0,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            4,
+            5
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 73,
+        "walkAttack": null
+      },
+      "after": {
+        "firstDamage": [
+          12,
+          [
+            0,
+            3000
+          ],
+          []
+        ],
+        "hpEnd": [
+          0,
+          3000
+        ],
+        "drawStates": {
+          "idle": [
+            4,
+            5
+          ],
+          "walk": [],
+          "attack": [],
+          "skill": [],
+          "hurt": []
+        },
+        "graveTicks": 73,
+        "walkAttack": null
+      },
+      "mechanicalDiffs": []
+    }
+  }
+}
