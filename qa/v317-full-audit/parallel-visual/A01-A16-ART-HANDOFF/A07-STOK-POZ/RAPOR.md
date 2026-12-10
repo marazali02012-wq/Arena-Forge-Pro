@@ -1,0 +1,9 @@
+# A07 Buz Elementali — üst gövde ve normal vuruş
+
+Test başlangıcında kesin V320 `556fbd30d24e5ad427c405631aba9fd501e20313dc3f6789dc5d3d63104ed269`; `af37_buz_elementali`. 740×360/800×360 × iki taraf × üç koridor × 4 durum, 48 farklı koşu / 5.340 oyun tiki. Disk dolunca 740'ı yeniden çalıştırmak yerine 24 eksiksiz satır kurtarıldı; 800 kalan 24 ve orta koridorda iki 740 ayrıntılı t-tama ekran probu /tmp'de aynı SHA ile alındı. Kesinlikle sonradan gelen G14 HTML karıştırılmadı. Kırılgan Buz özel efekt çalışması tekrar edilmedi.
+
+- Görünür buz gövde ve mavi kristal omuzlar iki yönde okunur; ön yumruk/ön kol aynı canlı camgöbeği değerinde, gövdeyle birleşiyor ve normal darbenin nereden çıktığı zor seçiliyor. Kaynak `w:[]`, tüm çalıştırılan rig karelerinde ekipman 0, çıplak buz yumruğu korunmalı. Yeni kaynak tasarımı farklı aydınlık/kontrastla yumruk, gövde ve omuz düzlemini ayırsın; yeni silah veya parıltı gerekmiyor. Tekil ayak kilidi ölçülmedi.
+- Normal ilk darbe 12/12 t186 −25. Yoğun orta koridor 740 ve 800 iki yön render kancası doğruladı: Canvas `AF321.skin2D`, 4×4 baked atlas yok. Dört ayrı örnekte üst mavi silüet t183→t186 yaklaşık 8–12 çıkış px aşağı (eşik maskesinin yüzde 5'i). İlk kaba örneğin t189’da ilk görünümünü sabit 48 ms zamanlama bugı sayma: tekrar t184–186’da aynı isabetle hareket gösterdi. Seyrek gözlem veya render cache etkisi ayrıca ayrıştırılmadı.
+- Gelen darbe 12/12 t012 −22. Ayrı lethal koşuda t012 eski bronz/mavi taş görünüyor, 68 örnekte eski mezar çiziliyor. Tam sönme, WebGL, fiziksel Android, doğal tam maç bu kapsamda yok.
+
+[Özel kanıt](https://drive.google.com/file/d/1GAdB5ZQsQ_KblYcwifIlxypqpXKgvpJC/view), 645.229 bayt ve SHA256 `7809c495046d4d563fd39c25a89c8f690d271471e9025dac6dd52928e3468612`; Drive ve ZIP CRC doğrulandı. Oyun dosyası/görsel/üretim değiştirilmedi.
