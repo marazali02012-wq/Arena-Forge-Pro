@@ -1,0 +1,48 @@
+name: V317 Dot A01 lethal hit and gravestone (not release)
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-dot-a01-grave.yml','qa/v317-full-audit/dot-visual-a01/death-fixture.py','qa/v317-full-audit/dot-visual-a01/check-grave.py']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Recover exact stock and grounded-walk candidates
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p base evidence harness
+          gh run download 48434342590 -R "$GITHUB_REPOSITORY" -n v317-rarity-visual-source-not-release --dir base
+          python3 -m pip install playwright==1.56.0 Pillow==11.3.0
+          python3 -m playwright install --with-deps chromium
+          qa=qa/v317-full-audit/dot-visual-a01
+          sed "/assert case\['firstHit'\]/c\     assert case['deadTick']>0,(width,team,lane,'no lethal hit')" "$qa/verify.py" > harness/verify.py
+          grep -F "no lethal hit" harness/verify.py
+          python3 "$qa/death-fixture.py" "$qa/fixture.js" harness/fixture.js
+          node --check harness/fixture.js
+          python3 "$qa/make-idle-preview.py" base/index.html idle.html "$qa/gece-yirticisi-concept.webp"
+          python3 "$qa/align-ground.py" idle.html "$qa/walk-atlas.webp" walk-ground.webp
+          python3 "$qa/patch-walk.py" idle.html candidate.html walk-ground.webp --grounded | tee evidence/build.txt
+      - name: Observe normal damage taking a 55 HP QA target to zero
+        run: |
+          set -euo pipefail
+          qa=qa/v317-full-audit/dot-visual-a01
+          trap 'cp before/checks.json evidence/before.json 2>/dev/null || true; cp after/checks.json evidence/after.json 2>/dev/null || true; cp before/*failure.png after/*failure.png evidence/ 2>/dev/null || true' EXIT
+          python3 harness/verify.py base/index.html before a7fdae97556be7ac9c592bb3980f68471e61dc9d9b082de16b1eb7a6664c987f
+          python3 harness/verify.py candidate.html after cdd098db65458ef2fcafc738a71d77e5470aa4d61cc7417119816bbb2e960111
+          python3 "$qa/check-grave.py" before after evidence/grave.json | tee evidence/parity.txt
+          cp after/*-grave.webp evidence/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-dot-a01-grave-evidence
+          path: evidence/
+          retention-days: 14
