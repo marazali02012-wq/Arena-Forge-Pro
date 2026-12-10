@@ -126,6 +126,22 @@
 
 ## QA, test, paket aracı ve rapor kayıtları
 
+### 49499ed · P0 yerel Sancak gerçek maç kanıtı
+- **TEST BEKLİYOR** · QA / rapor · Ajan 5 · 2026-12-10 22:29:40 UTC
+- Dal: `dot/phase28-p0-online`; commit: [`49499ed7afba4710c30b2297ab2a3e8c1412fc6a`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/49499ed7afba4710c30b2297ab2a3e8c1412fc6a).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday HTML yok.
+- Test: iki yerel 740/800 istemci, doğal bayrak sonucu 66,09 sn ve 90,03–69,60; iki portal 0 iken maç doğru biçimde devam etti. 607/607 ağ durumu eş, kişi başına bir makbuz, iki açılış. Kupa servisi benzetimli; canlı, Android ve 2v2 açık.
+- Drive: özel sahip kanıtı SHA-256 `7999417bab3bae052a88c107252034bbabba90781cc2539bce012701bb7fa294`.
+- Dosyalar: `qa/v317-full-audit/phase28-p0-online/P0-SANCAK-SONUC.md`.
+
+### ff6b5a7 · P0 yerel Sancak test sürücüsü
+- **TEST BEKLİYOR** · QA / rapor · Ajan 5 · 2026-12-10 22:29:38 UTC
+- Dal: `dot/phase28-p0-online`; commit: [`ff6b5a7dac4406a6f7bd7d1a3269bce3af6299a1`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ff6b5a7dac4406a6f7bd7d1a3269bce3af6299a1).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday HTML yok.
+- Test: iki yerel 740/800 istemci, doğal bayrak sonucu 66,09 sn ve 90,03–69,60; iki portal 0 iken maç doğru biçimde devam etti. 607/607 ağ durumu eş, kişi başına bir makbuz, iki açılış. Kupa servisi benzetimli; canlı, Android ve 2v2 açık.
+- Drive: özel sahip kanıtı SHA-256 `7999417bab3bae052a88c107252034bbabba90781cc2539bce012701bb7fa294`.
+- Dosyalar: `qa/v317-full-audit/phase28-p0-online/verify_sancak_p0.py`.
+
 ### 74ea83f · P0 tam Yankı ve solo Kolosus maç sonuçları
 - **TEST BEKLİYOR** · QA / rapor · Ajan 4 · 2026-12-10 22:27:37 UTC
 - Dal: `dot/phase28-p0-nine-mode-qa`; commit: [`74ea83fb4dbb332656cd9b324f6003fec413799c`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/74ea83fb4dbb332656cd9b324f6003fec413799c).
