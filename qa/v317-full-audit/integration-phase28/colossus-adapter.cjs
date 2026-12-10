@@ -2,8 +2,9 @@
 const {ColossusRoom}=require('./colossus-room.cjs');
 // Isolated test adapter. Transport owns socket IDs and authentication, never the client.
 class ColossusAdapter {
-  #connections=new Map(); #room=null; #ids; #options;
-  constructor({roomId,userIds,validateSetup,validateCommand}) {
+  #connections=new Map(); #room=null; #ids; #options; #journal=[]; #journalLimit;
+  constructor({roomId,userIds,validateSetup,validateCommand,journalLimit=2048}) {
+    if(!Number.isSafeInteger(journalLimit)||journalLimit<1||journalLimit>4096)throw new Error('invalid_journal_limit');this.#journalLimit=journalLimit;
     this.#ids=[...userIds];this.#options={roomId,userIds:[...userIds],validateSetup,validateCommand};
     if(this.#ids.length!==4||new Set(this.#ids).size!==4)throw new Error('invalid_roster');
   }
@@ -11,11 +12,21 @@ class ColossusAdapter {
   #broadcast(type,data){return [...this.#connections.keys()].map(s=>this.#send(s,type,data));}
   #state(){return this.#broadcast('state',{state:this.#room.state()});}
   #maybeStart(){const s=this.#room.state();if(s.phase==='setup'&&s.players.every(p=>p.online&&p.ready&&p.configured)){this.#room.start();return this.#broadcast('battle_start',{state:this.#room.state()});}return [];}
-  connect(socket,id){
+  connect(socket,id,afterSequence){
     if(typeof socket!=='string'||!socket||this.#connections.has(socket))throw new Error('invalid_socket');
     if(!this.#ids.includes(id))throw new Error('not_member');
     if([...this.#connections.values()].some(p=>p.id===id))throw new Error('already_connected');
-    if(this.#room){const p=this.#room.rejoin(id);this.#connections.set(socket,{id,epoch:p.epoch});return [this.#send(socket,'rejoined',{player:p,state:this.#room.state()}),...this.#state(),...this.#maybeStart()];}
+    if(this.#room){
+      const state=this.#room.state(),through=state.sequence;
+      if(!Number.isSafeInteger(afterSequence)||afterSequence<0||afterSequence>through)throw new Error('invalid_replay_cursor');
+      const oldest=this.#journal[0]?.serverSequence??through+1;
+      if(afterSequence<oldest-1)throw new Error('replay_history_unavailable');
+      const missing=this.#journal.filter(e=>e.serverSequence>afterSequence);
+      const p=this.#room.rejoin(id);this.#connections.set(socket,{id,epoch:p.epoch});
+      const replay=[];
+      for(let i=0;i<missing.length;i+=32)replay.push(this.#send(socket,'replay',{events:structuredClone(missing.slice(i,i+32))}));
+      return [this.#send(socket,'rejoined',{player:p,state:this.#room.state()}),...replay,this.#send(socket,'replay_end',{through}),...this.#state(),...this.#maybeStart()];
+    }
     this.#connections.set(socket,{id,epoch:1});
     if(this.#connections.size<4)return this.#broadcast('waiting',{count:this.#connections.size});
     this.#room=new ColossusRoom(this.#options);
@@ -26,7 +37,11 @@ class ColossusAdapter {
     switch(message.type){
       case 'ready':this.#room.ready(p.id,p.epoch);return [...this.#state(),...this.#maybeStart()];
       case 'setup':this.#room.setup(p.id,p.epoch,message.data);return [...this.#state(),...this.#maybeStart()];
-      case 'command':return this.#broadcast('command',{event:this.#room.command(p.id,p.epoch,message.sequence,message.data)});
+      case 'command':{
+        const event=this.#room.command(p.id,p.epoch,message.sequence,message.data);
+        this.#journal.push(structuredClone(event));if(this.#journal.length>this.#journalLimit)this.#journal.shift();
+        return this.#broadcast('command',{event});
+      }
       default:throw new Error('unsupported_message');
     }
   }
