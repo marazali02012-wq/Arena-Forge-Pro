@@ -26,14 +26,15 @@
         "normal-keys.json": "08f376bff02adc130d094807a359b2883a6de266f722957e9f267b409dd61ef2"
       },
       "son_birlesik_aday_dogrulama": {
-        "bekleme": "DOGRULANMADI",
-        "yuruyus": "DOGRULANMADI",
-        "kosu_varsa": "DOGRULANMADI",
-        "normal_saldiri": "DOGRULANMADI",
-        "ozel_yetenek": "DOGRULANMADI",
-        "hasar_tepkisi": "DOGRULANMADI",
-        "olum_mezar_gecisi": "DOGRULANMADI"
-      }
+        "bekleme": "KONTROLLU_12_BAS_GOGUS",
+        "yuruyus": "KONTROLLU_12_SALINIM_Y",
+        "kosu_varsa": "AYRI_KOSU_TESTI_YOK",
+        "normal_saldiri": "ESKI_FBX_KORUNDU_288_POZ",
+        "ozel_yetenek": "KONTROLLU_12_YAN_YANA",
+        "hasar_tepkisi": "KONTROLLU_12_KILITSIZ_M01",
+        "olum_mezar_gecisi": "KONTROLLU_12_MEVCUT_TEK_MEZAR"
+      },
+      "qa_html_sha256": "4a4985e618bdc2553c45d2756bb54067e8a066bc392761b9e56062520ae75e63"
     },
     {
       "no": 2,

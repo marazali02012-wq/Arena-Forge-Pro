@@ -1,0 +1,21 @@
+{
+  "candidate": "4a4985e618bdc2553c45d2756bb54067e8a066bc392761b9e56062520ae75e63",
+  "base": "062050b4000508e7c4c70ec2810befee77bd2f858d78136fafa43d203092700a",
+  "normal_matching_samples": 288,
+  "special_cases": 12,
+  "special_gap_max": 3.58,
+  "special_negative": [
+    "kill",
+    "shield",
+    "cancel"
+  ],
+  "grave_cases": 12,
+  "grave_death_ticks": [
+    52
+  ],
+  "walk_cases": 12,
+  "walk_active_ticks": 1112,
+  "idle_cases": 12,
+  "effects_cases": 18,
+  "effects_paired_ticks": 2160
+}
