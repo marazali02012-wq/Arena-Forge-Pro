@@ -1,0 +1,179 @@
+{
+  "sha256": "3e2aed20a61e7880b29fc126fbcddd3564f0d23cc95be18b99d441dfc7fb749c",
+  "width": 800,
+  "errors": [],
+  "before": {
+    "sky": {
+      "level": 1,
+      "history": []
+    },
+    "story": {
+      "level": 1,
+      "active": 0,
+      "history": null
+    },
+    "lastMode": null,
+    "run": null,
+    "playing": false,
+    "mode": "arena",
+    "credits": 250,
+    "cups": 0
+  },
+  "sky": {
+    "state": {
+      "sky": {
+        "level": 2,
+        "history": [
+          {
+            "level": 1,
+            "result": "win",
+            "at": 1796888686729
+          }
+        ]
+      },
+      "story": {
+        "level": 1,
+        "active": 0,
+        "history": null
+      },
+      "lastMode": "sky",
+      "run": null,
+      "playing": false,
+      "mode": "sky",
+      "credits": 515,
+      "cups": 0
+    },
+    "drags": 6,
+    "result": {
+      "v": "win",
+      "mode": "sky",
+      "resultMode": "",
+      "kind": "sky",
+      "sec": 24,
+      "gain": {
+        "cups": 0,
+        "credits": 265,
+        "tp": 100,
+        "dust": 0,
+        "levels": 1
+      },
+      "stats": {
+        "deployed": 6,
+        "kills": 2,
+        "damage": 202,
+        "towerDamage": 39819,
+        "portalTaken": 10459,
+        "spells": 0,
+        "lost": 3
+      }
+    }
+  },
+  "skyReturn": {
+    "sky": {
+      "level": 2,
+      "history": [
+        {
+          "level": 1,
+          "result": "win",
+          "at": 1796888686729
+        }
+      ]
+    },
+    "story": {
+      "level": 1,
+      "active": 0,
+      "history": null
+    },
+    "lastMode": "sky",
+    "run": null,
+    "playing": false,
+    "mode": "sky",
+    "credits": 515,
+    "cups": 0,
+    "lobbyTitle": "GÖKYÜZÜ ADALARI"
+  },
+  "campaign": {
+    "state": {
+      "sky": {
+        "level": 2,
+        "history": [
+          {
+            "level": 1,
+            "result": "win",
+            "at": 1796888686729
+          }
+        ]
+      },
+      "story": {
+        "level": 2,
+        "active": 0,
+        "history": [
+          {
+            "level": 1,
+            "result": "win",
+            "at": 1796888717810
+          }
+        ]
+      },
+      "lastMode": "sky",
+      "run": null,
+      "playing": false,
+      "mode": "campaign",
+      "credits": 697,
+      "cups": 0
+    },
+    "drags": 7,
+    "result": {
+      "v": "win",
+      "mode": "campaign",
+      "resultMode": "",
+      "kind": "campaign",
+      "sec": 28,
+      "gain": {
+        "cups": 0,
+        "credits": 182,
+        "tp": 100,
+        "dust": 0,
+        "levels": 0
+      },
+      "stats": {
+        "deployed": 7,
+        "kills": 2,
+        "damage": 145,
+        "towerDamage": 39819,
+        "portalTaken": 5180,
+        "spells": 0,
+        "lost": 0
+      }
+    }
+  },
+  "actualReplay": {
+    "sky": {
+      "level": 2,
+      "history": [
+        {
+          "level": 1,
+          "result": "win",
+          "at": 1796888686729
+        }
+      ]
+    },
+    "story": {
+      "level": 2,
+      "active": 0,
+      "history": [
+        {
+          "level": 1,
+          "result": "win",
+          "at": 1796888717810
+        }
+      ]
+    },
+    "lastMode": "sky",
+    "run": "sky",
+    "playing": true,
+    "mode": "sky",
+    "credits": 697,
+    "cups": 0
+  }
+}
