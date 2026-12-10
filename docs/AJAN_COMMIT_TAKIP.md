@@ -108,6 +108,22 @@
 
 ## QA, test, paket aracı ve rapor kayıtları
 
+### 940c654 · P0 yerel Kupa Savaşı sonuç kanıtı
+- **TEST BEKLİYOR** · QA / rapor · Ajan 5 · 2026-12-10 22:17:36 UTC
+- Dal: `dot/phase28-p0-online`; commit: [`940c654f4ce8781befcc4931c77a1d76a57f1d7d`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/940c654f4ce8781befcc4931c77a1d76a57f1d7d).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; yeni oyun HTML’i yok.
+- Test: iki yerel 740/800 istemci, aynı oda/koltuk geri dönüş 0,437 sn, doğal portal sonucu 42,67 sn, kişi başına tek makbuz ve iki açılış; kupa servisi benzetimli, canlı ve gerçek 2v2 açık. Aynı paket sıra damgası 386/386 eş (dönüş sonrası 305/305).
+- Drive: özel sahip kanıtı SHA-256 `b2f51904eab8444de8c75404b4b17976d01efb6c3ac00b375c150f7cac178bcd`.
+- Dosyalar: `qa/v317-full-audit/phase28-p0-online/P0-KUPA-SONUC.md`.
+
+### 0cfb8a4 · P0 yerel Kupa Savaşı test sürücüsü
+- **TEST BEKLİYOR** · QA / rapor · Ajan 5 · 2026-12-10 22:17:28 UTC
+- Dal: `dot/phase28-p0-online`; commit: [`0cfb8a4854bd58e0dde337efe86798d9c7f1af85`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0cfb8a4854bd58e0dde337efe86798d9c7f1af85).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; yeni oyun HTML’i yok.
+- Test: iki yerel 740/800 istemci, aynı oda/koltuk geri dönüş 0,437 sn, doğal portal sonucu 42,67 sn, kişi başına tek makbuz ve iki açılış; kupa servisi benzetimli, canlı ve gerçek 2v2 açık. Aynı paket sıra damgası 386/386 eş (dönüş sonrası 305/305).
+- Drive: özel sahip kanıtı SHA-256 `b2f51904eab8444de8c75404b4b17976d01efb6c3ac00b375c150f7cac178bcd`.
+- Dosyalar: `qa/v317-full-audit/phase28-p0-online/verify_arena_p0.py`.
+
 ### cd99853 · Dokuz yamalı kesin tabanda Sefer ve Yankı QA
 - **TEST BEKLİYOR** · QA / rapor · Ajan 4 · 2026-12-10 22:15:19 UTC
 - Dal: `dot/phase28-p0-nine-mode-qa`; commit: [`cd99853a951fc7d4e4c9b7abe74c1df2a001ab69`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/cd99853a951fc7d4e4c9b7abe74c1df2a001ab69).
