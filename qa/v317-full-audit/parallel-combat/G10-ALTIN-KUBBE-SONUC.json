@@ -1,0 +1,70 @@
+{
+  "740-ally-stock": {
+    "ticks": 145,
+    "peakAlpha": [
+      206,
+      109
+    ],
+    "peakMeanAlpha": [
+      205.01875,
+      107.5125
+    ],
+    "highArea": [
+      160,
+      0
+    ]
+  },
+  "740-enemy-stock": {
+    "ticks": 145,
+    "peakAlpha": [
+      206,
+      108
+    ],
+    "peakMeanAlpha": [
+      205.06875,
+      107.9375
+    ],
+    "highArea": [
+      160,
+      0
+    ]
+  },
+  "800-ally-stock": {
+    "ticks": 145,
+    "peakAlpha": [
+      206,
+      109
+    ],
+    "peakMeanAlpha": [
+      205.025,
+      107.63125
+    ],
+    "highArea": [
+      160,
+      0
+    ]
+  },
+  "800-enemy-stock": {
+    "ticks": 145,
+    "peakAlpha": [
+      206,
+      109
+    ],
+    "peakMeanAlpha": [
+      205.05625,
+      107.96875
+    ],
+    "highArea": [
+      160,
+      0
+    ]
+  },
+  "740-ally-single": {
+    "unchangedTicks": 145,
+    "drawTicks": 57
+  },
+  "740-ally-blue": {
+    "unchangedTicks": 145,
+    "drawTicks": 92
+  }
+}
