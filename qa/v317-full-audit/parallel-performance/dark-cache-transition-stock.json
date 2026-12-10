@@ -1,0 +1,253 @@
+{
+  "stock_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "candidate_sha256": "73a997fb1a114324790cf45c6dbc6a55eb4bb1772a602bd4683f81e679abd07b",
+  "tested_instrumented_sha256": "0d009df8aad7a88e3671e7c3d4964c717e3b063dce9837d9c421647ecfe1f414",
+  "kind": "stock",
+  "rotation": 1,
+  "rows": [
+    {
+      "width": 740,
+      "index": 0,
+      "before": {
+        "js_heap_bytes": 65213304,
+        "dom_counts": {
+          "documents": 2,
+          "nodes": 8230,
+          "jsEventListeners": 691
+        },
+        "cache": {
+          "rows": [],
+          "idle": 0,
+          "bosses": 0
+        }
+      },
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_kullerin_hukumdari",
+        "playing": true,
+        "startClock": 0
+      },
+      "ingame": {
+        "js_heap_bytes": 64514900,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8229,
+          "jsEventListeners": 778
+        },
+        "cache": {
+          "rows": [],
+          "idle": 0,
+          "bosses": 0
+        }
+      },
+      "exited": {
+        "js_heap_bytes": 64807488,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8519,
+          "jsEventListeners": 779
+        },
+        "cache": {
+          "rows": [],
+          "idle": 0,
+          "bosses": 0
+        }
+      }
+    },
+    {
+      "width": 740,
+      "index": 1,
+      "before": null,
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_ucurum_ejderi",
+        "playing": true,
+        "startClock": 0
+      },
+      "ingame": {
+        "js_heap_bytes": 64934668,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8427,
+          "jsEventListeners": 791
+        },
+        "cache": {
+          "rows": [],
+          "idle": 0,
+          "bosses": 0
+        }
+      },
+      "exited": {
+        "js_heap_bytes": 65078072,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8525,
+          "jsEventListeners": 791
+        },
+        "cache": {
+          "rows": [],
+          "idle": 0,
+          "bosses": 0
+        }
+      }
+    },
+    {
+      "width": 740,
+      "index": 2,
+      "before": null,
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_bosluk_imparatoru",
+        "playing": true,
+        "startClock": 0
+      },
+      "ingame": {
+        "js_heap_bytes": 65163388,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8430,
+          "jsEventListeners": 797
+        },
+        "cache": {
+          "rows": [],
+          "idle": 0,
+          "bosses": 0
+        }
+      },
+      "exited": {
+        "js_heap_bytes": 65240368,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8528,
+          "jsEventListeners": 797
+        },
+        "cache": {
+          "rows": [],
+          "idle": 0,
+          "bosses": 0
+        }
+      }
+    },
+    {
+      "width": 740,
+      "index": 0,
+      "before": null,
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_kullerin_hukumdari",
+        "playing": true,
+        "startClock": 0
+      },
+      "ingame": {
+        "js_heap_bytes": 65293600,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8430,
+          "jsEventListeners": 797
+        },
+        "cache": {
+          "rows": [],
+          "idle": 0,
+          "bosses": 0
+        }
+      },
+      "exited": {
+        "js_heap_bytes": 65371012,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8528,
+          "jsEventListeners": 797
+        },
+        "cache": {
+          "rows": [],
+          "idle": 0,
+          "bosses": 0
+        }
+      }
+    },
+    {
+      "width": 740,
+      "index": 1,
+      "before": null,
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_ucurum_ejderi",
+        "playing": true,
+        "startClock": 0
+      },
+      "ingame": {
+        "js_heap_bytes": 65365708,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8433,
+          "jsEventListeners": 803
+        },
+        "cache": {
+          "rows": [],
+          "idle": 0,
+          "bosses": 0
+        }
+      },
+      "exited": {
+        "js_heap_bytes": 65405364,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8531,
+          "jsEventListeners": 803
+        },
+        "cache": {
+          "rows": [],
+          "idle": 0,
+          "bosses": 0
+        }
+      }
+    },
+    {
+      "width": 740,
+      "index": 2,
+      "before": null,
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_bosluk_imparatoru",
+        "playing": true,
+        "startClock": 0
+      },
+      "ingame": {
+        "js_heap_bytes": 65435396,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8434,
+          "jsEventListeners": 805
+        },
+        "cache": {
+          "rows": [],
+          "idle": 0,
+          "bosses": 0
+        }
+      },
+      "exited": {
+        "js_heap_bytes": 65464496,
+        "dom_counts": {
+          "documents": 1,
+          "nodes": 8532,
+          "jsEventListeners": 805
+        },
+        "cache": {
+          "rows": [],
+          "idle": 0,
+          "bosses": 0
+        }
+      }
+    }
+  ],
+  "complete": true,
+  "browser": "142.0.7444.59",
+  "acceptance": [
+    {
+      "width": 740,
+      "stable": true,
+      "no_spawn": true,
+      "total_idle": 0
+    }
+  ]
+}
