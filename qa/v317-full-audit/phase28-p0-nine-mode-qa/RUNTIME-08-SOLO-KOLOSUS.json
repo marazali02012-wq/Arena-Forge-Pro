@@ -1,0 +1,224 @@
+{
+  "scope": "Exact Phase28, desktop Chromium local solo Kolosus, native home card and start, no live/2v2/Android claim, no game code change",
+  "proof": {
+    "id": "1pxd2d2Ki0v-1OGotGq-ICZNYFuMsKbX9",
+    "sha256": "6bd1bab12a5a065bc57a62488b347d186e2985af624d752f5f296b308eb09297",
+    "rawResultSha256": "f26e89a3dfc1909e78372b3397edb33abddcbc320680ed93841fdcb7624edb40"
+  },
+  "sha256": "79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73",
+  "rows": [
+    {
+      "width": 800,
+      "before": {
+        "raid": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0,
+          "activeLevel": 1,
+          "lastResult": "",
+          "history": []
+        },
+        "coins": 250,
+        "cups": 0,
+        "chests": 0,
+        "ledger": {
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 0,
+          "streak": 0,
+          "best": 0,
+          "history": [],
+          "definition": {
+            "name": "Titan Çekirdeği",
+            "icon": "🗿",
+            "win": 1,
+            "rule": "Kolosus zaferi başına +1 Titan Çekirdeği; her 5. boss kademesinde +3 çekirdek.",
+            "stageEvery": 5,
+            "bonus": 3
+          }
+        }
+      },
+      "after": {
+        "raid": {
+          "level": 2,
+          "highest": 1,
+          "wins": 1,
+          "losses": 0,
+          "activeLevel": 0,
+          "lastResult": "win",
+          "history": [
+            {
+              "level": 1,
+              "result": "win",
+              "at": 1796943014512
+            }
+          ]
+        },
+        "coins": 450,
+        "cups": 0,
+        "chests": 1,
+        "ledger": {
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 1,
+          "streak": 1,
+          "best": 1,
+          "history": [
+            {
+              "at": 1796943014501,
+              "result": "win",
+              "stage": 1,
+              "tokens": 1,
+              "bonus": 0
+            }
+          ],
+          "lastResult": "win",
+          "lastStage": 1,
+          "lastTokens": 1,
+          "definition": {
+            "name": "Titan Çekirdeği",
+            "icon": "🗿",
+            "win": 1,
+            "rule": "Kolosus zaferi başına +1 Titan Çekirdeği; her 5. boss kademesinde +3 çekirdek.",
+            "stageEvery": 5,
+            "bonus": 3
+          }
+        }
+      },
+      "reopen": [
+        {
+          "raid": {
+            "level": 2,
+            "highest": 1,
+            "wins": 1,
+            "losses": 0,
+            "activeLevel": 0,
+            "lastResult": "win",
+            "history": [
+              {
+                "level": 1,
+                "result": "win",
+                "at": 1796943014512
+              }
+            ]
+          },
+          "coins": 450,
+          "cups": 0,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 1,
+            "streak": 1,
+            "best": 1,
+            "history": [
+              {
+                "at": 1796943014501,
+                "result": "win",
+                "stage": 1,
+                "tokens": 1,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 1,
+            "lastTokens": 1,
+            "definition": {
+              "name": "Titan Çekirdeği",
+              "icon": "🗿",
+              "win": 1,
+              "rule": "Kolosus zaferi başına +1 Titan Çekirdeği; her 5. boss kademesinde +3 çekirdek.",
+              "stageEvery": 5,
+              "bonus": 3
+            }
+          }
+        },
+        {
+          "raid": {
+            "level": 2,
+            "highest": 1,
+            "wins": 1,
+            "losses": 0,
+            "activeLevel": 0,
+            "lastResult": "win",
+            "history": [
+              {
+                "level": 1,
+                "result": "win",
+                "at": 1796943014512
+              }
+            ]
+          },
+          "coins": 450,
+          "cups": 0,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 1,
+            "streak": 1,
+            "best": 1,
+            "history": [
+              {
+                "at": 1796943014501,
+                "result": "win",
+                "stage": 1,
+                "tokens": 1,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 1,
+            "lastTokens": 1,
+            "definition": {
+              "name": "Titan Çekirdeği",
+              "icon": "🗿",
+              "win": 1,
+              "rule": "Kolosus zaferi başına +1 Titan Çekirdeği; her 5. boss kademesinde +3 çekirdek.",
+              "stageEvery": 5,
+              "bonus": 3
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "v": "win",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 26,
+          "gain": {
+            "cups": 0,
+            "credits": 200,
+            "tp": 100,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 6,
+            "kills": 3,
+            "damage": 965,
+            "towerDamage": 11112,
+            "portalTaken": 1668,
+            "spells": 0,
+            "lost": 5
+          }
+        }
+      ],
+      "errors": [],
+      "ui": "KRİSTAL KOLOS\nZAFER · TAŞ KOLOSUS DEVRİLDİ\nKupa\n0\nTP\n+100\nSezon XP\n+120\nKazanılan Ödüller\n+200\nKredi\n+1\nTitan Çekirdeği\n+1\nSandık\nSavaş Detayı\nDEVAM »\nTekrar Oyna",
+      "nativeResult": "TAŞ KOLOSUS DEVRİLDİ · PORTAL YIKILDI. · 🗿 MOD GANİMETİ: +1 Titan Çekirdeği (TOPLAM 1) · KOLOSUS KADEMESİ 1/82 · İlerleme kaydedildi.",
+      "disclosedFixture": "guest, 59 active minions unlocked level 20, deterministic seed, no altered combat/timers",
+      "drags": 6,
+      "spawn_seen": true,
+      "attack_visible": true
+    }
+  ],
+  "status": "PASS"
+}
