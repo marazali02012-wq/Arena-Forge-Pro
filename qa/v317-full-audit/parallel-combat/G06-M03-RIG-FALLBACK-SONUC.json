@@ -1,0 +1,74 @@
+{
+  "sha": "3e2aed20a61e7880b29fc126fbcddd3564f0d23cc95be18b99d441dfc7fb749c",
+  "sectionSHA": "68312bf014634437ff8c96f6836bd1eb268cb23da9dbac168fe8b56e957fe398",
+  "reports": [
+    {
+      "label": "valid-pose/repeat",
+      "draws": 2,
+      "progress": [
+        0.1,
+        0.35
+      ],
+      "origin": [
+        [
+          234,
+          184
+        ],
+        [
+          234,
+          184
+        ]
+      ]
+    },
+    {
+      "label": "missing-sender-world-fallback",
+      "draws": 2,
+      "progress": [
+        0.1,
+        0.35
+      ],
+      "origin": [
+        [
+          265.6,
+          192.9
+        ],
+        [
+          265.6,
+          192.9
+        ]
+      ]
+    },
+    {
+      "label": "valid-UID-no-rig",
+      "draws": 0,
+      "progress": [],
+      "origin": []
+    },
+    {
+      "label": "valid-UID-not-drawn",
+      "draws": 0,
+      "progress": [],
+      "origin": []
+    },
+    {
+      "label": "valid-UID-rig-recovers",
+      "draws": 1,
+      "progress": [
+        0.35
+      ],
+      "origin": [
+        [
+          234,
+          184
+        ]
+      ]
+    },
+    {
+      "label": "authority-local-visible-no-rig",
+      "draws": 0,
+      "progress": [],
+      "origin": []
+    }
+  ],
+  "scope": "isolated exact visual closure; rendering engine not executed"
+}
