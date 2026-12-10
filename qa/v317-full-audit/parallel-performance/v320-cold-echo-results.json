@@ -1,0 +1,483 @@
+{
+  "sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "rows": [
+    {
+      "width": 740,
+      "label": "cold",
+      "openToArtAndFrameReady": {
+        "wall_ms": 259.52,
+        "cdp": {
+          "TaskDuration": 193.876,
+          "ScriptDuration": 72.614,
+          "LayoutDuration": 5.917,
+          "RecalcStyleDuration": 41.813,
+          "JSHeapUsedSize": 2886860,
+          "Nodes": 261
+        },
+        "os": {
+          "renderer": {
+            "cpu_ms": 280,
+            "rss_end_kib": 648236,
+            "pid_count": 1
+          },
+          "gpu-process": {
+            "cpu_ms": 20,
+            "rss_end_kib": 78988,
+            "pid_count": 1
+          }
+        }
+      },
+      "readyToNaturalEnemy": {
+        "wall_ms": 1872.48,
+        "cdp": {
+          "TaskDuration": 923.131,
+          "ScriptDuration": 75.437,
+          "LayoutDuration": 1.547,
+          "RecalcStyleDuration": 30.946,
+          "JSHeapUsedSize": -6268476,
+          "Nodes": -3490
+        },
+        "os": {
+          "renderer": {
+            "cpu_ms": 1130,
+            "rss_end_kib": 622600,
+            "pid_count": 1
+          },
+          "gpu-process": {
+            "cpu_ms": 180,
+            "rss_end_kib": 80176,
+            "pid_count": 1
+          }
+        }
+      },
+      "stage": {
+        "mode": "echo",
+        "playing": true,
+        "artReady": true,
+        "frameReady": true,
+        "viewport": [
+          740,
+          360
+        ],
+        "units": 1,
+        "render": {
+          "version": "3.24.0",
+          "pendingShots": 0,
+          "dpr": 1.5,
+          "deviceDpr": 1,
+          "canvas": [
+            1110,
+            540
+          ],
+          "css": [
+            740,
+            360
+          ],
+          "mode": "2d",
+          "engine": {
+            "gl": false,
+            "glError": "software-webgl-canvas",
+            "lost": false,
+            "kinds": 77,
+            "failed": [],
+            "drawCalls": 0,
+            "frames": 0,
+            "fallback2d": 0,
+            "lastFlushMs": 0,
+            "verts": 128506,
+            "rendererKind": "software",
+            "cpuSkinBakes": 1,
+            "cpuSkinDraws": 2,
+            "ready": 77
+          },
+          "projectiles": 0,
+          "lowPower": false
+        }
+      },
+      "local_page_errors": [],
+      "navigationToBoot": {
+        "wall_ms": 4685.47,
+        "cdp": {
+          "TaskDuration": 4236.095,
+          "ScriptDuration": 1069.621,
+          "LayoutDuration": 134.163,
+          "RecalcStyleDuration": 330.121,
+          "JSHeapUsedSize": 68448308,
+          "Nodes": 11480
+        },
+        "os": {
+          "renderer": {
+            "cpu_ms": 5820,
+            "rss_end_kib": 592608,
+            "pid_count": 1
+          },
+          "gpu-process": {
+            "cpu_ms": 150,
+            "rss_end_kib": 65868,
+            "pid_count": 1
+          }
+        }
+      },
+      "guestToHide": {
+        "wall_ms": 928.25,
+        "cdp": {
+          "TaskDuration": 232.12,
+          "ScriptDuration": 26.51,
+          "LayoutDuration": 0.3,
+          "RecalcStyleDuration": 159.851,
+          "JSHeapUsedSize": 6749896,
+          "Nodes": 91
+        },
+        "os": {
+          "renderer": {
+            "cpu_ms": 320,
+            "rss_end_kib": 607200,
+            "pid_count": 1
+          },
+          "gpu-process": {
+            "cpu_ms": 90,
+            "rss_end_kib": 66956,
+            "pid_count": 1
+          }
+        }
+      },
+      "frame_sha256": "92ce36fcd73d59a07c99fb4a0bf12c6968a1836bcee7cabcc5e842efde82b481"
+    },
+    {
+      "width": 740,
+      "label": "warm",
+      "openToArtAndFrameReady": {
+        "wall_ms": 103.44,
+        "cdp": {
+          "TaskDuration": 78.38,
+          "ScriptDuration": 14.308,
+          "LayoutDuration": 2.462,
+          "RecalcStyleDuration": 36.857,
+          "JSHeapUsedSize": 393488,
+          "Nodes": 118
+        },
+        "os": {
+          "renderer": {
+            "cpu_ms": 110,
+            "rss_end_kib": 635984,
+            "pid_count": 1
+          },
+          "gpu-process": {
+            "cpu_ms": 10,
+            "rss_end_kib": 82392,
+            "pid_count": 1
+          }
+        }
+      },
+      "readyToNaturalEnemy": {
+        "wall_ms": 1941.36,
+        "cdp": {
+          "TaskDuration": 1010.217,
+          "ScriptDuration": 102.151,
+          "LayoutDuration": 1.084,
+          "RecalcStyleDuration": 25.897,
+          "JSHeapUsedSize": 4512844,
+          "Nodes": 45
+        },
+        "os": {
+          "renderer": {
+            "cpu_ms": 1240,
+            "rss_end_kib": 635356,
+            "pid_count": 1
+          },
+          "gpu-process": {
+            "cpu_ms": 250,
+            "rss_end_kib": 80176,
+            "pid_count": 1
+          }
+        }
+      },
+      "stage": {
+        "mode": "echo",
+        "playing": true,
+        "artReady": true,
+        "frameReady": true,
+        "viewport": [
+          740,
+          360
+        ],
+        "units": 1,
+        "render": {
+          "version": "3.24.0",
+          "pendingShots": 0,
+          "dpr": 1.5,
+          "deviceDpr": 1,
+          "canvas": [
+            1110,
+            540
+          ],
+          "css": [
+            740,
+            360
+          ],
+          "mode": "2d",
+          "engine": {
+            "gl": false,
+            "glError": "software-webgl-canvas",
+            "lost": false,
+            "kinds": 77,
+            "failed": [],
+            "drawCalls": 0,
+            "frames": 0,
+            "fallback2d": 0,
+            "lastFlushMs": 0,
+            "verts": 128506,
+            "rendererKind": "software",
+            "cpuSkinBakes": 6,
+            "cpuSkinDraws": 18,
+            "ready": 77
+          },
+          "projectiles": 0,
+          "lowPower": false
+        }
+      },
+      "local_page_errors": [],
+      "frame_sha256": "770bbef660403363efb50a18754e53681c6fccb7eefe80602e11da25ac0dba2b"
+    },
+    {
+      "width": 800,
+      "label": "cold",
+      "openToArtAndFrameReady": {
+        "wall_ms": 346.1,
+        "cdp": {
+          "TaskDuration": 257.814,
+          "ScriptDuration": 103.619,
+          "LayoutDuration": 7.24,
+          "RecalcStyleDuration": 67.79,
+          "JSHeapUsedSize": 3106620,
+          "Nodes": 338
+        },
+        "os": {
+          "renderer": {
+            "cpu_ms": 410,
+            "rss_end_kib": 619460,
+            "pid_count": 1
+          },
+          "gpu-process": {
+            "cpu_ms": 30,
+            "rss_end_kib": 83060,
+            "pid_count": 1
+          }
+        }
+      },
+      "readyToNaturalEnemy": {
+        "wall_ms": 1842.01,
+        "cdp": {
+          "TaskDuration": 1021.58,
+          "ScriptDuration": 104.436,
+          "LayoutDuration": 2.745,
+          "RecalcStyleDuration": 56.459,
+          "JSHeapUsedSize": -5147692,
+          "Nodes": -2667
+        },
+        "os": {
+          "renderer": {
+            "cpu_ms": 1240,
+            "rss_end_kib": 610856,
+            "pid_count": 1
+          },
+          "gpu-process": {
+            "cpu_ms": 200,
+            "rss_end_kib": 83896,
+            "pid_count": 1
+          }
+        }
+      },
+      "stage": {
+        "mode": "echo",
+        "playing": true,
+        "artReady": true,
+        "frameReady": true,
+        "viewport": [
+          800,
+          360
+        ],
+        "units": 1,
+        "render": {
+          "version": "3.24.0",
+          "pendingShots": 0,
+          "dpr": 1.5,
+          "deviceDpr": 1,
+          "canvas": [
+            1200,
+            540
+          ],
+          "css": [
+            800,
+            360
+          ],
+          "mode": "2d",
+          "engine": {
+            "gl": false,
+            "glError": "software-webgl-canvas",
+            "lost": false,
+            "kinds": 71,
+            "failed": [],
+            "drawCalls": 0,
+            "frames": 0,
+            "fallback2d": 0,
+            "lastFlushMs": 0,
+            "verts": 114616,
+            "rendererKind": "software",
+            "cpuSkinBakes": 1,
+            "cpuSkinDraws": 2,
+            "ready": 71
+          },
+          "projectiles": 0,
+          "lowPower": false
+        }
+      },
+      "local_page_errors": [],
+      "navigationToBoot": {
+        "wall_ms": 3884.97,
+        "cdp": {
+          "TaskDuration": 3431.286,
+          "ScriptDuration": 1057.714,
+          "LayoutDuration": 152.807,
+          "RecalcStyleDuration": 453.295,
+          "JSHeapUsedSize": 71403568,
+          "Nodes": 10573
+        },
+        "os": {
+          "renderer": {
+            "cpu_ms": 4790,
+            "rss_end_kib": 557988,
+            "pid_count": 1
+          },
+          "gpu-process": {
+            "cpu_ms": 130,
+            "rss_end_kib": 68368,
+            "pid_count": 1
+          }
+        }
+      },
+      "guestToHide": {
+        "wall_ms": 891.34,
+        "cdp": {
+          "TaskDuration": 216.929,
+          "ScriptDuration": 22.576,
+          "LayoutDuration": 0.295,
+          "RecalcStyleDuration": 146.343,
+          "JSHeapUsedSize": 2939140,
+          "Nodes": 89
+        },
+        "os": {
+          "renderer": {
+            "cpu_ms": 310,
+            "rss_end_kib": 570116,
+            "pid_count": 1
+          },
+          "gpu-process": {
+            "cpu_ms": 110,
+            "rss_end_kib": 69888,
+            "pid_count": 1
+          }
+        }
+      },
+      "frame_sha256": "c1ea50ea1cf31958d7b39d980902ba3ce9e4f51c191e36c159470b98d8ae6b88"
+    },
+    {
+      "width": 800,
+      "label": "warm",
+      "openToArtAndFrameReady": {
+        "wall_ms": 119.97,
+        "cdp": {
+          "TaskDuration": 94.112,
+          "ScriptDuration": 15.678,
+          "LayoutDuration": 2.185,
+          "RecalcStyleDuration": 47.726,
+          "JSHeapUsedSize": 361820,
+          "Nodes": 115
+        },
+        "os": {
+          "renderer": {
+            "cpu_ms": 140,
+            "rss_end_kib": 627928,
+            "pid_count": 1
+          },
+          "gpu-process": {
+            "cpu_ms": 20,
+            "rss_end_kib": 85320,
+            "pid_count": 1
+          }
+        }
+      },
+      "readyToNaturalEnemy": {
+        "wall_ms": 1949.5,
+        "cdp": {
+          "TaskDuration": 1154.624,
+          "ScriptDuration": 192.967,
+          "LayoutDuration": 2.777,
+          "RecalcStyleDuration": 75.233,
+          "JSHeapUsedSize": 4521908,
+          "Nodes": 75
+        },
+        "os": {
+          "renderer": {
+            "cpu_ms": 1440,
+            "rss_end_kib": 629340,
+            "pid_count": 1
+          },
+          "gpu-process": {
+            "cpu_ms": 220,
+            "rss_end_kib": 85100,
+            "pid_count": 1
+          }
+        }
+      },
+      "stage": {
+        "mode": "echo",
+        "playing": true,
+        "artReady": true,
+        "frameReady": true,
+        "viewport": [
+          800,
+          360
+        ],
+        "units": 1,
+        "render": {
+          "version": "3.24.0",
+          "pendingShots": 0,
+          "dpr": 1.5,
+          "deviceDpr": 1,
+          "canvas": [
+            1200,
+            540
+          ],
+          "css": [
+            800,
+            360
+          ],
+          "mode": "2d",
+          "engine": {
+            "gl": false,
+            "glError": "software-webgl-canvas",
+            "lost": false,
+            "kinds": 71,
+            "failed": [],
+            "drawCalls": 0,
+            "frames": 0,
+            "fallback2d": 0,
+            "lastFlushMs": 0,
+            "verts": 114616,
+            "rendererKind": "software",
+            "cpuSkinBakes": 6,
+            "cpuSkinDraws": 21,
+            "ready": 71
+          },
+          "projectiles": 0,
+          "lowPower": false
+        }
+      },
+      "local_page_errors": [],
+      "frame_sha256": "4dfd374465bf3c8b19fb6539d1dd9de6f2ec0a075c0621f4f3497f54dfe91549"
+    }
+  ],
+  "complete": true,
+  "browser": "142.0.7444.59"
+}
