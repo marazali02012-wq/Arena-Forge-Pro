@@ -1,0 +1,10 @@
+# G12 exact V320: bağımsız Chromium denetimi
+
+İlk aday `95a75541c67c76be8139445e9b009274d0335c5ce89443a2a6895158946929e7` **görsel RED**. Taban `585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777` ve aday ayrı adaylardır; bu kayıt üretim değişikliği değildir.
+
+- 740/800×360, gerçek oyun Canvas/DOM. 8 yerleşim komşu kontrolü ×64 ve 2 zorlanan kalabalık kontrol ×64 = 640 eşli oyun adımı. İstemci yereldir; DOM etkinlik kapsülü, gerçek savaşta kullanılan düğümün boyutunu test amaçlı genişletir, doğal maç iddiası yok. HP, X, faz, isabet, zaman, portal, combat RNG eşit; üç kontrol dizisinde genel Math.random sayaç/durumu değişiyor (bu kayıt mekanik parity yerine geçmez). İki zorlanan dizide combat ve global örnekler eşit.
+- Eski guard'ın `py<=H*.31` koşuluna göre 740/800'de sırasıyla 41→0 ve 41→0 **doğru ama eksik ölçüm**. Gerçek kutu çakışması **41→41 ve 41→41**: ilk başlık V320 70,2–86,2, aday 106,2–122,2; panel 0–115. Tam ekran karelerinde başlık panel altında kesik. İlk aday veya bu eski metrik tek başına birleştirmeye uygun değil.
+- 8 nötr kontrol varyantında her sürüm 284 başlık denemesi; gerçek dikdörtgen kesişimi 0, başlık saklanması 0. Bu kontrolün tabanında hata yeniden üretilemediği için başarılı düzeltme olarak sayılmaz.
+- Doğrudan kök neden: yerleşim yardımcısı, başlığın tabanı %31 alt-bandından ayrılınca kontrolü atlıyor; fakat üst kenar hâlâ DOM panelinde. Sırada y koordinatı yerine tam başlık kutusu ile dahil olan, yalnız güvenli yeni slotu arayan izole V2 adayı. V320+G01 birleşik runtime, doğal savaş, 59/59, G01/G02 ve fiziksel cihaz açık.
+
+Drive'da [ilk yama](https://drive.google.com/file/d/1-VSlW6rL6QRCfty3IfA0pKM9QwBVQSqR/view) 3.423 B SHA256 `cfa2b2be4d558ee8279ea7c9fa5f5773dde01098140cd9f971fb6bb47047bb87` ve [ilk sentetik sonuç](https://drive.google.com/file/d/1pUkDcQFS0bvN_-YWYN_AfmrYzqEeoIZF/view) 374 B SHA256 `72f925104ca30f01665da2d26db6bfd7e610e3bde9c747458f485bb80f408538`; ikisi de GitHub kaynak baytlarıyla eş ve özel. Bu eski kayıtlar silinmedi ve gerçek HUD kabul kanıtı sayılmaz.
