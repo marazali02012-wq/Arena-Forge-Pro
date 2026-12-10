@@ -1,0 +1,186 @@
+[
+  {
+    "width": 740,
+    "counts": {
+      "hist": {
+        "paired": 150,
+        "sameDrawOrder": 70,
+        "swapped": 80,
+        "m01CoveredAndSwapped": 10,
+        "stockFullyCovered": 10,
+        "m01Engaged": 55
+      },
+      "steps": {
+        "paired": 17,
+        "sameDrawOrder": 14,
+        "swapped": 3,
+        "m01CoveredAndSwapped": 0,
+        "stockFullyCovered": 0,
+        "m01Engaged": 17
+      }
+    },
+    "naturalCapture": true,
+    "damageEvents": [
+      {
+        "t": 3.679999999999995,
+        "kind": "normal",
+        "loss": 18,
+        "range": 0.155,
+        "dx": 0.14681359999999732
+      },
+      {
+        "t": 4.829999999999991,
+        "kind": "player-hit",
+        "loss": 23,
+        "range": 0.066,
+        "dx": 0.06335999999999997
+      },
+      {
+        "t": 4.879999999999991,
+        "kind": "normal",
+        "loss": 18,
+        "range": 0.155,
+        "dx": 0.06335999999999997
+      },
+      {
+        "t": 5.829999999999988,
+        "kind": "player-hit",
+        "loss": 23,
+        "range": 0.066,
+        "dx": 0.06335999999999997
+      },
+      {
+        "t": 6.129999999999987,
+        "kind": "normal",
+        "loss": 18,
+        "range": 0.155,
+        "dx": 0.06335999999999997
+      },
+      {
+        "t": 6.829999999999984,
+        "kind": "player-hit",
+        "loss": 23,
+        "range": 0.066,
+        "dx": 0.06335999999999997
+      },
+      {
+        "t": 7.379999999999982,
+        "kind": "normal",
+        "loss": 18,
+        "range": 0.155,
+        "dx": 0.06335999999999997
+      },
+      {
+        "t": 7.579999999999981,
+        "kind": "boss_slam",
+        "loss": 21
+      },
+      {
+        "t": 8.629999999999988,
+        "kind": "normal",
+        "loss": 18,
+        "range": 0.155,
+        "dx": 0.05610000000000004
+      },
+      {
+        "t": 8.77999999999999,
+        "kind": "player-hit",
+        "loss": 263,
+        "range": 0.066,
+        "dx": 0.05610000000000004
+      }
+    ]
+  },
+  {
+    "width": 800,
+    "counts": {
+      "hist": {
+        "paired": 150,
+        "sameDrawOrder": 70,
+        "swapped": 80,
+        "m01CoveredAndSwapped": 3,
+        "stockFullyCovered": 3,
+        "m01Engaged": 55
+      },
+      "steps": {
+        "paired": 17,
+        "sameDrawOrder": 14,
+        "swapped": 3,
+        "m01CoveredAndSwapped": 0,
+        "stockFullyCovered": 0,
+        "m01Engaged": 17
+      }
+    },
+    "naturalCapture": true,
+    "damageEvents": [
+      {
+        "t": 3.679999999999995,
+        "kind": "normal",
+        "loss": 18,
+        "range": 0.155,
+        "dx": 0.14681359999999732
+      },
+      {
+        "t": 4.829999999999991,
+        "kind": "player-hit",
+        "loss": 23,
+        "range": 0.066,
+        "dx": 0.06335999999999997
+      },
+      {
+        "t": 4.879999999999991,
+        "kind": "normal",
+        "loss": 18,
+        "range": 0.155,
+        "dx": 0.06335999999999997
+      },
+      {
+        "t": 5.829999999999988,
+        "kind": "player-hit",
+        "loss": 23,
+        "range": 0.066,
+        "dx": 0.06335999999999997
+      },
+      {
+        "t": 6.129999999999987,
+        "kind": "normal",
+        "loss": 18,
+        "range": 0.155,
+        "dx": 0.06335999999999997
+      },
+      {
+        "t": 6.829999999999984,
+        "kind": "player-hit",
+        "loss": 23,
+        "range": 0.066,
+        "dx": 0.06335999999999997
+      },
+      {
+        "t": 7.379999999999982,
+        "kind": "normal",
+        "loss": 18,
+        "range": 0.155,
+        "dx": 0.06335999999999997
+      },
+      {
+        "t": 7.579999999999981,
+        "kind": "boss_slam",
+        "loss": 21
+      },
+      {
+        "t": 8.629999999999988,
+        "kind": "normal",
+        "loss": 18,
+        "range": 0.155,
+        "dx": 0.05610000000000004
+      },
+      {
+        "t": 8.77999999999999,
+        "kind": "player-hit",
+        "loss": 263,
+        "range": 0.066,
+        "dx": 0.05610000000000004
+      }
+    ]
+  }
+]
