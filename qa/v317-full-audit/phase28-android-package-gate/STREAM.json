@@ -1,0 +1,16 @@
+{
+  "exact_candidate_sha256": "dc9d0b224eb436cb062794b463ead9ab18cde58fd3bb3b8871e84929d0422d2b",
+  "exact_candidate_v316_as_new_release_rejected": "Staged title and afp-build must match approved native version",
+  "hypothetical_only_version_777_stamps_pass": {
+    "staged_html_sha256": "136a75434446f1c0f46597dea205c055a69e6d5971858da351ae63f744f21913",
+    "staged_html_bytes": 87513790,
+    "normalized_verified_html_sha256": "dc9d0b224eb436cb062794b463ead9ab18cde58fd3bb3b8871e84929d0422d2b",
+    "native_version_code": 777,
+    "verified_native_floor_supplied": 316,
+    "metadata_only": true
+  },
+  "test_floor_316_is_not_current_Play_floor": true,
+  "one_other_byte_rejected": "Packaged HTML is not exact combined gameplay after reversing only the two version stamps",
+  "html_written": false,
+  "package_built": false
+}
