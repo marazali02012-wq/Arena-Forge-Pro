@@ -4,6 +4,7 @@
 
 | Yama | Doğrulanmış commit | Kalan koşul |
 |---|---|---|
+| M01 orta koridor: aynı komutlarda konum farkı | [63f44aa](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/63f44aaa55b5a5fa2be5197ff7bd85c568cf5601) | Birleşik aday regresyonu; eski 88/89 HP ayrı açık |
 | M01 V3: yalnız ayak basışı | [fea829e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fea829ee0c32be5ada62b46368e1251e7a59c828) | Gövde örtüşmesi ve tam M01 görsel kabulü ayrı açık; M02 yetkisi yok |
 | P0 orta koridor: dost engel yüzünden vuramayan yakın dövüşçü | [e815784](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e815784246e2691dadc0520e9e996b8ac2658f03) | Tam maç ve yeni birleşik aday regresyonu |
 | P0 A11: Donuk Mızrakçı hasar tepkisi | [b401669](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b4016690dae33b37fd74a1bfefff44542469c349) | Birleşik aday ve gerçek cihaz regresyonu |
@@ -49,6 +50,13 @@
 **Görev devri:** 1, 2, 3 ve 6 numaralı işlerin eski ajan oturumu yeni oturumda görünmedi; yeni ajanlar önceki dalı ve aynı kanıtı devraldı. 4 ve 5 mevcut görevde kaldı. Kayıt dalı dışında birleştirme yapılmadı.
 
 ## Oyun yamaları ve birleşik adaylar
+
+### 63f44aa · Orta koridor M01 konumunun tekrarlanabilirliği
+- **ENTEGRASYONA HAZIR** · İzole oyun yaması tarifi, ortak adayda değil · Ajan 3 · 2026-12-10 23:32:14 UTC.
+- Dal: `dot/phase28-combat`; [`63f44aaa55b5a5fa2be5197ff7bd85c568cf5601`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/63f44aaa55b5a5fa2be5197ff7bd85c568cf5601).
+- HTML girdi `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday `ba9f4095c57beca223dd006654b6dfac1c5268458d0882411c20575e47ac78f5`. Yalnız orta koridor M01, görsel faz ve savaş RNG aynı, kaynak birebir geri alınabiliyor.
+- Yerel Canvas: 740/800, 16 koşu, 4.800 adım, 64 gerçek kart hamlesi. Stok tekrarda aynı hedefte 0,0042 konum farkı; aday tekrarda yok. Orta koridor 44 isabet her koşuda aynı; üst/alt karşılaştırması aynı ve 600 M01 örneğinde yeni alan yok. Eski 88/89 HP farkı, fiziksel Android ve canlı kabul ayrı.
+- Dosya: `qa/v317-full-audit/phase28-combat/g02-m01-stable-slot.py`. Drive özel kanıt ZIP’i SHA-256 `b5e08c30c7160eb2f12532ac1f811e56e1fc24d59efec3855dac3a53a256d453`.
 
 ### b401669 · P0 A11 Donuk Mızrakçı’nın gerçek hasar tepkisi
 - **ENTEGRASYONA HAZIR** · Oyun yaması · Ajan 2 · 2026-12-10 22:22:58 UTC
