@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Arena Forge Pro / recovery development shared playable. Not an app release.
 
-Phase 17: ten verified patches (G01, G12v2, peer hand draw, G18, G10 Gold,
-A08, A09, Q08, A07, A12), supplied A01 V2, then overlapping gold-dome opacity and G06 Frozen Arrow receiver compatibility; restore the pre-Q04 chest reveal, then suppress the redundant living Kule boss shadow, then A02 root-vine target and a scoped A01 transition bridge.
+Phase 18: ten verified patches (G01, G12v2, peer hand draw, G18, G10 Gold,
+A08, A09, Q08, A07, A12), supplied A01 V2, then overlapping gold-dome opacity and G06 Frozen Arrow receiver compatibility; restore the pre-Q04 chest reveal, then suppress the redundant living Kule boss shadow, then A02 root-vine target a scoped A01 transition bridge, and reward overlay disposal.
 Exact original V320 can be restored from its verified owner-only ZIP. The
-current playable is available to the owner as Arena_Forge_Pro_Gelistirme_A01_Gecis.zip.
+current playable is available to the owner as Arena_Forge_Pro_Gelistirme_Sandik_Temizleme.zip.
 Neither complete game nor proprietary art is published here. Run with Python 3.11+ and zstd installed:
   python build_current.py exact-v320.html index.html Arena_Forge_Pro_A01_V2_Rebuild.zst
   python build_current.py exact-v320.html rollback-ten.html --ten
@@ -14,6 +14,7 @@ Neither complete game nor proprietary art is published here. Run with Python 3.1
   python build_current.py exact-v320.html rollback-shadow.html Arena_Forge_Pro_A01_V2_Rebuild.zst --shadow-rollback
   python build_current.py exact-v320.html rollback-a02.html Arena_Forge_Pro_A01_V2_Rebuild.zst --a02-rollback
   python build_current.py exact-v320.html rollback-a01-bridge.html Arena_Forge_Pro_A01_V2_Rebuild.zst --bridge-rollback
+  python build_current.py exact-v320.html rollback-cleanup.html Arena_Forge_Pro_A01_V2_Rebuild.zst --cleanup-rollback
 """
 import base64
 import hashlib
@@ -43,9 +44,13 @@ A02_ROLLBACK_ZIP_SHA='b31b6629f4e6f1a9a183b99fd489920c262e91bd2424da3de19f64646a
 A02='11a5f25f1a96384e813a81fbe46281ae457ce90c9e7fa6f3dfdaef1253968e62'
 A02_BYTES=86448747
 BRIDGE_ROLLBACK_ZIP_SHA='f2dfd6284a0948834a80bf9b7f93248caa2e8138c4a1a4476f934cfa61c784fa'
-CURRENT='19865bae4dbfaa2938ab7c476e9dae027c40a937164dc224d4afb28c1f81db29'
-CURRENT_BYTES=86449452
-PRIVATE_ZIP_SHA='1eedd523d6f1791119a849f0e04aed2cad05331a2ac6eb48a5d430c77ce46cf5'
+BRIDGE='19865bae4dbfaa2938ab7c476e9dae027c40a937164dc224d4afb28c1f81db29'
+BRIDGE_BYTES=86449452
+CLEANUP_ROLLBACK_ZIP_SHA='1eedd523d6f1791119a849f0e04aed2cad05331a2ac6eb48a5d430c77ce46cf5'
+CURRENT='0685df29a213725cb26119a350a96996b7fbd88c83ba122a91f3dd05784b6b29'
+CURRENT_BYTES=86449561
+PRIVATE_ZIP_SHA='620cc595dc506159ddc1855119f9d7b2519b903237d64ceddbc876486058242e'
+CLEANUP_PATCH=tuple(tuple(x.encode() for x in p) for p in [["  const old=document.getElementById('chestRevealBackdrop');if(old)old.remove();try{af274Beep","  const old=document.getElementById('chestRevealBackdrop');if(old){if(typeof old.afpDismissReveal==='function')old.afpDismissReveal();else old.remove();}try{af274Beep"],["  panel.querySelector('.chestRevealClose').addEventListener('click',close);","  backdrop.afpDismissReveal=close;\n  panel.querySelector('.chestRevealClose').addEventListener('click',close);"]])
 BRIDGE_PATCH=tuple(tuple(x.encode() for x in p) for p in [["candidateAtlas=null, extraPose=null, pawFrame=0) {","candidateAtlas=null, extraPose=null, pawFrame=0, bridge=0) {"],["   else if(type==='afn_gece_yirticisi' && state!=='death' && img.naturalWidth===960 && img.naturalHeight===480) ctx.drawImage(img,col*240,row*240,240,240,-size*.5,0,size,size);","   else if(type==='afn_gece_yirticisi' && state!=='death' && img.naturalWidth===960 && img.naturalHeight===480) {\n     const sx=col*240,sy=row*240;\n     if(bridge>0&&(state==='attack'||state==='skill')){\n       const cut=144, dstCut=size*cut/240, dstSquash=dstCut*(1-bridge);\n       ctx.drawImage(img,sx,sy,240,cut,-size*.5,dstCut-dstSquash,size,dstSquash);\n       ctx.drawImage(img,sx,sy+cut,240,240-cut,-size*.5,dstCut,size,size-dstCut);\n     }else ctx.drawImage(img,sx,sy,240,240,-size*.5,0,size,size);\n   }"],["   const sprite = drawFrame(ctx, type, useSpecial ? 'skill' : state, frame, x, y, px, u.team, alpha, u._afBattleGhostInvalid, u.facingDir,state==='attack'?candidateAtlas:null,extraPose,pawFrame);","   let bridge=0;\n   if(type==='afn_gece_yirticisi'&&!u._afBattleGhost){\n     const entering=state==='attack'||state==='skill';\n     if(entering&&st.a01LastState==='walk')st.a01BridgeAt=now;\n     if(!entering)st.a01BridgeAt=undefined;\n     const d=now-st.a01BridgeAt;\n     if(entering&&d>=0&&d<.096)bridge=.14*(1-d/.096);\n     st.a01LastState=state;\n   }\n   const sprite = drawFrame(ctx, type, useSpecial ? 'skill' : state, frame, x, y, px, u.team, alpha, u._afBattleGhostInvalid, u.facingDir,state==='attack'?candidateAtlas:null,extraPose,pawFrame,bridge);"]])
 A02_PATCH=tuple(tuple(x.encode() for x in p) for p in [["  const t=units.find(v=>v&&v.lane===f.lane&&Math.abs(v.x-f.x0)<.012&&v.hp>0);\n  const pos=f.card==='afn_sicrayan_kocbasi'&&name==='fx_302_ram'?c:(t?af285Pos(t):c);\n  af285FxFrame(name,frame,pos.x,pos.y+2,(pos.px||c.px)*sc,1,f.team==='enemy');","  const rootVines=f.card==='afn_kok_titani'&&name==='fx_vines12';\n  const bound=rootVines&&from===4?afA02VineVictims.get(f):null;\n  if(bound&&(!units.includes(bound)||bound.hp<=0||bound.lane!==f.lane||!(bound._af264RootUntil>elapsed)))return;\n  const t=rootVines?(bound||null):units.find(v=>v&&v.lane===f.lane&&Math.abs(v.x-f.x0)<.012&&v.hp>0);\n  const pos=f.card==='afn_sicrayan_kocbasi'&&name==='fx_302_ram'?c:(t?af285Pos(t):c);\n  af285FxFrame(name,frame,pos.x,pos.y+2,(pos.px||c.px)*sc,1,f.team==='enemy');"],["AF285_DEFS.afn_kok_titani={\n","const afA02VineVictims=new WeakMap();\nAF285_DEFS.afn_kok_titani={\n"],["      if(af264Root(t,1.2))af285LibEmit(u,'fx_vines12',t.x,u.lane,.60,4,11,1.42);","      if(af264Root(t,1.2)){\n        const effect=af285LibEmit(u,'fx_vines12',t.x,u.lane,.60,4,11,1.42);\n        if(effect)afA02VineVictims.set(effect,t);\n      }"]])
 SHADOW_PATCH=tuple(tuple(x.encode() for x in p) for p in [["function afp295DrawGroundShadows(){\n","const afG14BossShadowFrame=new WeakMap();let afG14BossShadowTick=0;\nfunction afp295DrawGroundShadows(){\n  afG14BossShadowTick++;\n"],["    ctx.drawImage(S.shadow,-w/2,-h/2,w,h);","    ctx.drawImage(S.shadow,-w/2,-h/2,w,h);\n    if(u.isBoss||u._af205Boss||u._afp263Boss)afG14BossShadowFrame.set(u,afG14BossShadowTick);"],[" afp286Shadow(x,y,bodyW,.55);"," if(afG14BossShadowFrame.get(u)!==afG14BossShadowTick)afp286Shadow(x,y,bodyW,.55);"]])
@@ -73,12 +78,12 @@ def apply(base,delta,target,pinned):
         raise ValueError('Reconstructed HTML SHA256 mismatch')
 
 def main():
-    if not (len(sys.argv)==4 or len(sys.argv)==5 and sys.argv[4] in ('--a01-rollback','--gold-rollback','--chest-rollback','--shadow-rollback','--a02-rollback','--bridge-rollback') and sys.argv[3]!='--ten'):
+    if not (len(sys.argv)==4 or len(sys.argv)==5 and sys.argv[4] in ('--a01-rollback','--gold-rollback','--chest-rollback','--shadow-rollback','--a02-rollback','--bridge-rollback','--cleanup-rollback') and sys.argv[3]!='--ten'):
         sys.exit(__doc__)
     base,output=[pathlib.Path(x).resolve() for x in sys.argv[1:3]]
     a01=sys.argv[3]
     roll=sys.argv[4] if len(sys.argv)==5 else ''
-    target,expected_size=(TEN,TEN_BYTES) if a01=='--ten' else (A01,A01_BYTES) if roll=='--a01-rollback' else (GOLD,GOLD_BYTES) if roll=='--gold-rollback' else (ARROWS,ARROWS_BYTES) if roll=='--chest-rollback' else (CHEST,CHEST_BYTES) if roll=='--shadow-rollback' else (SHADOW,SHADOW_BYTES) if roll=='--a02-rollback' else (A02,A02_BYTES) if roll=='--bridge-rollback' else (CURRENT,CURRENT_BYTES)
+    target,expected_size=(TEN,TEN_BYTES) if a01=='--ten' else (A01,A01_BYTES) if roll=='--a01-rollback' else (GOLD,GOLD_BYTES) if roll=='--gold-rollback' else (ARROWS,ARROWS_BYTES) if roll=='--chest-rollback' else (CHEST,CHEST_BYTES) if roll=='--shadow-rollback' else (SHADOW,SHADOW_BYTES) if roll=='--a02-rollback' else (A02,A02_BYTES) if roll=='--bridge-rollback' else (BRIDGE,BRIDGE_BYTES) if roll=='--cleanup-rollback' else (CURRENT,CURRENT_BYTES)
     if digest(base)!=STOCK:
         raise ValueError('Wrong exact V320 input')
     with tempfile.TemporaryDirectory(prefix='arena-recovery-') as tmp:
@@ -158,7 +163,7 @@ def main():
                                 built.write_bytes(adapted)
                                 if digest(built)!=A02:
                                     raise ValueError('Unexpected pre-bridge HTML')
-                                if not roll:
+                                if roll!='--bridge-rollback':
                                     raw=adapted
                                     for before,after in BRIDGE_PATCH:
                                         if adapted.count(before)!=1:
@@ -173,6 +178,23 @@ def main():
                                         raise ValueError('A01 bridge reverse SHA mismatch')
                                     built=root/'bridge.html'
                                     built.write_bytes(adapted)
+                                    if digest(built)!=BRIDGE:
+                                        raise ValueError('Unexpected pre-cleanup after A01 bridge HTML')
+                                    if not roll:
+                                        raw=adapted
+                                        for before,after in CLEANUP_PATCH:
+                                            if adapted.count(before)!=1:
+                                                raise ValueError('Reward cleanup source anchor changed')
+                                            adapted=adapted.replace(before,after,1)
+                                        prior=adapted
+                                        for before,after in reversed(CLEANUP_PATCH):
+                                            if prior.count(after)!=1:
+                                                raise ValueError('Reward cleanup reverse anchor changed')
+                                            prior=prior.replace(after,before,1)
+                                        if prior!=raw:
+                                            raise ValueError('Reward cleanup reverse SHA mismatch')
+                                        built=root/'cleanup.html'
+                                        built.write_bytes(adapted)
         if digest(built)!=target or built.stat().st_size!=expected_size:
             raise ValueError('Canonical output integrity mismatch')
         with built.open('rb') as source,output.open('xb') as sink:
@@ -252,3 +274,12 @@ if __name__=='__main__':
 # Compare proof bbd4c6268f34f6a7c0f3f687fed2ba47498f4ba19b96e0cb4102eb730a4ede3d.
 # Final A01 art/foreground tail-palette, far rear paw, Android and actual
 # WebGL accepted separately later. No AAB/Play/live release.
+
+# Phase 18: two reveal overlay teardown anchors only. On exact 740 runtime:
+# real Basit +75 once; old open artwork identical, no changed timer or econ.
+# Controlled overlay replacement through existing handlers: stock 1..6 live
+# Escape listeners, 5 after close; new always 1, then 0 for Continue,
+# Escape or backdrop and no page errors. Reopen persistence equal each side.
+# Separate daily same-day quality test is not this test.
+# Trace SHA256 7e83eaae028219b93b23bf0b02183a82d0f3554e2b353e9c878ade7a52ba5416.
+# --cleanup-rollback reconstructs canonical 19865bae… including A01.
