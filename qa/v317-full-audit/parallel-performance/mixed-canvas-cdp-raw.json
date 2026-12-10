@@ -1,0 +1,618 @@
+{
+  "finished": true,
+  "runs": [
+    {
+      "tag": "pure",
+      "sample": {
+        "samples": 72,
+        "frameHz": 56.84509711037421,
+        "rafP50": 16.699999999999818,
+        "rafP95": 16.700000000000728,
+        "drawP50": 0.7000000001862645,
+        "drawP95": 1,
+        "drawMax": 5.2000000001862645,
+        "rafMax": 83.40000000000055,
+        "af321Mode": "2d",
+        "hasGL": false,
+        "glCalls": {},
+        "contexts": {
+          "1": {
+            "kind": "webgl",
+            "id": null,
+            "width": 2,
+            "height": 2,
+            "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+          }
+        },
+        "glLifetime": {},
+        "elapsed_trace_events": 38611,
+        "inclusive_sum_top35": [
+          [
+            "CrRendererMain:RunTask",
+            720.53,
+            535
+          ],
+          [
+            "CrRendererMain:ThreadControllerImpl::RunTask",
+            713.04,
+            534
+          ],
+          [
+            "CrRendererMain:ProxyMain::BeginMainFrame",
+            680.03,
+            73
+          ],
+          [
+            "CrRendererMain:Commit",
+            573.59,
+            73
+          ],
+          [
+            "CrRendererMain:LayerTreeHost::DoUpdateLayers",
+            545.23,
+            73
+          ],
+          [
+            "CrRendererMain:CanvasResourceProviderSharedImage::ProduceCanvasResource",
+            538.46,
+            73
+          ],
+          [
+            "VizCompositorThread:RunTask",
+            163.53,
+            305
+          ],
+          [
+            "VizCompositorThread:ThreadControllerImpl::RunTask",
+            158.66,
+            305
+          ],
+          [
+            "VizCompositorThread:Graphics.Pipeline",
+            134.85,
+            594
+          ],
+          [
+            "VizCompositorThread:DisplayScheduler::OnBeginFrameDeadline",
+            114.43,
+            75
+          ],
+          [
+            "VizCompositorThread:DisplayScheduler::DrawAndSwap",
+            114.01,
+            73
+          ],
+          [
+            "VizCompositorThread:Display::DrawAndSwap",
+            113.91,
+            73
+          ],
+          [
+            "VizCompositorThread:DirectRenderer::DrawFrame",
+            104.96,
+            73
+          ],
+          [
+            "VizCompositorThread:DirectRenderer::DrawRenderPass",
+            104.08,
+            73
+          ],
+          [
+            "VizCompositorThread:SoftwareRenderer::DoDrawQuad",
+            102.88,
+            1095
+          ],
+          [
+            "CrRendererMain:AsyncTask Run",
+            94.39,
+            209
+          ],
+          [
+            "AudioWorkerThread:RunTask",
+            87.18,
+            254
+          ],
+          [
+            "CrRendererMain:FunctionCall",
+            86.33,
+            209
+          ],
+          [
+            "AudioWorkerThread:ThreadControllerImpl::RunTask",
+            85.12,
+            254
+          ],
+          [
+            "Compositor:RunTask",
+            78.53,
+            867
+          ],
+          [
+            "CrRendererMain:WebFrameWidgetImpl::BeginMainFrame",
+            77.5,
+            73
+          ],
+          [
+            "CrRendererMain:Blink.Animate.UpdateTime",
+            76.81,
+            73
+          ],
+          [
+            "Compositor:ThreadControllerImpl::RunTask",
+            76.49,
+            855
+          ],
+          [
+            "CrRendererMain:PageAnimator::serviceScriptedAnimations",
+            76.42,
+            73
+          ],
+          [
+            "CrRendererMain:FrameRequestCallbackCollection::ExecuteFrameCallbacks",
+            73.92,
+            73
+          ],
+          [
+            "CrRendererMain:FireAnimationFrame",
+            73.78,
+            76
+          ],
+          [
+            "Compositor:Graphics.Pipeline",
+            49.81,
+            228
+          ],
+          [
+            "VizCompositorThread:DelayBasedBeginFrameSource::OnTimerTick",
+            30.71,
+            78
+          ],
+          [
+            "Compositor:auto cc::Scheduler::SendDidNotProduceFrame(const viz::BeginFrameArgs &, FrameSkippedReason)::(anonymous class)::operator()()::(anonymous class)::operator()(uint32_t) const",
+            27.61,
+            5
+          ],
+          [
+            "CrRendererMain:WebFrameWidgetImpl::UpdateLifecycle",
+            27.2,
+            73
+          ],
+          [
+            "Compositor:EpollEvent",
+            27.05,
+            220
+          ],
+          [
+            "Compositor:auto cc::Scheduler::FinishImplFrame()::(anonymous class)::operator()()::(anonymous class)::operator()(uint32_t) const",
+            25.78,
+            75
+          ],
+          [
+            "Compositor:DidNotSubmitInLastFrame",
+            25.4,
+            2
+          ],
+          [
+            "Compositor:LayerTreeHostImpl::DidNotProduceFrame",
+            25.37,
+            5
+          ],
+          [
+            "Compositor:SimpleWatcher::OnHandleReady",
+            23.14,
+            223
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "mixed",
+      "sample": {
+        "samples": 10,
+        "frameHz": 7.5947444368496955,
+        "rafP50": 133.29999999999927,
+        "rafP95": 150.10000000000036,
+        "drawP50": 1.5,
+        "drawP95": 15.100000000558794,
+        "drawMax": 15.100000000558794,
+        "rafMax": 150.10000000000036,
+        "af321Mode": "2d",
+        "hasGL": false,
+        "glCalls": {},
+        "contexts": {
+          "1": {
+            "kind": "webgl",
+            "id": null,
+            "width": 2,
+            "height": 2,
+            "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+          }
+        },
+        "glLifetime": {},
+        "elapsed_trace_events": 16177,
+        "inclusive_sum_top35": [
+          [
+            "CrRendererMain:RunTask",
+            1333.26,
+            197
+          ],
+          [
+            "CrRendererMain:ThreadControllerImpl::RunTask",
+            1332.11,
+            184
+          ],
+          [
+            "CrRendererMain:ProxyMain::BeginMainFrame",
+            1312.04,
+            10
+          ],
+          [
+            "CrRendererMain:Commit",
+            1276.58,
+            10
+          ],
+          [
+            "CrRendererMain:LayerTreeHost::DoUpdateLayers",
+            1275.14,
+            10
+          ],
+          [
+            "CrRendererMain:CanvasResourceProviderSharedImage::ProduceCanvasResource",
+            1274.69,
+            10
+          ],
+          [
+            "CrRendererMain:void SkCanvas::drawRect(const SkRect &, const SkPaint &)",
+            526.15,
+            153
+          ],
+          [
+            "CrRendererMain:void SkCanvas::drawPaint(const SkPaint &)",
+            100.87,
+            131
+          ],
+          [
+            "ThreadPoolForegroundWorker:ThreadPool_RunTask",
+            61.22,
+            78
+          ],
+          [
+            "CrRendererMain:AsyncTask Run",
+            37.36,
+            82
+          ],
+          [
+            "CrRendererMain:FunctionCall",
+            35.77,
+            82
+          ],
+          [
+            "CrRendererMain:WebFrameWidgetImpl::BeginMainFrame",
+            33.7,
+            11
+          ],
+          [
+            "CrRendererMain:Blink.Animate.UpdateTime",
+            33.64,
+            11
+          ],
+          [
+            "CrRendererMain:PageAnimator::serviceScriptedAnimations",
+            33.59,
+            11
+          ],
+          [
+            "CrRendererMain:FrameRequestCallbackCollection::ExecuteFrameCallbacks",
+            33.36,
+            11
+          ],
+          [
+            "CrRendererMain:FireAnimationFrame",
+            33.35,
+            15
+          ],
+          [
+            "VizCompositorThread:RunTask",
+            27.31,
+            230
+          ],
+          [
+            "VizCompositorThread:ThreadControllerImpl::RunTask",
+            26.5,
+            230
+          ],
+          [
+            "ThreadPoolForegroundWorker:V8.GC_MC_BACKGROUND_MARKING",
+            26.01,
+            13
+          ],
+          [
+            "VizCompositorThread:Graphics.Pipeline",
+            21.83,
+            241
+          ],
+          [
+            "VizCompositorThread:DisplayScheduler::OnBeginFrameDeadline",
+            18.3,
+            31
+          ],
+          [
+            "VizCompositorThread:DisplayScheduler::DrawAndSwap",
+            18.25,
+            11
+          ],
+          [
+            "VizCompositorThread:Display::DrawAndSwap",
+            18.24,
+            11
+          ],
+          [
+            "VizCompositorThread:DirectRenderer::DrawFrame",
+            16.81,
+            11
+          ],
+          [
+            "VizCompositorThread:DirectRenderer::DrawRenderPass",
+            16.68,
+            11
+          ],
+          [
+            "VizCompositorThread:SoftwareRenderer::DoDrawQuad",
+            16.49,
+            165
+          ],
+          [
+            "AudioWorkerThread:RunTask",
+            15.15,
+            292
+          ],
+          [
+            "AudioWorkerThread:ThreadControllerImpl::RunTask",
+            13.85,
+            292
+          ],
+          [
+            "Compositor:RunTask",
+            13.58,
+            327
+          ],
+          [
+            "Compositor:ThreadControllerImpl::RunTask",
+            12.81,
+            326
+          ],
+          [
+            "CrRendererMain:MajorGC",
+            12.47,
+            1
+          ],
+          [
+            "CrRendererMain:V8.GC_MARK_COMPACTOR",
+            12.43,
+            1
+          ],
+          [
+            "CrRendererMain:int SkCanvas::saveLayer(const SaveLayerRec &)",
+            7.74,
+            528
+          ],
+          [
+            "Compositor:Graphics.Pipeline",
+            7.49,
+            186
+          ],
+          [
+            "Compositor:EpollEvent",
+            6.72,
+            109
+          ]
+        ]
+      }
+    },
+    {
+      "tag": "return_pure",
+      "sample": {
+        "samples": 73,
+        "frameHz": 58.4,
+        "rafP50": 16.69999999999891,
+        "rafP95": 16.80000000000109,
+        "drawP50": 0.7000000001862645,
+        "drawP95": 1.2999999998137355,
+        "drawMax": 7.1000000005587935,
+        "rafMax": 33.400000000001455,
+        "af321Mode": "2d",
+        "hasGL": false,
+        "glCalls": {},
+        "contexts": {
+          "1": {
+            "kind": "webgl",
+            "id": null,
+            "width": 2,
+            "height": 2,
+            "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+          }
+        },
+        "glLifetime": {},
+        "elapsed_trace_events": 39221,
+        "inclusive_sum_top35": [
+          [
+            "CrRendererMain:RunTask",
+            711.02,
+            512
+          ],
+          [
+            "CrRendererMain:ThreadControllerImpl::RunTask",
+            705.21,
+            512
+          ],
+          [
+            "CrRendererMain:ProxyMain::BeginMainFrame",
+            694.05,
+            73
+          ],
+          [
+            "CrRendererMain:Commit",
+            570.34,
+            73
+          ],
+          [
+            "CrRendererMain:LayerTreeHost::DoUpdateLayers",
+            561.08,
+            73
+          ],
+          [
+            "CrRendererMain:CanvasResourceProviderSharedImage::ProduceCanvasResource",
+            557.76,
+            73
+          ],
+          [
+            "VizCompositorThread:RunTask",
+            168.12,
+            304
+          ],
+          [
+            "VizCompositorThread:ThreadControllerImpl::RunTask",
+            160.52,
+            304
+          ],
+          [
+            "VizCompositorThread:Graphics.Pipeline",
+            149.11,
+            597
+          ],
+          [
+            "VizCompositorThread:DisplayScheduler::OnBeginFrameDeadline",
+            137.46,
+            77
+          ],
+          [
+            "VizCompositorThread:DisplayScheduler::DrawAndSwap",
+            137.26,
+            74
+          ],
+          [
+            "VizCompositorThread:Display::DrawAndSwap",
+            137.18,
+            74
+          ],
+          [
+            "VizCompositorThread:DirectRenderer::DrawFrame",
+            127.98,
+            74
+          ],
+          [
+            "VizCompositorThread:DirectRenderer::DrawRenderPass",
+            126.98,
+            74
+          ],
+          [
+            "VizCompositorThread:SoftwareRenderer::DoDrawQuad",
+            125.06,
+            1110
+          ],
+          [
+            "CrRendererMain:AsyncTask Run",
+            94.54,
+            211
+          ],
+          [
+            "CrRendererMain:WebFrameWidgetImpl::BeginMainFrame",
+            91.17,
+            74
+          ],
+          [
+            "CrRendererMain:Blink.Animate.UpdateTime",
+            90.44,
+            74
+          ],
+          [
+            "CrRendererMain:PageAnimator::serviceScriptedAnimations",
+            90.06,
+            74
+          ],
+          [
+            "CrRendererMain:FrameRequestCallbackCollection::ExecuteFrameCallbacks",
+            86.76,
+            74
+          ],
+          [
+            "CrRendererMain:FireAnimationFrame",
+            86.5,
+            77
+          ],
+          [
+            "CrRendererMain:FunctionCall",
+            85.17,
+            211
+          ],
+          [
+            "Compositor:RunTask",
+            49.56,
+            860
+          ],
+          [
+            "Compositor:ThreadControllerImpl::RunTask",
+            43.27,
+            855
+          ],
+          [
+            "CrRendererMain:WebFrameWidgetImpl::UpdateLifecycle",
+            31.94,
+            74
+          ],
+          [
+            "Compositor:Graphics.Pipeline",
+            29.56,
+            227
+          ],
+          [
+            "AudioWorkerThread:RunTask",
+            26.09,
+            249
+          ],
+          [
+            "AudioWorkerThread:ThreadControllerImpl::RunTask",
+            24.52,
+            249
+          ],
+          [
+            "Compositor:EpollEvent",
+            14.88,
+            224
+          ],
+          [
+            "Compositor:ProxyImpl::ScheduledActionDraw",
+            14.4,
+            74
+          ],
+          [
+            "ThreadPoolForegroundWorker:ThreadPool_RunTask",
+            14.37,
+            22
+          ],
+          [
+            "Compositor:MainFrame.Draw",
+            14.31,
+            74
+          ],
+          [
+            "CrRendererMain:void SkCanvas::drawRect(const SkRect &, const SkPaint &)",
+            13.32,
+            148
+          ],
+          [
+            "Compositor:ProxyImpl::ReadyToCommit",
+            12.27,
+            74
+          ],
+          [
+            "VizCompositorThread:DelayBasedBeginFrameSource::OnTimerTick",
+            11.32,
+            76
+          ]
+        ]
+      }
+    }
+  ],
+  "inputSHA": "c5c6bc98499926379536bb054fef7d755637fdf150f8ad5eae96e6d9accafd49"
+}
