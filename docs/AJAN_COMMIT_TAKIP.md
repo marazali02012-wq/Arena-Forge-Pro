@@ -27,6 +27,8 @@
 | 5 / modlar | `dot/phase28-online-modes` | GELİŞTİRİLİYOR: Karanlık Geçit QA teslim edildi; sonraki mod hazırlanıyor |
 | 6 / Android, birleşim | `dot/phase28-android-performance`; `dot/phase28-verified-merge`; `dot/phase28-android-package-gate` | TEKNİK ENGEL: onaylı sürüm ve özel yerel cihaz paketi yok |
 
+**Görev devri:** 1, 2, 3 ve 6 numaralı işlerin eski ajan oturumu yeni oturumda görünmedi; yeni ajanlar önceki dalı ve aynı kanıtı devraldı. 4 ve 5 mevcut görevde kaldı. Kayıt dalı dışında birleştirme yapılmadı.
+
 ## Oyun yamaları ve birleşik adaylar
 
 ### c5be1eb · Kupa Yolu makbuzunda gerçek parça miktarı
