@@ -1,0 +1,224 @@
+# Arena Forge Pro · Faz 28 ajan commit takibi
+
+## Entegrasyon kuyruğu
+
+| Yama | Doğrulanmış commit | Kalan koşul |
+|---|---|---|
+| Sezon: süresi dolmuş hedefler | [b2aa59d](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b2aa59ded716e4e3630dade4c5570e579fff3d75) | Birleşik aday regresyonu |
+| Kupa Yolu: gerçek minyon parçaları | [c5be1eb](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c5be1eb8868035b709441a442b60a0e0ac7682fe) | Birleşik aday regresyonu |
+| Gökyüzü Adaları: rehberde bonus açıklaması | [343d9c0](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/343d9c030aaee20f2fd156d8b4cdfac0284e1470) | Birleşik aday regresyonu |
+| M01 V3: yalnız ayak basışı | [fea829e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fea829ee0c32be5ada62b46368e1251e7a59c828) | Gövde örtüşmesi ve tam M01 görsel kabulü ayrı açık; M02 yetkisi yok |
+
+**Kuyruktan çıkanlar:** Sefer ve Yankı, [614c344](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/614c344bb0937d5ad77a66c4d878a809a9b5d7c6) izole ortak adayında birleşti ve tarayıcı testi geçti. Bu, `integration/phase28-cloud-verified` işaretçisinin güncellendiği, Play yayını veya cihaz kabulü anlamına gelmez. Adı verilen ortak dalın kontrol edilen ucu [0a96060](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0a96060e5b0e71154d6b59b8fd9bb3dffce12a8b). Üretim ve canlı sistem ayrı.
+
+## İş takibi
+
+**Taban HTML SHA-256:** `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`. Sefer + Yankı bileşimi: `dc9d0b224eb436cb062794b463ead9ab18cde58fd3bb3b8871e84929d0422d2b`.
+**Güncelleme protokolü (R1.2):** Ajan kendi dalına yazar; merkezi dosyanın tek yazarı koordinatördür. Her push bildiriminde GitHub'dan SHA, zaman ve dosyalar geri okunur; görev değişiklikleri iş tablosuna yazılır. Geçmiş kayıtlar tam SHA ile tekilleştirilir; çakışmada son blob tekrar okunup yalnız eksik satır eklenir. Açık test veya reddedilen aday kuyruğa alınmaz. “ENTEGRE EDİLDİ” satırı hangi izole adayın kabul gördüğünü ayrıca belirtir. Çıktının fiziksel cihazda alınmadığı her durumda tarayıcı/kaynak ile sınırlı kabul edilir.
+
+**Drive:** Depo herkese açık. Sahip erişimli yedeklerin özel bağlantıları bu dosyaya kopyalanmaz; satırda yedeğin varlığı belirtilir ve bağlantı özel teslim kaydında tutulur. Erişim izinleri değiştirilmez.
+
+| Ajan / iş | Dal | Durum ve sonraki adım |
+|---|---|---|
+| 1 / M01, sahne geçişi | `dot/phase28-m01-motion`; `dot/phase28-scene-lifecycle` planlı | TEST BEKLİYOR: M01 gövde kabulü ve sahne geçişi 800×360 |
+| 2 / A03–A14, Deste | `dot/phase28-art` | TEST BEKLİYOR: yalnız seçili grup kartı dar adayı; A14 düşük okunurluk RED |
+| 3 / savaş | `dot/phase28-combat` | TEST BEKLİYOR: G03 refakatçi sırası gerçek çizim; G09 adayları RED |
+| 4 / ödüller, UI birleşimi | `dot/phase28-systems`; `dot/phase28-ui-followup-merge` planlı | GELİŞTİRİLİYOR: birleşik UI smoke; aday `a3fb7defeb4084006684f3438ce3f964bbcb7a198d4ac1b878b8c68de7b5c2e0` |
+| 5 / modlar | `dot/phase28-online-modes` | GELİŞTİRİLİYOR: Karanlık Geçit QA teslimi; canlı kabul değil |
+| 6 / Android, birleşim | `dot/phase28-android-performance`; `dot/phase28-verified-merge`; `dot/phase28-android-package-gate` | TEKNİK ENGEL: onaylı sürüm ve özel yerel cihaz paketi yok |
+
+## Oyun yamaları ve birleşik adaylar
+
+### c5be1eb · Kupa Yolu makbuzunda gerçek parça miktarı
+- **ENTEGRASYONA HAZIR** · Oyun yaması · 4 · Sistemler / ödüller · 2026-12-10 21:41:29 UTC
+- Dal: `dot/phase28-systems`; commit: [`c5be1eb8868035b709441a442b60a0e0ac7682fe`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c5be1eb8868035b709441a442b60a0e0ac7682fe).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: `e36719358c941e88cff81fcc935f99c752b7fad71a3edf01f7f99858ea2edf90`.
+- Test / entegrasyon: 740/800 8/8; 25/250, kayıt reddi, tekrar deneme, yeniden açılış, tek ödeme. Ödül hesabı değişmedi.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/phase28-systems/trophy-receipt/README.md`, `qa/v317-full-audit/phase28-systems/trophy-receipt/apply.py`, `qa/v317-full-audit/phase28-systems/trophy-receipt/pair.json`, `qa/v317-full-audit/phase28-systems/trophy-receipt/summary.json`, `qa/v317-full-audit/phase28-systems/trophy-receipt/verify-native.py`, `qa/v317-full-audit/phase28-systems/trophy-receipt/verify.cjs`, `qa/v317-full-audit/phase28-systems/trophy-receipt/verify.py`.
+
+### 343d9c0 · Ada bonusunu Gökyüzü rehberinde ayır
+- **ENTEGRASYONA HAZIR** · Oyun yaması · 5 · Çevrim içi / modlar · 2026-12-10 21:38:40 UTC
+- Dal: `dot/phase28-online-modes`; commit: [`343d9c030aaee20f2fd156d8b4cdfac0284e1470`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/343d9c030aaee20f2fd156d8b4cdfac0284e1470).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: `4e8cafa816ce7e49b669c9ebf019a65e85eb73ecfa8e1adee29e581ad2c6d5e7`.
+- Test / entegrasyon: 740/800 doğal iki tam maç; +265 kredi/+2 kristal, Ada 2, iki yeniden açılış. Test kaydı 0c202f0.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/phase28-online-modes/sky-guide/sky_guide_patch.py`.
+
+### b2aa59d · Süresi dolan Sezon hedefindeki yanlış yönlendirme
+- **ENTEGRASYONA HAZIR** · Oyun yaması · 4 · Sistemler / ödüller · 2026-12-10 21:32:19 UTC
+- Dal: `dot/phase28-systems`; commit: [`b2aa59ded716e4e3630dade4c5570e579fff3d75`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b2aa59ded716e4e3630dade4c5570e579fff3d75).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: `2fe02908b84519709802d3782190ad81e70a32eb8eda096022f1a9ff448a6da2`.
+- Test / entegrasyon: 740/800 eşli 4 test; eski hak edilmiş ödüller +350 kredi/+1 Usta sandık/+400 SEP, tekrar yok.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/phase28-systems/season-expired/README.md`, `qa/v317-full-audit/phase28-systems/season-expired/apply.py`, `qa/v317-full-audit/phase28-systems/season-expired/summary.json`, `qa/v317-full-audit/phase28-systems/season-expired/verify-native.py`, `qa/v317-full-audit/phase28-systems/season-expired/verify.py`.
+
+### fea829e · M01 V3 ayak basışı yaması
+- **ENTEGRASYONA HAZIR** · Oyun yaması · 1 · M01 / hareket · 2026-12-10 21:30:22 UTC
+- Dal: `dot/phase28-m01-motion`; commit: [`fea829ee0c32be5ada62b46368e1251e7a59c828`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fea829ee0c32be5ada62b46368e1251e7a59c828).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: `1347c016f28520b7bf8cb04e5c398020544728da2fbe8b6ef35d479ce1a9c436`.
+- Test / entegrasyon: 740 ve 800’de 4 kontrollü savaş; 354 eş adım; 5,29 → 0,82 px. Yalnız ayak yaması; gövde örtüşmesi ve tam M01 görsel onayı açık.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/p28-m01-motion/V3-REPLAY.json`, `qa/v317-full-audit/p28-m01-motion/V3-RESULT.json`, `qa/v317-full-audit/p28-m01-motion/V3.md`, `qa/v317-full-audit/p28-m01-motion/apply-v3.py`, `qa/v317-full-audit/p28-m01-motion/assess-v3.py`, `qa/v317-full-audit/p28-m01-motion/source-v3-replay.cjs`.
+
+### cdd321c · Sefer + Yankı bağımsız yamalarının birleşimi
+- **ENTEGRE EDİLDİ** · Birleşik aday üreticisi · 6 · Entegrasyon görevi · 2026-12-10 21:19:49 UTC
+- Dal: `dot/phase28-verified-merge`; commit: [`cdd321cede407d9857cd3a10ba66eb21ff81e527`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/cdd321cede407d9857cd3a10ba66eb21ff81e527).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: `dc9d0b224eb436cb062794b463ead9ab18cde58fd3bb3b8871e84929d0422d2b`.
+- Test / entegrasyon: 4 kaynak testi; iki sırada aynı hash, ters uygulamayla taban birebir. Sonraki birleşik koşu 614c344.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/phase28-verified-merge/README.md`, `qa/v317-full-audit/phase28-verified-merge/compose.py`, `qa/v317-full-audit/phase28-verified-merge/result.json`, `qa/v317-full-audit/phase28-verified-merge/test_compose.py`.
+
+### 2bd52b5 · Yankı dalga paneli için `inset` geri dönüşü
+- **ENTEGRE EDİLDİ** · Oyun yaması · 6 · Android / performans · 2026-12-10 21:14:18 UTC
+- Dal: `dot/phase28-android-performance`; commit: [`2bd52b513982d4f7903c15ee4adc0a999e3de99e`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2bd52b513982d4f7903c15ee4adc0a999e3de99e).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: `a23149d8e822ea215cb417c1a367172c2a1a9997b4a986532c854b800307ad6c`.
+- Test / entegrasyon: 740/800 modern görüntü aynı; simüle eski CSS’de 4/4 köşe, gerçek Devam ile dalga 2. 614c344 izole adayı; gerçek WebView açık.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/phase28-android-performance/echo-fallback/RAPOR.md`, `qa/v317-full-audit/phase28-android-performance/echo-fallback/SONUC.json`, `qa/v317-full-audit/phase28-android-performance/echo-fallback/apply.py`, `qa/v317-full-audit/phase28-android-performance/echo-fallback/test_apply.py`, `qa/v317-full-audit/phase28-android-performance/echo-fallback/verify.py`.
+
+### 5bc36ac · Sefer tekrar zaferinde eski ödül toplamını kaldır
+- **ENTEGRE EDİLDİ** · Oyun yaması · 4 · Sistemler / ödüller · 2026-12-10 21:07:53 UTC
+- Dal: `dot/phase28-systems`; commit: [`5bc36ac96f27b3b929f555209b9fd034fe0b9022`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/5bc36ac96f27b3b929f555209b9fd034fe0b9022).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: `c46a15b7dc1571164b363bd5fbb7a45de2f96ced59ca45d32f0965dac6d1d92b`.
+- Test / entegrasyon: 740/800 gerçek maç; doğru +282 kredi/+100 TP/+120 Sezon XP, ödeme değişmedi. Yalnız 614c344 izole birleşik adayı.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/phase28-systems/README.md`, `qa/v317-full-audit/phase28-systems/apply.py`, `qa/v317-full-audit/phase28-systems/run-pair.sh`, `qa/v317-full-audit/phase28-systems/summarize.py`, `qa/v317-full-audit/phase28-systems/summary-740.json`, `qa/v317-full-audit/phase28-systems/summary-800.json`, `qa/v317-full-audit/phase28-systems/verify-native-800-observed.py`, `qa/v317-full-audit/phase28-systems/verify-native.py`, `qa/v317-full-audit/phase28-systems/verify-rollover.cjs`, `qa/v317-full-audit/phase28-systems/verify-source.py`, `qa/v317-full-audit/phase28-systems/verify-weekly-ach.cjs`.
+
+## QA, test, paket aracı ve rapor kayıtları
+
+### 4fb1432 · Özel telefon testi ve paket teslim planı
+- **TEKNİK ENGEL** · QA / rapor · 6 · Android paket kapısı · 2026-12-10 21:42:06 UTC
+- Dal: `dot/phase28-android-package-gate`; commit: [`4fb143286310f47726e18bd989f34ca43b5004fc`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4fb143286310f47726e18bd989f34ca43b5004fc).
+- Kaynak HTML: `dc9d0b224eb436cb062794b463ead9ab18cde58fd3bb3b8871e84929d0422d2b`; aday HTML: yok (oyun kaynağı değişmedi).
+- Test / entegrasyon: Ücretsiz önceki açık CI ve temiz test doğrulandı; özel kaynak oraya yüklenmez. Yeni APK/AAB yok.
+- Drive: Ayrı doğrulanmış yedek bildirilmedi.
+- Dosyalar: `qa/v317-full-audit/phase28-android-package-gate/ANDROID-DELIVERY.md`.
+
+### 0c202f0 · Gökyüzü rehberi yamasının test kaydı
+- **ENTEGRASYONA HAZIR** · QA / rapor · 5 · Çevrim içi / modlar · 2026-12-10 21:38:49 UTC
+- Dal: `dot/phase28-online-modes`; commit: [`0c202f06bd2d0032591fc09d9f3d0813c88595b9`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0c202f06bd2d0032591fc09d9f3d0813c88595b9).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: `4e8cafa816ce7e49b669c9ebf019a65e85eb73ecfa8e1adee29e581ad2c6d5e7`.
+- Test / entegrasyon: İki genişlik doğal maç ve kayıtta başarılı; bu commit yalnız rapor.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/phase28-online-modes/sky-guide/README.md`.
+
+### 9fc6ce1 · Android paket ön kontrolü
+- **TEKNİK ENGEL** · Paket aracı · 6 · Android paket kapısı · 2026-12-10 21:37:45 UTC
+- Dal: `dot/phase28-android-package-gate`; commit: [`9fc6ce1c731d1f41fd4be23497972394d0369806`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/9fc6ce1c731d1f41fd4be23497972394d0369806).
+- Kaynak HTML: `dc9d0b224eb436cb062794b463ead9ab18cde58fd3bb3b8871e84929d0422d2b`; aday HTML: yok (oyun kaynağı değişmedi).
+- Test / entegrasyon: 6/6 kaynak testi; yanlış HTML ve eski etiket reddedildi. İmzalı APK/AAB ve gerçek Android testi yok.
+- Drive: Ayrı doğrulanmış yedek bildirilmedi.
+- Dosyalar: `qa/v317-full-audit/phase28-android-package-gate/README.md`, `qa/v317-full-audit/phase28-android-package-gate/STREAM.json`, `qa/v317-full-audit/phase28-android-package-gate/gate.py`, `qa/v317-full-audit/phase28-android-package-gate/test_gate.py`, `qa/v317-full-audit/phase28-android-package-gate/verify-stream.py`.
+
+### 135f6ad · Kalkanla maskeleme önerisi; M01 örtüşme QA
+- **REDDEDİLDİ** · QA / rapor · 1 · M01 / hareket · 2026-12-10 21:35:08 UTC
+- Dal: `dot/phase28-m01-motion`; commit: [`135f6adff6d8f80a4e8ebbe36f2cf73b42dd6057`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/135f6adff6d8f80a4e8ebbe36f2cf73b42dd6057).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: `1347c016f28520b7bf8cb04e5c398020544728da2fbe8b6ef35d479ce1a9c436`.
+- Test / entegrasyon: 67 aynı-X çift; 800’de baş-başa örtüşme, kalkan dönüşü çözmüyor. V3 ayak yaması bu kayıtla değiştirilmedi.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/p28-m01-motion/SILHOUETTE-RESULT.json`, `qa/v317-full-audit/p28-m01-motion/SILHOUETTE.md`, `qa/v317-full-audit/p28-m01-motion/prepare-silhouette.py`, `qa/v317-full-audit/p28-m01-motion/silhouette-live-assess.py`, `qa/v317-full-audit/p28-m01-motion/silhouette-offline.py`.
+
+### 1573ca2 · Gökyüzü Adaları stok QA
+- **TEST BEKLİYOR** · QA / rapor · 5 · Çevrim içi / modlar · 2026-12-10 21:35:05 UTC
+- Dal: `dot/phase28-online-modes`; commit: [`1573ca2ce630a586e40abfc855541659ea78282f`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1573ca2ce630a586e40abfc855541659ea78282f).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: yok (oyun kaynağı değişmedi).
+- Test / entegrasyon: 740 doğal zafer 41 sn, +265 kredi/+2 kristal, iki yeniden açılış; rehberde +65 bonus belirsiz.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/phase28-online-modes/SKY-STOK.md`.
+
+### 614c344 · Sefer + Yankı doğal birleşik regresyonu
+- **ENTEGRE EDİLDİ** · QA / rapor · 6 · Entegrasyon görevi · 2026-12-10 21:28:14 UTC
+- Dal: `dot/phase28-verified-merge`; commit: [`614c344bb0937d5ad77a66c4d878a809a9b5d7c6`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/614c344bb0937d5ad77a66c4d878a809a9b5d7c6).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: `dc9d0b224eb436cb062794b463ead9ab18cde58fd3bb3b8871e84929d0422d2b`.
+- Test / entegrasyon: 740/800 Sefer, Yankı dalga ve panel geçti; 14 kare denetlendi. Play/ortak işaretçi değil.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/phase28-verified-merge/README.md`, `qa/v317-full-audit/phase28-verified-merge/RUNTIME.json`, `qa/v317-full-audit/phase28-verified-merge/RUNTIME.md`, `qa/v317-full-audit/phase28-verified-merge/summarize-runtime.py`, `qa/v317-full-audit/phase28-verified-merge/verify-echo-stream.py`, `qa/v317-full-audit/phase28-verified-merge/verify-sefer-740-stream.py`, `qa/v317-full-audit/phase28-verified-merge/verify-sefer-800-stream.py`.
+
+### 991ba6c · Portal canı ve takipçi minyon rakamı ayrımı
+- **TEST BEKLİYOR** · QA / rapor · 5 · Çevrim içi / modlar · 2026-12-10 21:22:12 UTC
+- Dal: `dot/phase28-online-modes`; commit: [`991ba6c7f9208600faccf4e93607d6190d5aae54`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/991ba6c7f9208600faccf4e93607d6190d5aae54).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: yok (oyun kaynağı değişmedi).
+- Test / entegrasyon: Aynı gözlemci Sancak’ta takipçi çizimini görüyor; portal rakamı ev sahibine özel. Kod yok.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/phase28-online-modes/PORTAL-MINYON-YAZISI.md`.
+
+### 2787f4d · Kupa Savaşı yerel doğal sonuç QA
+- **TEST BEKLİYOR** · QA / rapor · 5 · Çevrim içi / modlar · 2026-12-10 21:16:53 UTC
+- Dal: `dot/phase28-online-modes`; commit: [`2787f4d06e013fbc94fe7281e0bdd4baf0150fe1`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2787f4d06e013fbc94fe7281e0bdd4baf0150fe1).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: yok (oyun kaynağı değişmedi).
+- Test / entegrasyon: 47,42 sn, portal yıkımı, tek makbuz; ikinci istemci sayı gözlemi bu testte açık.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/phase28-online-modes/ARENA-SONUC.md`.
+
+### fdc2a65 · V2 geçiş denemesi
+- **REDDEDİLDİ** · QA / rapor · 1 · M01 / hareket · 2026-12-10 21:04:35 UTC
+- Dal: `dot/phase28-m01-motion`; commit: [`fdc2a652f82429b35221d2db2e05f824418068e9`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fdc2a652f82429b35221d2db2e05f824418068e9).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: `efd46f6bfe8f363057e465a830e6a69a7f77f7a2515385c8dc7b84c7d0061d37`.
+- Test / entegrasyon: 101 eş savaş adımı; ayak kalkışı ve salınım eşiği aşılmış.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/p28-m01-motion/README.md`, `qa/v317-full-audit/p28-m01-motion/RED-v2.json`, `qa/v317-full-audit/p28-m01-motion/transition-unit.cjs`.
+
+### 80e51c0 · Yankı Canvas ve eski CSS teşhisi
+- **TEST BEKLİYOR** · QA / rapor · 6 · Android / performans · 2026-12-10 21:03:03 UTC
+- Dal: `dot/phase28-android-performance`; commit: [`80e51c00103852a76b0f834eb2e3f78a2555fb7e`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/80e51c00103852a76b0f834eb2e3f78a2555fb7e).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: yok (oyun kaynağı değişmedi).
+- Test / entegrasyon: 4/4 masaüstü tarayıcı açılışı; gerçek Android WebView, GPU ve cihaz performansı yok.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/phase28-android-performance/SONUC.json`, `qa/v317-full-audit/phase28-android-performance/TARAYICI.md`, `qa/v317-full-audit/phase28-android-performance/probe.py`, `qa/v317-full-audit/phase28-android-performance/summarize.py`.
+
+### 8af8342 · Sancak yerel tam maç; bot açılışı
+- **TEST BEKLİYOR** · QA / rapor · 5 · Çevrim içi / modlar · 2026-12-10 21:01:44 UTC
+- Dal: `dot/phase28-online-modes`; commit: [`8af83424be51853edf394737aa21c020ec51820f`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8af83424be51853edf394737aa21c020ec51820f).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: yok (oyun kaynağı değişmedi).
+- Test / entegrasyon: 51,29 sn, iki yerel istemci, kopuş/dönüş ve tek sonuç. Bot başlangıcı 14,84 sn, tam Arena maçı değil.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/phase28-online-modes/README.md`.
+
+### 0252f21 · G02–G09 savaş QA
+- **TEST BEKLİYOR** · QA / rapor · 3 · Savaş motoru · 2026-12-10 20:55:34 UTC
+- Dal: `dot/phase28-combat`; commit: [`0252f21d0ccf52ac2f2c4359122ab1cf80ce43a6`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0252f21d0ccf52ac2f2c4359122ab1cf80ce43a6).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: yok (oyun kaynağı değişmedi).
+- Test / entegrasyon: 360 eşli adım; solo Kolosus 52/52 temas karesi. G02 eski 88/89 doğrulanmadı, G09 sıçrama RED.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/phase28-combat/README.md`, `qa/v317-full-audit/phase28-combat/g05-g07-stocks.py`, `qa/v317-full-audit/phase28-combat/g08-stock-mutation.cjs`, `qa/v317-full-audit/phase28-combat/probe.js`, `qa/v317-full-audit/phase28-combat/run.py`, `qa/v317-full-audit/phase28-combat/source-gate.py`.
+
+### 75dac31 · A03 doğal görsel okunabilirlik denetimi
+- **REDDEDİLDİ** · QA / rapor · 2 · Görsel · 2026-12-10 20:54:26 UTC
+- Dal: `dot/phase28-art`; commit: [`75dac3112dd8661c5ee0c43b0d937adbb5696a24`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/75dac3112dd8661c5ee0c43b0d937adbb5696a24).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: yok (oyun kaynağı değişmedi).
+- Test / entegrasyon: 740’ta 5/5 zemin etiketi ve gerçek 30 hasar; portal önünde etiket örtülüyor. 800 tam test yok.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/dot-phase28-art/NATURAL-RESULT.md`, `qa/v317-full-audit/dot-phase28-art/README.md`, `qa/v317-full-audit/dot-phase28-art/inventory.json`, `qa/v317-full-audit/dot-phase28-art/motion-intake.py`, `qa/v317-full-audit/dot-phase28-art/natural-a03.js`, `qa/v317-full-audit/dot-phase28-art/natural-a03.py`, `qa/v317-full-audit/dot-phase28-art/rig-inventory.py`, `qa/v317-full-audit/dot-phase28-art/summarize-a03.py`.
+
+### 477b2f8 · Android eski paket kimliği ön kontrolü
+- **TEKNİK ENGEL** · QA / rapor · 6 · Android / performans · 2026-12-10 20:44:50 UTC
+- Dal: `dot/phase28-android-performance`; commit: [`477b2f8a9ccd585857c09889ed697d1ed6cb9b9c`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/477b2f8a9ccd585857c09889ed697d1ed6cb9b9c).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: yok (oyun kaynağı değişmedi).
+- Test / entegrasyon: Wrapper 309; yerel eski paket V316, Phase 28 HTML’si değil. Doğru APK/AAB yok.
+- Drive: Ayrı doğrulanmış yedek bildirilmedi.
+- Dosyalar: `qa/v317-full-audit/phase28-android-performance/RAPOR.md`, `qa/v317-full-audit/phase28-android-performance/preflight.py`, `qa/v317-full-audit/phase28-android-performance/test_preflight.py`.
+
+### e6d5843 · Takipçi kart çekme kaynak testi
+- **TEST BEKLİYOR** · QA / rapor · 5 · Çevrim içi / modlar · 2026-12-10 20:43:48 UTC
+- Dal: `dot/phase28-online-modes`; commit: [`e6d584315850cbe095d65b5bdbf9997f6354df38`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e6d584315850cbe095d65b5bdbf9997f6354df38).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: yok (oyun kaynağı değişmedi).
+- Test / entegrasyon: 4/4 kaynak, canlı/gerçek ödeme değil; sonrakiler ayrı kayıt.
+- Drive: Ayrı doğrulanmış yedek bildirilmedi.
+- Dosyalar: `qa/v317-full-audit/phase28-online-modes/source_guard.cjs`.
+
+### 3a90ae1 · A03 toplu varlık/rig denetimi
+- **TEST BEKLİYOR** · QA / rapor · 2 · Görsel · 2026-12-10 20:43:31 UTC
+- Dal: `dot/phase28-art`; commit: [`3a90ae1b08bccca07883d2fcaeabd5d8916c0f8e`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3a90ae1b08bccca07883d2fcaeabd5d8916c0f8e).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: yok (oyun kaynağı değişmedi).
+- Test / entegrasyon: 1.212 atlas karesi; statik envanter, doğal kabul değil.
+- Drive: Ayrı doğrulanmış yedek bildirilmedi.
+- Dosyalar: `qa/v317-full-audit/dot-phase28-art/README.md`, `qa/v317-full-audit/dot-phase28-art/inventory.json`, `qa/v317-full-audit/dot-phase28-art/natural-a03.js`, `qa/v317-full-audit/dot-phase28-art/natural-a03.py`, `qa/v317-full-audit/dot-phase28-art/rig-inventory.py`, `qa/v317-full-audit/dot-phase28-art/visual-batch.py`.
+
+### e8a1220 · Ayak basışı V1; V2 ön hazırlığı
+- **REDDEDİLDİ** · QA / rapor · 1 · M01 / hareket · 2026-12-10 20:43:11 UTC
+- Dal: `dot/phase28-m01-motion`; commit: [`e8a12201872eaebc1e06608aa4d82910ca687465`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e8a12201872eaebc1e06608aa4d82910ca687465).
+- Kaynak HTML: `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`; aday HTML: `bc929432c662bfc850d07e2c4d0e1a249bf385eca7c75b8a76ccfdb45317eaea`.
+- Test / entegrasyon: 354 eş adım, 714 basış; 800 özel ayak kalkışı 3,65 → 6,42 px.
+- Drive: Özel sahip yedeği doğrulandı.
+- Dosyalar: `qa/v317-full-audit/p28-m01-motion/README.md`, `qa/v317-full-audit/p28-m01-motion/RED-v1.json`, `qa/v317-full-audit/p28-m01-motion/assess.py`, `qa/v317-full-audit/p28-m01-motion/capture.cjs`, `qa/v317-full-audit/p28-m01-motion/make-videos.sh`, `qa/v317-full-audit/p28-m01-motion/p28-motion.py`, `qa/v317-full-audit/p28-m01-motion/p28-v1-red.py`.
