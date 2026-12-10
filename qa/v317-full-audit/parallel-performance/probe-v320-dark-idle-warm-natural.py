@@ -163,8 +163,23 @@ with sync_playwright() as pw:
    # Fixed preparation budget, not a wait-until-ready acceptance loophole.
    p.wait_for_timeout(550)
    prep=p.evaluate('k=>window.__qaFirstBoss.routeReady(k)',route['expected'])
-   p.wait_for_function('window.__qaFirstBoss.first!==null||!window.__AF39.playing()',timeout=100000)
-   assert p.evaluate('!!window.__qaFirstBoss.first'),p.evaluate('window.__qaFirstBoss.spawn')
+   import time
+   actions=[];until=time.monotonic()+115
+   while time.monotonic()<until:
+    state=p.evaluate("()=>({first:!!window.__qaFirstBoss.first,game:window.__AFP295Debug.snap(),spawn:window.__qaFirstBoss.spawn})")
+    if state['first'] or not state['game']['playing']:break
+    battle=state['game'];enemies=[u for u in battle['units'] if u['team']=='enemy']
+    lane=min(enemies,key=lambda u:u['x'])['lane'] if enemies else 1
+    card=p.locator('#battleRoster .battlePick.energy-ready').first
+    if card.count() and (r:=card.bounding_box(timeout=1400)):
+     sx,sy=r['x']+r['width']/2,r['y']+r['height']/2
+     p.mouse.move(sx,sy);p.mouse.down();p.mouse.move(width*.32,battle['lanes'][lane],steps=7);p.mouse.up()
+     actions.append({'lane':lane,'enemyPortalHP':battle['enemyHP'],'allyPortalHP':battle['allyHP']})
+    p.wait_for_timeout(420)
+   if not p.evaluate('!!window.__qaFirstBoss.first'):
+    R['rows'].append({'width':width,'mode':mode,'boot':boot,'route':route,'prep':prep,'actions':actions,'state':state,'page_errors':err,'first_frame_green':False,'blocked':'natural fight did not reach boss'});save()
+    print(width,mode,'NO_BOSS',state,'actions',len(actions),flush=True)
+    b.close();continue
    first,durl=p.evaluate('()=>[window.__qaFirstBoss.first,window.__qaFirstBoss.canvas]')
    try:p.wait_for_function('window.__qaFirstBoss.trueArt!==null',timeout=8500)
    except Exception:pass
@@ -177,7 +192,7 @@ with sync_playwright() as pw:
    f=out/f'{width}-{mode}-first-canvas.png';f.write_bytes(canvas)
    pic=out/f'{width}-{mode}-hud.png';p.screenshot(path=pic,timeout=10000)
    row={'width':width,'mode':mode,'boot':boot,'route':route,'prep':prep,'first':first,
-        'canvas_sha256':h(canvas),'spawn':p.evaluate('window.__qaFirstBoss.spawn'),'first_correct':actual,'fallback_before_correct_frames':frames,
+        'canvas_sha256':h(canvas),'actions':actions,'spawn':p.evaluate('window.__qaFirstBoss.spawn'),'first_correct':actual,'fallback_before_correct_frames':frames,
         'delay_to_correct_ms':round(actual['dispatchMs']-first['dispatchMs'],3) if actual else None,
         'correct_canvas_sha256':h(exact) if exact else None,'first_rig_atlas_sha256':h(base64.b64decode(atlas.split(',',1)[1])) if atlas and atlas.startswith('data:') else None,
         'hud_sha256':h(pic.read_bytes()),'page_errors':err}
