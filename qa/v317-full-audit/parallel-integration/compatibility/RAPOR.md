@@ -1,0 +1,6 @@
+# V320 izole uyum kapıları
+
+İki ayrı aday, birbirine eklenmedi. V320 stock 585578e4…, G01+G12v2 b8ed4852…; değişiklikler yalnız test dosyalarında. Ana/üretim oyunu veya Play değiştirilmedi.
+
+1. **G01+G12v2 + kart çekme:** exact 6fa10169ac9e261fd98a0f0a857b921a752c2a005ed1254c023943755f49f64c. İki benzersiz kaynak çıpası, ters dönüş birebir. 740×360 + 800×360 iki bağımsız Chromium istemcisi, loopback sunucusunda test yetkilendirmesi; gerçek kumanda ve soket, canlı hizmet/veritabanı değil. Ön kısa kontrol: iki koltuk da 5→4→5. Doğal Karanlık Geçit 75,85 sn, bot yok, koltuk1/2 17/18 geçerli kart, 16/17 çekiş, tutarlı sonuç, kupa 80/125, birer fiş, 4/4 yeniden açma, 0 JS hatası. Kanıtlar DARK.json / DARK-METRIK.json. Diğer modlar, gerçek cihaz, canlı kayıt ve tüm paralel yamaların tek aday kabulü açık.
+2. **G01+G12v2 + G18:** exact cc04895b3d1e3c70bb058c7275d634eac7c940a6448075826861f9b5338ae773. 740×360 + 800×360 Chromium Canvas, 12 fixture/204 koordinat eşit, 8 katman taşınması, 2 sürüklemesiz kontrol, 4 gerçek bırakma; yasal alt koridor x=.311 ve bir kez 2 enerji korunur. [Gerçek karşılaştırma kareleri](G18-KIYAS.webp). WebGL yazılımsal geri dönüş Canvas; fiziksel cihaz ve G18/G12 eşzamanlı stres açık. Bu G18 adayında kart çekme yaması yoktur.
