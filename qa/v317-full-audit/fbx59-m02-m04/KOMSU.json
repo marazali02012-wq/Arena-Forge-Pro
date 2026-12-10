@@ -1,0 +1,103 @@
+{
+  "before": "4a4985e618bdc2553c45d2756bb54067e8a066bc392761b9e56062520ae75e63",
+  "after": "7dab89d32344c5fd25ce786825126e145da5fbbd4ad4f1dab20b0f1a79ac161a",
+  "equal_ticks": 1200,
+  "tests": {
+    "740-ally-0-af37_agir_zirhli": {
+      "frames": 38,
+      "damage": 12
+    },
+    "740-ally-0-afn_sicrayan_kocbasi": {
+      "frames": 43,
+      "damage": 27
+    },
+    "740-ally-1-af37_agir_zirhli": {
+      "frames": 38,
+      "damage": 12
+    },
+    "740-ally-1-afn_sicrayan_kocbasi": {
+      "frames": 43,
+      "damage": 27
+    },
+    "740-ally-2-af37_agir_zirhli": {
+      "frames": 38,
+      "damage": 12
+    },
+    "740-ally-2-afn_sicrayan_kocbasi": {
+      "frames": 43,
+      "damage": 27
+    },
+    "740-enemy-0-af37_agir_zirhli": {
+      "frames": 38,
+      "damage": 12
+    },
+    "740-enemy-0-afn_sicrayan_kocbasi": {
+      "frames": 43,
+      "damage": 27
+    },
+    "740-enemy-1-af37_agir_zirhli": {
+      "frames": 38,
+      "damage": 12
+    },
+    "740-enemy-1-afn_sicrayan_kocbasi": {
+      "frames": 43,
+      "damage": 27
+    },
+    "740-enemy-2-af37_agir_zirhli": {
+      "frames": 38,
+      "damage": 12
+    },
+    "740-enemy-2-afn_sicrayan_kocbasi": {
+      "frames": 43,
+      "damage": 27
+    },
+    "800-ally-0-af37_agir_zirhli": {
+      "frames": 38,
+      "damage": 12
+    },
+    "800-ally-0-afn_sicrayan_kocbasi": {
+      "frames": 43,
+      "damage": 27
+    },
+    "800-ally-1-af37_agir_zirhli": {
+      "frames": 38,
+      "damage": 12
+    },
+    "800-ally-1-afn_sicrayan_kocbasi": {
+      "frames": 43,
+      "damage": 27
+    },
+    "800-ally-2-af37_agir_zirhli": {
+      "frames": 38,
+      "damage": 12
+    },
+    "800-ally-2-afn_sicrayan_kocbasi": {
+      "frames": 43,
+      "damage": 27
+    },
+    "800-enemy-0-af37_agir_zirhli": {
+      "frames": 38,
+      "damage": 12
+    },
+    "800-enemy-0-afn_sicrayan_kocbasi": {
+      "frames": 43,
+      "damage": 27
+    },
+    "800-enemy-1-af37_agir_zirhli": {
+      "frames": 38,
+      "damage": 12
+    },
+    "800-enemy-1-afn_sicrayan_kocbasi": {
+      "frames": 43,
+      "damage": 27
+    },
+    "800-enemy-2-af37_agir_zirhli": {
+      "frames": 38,
+      "damage": 12
+    },
+    "800-enemy-2-afn_sicrayan_kocbasi": {
+      "frames": 43,
+      "damage": 27
+    }
+  }
+}

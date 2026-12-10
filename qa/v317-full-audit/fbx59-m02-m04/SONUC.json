@@ -1,0 +1,91 @@
+{
+  "old": "4a4985e618bdc2553c45d2756bb54067e8a066bc392761b9e56062520ae75e63",
+  "new": "7dab89d32344c5fd25ce786825126e145da5fbbd4ad4f1dab20b0f1a79ac161a",
+  "pairs": {
+    "740-ally-0-special": {
+      "impact": 13,
+      "launch": 10.475000000000007,
+      "windPoses": 10,
+      "stockArrowStroke": false,
+      "candidateArrowStroke": false
+    },
+    "740-ally-1-special": {
+      "impact": 13,
+      "launch": 10.475000000000007,
+      "windPoses": 10,
+      "stockArrowStroke": false,
+      "candidateArrowStroke": false
+    },
+    "740-ally-2-special": {
+      "impact": 13,
+      "launch": 10.475000000000007,
+      "windPoses": 10,
+      "stockArrowStroke": false,
+      "candidateArrowStroke": false
+    },
+    "740-enemy-0-special": {
+      "impact": 13,
+      "launch": 10.475000000000007,
+      "windPoses": 10,
+      "stockArrowStroke": false,
+      "candidateArrowStroke": false
+    },
+    "740-enemy-1-special": {
+      "impact": 13,
+      "launch": 10.475000000000007,
+      "windPoses": 10,
+      "stockArrowStroke": false,
+      "candidateArrowStroke": false
+    },
+    "740-enemy-2-special": {
+      "impact": 13,
+      "launch": 10.475000000000007,
+      "windPoses": 10,
+      "stockArrowStroke": false,
+      "candidateArrowStroke": false
+    },
+    "800-ally-0-special": {
+      "impact": 13,
+      "launch": 10.475000000000007,
+      "windPoses": 10,
+      "stockArrowStroke": false,
+      "candidateArrowStroke": false
+    },
+    "800-ally-1-special": {
+      "impact": 13,
+      "launch": 10.475000000000007,
+      "windPoses": 10,
+      "stockArrowStroke": false,
+      "candidateArrowStroke": false
+    },
+    "800-ally-2-special": {
+      "impact": 13,
+      "launch": 10.475000000000007,
+      "windPoses": 10,
+      "stockArrowStroke": false,
+      "candidateArrowStroke": false
+    },
+    "800-enemy-0-special": {
+      "impact": 13,
+      "launch": 10.475000000000007,
+      "windPoses": 10,
+      "stockArrowStroke": false,
+      "candidateArrowStroke": false
+    },
+    "800-enemy-1-special": {
+      "impact": 13,
+      "launch": 10.475000000000007,
+      "windPoses": 10,
+      "stockArrowStroke": false,
+      "candidateArrowStroke": false
+    },
+    "800-enemy-2-special": {
+      "impact": 13,
+      "launch": 10.475000000000007,
+      "windPoses": 10,
+      "stockArrowStroke": false,
+      "candidateArrowStroke": false
+    }
+  },
+  "ticks": 2088
+}
