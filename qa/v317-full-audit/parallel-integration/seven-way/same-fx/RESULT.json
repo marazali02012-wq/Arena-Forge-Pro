@@ -1,0 +1,114 @@
+{
+  "base": "0be1f941d3a0b38c77e9f0865f9e782530087061f9527f5baeee6029da8e2bd4",
+  "candidate": "d159429acc5be36a690835a61e3078fb202228d044fbcb36a0536284ba33daa8",
+  "rows": {
+    "740-ally-live": {
+      "ticks": 100,
+      "before": {
+        "triple": 7,
+        "hookPuppet": 22,
+        "goldHook": 7,
+        "goldPuppet": 10
+      },
+      "after": {
+        "triple": 7,
+        "hookPuppet": 22,
+        "goldHook": 7,
+        "goldPuppet": 10
+      },
+      "minimumHP": {
+        "701": 3000,
+        "702": 2973,
+        "703": 3000,
+        "704": 3000,
+        "705": 1450,
+        "706": 2948,
+        "707": 3000
+      },
+      "maxArmorAbsorb": 360,
+      "initialPuppetTargetX": 0.61,
+      "finalPuppetTargetX": 0.5469999999999999
+    },
+    "740-ally-cut": {
+      "ticks": 100,
+      "before": {
+        "triple": 0,
+        "hookPuppet": 14,
+        "goldHook": 7,
+        "goldPuppet": 0
+      },
+      "after": {
+        "triple": 0,
+        "hookPuppet": 4,
+        "goldHook": 7,
+        "goldPuppet": 0
+      },
+      "minimumHP": {
+        "701": 3000,
+        "702": 2973,
+        "703": 3000,
+        "704": 3000,
+        "705": 1450,
+        "706": 2948,
+        "707": 3000
+      },
+      "maxArmorAbsorb": 360,
+      "initialPuppetTargetX": 0.61,
+      "finalPuppetTargetX": 0.61
+    },
+    "800-enemy-live": {
+      "ticks": 100,
+      "before": {
+        "triple": 7,
+        "hookPuppet": 22,
+        "goldHook": 7,
+        "goldPuppet": 10
+      },
+      "after": {
+        "triple": 7,
+        "hookPuppet": 22,
+        "goldHook": 7,
+        "goldPuppet": 10
+      },
+      "minimumHP": {
+        "701": 3000,
+        "702": 2973,
+        "703": 3000,
+        "704": 3000,
+        "705": 1450,
+        "706": 2948,
+        "707": 3000
+      },
+      "maxArmorAbsorb": 360,
+      "initialPuppetTargetX": 0.39,
+      "finalPuppetTargetX": 0.453
+    },
+    "800-enemy-cut": {
+      "ticks": 100,
+      "before": {
+        "triple": 0,
+        "hookPuppet": 14,
+        "goldHook": 7,
+        "goldPuppet": 0
+      },
+      "after": {
+        "triple": 0,
+        "hookPuppet": 4,
+        "goldHook": 7,
+        "goldPuppet": 0
+      },
+      "minimumHP": {
+        "701": 3000,
+        "702": 2973,
+        "703": 3000,
+        "704": 3000,
+        "705": 1450,
+        "706": 2948,
+        "707": 3000
+      },
+      "maxArmorAbsorb": 360,
+      "initialPuppetTargetX": 0.39,
+      "finalPuppetTargetX": 0.39
+    }
+  }
+}
