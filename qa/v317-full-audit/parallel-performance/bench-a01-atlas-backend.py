@@ -73,7 +73,7 @@ with sync_playwright() as pw:
    assert src.count(marker)==src.count(hook)==1
    ih=b"   img.onerror = () => { img.failed = true; };"
    assert src.count(ih)==1
-   it=b"if(type==='afn_gece_yirticisi'){const m=window.__afBench,t=performance.now();img.addEventListener('load',()=>{m.starts[state]={loadMs:performance.now()-t,width:img.naturalWidth,height:img.naturalHeight,base64Chars:src.length-src.indexOf(',')-1}},{once:true});}"
+   it=b"if(type==='afn_gece_yirticisi'){const m=window.__afBench,t=performance.now();if(state==='walk')m.walkSrc=src;img.addEventListener('load',()=>{m.starts[state]={loadMs:performance.now()-t,width:img.naturalWidth,height:img.naturalHeight,base64Chars:src.length-src.indexOf(',')-1}},{once:true});}"
    doc=src.replace(ih,ih+it).replace(marker,fixture+marker).replace(hook,hook+b"if(type==='afn_gece_yirticisi')window.__afBench.wolf(state,typeof pawFrame==='number' && img.naturalWidth===1920 && state==='walk'?pawFrame:frame,img);")
    class Server(BaseHTTPRequestHandler):
     def log_message(self,*a): pass
@@ -95,6 +95,26 @@ with sync_playwright() as pw:
     p.evaluate('qaWolf.start()');p.wait_for_function('qaWolf.ready()',timeout=35000)
     p.evaluate('qaWolf.crowd(24)')
     p.evaluate('qaWolf.measured(1000)')
+    if os.environ.get('A01_HEAP_ONLY')=='1':
+     cdpPage=cx.new_cdp_session(p)
+     cdpPage.send('HeapProfiler.enable')
+     heap=[]
+     for i in range(7):
+      p.evaluate('qaWolf.crowd(24)')
+      v=p.evaluate('qaWolf.measured(200)')
+      cdpPage.send('HeapProfiler.collectGarbage')
+      q=cdpPage.send('Runtime.getHeapUsage')
+      heap.append({**q,'frames':v['samples']})
+     codec=p.evaluate("""async ()=>{
+       const src=window.__afBench.walkSrc, raw=atob(src.slice(src.indexOf(',')+1)), bytes=new Uint8Array(raw.length);
+       for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);
+       const rows=[];
+       for(let i=0;i<5;i++){const blob=new Blob([bytes],{type:'image/webp'}),t=performance.now(),b=await createImageBitmap(blob);rows.push({ms:performance.now()-t,width:b.width,height:b.height});b.close();}
+       return rows;
+     }""")
+     report['runs'].append(dict(width=width,label=label,inputSHA=sha,browser=b.version,heap=heap,codecBlobNoBase64=codec,errors=errs));save()
+     assert not errs and all(x['frames']>0 for x in heap),(errs,heap)
+     continue
     rows=[]
     for _ in range(3):
      rows.append(p.evaluate("""async ()=>{
