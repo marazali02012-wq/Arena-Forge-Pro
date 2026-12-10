@@ -128,6 +128,14 @@
 
 ## QA, test, paket aracı ve rapor kayıtları
 
+### b056169 · P0 Karanlık Geçit tamamlayıcı 800×360 zaferi
+- **TEST BEKLİYOR** · QA / rapor · Ajan 4 · 2026-12-10 22:46:52 UTC
+- Dal: `dot/phase28-p0-nine-mode-qa`; commit: [`b056169fb68cdab8ba2dbc599aa7d2dc258a3045`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b056169fb68cdab8ba2dbc599aa7d2dc258a3045).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; oyun yaması yok.
+- Test: 800×360 normal kilit/açma ve doğal 34,31 sn zafer, +2 mühür/+32 kupa/+550 toplam kredi, tek kayıt ve iki yeniden açılış. 740 mağlubiyet ayrı 8d55509; canlı ve fiziksel açık.
+- Özel Drive kanıtı: `3c35cac1210dd878dcf25e3636a7df32761995a111eebb5ff53b5de19138b148`.
+- Dosya: `qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-06-DARK-WIN.json`.
+
 ### 1f3d81e · P0 rakip bulunamadığında bot gerçek maç sonucu
 - **TEST BEKLİYOR** · QA / rapor · Ajan 5 · 2026-12-10 22:45:51 UTC
 - Dal: `dot/phase28-p0-online`; commit: [`1f3d81e0a8a91af23cd6423507868c911aa00405`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1f3d81e0a8a91af23cd6423507868c911aa00405).
