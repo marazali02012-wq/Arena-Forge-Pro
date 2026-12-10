@@ -1,0 +1,18 @@
+// Exact Phase28: audit both cosmetic-phase dependencies in mechanical slot selection.
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),crypto=require('node:crypto');
+const raw=fs.readFileSync(process.argv[2]),sha=crypto.createHash('sha256').update(raw).digest('hex');assert.equal(sha,'c6d1b0db05a27bb5708ed4a031a57b2329aa3764f269d197eafea76148106e2c');const s=raw.toString('utf8');
+function cut(a,b){const i=s.indexOf(a),j=s.indexOf(b,i+a.length);assert(i>=0&&j>i);return s.slice(i,j);}
+const move=cut('function moveUnitWithSpacing(u, delta){','\nlet af316Raf=');
+const flank=cut('    if(meleeSlotWanted){','    const rangedSupport=');
+assert.equal((s.match(/Math\.floor\(Math\.abs\(u\.phase\|\|0\)\*10\)%2/g)||[]).length,2);
+const ms=new vm.Script(move),fl=new vm.Script(flank);
+function fixture(team,lane,phase,slots,kind){const dir=team==='ally'?1:-1,u={lane,team,phase,x:.4,hp:100,_afCrowdWait:.24},target={lane,team:team==='ally'?'enemy':'ally',x:.4+dir*.15,hp:100};const front={lane,team,x:.4+dir*.04,hp:100};const extras=slots.map((side,i)=>({lane,team,x:.4+dir*(.05+i*.003),hp:100,_afCrowdPassActive:1,_afCrowdPassSide:side,_afMeleeSlotActive:1,_afMeleeFlankSide:side,_afMeleeFlankTarget:target}));const units=[u,front,...extras];const z={u,units,target,meleeSlotWanted:true,currentValid:false,crowdPassReady:true,dt:.04,friendlyBlocker:front,gameMode:'arena',window:{},af264Rooted:()=>false,af264Buried:()=>false,af290Unit:()=>null,af34055CanCrowdPortal:()=>false,requiredUnitGap:()=>.04};vm.createContext(z);
+ if(kind==='flank'){fl.runInContext(z);return {x:u.x,side:u._afMeleeFlankSide,hp:u.hp,active:u._afMeleeSlotActive,blend:u._afMeleeFlankBlend};}
+ ms.runInContext(z);z.moveUnitWithSpacing(u,dir*.01);const first={x:u.x,side:u._afCrowdPassSide,hp:u.hp,active:u._afCrowdPassActive};front._afCrowdPassActive=1;front._afCrowdPassSide=1;z.moveUnitWithSpacing(u,dir*.01);return [first,{x:u.x,side:u._afCrowdPassSide,hp:u.hp,active:u._afCrowdPassActive}];}
+const cases=[[],[0],[-1],[1],[-1,1],[-2,2],[-1,1,-2,2],[-1,1,-2,2,-3,3],[-1,1,-2,2,-3,3,-4,4]];
+let stats={};for(const kind of ['crowd','flank']){let count=0,diff=0,outer=0,center=0,positionDiff=0,hpDiff=0;const signatures=[];for(const team of ['ally','enemy'])for(const lane of [0,1,2])for(const slots of cases){const a=fixture(team,lane,.05,slots,kind);assert.deepEqual(a,fixture(team,lane,.05,slots,kind));const b=fixture(team,lane,.15,slots,kind);count++;const different=JSON.stringify(a)!==JSON.stringify(b);if(different){diff++;assert.equal(lane,1);center++;signatures.push({team,lane,slots,a,b});}else if(lane!==1)outer++;
+ const aa=Array.isArray(a)?a.at(-1):a,bb=Array.isArray(b)?b.at(-1):b;if(aa.x!==bb.x)positionDiff++;if(aa.hp!==bb.hp)hpDiff++;}
+ assert.equal(outer,36);assert.equal(hpDiff,0);assert(diff>0);stats[kind]={count,diff,outer,center,positionDiff,hpDiff,signatures};}
+// Seeded combat RNG and animation RNG are separate. No random substitution in production.
+const rng=cut('function af330SeedRng(seed){','\nfunction af330NewSeed(');const r={af330State:1,af330Seed:1};vm.createContext(r);vm.runInContext(rng,r);const seq=seed=>{r.af330SeedRng(seed);return Array.from({length:1000},()=>r.af330Rand());};assert.deepEqual(seq(12345),seq(12345));assert.notDeepEqual(seq(12345),seq(12346));
+console.log(JSON.stringify({sha,stats,rngComparisons:1000,phaseInitializers:(s.match(/phase:Math\.random\(\)\*7/g)||[]).length,mechanicalPhaseReads:2,scope:'actual movement function and actual melee-slot branch; stub geometry, scripted state; no HP divergence or full match; no gameplay changes'}));
