@@ -1,0 +1,16 @@
+# G10 — Altın Nöbet kalkanı alınırken gövdeyi kapatan flaş (V320)
+
+**Onarım adayı, entegrasyon veya yayın kabulü değil.** Exact V320'de Altın Muhafız'ın normal Altın Nöbet desteği sırasında Ağır Zırhlı'nın gövdesi kısa süre altın patlamayla yıkanıyordu. V319'un yarı saydam kubbesi asıl kaynak değil: oyun yalnız dome ve AF273 savunma piksellerini saklayan QA kolunda çalışınca da opak altın merkez kaldı. İlk denemede görsel kafa noktası eşitliği, iki ayrı çizim koşusunun dekoratif/animasyon durumları biraz farklı olduğu için RED; mekanik alanlar eşitti. Opaklık doğrudan gerçek efekt çağrısında izlendi.
+
+**Kök neden:** `AF285_VFX.gold_burst` yerel `ctx.globalAlpha` ile sönüm koyuyordu, fakat `af327Glow(..., 1)` yardımcı içinde bunu 1 ile eziyordu. Altın patlamanın tek göndericisi Altın Nöbet. Yama yalnız o çağrıda gerçek alfa argümanını `0,43 × (1 − p/0,35)` yapar; aksi çizimler, geometri/konum/zaman, kaynak resim, kubbe alfası ve genel `af327Glow` çağrıları değişmez. Yeni çizim eklenmedi.
+
+**G08 ayrımı:** Düşük HP'li ayrı M02 ölüm kolunda geçici kalkan şekli, darbenin tetiklediği AF273 `power/result` savunma işaretidir; kubbe ve ceset değil. Mezarla aynı karede başlayabildi ve yaklaşık 0,48 sn sonra kayboldu. Bu işaretin opaklığı, çizim geometrisi, mezar ve mekanik olaylar mevcut ve aday HTML'de 4×80 eş adımda birebir.
+
+- Test: gerçek yerel Chromium Canvas, 740×360 ve 800×360, iki takım; üst koridor, Ağır Zırhlı + Altın Muhafız vs Kılıçlı Asker. Yeteneği motor tetikledi; canlı servis, doğal tam maç ve fiziksel cihaz değil. Yama öncesi–sonrası dört vakada 80'er eş kare (320). Ağır Zırhlı HP, emilen kalkan, bitiş zamanı, özel faz, stun, isabet, X, DR, savaş RNG'si, portal ve mezar durumu birebir. Kubbe alfa 0,43 olarak kaldı. Gerçek altın merkez, stok her kare 1,00 iken aday en çok 0,43 ve sonra sönüyor; aynı konum, yarıçap ve çağrı adımlarında.
+- Görsel doğrulama: aynı oyun adımındaki flaş merkezinin 8 bit parlaklığı 740 mavi örnekte 234,33→159,72; 800 kırmızı örnekte 223,36→151,81. Zırh konturu artık daha okunur, mevcut altın çizgiler/kubbe ve ayrı kısa pasif kalkan görseli hâlâ var. Bu parlaklık ölçümü yeni bir oyun değeri değil.
+- Açık: kalabalık/uzun maç, WebGL, fiziksel cihaz ve diğer kartların kalkanları. Pasif kalkan ve sağlık göstergesi yakın yerleşimi ayrı konu. G12/G18/A01 kaynakları ve ana dal korunuyor.
+- Exact SHA V320 `585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777` → aday `a9590f7dff83c01d7ef67876820afbe652d9509261f148c331efb19167dfe779`. Tek metin ankrajı ve bayt bayt ters dönüş gerekir; uygulamayı atlamak geri dönüş. Birleşik aday için yeniden aktarma ve test gerekli.
+
+Yeniden üretim: `python apply-g10.py v320.html g10-candidate.html`. `CHROMIUM=/path/to/chromium python g10-verify.py v320.html g10-v320` tam stock/muted/lethal kontrol. Sonra `G10_MODES=stock CHROMIUM=/path/to/chromium python g10-verify.py v320.html g10-before` ve aynı komutla `g10-candidate.html g10-after`. `G10_MODES=lethal CHROMIUM=/path/to/chromium python g10-verify.py g10-candidate.html g10-after-lethal`; `python g10-compare.py g10-v320 g10-before g10-after g10-after-lethal`.
+
+[Özel Drive görseli](https://drive.google.com/file/d/1-kxDTzJ5UyKiTwOKFSNT3HSFZ1r1WaeJ/view?usp=drivesdk) SHA256 `b12b8651e96b2dccdadb14196c8d5d5be168706eb60cd07d30606ecbbb7390d9`.
