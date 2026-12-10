@@ -3,7 +3,8 @@ from base64 import b64decode,b64encode
 from hashlib import sha256
 from pathlib import Path
 import re,sys
-source,output,atlas=map(Path,sys.argv[1:])
+assert len(sys.argv)==5, 'Usage: source output grounded-webp source-sha256'
+source,output,atlas=map(Path,sys.argv[1:4])
 expected=sys.argv[4]
 raw=source.read_bytes()
 assert sha256(raw).hexdigest()==expected and not output.exists()
