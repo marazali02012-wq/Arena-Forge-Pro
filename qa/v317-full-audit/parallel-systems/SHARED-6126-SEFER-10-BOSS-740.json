@@ -1,0 +1,289 @@
+{
+  "sha256": "6126d7f6fd8ab65e4aff34c9d8a9db792c734f34588bd4aac4bf7c7dde8af930",
+  "rows": [
+    {
+      "width": 740,
+      "before": {
+        "items": [],
+        "heroShards": {
+          "ruul": 0,
+          "valen": 0,
+          "terrin": 0,
+          "noella": 0,
+          "alayna": 0
+        },
+        "raid": {
+          "level": 10,
+          "highest": 10,
+          "history": [],
+          "bossKilled": false
+        },
+        "coins": 250,
+        "cups": 0,
+        "chests": 0,
+        "ledger": {
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 0,
+          "streak": 0,
+          "best": 0,
+          "history": [],
+          "definition": {
+            "name": "Hik\u00e2ye Sayfas\u0131",
+            "icon": "\ud83d\udcdc",
+            "win": 1,
+            "rule": "Sefer a\u015famas\u0131 ba\u015f\u0131na +1 Hik\u00e2ye Sayfas\u0131; her 10. a\u015famada +5 sayfa.",
+            "stageEvery": 10,
+            "bonus": 5
+          }
+        }
+      },
+      "after": {
+        "items": [
+          {
+            "id": "H1",
+            "hero": "ruul",
+            "slot": "off",
+            "rar": "common",
+            "lv": 1,
+            "src": "storybook:10"
+          }
+        ],
+        "heroShards": {
+          "ruul": 7,
+          "valen": 0,
+          "terrin": 0,
+          "noella": 0,
+          "alayna": 0
+        },
+        "raid": {
+          "level": 11,
+          "highest": 10,
+          "history": [
+            {
+              "level": 10,
+              "result": "win",
+              "at": 1796887367217
+            }
+          ],
+          "bossKilled": true
+        },
+        "coins": 550,
+        "cups": 0,
+        "chests": 1,
+        "ledger": {
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 6,
+          "streak": 1,
+          "best": 10,
+          "history": [
+            {
+              "at": 1796887367287,
+              "result": "win",
+              "stage": 10,
+              "tokens": 6,
+              "bonus": 5
+            }
+          ],
+          "lastResult": "win",
+          "lastStage": 10,
+          "lastTokens": 6,
+          "definition": {
+            "name": "Hik\u00e2ye Sayfas\u0131",
+            "icon": "\ud83d\udcdc",
+            "win": 1,
+            "rule": "Sefer a\u015famas\u0131 ba\u015f\u0131na +1 Hik\u00e2ye Sayfas\u0131; her 10. a\u015famada +5 sayfa.",
+            "stageEvery": 10,
+            "bonus": 5
+          }
+        }
+      },
+      "reopen": [
+        {
+          "items": [
+            {
+              "id": "H1",
+              "hero": "ruul",
+              "slot": "off",
+              "rar": "common",
+              "lv": 1,
+              "src": "storybook:10"
+            }
+          ],
+          "heroShards": {
+            "ruul": 7,
+            "valen": 0,
+            "terrin": 0,
+            "noella": 0,
+            "alayna": 0
+          },
+          "raid": {
+            "level": 11,
+            "highest": 10,
+            "history": [
+              {
+                "level": 10,
+                "result": "win",
+                "at": 1796887367217
+              }
+            ],
+            "bossKilled": true
+          },
+          "coins": 550,
+          "cups": 0,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 6,
+            "streak": 1,
+            "best": 10,
+            "history": [
+              {
+                "at": 1796887367287,
+                "result": "win",
+                "stage": 10,
+                "tokens": 6,
+                "bonus": 5
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 10,
+            "lastTokens": 6,
+            "definition": {
+              "name": "Hik\u00e2ye Sayfas\u0131",
+              "icon": "\ud83d\udcdc",
+              "win": 1,
+              "rule": "Sefer a\u015famas\u0131 ba\u015f\u0131na +1 Hik\u00e2ye Sayfas\u0131; her 10. a\u015famada +5 sayfa.",
+              "stageEvery": 10,
+              "bonus": 5
+            }
+          }
+        },
+        {
+          "items": [
+            {
+              "id": "H1",
+              "hero": "ruul",
+              "slot": "off",
+              "rar": "common",
+              "lv": 1,
+              "src": "storybook:10"
+            }
+          ],
+          "heroShards": {
+            "ruul": 7,
+            "valen": 0,
+            "terrin": 0,
+            "noella": 0,
+            "alayna": 0
+          },
+          "raid": {
+            "level": 11,
+            "highest": 10,
+            "history": [
+              {
+                "level": 10,
+                "result": "win",
+                "at": 1796887367217
+              }
+            ],
+            "bossKilled": true
+          },
+          "coins": 550,
+          "cups": 0,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 6,
+            "streak": 1,
+            "best": 10,
+            "history": [
+              {
+                "at": 1796887367287,
+                "result": "win",
+                "stage": 10,
+                "tokens": 6,
+                "bonus": 5
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 10,
+            "lastTokens": 6,
+            "definition": {
+              "name": "Hik\u00e2ye Sayfas\u0131",
+              "icon": "\ud83d\udcdc",
+              "win": 1,
+              "rule": "Sefer a\u015famas\u0131 ba\u015f\u0131na +1 Hik\u00e2ye Sayfas\u0131; her 10. a\u015famada +5 sayfa.",
+              "stageEvery": 10,
+              "bonus": 5
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "v": "win",
+          "mode": "campaign",
+          "resultMode": "",
+          "kind": "campaign",
+          "sec": 44,
+          "gain": {
+            "cups": 0,
+            "credits": 300,
+            "tp": 100,
+            "dust": 3,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 5,
+            "kills": 8,
+            "damage": 879,
+            "towerDamage": 0,
+            "portalTaken": 28541,
+            "spells": 0,
+            "lost": 2
+          }
+        }
+      ],
+      "errors": [],
+      "drags": 5,
+      "spawn_seen": true,
+      "attack_visible": false,
+      "boss_trace": [
+        {
+          "hp": 140,
+          "lane": 2,
+          "enemyPortalHP": 39819
+        },
+        {
+          "hp": 140,
+          "lane": 2,
+          "enemyPortalHP": 39819
+        },
+        {
+          "hp": 140,
+          "lane": 2,
+          "enemyPortalHP": 39819
+        },
+        {
+          "hp": 59,
+          "lane": 2,
+          "enemyPortalHP": 39819
+        },
+        {
+          "hp": 17,
+          "lane": 2,
+          "enemyPortalHP": 39819
+        }
+      ],
+      "final_enemy_portal": 39819
+    }
+  ]
+}
