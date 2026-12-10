@@ -1,0 +1,23 @@
+{
+  "740-parent": {
+    "snapshots": 49,
+    "hostFrames": 9,
+    "followerFrames": 0,
+    "impactHP": 2971,
+    "duplicateAccepted": false
+  },
+  "740-candidate": {
+    "snapshots": 49,
+    "hostFrames": 9,
+    "followerFrames": 9,
+    "impactHP": 2971,
+    "duplicateAccepted": false
+  },
+  "800-candidate": {
+    "snapshots": 49,
+    "hostFrames": 9,
+    "followerFrames": 9,
+    "impactHP": 2971,
+    "duplicateAccepted": false
+  }
+}
