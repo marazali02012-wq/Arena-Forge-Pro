@@ -1,0 +1,7 @@
+# Sandık kapanışı ve A09 V2 sıra ön denetimi
+
+Güncel tek geliştirme 11a5f25f1a96384e813a81fbe46281ae457ce90c9e7fa6f3dfdaef1253968e62. A01 geçiş adayı ayrı, görsel kabul bekliyor.
+
+- `e73b15cdb472b36321df942365b45a3204741587` sandık kapatma temizliği; önce özgün 556fbd30… → 0afefdefa8eb968532fd1e7deeb758aef74cae1b0047e994658e632654ac94eb birebir. A02 tabanında 2 tekil eşleme ve ters dönüş birebir, aday `e5e92fe21434e49e60cab2e0ade0c6998855bfb86b8b6d14fb2320f33d7ed222`. Eski açık çizim, kart gecikmesi, görünüm ve `afOpenBattleChest` sonrası kodlar değişmez. Yerini alan pencere varsa eski Escape dinleyicisi doğru kapanıştan kalkar. Yeni exact test için gerçek Basit sandık +75, günlük ödüle geçiş, art arda görsel değiştirme, düğme/arka plan/Escape ve yeniden açılış; sıra bekleniyor.
+- `8e266fe591b7618b0c9749847e4cff50ddde6f51` A09 V2: önce özgün 556fbd30… → c0e3546039a570b115565d34dd6c5b32fd6e0b5aef3d284292658b21dc294f82 birebir. A02 tabanında 7 tekil eşleme ve ters dönüş, `15e68f90e5e920eef5a6ace2f71d5b05cca5fa7befa9c0b272c2dcd9ff52dab1`. İsteğe bağlı sandık temizliği daha önce doğrulanırsa sonraki yalnız A09 adayı `33645d9830655e8c93ccb20a6f58380dc753785893e259216ce4173aff79c0f0`. Her iki durumda sandık işlevi önceki tabanla aynı. Gerçekte birleştirilmedi: A09 serializer görsel konum ve geçersiz bağ filtresi için mevcut alanları kullanır, canlı kabul değildir.
+- Bu not yalnız yapısal uyumdur; iki bağımsız değişiklik körlemesine paketlenmez. Hangi aday oynanır olursa öncesi tek kanonik geri dönüş olarak saklanır. Canlı, ana dal, Play yok.
