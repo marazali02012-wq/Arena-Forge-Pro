@@ -86,8 +86,10 @@ with sync_playwright() as pw:
   report['result_checkpoint']=dict(width=w,actions=actions,home_before=home_before,result=result,errors=errors)
   save()
   p.evaluate("qaSceneLife.mark('home_transition')")
-  p.locator('#end button[data-af39="menu"]').click(timeout=10000)
-  p.wait_for_function('qaSceneLife.get().game.menuVisible&&!qaSceneLife.get().game.resultVisible')
+  # Active AFQV overlay deliberately hides the AF39 legacy report below it.
+  p.locator('#end [data-afqv-act="go"]:visible').click(timeout=10000)
+  p.locator('[data-afx-rdgo="back"]:visible').first.click(timeout=10000)
+  p.wait_for_function('qaSceneLife.get().game.menuVisible&&!qaSceneLife.get().game.resultVisible&&AFPHomeV207.state().visible')
   p.wait_for_timeout(350)
   p.evaluate("qaSceneLife.mark('home_stable')")
   p.wait_for_timeout(2200);home_after=box(p)
