@@ -1,0 +1,200 @@
+{
+  "sha256": "c5c6bc98499926379536bb054fef7d755637fdf150f8ad5eae96e6d9accafd49",
+  "rows": [
+    {
+      "width": 740,
+      "tier": "small",
+      "expected_cards_shown": 1,
+      "before": {
+        "coins": 250,
+        "opened": 0,
+        "slots": [
+          {
+            "id": "qa-open",
+            "readyAt": 1796883501251,
+            "type": "small"
+          },
+          {
+            "id": "qa-next",
+            "readyAt": 0,
+            "type": "small"
+          },
+          null,
+          null
+        ]
+      },
+      "settled": {
+        "coins": 325,
+        "opened": 1,
+        "slots": [
+          null,
+          {
+            "id": "qa-next",
+            "readyAt": 0,
+            "type": "small"
+          },
+          null,
+          null
+        ]
+      },
+      "after_continue": {
+        "coins": 325,
+        "opened": 1,
+        "slots": [
+          null,
+          {
+            "id": "qa-next",
+            "readyAt": 0,
+            "type": "small"
+          },
+          null,
+          null
+        ]
+      },
+      "after_reopen": {
+        "coins": 325,
+        "opened": 1,
+        "slots": [
+          null,
+          {
+            "id": "qa-next",
+            "readyAt": 0,
+            "type": "small"
+          },
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "width": 740,
+      "tier": "battle",
+      "expected_cards_shown": 2,
+      "before": {
+        "coins": 250,
+        "opened": 0,
+        "slots": [
+          {
+            "id": "qa-open",
+            "readyAt": 1796883521280,
+            "type": "battle"
+          },
+          {
+            "id": "qa-next",
+            "readyAt": 0,
+            "type": "small"
+          },
+          null,
+          null
+        ]
+      },
+      "settled": {
+        "coins": 425,
+        "opened": 1,
+        "slots": [
+          null,
+          {
+            "id": "qa-next",
+            "readyAt": 0,
+            "type": "small"
+          },
+          null,
+          null
+        ]
+      },
+      "after_continue": {
+        "coins": 425,
+        "opened": 1,
+        "slots": [
+          null,
+          {
+            "id": "qa-next",
+            "readyAt": 0,
+            "type": "small"
+          },
+          null,
+          null
+        ]
+      },
+      "after_reopen": {
+        "coins": 425,
+        "opened": 1,
+        "slots": [
+          null,
+          {
+            "id": "qa-next",
+            "readyAt": 0,
+            "type": "small"
+          },
+          null,
+          null
+        ]
+      }
+    },
+    {
+      "width": 740,
+      "tier": "epic",
+      "expected_cards_shown": 3,
+      "before": {
+        "coins": 250,
+        "opened": 0,
+        "slots": [
+          {
+            "id": "qa-open",
+            "readyAt": 1796883539259,
+            "type": "epic"
+          },
+          {
+            "id": "qa-next",
+            "readyAt": 0,
+            "type": "small"
+          },
+          null,
+          null
+        ]
+      },
+      "settled": {
+        "coins": 600,
+        "opened": 1,
+        "slots": [
+          null,
+          {
+            "id": "qa-next",
+            "readyAt": 0,
+            "type": "small"
+          },
+          null,
+          null
+        ]
+      },
+      "after_continue": {
+        "coins": 600,
+        "opened": 1,
+        "slots": [
+          null,
+          {
+            "id": "qa-next",
+            "readyAt": 0,
+            "type": "small"
+          },
+          null,
+          null
+        ]
+      },
+      "after_reopen": {
+        "coins": 600,
+        "opened": 1,
+        "slots": [
+          null,
+          {
+            "id": "qa-next",
+            "readyAt": 0,
+            "type": "small"
+          },
+          null,
+          null
+        ]
+      }
+    }
+  ]
+}

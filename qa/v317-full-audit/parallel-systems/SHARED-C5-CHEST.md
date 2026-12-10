@@ -1,0 +1,2 @@
+# c5 shared HTML chest baseline
+Exact c5c6bc98499926379536bb054fef7d755637fdf150f8ad5eae96e6d9accafd49, 740×360 local Chromium, Basit/Usta/Delüks native UI. Local fixture sets 7.5 seconds remaining; early press cannot pay. 75/175/350 credits, 1/2/3 visible cards, one opening, next slot unchanged and full measured record identical after reopen. Exit 0. No natural entire wait, no runtime edit, no reward card inventory persistence or 800/physical test claim. Real early/settled screenshots separately taken for integration.
