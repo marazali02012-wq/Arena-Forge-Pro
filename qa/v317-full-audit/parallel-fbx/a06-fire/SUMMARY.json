@@ -1,0 +1,487 @@
+{
+  "sha": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "archived_clip_keys_equal": 29,
+  "cases": {
+    "740-ally-0-cap": {
+      "impact_tick": 33,
+      "targets": [
+        702,
+        704,
+        705
+      ],
+      "target_hp": 2984,
+      "alternate_hp": null,
+      "extra_hp": [
+        2984,
+        2984,
+        3000
+      ],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "740-ally-0-retarget": {
+      "impact_tick": 33,
+      "targets": [
+        703
+      ],
+      "target_hp": 3000,
+      "alternate_hp": 2984,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "740-ally-0-miss": {
+      "impact_tick": 33,
+      "targets": [],
+      "target_hp": 3000,
+      "alternate_hp": null,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "740-ally-1-cap": {
+      "impact_tick": 33,
+      "targets": [
+        702,
+        704,
+        705
+      ],
+      "target_hp": 2984,
+      "alternate_hp": null,
+      "extra_hp": [
+        2984,
+        2984,
+        3000
+      ],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "740-ally-1-retarget": {
+      "impact_tick": 33,
+      "targets": [
+        703
+      ],
+      "target_hp": 3000,
+      "alternate_hp": 2984,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "740-ally-1-miss": {
+      "impact_tick": 33,
+      "targets": [],
+      "target_hp": 3000,
+      "alternate_hp": null,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "740-ally-2-cap": {
+      "impact_tick": 33,
+      "targets": [
+        702,
+        704,
+        705
+      ],
+      "target_hp": 2984,
+      "alternate_hp": null,
+      "extra_hp": [
+        2984,
+        2984,
+        3000
+      ],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "740-ally-2-retarget": {
+      "impact_tick": 33,
+      "targets": [
+        703
+      ],
+      "target_hp": 3000,
+      "alternate_hp": 2984,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "740-ally-2-miss": {
+      "impact_tick": 33,
+      "targets": [],
+      "target_hp": 3000,
+      "alternate_hp": null,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "740-enemy-0-cap": {
+      "impact_tick": 33,
+      "targets": [
+        702,
+        704,
+        705
+      ],
+      "target_hp": 2984,
+      "alternate_hp": null,
+      "extra_hp": [
+        2984,
+        2984,
+        3000
+      ],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    },
+    "740-enemy-0-retarget": {
+      "impact_tick": 33,
+      "targets": [
+        703
+      ],
+      "target_hp": 3000,
+      "alternate_hp": 2984,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    },
+    "740-enemy-0-miss": {
+      "impact_tick": 33,
+      "targets": [],
+      "target_hp": 3000,
+      "alternate_hp": null,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    },
+    "740-enemy-1-cap": {
+      "impact_tick": 33,
+      "targets": [
+        702,
+        704,
+        705
+      ],
+      "target_hp": 2984,
+      "alternate_hp": null,
+      "extra_hp": [
+        2984,
+        2984,
+        3000
+      ],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    },
+    "740-enemy-1-retarget": {
+      "impact_tick": 33,
+      "targets": [
+        703
+      ],
+      "target_hp": 3000,
+      "alternate_hp": 2984,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    },
+    "740-enemy-1-miss": {
+      "impact_tick": 33,
+      "targets": [],
+      "target_hp": 3000,
+      "alternate_hp": null,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    },
+    "740-enemy-2-cap": {
+      "impact_tick": 33,
+      "targets": [
+        702,
+        704,
+        705
+      ],
+      "target_hp": 2984,
+      "alternate_hp": null,
+      "extra_hp": [
+        2984,
+        2984,
+        3000
+      ],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    },
+    "740-enemy-2-retarget": {
+      "impact_tick": 33,
+      "targets": [
+        703
+      ],
+      "target_hp": 3000,
+      "alternate_hp": 2984,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    },
+    "740-enemy-2-miss": {
+      "impact_tick": 33,
+      "targets": [],
+      "target_hp": 3000,
+      "alternate_hp": null,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    },
+    "800-ally-0-cap": {
+      "impact_tick": 33,
+      "targets": [
+        702,
+        704,
+        705
+      ],
+      "target_hp": 2984,
+      "alternate_hp": null,
+      "extra_hp": [
+        2984,
+        2984,
+        3000
+      ],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "800-ally-0-retarget": {
+      "impact_tick": 33,
+      "targets": [
+        703
+      ],
+      "target_hp": 3000,
+      "alternate_hp": 2984,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "800-ally-0-miss": {
+      "impact_tick": 33,
+      "targets": [],
+      "target_hp": 3000,
+      "alternate_hp": null,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "800-ally-1-cap": {
+      "impact_tick": 33,
+      "targets": [
+        702,
+        704,
+        705
+      ],
+      "target_hp": 2984,
+      "alternate_hp": null,
+      "extra_hp": [
+        2984,
+        2984,
+        3000
+      ],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "800-ally-1-retarget": {
+      "impact_tick": 33,
+      "targets": [
+        703
+      ],
+      "target_hp": 3000,
+      "alternate_hp": 2984,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "800-ally-1-miss": {
+      "impact_tick": 33,
+      "targets": [],
+      "target_hp": 3000,
+      "alternate_hp": null,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "800-ally-2-cap": {
+      "impact_tick": 33,
+      "targets": [
+        702,
+        704,
+        705
+      ],
+      "target_hp": 2984,
+      "alternate_hp": null,
+      "extra_hp": [
+        2984,
+        2984,
+        3000
+      ],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "800-ally-2-retarget": {
+      "impact_tick": 33,
+      "targets": [
+        703
+      ],
+      "target_hp": 3000,
+      "alternate_hp": 2984,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "800-ally-2-miss": {
+      "impact_tick": 33,
+      "targets": [],
+      "target_hp": 3000,
+      "alternate_hp": null,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.5175000000000001,
+      "sheet_frames": 40
+    },
+    "800-enemy-0-cap": {
+      "impact_tick": 33,
+      "targets": [
+        702,
+        704,
+        705
+      ],
+      "target_hp": 2984,
+      "alternate_hp": null,
+      "extra_hp": [
+        2984,
+        2984,
+        3000
+      ],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    },
+    "800-enemy-0-retarget": {
+      "impact_tick": 33,
+      "targets": [
+        703
+      ],
+      "target_hp": 3000,
+      "alternate_hp": 2984,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    },
+    "800-enemy-0-miss": {
+      "impact_tick": 33,
+      "targets": [],
+      "target_hp": 3000,
+      "alternate_hp": null,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    },
+    "800-enemy-1-cap": {
+      "impact_tick": 33,
+      "targets": [
+        702,
+        704,
+        705
+      ],
+      "target_hp": 2984,
+      "alternate_hp": null,
+      "extra_hp": [
+        2984,
+        2984,
+        3000
+      ],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    },
+    "800-enemy-1-retarget": {
+      "impact_tick": 33,
+      "targets": [
+        703
+      ],
+      "target_hp": 3000,
+      "alternate_hp": 2984,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    },
+    "800-enemy-1-miss": {
+      "impact_tick": 33,
+      "targets": [],
+      "target_hp": 3000,
+      "alternate_hp": null,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    },
+    "800-enemy-2-cap": {
+      "impact_tick": 33,
+      "targets": [
+        702,
+        704,
+        705
+      ],
+      "target_hp": 2984,
+      "alternate_hp": null,
+      "extra_hp": [
+        2984,
+        2984,
+        3000
+      ],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    },
+    "800-enemy-2-retarget": {
+      "impact_tick": 33,
+      "targets": [
+        703
+      ],
+      "target_hp": 3000,
+      "alternate_hp": 2984,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    },
+    "800-enemy-2-miss": {
+      "impact_tick": 33,
+      "targets": [],
+      "target_hp": 3000,
+      "alternate_hp": null,
+      "extra_hp": [],
+      "first_sheet_tick": 33,
+      "sheet_x": 0.4825,
+      "sheet_frames": 40
+    }
+  },
+  "tick_count": 3024
+}
