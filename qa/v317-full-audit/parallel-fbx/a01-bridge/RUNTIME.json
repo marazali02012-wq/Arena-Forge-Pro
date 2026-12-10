@@ -1,0 +1,223 @@
+{
+  "stock": "fdba4d5f0c1fe1bcce6b73977f3d9c0df3a53b1dade51bbe05825df57c713fa6",
+  "candidate": "ece79020c467a7c14faac5a2960be84acb901b1663ea4c25078955b2ffd1f87d",
+  "exact_trace_ticks": 1480,
+  "case_results": [
+    {
+      "case": "800-ally-L1-advance",
+      "bridged": true,
+      "t": 172,
+      "duration_samples": 6,
+      "pre_walk_tops": [
+        77,
+        68,
+        84
+      ],
+      "stock_attack_tops": [
+        68,
+        57,
+        64
+      ],
+      "new_attack_tops": [
+        79,
+        69,
+        75
+      ],
+      "source_pivot": 144,
+      "screen_lower_strip": {
+        "lower_strip_rgb_mae": 2.065,
+        "lower_strip_rgb_p95": 6.0,
+        "lower_strip_pixels": 4704
+      }
+    },
+    {
+      "case": "800-ally-L1-charge",
+      "bridged": true,
+      "t": 62,
+      "duration_samples": 6,
+      "pre_walk_tops": [
+        77,
+        68,
+        84
+      ],
+      "stock_attack_tops": [
+        61,
+        56,
+        57
+      ],
+      "new_attack_tops": [
+        73,
+        68,
+        69
+      ],
+      "source_pivot": 144,
+      "screen_lower_strip": {
+        "lower_strip_rgb_mae": 1.9257,
+        "lower_strip_rgb_p95": 6.0,
+        "lower_strip_pixels": 4509
+      }
+    },
+    {
+      "case": "800-enemy-L1-advance",
+      "bridged": true,
+      "t": 172,
+      "duration_samples": 6,
+      "pre_walk_tops": [
+        77,
+        68,
+        84
+      ],
+      "stock_attack_tops": [
+        68,
+        57,
+        64
+      ],
+      "new_attack_tops": [
+        79,
+        69,
+        75
+      ],
+      "source_pivot": 144,
+      "screen_lower_strip": {
+        "lower_strip_rgb_mae": 1.9126,
+        "lower_strip_rgb_p95": 6.0,
+        "lower_strip_pixels": 4536
+      }
+    },
+    {
+      "case": "800-enemy-L1-charge",
+      "bridged": true,
+      "t": 62,
+      "duration_samples": 6,
+      "pre_walk_tops": [
+        77,
+        68,
+        84
+      ],
+      "stock_attack_tops": [
+        61,
+        56,
+        57
+      ],
+      "new_attack_tops": [
+        73,
+        68,
+        69
+      ],
+      "source_pivot": 144,
+      "screen_lower_strip": {
+        "lower_strip_rgb_mae": 1.6377,
+        "lower_strip_rgb_p95": 5.0,
+        "lower_strip_pixels": 4676
+      }
+    },
+    {
+      "case": "740-ally-L1-advance",
+      "bridged": true,
+      "t": 172,
+      "duration_samples": 6,
+      "pre_walk_tops": [
+        77,
+        68,
+        84
+      ],
+      "stock_attack_tops": [
+        68,
+        57,
+        64
+      ],
+      "new_attack_tops": [
+        79,
+        69,
+        75
+      ],
+      "source_pivot": 144,
+      "screen_lower_strip": {
+        "lower_strip_rgb_mae": 2.3073,
+        "lower_strip_rgb_p95": 6.0,
+        "lower_strip_pixels": 4676
+      }
+    },
+    {
+      "case": "740-ally-L1-charge",
+      "bridged": true,
+      "t": 62,
+      "duration_samples": 6,
+      "pre_walk_tops": [
+        77,
+        68,
+        84
+      ],
+      "stock_attack_tops": [
+        61,
+        56,
+        57
+      ],
+      "new_attack_tops": [
+        73,
+        68,
+        69
+      ],
+      "source_pivot": 144,
+      "screen_lower_strip": {
+        "lower_strip_rgb_mae": 2.182,
+        "lower_strip_rgb_p95": 6.0,
+        "lower_strip_pixels": 4536
+      }
+    },
+    {
+      "case": "740-enemy-L1-advance",
+      "bridged": true,
+      "t": 172,
+      "duration_samples": 6,
+      "pre_walk_tops": [
+        77,
+        68,
+        84
+      ],
+      "stock_attack_tops": [
+        68,
+        57,
+        64
+      ],
+      "new_attack_tops": [
+        79,
+        69,
+        75
+      ],
+      "source_pivot": 144,
+      "screen_lower_strip": {
+        "lower_strip_rgb_mae": 2.1598,
+        "lower_strip_rgb_p95": 6.0,
+        "lower_strip_pixels": 4509
+      }
+    },
+    {
+      "case": "740-enemy-L1-charge",
+      "bridged": true,
+      "t": 62,
+      "duration_samples": 6,
+      "pre_walk_tops": [
+        77,
+        68,
+        84
+      ],
+      "stock_attack_tops": [
+        61,
+        56,
+        57
+      ],
+      "new_attack_tops": [
+        73,
+        68,
+        69
+      ],
+      "source_pivot": 144,
+      "screen_lower_strip": {
+        "lower_strip_rgb_mae": 1.6446,
+        "lower_strip_rgb_p95": 5.0,
+        "lower_strip_pixels": 4704
+      }
+    }
+  ]
+}

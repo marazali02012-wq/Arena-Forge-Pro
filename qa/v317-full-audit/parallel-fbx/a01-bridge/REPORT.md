@@ -1,0 +1,10 @@
+# Gece Yırtıcısı A01 — yürüyüşten saldırıya dar geçiş prototipi
+
+Kapsam: aynı altı çizimin SHA'sı değişmeden, 96 ms boyunca yalnız üst 144 yerel satırın sabit y144 kesim noktasına doğru sınırlı (%14→0) sıkıştırılması. 32 yürüyüş karesine, alt 96 satırın çizim dönüşümüne, ayağın ortak 61 ankrajına, hasara, poz anahtarına, kollizyona, ölüme veya mezar taşına dokunulmadı. Yeni çizim, suni gölge/GIF veya tam FBX değildir; yalnız görünüm geçişi deneyi.
+
+- Exact QA taban fdba4d5f0c1fe1bcce6b73977f3d9c0df3a53b1dade51bbe05825df57c713fa6; aday ece79020c467a7c14faac5a2960be84acb901b1663ea4c25078955b2ffd1f87d. Ters eşlemeyle tam geri alınır; ana dala/Play/canlıya eklenmedi.
+- Visual bağımsız Chromium: 740×360, 800×360, iki yön ve orta koridorda normal ısırış/özel Gölge Çenesi, 8 eşli senaryo / 1.480 adım. Oyun durumu ve bridge dışındaki çizim verileri birebir; köprü altı 16 ms kare sürer. Normal t179 −26 can, özel t129 −16 can aynı. Gövdenin mor bölgesinin ilk ekran sıçraması yaklaşık 4.67–7.34 CSS px → 0.67–1.33 CSS px; mor maskesi kafa kemiği takibi değildir.
+- Bağımsız kaynak kanıtı: y144–239 kaynak bölgesi bayt düzeyinde aynı; alt çizim dönüşümü ikinci source rect ile aynı y ve ölçekte. Gerçek (kayıplı WebP) alt ekran şeridindeki RGB ortalama fark 1.64–2.31/255, %95 eşiği 5–6/255; kayıplı kareler bayt eşit sayılmaz. Dahili assetlerin altı SHA'sı birebir; yeni PNG veya rig yok.
+- Doğrudan üst alfa farkı azalsa da kuyruk bandında ilk geçişte 9 ham px normal, 15 ham px özel kalır (kaynak maskesi). Yürüyüş ve saldırı çizimleri arasında mor doku ve gövde/ayak duruşu hâlâ farklı. Uzak arka pati hâlâ görünmüyor. Kullanıcının tam A01 kabulüne yetmez; hedefli iyileştirme olarak izole kalır. Aynı karaktere ait yerde basan, kumaş/renk/hatları eşleştirilmiş atak geçiş pozları veya ayarlanmış gerçek katmanlı çizim gerekir. Fiziksel telefon, yan koridorlar ve canlı maç bu testin dışında.
+
+Tekrar: patch.py STOCK.html CANDIDATE.html <stock SHA>; source_probe.py STOCK.html CANDIDATE.html; runtime_probe.py <Visual as-is trace dir> <candidate trace dir> walk_lock.webp A01-delivery.zip.
