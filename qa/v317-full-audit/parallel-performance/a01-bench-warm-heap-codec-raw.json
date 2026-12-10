@@ -1,0 +1,345 @@
+{
+  "finished": true,
+  "runs": [
+    {
+      "width": 740,
+      "label": "control",
+      "inputSHA": "06fb34214e8a5029ea49b03edecba25033b167719fa2d78a37b4b7810e72efce",
+      "browser": "142.0.7444.59",
+      "heap": [
+        {
+          "usedSize": 67229736,
+          "totalSize": 69308416,
+          "embedderHeapUsedSize": 17550888,
+          "backingStorageSize": 151941342,
+          "frames": 12
+        },
+        {
+          "usedSize": 67304548,
+          "totalSize": 69308416,
+          "embedderHeapUsedSize": 17733752,
+          "backingStorageSize": 151941360,
+          "frames": 10
+        },
+        {
+          "usedSize": 67338716,
+          "totalSize": 69046272,
+          "embedderHeapUsedSize": 17380648,
+          "backingStorageSize": 151941342,
+          "frames": 12
+        },
+        {
+          "usedSize": 67362584,
+          "totalSize": 69308416,
+          "embedderHeapUsedSize": 17490848,
+          "backingStorageSize": 151941342,
+          "frames": 13
+        },
+        {
+          "usedSize": 67390396,
+          "totalSize": 69308416,
+          "embedderHeapUsedSize": 17747824,
+          "backingStorageSize": 151941354,
+          "frames": 13
+        },
+        {
+          "usedSize": 67394364,
+          "totalSize": 69046272,
+          "embedderHeapUsedSize": 17499520,
+          "backingStorageSize": 151941342,
+          "frames": 12
+        },
+        {
+          "usedSize": 67416080,
+          "totalSize": 69046272,
+          "embedderHeapUsedSize": 17427696,
+          "backingStorageSize": 151941346,
+          "frames": 13
+        }
+      ],
+      "codecBlobNoBase64": [
+        {
+          "ms": 5.5,
+          "width": 960,
+          "height": 480
+        },
+        {
+          "ms": 5.099999999627471,
+          "width": 960,
+          "height": 480
+        },
+        {
+          "ms": 5,
+          "width": 960,
+          "height": 480
+        },
+        {
+          "ms": 5,
+          "width": 960,
+          "height": 480
+        },
+        {
+          "ms": 5.5,
+          "width": 960,
+          "height": 480
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 740,
+      "label": "candidate",
+      "inputSHA": "c4e5166092458115ceda139239786023d073c0fefc1f26b1076b1a938a2d238e",
+      "browser": "142.0.7444.59",
+      "heap": [
+        {
+          "usedSize": 67275216,
+          "totalSize": 69308416,
+          "embedderHeapUsedSize": 17241416,
+          "backingStorageSize": 152882967,
+          "frames": 13
+        },
+        {
+          "usedSize": 67336156,
+          "totalSize": 69046272,
+          "embedderHeapUsedSize": 17141096,
+          "backingStorageSize": 152882967,
+          "frames": 10
+        },
+        {
+          "usedSize": 67378108,
+          "totalSize": 69308416,
+          "embedderHeapUsedSize": 17546896,
+          "backingStorageSize": 152883268,
+          "frames": 12
+        },
+        {
+          "usedSize": 67400584,
+          "totalSize": 69046272,
+          "embedderHeapUsedSize": 17139776,
+          "backingStorageSize": 152882971,
+          "frames": 13
+        },
+        {
+          "usedSize": 67432356,
+          "totalSize": 69308416,
+          "embedderHeapUsedSize": 17375336,
+          "backingStorageSize": 152882989,
+          "frames": 12
+        },
+        {
+          "usedSize": 67439576,
+          "totalSize": 69046272,
+          "embedderHeapUsedSize": 17135408,
+          "backingStorageSize": 152882971,
+          "frames": 12
+        },
+        {
+          "usedSize": 67465880,
+          "totalSize": 69046272,
+          "embedderHeapUsedSize": 17133704,
+          "backingStorageSize": 152882971,
+          "frames": 12
+        }
+      ],
+      "codecBlobNoBase64": [
+        {
+          "ms": 20.5,
+          "width": 1920,
+          "height": 960
+        },
+        {
+          "ms": 23.100000000093132,
+          "width": 1920,
+          "height": 960
+        },
+        {
+          "ms": 16.799999999813735,
+          "width": 1920,
+          "height": 960
+        },
+        {
+          "ms": 15.600000000093132,
+          "width": 1920,
+          "height": 960
+        },
+        {
+          "ms": 18.5,
+          "width": 1920,
+          "height": 960
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 800,
+      "label": "control",
+      "inputSHA": "06fb34214e8a5029ea49b03edecba25033b167719fa2d78a37b4b7810e72efce",
+      "browser": "142.0.7444.59",
+      "heap": [
+        {
+          "usedSize": 67009448,
+          "totalSize": 69308416,
+          "embedderHeapUsedSize": 17759976,
+          "backingStorageSize": 153083596,
+          "frames": 12
+        },
+        {
+          "usedSize": 67069656,
+          "totalSize": 68784128,
+          "embedderHeapUsedSize": 17441088,
+          "backingStorageSize": 153083596,
+          "frames": 12
+        },
+        {
+          "usedSize": 67109796,
+          "totalSize": 69046272,
+          "embedderHeapUsedSize": 17550952,
+          "backingStorageSize": 153083596,
+          "frames": 12
+        },
+        {
+          "usedSize": 67131208,
+          "totalSize": 69046272,
+          "embedderHeapUsedSize": 17847336,
+          "backingStorageSize": 153083608,
+          "frames": 12
+        },
+        {
+          "usedSize": 67159088,
+          "totalSize": 68784128,
+          "embedderHeapUsedSize": 17521720,
+          "backingStorageSize": 153083596,
+          "frames": 13
+        },
+        {
+          "usedSize": 67164028,
+          "totalSize": 69046272,
+          "embedderHeapUsedSize": 17640504,
+          "backingStorageSize": 153083600,
+          "frames": 12
+        },
+        {
+          "usedSize": 67187896,
+          "totalSize": 69046272,
+          "embedderHeapUsedSize": 17435064,
+          "backingStorageSize": 153083600,
+          "frames": 12
+        }
+      ],
+      "codecBlobNoBase64": [
+        {
+          "ms": 12.799999999813735,
+          "width": 960,
+          "height": 480
+        },
+        {
+          "ms": 9.5,
+          "width": 960,
+          "height": 480
+        },
+        {
+          "ms": 8.399999999906868,
+          "width": 960,
+          "height": 480
+        },
+        {
+          "ms": 9.099999999627471,
+          "width": 960,
+          "height": 480
+        },
+        {
+          "ms": 8.5,
+          "width": 960,
+          "height": 480
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 800,
+      "label": "candidate",
+      "inputSHA": "c4e5166092458115ceda139239786023d073c0fefc1f26b1076b1a938a2d238e",
+      "browser": "142.0.7444.59",
+      "heap": [
+        {
+          "usedSize": 67114700,
+          "totalSize": 69308416,
+          "embedderHeapUsedSize": 17993328,
+          "backingStorageSize": 153992681,
+          "frames": 11
+        },
+        {
+          "usedSize": 67188164,
+          "totalSize": 68521984,
+          "embedderHeapUsedSize": 17838280,
+          "backingStorageSize": 153992645,
+          "frames": 12
+        },
+        {
+          "usedSize": 67226880,
+          "totalSize": 68259840,
+          "embedderHeapUsedSize": 17428424,
+          "backingStorageSize": 153992633,
+          "frames": 12
+        },
+        {
+          "usedSize": 67252028,
+          "totalSize": 68259840,
+          "embedderHeapUsedSize": 17510376,
+          "backingStorageSize": 153992637,
+          "frames": 12
+        },
+        {
+          "usedSize": 67270712,
+          "totalSize": 68521984,
+          "embedderHeapUsedSize": 17515800,
+          "backingStorageSize": 153992637,
+          "frames": 12
+        },
+        {
+          "usedSize": 67288060,
+          "totalSize": 68784128,
+          "embedderHeapUsedSize": 17423408,
+          "backingStorageSize": 153992637,
+          "frames": 12
+        },
+        {
+          "usedSize": 67311096,
+          "totalSize": 68784128,
+          "embedderHeapUsedSize": 17610480,
+          "backingStorageSize": 153992637,
+          "frames": 12
+        }
+      ],
+      "codecBlobNoBase64": [
+        {
+          "ms": 49.6999999997206,
+          "width": 1920,
+          "height": 960
+        },
+        {
+          "ms": 29.5,
+          "width": 1920,
+          "height": 960
+        },
+        {
+          "ms": 38.1999999997206,
+          "width": 1920,
+          "height": 960
+        },
+        {
+          "ms": 16.600000000093132,
+          "width": 1920,
+          "height": 960
+        },
+        {
+          "ms": 14.899999999906868,
+          "width": 1920,
+          "height": 960
+        }
+      ],
+      "errors": []
+    }
+  ]
+}
