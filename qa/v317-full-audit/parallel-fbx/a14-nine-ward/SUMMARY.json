@@ -1,0 +1,200 @@
+{
+  "sha": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "normal_keys": 12,
+  "shield_keys": 12,
+  "cases": {
+    "740-ally-0-absorb": {
+      "member_id": 710,
+      "ward": 7,
+      "ward_after_hit": 6,
+      "hp_after_hit": 29,
+      "grave_count": 0,
+      "domes": 37
+    },
+    "740-ally-0-kill": {
+      "member_id": 710,
+      "ward": 7,
+      "ward_after_hit": 0,
+      "hp_after_hit": 0,
+      "grave_count": 1,
+      "domes": 5
+    },
+    "740-ally-1-absorb": {
+      "member_id": 713,
+      "ward": 7,
+      "ward_after_hit": 6,
+      "hp_after_hit": 29,
+      "grave_count": 0,
+      "domes": 37
+    },
+    "740-ally-1-kill": {
+      "member_id": 713,
+      "ward": 7,
+      "ward_after_hit": 0,
+      "hp_after_hit": 0,
+      "grave_count": 1,
+      "domes": 5
+    },
+    "740-ally-2-absorb": {
+      "member_id": 716,
+      "ward": 7,
+      "ward_after_hit": 6,
+      "hp_after_hit": 29,
+      "grave_count": 0,
+      "domes": 37
+    },
+    "740-ally-2-kill": {
+      "member_id": 716,
+      "ward": 7,
+      "ward_after_hit": 0,
+      "hp_after_hit": 0,
+      "grave_count": 1,
+      "domes": 5
+    },
+    "740-enemy-0-absorb": {
+      "member_id": 710,
+      "ward": 7,
+      "ward_after_hit": 6,
+      "hp_after_hit": 29,
+      "grave_count": 0,
+      "domes": 37
+    },
+    "740-enemy-0-kill": {
+      "member_id": 710,
+      "ward": 7,
+      "ward_after_hit": 0,
+      "hp_after_hit": 0,
+      "grave_count": 1,
+      "domes": 5
+    },
+    "740-enemy-1-absorb": {
+      "member_id": 713,
+      "ward": 7,
+      "ward_after_hit": 6,
+      "hp_after_hit": 29,
+      "grave_count": 0,
+      "domes": 37
+    },
+    "740-enemy-1-kill": {
+      "member_id": 713,
+      "ward": 7,
+      "ward_after_hit": 0,
+      "hp_after_hit": 0,
+      "grave_count": 1,
+      "domes": 5
+    },
+    "740-enemy-2-absorb": {
+      "member_id": 716,
+      "ward": 7,
+      "ward_after_hit": 6,
+      "hp_after_hit": 29,
+      "grave_count": 0,
+      "domes": 37
+    },
+    "740-enemy-2-kill": {
+      "member_id": 716,
+      "ward": 7,
+      "ward_after_hit": 0,
+      "hp_after_hit": 0,
+      "grave_count": 1,
+      "domes": 5
+    },
+    "800-ally-0-absorb": {
+      "member_id": 710,
+      "ward": 7,
+      "ward_after_hit": 6,
+      "hp_after_hit": 29,
+      "grave_count": 0,
+      "domes": 37
+    },
+    "800-ally-0-kill": {
+      "member_id": 710,
+      "ward": 7,
+      "ward_after_hit": 0,
+      "hp_after_hit": 0,
+      "grave_count": 1,
+      "domes": 5
+    },
+    "800-ally-1-absorb": {
+      "member_id": 713,
+      "ward": 7,
+      "ward_after_hit": 6,
+      "hp_after_hit": 29,
+      "grave_count": 0,
+      "domes": 37
+    },
+    "800-ally-1-kill": {
+      "member_id": 713,
+      "ward": 7,
+      "ward_after_hit": 0,
+      "hp_after_hit": 0,
+      "grave_count": 1,
+      "domes": 5
+    },
+    "800-ally-2-absorb": {
+      "member_id": 716,
+      "ward": 7,
+      "ward_after_hit": 6,
+      "hp_after_hit": 29,
+      "grave_count": 0,
+      "domes": 37
+    },
+    "800-ally-2-kill": {
+      "member_id": 716,
+      "ward": 7,
+      "ward_after_hit": 0,
+      "hp_after_hit": 0,
+      "grave_count": 1,
+      "domes": 5
+    },
+    "800-enemy-0-absorb": {
+      "member_id": 710,
+      "ward": 7,
+      "ward_after_hit": 6,
+      "hp_after_hit": 29,
+      "grave_count": 0,
+      "domes": 37
+    },
+    "800-enemy-0-kill": {
+      "member_id": 710,
+      "ward": 7,
+      "ward_after_hit": 0,
+      "hp_after_hit": 0,
+      "grave_count": 1,
+      "domes": 5
+    },
+    "800-enemy-1-absorb": {
+      "member_id": 713,
+      "ward": 7,
+      "ward_after_hit": 6,
+      "hp_after_hit": 29,
+      "grave_count": 0,
+      "domes": 37
+    },
+    "800-enemy-1-kill": {
+      "member_id": 713,
+      "ward": 7,
+      "ward_after_hit": 0,
+      "hp_after_hit": 0,
+      "grave_count": 1,
+      "domes": 5
+    },
+    "800-enemy-2-absorb": {
+      "member_id": 716,
+      "ward": 7,
+      "ward_after_hit": 6,
+      "hp_after_hit": 29,
+      "grave_count": 0,
+      "domes": 37
+    },
+    "800-enemy-2-kill": {
+      "member_id": 716,
+      "ward": 7,
+      "ward_after_hit": 0,
+      "hp_after_hit": 0,
+      "grave_count": 1,
+      "domes": 5
+    }
+  },
+  "tick_count": 1344
+}

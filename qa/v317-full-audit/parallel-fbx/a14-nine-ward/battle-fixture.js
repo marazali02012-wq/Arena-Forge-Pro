@@ -8,7 +8,7 @@ window.qaWard=(()=>{
    try{startGame('arena');}finally{window.__afVsPass=false;window.__AFPQueueFallbackBypass=false;}
    STOP();window.__AF321_FORCE_2D=true;af321Mode='2d';window.AFNewMinions.preload(ID,true);
   },
-  ready(){draw(0);return window.__AFPBattleSceneArtReady===true;},
+  ready(){draw(0);return af285DomeImg(2)&&window.__AFPBattleSceneArtReady===true;},
   setup(team,lane){
    STOP();elapsed=10;last=performance.now();lastPresentedFrame=last;
    af285ResetBattleEffects();AFX.clear();fallenUnits=[];shots=[];af323Shots=[];af323Resolved=[];combatTexts=[];
