@@ -1,0 +1,138 @@
+{
+  "740-lane1": {
+    "samples": 76,
+    "before": {
+      "stanceCount": 178,
+      "stanceMax": [
+        0.14885158073666452,
+        48,
+        1,
+        0
+      ],
+      "stanceMean": 0.005069847801094089,
+      "swingMax": 6.645543467348809,
+      "liftoffMax": 2.809097807834225,
+      "gripMax": 3.513351522928182e-06,
+      "squadHeadMin": 19.746221450668173
+    },
+    "after": {
+      "stanceCount": 178,
+      "stanceMax": [
+        0.1550244739660167,
+        48,
+        1,
+        0
+      ],
+      "stanceMean": 0.0051392002610899275,
+      "swingMax": 6.645543467348809,
+      "liftoffMax": 2.809097807834225,
+      "gripMax": 3.513351522928182e-06,
+      "squadHeadMin": 19.904637767991492
+    },
+    "normalHits": 3,
+    "specialHits": 0,
+    "oneGrave": false
+  },
+  "800-lane1": {
+    "samples": 76,
+    "before": {
+      "stanceCount": 180,
+      "stanceMax": [
+        1.709426523262212,
+        47,
+        3,
+        0
+      ],
+      "stanceMean": 0.024015960363053444,
+      "swingMax": 7.239519152347028,
+      "liftoffMax": 4.046789453973678,
+      "gripMax": 3.1618703149962525e-06,
+      "squadHeadMin": 18.645944541100885
+    },
+    "after": {
+      "stanceCount": 180,
+      "stanceMax": [
+        0.7883554241510501,
+        47,
+        3,
+        0
+      ],
+      "stanceMean": 0.014718118422656308,
+      "swingMax": 7.239519152347028,
+      "liftoffMax": 4.046789453973678,
+      "gripMax": 3.1618703149962525e-06,
+      "squadHeadMin": 18.645944541100885
+    },
+    "normalHits": 3,
+    "specialHits": 0,
+    "oneGrave": false
+  },
+  "740-lane0-grave": {
+    "samples": 101,
+    "before": {
+      "stanceCount": 176,
+      "stanceMax": [
+        2.4310141309865916,
+        48,
+        1,
+        0
+      ],
+      "stanceMean": 0.03323250508948322,
+      "swingMax": 6.679282320256627,
+      "liftoffMax": 3.496158035565485,
+      "gripMax": 4.238562072872213e-06,
+      "squadHeadMin": 7.471545334508098
+    },
+    "after": {
+      "stanceCount": 176,
+      "stanceMax": [
+        0.7568234759218205,
+        48,
+        3,
+        0
+      ],
+      "stanceMean": 0.014414271883459215,
+      "swingMax": 6.679282320256627,
+      "liftoffMax": 3.496158035565485,
+      "gripMax": 4.238562072872213e-06,
+      "squadHeadMin": 7.471545334508098
+    },
+    "normalHits": 6,
+    "specialHits": 0,
+    "oneGrave": true
+  },
+  "800-lane2-special": {
+    "samples": 101,
+    "before": {
+      "stanceCount": 180,
+      "stanceMax": [
+        5.285429277684301,
+        48,
+        3,
+        0
+      ],
+      "stanceMean": 0.06284579646839698,
+      "swingMax": 7.348371252245476,
+      "liftoffMax": 3.6499292511048242,
+      "gripMax": 4.288758201550002e-06,
+      "squadHeadMin": 4.860434216224581
+    },
+    "after": {
+      "stanceCount": 180,
+      "stanceMax": [
+        0.8198885844840735,
+        48,
+        3,
+        0
+      ],
+      "stanceMean": 0.013425025882056905,
+      "swingMax": 7.346065929212466,
+      "liftoffMax": 3.6499292511048242,
+      "gripMax": 4.288758201550002e-06,
+      "squadHeadMin": 4.826616255931137
+    },
+    "normalHits": 6,
+    "specialHits": 4,
+    "oneGrave": false
+  }
+}
