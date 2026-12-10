@@ -1,0 +1,214 @@
+{
+  "sha256": "205362b2842ffef77a902a3356b0f8d413528ff30bb37c373d4b4268ed7e1ddc",
+  "rows": [
+    {
+      "width": 740,
+      "before": {
+        "raid": {
+          "level": 1,
+          "highest": 0,
+          "wins": 0,
+          "losses": 0,
+          "activeLevel": 1,
+          "lastResult": "",
+          "history": []
+        },
+        "coins": 250,
+        "cups": 0,
+        "chests": 0,
+        "ledger": {
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 0,
+          "streak": 0,
+          "best": 0,
+          "history": [],
+          "definition": {
+            "name": "Titan \u00c7ekirde\u011fi",
+            "icon": "\ud83d\uddff",
+            "win": 1,
+            "rule": "Kolosus zaferi ba\u015f\u0131na +1 Titan \u00c7ekirde\u011fi; her 5. boss kademesinde +3 \u00e7ekirdek.",
+            "stageEvery": 5,
+            "bonus": 3
+          }
+        }
+      },
+      "after": {
+        "raid": {
+          "level": 2,
+          "highest": 1,
+          "wins": 1,
+          "losses": 0,
+          "activeLevel": 0,
+          "lastResult": "win",
+          "history": [
+            {
+              "level": 1,
+              "result": "win",
+              "at": 1796876826871
+            }
+          ]
+        },
+        "coins": 450,
+        "cups": 0,
+        "chests": 1,
+        "ledger": {
+          "wins": 1,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 1,
+          "streak": 1,
+          "best": 1,
+          "history": [
+            {
+              "at": 1796876826859,
+              "result": "win",
+              "stage": 1,
+              "tokens": 1,
+              "bonus": 0
+            }
+          ],
+          "lastResult": "win",
+          "lastStage": 1,
+          "lastTokens": 1,
+          "definition": {
+            "name": "Titan \u00c7ekirde\u011fi",
+            "icon": "\ud83d\uddff",
+            "win": 1,
+            "rule": "Kolosus zaferi ba\u015f\u0131na +1 Titan \u00c7ekirde\u011fi; her 5. boss kademesinde +3 \u00e7ekirdek.",
+            "stageEvery": 5,
+            "bonus": 3
+          }
+        }
+      },
+      "reopen": [
+        {
+          "raid": {
+            "level": 2,
+            "highest": 1,
+            "wins": 1,
+            "losses": 0,
+            "activeLevel": 0,
+            "lastResult": "win",
+            "history": [
+              {
+                "level": 1,
+                "result": "win",
+                "at": 1796876826871
+              }
+            ]
+          },
+          "coins": 450,
+          "cups": 0,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 1,
+            "streak": 1,
+            "best": 1,
+            "history": [
+              {
+                "at": 1796876826859,
+                "result": "win",
+                "stage": 1,
+                "tokens": 1,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 1,
+            "lastTokens": 1,
+            "definition": {
+              "name": "Titan \u00c7ekirde\u011fi",
+              "icon": "\ud83d\uddff",
+              "win": 1,
+              "rule": "Kolosus zaferi ba\u015f\u0131na +1 Titan \u00c7ekirde\u011fi; her 5. boss kademesinde +3 \u00e7ekirdek.",
+              "stageEvery": 5,
+              "bonus": 3
+            }
+          }
+        },
+        {
+          "raid": {
+            "level": 2,
+            "highest": 1,
+            "wins": 1,
+            "losses": 0,
+            "activeLevel": 0,
+            "lastResult": "win",
+            "history": [
+              {
+                "level": 1,
+                "result": "win",
+                "at": 1796876826871
+              }
+            ]
+          },
+          "coins": 450,
+          "cups": 0,
+          "chests": 1,
+          "ledger": {
+            "wins": 1,
+            "losses": 0,
+            "draws": 0,
+            "tokens": 1,
+            "streak": 1,
+            "best": 1,
+            "history": [
+              {
+                "at": 1796876826859,
+                "result": "win",
+                "stage": 1,
+                "tokens": 1,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "win",
+            "lastStage": 1,
+            "lastTokens": 1,
+            "definition": {
+              "name": "Titan \u00c7ekirde\u011fi",
+              "icon": "\ud83d\uddff",
+              "win": 1,
+              "rule": "Kolosus zaferi ba\u015f\u0131na +1 Titan \u00c7ekirde\u011fi; her 5. boss kademesinde +3 \u00e7ekirdek.",
+              "stageEvery": 5,
+              "bonus": 3
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "v": "win",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 20,
+          "gain": {
+            "cups": 0,
+            "credits": 200,
+            "tp": 100,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 6,
+            "kills": 2,
+            "damage": 378,
+            "towerDamage": 0,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 3
+          }
+        }
+      ],
+      "errors": [],
+      "drags": 6,
+      "spawn_seen": true,
+      "attack_visible": true
+    }
+  ]
+}
