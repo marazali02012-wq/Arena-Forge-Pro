@@ -24,3 +24,7 @@ Yetkili AGENTS / R1.2 ve mevcut iş sırası değişmez; M01 görsel kabulü aç
 - `bake.cjs` tek Chromium koşusunda 88 şeffaf poz çizdi. `pack.py` BATCH-VISUAL-QA alfa ölçümüyle lossless WebP ve çıpa manifesti üretti. Tekrar çalıştırmada `CACHE_HIT` ve 88 PNG hash’i doğrulandı. EVENT-FRAME, yürüyüş ve kenar çiftlerinde 1.316 savaş karesini taradı. Atlas bağımsız üretim çıktısıdır.
 - Cloud’da doğrulanmış Drive ZIP’i ve önceki GitHub Actions Playwright kayıt aracıyla Faz 28 savaşı çalıştı. G05–G08 birleşik adayının M01 normal savaş regresyonunda 456 örnek eşit. A03, A01, M03 ve Echo/Lonca hedef vakaları açık.
 - [Özel Drive yedeği](https://drive.google.com/file/d/1n-sY-Bbr6g5PS9aa44CNkNgsxt_gGuwF/view). 20 eşli savaş videosu, atlas, izler ve yeniden üretim kodu. ZIP CRC temiz. Drive metadata SHA-256 `29546837782be68979255dbdf14461825da2d741ea032000495c9d59960e02bc` yerel dosyayla eş, 12.514.083 bayt, yalnız sahip erişimi.
+
+## Faz 28 izole entegrasyon adayı
+
+[M01 temas, AF321 atlas ve birleşik HTML kurucusu](integration-phase28/README.md). Atlas üreticisi artık uyumlu, zeminde yürüyen AF321 yakın dövüş rig’ini birim kimliğiyle seçer. Birim kimliği ve tam kaynak hash’i önbellek anahtarına katılır. M01’de 88 kare yeniden üretildi ve hash doğrulayarak önbellekten okundu. Atlas önizlemesi saldırının yeni pozlarını içerir. Dünya koordinatındaki ayak kilidi oyun çizicisinde çalışır. G03, G05–G08 ve G09’un hedef savaş kayıtları özel Cloud’da üretildi.

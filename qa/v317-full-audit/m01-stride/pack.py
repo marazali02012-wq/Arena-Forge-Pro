@@ -50,12 +50,14 @@ def pack(cache, output):
         atlas.paste(image.crop((left, top, right, bottom)), (x, y))
         frames[i]['rect'] = [x, y, w, h]
     output.mkdir(parents=True, exist_ok=False)
-    atlas_path = output / 'm01.webp'
+    unit = source['inputs'].get('unit', 'af37_kilicli_asker')
+    atlas_path = output / ('m01.webp' if unit == 'af37_kilicli_asker' else 'atlas.webp')
     atlas.save(atlas_path, lossless=True, method=6, exact=True)
     with Image.open(atlas_path) as saved:
         if saved.mode != 'RGBA' or saved.tobytes() != atlas.tobytes():
             raise ValueError('atlas lost RGBA data after encoding')
     source['atlas'] = {
+        'file': atlas_path.name,
         'sha256': hashlib.sha256(atlas_path.read_bytes()).hexdigest(),
         'size': atlas.size,
         'crop': [left, top, right, bottom],

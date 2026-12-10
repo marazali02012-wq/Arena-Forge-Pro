@@ -380,3 +380,7 @@ Kaynak kimlik sırası M numarası değildir. Her satır tüm bireysel kabul ko�
 - [M01 yürüyüş ve atlas pilotu](m01-stride/README.md). Altı normal ve iki kenar vakasında 658 eşli motor örneği eşit. Ayak sapması ve yakın gövde örtüşmesi sürüyor. G01 görsel kabulü açık.
 - [G02 çizim sırası adayı](g02_draw_order.py). `draw()` mevcut koridor bazlı çizim kopyasını kullanıyor. X sırası simülasyon adımının başına taşındı. İki takım, üç koridor ve 740/800 ölçülerinde ilk çizimin simülasyon dizisini yeniden sıralaması 6/6 → 0/6, 456 eşli motor örneği eşit. SHA-256 `db41dbbb9f4637693b247d11419787dcd392b63cd0496f98ea267ced9749f91e`, ters dönüş bayt eşit. Özgün 88/89 HP farkı, diğer simülasyon kararlarının sıra bağımlılığı ve doğal yoğun maç açık. Ayrı QA adayı.
 - G05–G08 birleşik adayının altı Faz 28 M01 normal savaş regresyonunda 456 eşli örnek eşit. Hedef görsel vakalar açık. G03 dev katmanı ve G09 yoğun hasar yazıları bu karşılaştırmalarda sınanmadı.
+
+### Faz 28 izole entegrasyon · M01, G02–G03, G05–G09
+
+[Kaynak zinciri, aktarımlar ve kesin devam noktası](integration-phase28/README.md). Son SHA `d47d0712…`, dört birleşik gerçek savaş senaryosunda 207 eş örnek. 122 uzak dalın kaynak envanteri özel teslimde. Faz 28 ortak işaretçisi korunuyor. G03 donanım WebGL/Android, G08 doğal Echo/Lonca ve G09 doğal yoğun savaş açık.
