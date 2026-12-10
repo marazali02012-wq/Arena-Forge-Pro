@@ -1,0 +1,7 @@
+{
+  "cases": 60,
+  "ticks": 9300,
+  "false_before": 480,
+  "false_after": 0,
+  "legitimate_draws_unchanged": 1920
+}
