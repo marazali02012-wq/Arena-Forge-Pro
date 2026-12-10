@@ -1,0 +1,357 @@
+{
+  "stock_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "candidate_sha256": "73a997fb1a114324790cf45c6dbc6a55eb4bb1772a602bd4683f81e679abd07b",
+  "tested_instrumented_sha256": "ee0fd92af1f66e8c94ce5835902299200f947916687568beb4152b67620f03ae",
+  "kind": "stock",
+  "rotation": 2,
+  "rows": [
+    {
+      "width": 740,
+      "mode": "dark",
+      "boot": {
+        "builds": [
+          "boss.ancient_giant",
+          "boss.death_lord",
+          "boss.forest_guardian",
+          "boss.infernal_behemoth",
+          "boss.shadow_stalker",
+          "boss.lava_dragon",
+          "boss.storm_dragon",
+          "boss.venom_hydra",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "playing": false
+      },
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_bosluk_imparatoru",
+        "playing": true,
+        "startClock": 0
+      },
+      "prep": {
+        "assetRequested": false,
+        "assetReady": false,
+        "exists": true,
+        "normalized": false,
+        "rig": false,
+        "building": false,
+        "failed": false,
+        "full": [
+          "boss.ancient_giant",
+          "boss.death_lord",
+          "boss.forest_guardian",
+          "boss.infernal_behemoth",
+          "boss.shadow_stalker",
+          "boss.lava_dragon",
+          "boss.storm_dragon",
+          "boss.venom_hydra",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "elapsed": 0.6786000000000469
+      },
+      "first": {
+        "key": "afp263:boss_bosluk_imparatoru",
+        "ok": false,
+        "textured": false,
+        "images": 0,
+        "authoredIdleCalls": 0,
+        "rig": false,
+        "kind": null,
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 617.7904418752003,
+        "y": 100.68822916666666,
+        "px": 0,
+        "lane": 0,
+        "hp": 118,
+        "norm": false,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.02680000000017,
+        "dispatchMs": 45138.19999999995,
+        "outerSourceCalls": 1,
+        "outerVisual": true,
+        "outerStack": [
+          "at afPartDraw (http://127.0.0.1:46739/:11839:7)",
+          "at Object.draw2D (http://127.0.0.1:46739/:11917:12)",
+          "at drawHero (http://127.0.0.1:46739/:17957:198)"
+        ],
+        "outerKind": "golem"
+      },
+      "canvas_sha256": "137b3b7932e14714cc5ebbcdca8be985e616b2e73d88863bc2be31980d7bf056",
+      "actions": [
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 39356,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 35654,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 32830,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 27599,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 25100,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 25100,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 25100,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 25100,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 25100,
+          "allyPortalHP": 38616
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 25100,
+          "allyPortalHP": 35840
+        }
+      ],
+      "spawn": {
+        "engineTime": 45.01010000000017,
+        "key": "afp263:boss_bosluk_imparatoru",
+        "portalHP": 25100,
+        "lane": 0,
+        "hp": 118,
+        "atk": 15,
+        "speed": -0.0775,
+        "period": 1.35,
+        "camera": "duel"
+      },
+      "first_correct": {
+        "key": "afp263:boss_bosluk_imparatoru",
+        "ok": true,
+        "textured": true,
+        "images": 1,
+        "authoredIdleCalls": 1,
+        "rig": true,
+        "kind": "atlas",
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 616.0964128,
+        "y": 101.65580980666667,
+        "px": 96.96959999999999,
+        "lane": 0,
+        "hp": 118,
+        "norm": true,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.060100000000176,
+        "dispatchMs": 45211
+      },
+      "fallback_before_correct_frames": 1,
+      "delay_to_correct_ms": 72.8,
+      "correct_canvas_sha256": "84c8384cd428e63828df50beeaaa40917dfad21a965fcba51b14dce1a46b2b00",
+      "first_rig_atlas_sha256": null,
+      "hud_sha256": "c02196b3faca9f24b41943a3b12fc012bc7ea292c5ae1b258429d6c2e90e5763",
+      "page_errors": [],
+      "spawn_trigger": "scheduled",
+      "first_frame_green": false
+    },
+    {
+      "width": 800,
+      "mode": "dark",
+      "boot": {
+        "builds": [
+          "boss.ancient_giant",
+          "boss.lava_dragon",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "playing": false
+      },
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_bosluk_imparatoru",
+        "playing": true,
+        "startClock": 0
+      },
+      "prep": {
+        "assetRequested": false,
+        "assetReady": false,
+        "exists": true,
+        "normalized": false,
+        "rig": false,
+        "building": false,
+        "failed": false,
+        "full": [
+          "boss.ancient_giant",
+          "boss.lava_dragon",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "elapsed": 0.7828000000000934
+      },
+      "first": {
+        "key": "afp263:boss_bosluk_imparatoru",
+        "ok": false,
+        "textured": false,
+        "images": 0,
+        "authoredIdleCalls": 0,
+        "rig": false,
+        "kind": null,
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 667.8870584320001,
+        "y": 203.2011458333333,
+        "px": 0,
+        "lane": 2,
+        "hp": 118,
+        "norm": false,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.03100000000036,
+        "dispatchMs": 45168.80000000005,
+        "outerSourceCalls": 1,
+        "outerVisual": true,
+        "outerStack": [
+          "at afPartDraw (http://127.0.0.1:46739/:11839:7)",
+          "at Object.draw2D (http://127.0.0.1:46739/:11917:12)",
+          "at drawHero (http://127.0.0.1:46739/:17957:198)"
+        ],
+        "outerKind": "golem"
+      },
+      "canvas_sha256": "396a5701060cb50c428597ebb56cad3343940bfdb1c89987858e7fc32e6f24df",
+      "actions": [
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 38801,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 35839,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 33247,
+          "allyPortalHP": 38339
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 33247,
+          "allyPortalHP": 36211
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 30007,
+          "allyPortalHP": 29361
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 27415,
+          "allyPortalHP": 24825
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 25471,
+          "allyPortalHP": 20289
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 23342,
+          "allyPortalHP": 20289
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 18530,
+          "allyPortalHP": 20289
+        }
+      ],
+      "spawn": {
+        "engineTime": 45.014400000000364,
+        "key": "afp263:boss_bosluk_imparatoru",
+        "portalHP": 18160,
+        "lane": 2,
+        "hp": 118,
+        "atk": 15,
+        "speed": -0.0775,
+        "period": 1.35,
+        "camera": "duel"
+      },
+      "first_correct": {
+        "key": "afp263:boss_bosluk_imparatoru",
+        "ok": true,
+        "textured": true,
+        "images": 1,
+        "authoredIdleCalls": 1,
+        "rig": true,
+        "kind": "atlas",
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 666.0556756480004,
+        "y": 204.1687353120533,
+        "px": 105.05040000000001,
+        "lane": 2,
+        "hp": 118,
+        "norm": true,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.06430000000036,
+        "dispatchMs": 45233.09999999986
+      },
+      "fallback_before_correct_frames": 1,
+      "delay_to_correct_ms": 64.3,
+      "correct_canvas_sha256": "372ba49801ed7c944105317720cdd1b36ead8b7ad92a8db12f7f49ce19ae63f0",
+      "first_rig_atlas_sha256": null,
+      "hud_sha256": "0b3e2ca70ef2197acf5a11946acfd0d65aae96da8721257c803f98fa6b483958",
+      "page_errors": [],
+      "spawn_trigger": "scheduled",
+      "first_frame_green": false
+    }
+  ],
+  "complete": true,
+  "browser": "142.0.7444.59",
+  "green": false
+}
