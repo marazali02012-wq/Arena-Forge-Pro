@@ -10,8 +10,9 @@
 
 ## Yeni P0 yayın sırası
 
-- Küçük görsel/metin ve rapor işleri duraklatıldı. Çalışma referansı `qa/phase28-independent-integration` [`6337026eb12f6d9a9464bce14c4f6d1e4b1bbc28`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6337026eb12f6d9a9464bce14c4f6d1e4b1bbc28). Bu Git ucunun son adımı sosyal profil/kupa oturumu kontrolüdür; dokuz yamalı HTML pin'i ve tam kabul ayrıca doğrulanıyor. Sekiz yamalı öncül `a0ebe7da927b7ad358116b6f4578a3f4b0cf4da50bdd8539b38d85d53eca352d`; M01 denemesi ana adaya alınmış sayılmaz.
+- Küçük görsel/metin ve rapor işleri duraklatıldı. Çalışma referansı `qa/phase28-independent-integration` [`6337026eb12f6d9a9464bce14c4f6d1e4b1bbc28`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6337026eb12f6d9a9464bce14c4f6d1e4b1bbc28). Bu Git ucunun son adımı sosyal profil/kupa oturumu kontrolüdür; dokuz yamalı HTML SHA-256 `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73` (87.515.930 bayt) birebir yeniden üretildi; tam oyun ve cihaz kabulü açık. Sekiz yamalı öncül `a0ebe7da927b7ad358116b6f4578a3f4b0cf4da50bdd8539b38d85d53eca352d`; M01 denemesi ana adaya alınmış sayılmaz.
 - Ajan 1 M01 tam hareket/görsel kabulü; 2 savaşta okunur minyon/atlas; 3 savaş motoru/çizim; 4 dokuz mod ve exact aday; 5 yerel gerçek istemci eşleşme/rejoin/sonuç; 6 Android özel derleme/cihaz performansı.
+- Ajan 5 iş dalı: `dot/phase28-p0-online`, bağımsız Git tabanından açıldı. Yeni yama commit’i henüz yok.
 - Ortak/ana dal, canlı ve Play korunuyor. Fiziksel Android, gerçek GPU ve canlı test yerel sonuçtan ayrı.
 
 ## Önceki Faz 28 iş takibi
