@@ -1,0 +1,28 @@
+{
+  "740-True-True": {
+    "steps": 64,
+    "V320_rendered_overlap": [
+      41,
+      41
+    ],
+    "four_way_rendered_overlap": [
+      41,
+      0
+    ],
+    "isolated_rects_exact": true,
+    "raw_trace_sha256": "85aaa84bfe42b7ab781fad5922baafa1b6a49bdb62415ec35aada6f4cb68e69d"
+  },
+  "800-True-True": {
+    "steps": 64,
+    "V320_rendered_overlap": [
+      41,
+      41
+    ],
+    "four_way_rendered_overlap": [
+      41,
+      0
+    ],
+    "isolated_rects_exact": true,
+    "raw_trace_sha256": "85aaa84bfe42b7ab781fad5922baafa1b6a49bdb62415ec35aada6f4cb68e69d"
+  }
+}

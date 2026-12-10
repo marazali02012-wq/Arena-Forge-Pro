@@ -1,0 +1,330 @@
+{
+  "sha": [
+    "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+    "866ca6b6d535eb203047b46f1b79b0dc05895fbb500a4e681e266f16ff51f249",
+    "4ede02f15b2936a894c277b66479ba7462f1e32c9ebaa38e318e9690655d51f0"
+  ],
+  "cases": {
+    "740-ally-0": {
+      "before_px": 13.472,
+      "after_px": 20.609,
+      "scannable": [
+        31,
+        31
+      ],
+      "delta_px": 7.137,
+      "damage_each_side": [
+        92,
+        92
+      ]
+    },
+    "740-ally-1": {
+      "before_px": 12.33,
+      "after_px": 19.765,
+      "scannable": [
+        31,
+        31
+      ],
+      "delta_px": 7.435,
+      "damage_each_side": [
+        92,
+        92
+      ]
+    },
+    "740-ally-2": {
+      "before_px": 11.114,
+      "after_px": 18.846,
+      "scannable": [
+        31,
+        31
+      ],
+      "delta_px": 7.732,
+      "damage_each_side": [
+        92,
+        92
+      ]
+    },
+    "740-enemy-0": {
+      "before_px": 13.423,
+      "after_px": 20.56,
+      "scannable": [
+        31,
+        31
+      ],
+      "delta_px": 7.137,
+      "damage_each_side": [
+        92,
+        92
+      ]
+    },
+    "740-enemy-1": {
+      "before_px": 12.334,
+      "after_px": 19.768,
+      "scannable": [
+        31,
+        31
+      ],
+      "delta_px": 7.434,
+      "damage_each_side": [
+        92,
+        92
+      ]
+    },
+    "740-enemy-2": {
+      "before_px": 11.276,
+      "after_px": 19.008,
+      "scannable": [
+        31,
+        31
+      ],
+      "delta_px": 7.732,
+      "damage_each_side": [
+        92,
+        92
+      ]
+    },
+    "800-ally-0": {
+      "before_px": 16.749,
+      "after_px": 23.886,
+      "scannable": [
+        31,
+        31
+      ],
+      "delta_px": 7.137,
+      "damage_each_side": [
+        92,
+        92
+      ]
+    },
+    "800-ally-1": {
+      "before_px": 15.607,
+      "after_px": 23.041,
+      "scannable": [
+        31,
+        31
+      ],
+      "delta_px": 7.434,
+      "damage_each_side": [
+        92,
+        92
+      ]
+    },
+    "800-ally-2": {
+      "before_px": 14.391,
+      "after_px": 22.123,
+      "scannable": [
+        31,
+        31
+      ],
+      "delta_px": 7.732,
+      "damage_each_side": [
+        92,
+        92
+      ]
+    },
+    "800-enemy-0": {
+      "before_px": 16.699,
+      "after_px": 23.837,
+      "scannable": [
+        31,
+        31
+      ],
+      "delta_px": 7.138,
+      "damage_each_side": [
+        92,
+        92
+      ]
+    },
+    "800-enemy-1": {
+      "before_px": 15.602,
+      "after_px": 23.037,
+      "scannable": [
+        31,
+        31
+      ],
+      "delta_px": 7.435,
+      "damage_each_side": [
+        92,
+        92
+      ]
+    },
+    "800-enemy-2": {
+      "before_px": 14.546,
+      "after_px": 22.278,
+      "scannable": [
+        31,
+        31
+      ],
+      "delta_px": 7.732,
+      "damage_each_side": [
+        92,
+        92
+      ]
+    }
+  },
+  "gameplay_rows": 1320,
+  "older_v319_v320_gameplay_rows": 1320,
+  "math_random": {
+    "740-ally-0": {
+      "candidate": {
+        "mismatched_rows": 0,
+        "different_callers": []
+      },
+      "v319": {
+        "mismatched_rows": 10,
+        "different_callers": [
+          "at smp"
+        ]
+      }
+    },
+    "740-ally-1": {
+      "candidate": {
+        "mismatched_rows": 0,
+        "different_callers": []
+      },
+      "v319": {
+        "mismatched_rows": 0,
+        "different_callers": []
+      }
+    },
+    "740-ally-2": {
+      "candidate": {
+        "mismatched_rows": 0,
+        "different_callers": []
+      },
+      "v319": {
+        "mismatched_rows": 10,
+        "different_callers": [
+          "at smp"
+        ]
+      }
+    },
+    "740-enemy-0": {
+      "candidate": {
+        "mismatched_rows": 10,
+        "different_callers": [
+          "at smp"
+        ]
+      },
+      "v319": {
+        "mismatched_rows": 10,
+        "different_callers": [
+          "at smp"
+        ]
+      }
+    },
+    "740-enemy-1": {
+      "candidate": {
+        "mismatched_rows": 85,
+        "different_callers": [
+          "at af222Ok",
+          "at smp"
+        ]
+      },
+      "v319": {
+        "mismatched_rows": 0,
+        "different_callers": []
+      }
+    },
+    "740-enemy-2": {
+      "candidate": {
+        "mismatched_rows": 10,
+        "different_callers": [
+          "at smp"
+        ]
+      },
+      "v319": {
+        "mismatched_rows": 10,
+        "different_callers": [
+          "at af222Ok",
+          "at smp"
+        ]
+      }
+    },
+    "800-ally-0": {
+      "candidate": {
+        "mismatched_rows": 10,
+        "different_callers": [
+          "at af222Ok",
+          "at smp"
+        ]
+      },
+      "v319": {
+        "mismatched_rows": 10,
+        "different_callers": [
+          "at af222Ok",
+          "at smp"
+        ]
+      }
+    },
+    "800-ally-1": {
+      "candidate": {
+        "mismatched_rows": 10,
+        "different_callers": [
+          "at smp"
+        ]
+      },
+      "v319": {
+        "mismatched_rows": 10,
+        "different_callers": [
+          "at smp"
+        ]
+      }
+    },
+    "800-ally-2": {
+      "candidate": {
+        "mismatched_rows": 10,
+        "different_callers": [
+          "at smp"
+        ]
+      },
+      "v319": {
+        "mismatched_rows": 10,
+        "different_callers": [
+          "at smp"
+        ]
+      }
+    },
+    "800-enemy-0": {
+      "candidate": {
+        "mismatched_rows": 85,
+        "different_callers": [
+          "at af222Ok",
+          "at smp"
+        ]
+      },
+      "v319": {
+        "mismatched_rows": 0,
+        "different_callers": []
+      }
+    },
+    "800-enemy-1": {
+      "candidate": {
+        "mismatched_rows": 85,
+        "different_callers": [
+          "at af222Ok",
+          "at smp"
+        ]
+      },
+      "v319": {
+        "mismatched_rows": 10,
+        "different_callers": [
+          "at smp"
+        ]
+      }
+    },
+    "800-enemy-2": {
+      "candidate": {
+        "mismatched_rows": 0,
+        "different_callers": []
+      },
+      "v319": {
+        "mismatched_rows": 10,
+        "different_callers": [
+          "at smp"
+        ]
+      }
+    }
+  },
+  "candidate_source": "four-g01"
+}
