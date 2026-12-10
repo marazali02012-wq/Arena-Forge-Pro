@@ -1,0 +1,6 @@
+# A03 Toprak Yarıcı — özgün kaynak teslimi (kısmi)
+[Özel Drive ZIP](https://drive.google.com/file/d/1ZkuwX2ko4mLHpH-kg4oA_9QIZTESIlMT/view), SHA256 53ed2e473015581e61bf87b95f3693eeb2f48f635f9864fb64af216e72b22b0f, 3.842.576 bayt. ZIP CRC ve manifest kaynak/kare hashleri geçti.
+- Kullanıcının seçtiği ikinci yürüyüş GIF'i 12 kare, yeni kazma normal saldırı GIF'i 12 kare, özel GIF'ten gövdesiz toprak 4–8 (5 kare). Toplam 29 PNG RGBA kare, üç özgün GIF, stok referans ve görsel karşılaştırma. Özel GIF'in 0–3 ve 9–11 gövde kareleri karakter/yön uyumsuz; kullanma.
+- 63b974f yeni duruş ile eski M07 normal saldırı arasındaki silüet RED'ini kaydetmiş. Yeni yürüyüş ve normal kaynakları birlikte değerlendir. Yeni normal temas indeksi 6'yı eski F9 gerçek isabetine bağla; kaynak animasyon süresi mekanik zamanı değiştirmesin.
+- Aynı tasarımda yeni duruş, hasar alma, kazma giriş/çıkış çizimleri hâlâ açık. Mevcut Faz 28 (92fe53a) tünel kurallarını ve eski mezarı koru. Mevcut toprak efekti çalışıyorsa çiftleme; paket toprak-only alternatifi görsel test gerektirir. A03 görsel kabulü tamamlanmadı.
+- Bu commit yalnız kaynak devri, oyun kodu veya yayın değişikliği değil. Sol ile entegrasyon ajanı koordine olsun.
