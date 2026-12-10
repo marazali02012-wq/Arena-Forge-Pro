@@ -1,0 +1,857 @@
+{
+  "finished": true,
+  "runs": [
+    {
+      "width": 740,
+      "label": "control",
+      "inputSHA": "06fb34214e8a5029ea49b03edecba25033b167719fa2d78a37b4b7810e72efce",
+      "instrumentedSHA": "890b8bc98cb63cbf53d8e48f4b09db4da0884cc07c27996ad0907e9d3a424d0e",
+      "browser": "142.0.7444.59",
+      "dims": [
+        740,
+        360,
+        1110,
+        540,
+        "2d",
+        false
+      ],
+      "gpu": [
+        {
+          "vendorId": 65535,
+          "deviceId": 65535,
+          "vendorString": "Google Inc. (Google)",
+          "deviceString": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+          "driverVendor": "SwANGLE",
+          "driverVersion": "5.0.0"
+        }
+      ],
+      "gfx": {
+        "2d_canvas": "unavailable_software",
+        "direct_rendering_display_compositor": "disabled_off_ok",
+        "gpu_compositing": "disabled_software",
+        "multiple_raster_threads": "enabled_on",
+        "opengl": "disabled_off",
+        "rasterization": "disabled_software",
+        "raw_draw": "disabled_off_ok",
+        "skia_graphite": "disabled_off",
+        "trees_in_viz": "disabled_off",
+        "video_decode": "disabled_software",
+        "video_encode": "disabled_software",
+        "vulkan": "disabled_off",
+        "webgl": "unavailable_software",
+        "webgl2": "unavailable_software",
+        "webgpu": "disabled_off",
+        "webnn": "unavailable_software"
+      },
+      "samples": [
+        {
+          "samples": 119,
+          "frameHz": 59.01021521372606,
+          "rafP50": 16.699999999999818,
+          "rafP95": 16.800000000000182,
+          "drawP50": 0.6000000000931323,
+          "drawP95": 1.2000000001862645,
+          "drawMax": 5,
+          "rafMax": 33.399999999999636,
+          "af321Mode": "2d",
+          "hasGL": false,
+          "glCalls": {},
+          "contexts": {
+            "1": {
+              "kind": "webgl",
+              "id": null,
+              "width": 2,
+              "height": 2,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          },
+          "glLifetime": {},
+          "wolfCanvasDraws": 2880,
+          "wolfFrameMax": 7,
+          "wolfAtlas": {
+            "idle": [
+              960,
+              480
+            ],
+            "walk": [
+              960,
+              480
+            ]
+          }
+        },
+        {
+          "samples": 121,
+          "frameHz": 60.00198353664583,
+          "rafP50": 16.69999999999891,
+          "rafP95": 16.700000000000728,
+          "drawP50": 0.5,
+          "drawP95": 1,
+          "drawMax": 10.099999999627471,
+          "rafMax": 16.80000000000109,
+          "af321Mode": "2d",
+          "hasGL": false,
+          "glCalls": {},
+          "contexts": {
+            "1": {
+              "kind": "webgl",
+              "id": null,
+              "width": 2,
+              "height": 2,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          },
+          "glLifetime": {},
+          "wolfCanvasDraws": 2928,
+          "wolfFrameMax": 7,
+          "wolfAtlas": {
+            "idle": [
+              960,
+              480
+            ],
+            "walk": [
+              960,
+              480
+            ]
+          }
+        },
+        {
+          "samples": 120,
+          "frameHz": 60,
+          "rafP50": 16.69999999999891,
+          "rafP95": 16.700000000000728,
+          "drawP50": 0.5,
+          "drawP95": 1,
+          "drawMax": 9.700000000186265,
+          "rafMax": 16.80000000000109,
+          "af321Mode": "2d",
+          "hasGL": false,
+          "glCalls": {},
+          "contexts": {
+            "1": {
+              "kind": "webgl",
+              "id": null,
+              "width": 2,
+              "height": 2,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          },
+          "glLifetime": {},
+          "wolfCanvasDraws": 2904,
+          "wolfFrameMax": 7,
+          "wolfAtlas": {
+            "idle": [
+              960,
+              480
+            ],
+            "walk": [
+              960,
+              480
+            ]
+          }
+        }
+      ],
+      "mixedDefaultDiagnostic": {
+        "samples": 12,
+        "frameHz": 7.500459403138442,
+        "rafP50": 133.20000000000073,
+        "rafP95": 183.3020000000015,
+        "drawP50": 2,
+        "drawP95": 16,
+        "drawMax": 16,
+        "rafMax": 183.3020000000015,
+        "af321Mode": "2d",
+        "hasGL": false,
+        "glCalls": {},
+        "contexts": {
+          "1": {
+            "kind": "webgl",
+            "id": null,
+            "width": 2,
+            "height": 2,
+            "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+          }
+        },
+        "glLifetime": {}
+      },
+      "atlasLoad": {
+        "idle": {
+          "loadMs": 87.8000000002794,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 360076
+        },
+        "walk": {
+          "loadMs": 87.20000000018626,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 291824
+        },
+        "attack": {
+          "loadMs": 86.70000000018626,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 361976
+        },
+        "hurt": {
+          "loadMs": 86.20000000018626,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 370588
+        },
+        "death": {
+          "loadMs": 85.60000000009313,
+          "width": 320,
+          "height": 160,
+          "base64Chars": 38976
+        },
+        "skill": {
+          "loadMs": 85.59999999962747,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 434360
+        }
+      },
+      "errors": [],
+      "screenSHA": "0f38b50cfd1617e050e13e77cd09a7c5ef46f8443e35ec158e0c981b5451826c"
+    },
+    {
+      "width": 740,
+      "label": "candidate",
+      "inputSHA": "c4e5166092458115ceda139239786023d073c0fefc1f26b1076b1a938a2d238e",
+      "instrumentedSHA": "1882987cd745ee0c43b23065c0f92f1cb51c150481b3f77cf211f55451ea6679",
+      "browser": "142.0.7444.59",
+      "dims": [
+        740,
+        360,
+        1110,
+        540,
+        "2d",
+        false
+      ],
+      "gpu": [
+        {
+          "vendorId": 65535,
+          "deviceId": 65535,
+          "vendorString": "Google Inc. (Google)",
+          "deviceString": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+          "driverVendor": "SwANGLE",
+          "driverVersion": "5.0.0"
+        }
+      ],
+      "gfx": {
+        "2d_canvas": "unavailable_software",
+        "direct_rendering_display_compositor": "disabled_off_ok",
+        "gpu_compositing": "disabled_software",
+        "multiple_raster_threads": "enabled_on",
+        "opengl": "disabled_off",
+        "rasterization": "disabled_software",
+        "raw_draw": "disabled_off_ok",
+        "skia_graphite": "disabled_off",
+        "trees_in_viz": "disabled_off",
+        "video_decode": "disabled_software",
+        "video_encode": "disabled_software",
+        "vulkan": "disabled_off",
+        "webgl": "unavailable_software",
+        "webgl2": "unavailable_software",
+        "webgpu": "disabled_off",
+        "webnn": "unavailable_software"
+      },
+      "samples": [
+        {
+          "samples": 121,
+          "frameHz": 60.00198353664583,
+          "rafP50": 16.699999999999818,
+          "rafP95": 16.700000000000728,
+          "drawP50": 0.7999999998137355,
+          "drawP95": 1.3999999999068677,
+          "drawMax": 19.199999999720603,
+          "rafMax": 16.80000000000109,
+          "af321Mode": "2d",
+          "hasGL": false,
+          "glCalls": {},
+          "contexts": {
+            "1": {
+              "kind": "webgl",
+              "id": null,
+              "width": 2,
+              "height": 2,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          },
+          "glLifetime": {},
+          "wolfCanvasDraws": 2928,
+          "wolfFrameMax": 31,
+          "wolfAtlas": {
+            "idle": [
+              960,
+              480
+            ],
+            "walk": [
+              1920,
+              960
+            ]
+          }
+        },
+        {
+          "samples": 120,
+          "frameHz": 59.50609937518595,
+          "rafP50": 16.69999999999891,
+          "rafP95": 16.799999999999272,
+          "drawP50": 0.5,
+          "drawP95": 1,
+          "drawMax": 26.09999999962747,
+          "rafMax": 33.30000000000109,
+          "af321Mode": "2d",
+          "hasGL": false,
+          "glCalls": {},
+          "contexts": {
+            "1": {
+              "kind": "webgl",
+              "id": null,
+              "width": 2,
+              "height": 2,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          },
+          "glLifetime": {},
+          "wolfCanvasDraws": 2904,
+          "wolfFrameMax": 31,
+          "wolfAtlas": {
+            "idle": [
+              960,
+              480
+            ],
+            "walk": [
+              1920,
+              960
+            ]
+          }
+        },
+        {
+          "samples": 121,
+          "frameHz": 60.00198353664583,
+          "rafP50": 16.69999999999891,
+          "rafP95": 16.700000000000728,
+          "drawP50": 0.39999999990686774,
+          "drawP95": 0.7000000001862645,
+          "drawMax": 1.3000000002793968,
+          "rafMax": 16.80000000000109,
+          "af321Mode": "2d",
+          "hasGL": false,
+          "glCalls": {},
+          "contexts": {
+            "1": {
+              "kind": "webgl",
+              "id": null,
+              "width": 2,
+              "height": 2,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          },
+          "glLifetime": {},
+          "wolfCanvasDraws": 2928,
+          "wolfFrameMax": 31,
+          "wolfAtlas": {
+            "idle": [
+              960,
+              480
+            ],
+            "walk": [
+              1920,
+              960
+            ]
+          }
+        }
+      ],
+      "mixedDefaultDiagnostic": {
+        "samples": 13,
+        "frameHz": 8.211217786760995,
+        "rafP50": 116.69999999999891,
+        "rafP95": 133.39999999999964,
+        "drawP50": 1.6000000000931323,
+        "drawP95": 7.2000000001862645,
+        "drawMax": 7.2000000001862645,
+        "rafMax": 133.39999999999964,
+        "af321Mode": "2d",
+        "hasGL": false,
+        "glCalls": {},
+        "contexts": {
+          "1": {
+            "kind": "webgl",
+            "id": null,
+            "width": 2,
+            "height": 2,
+            "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+          }
+        },
+        "glLifetime": {}
+      },
+      "atlasLoad": {
+        "idle": {
+          "loadMs": 86.89999999990687,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 360076
+        },
+        "walk": {
+          "loadMs": 86.39999999990687,
+          "width": 1920,
+          "height": 960,
+          "base64Chars": 594312
+        },
+        "attack": {
+          "loadMs": 85.5,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 361976
+        },
+        "hurt": {
+          "loadMs": 84.89999999990687,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 370588
+        },
+        "death": {
+          "loadMs": 84.39999999990687,
+          "width": 320,
+          "height": 160,
+          "base64Chars": 38976
+        },
+        "skill": {
+          "loadMs": 84.29999999981374,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 434360
+        }
+      },
+      "errors": [],
+      "screenSHA": "ece049518410fdfe42d4d4f188dee595f15b854a91107a4104f6910151d6b805"
+    },
+    {
+      "width": 800,
+      "label": "control",
+      "inputSHA": "06fb34214e8a5029ea49b03edecba25033b167719fa2d78a37b4b7810e72efce",
+      "instrumentedSHA": "890b8bc98cb63cbf53d8e48f4b09db4da0884cc07c27996ad0907e9d3a424d0e",
+      "browser": "142.0.7444.59",
+      "dims": [
+        800,
+        360,
+        1200,
+        540,
+        "2d",
+        false
+      ],
+      "gpu": [
+        {
+          "vendorId": 65535,
+          "deviceId": 65535,
+          "vendorString": "Google Inc. (Google)",
+          "deviceString": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+          "driverVendor": "SwANGLE",
+          "driverVersion": "5.0.0"
+        }
+      ],
+      "gfx": {
+        "2d_canvas": "unavailable_software",
+        "direct_rendering_display_compositor": "disabled_off_ok",
+        "gpu_compositing": "disabled_software",
+        "multiple_raster_threads": "enabled_on",
+        "opengl": "disabled_off",
+        "rasterization": "disabled_software",
+        "raw_draw": "disabled_off_ok",
+        "skia_graphite": "disabled_off",
+        "trees_in_viz": "disabled_off",
+        "video_decode": "disabled_software",
+        "video_encode": "disabled_software",
+        "vulkan": "disabled_off",
+        "webgl": "unavailable_software",
+        "webgl2": "unavailable_software",
+        "webgpu": "disabled_off",
+        "webnn": "unavailable_software"
+      },
+      "samples": [
+        {
+          "samples": 120,
+          "frameHz": 59.506099375185975,
+          "rafP50": 16.699999999999818,
+          "rafP95": 16.700000000000728,
+          "drawP50": 0.5,
+          "drawP95": 0.7999999998137355,
+          "drawMax": 4.300000000279397,
+          "rafMax": 33.399999999999636,
+          "af321Mode": "2d",
+          "hasGL": false,
+          "glCalls": {},
+          "contexts": {
+            "1": {
+              "kind": "webgl",
+              "id": null,
+              "width": 2,
+              "height": 2,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          },
+          "glLifetime": {},
+          "wolfCanvasDraws": 2904,
+          "wolfFrameMax": 7,
+          "wolfAtlas": {
+            "idle": [
+              960,
+              480
+            ],
+            "walk": [
+              960,
+              480
+            ]
+          }
+        },
+        {
+          "samples": 120,
+          "frameHz": 59.99999999999997,
+          "rafP50": 16.69999999999891,
+          "rafP95": 16.799999999999272,
+          "drawP50": 0.5,
+          "drawP95": 0.7000000001862645,
+          "drawMax": 1.7000000001862645,
+          "rafMax": 16.80000000000109,
+          "af321Mode": "2d",
+          "hasGL": false,
+          "glCalls": {},
+          "contexts": {
+            "1": {
+              "kind": "webgl",
+              "id": null,
+              "width": 2,
+              "height": 2,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          },
+          "glLifetime": {},
+          "wolfCanvasDraws": 2904,
+          "wolfFrameMax": 7,
+          "wolfAtlas": {
+            "idle": [
+              960,
+              480
+            ],
+            "walk": [
+              960,
+              480
+            ]
+          }
+        },
+        {
+          "samples": 120,
+          "frameHz": 60,
+          "rafP50": 16.69999999999891,
+          "rafP95": 16.799999999999272,
+          "drawP50": 0.40000000037252903,
+          "drawP95": 0.6000000000931323,
+          "drawMax": 1.900000000372529,
+          "rafMax": 16.80000000000109,
+          "af321Mode": "2d",
+          "hasGL": false,
+          "glCalls": {},
+          "contexts": {
+            "1": {
+              "kind": "webgl",
+              "id": null,
+              "width": 2,
+              "height": 2,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          },
+          "glLifetime": {},
+          "wolfCanvasDraws": 2904,
+          "wolfFrameMax": 7,
+          "wolfAtlas": {
+            "idle": [
+              960,
+              480
+            ],
+            "walk": [
+              960,
+              480
+            ]
+          }
+        }
+      ],
+      "mixedDefaultDiagnostic": {
+        "samples": 11,
+        "frameHz": 6.875,
+        "rafP50": 149.89999999999964,
+        "rafP95": 183.3000000000011,
+        "drawP50": 1.6000000000931323,
+        "drawP95": 11.300000000279397,
+        "drawMax": 11.300000000279397,
+        "rafMax": 183.3000000000011,
+        "af321Mode": "2d",
+        "hasGL": false,
+        "glCalls": {},
+        "contexts": {
+          "1": {
+            "kind": "webgl",
+            "id": null,
+            "width": 2,
+            "height": 2,
+            "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+          }
+        },
+        "glLifetime": {}
+      },
+      "atlasLoad": {
+        "idle": {
+          "loadMs": 117.10000000009313,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 360076
+        },
+        "walk": {
+          "loadMs": 116.5,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 291824
+        },
+        "attack": {
+          "loadMs": 115.8000000002794,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 361976
+        },
+        "hurt": {
+          "loadMs": 115.3000000002794,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 370588
+        },
+        "death": {
+          "loadMs": 114.70000000018626,
+          "width": 320,
+          "height": 160,
+          "base64Chars": 38976
+        },
+        "skill": {
+          "loadMs": 114.60000000009313,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 434360
+        }
+      },
+      "errors": [],
+      "screenSHA": "d7c62d290978993b3d6fcc6c19b95118751b66a34ad672fa6cbe4e1ab80da248"
+    },
+    {
+      "width": 800,
+      "label": "candidate",
+      "inputSHA": "c4e5166092458115ceda139239786023d073c0fefc1f26b1076b1a938a2d238e",
+      "instrumentedSHA": "1882987cd745ee0c43b23065c0f92f1cb51c150481b3f77cf211f55451ea6679",
+      "browser": "142.0.7444.59",
+      "dims": [
+        800,
+        360,
+        1200,
+        540,
+        "2d",
+        false
+      ],
+      "gpu": [
+        {
+          "vendorId": 65535,
+          "deviceId": 65535,
+          "vendorString": "Google Inc. (Google)",
+          "deviceString": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver-5.0.0)",
+          "driverVendor": "SwANGLE",
+          "driverVersion": "5.0.0"
+        }
+      ],
+      "gfx": {
+        "2d_canvas": "unavailable_software",
+        "direct_rendering_display_compositor": "disabled_off_ok",
+        "gpu_compositing": "disabled_software",
+        "multiple_raster_threads": "enabled_on",
+        "opengl": "disabled_off",
+        "rasterization": "disabled_software",
+        "raw_draw": "disabled_off_ok",
+        "skia_graphite": "disabled_off",
+        "trees_in_viz": "disabled_off",
+        "video_decode": "disabled_software",
+        "video_encode": "disabled_software",
+        "vulkan": "disabled_off",
+        "webgl": "unavailable_software",
+        "webgl2": "unavailable_software",
+        "webgpu": "disabled_off",
+        "webnn": "unavailable_software"
+      },
+      "samples": [
+        {
+          "samples": 121,
+          "frameHz": 59.999008280854866,
+          "rafP50": 16.69999999999891,
+          "rafP95": 16.800000000000182,
+          "drawP50": 0.6000000000931323,
+          "drawP95": 1.1000000000931323,
+          "drawMax": 13.099999999627471,
+          "rafMax": 16.80000000000109,
+          "af321Mode": "2d",
+          "hasGL": false,
+          "glCalls": {},
+          "contexts": {
+            "1": {
+              "kind": "webgl",
+              "id": null,
+              "width": 2,
+              "height": 2,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          },
+          "glLifetime": {},
+          "wolfCanvasDraws": 2928,
+          "wolfFrameMax": 31,
+          "wolfAtlas": {
+            "idle": [
+              960,
+              480
+            ],
+            "walk": [
+              1920,
+              960
+            ]
+          }
+        },
+        {
+          "samples": 121,
+          "frameHz": 60.00198353664583,
+          "rafP50": 16.69999999999891,
+          "rafP95": 16.80000000000109,
+          "drawP50": 0.599999999627471,
+          "drawP95": 1,
+          "drawMax": 2.5,
+          "rafMax": 16.80000000000109,
+          "af321Mode": "2d",
+          "hasGL": false,
+          "glCalls": {},
+          "contexts": {
+            "1": {
+              "kind": "webgl",
+              "id": null,
+              "width": 2,
+              "height": 2,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          },
+          "glLifetime": {},
+          "wolfCanvasDraws": 2928,
+          "wolfFrameMax": 31,
+          "wolfAtlas": {
+            "idle": [
+              960,
+              480
+            ],
+            "walk": [
+              1920,
+              960
+            ]
+          }
+        },
+        {
+          "samples": 118,
+          "frameHz": 59,
+          "rafP50": 16.69999999999891,
+          "rafP95": 16.799999999999272,
+          "drawP50": 0.7000000001862645,
+          "drawP95": 1.5,
+          "drawMax": 3.3999999999068677,
+          "rafMax": 33.30000000000109,
+          "af321Mode": "2d",
+          "hasGL": false,
+          "glCalls": {},
+          "contexts": {
+            "1": {
+              "kind": "webgl",
+              "id": null,
+              "width": 2,
+              "height": 2,
+              "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+            }
+          },
+          "glLifetime": {},
+          "wolfCanvasDraws": 2856,
+          "wolfFrameMax": 31,
+          "wolfAtlas": {
+            "idle": [
+              960,
+              480
+            ],
+            "walk": [
+              1920,
+              960
+            ]
+          }
+        }
+      ],
+      "mixedDefaultDiagnostic": {
+        "samples": 11,
+        "frameHz": 6.947953511874681,
+        "rafP50": 133.3000000000011,
+        "rafP95": 216.60000000000036,
+        "drawP50": 1.6000000000931323,
+        "drawP95": 18.600000000093132,
+        "drawMax": 18.600000000093132,
+        "rafMax": 216.60000000000036,
+        "af321Mode": "2d",
+        "hasGL": false,
+        "glCalls": {},
+        "contexts": {
+          "1": {
+            "kind": "webgl",
+            "id": null,
+            "width": 2,
+            "height": 2,
+            "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)"
+          }
+        },
+        "glLifetime": {}
+      },
+      "atlasLoad": {
+        "idle": {
+          "loadMs": 136.29999999981374,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 360076
+        },
+        "walk": {
+          "loadMs": 136.3000000002794,
+          "width": 1920,
+          "height": 960,
+          "base64Chars": 594312
+        },
+        "attack": {
+          "loadMs": 134.40000000037253,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 361976
+        },
+        "hurt": {
+          "loadMs": 133,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 370588
+        },
+        "death": {
+          "loadMs": 131.70000000018626,
+          "width": 320,
+          "height": 160,
+          "base64Chars": 38976
+        },
+        "skill": {
+          "loadMs": 131.60000000009313,
+          "width": 960,
+          "height": 480,
+          "base64Chars": 434360
+        }
+      },
+      "errors": [],
+      "screenSHA": "215935ab601c5e1af98d5ecddc0f6768c69c1e60f675487aed63fe304918fe40"
+    }
+  ]
+}
