@@ -1,0 +1,50 @@
+{
+  "sha": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "rows": 432,
+  "cases": {
+    "740-ally-0": {
+      "portalDamageTotal": 12507,
+      "sharedHpLostFromFirstTick": 12507,
+      "portalHitEmissions": 25,
+      "maxSimultaneousEmission": 2,
+      "paintedGlyphEventsAllTicks": 336,
+      "maxVisibleNumbers": 5,
+      "minGlyphTop": 60,
+      "overlaps": [],
+      "clipped": []
+    },
+    "740-enemy-0": {
+      "portalDamageTotal": 12507,
+      "sharedHpLostFromFirstTick": 12507,
+      "portalHitEmissions": 25,
+      "maxSimultaneousEmission": 2,
+      "paintedGlyphEventsAllTicks": 336,
+      "maxVisibleNumbers": 5,
+      "minGlyphTop": 60,
+      "overlaps": [],
+      "clipped": []
+    },
+    "800-ally-0": {
+      "portalDamageTotal": 12507,
+      "sharedHpLostFromFirstTick": 12507,
+      "portalHitEmissions": 25,
+      "maxSimultaneousEmission": 2,
+      "paintedGlyphEventsAllTicks": 336,
+      "maxVisibleNumbers": 5,
+      "minGlyphTop": 60,
+      "overlaps": [],
+      "clipped": []
+    },
+    "800-enemy-0": {
+      "portalDamageTotal": 12507,
+      "sharedHpLostFromFirstTick": 12507,
+      "portalHitEmissions": 25,
+      "maxSimultaneousEmission": 2,
+      "paintedGlyphEventsAllTicks": 336,
+      "maxVisibleNumbers": 5,
+      "minGlyphTop": 60,
+      "overlaps": [],
+      "clipped": []
+    }
+  }
+}
