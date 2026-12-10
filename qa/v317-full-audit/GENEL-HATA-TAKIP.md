@@ -178,3 +178,8 @@ Kaynak kimlik sırası M numarası değildir. Her satır tüm bireysel kabul ko�
 - [ ] `afn_toprak_yarici`
 - [ ] `afn_zincir_kiran`
 - [ ] `mage`
+
+### A09 Kırık Kuklacı simgesi — paylaşılan geliştirme faz 19
+
+- Kaynak `6e26ac4cc279ac200da13fb597947418659ec1ca`; oynanabilir HTML SHA256 `b837987d6893b283f7c65cd35db5b783bed51216c685c0e4f23e2e18c54c7c52`. 740/800 kontrollü gerçek oyun 10 eş / 860 aynı mekanik adım. Gerçek çekiş işareti onaylı hedefte; iptal, boşa çıkma ve yakın başka hedef kontrollerinde hatalı 232 kare → 0. En uzak sapma 42,336 → 0 CSS px. Mevcut görsel atlas, ip, hareket, HP, kupa ve kayıt kuralları değişmedi. Uygulama paket kaydı yerelde test edildi, canlı hat değildir.
+- Tam bu adayda 740×360 Delüks: eski açık sandık görseli, 3 kart, tek +350, sonraki yuva ve açılan kayıt korundu. [Oynanabilir özel ZIP](https://drive.google.com/file/d/1O-AREcDGCS7aFI7RRud0OnN-TUYiPpx9/view) · [Önceki birebir sürüm](https://drive.google.com/file/d/1n0jF9caak6ywnIQH61vzSzlLIY_qEEFN/view) · [Test kanıtı](https://drive.google.com/file/d/1Dc5pfP1t6ceagcoj_2931SWrg_OTM3yX/view). Bu bir A09 çizim kabulü, fiziksel cihaz/WebGL onayı veya yayın değildir.
