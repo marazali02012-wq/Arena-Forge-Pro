@@ -1,0 +1,39 @@
+{
+  "current_sha": "3e2aed20a61e7880b29fc126fbcddd3564f0d23cc95be18b99d441dfc7fb749c",
+  "archive_sha": "c7c6e862f2682aeba4aa3af5a36a62b110304b0b6ec81ada094807b65741f001",
+  "current_archive_mapping": "A15=M26 (not M18), 27+27 source keys; stock phase 0/10/15/26",
+  "stock_visual_sha": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "reused_stock_cases": 48,
+  "reused_stock_ticks": 4104,
+  "special_stock_sha": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "special_test_alt_sha": "1c39142d26e27f4fc55ad49c5ef78831a30cbcae2182e794c04899254aefaee1",
+  "old_retime_mechanics_same_ticks": 720,
+  "old_special_wrist_proxies": [
+    {
+      "case": "740-ally-L1-special",
+      "hp_step": 56,
+      "stock_wrist_y_to_lane_css": 28.489,
+      "alt_wrist_y_to_lane_css": 24.493
+    },
+    {
+      "case": "740-enemy-L1-special",
+      "hp_step": 56,
+      "stock_wrist_y_to_lane_css": 28.364,
+      "alt_wrist_y_to_lane_css": 24.27
+    },
+    {
+      "case": "800-ally-L1-special",
+      "hp_step": 56,
+      "stock_wrist_y_to_lane_css": 28.489,
+      "alt_wrist_y_to_lane_css": 24.493
+    },
+    {
+      "case": "800-enemy-L1-special",
+      "hp_step": 56,
+      "stock_wrist_y_to_lane_css": 28.364,
+      "alt_wrist_y_to_lane_css": 24.27
+    }
+  ],
+  "g14_boss_only_sha": "7af3d6b6c7827cdc376848c60d96088a0bda6966a728d968ac4a11a02f37af4b",
+  "fresh_gameplay": false
+}

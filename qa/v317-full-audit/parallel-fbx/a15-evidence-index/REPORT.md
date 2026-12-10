@@ -1,0 +1,9 @@
+# A15 Taş Devi — kaynak ve önceki kanıtları ayıran denetim
+
+Yeni tarayıcı, yeni çizim ya da oyun yaması yok. A15 öncelik sırası, M sırasıyla aynı değildir: Taş Devi A15/FBX M26, M18 ise arşivde buz çalışmasıdır. Exact 3e2aed20… adayı 27 kaynak normal ve 27 slam anahtarını taşır; normal zaman ekseni [-1,+1] olarak normalize edilir, diğer sütunlar aynıdır. M26 ham Yeti.fbx kaynağı ve retarget zinciri önceki kayıt, bu çalışmada yeniden FBX içe aktarılmadı.
+
+G14 çift gölge koruması yalnız boss koşullarına girer. G14 ekranları boss.ancient_giant içindir, aynı isimli ağır minyon A15 için gölge ya da ayak kabulü değildir. A15'in yürüyüşten duruşa özel ayak yerleşimi hâlâ kaynakta var; süre 0.28 sn ve gecikmiş render bir adımda en çok 32 ms ilerler. Bu statik kodun varlığı güncel fiziksel 30 FPS/temas testi değildir.
+
+V320 stok, Görsel ajanı: 48 yerel vaka, iki ebat, iki takım, üç koridorda yürüyüş/normal/özel/mezar. 39 normal/30 özel hasar ve ölümde mezar izlendi. Çizim tabanı/koridor farkı 0, bu gerçek ayak ucunun alfa veya taban kilidi ölçümü değil. Ayrı deney (g06-a15-alt adı, mevcut G06 Okçu ile karışmasın) ikişer yön/ebatta merkezde vuruş iptali dahil 8×90 adımda mekanik eşit; HP 56. adım. Kayıtlı sağ bilek, o karede stok 28.364–28.489 CSS px yüksekte, deney 24.270–24.493 CSS px yüksekte. Bilek konumu kaya yumruğunun alt alfa çizgisi değildir; deney vuruş zamanlamasının veya yeni çizimin tam kabulü olmadı. Güncel aday [0,10,15,26] stok fazı taşır, denemenin [0,10,20,26] değerini içermiyor. Deney otomatik alınmadı.
+
+Aynı izleri tekrar çalıştırmak için gerek yok. Gözden kaçan ve kanıtla yeni bir kusur olarak ayrıştırılmış A15 yaması bulunmadı. Yürüyüş→ağırlık aktarımı→durma/hit geçişinde her ayağın görünür taban noktası/kayması ve WebGL/fiziksel cihaz ayrı kabul olur; arşivde 0 çizim tabanı ölçümünü bu işlerin yerine kullanma.
