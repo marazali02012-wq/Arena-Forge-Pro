@@ -10,3 +10,11 @@
 - Yalnız mevcut yerel çekim fonksiyonu ayrıştırıldı ve geçerli host snapshot saati işlenince peer için çağrıldı. Oyun dengesi, hasar, enerji, cooldown, rakip bot el işlemleri, kimlik, sonuç ve ödül değişmedi. İki ankraj birebir tekil; ters diff exact. İzole çıktı `205362b2842ffef77a902a3356b0f8d413528ff30bb37c373d4b4268ed7e1ddc`; ana çalışma dalına birleştirme yok. Geri dönüş: yamayı uygulama.
 
 Tekrar: `python apply-v320-peer-hand.py v320.html v320-peer-hand.html`. Ardından `bash run-hands.sh red 585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777 v320.html` ve `bash run-hands.sh green 205362b2842ffef77a902a3356b0f8d413528ff30bb37c373d4b4268ed7e1ddc v320-peer-hand.html`. Yerel sunucu klasörü AFP_SYSTEMS_SERVER ile seçilebilir. Kısa runner ekran yakalamaz, oyun Canvas ve kart tıklaması gerçek. Tam kabul için yeni adayda doğal maç + iki sonuç/makbuz + yeniden açılış ve henüz açık 2v2/canlı/fiziksel testler gerekli.
+
+## İzole adayda tam yerel maç ve iki soğuk açılış
+
+- Aynı SHA `205362b2842ffef77a902a3356b0f8d413528ff30bb37c373d4b4268ed7e1ddc` ile, Karanlık Geçit, iki bağımsız tarayıcı profili ve yine gerçek yerel WebSocket. Sonuç yolunu bloke etmemesi için ekran görüntüleri bu koşuda devre dışı. Bu test görsel kabul değildir.
+- 71,86 sn, **portal** düşüşü: iki istemci koltuk 1'i aynı kazanan olarak kaydetti. Başlangıç 100/100 kupa ve 250/250 kredi; sonuç 125/80 kupa, 650/375 kredi. Zafer bir kez, mağlubiyet bir kez; her oturumda aynı maç için **bir** makbuz. Soket sunucusunun yerel taklit-ödül adaptörü tek RPC çağrısı kaydetti; bu PostgreSQL/gerçek Supabase testi değildir.
+- İki koltuk 14/16 gerçek kart harcaması (13/15 yeni çekim), en çok 13 birim, sıfır sayfa istisnası. Her profil iki kez yeniden yüklendi; dört yeniden açılışta makbuz/kupa/kredi/geçmiş ve zafer-mağlubiyet sayacı birebir korunuyor.
+- [Sonuç ve yeniden açılış](V320-KARANLIK-SOGLUK.json), [çekim ölçümleri](V320-KARANLIK-METRIK.json), [yerel sunucu](V320-KARANLIK-SUNUCU.txt). Önceki RED kayıtları korunuyor. Yayın, ana dal ve diğer ajanların çalışması değişmedi. Diğer 8 modun bu tam adayda doğal regresyonu, gerçek 2v2, canlı ödül/sohbet ve fiziksel cihaz açık.
+- Tekrar: önceki bölümdeki exact aday üretiminden sonra `bash run-full-fixed.sh /tam/yol/v320-peer-hand.html`.
