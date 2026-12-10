@@ -1,0 +1,17 @@
+{
+  "source_sha": "6126d7f6fd8ab65e4aff34c9d8a9db792c734f34588bd4aac4bf7c7dde8af930",
+  "stock_atlas_18_sha": "a6a40f45abf3344512c1c9fb5d97681e60eaf9cbff596bc79970617d88f0c436",
+  "field_created": 0,
+  "observed": [
+    {
+      "k": "sheetfx",
+      "lane": 1,
+      "x0": 0.55,
+      "x1": 0.55,
+      "life": 1,
+      "a": 18,
+      "b": 0
+    }
+  ],
+  "scope": "source attribution only; screenshot and real field/mark trace recorded separately"
+}

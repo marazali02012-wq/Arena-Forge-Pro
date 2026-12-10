@@ -1,0 +1,22 @@
+/* Read-only source attribution for the observed purple flash in the real pre-depart capture. Exact source with minimal mocked game units, not a visual renderer. */
+const fs=require('node:fs'),a=require('node:assert/strict'),crypto=require('node:crypto');
+const raw=fs.readFileSync(process.argv[2]); const s=raw.toString('utf8');
+a.equal(crypto.createHash('sha256').update(raw).digest('hex'),'6126d7f6fd8ab65e4aff34c9d8a9db792c734f34588bd4aac4bf7c7dde8af930');
+const tag="afn_kirik_saat_efendisi:", mapRoot=s.indexOf('const AFP298_MAP'), at=s.indexOf(tag,mapRoot)+tag.length;
+const atlas=eval(s.slice(at,s.indexOf(']',at)+1));
+a.deepEqual(atlas,[{s:18,an:'center',at:'tgt',when:'impact',w:1.4,life:1}]);
+const AFP298_MAP={afn_kirik_saat_efendisi:atlas};
+const b=s.indexOf('function afp298Emit(u, c, when) {'), e=s.indexOf('\nAF285_VFX.sheetfx',b);
+const c=s.indexOf('AF285_DEFS.afn_kirik_saat_efendisi={'); const start=s.indexOf('{',c), end=s.indexOf('\n};',start)+2;
+a(b>=0&&e>b&&start>=0&&end>start);
+const invoke=eval('('+s.slice(b,e).trim()+')'), def=eval('('+s.slice(start,end)+')');
+const u={heroType:'afn_kirik_saat_efendisi',team:'ally',lane:1,x:.4}, t={lane:2,x:.55,hp:3000,team:'enemy'}, form={t,x:.55,lane:1,data:{launchX:.4}};
+const AF285_CLOCKS=[]; const af285ValidTarget=(u,v)=>v.hp>0&&u.lane===v.lane; const afp298Img=()=>true;
+const observed=[];const af285Emit=(k,u,o)=>{observed.push({k,...o});return o;};
+def.impact(u,form);
+a.deepEqual(AF285_CLOCKS,[]);
+invoke(u,form,'impact');
+a.deepEqual(observed,[{k:'sheetfx',lane:1,x0:.55,x1:.55,life:1,a:18,b:0}]);
+const packaged=JSON.parse(s.slice(s.indexOf('const AFP298_SHEETS = ')+22,s.indexOf('];',s.indexOf('const AFP298_SHEETS = '))+1));
+const atlasBytes=Buffer.from(packaged[18].split(',')[1],'base64');
+console.log(JSON.stringify({source_sha:crypto.createHash('sha256').update(raw).digest('hex'),stock_atlas_18_sha:crypto.createHash('sha256').update(atlasBytes).digest('hex'),field_created:AF285_CLOCKS.length,observed,scope:'source attribution only; screenshot and real field/mark trace recorded separately'},null,2));

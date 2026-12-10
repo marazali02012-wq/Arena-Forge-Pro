@@ -1,0 +1,740 @@
+{
+  "sha": "6126d7f6fd8ab65e4aff34c9d8a9db792c734f34588bd4aac4bf7c7dde8af930",
+  "archived_keys": 40,
+  "cases": 60,
+  "ticks": 9300,
+  "result": {
+    "740-ally-0-positive": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 210,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-ally-0-pre-depart": {
+      "field_draws": 0,
+      "marked_uids": [],
+      "target_mark_draws": 0,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-ally-0-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        703
+      ],
+      "target_mark_draws": 105,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-ally-0-post-depart": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 121,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-ally-0-post-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 106,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-ally-1-positive": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 210,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-ally-1-pre-depart": {
+      "field_draws": 0,
+      "marked_uids": [],
+      "target_mark_draws": 0,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-ally-1-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        703
+      ],
+      "target_mark_draws": 105,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-ally-1-post-depart": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 121,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-ally-1-post-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 106,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-ally-2-positive": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 210,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-ally-2-pre-depart": {
+      "field_draws": 0,
+      "marked_uids": [],
+      "target_mark_draws": 0,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-ally-2-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        703
+      ],
+      "target_mark_draws": 105,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-ally-2-post-depart": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 121,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-ally-2-post-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 106,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-enemy-0-positive": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 210,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-enemy-0-pre-depart": {
+      "field_draws": 0,
+      "marked_uids": [],
+      "target_mark_draws": 0,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-enemy-0-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        703
+      ],
+      "target_mark_draws": 105,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-enemy-0-post-depart": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 121,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-enemy-0-post-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 106,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-enemy-1-positive": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 210,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-enemy-1-pre-depart": {
+      "field_draws": 0,
+      "marked_uids": [],
+      "target_mark_draws": 0,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-enemy-1-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        703
+      ],
+      "target_mark_draws": 105,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-enemy-1-post-depart": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 121,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-enemy-1-post-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 106,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-enemy-2-positive": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 210,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-enemy-2-pre-depart": {
+      "field_draws": 0,
+      "marked_uids": [],
+      "target_mark_draws": 0,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-enemy-2-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        703
+      ],
+      "target_mark_draws": 105,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-enemy-2-post-depart": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 121,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "740-enemy-2-post-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 106,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-ally-0-positive": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 210,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-ally-0-pre-depart": {
+      "field_draws": 0,
+      "marked_uids": [],
+      "target_mark_draws": 0,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-ally-0-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        703
+      ],
+      "target_mark_draws": 105,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-ally-0-post-depart": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 121,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-ally-0-post-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 106,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-ally-1-positive": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 210,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-ally-1-pre-depart": {
+      "field_draws": 0,
+      "marked_uids": [],
+      "target_mark_draws": 0,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-ally-1-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        703
+      ],
+      "target_mark_draws": 105,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-ally-1-post-depart": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 121,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-ally-1-post-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 106,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-ally-2-positive": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 210,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-ally-2-pre-depart": {
+      "field_draws": 0,
+      "marked_uids": [],
+      "target_mark_draws": 0,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-ally-2-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        703
+      ],
+      "target_mark_draws": 105,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-ally-2-post-depart": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 121,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-ally-2-post-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 106,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-enemy-0-positive": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 210,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-enemy-0-pre-depart": {
+      "field_draws": 0,
+      "marked_uids": [],
+      "target_mark_draws": 0,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-enemy-0-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        703
+      ],
+      "target_mark_draws": 105,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-enemy-0-post-depart": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 121,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-enemy-0-post-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 106,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-enemy-1-positive": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 210,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-enemy-1-pre-depart": {
+      "field_draws": 0,
+      "marked_uids": [],
+      "target_mark_draws": 0,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-enemy-1-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        703
+      ],
+      "target_mark_draws": 105,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-enemy-1-post-depart": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 121,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-enemy-1-post-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 106,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-enemy-2-positive": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 210,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-enemy-2-pre-depart": {
+      "field_draws": 0,
+      "marked_uids": [],
+      "target_mark_draws": 0,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-enemy-2-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        703
+      ],
+      "target_mark_draws": 105,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-enemy-2-post-depart": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 121,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    },
+    "800-enemy-2-post-immune": {
+      "field_draws": 104,
+      "marked_uids": [
+        702,
+        703
+      ],
+      "target_mark_draws": 106,
+      "hand_frames": 12,
+      "hand_key_range": [
+        0,
+        38
+      ]
+    }
+  }
+}
