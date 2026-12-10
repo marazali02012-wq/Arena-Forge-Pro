@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Arena Forge Pro / recovery development shared playable. Not an app release.
 
-Phase 25: ten verified patches (G01, G12v2, peer hand draw, G18, G10 Gold,
+Phase 26: ten verified patches (G01, G12v2, peer hand draw, G18, G10 Gold,
 A08, A09, Q08, A07, A12), supplied A01 V2, then overlapping gold-dome opacity and G06 Frozen Arrow receiver compatibility; restore the pre-Q04 chest reveal, then suppress the redundant living Kule boss shadow, then A02 root-vine target a scoped A01 transition bridge, reward overlay disposal, and bind the A09 puppet glyph to its actual live pull target only, then correct chest-guide wording after an eligible defeat.
 Exact original V320 can be restored from its verified owner-only ZIP. The
-current playable is available to the owner as Arena_Forge_Pro_Gelistirme_Odul_Kaydi.zip.
+current playable is available to the owner as Arena_Forge_Pro_Gelistirme_Deste.zip.
 Neither complete game nor proprietary art is published here. Run with Python 3.11+ and zstd installed:
   python build_current.py exact-v320.html index.html Arena_Forge_Pro_A01_V2_Rebuild.zst
   python build_current.py exact-v320.html rollback-ten.html --ten
@@ -22,6 +22,7 @@ Neither complete game nor proprietary art is published here. Run with Python 3.1
   python build_current.py exact-v320.html rollback-a10.html Arena_Forge_Pro_A01_V2_Rebuild.zst --a10-rollback
   python build_current.py exact-v320.html rollback-new.html Arena_Forge_Pro_A01_V2_Rebuild.zst --replay-scope-rollback
   python build_current.py exact-v320.html rollback-reward-save.html Arena_Forge_Pro_A01_V2_Rebuild.zst --weekly-save-rollback
+  python build_current.py exact-v320.html rollback-deck-release.html Arena_Forge_Pro_A01_V2_Rebuild.zst --deck-release-rollback
 """
 import base64
 import hashlib
@@ -68,8 +69,10 @@ A10='3e2aed20a61e7880b29fc126fbcddd3564f0d23cc95be18b99d441dfc7fb749c'
 A10_BYTES=86452178
 REPLAY='9d635e082656b0492e4b5ce394fe8e695b53ae11c01520406441d3d647fee666'
 REPLAY_BYTES=86452235
-CURRENT='3431e70d77d682509dd8bb276f784a2d243b0be80d29bb82c6e909ff7d6e5b63'
-CURRENT_BYTES=86452388
+WEEKLY_ACH='3431e70d77d682509dd8bb276f784a2d243b0be80d29bb82c6e909ff7d6e5b63'
+WEEKLY_ACH_BYTES=86452388
+CURRENT='a371fe8b3441e6c64cf68823df2ab179a1d80e7a20766c500293b1cb0599abb8'
+CURRENT_BYTES=86452625
 A09_ROLLBACK_ZIP_SHA='620cc595dc506159ddc1855119f9d7b2519b903237d64ceddbc876486058242e'
 Q08_TEXT_ROLLBACK_ZIP_SHA='d670fb81c5450222eb12ee819aaaa60e094bb1b9f97c50e9352eeae17d2edc82'
 CLEANUP_PATCH=tuple(tuple(x.encode() for x in p) for p in [["  const old=document.getElementById('chestRevealBackdrop');if(old)old.remove();try{af274Beep","  const old=document.getElementById('chestRevealBackdrop');if(old){if(typeof old.afpDismissReveal==='function')old.afpDismissReveal();else old.remove();}try{af274Beep"],["  panel.querySelector('.chestRevealClose').addEventListener('click',close);","  backdrop.afpDismissReveal=close;\n  panel.querySelector('.chestRevealClose').addEventListener('click',close);"]])
@@ -147,7 +150,8 @@ KOLOSUS_M01_ROLLBACK_ZIP_SHA='d8c9763c66466f2906f57372e6e09b25856a6867ef542b7a42
 A10_ROLLBACK_ZIP_SHA='d5341ae69031d96996402cbacfdd151910fe7adf5e00de9dadd5ffae4aaee9dc'
 PHASE24_ROLLBACK_ZIP_SHA='e720add78694224881945b23624bf97f5d6fef5dcf8d5c7c42e5f2c695bed14a'
 WEEKLY_ACH_ROLLBACK_ZIP_SHA='7551edaf59cd19b3ee0708e45d508f62cbee3e5d2a884ed4f308511e6da1f7af'
-PRIVATE_ZIP_SHA='2a03190c74ec44ef8a413b3dfd16c20b0417f51f657f0f5feaaf5182f7b89a84'
+DECK_RELEASE_ROLLBACK_ZIP_SHA='2a03190c74ec44ef8a413b3dfd16c20b0417f51f657f0f5feaaf5182f7b89a84'
+PRIVATE_ZIP_SHA='e1b4e26ce71d51cc815463af8da255b15fecc174ea4f49b1c8c86ef6aa7e7566'
 Q08_TEXT_OLD=r"Portalı yıktın, ilk zaferin! İlk sandığın hazır: SANDIKLAR\'a gir ve aç.".encode()
 Q08_TEXT_NEW=r"Sandığını açmak için SANDIKLAR\'a gir.".encode()
 
@@ -193,6 +197,14 @@ PHASE24_PATCH=[(b'||!af36IsCustom(af36Run.lastMode)||playing)return;', b'||!(af3
 
 WEEKLY_ACH_PATCH=[(b"  p.ach.claimed.push(id);profile.credits=Math.min(999999,(+profile.credits||0)+a.r);const ok=saveProfile();if(ok===false)return '\xc3\x96d\xc3\xbcl uyguland\xc4\xb1 ama kay\xc4\xb1t do\xc4\x9frulanamad\xc4\xb1.';return '';}", b"  const beforeCredits=profile.credits;p.ach.claimed.push(id);profile.credits=Math.min(999999,(+beforeCredits||0)+a.r);const ok=saveProfile();if(ok===false){p.ach.claimed.pop();profile.credits=beforeCredits;return '\xc3\x96d\xc3\xbcl kaydedilemedi. Tekrar dene.';}return '';}"), (b"  p.weekly.claimed.push(id);profile.credits=Math.min(999999,(+profile.credits||0)+q.r);const ok=saveProfile();if(ok===false)return '\xc3\x96d\xc3\xbcl uyguland\xc4\xb1 ama kay\xc4\xb1t do\xc4\x9frulanamad\xc4\xb1.';return '';}", b"  const beforeCredits=profile.credits;p.weekly.claimed.push(id);profile.credits=Math.min(999999,(+beforeCredits||0)+q.r);const ok=saveProfile();if(ok===false){p.weekly.claimed.pop();profile.credits=beforeCredits;return '\xc3\x96d\xc3\xbcl kaydedilemedi. Tekrar dene.';}return '';}")]
 
+OLD_CLOSE=b"  const close=()=>{saveCurrentPreset();wrap.remove();};"
+NEW_CLOSE=b"  const afDeckRelease=()=>{afDeckDocOff();if(window.__af333DeckRender===renderAll)window.__af333DeckRender=null;};\n  const close=()=>{saveCurrentPreset();afDeckRelease();wrap.remove();};"
+OLD_LAUNCH=b"af329SetDiff(ds?ds.value:'normal');saveCurrentPreset();wrap.remove();"
+NEW_LAUNCH=b"af329SetDiff(ds?ds.value:'normal');saveCurrentPreset();afDeckRelease();wrap.remove();"
+OLD_OBSERVER=b"new MutationObserver(()=>{const s=$('hmdDeckSlots');if(s&&s!==deckHooked)hookDeck();}).observe(document.body,{childList:true,subtree:true});"
+NEW_OBSERVER=b"new MutationObserver(()=>{const s=$('hmdDeckSlots');if(s&&s!==deckHooked)hookDeck();else if(!s&&deckHooked){deckObs.disconnect();clearTimeout(deckT);deckT=0;deckHooked=null;}}).observe(document.body,{childList:true,subtree:true});"
+DECK_RELEASE_PATCH=[(OLD_CLOSE,NEW_CLOSE),(OLD_LAUNCH,NEW_LAUNCH),(OLD_OBSERVER,NEW_OBSERVER)]
+
 def digest(path):
     with path.open('rb') as file:
         return hashlib.file_digest(file,'sha256').hexdigest()
@@ -204,12 +216,12 @@ def apply(base,delta,target,pinned):
         raise ValueError('Reconstructed HTML SHA256 mismatch')
 
 def main():
-    if not (len(sys.argv)==4 or len(sys.argv)==5 and sys.argv[4] in ('--a01-rollback','--gold-rollback','--chest-rollback','--shadow-rollback','--a02-rollback','--bridge-rollback','--cleanup-rollback','--a09-rollback','--q08-text-rollback','--colossus-shadow-rollback','--colossus-m01-rollback','--a10-rollback','--replay-scope-rollback','--weekly-save-rollback') and sys.argv[3]!='--ten'):
+    if not (len(sys.argv)==4 or len(sys.argv)==5 and sys.argv[4] in ('--a01-rollback','--gold-rollback','--chest-rollback','--shadow-rollback','--a02-rollback','--bridge-rollback','--cleanup-rollback','--a09-rollback','--q08-text-rollback','--colossus-shadow-rollback','--colossus-m01-rollback','--a10-rollback','--replay-scope-rollback','--weekly-save-rollback','--deck-release-rollback') and sys.argv[3]!='--ten'):
         sys.exit(__doc__)
     base,output=[pathlib.Path(x).resolve() for x in sys.argv[1:3]]
     a01=sys.argv[3]
     roll=sys.argv[4] if len(sys.argv)==5 else ''
-    target,expected_size=(TEN,TEN_BYTES) if a01=='--ten' else (A01,A01_BYTES) if roll=='--a01-rollback' else (GOLD,GOLD_BYTES) if roll=='--gold-rollback' else (ARROWS,ARROWS_BYTES) if roll=='--chest-rollback' else (CHEST,CHEST_BYTES) if roll=='--shadow-rollback' else (SHADOW,SHADOW_BYTES) if roll=='--a02-rollback' else (A02,A02_BYTES) if roll=='--bridge-rollback' else (BRIDGE,BRIDGE_BYTES) if roll=='--cleanup-rollback' else (CLEANUP,CLEANUP_BYTES) if roll=='--a09-rollback' else (PUPPET,PUPPET_BYTES) if roll=='--q08-text-rollback' else (Q08_TEXT,Q08_TEXT_BYTES) if roll=='--colossus-shadow-rollback' else (KOLOSUS_SHADOW,KOLOSUS_SHADOW_BYTES) if roll=='--colossus-m01-rollback' else (KOLOSUS_M01,KOLOSUS_M01_BYTES) if roll=='--a10-rollback' else (A10,A10_BYTES) if roll=='--replay-scope-rollback' else (REPLAY,REPLAY_BYTES) if roll=='--weekly-save-rollback' else (CURRENT,CURRENT_BYTES)
+    target,expected_size=(TEN,TEN_BYTES) if a01=='--ten' else (A01,A01_BYTES) if roll=='--a01-rollback' else (GOLD,GOLD_BYTES) if roll=='--gold-rollback' else (ARROWS,ARROWS_BYTES) if roll=='--chest-rollback' else (CHEST,CHEST_BYTES) if roll=='--shadow-rollback' else (SHADOW,SHADOW_BYTES) if roll=='--a02-rollback' else (A02,A02_BYTES) if roll=='--bridge-rollback' else (BRIDGE,BRIDGE_BYTES) if roll=='--cleanup-rollback' else (CLEANUP,CLEANUP_BYTES) if roll=='--a09-rollback' else (PUPPET,PUPPET_BYTES) if roll=='--q08-text-rollback' else (Q08_TEXT,Q08_TEXT_BYTES) if roll=='--colossus-shadow-rollback' else (KOLOSUS_SHADOW,KOLOSUS_SHADOW_BYTES) if roll=='--colossus-m01-rollback' else (KOLOSUS_M01,KOLOSUS_M01_BYTES) if roll=='--a10-rollback' else (A10,A10_BYTES) if roll=='--replay-scope-rollback' else (REPLAY,REPLAY_BYTES) if roll=='--weekly-save-rollback' else (WEEKLY_ACH,WEEKLY_ACH_BYTES) if roll=='--deck-release-rollback' else (CURRENT,CURRENT_BYTES)
     if digest(base)!=STOCK:
         raise ValueError('Wrong exact V320 input')
     with tempfile.TemporaryDirectory(prefix='arena-recovery-') as tmp:
@@ -404,7 +416,7 @@ def main():
                                                                 built.write_bytes(edited)
                                                                 if digest(built)!=REPLAY:
                                                                     raise ValueError('Unexpected exact replay base')
-                                                                if not roll:
+                                                                if roll!='--weekly-save-rollback':
                                                                     saved=edited
                                                                     for before,after in WEEKLY_ACH_PATCH:
                                                                         if saved.count(before)!=1 or after in saved:
@@ -419,6 +431,23 @@ def main():
                                                                         raise ValueError('Reward save reverse integrity mismatch')
                                                                     built=root/'phase25.html'
                                                                     built.write_bytes(saved)
+                                                                    if digest(built)!=WEEKLY_ACH:
+                                                                        raise ValueError('Unexpected exact weekly base')
+                                                                    if not roll:
+                                                                        clean=saved
+                                                                        for before,after in DECK_RELEASE_PATCH:
+                                                                            if clean.count(before)!=1 or after in clean:
+                                                                                raise ValueError('Deck release anchor changed')
+                                                                            clean=clean.replace(before,after,1)
+                                                                        prior=clean
+                                                                        for before,after in reversed(DECK_RELEASE_PATCH):
+                                                                            if prior.count(after)!=1:
+                                                                                raise ValueError('Deck release reverse anchor changed')
+                                                                            prior=prior.replace(after,before,1)
+                                                                        if prior!=saved:
+                                                                            raise ValueError('Deck release reverse integrity mismatch')
+                                                                        built=root/'phase26.html'
+                                                                        built.write_bytes(clean)
         if digest(built)!=target or built.stat().st_size!=expected_size:
             raise ValueError('Canonical output integrity mismatch')
         with built.open('rb') as source,output.open('xb') as sink:
@@ -552,3 +581,12 @@ if __name__=='__main__':
 # 9d635 4 logic cases pass; not a repeated native test on combined bytes.
 # QA 6ca68c795181034ee8fb685e14d9c9b80a3ee923 / 70b61d6fd02a04f6ac8508d7be8ff8707daa4b2c.
 # Does not change other rewards or claim live save coverage.
+
+# Phase 26: close/launch detaches the retired Deck overlay's pointer hooks and
+# render owner; an absent slot grid disconnects its observer and clears its
+# pending timeout. No card, art, timing, combat, save or economy edit.
+# Exact 740/800 stock and candidate guest actions: two-card drag swaps,
+# close/reopen saves, normal launch, real lane card drop and actual support
+# cast with cooldown, 12 slot IDs/order/asset widths and profile equal.
+# Native exact trace SHA 546c85456e6c24cf9653e36111bee636e4dda790b7083a8aaa9b43bf9370dc98.
+# 740 independent cleanup-retention 4/4 scoped only; not phone FPS/RAM.
