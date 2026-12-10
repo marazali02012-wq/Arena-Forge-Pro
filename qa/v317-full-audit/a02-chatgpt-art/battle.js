@@ -30,6 +30,8 @@ window.a02Battle = (() => {
       af285ResetBattleEffects();
       fallenUnits = []; shots = []; af323Shots = []; af323Resolved = []; combatTexts = [];
       AFX.clear();
+      // Match commander passives between the two independently opened clients.
+      if (af332B?.ally && af332B?.enemy) af332B.ally.hero = af332B.enemy.hero = 'valen';
       af330State = 0x316;
       let seed = 813;
       Math.random = () => ((seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296);

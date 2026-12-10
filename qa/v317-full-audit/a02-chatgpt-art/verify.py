@@ -60,16 +60,25 @@ with sync_playwright() as pw:
                         page.wait_for_function("a02Battle.render()?.state === 'idle' && a02Battle.render()?.top > 0")
                     rows = []
                     seen = set()
-                    for _ in range(400):
-                        row = page.evaluate('a02Battle.step()')
-                        rows.append(row)
-                        state = row['pose']['state'] if row['pose'] else None
-                        label = 'grave' if row['graves'] else state
-                        if label and label not in seen and (label not in ('attack_A', 'attack_B') or row['pose']['frame'] == 6):
+                    while len(rows) < 400:
+                        batch = page.evaluate('''([seen, limit]) => {
+                          const rows = [];
+                          for (let i = 0; i < limit; i++) {
+                            const row = a02Battle.step();
+                            rows.push(row);
+                            const label = row.graves.length ? 'grave' : row.pose?.state;
+                            const contact = !['attack_A', 'attack_B'].includes(label) || row.pose.frame === 6;
+                            if (label && contact && !seen.includes(label)) return {rows, label};
+                            if (row.graves.length) break;
+                          }
+                          return {rows};
+                        }''', [list(seen), min(40, 400-len(rows))])
+                        rows.extend(batch['rows'])
+                        if label := batch.get('label'):
                             seen.add(label)
                             if lane == 1:
                                 page.screenshot(path=out / f'{name}-{key}-{label}.png')
-                        if row['graves']:
+                        if rows[-1]['graves']:
                             break
                     assert not errors and all(r['error'] is None for r in rows), errors
                     results.setdefault(key, {})[name] = rows
