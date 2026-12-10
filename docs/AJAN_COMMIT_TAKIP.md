@@ -4,6 +4,7 @@
 
 | Yama | Doğrulanmış commit | Kalan koşul |
 |---|---|---|
+| M03 Orman Okçusu: yedek çizimde ok gerçek yaydan çıkar | [1aacbe5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1aacbe520b6a9fa374070d348f02ba9b3550e62d) | Birleşik aday, eski gerçek Android/WebView |
 | M07 Toprak Yarıcı: rakipte yanlış yeraltı izi | [d1a2eb5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d1a2eb569d4b7f2098a7fe5b3550532861c43a91) | Birleşik aday, doğal maç, fiziksel Android |
 | M04 Koçbaşı: yanlış arka hedefe sıçrama | [b1f8931](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b1f89310b7af1faf5c9c6c7f0c473c5936b97797) | Birleşik aday, doğal tam maç ve fiziksel Android |
 | M06 Bulut Dalgıcı: isabetli dalışın iniş animasyonu | [323e721](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/323e721afe7c6bc54213770d1c1d5953ca8c46e8) | Birleşik aday, tam maç ve fiziksel Android/WebGL |
@@ -55,6 +56,12 @@
 **Görev devri:** 1, 2, 3 ve 6 numaralı işlerin eski ajan oturumu yeni oturumda görünmedi; yeni ajanlar önceki dalı ve aynı kanıtı devraldı. 4 ve 5 mevcut görevde kaldı. Kayıt dalı dışında birleştirme yapılmadı.
 
 ## Oyun yamaları ve birleşik adaylar
+
+### 1aacbe5 · M03 Orman Okçusu: yedek yay çiziminde doğru ok çıkışı
+- **ENTEGRASYONA HAZIR** · İzole çizim yaması · Ajan 2 · 2026-12-10T23:53:07Z · `dot/phase28-art`.
+- [`1aacbe520b6a9fa374070d348f02ba9b3550e62d`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1aacbe520b6a9fa374070d348f02ba9b3550e62d) · `qa/v317-full-audit/phase28-m03-legacy/m03_legacy_grip.py`.
+- Kaynak/geri dönüş `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday `85f19b492866f36733e82e4ce6915664bf0f71a98e706100f84eea81bfce721b`.
+- 740/800 kontrollü gerçek Canvas, iki takım, 8 eş senaryo/464 adım. Sağlam yay 36→36, atlas okuma hatasında yedek görünür okçu 0→36 gerçek ok çizimi. Ok gerçek görsel tutuş noktasından çıkıyor, hasar ve yavaşlama aynı. İlk yanlış başlangıç V1 reddedildi. Özel kanıt ZIP SHA-256 `b16d43ebe57d2ddb8ac47a822d7d866195d6a2d3c7e7c14ec241d83fd70558d0`. Fiziksel Android/WebGL/doğal yükleme kesintisi ve ortak aday ayrı.
 
 ### d1a2eb5 · M07 Toprak Yarıcı: rakibe yeraltı hareket izini gösterme
 - **ENTEGRASYONA HAZIR** · İzole çizim yaması · Ajan 4 · 2026-12-10T23:52:32Z · `dot/phase28-systems`.
