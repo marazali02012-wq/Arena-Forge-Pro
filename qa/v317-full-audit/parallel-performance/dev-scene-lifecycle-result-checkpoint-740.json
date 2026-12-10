@@ -1,0 +1,90 @@
+{
+  "input_sha256": "19865bae4dbfaa2938ab7c476e9dae027c40a937164dc224d4afb28c1f81db29",
+  "instrumented_sha256": "a70e05d754d0791f1c44cc6192b68113e1737fc4ec224dc44b5d152bbb133ff1",
+  "rows": [],
+  "result_checkpoint": {
+    "width": 740,
+    "actions": 9,
+    "home_before": {
+      "counters": {
+        "boot": {
+          "background inactive": 1,
+          "chest_tick inactive": 3
+        },
+        "home_before": {
+          "chest_tick inactive": 2
+        }
+      },
+      "changes": {},
+      "phase": "home_before",
+      "game": {
+        "playing": false,
+        "mode": "arena",
+        "elapsed": 0,
+        "rafId": 0,
+        "ally": 39819,
+        "enemy": 39819,
+        "canvasVisible": "hidden",
+        "resultVisible": false,
+        "menuVisible": true
+      },
+      "text": {
+        "cardDropOdds": "Sand\u0131k i\u00e7eri\u011fi: kahraman kartlar\u0131 ve kredi. Ayn\u0131 kahraman gelirse par\u00e7a kazan\u0131rs\u0131n.",
+        "chestSlotCount": "0 / 4 DOLU",
+        "chestStatus": "4 yuva bo\u015f. Sava\u015fta zafer kazanarak sand\u0131k al."
+      }
+    },
+    "result": {
+      "counters": {
+        "boot": {
+          "background inactive": 1,
+          "chest_tick inactive": 3
+        },
+        "home_before": {
+          "chest_tick inactive": 2
+        },
+        "enter": {
+          "draw active": 4,
+          "background active": 4,
+          "tick active": 3
+        },
+        "battle": {
+          "tick active": 769,
+          "draw active": 632,
+          "background active": 632,
+          "chest_tick active": 46,
+          "draw inactive": 1,
+          "background inactive": 1,
+          "chest_tick inactive": 7
+        },
+        "result_stable": {
+          "chest_tick inactive": 2
+        }
+      },
+      "changes": {
+        "battle": {
+          "chestSlotCount": 1,
+          "chestStatus": 2
+        }
+      },
+      "phase": "result_stable",
+      "game": {
+        "playing": false,
+        "mode": "arena",
+        "elapsed": 45.69410000000003,
+        "rafId": 0,
+        "ally": 32869,
+        "enemy": 0,
+        "canvasVisible": "visible",
+        "resultVisible": true,
+        "menuVisible": false
+      },
+      "text": {
+        "cardDropOdds": "Sand\u0131k i\u00e7eri\u011fi: kahraman kartlar\u0131 ve kredi. Ayn\u0131 kahraman gelirse par\u00e7a kazan\u0131rs\u0131n.",
+        "chestSlotCount": "1 / 4 DOLU",
+        "chestStatus": "\ud83c\udf81 Basit Sand\u0131k haz\u0131r. A\u00e7mak i\u00e7in sand\u0131\u011fa dokun."
+      }
+    },
+    "errors": []
+  }
+}
