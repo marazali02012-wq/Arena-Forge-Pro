@@ -1,0 +1,1189 @@
+{
+  "schema": 1,
+  "source_archive": "228d032538938460a4bc9d321f2f8081afe55c32",
+  "criteria": [
+    "bekleme",
+    "yuruyus",
+    "kosu_varsa",
+    "normal_saldiri",
+    "ozel_yetenek",
+    "hasar_tepkisi",
+    "olum_mezar_gecisi"
+  ],
+  "legacy_full_sets_verified": 0,
+  "rows": [
+    {
+      "no": 1,
+      "id": "af37_kilicli_asker",
+      "eski_izole_aday_kapsami": "rig-normal",
+      "arsiv": [
+        "m01-fbx",
+        "m01-fbx-normal",
+        "m01-fbx-special"
+      ],
+      "kaynak_ornek_sha256": {
+        "m01-keys.json": "c42b70032c1f0e352d0481ebc2b866e577234a85739d0b9398ea289bf7d883b0",
+        "normal-keys.json": "08f376bff02adc130d094807a359b2883a6de266f722957e9f267b409dd61ef2"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 2,
+      "id": "af37_agir_zirhli",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m02-fbx"
+      ],
+      "kaynak_ornek_sha256": {
+        "m02-keys.json": "b29a42e95f864b76c1cd820e762a6faa5d8a3ca847da84c43145df4a47b0bda9"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 3,
+      "id": "af37_orman_okcu",
+      "eski_izole_aday_kapsami": "existing-archer-normal",
+      "arsiv": [
+        "m03-fbx-bow"
+      ],
+      "kaynak_ornek_sha256": {
+        "bow-keys.json": "f778cd658881f374117335e00f2ab19937fc6a57ce5875eb4178e6a5f591d85d"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 4,
+      "id": "afn_sicrayan_kocbasi",
+      "eski_izole_aday_kapsami": "atlas-normal-special-safe-phases",
+      "arsiv": [
+        "m04-fbx-ram"
+      ],
+      "kaynak_ornek_sha256": {},
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 5,
+      "id": "afn_alize_bicakli",
+      "eski_izole_aday_kapsami": "atlas-normal-special-safe-phases",
+      "arsiv": [
+        "m05-fbx-daggers"
+      ],
+      "kaynak_ornek_sha256": {},
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 6,
+      "id": "afn_bulut_dalgici",
+      "eski_izole_aday_kapsami": "atlas-normal-special-safe-phases",
+      "arsiv": [
+        "m06-fbx-dive"
+      ],
+      "kaynak_ornek_sha256": {},
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 7,
+      "id": "afn_toprak_yarici",
+      "eski_izole_aday_kapsami": "atlas-normal-special-safe-phases",
+      "arsiv": [
+        "m07-fbx-earth"
+      ],
+      "kaynak_ornek_sha256": {},
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 8,
+      "id": "af37_golge_suikastci",
+      "eski_izole_aday_kapsami": "atlas-normal-special-safe-phases",
+      "arsiv": [
+        "m08-fbx-shadow"
+      ],
+      "kaynak_ornek_sha256": {},
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 9,
+      "id": "af37_cuce_savasci",
+      "eski_izole_aday_kapsami": "rig-normal+special",
+      "arsiv": [
+        "m09-fbx-hammer"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "54e440151508a61296edf5029fccaed4f9dd6518475c02c633d4fed39e116bde"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 10,
+      "id": "af37_kizil_duellocu",
+      "eski_izole_aday_kapsami": "rig-normal+special",
+      "arsiv": [
+        "m10-fbx-duel"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "c1331fcf787d0617f50022b3332b362b6c6b4dc47eca8aec725c65eeb13a19f0"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 11,
+      "id": "af37_dovus_ustasi",
+      "eski_izole_aday_kapsami": "rig-normal+special",
+      "arsiv": [
+        "m11-fbx-staff"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "04adff617c8ea3f3376cee55998c98afae4d59e5206dd8837950ebabd761e3e0"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 12,
+      "id": "af37_dovus_ustasi_ii",
+      "eski_izole_aday_kapsami": "rig-normal+special",
+      "arsiv": [
+        "m12-fbx-spear"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "2f74ae8c5d29701cfe35af762c14f6520a699d8fb7ebe8ec1a160fa282dd67b5"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 13,
+      "id": "af37_elit_kadin_savasci",
+      "eski_izole_aday_kapsami": "rig-normal+special",
+      "arsiv": [
+        "m13-fbx-axe"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "9124baf1bc5c4bee034e355769a10c02e49187641d2abdb9b1d20b207c326e16"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 14,
+      "id": "af37_samuray",
+      "eski_izole_aday_kapsami": "rig-normal+special",
+      "arsiv": [
+        "m14-fbx-samurai"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "756cdfea02782e92bc3c0356ad81882b53d110e0c4d00efd52d7e0daa3a6e165"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 15,
+      "id": "af37_ork_savasci",
+      "eski_izole_aday_kapsami": "rig-normal+special",
+      "arsiv": [
+        "m15-fbx-orc"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "bd722464bc2d7a7e421aab66ee5de05c283e00523e254a926dd8f0744c7f4b96"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 16,
+      "id": "af37_iskelet_savasci",
+      "eski_izole_aday_kapsami": "rig-normal",
+      "arsiv": [
+        "m16-fbx-bone"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "8b279bc598e908aa7dcbf835218172797a7a8f03ac52d677a1a296f3e0d97dda"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 17,
+      "id": "af37_iskelet_kalkanli",
+      "eski_izole_aday_kapsami": "rig-normal+special",
+      "arsiv": [
+        "m17-fbx-ward"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "093d4349ce86b818daac81977727cb5e92598a9db57e0ed5ed48aeb1962e8c10"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 18,
+      "id": "af37_buz_sovalyesi",
+      "eski_izole_aday_kapsami": "rig-normal+special",
+      "arsiv": [
+        "m18-fbx-ice"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "d439994c5388860eaba3d1bc21c285612d491db92712dca67587100efdabfef9"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 19,
+      "id": "af37_buz_muhafizi",
+      "eski_izole_aday_kapsami": "rig-normal+special",
+      "arsiv": [
+        "m19-fbx-frost-guard"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "9233d28c6e71d0eb9851e6afd7619cce6ddcdde692f15eae9e92de3f1346e53b"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 20,
+      "id": "af37_alev_muhafizi",
+      "eski_izole_aday_kapsami": "rig-normal+special",
+      "arsiv": [
+        "m20-fbx-ember"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "22a8affa8cc21e2e3df8fb36c8eb7c26d3aeefe8ecbe8f7ac4aff33ffdcfadd1"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 21,
+      "id": "af37_altin_muhafiz",
+      "eski_izole_aday_kapsami": "rig-normal+special",
+      "arsiv": [
+        "m21-fbx-gold"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "0849d22412988626996cb029f7438133858670e3321ce88578b4b99b516a30f1"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 22,
+      "id": "afn_ayaz_kalkanlisi",
+      "eski_izole_aday_kapsami": "arsiv_yedi_ek_hareket",
+      "arsiv": [
+        "m22-fbx-ayaz"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "156422e9f5e9f1d4120c12f14f554dc1f3fb9d060a2d46460d690fc8d69790a8"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 23,
+      "id": "afn_kehribar_sovalye",
+      "eski_izole_aday_kapsami": "arsiv_yedi_ek_hareket",
+      "arsiv": [
+        "m23-fbx-amber"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "19b96da674cb4360d919207ce095d70c8f68a624a7b67caec9c272189ce379ea"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 24,
+      "id": "afn_kutup_kiricisi",
+      "eski_izole_aday_kapsami": "arsiv_yedi_ek_hareket",
+      "arsiv": [
+        "m24-fbx-polar"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "3068b991b1fd66b239dc0267e25db714fa4d2490571ba73113e64bd1e469ee11"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 25,
+      "id": "afn_ocak_dovucusu",
+      "eski_izole_aday_kapsami": "arsiv_yedi_ek_hareket",
+      "arsiv": [
+        "m25-fbx-forge"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "630571f38fe1fe056aa0bc9f427d71f3df31643e34684789990ddff9464fcf1b"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 26,
+      "id": "af37_tas_devi",
+      "eski_izole_aday_kapsami": "rig-normal+special",
+      "arsiv": [
+        "m26-fbx-stone"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "c7c6e862f2682aeba4aa3af5a36a62b110304b0b6ec81ada094807b65741f001"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 27,
+      "id": "af37_kristal_golem",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m27-fbx-crystal"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "755ccde2841119e66d7bfb28440921216c20aa5dc40e9cc367019228d4df233e"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 28,
+      "id": "af37_lav_golemi",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m28-fbx-lava"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "24cad3dafcc1fed5221ed8a02d180d119160326e4f84e7ca69ab6057ebd87d60"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 29,
+      "id": "afn_kok_titani",
+      "eski_izole_aday_kapsami": "arsiv_yedi_ek_hareket",
+      "arsiv": [
+        "m29-fbx-root"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "5584f85da7be86bf1707088f662d1987943588a76b5f93dd33ac52c43d083dc6"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 30,
+      "id": "af37_ates_elementali",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m30-fbx-fire"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "71a36cc561a56cb29b73f893b4032ae949388f3e24a88d627c3ccb8572107a0d"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 31,
+      "id": "af37_buz_elementali",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m31-fbx-ice"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "05f944cccf489786ffeefd72b2d7131476d0a672f8ad63be73e2af728eb935c5"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 32,
+      "id": "af37_kesifci",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m32-fbx-scout"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "225650fe293d41a7dc3bd7fc52c5f9fdd4e3095b68e19d99176fd5ac447837f6"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 33,
+      "id": "af37_arbaletci",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m33-fbx-arbalet"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "985c4b038d5cbd724e2eb05ec6b63a392a97bb22a2669528ede46e8baa47fd11"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 34,
+      "id": "af37_muhendis_nisanci",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m34-fbx-pierce"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "a1554ff674d9350015a6debb57fbbeb4b6fbab50ac883e1b401556ea8b2d7564"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 35,
+      "id": "af37_savas_muhendisi",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m35-fbx-blast"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "eb3ff98e191b77cb9f463e847996f6efd4c6f7e4609223bd09553e2068ea8376"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 36,
+      "id": "af37_alev_silahcisi",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m36-fbx-ember"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "ee4afb7347a6ef02059e777c0d9a73aff68f6f3c8c08870ab113abfaaa761ea2"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 37,
+      "id": "afn_el_arabali_topcu",
+      "eski_izole_aday_kapsami": "arsiv_yedi_ek_hareket",
+      "arsiv": [
+        "m37-fbx-cart"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "844beb86d8d2c3dde6f9eb93930c50770859c6ecc5595b6e930fe4c3d6320a94"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 38,
+      "id": "afn_donuk_mizrakci",
+      "eski_izole_aday_kapsami": "arsiv_yedi_ek_hareket",
+      "arsiv": [
+        "m38-fbx-frost-spear"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "eec0830d028268fb10d73a059d3c565a8819653dff6a44674f84c9071f52cc5e"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 39,
+      "id": "mage",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m39-fbx-magic-seal"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "d4d452bf042a06566ac6009faab92b1f00daab97a2ad39bbdd63aba7aa3bd971"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 40,
+      "id": "af37_mavi_buyucu",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m40-fbx-twin-sparks"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "57a49911a70c4bb5e365c13eb0bc9ce5b9eeafc79e1061bd28f601b04157e11d"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 41,
+      "id": "af37_ates_buyucusu",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m41-fbx-kor-cemberi"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "1b08a4e3e714e20ef368eeac4cd51216ce7d873a5c79b244290d6b7322c4480b"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 42,
+      "id": "af37_golge_buyucusu",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m42-fbx-night"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "48ebbd0697b75257e9ec7af8534c46d561aa48f9b49c024df8b9875aa007a113"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 43,
+      "id": "af37_isik_sifacisi",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m43-fbx-first-light"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "e2e8728c7a884c4fbd51d6253fd2ca7d1645548ca725192578a596cc6d0eb771"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 44,
+      "id": "af37_nekromanci",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m44-fbx-soul-share"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "9e0542582c1e346c7b907cdb99d06890df081a98f40722b5f1b4a21f5e789576"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 45,
+      "id": "af37_ruh_cagirici",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m45-fbx-spirit-host"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "d0c16a04197bc5603212c5f5a979a2184b2771af35e6674a1c5c59f7b48e9811"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 46,
+      "id": "af37_zehirci",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m46-fbx-poison-flask"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "3f4f2275ea16301ee28b052f0cba209244594f86b8fa15ab5d4953dd8bf843a0"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 47,
+      "id": "af37_orman_ruhu",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m47-fbx-taze-filiz"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "f442e4cf6f4e72878f03dc23b1c0159e63f024f0fb4d5a696ab18352300bbe95"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 48,
+      "id": "af37_golge_avcisi",
+      "eski_izole_aday_kapsami": "rig-special",
+      "arsiv": [
+        "m48-fbx-shadow-hunt"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "59b1366b328f9afdaeec4410533ef01674f18cc41e9c8a9f13b214c49134f4c5"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 49,
+      "id": "afn_firtina_baglayici",
+      "eski_izole_aday_kapsami": "yalniz_ozel_efekt",
+      "arsiv": [
+        "m49-fbx-chain-confirmation"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "01eea52da9513284f99863d92479e34cc9284c1b5ec35c8ede6c51892592f247"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 50,
+      "id": "afn_buz_zurnacisi",
+      "eski_izole_aday_kapsami": "yalniz_ozel_efekt",
+      "arsiv": [
+        "m50-fbx-ayaz-ezgisi"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "7504b54d3b54414210935d77454813dcc9e2b73edecc3bd27e4a7a64e070758e"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 51,
+      "id": "afn_kar_fenercisi",
+      "eski_izole_aday_kapsami": "yalniz_ozel_efekt",
+      "arsiv": [
+        "m51-fbx-kar-feneri"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "c634c0bdb673b668e12d5977236c1172e11b41041d858cd5b16bcf59f6c1d792"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 52,
+      "id": "afn_kapi_ustasi",
+      "eski_izole_aday_kapsami": "yalniz_ozel_efekt",
+      "arsiv": [
+        "m52-fbx-gate-repair"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "e84c9b3b45d8d1a83508c8c8cd6c69d30f0035292072862432faf3030b46470f"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 53,
+      "id": "afn_kiragi_dokuyucusu",
+      "eski_izole_aday_kapsami": "yalniz_ozel_efekt",
+      "arsiv": [
+        "m53-fbx-frost-knot"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "f8ed408884a130afc2dcbaf2453867d408901769e72cdeb849b60a44b49d1395"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 54,
+      "id": "afn_kirik_kuklaci",
+      "eski_izole_aday_kapsami": "yalniz_ozel_efekt",
+      "arsiv": [
+        "m54-fbx-broken-cord"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "02614aac286418eecfea63a16a5beb0f14bb910dc587181c4f7862f0a25e5365"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 55,
+      "id": "afn_kirik_saat_efendisi",
+      "eski_izole_aday_kapsami": "yalniz_ozel_efekt",
+      "arsiv": [
+        "m55-fbx-clock-field"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "d5b6cee5242ffd4cd1951d1ef91b1b8e7d7f0b3e93c075dd06e2eb02a6b22799"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 56,
+      "id": "afn_mantar_davulcusu",
+      "eski_izole_aday_kapsami": "ekipman",
+      "arsiv": [
+        "m56-fbx-spore-drum"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "2fa5b4cdc234edad7b794d45ffda2bac8e27865769632b6ca3a2d72650bc8dd3"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 57,
+      "id": "afn_sedef_pervane",
+      "eski_izole_aday_kapsami": "ekipman",
+      "arsiv": [
+        "m57-fbx-pearl-fan"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "96e95ff2a604661e4e6333520504bb2dc078883354924623119025c094d3ac23"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 58,
+      "id": "afn_gece_yirticisi",
+      "eski_izole_aday_kapsami": "yalniz_ozel_efekt",
+      "arsiv": [
+        "m58-fbx-shadow-jaw"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "b8dbb95fd257a5a648e07c4a3195b017710295053298f8fb04dcd1ced5d8b68f"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    },
+    {
+      "no": 59,
+      "id": "afn_zincir_kiran",
+      "eski_izole_aday_kapsami": "yalniz_ozel_efekt",
+      "arsiv": [
+        "m59-fbx-chain-hook"
+      ],
+      "kaynak_ornek_sha256": {
+        "keys.json": "010ff22a07e22a392d20f620288a30a7238c44b66c87fb740a6a4b37fce79cba"
+      },
+      "son_birlesik_aday_dogrulama": {
+        "bekleme": "DOGRULANMADI",
+        "yuruyus": "DOGRULANMADI",
+        "kosu_varsa": "DOGRULANMADI",
+        "normal_saldiri": "DOGRULANMADI",
+        "ozel_yetenek": "DOGRULANMADI",
+        "hasar_tepkisi": "DOGRULANMADI",
+        "olum_mezar_gecisi": "DOGRULANMADI"
+      }
+    }
+  ]
+}
