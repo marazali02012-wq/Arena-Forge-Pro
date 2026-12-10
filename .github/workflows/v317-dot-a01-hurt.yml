@@ -1,0 +1,44 @@
+name: V317 Dot A01 actual damage received A/B (not release)
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-dot-a01-hurt.yml','qa/v317-full-audit/dot-visual-a01/patch-hurt.py','qa/v317-full-audit/dot-visual-a01/compare-hurt.py']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Build isolated reference and strike candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p base evidence harness
+          gh run download 48434342590 -R "$GITHUB_REPOSITORY" -n v317-rarity-visual-source-not-release --dir base
+          python3 -m pip install playwright==1.56.0 Pillow==11.3.0
+          python3 -m playwright install --with-deps chromium
+          qa=qa/v317-full-audit/dot-visual-a01
+          python3 "$qa/make-idle-preview.py" base/index.html idle.html "$qa/gece-yirticisi-concept.webp"
+          python3 "$qa/patch-walk.py" idle.html walk.html "$qa/walk-atlas.webp"
+          python3 "$qa/patch-attack.py" walk.html attack.html "$qa/attack-atlas.webp"
+          python3 "$qa/patch-hurt.py" attack.html hurt.html "$qa/hurt-atlas.webp" | tee evidence/build.txt
+      - name: Compare the real incoming HP-changing frame
+        run: |
+          set -euo pipefail
+          qa=qa/v317-full-audit/dot-visual-a01
+          trap 'cp before/checks.json evidence/before.json 2>/dev/null || true; cp after/checks.json evidence/after.json 2>/dev/null || true; cp before/*failure.png after/*failure.png evidence/ 2>/dev/null || true' EXIT
+          python3 "$qa/verify.py" attack.html before ea56d847f4de29b77f3f8e55ae01b194169459b820cd64934ee7f2198ea2ce41
+          python3 "$qa/verify.py" hurt.html after
+          python3 "$qa/compare-hurt.py" before after evidence | tee evidence/parity.txt
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-dot-a01-hurt-a-b-no-release
+          path: evidence/
+          retention-days: 14

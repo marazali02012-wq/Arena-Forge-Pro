@@ -24,3 +24,7 @@
 
 ## Zemin CI sonucu
 - [48437810618](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48437810618) başarılı. 16350488002 ZIP SHA256 d9fa9a1627b8c2cf9755bb4aad04721ee208e268c8715d1097debf977da31180, CRC temiz. Exact ayarlı aday cdd098db65458ef2fcafc738a71d77e5470aa4d61cc7417119816bbb2e960111. İki boyut/iki yön/üç koridor 12/12, 2.880 birebir kayıt. 800 rakip alt ekranı gözle incelendi. Zemin düşey hizası doğrulandı; yatay ayak kayması bu testin iddiası değil. Saldırı 48438133207 ayrı testte.
+
+## Saldırı kanıtı ve hasar tepkisi
+- [48438133207](https://github.com/marazali02012-wq/Arena-Forge-Pro/actions/runs/48438133207) 12/12 geçti. Artifact 16350112794 CRC ve SHA256 c8fdfe54ff58072f77a16a756fdf052c772da10ebcaa252f40f83f61cbc01581. Test HTML ea56d847f4de29b77f3f8e55ae01b194169459b820cd64934ee7f2198ea2ce41. 2.880 birebir motor kaydı; 110. adım ilk normal isabette 2669→2640, 29 hasar aynen. 740 dost temas ve 800 rakip toparlanma kareleri gözle, çizim daha net. Ayrı zemin düzeltmesi henüz bu saldırı adayıyla birleşmedi. Yayın yok.
+- Yeni hasar tepkisi sekiz daha az abartılı, dört ayaklı çizim. Asset 45.544 B, SHA256 9f66b7c3583a7adfd1b771fdd1bba2b471e7f641611b2a035e4f575aba25166d. Sadece izole hasar adayına ekleniyor. Test gerçek can azalması olan karede atlasın seçilmesini şart koşar; başarısızsa ürün başarısı sayılmaz. Önceki mezar taşı koşusu 48438378957 ayrıca bekleniyor.
