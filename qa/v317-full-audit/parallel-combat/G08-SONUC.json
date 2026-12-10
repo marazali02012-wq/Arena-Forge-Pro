@@ -1,0 +1,342 @@
+{
+  "sha": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "rows": 912,
+  "cases": {
+    "740-ally-af37_agir_zirhli": {
+      "deathStep": 27,
+      "removedAtStep": 88,
+      "deathSec": 1.1199999999999761,
+      "durationDisplayedToRemoval": 2.439999999999948,
+      "grave": [
+        "af37_agir_zirhli",
+        "ally",
+        1,
+        0.4486800000000006,
+        338.09948800000035,
+        153.4292619,
+        0.9836734693877551
+      ],
+      "lifeAtDeath": 2.41,
+      "hpBeforeLethal": 8,
+      "events": [
+        [
+          "attack",
+          702,
+          701
+        ],
+        [
+          "damaged",
+          701,
+          702,
+          8,
+          "hit"
+        ],
+        [
+          "death",
+          701,
+          702
+        ],
+        [
+          "kill",
+          702,
+          701
+        ]
+      ],
+      "corpseFrames": 0
+    },
+    "740-ally-af37_orman_okcu": {
+      "deathStep": 40,
+      "removedAtStep": 101,
+      "deathSec": 1.639999999999965,
+      "durationDisplayedToRemoval": 2.439999999999948,
+      "grave": [
+        "af37_orman_okcu",
+        "ally",
+        1,
+        0.405,
+        310.94800000000004,
+        153.3820875,
+        0.9836734693877551
+      ],
+      "lifeAtDeath": 2.41,
+      "hpBeforeLethal": 8,
+      "events": [
+        [
+          "attack",
+          702,
+          701
+        ],
+        [
+          "damaged",
+          701,
+          702,
+          8,
+          "hit"
+        ],
+        [
+          "death",
+          701,
+          702
+        ],
+        [
+          "kill",
+          702,
+          701
+        ]
+      ],
+      "corpseFrames": 0
+    },
+    "740-enemy-af37_agir_zirhli": {
+      "deathStep": 27,
+      "removedAtStep": 88,
+      "deathSec": 1.1199999999999761,
+      "durationDisplayedToRemoval": 2.439999999999948,
+      "grave": [
+        "af37_agir_zirhli",
+        "enemy",
+        1,
+        0.5513200000000006,
+        401.9005120000004,
+        153.5401131,
+        0.9836734693877551
+      ],
+      "lifeAtDeath": 2.41,
+      "hpBeforeLethal": 8,
+      "events": [
+        [
+          "attack",
+          702,
+          701
+        ],
+        [
+          "damaged",
+          701,
+          702,
+          8,
+          "hit"
+        ],
+        [
+          "death",
+          701,
+          702
+        ],
+        [
+          "kill",
+          702,
+          701
+        ]
+      ],
+      "corpseFrames": 0
+    },
+    "740-enemy-af37_orman_okcu": {
+      "deathStep": 40,
+      "removedAtStep": 101,
+      "deathSec": 1.639999999999965,
+      "durationDisplayedToRemoval": 2.439999999999948,
+      "grave": [
+        "af37_orman_okcu",
+        "enemy",
+        1,
+        0.595,
+        429.05199999999996,
+        153.5872875,
+        0.9836734693877551
+      ],
+      "lifeAtDeath": 2.41,
+      "hpBeforeLethal": 8,
+      "events": [
+        [
+          "attack",
+          702,
+          701
+        ],
+        [
+          "damaged",
+          701,
+          702,
+          8,
+          "hit"
+        ],
+        [
+          "death",
+          701,
+          702
+        ],
+        [
+          "kill",
+          702,
+          701
+        ]
+      ],
+      "corpseFrames": 0
+    },
+    "800-ally-af37_agir_zirhli": {
+      "deathStep": 27,
+      "removedAtStep": 88,
+      "deathSec": 1.1199999999999761,
+      "durationDisplayedToRemoval": 2.439999999999948,
+      "grave": [
+        "af37_agir_zirhli",
+        "ally",
+        1,
+        0.4486800000000006,
+        365.51296000000036,
+        153.4292619,
+        0.9836734693877551
+      ],
+      "lifeAtDeath": 2.41,
+      "hpBeforeLethal": 8,
+      "events": [
+        [
+          "attack",
+          702,
+          701
+        ],
+        [
+          "damaged",
+          701,
+          702,
+          8,
+          "hit"
+        ],
+        [
+          "death",
+          701,
+          702
+        ],
+        [
+          "kill",
+          702,
+          701
+        ]
+      ],
+      "corpseFrames": 0
+    },
+    "800-ally-af37_orman_okcu": {
+      "deathStep": 40,
+      "removedAtStep": 101,
+      "deathSec": 1.639999999999965,
+      "durationDisplayedToRemoval": 2.439999999999948,
+      "grave": [
+        "af37_orman_okcu",
+        "ally",
+        1,
+        0.405,
+        336.16,
+        153.3820875,
+        0.9836734693877551
+      ],
+      "lifeAtDeath": 2.41,
+      "hpBeforeLethal": 8,
+      "events": [
+        [
+          "attack",
+          702,
+          701
+        ],
+        [
+          "damaged",
+          701,
+          702,
+          8,
+          "hit"
+        ],
+        [
+          "death",
+          701,
+          702
+        ],
+        [
+          "kill",
+          702,
+          701
+        ]
+      ],
+      "corpseFrames": 0
+    },
+    "800-enemy-af37_agir_zirhli": {
+      "deathStep": 27,
+      "removedAtStep": 88,
+      "deathSec": 1.1199999999999761,
+      "durationDisplayedToRemoval": 2.439999999999948,
+      "grave": [
+        "af37_agir_zirhli",
+        "enemy",
+        1,
+        0.5513200000000006,
+        434.4870400000004,
+        153.5401131,
+        0.9836734693877551
+      ],
+      "lifeAtDeath": 2.41,
+      "hpBeforeLethal": 8,
+      "events": [
+        [
+          "attack",
+          702,
+          701
+        ],
+        [
+          "damaged",
+          701,
+          702,
+          8,
+          "hit"
+        ],
+        [
+          "death",
+          701,
+          702
+        ],
+        [
+          "kill",
+          702,
+          701
+        ]
+      ],
+      "corpseFrames": 0
+    },
+    "800-enemy-af37_orman_okcu": {
+      "deathStep": 40,
+      "removedAtStep": 101,
+      "deathSec": 1.639999999999965,
+      "durationDisplayedToRemoval": 2.439999999999948,
+      "grave": [
+        "af37_orman_okcu",
+        "enemy",
+        1,
+        0.595,
+        463.84,
+        153.5872875,
+        0.9836734693877551
+      ],
+      "lifeAtDeath": 2.41,
+      "hpBeforeLethal": 8,
+      "events": [
+        [
+          "attack",
+          702,
+          701
+        ],
+        [
+          "damaged",
+          701,
+          702,
+          8,
+          "hit"
+        ],
+        [
+          "death",
+          701,
+          702
+        ],
+        [
+          "kill",
+          702,
+          701
+        ]
+      ],
+      "corpseFrames": 0
+    }
+  }
+}
