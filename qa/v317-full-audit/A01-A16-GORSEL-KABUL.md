@@ -6,7 +6,7 @@ Her durum gerçekten oyun motorunda kaydedilir: bekleme/duruş, yürüyüş veya
 
 | Kod | Minyon | Duruş | Yürüyüş | Normal | Özel | Hasar | Ölüm/mezar | 740×360 | 800×360 | Görsel karar |
 |:---:|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---|
-| A01 | Gece Yırtıcısı | — | — | — | — | — | — | — | — | Eski aday RED; V13 yalnız kısmi yürüyüş kanıtı. Yeni özgün çizim AÇIK. |
+| A01 | Gece Yırtıcısı | — | — | — | — | — | — | — | — | Eski aday RED; V13 yalnız kısmi yürüyüş kanıtı. Yeni özgün çizim ChatGPT teslimi bekliyor. |
 | A02 | Kök Titanı | — | — | — | — | — | — | — | — | AÇIK, doğrulanmış kabul yok. |
 | A03 | Toprak Yarıcı | — | — | — | — | — | — | — | — | AÇIK, doğrulanmış kabul yok. |
 | A04 | Kehribar Şövalye | — | — | — | — | — | — | — | — | AÇIK, doğrulanmış kabul yok. |
@@ -23,8 +23,10 @@ Her durum gerçekten oyun motorunda kaydedilir: bekleme/duruş, yürüyüş veya
 | A15 | Taş Devi | — | — | — | — | — | — | — | — | AÇIK, doğrulanmış kabul yok. |
 | A16 | Orman Ruhu | — | — | — | — | — | — | — | — | AÇIK, doğrulanmış kabul yok. |
 
-`—` = bu yenilemeye ait doğrulanmış kanıt yok. A01 önce: özgün çizim (görsel ajanı), oyun motorunda altı durum ve mekanik eşitlik (FBX ajanı), eşli doğrulama ve kabul (entegrasyon). İki kol arasında tek varlık kimliği ve tek kaynak SHA kaydı. Kalitesiz, pürüzlü, bulanık veya mekanik sapmalı RED adaylar oyuna eklenmez. Canlı oyun, ana dal, Play ve ekonomi değişmez.
+`—` = bu yenilemeye ait doğrulanmış kanıt yok. A01 önce: özgün çizim (ChatGPT; ajanlar yeni varlık üretmiyor), oyun motorunda altı durum ve mekanik eşitlik (FBX ajanı), eşli doğrulama ve kabul (entegrasyon). İki kol arasında tek varlık kimliği ve tek kaynak SHA kaydı. Kalitesiz, pürüzlü, bulanık veya mekanik sapmalı RED adaylar oyuna eklenmez. Canlı oyun, ana dal, Play ve ekonomi değişmez.
 
 ### A01 önceki adayların sınırı
 - [V317 ilk atlas](P1-GECE-YIRTICISI-ATLAS-ADAY.md) yalnız Canvas izole çizicide çalıştı; ölüm eski atlasın ölçeklenmiş hali, gerçek uçtan uca maç ve yetenek yok. Raporun kararı RED/pending.
 - [V13 eski arka pençe yaması](A01-V13-TEMAS-QA.md) iki yönde 360 kontrollü Canvas yürüyüş adımı ve eski V12’ye göre daha küçük arka tırnak geçiş sıçraması gösterir. Bu tüm pençelerin zemin teması, savaş/yetenek/ölüm veya yeni çizim kabulü değildir. Orijinal adayların kayıtları korunur; yeni çizim ayrı kaynak/aday olarak bağlanır.
+
+Yeni çizim teslim kaynağı ve stok referanslar: [A01–A16 çizim devri](A01-A16-CIZIM-DEVRI.md). A01 stok altı durum kontrolü [8bdeca9](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8bdeca9d59d65faf43a77c6259721f4becc0dcaf) (72 fixture/6.048, yeni çizim yok).

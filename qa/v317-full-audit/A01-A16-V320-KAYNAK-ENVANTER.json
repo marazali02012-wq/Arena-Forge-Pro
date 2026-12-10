@@ -1,0 +1,1297 @@
+{
+  "source_exact_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "format_note": "Exact key byte offsets on UTF-8 HTML; 1x1 placeholders excluded. Stock data only; candidates are not approved.",
+  "minions": [
+    {
+      "code": "A01",
+      "id": "afn_gece_yirticisi",
+      "original_file_registry": null,
+      "canonical_card_reference": {
+        "embed_key": "afn_gece_yirticisi",
+        "key_byte_offset": 9333435,
+        "source_image_sha256": "8ad449248e8c40a152b2649e8b74b1014560120868ee953a38980fcd3c70e779",
+        "size": [
+          384,
+          384
+        ],
+        "format": "WEBP",
+        "has_alpha": true,
+        "bytes": 34750
+      },
+      "extra_same_id_portrait_candidates": [],
+      "base_atlas": {
+        "idle": [
+          {
+            "embed_key": "afn_gece_yirticisi/idle",
+            "key_byte_offset": 19926907,
+            "source_image_sha256": "a50822544449496aac4cbceac07951330765548d8a06127fb34837f1eb31f14b",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 34176
+          }
+        ],
+        "walk": [
+          {
+            "embed_key": "afn_gece_yirticisi/walk",
+            "key_byte_offset": 19972527,
+            "source_image_sha256": "a5fbc63c7555c3b0711f56fff22270d43862076c257eeb151db3b144946867df",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 32238
+          }
+        ],
+        "attack": [
+          {
+            "embed_key": "afn_gece_yirticisi/attack",
+            "key_byte_offset": 19798968,
+            "source_image_sha256": "71ff06b14d50a3a1402fc05f89391c82be9c03e1b3c665d86fd3a971607bfd7a",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 33650
+          }
+        ],
+        "hurt": [
+          {
+            "embed_key": "afn_gece_yirticisi/hurt",
+            "key_byte_offset": 19882919,
+            "source_image_sha256": "9eed9622e8884643bdc3e7f4a49fbc2b1208b6b26fc639e040714f533a135851",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 32950
+          }
+        ],
+        "death": [
+          {
+            "embed_key": "afn_gece_yirticisi/death",
+            "key_byte_offset": 19843890,
+            "source_image_sha256": "99bc281085c4f94996ad4add2418bba07cceff7f325ec647db41ad42789e9f3a",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 29232
+          }
+        ]
+      },
+      "stock_geometry_nominal": {
+        "cell": 80,
+        "cols": 4,
+        "height": 41,
+        "width": 59,
+        "anchor": 61,
+        "stride": 0.125,
+        "hover": 0
+      }
+    },
+    {
+      "code": "A02",
+      "id": "afn_kok_titani",
+      "original_file_registry": null,
+      "canonical_card_reference": {
+        "embed_key": "afn_kok_titani",
+        "key_byte_offset": 9708997,
+        "source_image_sha256": "ceb4c63c73623e00d941d1a33ffd5c9ef79dc9cddf34fc8c63071c05b3d9acea",
+        "size": [
+          384,
+          384
+        ],
+        "format": "WEBP",
+        "has_alpha": true,
+        "bytes": 53344
+      },
+      "extra_same_id_portrait_candidates": [
+        {
+          "embed_key": "afn_kok_titani",
+          "key_byte_offset": 32258601,
+          "source_image_sha256": "a1642ee98704649a5367f277482f0bc50e8bb3c95d26eefc1c1c86db6e95a950",
+          "size": [
+            370,
+            350
+          ],
+          "format": "WEBP",
+          "has_alpha": true,
+          "bytes": 73470
+        }
+      ],
+      "base_atlas": {
+        "idle": [
+          {
+            "embed_key": "afn_kok_titani/idle",
+            "key_byte_offset": 24674873,
+            "source_image_sha256": "3e87edf60743cc83ce65b0e5b68e7fd645d96c40d02d5bb5a0f34133a0157413",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 54982
+          }
+        ],
+        "walk": [
+          {
+            "embed_key": "afn_kok_titani/walk",
+            "key_byte_offset": 24748233,
+            "source_image_sha256": "ffc581bcdd4f6da63e48087e7e22c6ba3d73f792123c693f61325b7a8d8292d4",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 58050
+          }
+        ],
+        "attack": [
+          {
+            "embed_key": "afn_kok_titani/attack",
+            "key_byte_offset": 24470266,
+            "source_image_sha256": "5a7661cfeeb78f767d83f5196d6c9586398ba6c0ea8237586c88e7f98e4821ad",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 52658
+          }
+        ],
+        "hurt": [
+          {
+            "embed_key": "afn_kok_titani/hurt",
+            "key_byte_offset": 24599981,
+            "source_image_sha256": "37469365b78b1c99f515f3d3970693cd37fff7603d9b9f7ef4ec14fa4dca9371",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 56132
+          }
+        ],
+        "death": [
+          {
+            "embed_key": "afn_kok_titani/death",
+            "key_byte_offset": 24540528,
+            "source_image_sha256": "5f59adde52c2954b48189a5713c765de3ffb931f18be38d7a4d4745d65b5f865",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 44552
+          }
+        ]
+      },
+      "stock_geometry_nominal": {
+        "cell": 80,
+        "cols": 4,
+        "height": 55.5,
+        "width": 61,
+        "anchor": 70,
+        "stride": 0.117,
+        "hover": 0
+      }
+    },
+    {
+      "code": "A03",
+      "id": "afn_toprak_yarici",
+      "original_file_registry": null,
+      "canonical_card_reference": {
+        "embed_key": "afn_toprak_yarici",
+        "key_byte_offset": 10051009,
+        "source_image_sha256": "2002eab6f300e64f23eff1fc0a585b48846aee79ca6f1e48f59aadf2e8f4d225",
+        "size": [
+          384,
+          384
+        ],
+        "format": "WEBP",
+        "has_alpha": true,
+        "bytes": 45532
+      },
+      "extra_same_id_portrait_candidates": [],
+      "base_atlas": {
+        "idle": [
+          {
+            "embed_key": "afn_toprak_yarici/idle",
+            "key_byte_offset": 28096626,
+            "source_image_sha256": "261df87d99ea2e117c7cb458f5ed9007693a0fa8af67ada09bc371dfc54c15e3",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 37610
+          }
+        ],
+        "walk": [
+          {
+            "embed_key": "afn_toprak_yarici/walk",
+            "key_byte_offset": 28146825,
+            "source_image_sha256": "dde3086e6c11b7f4b35d75b157d914db18544f809bca6d56aedd2d3458ec9a42",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 35780
+          }
+        ],
+        "attack": [
+          {
+            "embed_key": "afn_toprak_yarici/attack",
+            "key_byte_offset": 27945550,
+            "source_image_sha256": "2dad5533d3079a80d9bc3f87945f967cdb9682cdaff329dffac713cd9af87e18",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 39588
+          }
+        ],
+        "hurt": [
+          {
+            "embed_key": "afn_toprak_yarici/hurt",
+            "key_byte_offset": 28044959,
+            "source_image_sha256": "9163eea6edd9066b9c118d9fe7834076cbbe6b874ab24ce741fd1ca3cf745312",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 38710
+          }
+        ],
+        "death": [
+          {
+            "embed_key": "afn_toprak_yarici/death",
+            "key_byte_offset": 27998387,
+            "source_image_sha256": "bd38e00224436b281a6cb547cbcce28e25a8dd811e8a8d3728206caf3077034a",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 34890
+          }
+        ]
+      },
+      "stock_geometry_nominal": {
+        "cell": 80,
+        "cols": 4,
+        "height": 49,
+        "width": 47,
+        "anchor": 63,
+        "stride": 0.114,
+        "hover": 0
+      }
+    },
+    {
+      "code": "A04",
+      "id": "afn_kehribar_sovalye",
+      "original_file_registry": null,
+      "canonical_card_reference": {
+        "embed_key": "afn_kehribar_sovalye",
+        "key_byte_offset": 9474160,
+        "source_image_sha256": "1da8017b049feb781631aadd8f529dfec2f0522cb13ab3567a06e49f6745fc24",
+        "size": [
+          384,
+          384
+        ],
+        "format": "WEBP",
+        "has_alpha": true,
+        "bytes": 40114
+      },
+      "extra_same_id_portrait_candidates": [],
+      "base_atlas": {
+        "idle": [
+          {
+            "embed_key": "afn_kehribar_sovalye/idle",
+            "key_byte_offset": 21679238,
+            "source_image_sha256": "b1d17e1ef9375fc41297f691bd2e2d01a19d693bba4a918492607a1bce3d6665",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 27678
+          }
+        ],
+        "walk": [
+          {
+            "embed_key": "afn_kehribar_sovalye/walk",
+            "key_byte_offset": 21716196,
+            "source_image_sha256": "f5c5224aae8b75ee4777795af7ed35342679fd913f10e2ee936eb247edfcd9bd",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 27234
+          }
+        ],
+        "attack": [
+          {
+            "embed_key": "afn_kehribar_sovalye/attack",
+            "key_byte_offset": 21562785,
+            "source_image_sha256": "d3c0630261aa5c73890d4f0c4e87ee68427f96cd189282ab2a6fd53f23f883fa",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 29512
+          }
+        ],
+        "hurt": [
+          {
+            "embed_key": "afn_kehribar_sovalye/hurt",
+            "key_byte_offset": 21639076,
+            "source_image_sha256": "e37531c72b6199acfcd2c29d7bb80d0e0b927ea57f6ec28a9d2aafe693fb2d07",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 30080
+          }
+        ],
+        "death": [
+          {
+            "embed_key": "afn_kehribar_sovalye/death",
+            "key_byte_offset": 21602193,
+            "source_image_sha256": "1e78710a31ed7f67f4590a67c153ee9d9fbf6479568fff654c656473c5129366",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 27620
+          }
+        ]
+      },
+      "stock_geometry_nominal": {
+        "cell": 80,
+        "cols": 4,
+        "height": 50,
+        "width": 46,
+        "anchor": 63,
+        "stride": 0.113,
+        "hover": 0
+      }
+    },
+    {
+      "code": "A05",
+      "id": "afn_sicrayan_kocbasi",
+      "original_file_registry": null,
+      "canonical_card_reference": {
+        "embed_key": "afn_sicrayan_kocbasi",
+        "key_byte_offset": 9997980,
+        "source_image_sha256": "3acacc7daacb51c5b080ce24a0b904213706e5ff85b242a3c54a8fcdea3e1a0e",
+        "size": [
+          384,
+          384
+        ],
+        "format": "WEBP",
+        "has_alpha": true,
+        "bytes": 39734
+      },
+      "extra_same_id_portrait_candidates": [],
+      "base_atlas": {
+        "idle": [
+          {
+            "embed_key": "afn_sicrayan_kocbasi/idle",
+            "key_byte_offset": 27817438,
+            "source_image_sha256": "71e17521accd73cee33f310ac85df6827b0a39ef467068fad5b2c82758f3001d",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 49232
+          }
+        ],
+        "walk": [
+          {
+            "embed_key": "afn_sicrayan_kocbasi/walk",
+            "key_byte_offset": 27883136,
+            "source_image_sha256": "3960bbf5a743898149daf10dff6d1b670370ec624b4196d80647d66696fd3e57",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 46770
+          }
+        ],
+        "attack": [
+          {
+            "embed_key": "afn_sicrayan_kocbasi/attack",
+            "key_byte_offset": 27644513,
+            "source_image_sha256": "6a98a451a0f03345497ade0f024adbae29c516d169f8ea377992bd29aadade8c",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 46246
+          }
+        ],
+        "hurt": [
+          {
+            "embed_key": "afn_sicrayan_kocbasi/hurt",
+            "key_byte_offset": 27755600,
+            "source_image_sha256": "dcf4c323d736bd4baab524d112b28b94d331515a1369372e4eee34eff3a725e8",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 46336
+          }
+        ],
+        "death": [
+          {
+            "embed_key": "afn_sicrayan_kocbasi/death",
+            "key_byte_offset": 27706233,
+            "source_image_sha256": "05e9c6d3a9f36154464f6c40508f3bd71b22ec7b5501d1c798cd4e562228fc0d",
+            "size": [
+              320,
+              160
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 36982
+          }
+        ]
+      },
+      "stock_geometry_nominal": {
+        "cell": 80,
+        "cols": 4,
+        "height": 53,
+        "width": 66,
+        "anchor": 68,
+        "stride": 0.121,
+        "hover": 0
+      }
+    },
+    {
+      "code": "A06",
+      "id": "af37_ates_elementali",
+      "original_file_registry": "32_Ates_Elementali.png",
+      "canonical_card_reference": {
+        "embed_key": "minion.full.af37_ates_elementali",
+        "key_byte_offset": 375364,
+        "source_image_sha256": "2215710d77e0bd85136462df4d57af7b56209ee89641fb96a11c4f339b4a2add",
+        "size": [
+          256,
+          256
+        ],
+        "format": "WEBP",
+        "has_alpha": true,
+        "bytes": 23732
+      },
+      "extra_same_id_portrait_candidates": [
+        {
+          "embed_key": "af37_ates_elementali",
+          "key_byte_offset": 7645075,
+          "source_image_sha256": "9adb12d1b4301bf73bd4dbc230aa8f9364aad94ced3b516cc74bec2c11b6181d",
+          "size": [
+            512,
+            512
+          ],
+          "format": "WEBP",
+          "has_alpha": false,
+          "bytes": 18794
+        }
+      ],
+      "base_atlas": {
+        "shared": [
+          {
+            "embed_key": "unit.atlas.af37_ates_elementali",
+            "key_byte_offset": 1473551,
+            "source_image_sha256": "ef7554e838827011f32cb843cbda0c9bf409c5b9bbbdc52d33818340eac62411",
+            "size": [
+              512,
+              256
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 20312
+          }
+        ]
+      },
+      "stock_geometry_nominal": null
+    },
+    {
+      "code": "A07",
+      "id": "af37_buz_elementali",
+      "original_file_registry": "33_Buz_Elementali.png",
+      "canonical_card_reference": {
+        "embed_key": "minion.full.af37_buz_elementali",
+        "key_byte_offset": 407069,
+        "source_image_sha256": "3cec41d96494aaef99b37181dd1026e4a923d664f1c48c9b4181d918cab50f5b",
+        "size": [
+          256,
+          256
+        ],
+        "format": "WEBP",
+        "has_alpha": true,
+        "bytes": 24606
+      },
+      "extra_same_id_portrait_candidates": [
+        {
+          "embed_key": "af37_buz_elementali",
+          "key_byte_offset": 7670184,
+          "source_image_sha256": "2e3c416c10e020e2d859008d8f1c74b47968aa0bec2416f21b9e3d0b0237f6b6",
+          "size": [
+            512,
+            512
+          ],
+          "format": "WEBP",
+          "has_alpha": false,
+          "bytes": 18086
+        }
+      ],
+      "base_atlas": {
+        "shared": [
+          {
+            "embed_key": "unit.atlas.af37_buz_elementali",
+            "key_byte_offset": 1500695,
+            "source_image_sha256": "93259391822bb27cb170d3f76447c62816a4cae565da44c20f2dbed0a26ac9b0",
+            "size": [
+              512,
+              256
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 20296
+          }
+        ]
+      },
+      "stock_geometry_nominal": null
+    },
+    {
+      "code": "A08",
+      "id": "afn_zincir_kiran",
+      "original_file_registry": null,
+      "canonical_card_reference": {
+        "embed_key": "afn_zincir_kiran",
+        "key_byte_offset": 10111767,
+        "source_image_sha256": "3394861664d7cd82e032ffa6af1b0e81cd1625dbdbe8260b8c8d80aa6177a7fb",
+        "size": [
+          384,
+          384
+        ],
+        "format": "WEBP",
+        "has_alpha": true,
+        "bytes": 39814
+      },
+      "extra_same_id_portrait_candidates": [],
+      "base_atlas": {
+        "idle": [
+          {
+            "embed_key": "afn_zincir_kiran/idle",
+            "key_byte_offset": 28784929,
+            "source_image_sha256": "e4f3df0fe950c217345c602978f92cffdc29465d3ed61f4280b73a55c9ed3082",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 166490
+          }
+        ],
+        "walk": [
+          {
+            "embed_key": "afn_zincir_kiran/walk",
+            "key_byte_offset": 29006967,
+            "source_image_sha256": "8348de50337517d4d1360ce3cc3353b38074c82c3d61a7dec96eb3979d4dcaad",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 156326
+          }
+        ],
+        "attack": [
+          {
+            "embed_key": "afn_zincir_kiran/attack",
+            "key_byte_offset": 28194584,
+            "source_image_sha256": "26db087f4d80bbf21108cb95f6f1eefe569b0d745ae78a3c8995efcf440d32e3",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 151114
+          }
+        ],
+        "hurt": [
+          {
+            "embed_key": "afn_zincir_kiran/hurt",
+            "key_byte_offset": 28569519,
+            "source_image_sha256": "98731804038032e8f9641ee855c3aa6bef9e527950bbc6362120145decd9dcd4",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 161520
+          }
+        ],
+        "death": [
+          {
+            "embed_key": "afn_zincir_kiran/death",
+            "key_byte_offset": 28396124,
+            "source_image_sha256": "7e41afbe212c3dd7718b42a5882e633a1da171868fcb59560dee1b9a03ececdb",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 130006
+          }
+        ]
+      },
+      "stock_geometry_nominal": {
+        "cell": 256,
+        "cols": 4,
+        "height": 179.2,
+        "width": 206.4,
+        "anchor": 224,
+        "stride": 0.118,
+        "hover": 0
+      }
+    },
+    {
+      "code": "A09",
+      "id": "afn_kirik_kuklaci",
+      "original_file_registry": null,
+      "canonical_card_reference": {
+        "embed_key": "afn_kirik_kuklaci",
+        "key_byte_offset": 9585163,
+        "source_image_sha256": "a74797a30605aa593eb825f202025cc432b51c98648a850f3199bb455c1aa236",
+        "size": [
+          384,
+          384
+        ],
+        "format": "WEBP",
+        "has_alpha": true,
+        "bytes": 47798
+      },
+      "extra_same_id_portrait_candidates": [],
+      "base_atlas": {
+        "idle": [
+          {
+            "embed_key": "afn_kirik_kuklaci/idle",
+            "key_byte_offset": 23063264,
+            "source_image_sha256": "6d6773576bf5ee4cbd3ea9a19828757eb609f35d7d2346a95ef4d16172de09e8",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 131874
+          }
+        ],
+        "walk": [
+          {
+            "embed_key": "afn_kirik_kuklaci/walk",
+            "key_byte_offset": 23239147,
+            "source_image_sha256": "e2487e0f7d780a10a8d15339d3fcab6d1c38ce907d87f2bd819a3d06867e425e",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 126364
+          }
+        ],
+        "attack": [
+          {
+            "embed_key": "afn_kirik_kuklaci/attack",
+            "key_byte_offset": 22577924,
+            "source_image_sha256": "bfc589a208603654bd496df267758ad1e62b83d1dbdf00fc1a9225586527bd03",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 132436
+          }
+        ],
+        "hurt": [
+          {
+            "embed_key": "afn_kirik_kuklaci/hurt",
+            "key_byte_offset": 22894693,
+            "source_image_sha256": "a9fca307c02137e856fde9d3316d1e16f963e9d01325c255768638e41808dfc2",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 126388
+          }
+        ],
+        "death": [
+          {
+            "embed_key": "afn_kirik_kuklaci/death",
+            "key_byte_offset": 22754561,
+            "source_image_sha256": "27b9aeae258e92ee4e3dc9c5c3b4b874822179bcda9f1042766c3e9d059439c5",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 105058
+          }
+        ]
+      },
+      "stock_geometry_nominal": {
+        "cell": 256,
+        "cols": 4,
+        "height": 147.2,
+        "width": 150.4,
+        "anchor": 195.2,
+        "stride": 0.115,
+        "hover": 0
+      }
+    },
+    {
+      "code": "A10",
+      "id": "afn_kirik_saat_efendisi",
+      "original_file_registry": null,
+      "canonical_card_reference": {
+        "embed_key": "afn_kirik_saat_efendisi",
+        "key_byte_offset": 9648941,
+        "source_image_sha256": "c14a7fe1170228c10784ee44c0207ab82d4ad08c7a5d93056abdf1d1c5d95b89",
+        "size": [
+          384,
+          384
+        ],
+        "format": "WEBP",
+        "has_alpha": true,
+        "bytes": 45002
+      },
+      "extra_same_id_portrait_candidates": [],
+      "base_atlas": {
+        "idle": [
+          {
+            "embed_key": "afn_kirik_saat_efendisi/idle",
+            "key_byte_offset": 24024756,
+            "source_image_sha256": "86778c547c9474a523b108273ca034620c24264a03c004e28cdee5e60c026d42",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 174168
+          }
+        ],
+        "walk": [
+          {
+            "embed_key": "afn_kirik_saat_efendisi/walk",
+            "key_byte_offset": 24257037,
+            "source_image_sha256": "61bcfd900f9982f0d3de34faee1f7ae66c7482c7058ad25b3b68ea9df79e8b3d",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 159878
+          }
+        ],
+        "attack": [
+          {
+            "embed_key": "afn_kirik_saat_efendisi/attack",
+            "key_byte_offset": 23407686,
+            "source_image_sha256": "30b33d951688623fe370412e4cc4dfe9b4dddd73818e5abca0d6f4a73f325a84",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 155372
+          }
+        ],
+        "hurt": [
+          {
+            "embed_key": "afn_kirik_saat_efendisi/hurt",
+            "key_byte_offset": 23815075,
+            "source_image_sha256": "f57992736394011b138dde5c059312002f16dbca1046a749efe24ff401a3b913",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 157216
+          }
+        ],
+        "death": [
+          {
+            "embed_key": "afn_kirik_saat_efendisi/death",
+            "key_byte_offset": 23614909,
+            "source_image_sha256": "36c7a6d8a193d0ef4224f7b8ffe93a255051ea5fcb41ca0a000c7373eaad8c89",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 150080
+          }
+        ]
+      },
+      "stock_geometry_nominal": {
+        "cell": 256,
+        "cols": 4,
+        "height": 185.6,
+        "width": 155.2,
+        "anchor": 217.6,
+        "stride": 0.111,
+        "hover": 0.17
+      }
+    },
+    {
+      "code": "A11",
+      "id": "afn_donuk_mizrakci",
+      "original_file_registry": null,
+      "canonical_card_reference": {
+        "embed_key": "afn_donuk_mizrakci",
+        "key_byte_offset": 9172081,
+        "source_image_sha256": "8ceb311e2508b805a4e92cf06486d6c1092fc403dfc11e772bd0fccacc730151",
+        "size": [
+          384,
+          384
+        ],
+        "format": "WEBP",
+        "has_alpha": true,
+        "bytes": 39058
+      },
+      "extra_same_id_portrait_candidates": [],
+      "base_atlas": {
+        "idle": [
+          {
+            "embed_key": "afn_donuk_mizrakci/idle",
+            "key_byte_offset": 17437745,
+            "source_image_sha256": "aacd509d0b21650c3d50512a8b70959be63b31b9443750e823014123d788611f",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 116924
+          }
+        ],
+        "walk": [
+          {
+            "embed_key": "afn_donuk_mizrakci/walk",
+            "key_byte_offset": 17593697,
+            "source_image_sha256": "bbfcda42533dc23a4fb35773710e332cc00851869899447de220f442e603dcf6",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 112560
+          }
+        ],
+        "attack": [
+          {
+            "embed_key": "afn_donuk_mizrakci/attack",
+            "key_byte_offset": 16992974,
+            "source_image_sha256": "827efff438df1bbf5d875606e757419c3b119295622c07002185f202c656113a",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 116786
+          }
+        ],
+        "hurt": [
+          {
+            "embed_key": "afn_donuk_mizrakci/hurt",
+            "key_byte_offset": 17281537,
+            "source_image_sha256": "3e9fad9e835e71520fa4b135fa9480535c3d1a0e7a13754dbb45feb2ae4ec214",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 117116
+          }
+        ],
+        "death": [
+          {
+            "embed_key": "afn_donuk_mizrakci/death",
+            "key_byte_offset": 17148744,
+            "source_image_sha256": "69aec37c36f3fe7182ed352302f5d10dbfd1c659a583577af5373bc16e5e472d",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 99554
+          }
+        ]
+      },
+      "stock_geometry_nominal": {
+        "cell": 256,
+        "cols": 4,
+        "height": 160,
+        "width": 147.2,
+        "anchor": 201.6,
+        "stride": 0.113,
+        "hover": 0
+      }
+    },
+    {
+      "code": "A12",
+      "id": "afn_kapi_ustasi",
+      "original_file_registry": null,
+      "canonical_card_reference": {
+        "embed_key": "afn_kapi_ustasi",
+        "key_byte_offset": 9379818,
+        "source_image_sha256": "4c8ec4ebe429e39b0180e3d72f489de484ccf829d5471651a0fcb30a3721f4f1",
+        "size": [
+          384,
+          384
+        ],
+        "format": "WEBP",
+        "has_alpha": true,
+        "bytes": 35422
+      },
+      "extra_same_id_portrait_candidates": [],
+      "base_atlas": {
+        "idle": [
+          {
+            "embed_key": "afn_kapi_ustasi/idle",
+            "key_byte_offset": 20520713,
+            "source_image_sha256": "fb44972bcaac72ca5495b987c6e3bc327b4a9725273a5e0bfab65492bdc851ac",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 129638
+          }
+        ],
+        "walk": [
+          {
+            "embed_key": "afn_kapi_ustasi/walk",
+            "key_byte_offset": 20693614,
+            "source_image_sha256": "7ef03b40c54878028a648ea906b072beafcc207febbde1bdbb3c9354d0bbea37",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 114742
+          }
+        ],
+        "attack": [
+          {
+            "embed_key": "afn_kapi_ustasi/attack",
+            "key_byte_offset": 20015563,
+            "source_image_sha256": "76981eb414cfdcca0e981304886975142a202621f2f75bc8865138d4abd1fb07",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 130802
+          }
+        ],
+        "hurt": [
+          {
+            "embed_key": "afn_kapi_ustasi/hurt",
+            "key_byte_offset": 20349088,
+            "source_image_sha256": "e77b8380323de97826bbf33bc5ab0aa47dd4675fee4fd3146713056795ef8bfe",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 128680
+          }
+        ],
+        "death": [
+          {
+            "embed_key": "afn_kapi_ustasi/death",
+            "key_byte_offset": 20190018,
+            "source_image_sha256": "85b7222cded34dfc9f1761a1f99117af0392732deca50f55c52b78d8304ae37a",
+            "size": [
+              1024,
+              512
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 119264
+          }
+        ]
+      },
+      "stock_geometry_nominal": {
+        "cell": 256,
+        "cols": 4,
+        "height": 184,
+        "width": 166.4,
+        "anchor": 217.6,
+        "stride": 0.113,
+        "hover": 0
+      }
+    },
+    {
+      "code": "A13",
+      "id": "af37_iskelet_savasci",
+      "original_file_registry": "22_Iskelet_Savasci.png",
+      "canonical_card_reference": {
+        "embed_key": "minion.full.af37_iskelet_savasci",
+        "key_byte_offset": 697547,
+        "source_image_sha256": "9c47de10d8eb38023536f05c0c0bf6cf64a844a3d755e88347c3a5a416e1ba78",
+        "size": [
+          256,
+          256
+        ],
+        "format": "WEBP",
+        "has_alpha": true,
+        "bytes": 13286
+      },
+      "extra_same_id_portrait_candidates": [
+        {
+          "embed_key": "af37_iskelet_savasci",
+          "key_byte_offset": 7984858,
+          "source_image_sha256": "a48cd743771b542b9b447cee3de4999aef53357519852217c8bc06c672729967",
+          "size": [
+            512,
+            512
+          ],
+          "format": "WEBP",
+          "has_alpha": false,
+          "bytes": 20720
+        }
+      ],
+      "base_atlas": {
+        "shared": [
+          {
+            "embed_key": "unit.atlas.af37_iskelet_savasci",
+            "key_byte_offset": 1743313,
+            "source_image_sha256": "358a87073daa4bbd3343266a520a6f6256da80f04c5199643fc246df17916a3b",
+            "size": [
+              512,
+              256
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 11338
+          }
+        ]
+      },
+      "stock_geometry_nominal": null
+    },
+    {
+      "code": "A14",
+      "id": "af37_iskelet_kalkanli",
+      "original_file_registry": "25_Iskelet_Kalkanli.png",
+      "canonical_card_reference": {
+        "embed_key": "minion.full.af37_iskelet_kalkanli",
+        "key_byte_offset": 681081,
+        "source_image_sha256": "ec7fa0d99011158c63cf1dd1cf06c5b2b2f5a1bc3c27ae131e66b7bac242eee9",
+        "size": [
+          256,
+          256
+        ],
+        "format": "WEBP",
+        "has_alpha": true,
+        "bytes": 12302
+      },
+      "extra_same_id_portrait_candidates": [
+        {
+          "embed_key": "af37_iskelet_kalkanli",
+          "key_byte_offset": 7955364,
+          "source_image_sha256": "90b3a2709693051931f4ae6b2215f86f94d930c88005fd779a21049ec5d79778",
+          "size": [
+            512,
+            512
+          ],
+          "format": "WEBP",
+          "has_alpha": false,
+          "bytes": 22082
+        }
+      ],
+      "base_atlas": {
+        "shared": [
+          {
+            "embed_key": "unit.atlas.af37_iskelet_kalkanli",
+            "key_byte_offset": 1729512,
+            "source_image_sha256": "53aef430a7f9ea16fe8ce6e69e52a62779c4b0bedfea76c737798d66f9230e43",
+            "size": [
+              512,
+              256
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 10304
+          }
+        ]
+      },
+      "stock_geometry_nominal": null
+    },
+    {
+      "code": "A15",
+      "id": "af37_tas_devi",
+      "original_file_registry": "35_Tas_Devi.png",
+      "canonical_card_reference": {
+        "embed_key": "minion.full.af37_tas_devi",
+        "key_byte_offset": 1069451,
+        "source_image_sha256": "f5037800a9b7458fe455ba92ef502cead9c1cf450bdd5d9b8096584874a909ed",
+        "size": [
+          256,
+          256
+        ],
+        "format": "WEBP",
+        "has_alpha": true,
+        "bytes": 24688
+      },
+      "extra_same_id_portrait_candidates": [
+        {
+          "embed_key": "af37_tas_devi",
+          "key_byte_offset": 8419250,
+          "source_image_sha256": "285e18ef51707034a5302de0c85b93400c9f25140f8dbe87f5bc1baa4b049852",
+          "size": [
+            512,
+            512
+          ],
+          "format": "WEBP",
+          "has_alpha": true,
+          "bytes": 168354
+        }
+      ],
+      "base_atlas": {
+        "shared": [
+          {
+            "embed_key": "unit.atlas.af37_tas_devi",
+            "key_byte_offset": 2054378,
+            "source_image_sha256": "b4537418ffd69f6aa87dddf9a81da7c3d8a961c7ef99ad692454b41087c14258",
+            "size": [
+              512,
+              256
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 20146
+          }
+        ]
+      },
+      "stock_geometry_nominal": null
+    },
+    {
+      "code": "A16",
+      "id": "af37_orman_ruhu",
+      "original_file_registry": "34_Orman_Ruhu.png",
+      "canonical_card_reference": {
+        "embed_key": "minion.full.af37_orman_ruhu",
+        "key_byte_offset": 965187,
+        "source_image_sha256": "b0af1e36dc42cd7a73419cace76512e8a79bc058088d48a1c2357694e5c51cba",
+        "size": [
+          256,
+          256
+        ],
+        "format": "WEBP",
+        "has_alpha": true,
+        "bytes": 23986
+      },
+      "extra_same_id_portrait_candidates": [
+        {
+          "embed_key": "af37_orman_ruhu",
+          "key_byte_offset": 8307834,
+          "source_image_sha256": "3a10aab5d9be87d9c7498f88fb812d3497a5667c774bdb21c964e2b0c1f7c5b5",
+          "size": [
+            512,
+            512
+          ],
+          "format": "WEBP",
+          "has_alpha": false,
+          "bytes": 21414
+        }
+      ],
+      "base_atlas": {
+        "shared": [
+          {
+            "embed_key": "unit.atlas.af37_orman_ruhu",
+            "key_byte_offset": 1966978,
+            "source_image_sha256": "d4f64599720244b9c6bd47749afcd2d739f0031dd2d965a39b7337331ca23978",
+            "size": [
+              512,
+              256
+            ],
+            "format": "WEBP",
+            "has_alpha": true,
+            "bytes": 20672
+          }
+        ]
+      },
+      "stock_geometry_nominal": null
+    }
+  ]
+}
