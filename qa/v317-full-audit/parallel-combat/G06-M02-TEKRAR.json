@@ -1,0 +1,82 @@
+{
+  "sha": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "rows": 440,
+  "cases": {
+    "740-ally-1": {
+      "shieldSide": "R",
+      "weightedShieldVertices": 319,
+      "phases": {
+        "0": 84,
+        "1": 13,
+        "2": 4,
+        "3": 9
+      },
+      "firstShieldStep": 49,
+      "initialAbsorbedPool": 360,
+      "gapByPhaseCssMax": {
+        "0": 0,
+        "1": 2.4733761476290663e-06,
+        "2": 1.2517633541105046e-06,
+        "3": 2.0946062840626793e-06
+      },
+      "qaOffsetCssMin": 1.8124598639796603
+    },
+    "740-enemy-1": {
+      "shieldSide": "R",
+      "weightedShieldVertices": 319,
+      "phases": {
+        "0": 84,
+        "1": 13,
+        "2": 4,
+        "3": 9
+      },
+      "firstShieldStep": 49,
+      "initialAbsorbedPool": 360,
+      "gapByPhaseCssMax": {
+        "0": 0,
+        "1": 2.343478761559128e-06,
+        "2": 2.1962225832291225e-06,
+        "3": 2.326440946211928e-06
+      },
+      "qaOffsetCssMin": 1.8124597127361126
+    },
+    "800-ally-1": {
+      "shieldSide": "R",
+      "weightedShieldVertices": 319,
+      "phases": {
+        "0": 84,
+        "1": 13,
+        "2": 4,
+        "3": 9
+      },
+      "firstShieldStep": 49,
+      "initialAbsorbedPool": 360,
+      "gapByPhaseCssMax": {
+        "0": 0,
+        "1": 2.4733761476290663e-06,
+        "2": 1.2517633541105046e-06,
+        "3": 2.0946062840626793e-06
+      },
+      "qaOffsetCssMin": 1.8124598639796603
+    },
+    "800-enemy-1": {
+      "shieldSide": "R",
+      "weightedShieldVertices": 319,
+      "phases": {
+        "0": 84,
+        "1": 13,
+        "2": 4,
+        "3": 9
+      },
+      "firstShieldStep": 49,
+      "initialAbsorbedPool": 360,
+      "gapByPhaseCssMax": {
+        "0": 0,
+        "1": 2.343478761559128e-06,
+        "2": 2.1962225832291225e-06,
+        "3": 2.326440946211928e-06
+      },
+      "qaOffsetCssMin": 1.8124597127361126
+    }
+  }
+}
