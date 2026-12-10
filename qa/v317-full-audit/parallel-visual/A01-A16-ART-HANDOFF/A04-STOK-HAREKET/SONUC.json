@@ -1,0 +1,1505 @@
+{
+  "sha": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "mode": "Chromium Canvas 2D",
+  "summary": {
+    "normal": {
+      "runs": 4,
+      "shear_draws": 0,
+      "hits": 4,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "draws": 232,
+      "lift": [
+        0.0,
+        0.0
+      ],
+      "core_gap": [
+        0.0,
+        0.0
+      ],
+      "draw_from_lane": [
+        0.0,
+        0.0
+      ],
+      "frontreach": [
+        29.34,
+        48.9
+      ],
+      "frontHalfGap": [
+        0.0,
+        0.0
+      ],
+      "rearHalfGap": [
+        0.0,
+        1.4
+      ]
+    },
+    "hurt": {
+      "runs": 4,
+      "shear_draws": 0,
+      "hits": 8,
+      "frames": [
+        0
+      ],
+      "draws": 24,
+      "lift": [
+        0.0,
+        0.0
+      ],
+      "core_gap": [
+        0.0,
+        0.0
+      ],
+      "draw_from_lane": [
+        0.0,
+        0.0
+      ],
+      "frontreach": [
+        34.93,
+        34.93
+      ],
+      "frontHalfGap": [
+        0.0,
+        0.0
+      ],
+      "rearHalfGap": [
+        0.0,
+        0.0
+      ]
+    },
+    "walk": {
+      "runs": 4,
+      "shear_draws": 0,
+      "hits": 0,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "draws": 760,
+      "lift": [
+        0.0,
+        0.0
+      ],
+      "core_gap": [
+        0.0,
+        0.0
+      ],
+      "draw_from_lane": [
+        0.0,
+        0.0
+      ],
+      "frontreach": [
+        34.93,
+        37.72
+      ],
+      "frontHalfGap": [
+        0.0,
+        0.0
+      ],
+      "rearHalfGap": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "perFrameFirst": {
+    "740-ally-L1-normal": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 34.93,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      },
+      "1": {
+        "tick": 7,
+        "elapsed": 10.128,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 32.13,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      },
+      "2": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 29.34,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      },
+      "3": {
+        "tick": 19,
+        "elapsed": 10.32,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 41.91,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      },
+      "4": {
+        "tick": 24,
+        "elapsed": 10.4,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 46.1,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      },
+      "5": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 48.9,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      },
+      "6": {
+        "tick": 32,
+        "elapsed": 10.528,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 37.72,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      },
+      "7": {
+        "tick": 36,
+        "elapsed": 10.592,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 34.93,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      }
+    },
+    "740-ally-L1-hurt": {
+      "0": {
+        "tick": 12,
+        "elapsed": 10.208,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 34.93,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          2981,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      }
+    },
+    "740-enemy-L1-normal": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 34.93,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      },
+      "1": {
+        "tick": 7,
+        "elapsed": 10.128,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 32.13,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      },
+      "2": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 29.34,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      },
+      "3": {
+        "tick": 19,
+        "elapsed": 10.32,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 41.91,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      },
+      "4": {
+        "tick": 24,
+        "elapsed": 10.4,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 46.1,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      },
+      "5": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 48.9,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      },
+      "6": {
+        "tick": 32,
+        "elapsed": 10.528,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 37.72,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      },
+      "7": {
+        "tick": 36,
+        "elapsed": 10.592,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 34.93,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      }
+    },
+    "740-enemy-L1-hurt": {
+      "0": {
+        "tick": 12,
+        "elapsed": 10.208,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 34.93,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          2981,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      }
+    },
+    "800-ally-L1-normal": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 34.93,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      },
+      "1": {
+        "tick": 7,
+        "elapsed": 10.128,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 32.13,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      },
+      "2": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 29.34,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      },
+      "3": {
+        "tick": 19,
+        "elapsed": 10.32,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 41.91,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      },
+      "4": {
+        "tick": 24,
+        "elapsed": 10.4,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 46.1,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      },
+      "5": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 48.9,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      },
+      "6": {
+        "tick": 32,
+        "elapsed": 10.528,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 37.72,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      },
+      "7": {
+        "tick": 36,
+        "elapsed": 10.592,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 34.93,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      }
+    },
+    "800-ally-L1-hurt": {
+      "0": {
+        "tick": 12,
+        "elapsed": 10.208,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 34.93,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          2981,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      }
+    },
+    "800-enemy-L1-normal": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 34.93,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      },
+      "1": {
+        "tick": 7,
+        "elapsed": 10.128,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 32.13,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      },
+      "2": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 29.34,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      },
+      "3": {
+        "tick": 19,
+        "elapsed": 10.32,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 41.91,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      },
+      "4": {
+        "tick": 24,
+        "elapsed": 10.4,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 46.1,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      },
+      "5": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 48.9,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          1.4
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      },
+      "6": {
+        "tick": 32,
+        "elapsed": 10.528,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 37.72,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      },
+      "7": {
+        "tick": 36,
+        "elapsed": 10.592,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 34.93,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          2975
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      }
+    },
+    "800-enemy-L1-hurt": {
+      "0": {
+        "tick": 12,
+        "elapsed": 10.208,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 34.93,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          2981,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      }
+    },
+    "740-ally-L1-walk": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 36.32,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.96862719999996,
+        "groundY": 152.45335886
+      },
+      "1": {
+        "tick": 14,
+        "elapsed": 10.24,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 34.93,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 360.60140799999994,
+        "groundY": 152.4683579
+      },
+      "2": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 36.32,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 369.23418879999986,
+        "groundY": 152.48335694
+      },
+      "3": {
+        "tick": 42,
+        "elapsed": 10.688,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 37.72,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 377.8669695999998,
+        "groundY": 152.49835598
+      },
+      "4": {
+        "tick": 56,
+        "elapsed": 10.912,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 37.72,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 386.49975039999975,
+        "groundY": 152.51335502
+      },
+      "5": {
+        "tick": 71,
+        "elapsed": 11.152000000000001,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 36.32,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 395.74915839999966,
+        "groundY": 152.52942542
+      },
+      "6": {
+        "tick": 85,
+        "elapsed": 11.376000000000001,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 36.32,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 404.3819391999996,
+        "groundY": 152.54442446000002
+      },
+      "7": {
+        "tick": 99,
+        "elapsed": 11.600000000000001,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 37.72,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 413.01471999999956,
+        "groundY": 152.5594235
+      }
+    },
+    "740-enemy-L1-walk": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 36.32,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.03137280000004,
+        "groundY": 152.51601614
+      },
+      "1": {
+        "tick": 14,
+        "elapsed": 10.24,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 34.93,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 379.39859200000006,
+        "groundY": 152.5010171
+      },
+      "2": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 36.32,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 370.76581120000014,
+        "groundY": 152.48601806000002
+      },
+      "3": {
+        "tick": 42,
+        "elapsed": 10.688,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 37.72,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 362.1330304000002,
+        "groundY": 152.47101902
+      },
+      "4": {
+        "tick": 56,
+        "elapsed": 10.912,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 37.72,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 353.50024960000025,
+        "groundY": 152.45601998
+      },
+      "5": {
+        "tick": 71,
+        "elapsed": 11.152000000000001,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 36.32,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 344.25084160000034,
+        "groundY": 152.43994958000002
+      },
+      "6": {
+        "tick": 85,
+        "elapsed": 11.376000000000001,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 36.32,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 335.6180608000004,
+        "groundY": 152.42495054
+      },
+      "7": {
+        "tick": 99,
+        "elapsed": 11.600000000000001,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 37.72,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 326.98528000000044,
+        "groundY": 152.4099515
+      }
+    },
+    "800-ally-L1-walk": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 36.32,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 380.506624,
+        "groundY": 152.45335886
+      },
+      "1": {
+        "tick": 14,
+        "elapsed": 10.24,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 34.93,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 389.8393599999999,
+        "groundY": 152.4683579
+      },
+      "2": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 36.32,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 399.17209599999984,
+        "groundY": 152.48335694
+      },
+      "3": {
+        "tick": 42,
+        "elapsed": 10.688,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 37.72,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 408.5048319999998,
+        "groundY": 152.49835598
+      },
+      "4": {
+        "tick": 56,
+        "elapsed": 10.912,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 37.72,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 417.8375679999997,
+        "groundY": 152.51335502
+      },
+      "5": {
+        "tick": 71,
+        "elapsed": 11.152000000000001,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 36.32,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 427.83692799999966,
+        "groundY": 152.52942542
+      },
+      "6": {
+        "tick": 85,
+        "elapsed": 11.376000000000001,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 36.32,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 437.16966399999956,
+        "groundY": 152.54442446000002
+      },
+      "7": {
+        "tick": 99,
+        "elapsed": 11.600000000000001,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 37.72,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 446.5023999999995,
+        "groundY": 152.5594235
+      }
+    },
+    "800-enemy-L1-walk": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 36.32,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 419.493376,
+        "groundY": 152.51601614
+      },
+      "1": {
+        "tick": 14,
+        "elapsed": 10.24,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 34.93,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 410.1606400000001,
+        "groundY": 152.5010171
+      },
+      "2": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 36.32,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 400.82790400000016,
+        "groundY": 152.48601806000002
+      },
+      "3": {
+        "tick": 42,
+        "elapsed": 10.688,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 37.72,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 391.4951680000002,
+        "groundY": 152.47101902
+      },
+      "4": {
+        "tick": 56,
+        "elapsed": 10.912,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 37.72,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 382.1624320000003,
+        "groundY": 152.45601998
+      },
+      "5": {
+        "tick": 71,
+        "elapsed": 11.152000000000001,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 36.32,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 372.16307200000034,
+        "groundY": 152.43994958000002
+      },
+      "6": {
+        "tick": 85,
+        "elapsed": 11.376000000000001,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 36.32,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 362.83033600000044,
+        "groundY": 152.42495054
+      },
+      "7": {
+        "tick": 99,
+        "elapsed": 11.600000000000001,
+        "gap64": 0.0,
+        "logicalLift": 0.0,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 37.72,
+        "extraPose": null,
+        "sourceHalfGaps": [
+          0.0,
+          0.0
+        ],
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 353.4976000000005,
+        "groundY": 152.4099515
+      }
+    }
+  }
+}

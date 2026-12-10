@@ -1,0 +1,66 @@
+{
+  "nativeCell": [
+    80,
+    80
+  ],
+  "alphaMinUnion": 64,
+  "strictPremultipliedChannelOrAlphaThreshold": 0.15,
+  "rows": [
+    {
+      "idle_frame": 0,
+      "hurt_frame": 0,
+      "pixels_changed": 21,
+      "visible_union_pixels": 909,
+      "percent": 2.31
+    },
+    {
+      "idle_frame": 1,
+      "hurt_frame": 0,
+      "pixels_changed": 304,
+      "visible_union_pixels": 947,
+      "percent": 32.1
+    },
+    {
+      "idle_frame": 2,
+      "hurt_frame": 0,
+      "pixels_changed": 395,
+      "visible_union_pixels": 964,
+      "percent": 40.98
+    },
+    {
+      "idle_frame": 3,
+      "hurt_frame": 0,
+      "pixels_changed": 306,
+      "visible_union_pixels": 947,
+      "percent": 32.31
+    },
+    {
+      "idle_frame": 4,
+      "hurt_frame": 0,
+      "pixels_changed": 43,
+      "visible_union_pixels": 909,
+      "percent": 4.73
+    },
+    {
+      "idle_frame": 5,
+      "hurt_frame": 0,
+      "pixels_changed": 301,
+      "visible_union_pixels": 944,
+      "percent": 31.89
+    },
+    {
+      "idle_frame": 6,
+      "hurt_frame": 0,
+      "pixels_changed": 356,
+      "visible_union_pixels": 953,
+      "percent": 37.36
+    },
+    {
+      "idle_frame": 7,
+      "hurt_frame": 0,
+      "pixels_changed": 299,
+      "visible_union_pixels": 944,
+      "percent": 31.67
+    }
+  ]
+}
