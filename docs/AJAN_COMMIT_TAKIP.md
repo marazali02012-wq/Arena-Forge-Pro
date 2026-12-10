@@ -128,6 +128,14 @@
 
 ## QA, test, paket aracı ve rapor kayıtları
 
+### b8391ab · P0 Sefer masaüstü Canvas ilk darbe ve bellek örneği
+- **TEST BEKLİYOR** · QA / ölçüm · Ajan 4 · 2026-12-10 22:48:42 UTC
+- Dal: `dot/phase28-p0-nine-mode-qa`; commit: [`b8391ab6f142d4d59ea69c10327bc3ad33d87c60`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b8391ab6f142d4d59ea69c10327bc3ad33d87c60).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; oyun yaması yok.
+- Test: 740×360 gerçek masaüstü Canvas, 720 kare aralığı medyan 16,7/p95 16,8/maks 50,1 ms; ilk portal isabeti örneği. JS heap 73,0→77,6→68,0 MiB; Chrome süreç ağacı toplam PSS 674,7→781,5→777,0 MiB. Tek doğal başlangıç örneği, tam maç veya sızıntı kanıtı değil; süreç rolleri, 800, 10 maç, GPU ve fiziksel C55 açık.
+- Özel Drive kanıtı: `c388eb76b4de8f336c68231ec69411e0c0753bca1497832e4759b7ee29350bed`.
+- Dosya: `qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-07-DESKTOP-CANVAS.json`.
+
 ### 950ec7c · P0 gerçek Kolosus 2v2 uyumluluk engeli
 - **TEKNİK ENGEL** · QA / rapor · Ajan 5 · 2026-12-10 22:48:29 UTC
 - Dal: `dot/phase28-p0-online`; commit: [`950ec7cf66daa4bd750c17f781c45e6925b8559a`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/950ec7cf66daa4bd750c17f781c45e6925b8559a).
