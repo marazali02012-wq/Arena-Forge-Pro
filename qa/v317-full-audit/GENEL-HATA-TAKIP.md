@@ -225,3 +225,7 @@ Kaynak kimlik sırası M numarası değildir. Her satır tüm bireysel kabul ko�
 - Üç ankraj: Deste kapanışı ve gerçek savaş başlatma aynı dar temizleyiciyi çağırır; kaldırılmış yuvalardaki gözlemci ve bekleyen iş bırakılır. Atlas, kartlar, ödül, kayıt, denge ve savaş davranışı değişmedi.
 - Tam 3431→a371, 740×360 ve 800×360: iki yuvayı gerçek sürükleyle değiştir, kapat, tekrar aç ve dizilimi geri al; doğal yerel savaşı düğmeyle başlat, kartı orta koridora koy, gerçek destek büyüsünü sürükle ve bekleme süresini doğrula. Dört koşu sıfır JS hatası; 12 kart kimliği/sırası ve portre boyutu eşit, ekonomi aynı. Yeni sürümde eski ekranın pointer/render sahibi hem kapanış hem başlatmada bırakıldı. Görseller iki çözünürlükte gözle aynı; animasyon nedeniyle ekran pikseli birebir demek değil. QA özet SHA `546c85456e6c24cf9653e36111bee636e4dda790b7083a8aaa9b43bf9370dc98`.
 - [Bağımsız 740 kapsamlı 4/4 eski panel tutma kontrolü](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/016dd9a90a370db238af6d666cf1111eafdd3281). Özel ZIP'ler, geri dönüş ve guest test kanıtı sahibine özel tutulur; ham heap paylaşılmaz. Fiziksel cihaz FPS/RAM, tüm modlar ve yayın açık.
+
+### G04 · 6.2 Sol Faz 26 darbe tepkisi adayı
+
+- Doğrulanan Faz 26 üzerinde kaçınma, bağışıklık ve tam kalkan emilimindeki sahte hasar tepkisi giderildi. 144 eşli kontrollü Canvas vakasında HP ve kalkan tüketimi aynı. [Yama, sınırlar ve geri dönüş](q06-hit-truth/RAPOR.md). Aday ayrı dalda, ortak kurucu işaretçisi entegrasyon değerlendirmesinde Faz 26'da.
