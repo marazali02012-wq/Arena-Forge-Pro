@@ -1,0 +1,37 @@
+window.qaRam=(()=>{
+ const ID='afn_sicrayan_kocbasi';
+ const stop=()=>{if(af316Raf)cancelAnimationFrame(af316Raf);};
+ let u,t,sample=[],stones=[];
+ function unit(id,team,lane,x,uid,hp){
+  const s=heroStats(id);
+  return {uid,heroType:id,team,lane,x,level:s.level,hp,maxHp:hp,atk:s.atk,cd:99,attackPeriod:s.period,isRoster:true,speed:0,power:s.power,mass:s.mass,dots:{},showLabelUntil:0,spawnedAt:-20,facingDir:team==='ally'?1:-1,_af285R:9999};
+ }
+ window.qaRamFrame=(state,frame,img,facing,team,atlas)=>sample.push({state,frame,facing,team,atlas,bodyHash:img.src.slice(-64)});
+ window.qaRamGrave=(f,x,y)=>{if(f.heroType===ID)stones.push({team:f.team,lane:f.lane,x,y});};
+ return {
+  start(){window.__AFPOnlineContext=null;window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;
+   try{startGame('arena');}finally{window.__afVsPass=false;window.__AFPQueueFallbackBypass=false;}
+   stop();window.__AF321_FORCE_2D=true;af321Mode='2d';window.AFNewMinions.preload(ID,true);
+  },
+  ready(){draw(0);return window.__AFPBattleSceneArtReady===true;},
+  setup(team,lane,kind){
+   stop();elapsed=10;last=performance.now();lastPresentedFrame=last;
+   af285ResetBattleEffects();AFX.clear();fallenUnits=[];shots=[];af323Shots=[];af323Resolved=[];combatTexts=[];
+   if(af332B?.ally&&af332B?.enemy)af332B.ally.hero=af332B.enemy.hero='valen';
+   af330State=0x316;let seed=813;Math.random=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296;};
+   const dir=team==='ally'?1:-1, opp=team==='ally'?'enemy':'ally', gap=kind==='special'?.20:.06;
+   u=unit(ID,team,lane,.5-dir*gap/2,701,kind==='grave'?1:kind==='special'?150:3000);
+   t=unit('af37_kilicli_asker',opp,lane,.5+dir*gap/2,702,kind==='special'?150:3000);
+   if(kind==='walk')u.speed=dir*Math.abs(heroStats(ID).speed);
+   if(kind==='normal')u.cd=.2;
+   if(kind==='special'||kind==='cut')u._af285R=10.20;
+   if(kind==='hurt'||kind==='grave')t.cd=.2;
+   units=(kind==='idle'||kind==='walk')?[u]:[u,t]; draw(0);stop();
+  },
+  step(scenario){
+   stop();if(scenario==='cut'&&u._af285S===AF285_WIND&&elapsed>10.36)u.stunUntil=elapsed+1.4;sample=[];stones=[];enemyClock=eventClock=enemyEnergy=enemyGoldClock=0;tick(last+25);stop();
+   return {t:elapsed,frames:sample,stones,alive:units.includes(u),hp:[u.hp,t.hp],xs:[u.x,t.x],phase:u._af285S||0,travel:!!u._af285C?.data?.travel,offset:Math.round(1000*af285PoseDY(u,100))/1000,attacks:[u._afHits||0,t._afHits||0],portal:[allySharedHP,enemySharedHP],err:window.__afLastDrawError||null};
+  },
+  jpg(){return document.querySelector('canvas').toDataURL('image/webp',.82);}
+ };
+})();

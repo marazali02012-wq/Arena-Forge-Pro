@@ -1,0 +1,461 @@
+{
+  "sourceSha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "states": [
+    {
+      "scenario": "740-ally-0-normal",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 10.325000000000005,
+          "hpLost": 50,
+          "phase": 0,
+          "atlasCell": 9
+        },
+        {
+          "second": 11.775000000000025,
+          "hpLost": 33,
+          "phase": 0,
+          "atlasCell": 9
+        }
+      ],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "740-ally-0-special",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 11.075000000000015,
+          "hpLost": 34,
+          "phase": 3,
+          "atlasCell": 42
+        }
+      ],
+      "liftPercent": -58.892
+    },
+    {
+      "scenario": "740-ally-0-cut",
+      "ticks": 84,
+      "hits": [],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "740-ally-1-normal",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 10.325000000000005,
+          "hpLost": 50,
+          "phase": 0,
+          "atlasCell": 9
+        },
+        {
+          "second": 11.775000000000025,
+          "hpLost": 33,
+          "phase": 0,
+          "atlasCell": 9
+        }
+      ],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "740-ally-1-special",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 11.075000000000015,
+          "hpLost": 34,
+          "phase": 3,
+          "atlasCell": 42
+        }
+      ],
+      "liftPercent": -58.892
+    },
+    {
+      "scenario": "740-ally-1-cut",
+      "ticks": 84,
+      "hits": [],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "740-ally-2-normal",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 10.325000000000005,
+          "hpLost": 50,
+          "phase": 0,
+          "atlasCell": 9
+        },
+        {
+          "second": 11.775000000000025,
+          "hpLost": 33,
+          "phase": 0,
+          "atlasCell": 9
+        }
+      ],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "740-ally-2-special",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 11.075000000000015,
+          "hpLost": 34,
+          "phase": 3,
+          "atlasCell": 42
+        }
+      ],
+      "liftPercent": -58.892
+    },
+    {
+      "scenario": "740-ally-2-cut",
+      "ticks": 84,
+      "hits": [],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "740-enemy-0-normal",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 10.325000000000005,
+          "hpLost": 50,
+          "phase": 0,
+          "atlasCell": 9
+        },
+        {
+          "second": 11.775000000000025,
+          "hpLost": 33,
+          "phase": 0,
+          "atlasCell": 9
+        }
+      ],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "740-enemy-0-special",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 11.075000000000015,
+          "hpLost": 34,
+          "phase": 3,
+          "atlasCell": 42
+        }
+      ],
+      "liftPercent": -58.892
+    },
+    {
+      "scenario": "740-enemy-0-cut",
+      "ticks": 84,
+      "hits": [],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "740-enemy-1-normal",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 10.325000000000005,
+          "hpLost": 50,
+          "phase": 0,
+          "atlasCell": 9
+        },
+        {
+          "second": 11.775000000000025,
+          "hpLost": 33,
+          "phase": 0,
+          "atlasCell": 9
+        }
+      ],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "740-enemy-1-special",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 11.075000000000015,
+          "hpLost": 34,
+          "phase": 3,
+          "atlasCell": 42
+        }
+      ],
+      "liftPercent": -58.892
+    },
+    {
+      "scenario": "740-enemy-1-cut",
+      "ticks": 84,
+      "hits": [],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "740-enemy-2-normal",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 10.325000000000005,
+          "hpLost": 50,
+          "phase": 0,
+          "atlasCell": 9
+        },
+        {
+          "second": 11.775000000000025,
+          "hpLost": 33,
+          "phase": 0,
+          "atlasCell": 9
+        }
+      ],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "740-enemy-2-special",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 11.075000000000015,
+          "hpLost": 34,
+          "phase": 3,
+          "atlasCell": 42
+        }
+      ],
+      "liftPercent": -58.892
+    },
+    {
+      "scenario": "740-enemy-2-cut",
+      "ticks": 84,
+      "hits": [],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "800-ally-0-normal",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 10.325000000000005,
+          "hpLost": 50,
+          "phase": 0,
+          "atlasCell": 9
+        },
+        {
+          "second": 11.775000000000025,
+          "hpLost": 33,
+          "phase": 0,
+          "atlasCell": 9
+        }
+      ],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "800-ally-0-special",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 11.075000000000015,
+          "hpLost": 34,
+          "phase": 3,
+          "atlasCell": 42
+        }
+      ],
+      "liftPercent": -58.892
+    },
+    {
+      "scenario": "800-ally-0-cut",
+      "ticks": 84,
+      "hits": [],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "800-ally-1-normal",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 10.325000000000005,
+          "hpLost": 50,
+          "phase": 0,
+          "atlasCell": 9
+        },
+        {
+          "second": 11.775000000000025,
+          "hpLost": 33,
+          "phase": 0,
+          "atlasCell": 9
+        }
+      ],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "800-ally-1-special",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 11.075000000000015,
+          "hpLost": 34,
+          "phase": 3,
+          "atlasCell": 42
+        }
+      ],
+      "liftPercent": -58.892
+    },
+    {
+      "scenario": "800-ally-1-cut",
+      "ticks": 84,
+      "hits": [],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "800-ally-2-normal",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 10.325000000000005,
+          "hpLost": 50,
+          "phase": 0,
+          "atlasCell": 9
+        },
+        {
+          "second": 11.775000000000025,
+          "hpLost": 33,
+          "phase": 0,
+          "atlasCell": 9
+        }
+      ],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "800-ally-2-special",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 11.075000000000015,
+          "hpLost": 34,
+          "phase": 3,
+          "atlasCell": 42
+        }
+      ],
+      "liftPercent": -58.892
+    },
+    {
+      "scenario": "800-ally-2-cut",
+      "ticks": 84,
+      "hits": [],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "800-enemy-0-normal",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 10.325000000000005,
+          "hpLost": 50,
+          "phase": 0,
+          "atlasCell": 9
+        },
+        {
+          "second": 11.775000000000025,
+          "hpLost": 33,
+          "phase": 0,
+          "atlasCell": 9
+        }
+      ],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "800-enemy-0-special",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 11.075000000000015,
+          "hpLost": 34,
+          "phase": 3,
+          "atlasCell": 42
+        }
+      ],
+      "liftPercent": -58.892
+    },
+    {
+      "scenario": "800-enemy-0-cut",
+      "ticks": 84,
+      "hits": [],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "800-enemy-1-normal",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 10.325000000000005,
+          "hpLost": 50,
+          "phase": 0,
+          "atlasCell": 9
+        },
+        {
+          "second": 11.775000000000025,
+          "hpLost": 33,
+          "phase": 0,
+          "atlasCell": 9
+        }
+      ],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "800-enemy-1-special",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 11.075000000000015,
+          "hpLost": 34,
+          "phase": 3,
+          "atlasCell": 42
+        }
+      ],
+      "liftPercent": -58.892
+    },
+    {
+      "scenario": "800-enemy-1-cut",
+      "ticks": 84,
+      "hits": [],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "800-enemy-2-normal",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 10.325000000000005,
+          "hpLost": 50,
+          "phase": 0,
+          "atlasCell": 9
+        },
+        {
+          "second": 11.775000000000025,
+          "hpLost": 33,
+          "phase": 0,
+          "atlasCell": 9
+        }
+      ],
+      "liftPercent": 0
+    },
+    {
+      "scenario": "800-enemy-2-special",
+      "ticks": 84,
+      "hits": [
+        {
+          "second": 11.075000000000015,
+          "hpLost": 34,
+          "phase": 3,
+          "atlasCell": 42
+        }
+      ],
+      "liftPercent": -58.892
+    },
+    {
+      "scenario": "800-enemy-2-cut",
+      "ticks": 84,
+      "hits": [],
+      "liftPercent": 0
+    }
+  ]
+}
