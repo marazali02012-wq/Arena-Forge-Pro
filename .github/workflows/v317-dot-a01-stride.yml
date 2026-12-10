@@ -1,0 +1,45 @@
+name: V317 Dot A01 world-space walk-only stride trace
+on:
+  push:
+    branches: ['recovery/v317-full-audit']
+    paths: ['.github/workflows/v317-dot-a01-stride.yml','qa/v317-full-audit/dot-visual-a01/stride-harness.py','qa/v317-full-audit/dot-visual-a01/stride-report.py']
+permissions:
+  actions: read
+  contents: read
+jobs:
+  stride:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 16
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Recover exact grounded A01 QA candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p base evidence
+          gh run download 48434342590 -R "$GITHUB_REPOSITORY" -n v317-rarity-visual-source-not-release --dir base
+          python3 -m pip install playwright==1.56.0 Pillow==11.3.0
+          python3 -m playwright install --with-deps chromium
+          qa=qa/v317-full-audit/dot-visual-a01
+          python3 "$qa/stride-harness.py" "$qa" harness
+          node --check harness/fixture.js
+          python3 "$qa/make-idle-preview.py" base/index.html idle.html "$qa/gece-yirticisi-concept.webp"
+          python3 "$qa/align-ground.py" idle.html "$qa/walk-atlas.webp" walk-ground.webp
+          python3 "$qa/patch-walk.py" idle.html candidate.html walk-ground.webp --grounded
+      - name: Trace actual draw coordinates while a single minion walks
+        run: |
+          set -euo pipefail
+          trap 'cp walk/checks.json evidence/checks.json 2>/dev/null || true; cp walk/*-failure.png evidence/ 2>/dev/null || true' EXIT
+          python3 harness/verify.py candidate.html walk cdd098db65458ef2fcafc738a71d77e5470aa4d61cc7417119816bbb2e960111
+          python3 qa/v317-full-audit/dot-visual-a01/stride-report.py walk evidence/stride.json | tee evidence/parity.txt
+          cp walk/740-ally-lane0-*-flow.webp evidence/
+          cp walk/800-enemy-lane2-*-flow.webp evidence/
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v317-dot-a01-stride-evidence
+          path: evidence/
+          retention-days: 14
