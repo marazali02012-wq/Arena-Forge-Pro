@@ -21,3 +21,11 @@ Aday SHA-256 `35878b950ceef49d6e8f09261504c2a43e366e81f29d948e483dc396e9c23200`.
 - Son SHA ile 800×360 Gizli Bölge tam maç, 52 sn, tek sonuç, 11 kart konuşlandırması ve sıfır JS hatası. Maç duman testi A02'nin desteden geldiğini doğrulamaz. G04 740×360, iki takım ve üç koridor 72 senaryo geçti. Aday baştan yeniden üretildi ve ilk çıktı ile bayt eşit.
 - Koyu saydam yürüyüş kaynağına ortak ton düzeltmesi ve ekrandaki yürüyüş mesafesine bağlı adım aralığı uygulandı. Görsel kontrol seçili oyun kareleriyle yapıldı. Donanım WebGL, fiziksel cihaz ve piksel düzeyinde ayak kayması ölçümü açık.
 - [Sahibe özel oynanabilir ZIP](https://drive.google.com/file/d/17AQyEbLdiB2aInBN1ZH4YQB9P2zRIesc/view) SHA-256 `396f98691d30f46893fffe502646fcc532597afa768236cef287bdabec30a60e`.
+
+## Ortak Faz 27
+
+- Yürüyüş hücresi ekranda kalırken uygulanan mesafe telafisi, kare içindeki yatay ayak kaymasını azaltır. Yürüyüşe giriş ve çıkışta gövde farkı zemine bağlı ve en fazla %8 ölçekle 100 ms içinde sönümlenir. Kareler arası anatomik basış ve cihaz görsel kabulü açık.
+- Tek Canvas çiziminde atlas hücresinin çerçevesi yerine opak figürü çevreleyen dikdörtgen kullanılır. 60 kare ortalaması kaynak piksel alanı %56,2 daha az. Aynı 800×360 yerel Chromium'da 180'er sıcak motor adımı, ABBA sırası. Önce iki koşunun p95'i 17,9 ve 7,3 ms, sonra 8,4 ve 7,3 ms. Bu değişken kısa ölçüm bir FPS kazancı veya cihaz GPU/RAM sonucu kanıtlamaz.
+- 12 eşli Chromium Canvas savaş sahnesi, 3.360 eş mekanik adım ve 60 gerçek normal temas. 800×360 G04 regresyonu 72/72. Ortak kurucunun çıktısı doğrudan adayla bayt eşit.
+- [Ortak kurucu](../shared-playable/build_shared.py) V320 HTML, A01 V2 delta ve A02 kaynak ZIP'ini alır. Oynanabilir HTML SHA-256 `30124655affe6ff9f81e7338875607e980b59d7849b8352999ae0c5dbb6bd9f3`. [Özel ZIP](https://drive.google.com/file/d/1-dEaaxVVBMsb5ISUbrC28c1l5CDicUyU/view) SHA-256 `8e752c5e810754bde7623200abf6d302e42cdccfdac481be7376f788cc64b608`.
+- [Savaş videosu](https://drive.google.com/file/d/1rzAUWC12KAdQkcLEWvlwVr8Aub-5zqUW/view), 800×360, 13,6 sn. Gerçek yerel savaş motoru, sabit adımlı kontrollü karşılaşma. Doğal tam maç veya donanım koşusu kapsamı yok. Aktarım [entegrasyon PR'ında](https://github.com/marazali02012-wq/Arena-Forge-Pro/pull/5) duyuruldu.

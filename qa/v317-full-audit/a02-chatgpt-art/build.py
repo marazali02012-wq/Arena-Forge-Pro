@@ -59,7 +59,7 @@ def make_atlas(source):
         center = np.median([(b[0] + b[2]) / 2 for _, b in refs])
         scale = HEIGHT / height
         first = index
-        tops = []
+        bounds = []
         for im, box in frames:
             if state == 'walk':
                 alpha = im.getchannel('A')
@@ -75,9 +75,9 @@ def make_atlas(source):
             if x < 0 or y < 0 or x + crop.width > CELL or y + crop.height > CELL:
                 raise ValueError(f'A02 frame exceeds cell: {state} {index-first}')
             atlas.alpha_composite(crop, (index % 8 * CELL + x, index // 8 * CELL + y))
-            tops.append(BASE - y)
+            bounds.append([x, y, crop.width, crop.height])
             index += 1
-        meta[state] = [first, tops]
+        meta[state] = [first, bounds]
     payload = BytesIO()
     atlas.save(payload, 'WEBP', lossless=True, method=6)
     return {'src': 'data:image/webp;base64,' + base64.b64encode(payload.getvalue()).decode(),

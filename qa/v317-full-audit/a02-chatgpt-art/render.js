@@ -44,15 +44,31 @@ function afA02Draw(ctx, u, motion, now, x, y, px, facing, alpha,
   } else if (state === 'walk') {
     frame = Math.floor((motion.a02Gait || 0) * 8);
   }
-  const [first, tops] = states[state];
+  const [first, bounds] = states[state];
   const index = first + frame;
+  const [left, top, width, spriteHeight] = bounds[frame];
+  const bodyTop = (base - top) * scale;
+  const walking = state === 'walk';
+  if (walking !== motion.a02Walking) {
+    motion.a02TransitionAt = now;
+    motion.a02TransitionScale = Math.max(-.08, Math.min(.08,
+      (motion.a02BodyTop || bodyTop) / bodyTop - 1));
+    motion.a02Walking = walking;
+  }
+  const blend = Math.max(0, 1 - (now - motion.a02TransitionAt) / .10);
+  const stretch = 1 + blend * motion.a02TransitionScale;
+  motion.a02BodyTop = bodyTop * stretch;
+  // Cancel sub-frame screen travel while the source sole remains in the same cell.
+  const gait = (motion.a02Gait || 0) * 8;
+  const plantOffset = walking ? (gait % 1 - .5) * px * (.46 / 8) : 0;
   ctx.save();
   ctx.globalAlpha *= alpha;
   ctx.translate(x, y);
   ctx.scale(-facing, 1);
-  ctx.drawImage(afA02Image, (index % 8) * cell, Math.floor(index / 8) * cell,
-    cell, cell, -cell * scale / 2, -base * scale, cell * scale, cell * scale);
+  ctx.drawImage(afA02Image, (index % 8) * cell + left, Math.floor(index / 8) * cell + top,
+    width, spriteHeight, (left - cell / 2) * scale + plantOffset,
+    (top - base) * scale * stretch, width * scale, spriteHeight * scale * stretch);
   ctx.restore();
-  return {top: tops[frame] * scale, muzzleX: x + facing * px * .414,
+  return {top: motion.a02BodyTop, muzzleX: x + facing * px * .414,
     muzzleY: y - px * .577, state, frame};
 }
