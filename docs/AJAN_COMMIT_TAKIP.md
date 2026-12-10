@@ -148,6 +148,12 @@
 
 ## QA, test, paket aracı ve rapor kayıtları
 
+### 13e8ad6 · Gizli Bölge: aynı hafta ödül bir kez
+- **TEST BEKLİYOR** · Yerel QA geçti; 800, hafta geçişi ve cihaz ayrı · Ajan 4 · 2026-12-10T23:42:41Z.
+- `dot/phase28-p0-nine-mode-qa`; [`13e8ad627af6132ec3199097518ede26ce603ffd`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/13e8ad627af6132ec3199097518ede26ce603ffd), `qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-12-GOLGE-WEEKLY.json`.
+- Girdi/çıktı aynı HTML `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`. 740 Canvas, iki doğal üçüncü aşama zaferi; ilkinde +6 mühür ve haftalık +250 kredi/+15 toz, ikincide +6 mühür ve haftalık ödül yok. Dört yeniden açılışta kayıt korundu. İlk iki aşama uygunluğu kontrollü test kurulumu.
+- Özel Drive ZIP SHA-256 `0e3850a2f44686aaac48568aab4bc6670056dbfa3321f6ad9aabdbfed13ec4a9`. Oyun yaması veya entegrasyon yok.
+
 ### fdf7d81 · Uzun bağlantı kopması: hükmen sonuç ve ödül kontrolü
 - **TEST BEKLİYOR** · Yerel QA geçti; canlı/cihaz ayrı · Ajan 5 · Dal `dot/phase28-p0-online`.
 - [`36dc4958a02685815352b7eef9c32bc4ebee138c`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/36dc4958a02685815352b7eef9c32bc4ebee138c) · 2026-12-10T23:38:24Z · `qa/v317-full-audit/phase28-p0-online/verify_grace_p0.py`.
