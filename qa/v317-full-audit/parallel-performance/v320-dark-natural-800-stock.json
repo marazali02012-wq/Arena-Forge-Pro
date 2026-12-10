@@ -1,0 +1,187 @@
+{
+  "stock_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "candidate_sha256": "73a997fb1a114324790cf45c6dbc6a55eb4bb1772a602bd4683f81e679abd07b",
+  "tested_instrumented_sha256": "6d9d34515b0dba3aa05c92124787a37294d3faac8178f7dc366128066e7ede35",
+  "kind": "stock",
+  "rows": [
+    {
+      "width": 800,
+      "mode": "dark",
+      "boot": {
+        "builds": [
+          "boss.ancient_giant",
+          "boss.death_lord",
+          "boss.forest_guardian",
+          "boss.infernal_behemoth",
+          "boss.shadow_stalker",
+          "boss.lava_dragon",
+          "boss.storm_dragon",
+          "boss.venom_hydra",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "playing": false
+      },
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_kullerin_hukumdari",
+        "playing": true,
+        "startClock": 0
+      },
+      "prep": {
+        "assetRequested": false,
+        "assetReady": false,
+        "exists": true,
+        "normalized": false,
+        "rig": false,
+        "building": false,
+        "failed": false,
+        "full": [
+          "boss.ancient_giant",
+          "boss.death_lord",
+          "boss.forest_guardian",
+          "boss.infernal_behemoth",
+          "boss.shadow_stalker",
+          "boss.lava_dragon",
+          "boss.storm_dragon",
+          "boss.venom_hydra",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "elapsed": 0.6451999999999537
+      },
+      "first": {
+        "key": "afp263:boss_kullerin_hukumdari",
+        "ok": false,
+        "textured": false,
+        "images": 0,
+        "authoredIdleCalls": 0,
+        "rig": false,
+        "kind": null,
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 667.8815587840002,
+        "y": 151.94468750000001,
+        "px": 0,
+        "lane": 1,
+        "hp": 118,
+        "norm": false,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.0267000000002,
+        "dispatchMs": 45127.59999999986,
+        "outerSourceCalls": 1,
+        "outerVisual": true,
+        "outerStack": [
+          "at afPartDraw (http://127.0.0.1:42293/:11839:7)",
+          "at Object.draw2D (http://127.0.0.1:42293/:11917:12)",
+          "at drawHero (http://127.0.0.1:42293/:17957:198)"
+        ],
+        "outerKind": "golem"
+      },
+      "canvas_sha256": "92bd2163e87dee76998ede195db496e659f757a0de03b6bfd61453dd5fbc5e58",
+      "actions": [
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 39819
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 39819,
+          "allyPortalHP": 38986
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 35746,
+          "allyPortalHP": 35931
+        },
+        {
+          "lane": 0,
+          "enemyPortalHP": 32506,
+          "allyPortalHP": 35931
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 31858,
+          "allyPortalHP": 35931
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 31858,
+          "allyPortalHP": 35931
+        },
+        {
+          "lane": 1,
+          "enemyPortalHP": 29914,
+          "allyPortalHP": 35931
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 27322,
+          "allyPortalHP": 35931
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 27322,
+          "allyPortalHP": 35931
+        },
+        {
+          "lane": 2,
+          "enemyPortalHP": 23895,
+          "allyPortalHP": 35931
+        }
+      ],
+      "spawn": {
+        "engineTime": 45.0100000000002,
+        "key": "afp263:boss_kullerin_hukumdari",
+        "portalHP": 23270,
+        "lane": 1,
+        "hp": 118,
+        "atk": 15,
+        "speed": -0.0775,
+        "period": 1.35,
+        "camera": "duel"
+      },
+      "first_correct": {
+        "key": "afp263:boss_kullerin_hukumdari",
+        "ok": true,
+        "textured": true,
+        "images": 1,
+        "authoredIdleCalls": 1,
+        "rig": false,
+        "kind": null,
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 666.0501760000001,
+        "y": 152.91226814,
+        "px": 101.00999999999999,
+        "lane": 1,
+        "hp": 118,
+        "norm": true,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.0600000000002,
+        "dispatchMs": 45190.19999999995
+      },
+      "fallback_before_correct_frames": 1,
+      "delay_to_correct_ms": 62.6,
+      "correct_canvas_sha256": "0797338799c5638272e0860b6f3cf546816e6900d48a4708e34b931e5206d12e",
+      "first_rig_atlas_sha256": null,
+      "hud_sha256": "edb091d2159bdb05d88bb943257c6f13e3442b2d74fa5ff9e3ddd8d2114203eb",
+      "page_errors": [],
+      "spawn_trigger": "scheduled",
+      "first_frame_green": false
+    }
+  ],
+  "complete": true,
+  "browser": "142.0.7444.59",
+  "green": false
+}
