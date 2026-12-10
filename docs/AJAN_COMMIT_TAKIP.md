@@ -16,6 +16,7 @@
 - Ajan 1 M01 tam hareket/görsel kabulü; 2 savaşta okunur minyon/atlas; 3 savaş motoru/çizim; 4 dokuz mod ve exact aday; 5 yerel gerçek istemci eşleşme/rejoin/sonuç; 6 Android özel derleme/cihaz performansı.
 - Bağımsız dalın yeni ucu [67d3f29](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/67d3f299a6e58abcf82c81deb5da3774e0efd288): G08 kaynak QA (180+18 kontrollü vaka); HTML kimliği aynı, yeni oyun yaması veya görsel onay değil.
 - Ajan 5 iş dalı: `dot/phase28-p0-online`, bağımsız Git tabanından açıldı. Yeni yama commit’i henüz yok.
+- Dokuz modun her birinde en az bir doğal terminal sonuç var: 9/9 sınırlı kapsam. Bir kısmı tek genişlik ve tek sonuç, Kupa/Sancak yerel iki istemci ve benzetimli kupa, Kolosus solo. Android, 2v2, canlı, tüm sonuçlar ve yayına kabul ayrı.
 - Gerçek 2v2 **TEKNİK ENGEL**: exact adayın kuyruğu `partySize:2`; mevcut yerel test sunucusu iki koltuklu. Eski dört koltuk düzeneği farklı HTML ve insan eşleşmesi kanıtı değil.
 - Ortak/ana dal, canlı ve Play korunuyor. Fiziksel Android, gerçek GPU ve canlı test yerel sonuçtan ayrı.
 
@@ -126,6 +127,14 @@
 - Dosyalar: `qa/v317-full-audit/phase28-systems/README.md`, `qa/v317-full-audit/phase28-systems/apply.py`, `qa/v317-full-audit/phase28-systems/run-pair.sh`, `qa/v317-full-audit/phase28-systems/summarize.py`, `qa/v317-full-audit/phase28-systems/summary-740.json`, `qa/v317-full-audit/phase28-systems/summary-800.json`, `qa/v317-full-audit/phase28-systems/verify-native-800-observed.py`, `qa/v317-full-audit/phase28-systems/verify-native.py`, `qa/v317-full-audit/phase28-systems/verify-rollover.cjs`, `qa/v317-full-audit/phase28-systems/verify-source.py`, `qa/v317-full-audit/phase28-systems/verify-weekly-ach.cjs`.
 
 ## QA, test, paket aracı ve rapor kayıtları
+
+### a63b35f · P0 Doruk Kulesi doğal kat zaferi
+- **TEST BEKLİYOR** · QA / rapor · Ajan 4 · 2026-12-10 22:41:16 UTC
+- Dal: `dot/phase28-p0-nine-mode-qa`; commit: [`a63b35fa379759ff5e6cd6f00f88bf73dade76fb`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a63b35fa379759ff5e6cd6f00f88bf73dade76fb).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`.
+- Test: gerçek 740×360, normal ilk kat girişi, doğal 27 sn zafer ve altı kart. +244 kredi/+1 Kule Mührü kayıtta, 1→2, kupa aynı, iki açılış ve 0 sayfa hatası. Sonuç resmi kat ve krediyi doğrular; mühür kalıcı kayıtta. 800, fiziksel ve tüm sonuç türleri açık. Oyun yaması yok.
+- Özel Drive kanıtı SHA-256 `75536a441c3820ac24c78da4d347537f142c4a38510b92136df72c3623ec164f`.
+- Dosyalar: `qa/v317-full-audit/phase28-p0-nine-mode-qa/README-05.md`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-05.json`, `qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/tower.py`.
 
 ### 2ef9d43 · P0 Gizli Bölge ve Gökyüzü doğal zaferleri
 - **TEST BEKLİYOR** · QA / rapor · Ajan 4 · 2026-12-10 22:38:29 UTC
