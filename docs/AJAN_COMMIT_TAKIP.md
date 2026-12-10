@@ -148,6 +148,14 @@
 
 ## QA, test, paket aracı ve rapor kayıtları
 
+### fdf7d81 · Uzun bağlantı kopması: hükmen sonuç ve ödül kontrolü
+- **TEST BEKLİYOR** · Yerel QA geçti; canlı/cihaz ayrı · Ajan 5 · Dal `dot/phase28-p0-online`.
+- [`36dc4958a02685815352b7eef9c32bc4ebee138c`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/36dc4958a02685815352b7eef9c32bc4ebee138c) · 2026-12-10T23:38:24Z · `qa/v317-full-audit/phase28-p0-online/verify_grace_p0.py`.
+- [`fdf7d81f4407144f3832fbeaf27ac044717c591e`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fdf7d81f4407144f3832fbeaf27ac044717c591e) · 2026-12-10T23:39:03Z · `qa/v317-full-audit/phase28-p0-online/P0-BAGLANTI-SURE-SONU.md`.
+- Kaynak/aday aynı HTML SHA-256: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`.
+- Yerel 740×360 ev sahibi ve 800×360 misafir: 23,040 sn misafir geçersiz; 25,071 sn ödülsüz hükmen zafer; 48/48 eş veriler, 4/4 yeniden açılışta 100 kupa ve 425 kredi; sıralama çağrısı yok. İlk RED’deki +175, iki maçsız kontrolle Kupa Yolu’nun önceden kazanılmış 25/100 eşiklerine bağlandı.
+- Özel Drive ZIP kanıtı SHA-256 `1374a66ed6d7e001863d0ec83b43d9f4ab7f1f6d8d7dcfe6db7f4f0b12148a51`. Ürün değişikliği ve entegrasyon yok.
+
 ### 204f004 · Kolosus sabit kademe ve boşta bellek denetimi
 - **TEST BEKLİYOR** · QA, oyun kodu değişmedi · Ajan 4 / performans paralel kontrolü · 2026-12-10T23:20:46Z.
 - Dal: `dot/phase28-p0-nine-mode-qa`; [`204f004d9c686720c0afed9876786143c3ee2ad0`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/204f004d9c686720c0afed9876786143c3ee2ad0).
