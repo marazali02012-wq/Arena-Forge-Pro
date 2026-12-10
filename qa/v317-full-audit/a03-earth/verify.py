@@ -16,7 +16,7 @@ fixture = fixture.replace(b'ready(){draw(0);return window.__AFPBattleSceneArtRea
     b"""ready(){
       draw(0);
       if(typeof afA03Ground==='function')afA03Ground(1,.5,.2,1);
-      return window.__AFPBattleSceneArtReady===true&&
+      return (!window.qaA03Ready||window.qaA03Ready())&&window.__AFPBattleSceneArtReady===true&&
         (typeof afA03Ground!=='function'||af310EarthImage?.naturalWidth===512);
     }""")
 fixture = fixture.replace(b'   drawn=[];me.__qaBulkArm=false;',
@@ -24,6 +24,12 @@ fixture = fixture.replace(b'   drawn=[];me.__qaBulkArm=false;',
      af285Cancel(me,af285Def(me),'QA');
    window.a03GroundDraws=[];window.a03Atlas=null;window.a03ArtFrame=null;
    drawn=[];me.__qaBulkArm=false;""")
+fixture = fixture.replace(b'   units=[me,target];',b'''   if(variant==='walk'){
+     me.x=.5-dir*.34;
+     me.speed=dir*.08;
+     me._af285R=9999;
+   }
+   units=[me,target];''')
 fixture = fixture.replace(b'if(cut&&me._af285S', b"if(cut==='wind'&&me._af285S")
 fixture = fixture.replace(b'   window.a03GroundDraws=[];', b'''   if(cut==='hurt'&&frame===0)me.cd=99;
    if(cut==='hurt'&&(frame===3||frame===22)){
@@ -44,6 +50,11 @@ for path, html in (('/base', baseline), ('/candidate', candidate)):
     assert data.count(hook) == data.count(marker) == 1
     documents[path] = data.replace(marker, fixture + marker).replace(hook, hook + b"""
   if(u.uid===701){window.a03Atlas=sprite?.frame??null;window.a03ArtFrame=sprite?.a03Art??null;}""")
+    if b'function afA03LoadArt()' in data:
+        art_hook = b' function draw(u, ctx, now, x, y, px) {'
+        assert documents[path].count(art_hook) == 1
+        documents[path] = documents[path].replace(art_hook,
+            b'window.qaA03Ready=()=>ready(afA03LoadArt());\n'+art_hook)
     if path == '/candidate' or b'function afA03Ground(' in data:
         assert documents[path].count(ground) == 1
         documents[path] = documents[path].replace(ground, ground + b"""
@@ -85,7 +96,7 @@ with sync_playwright() as pw:
             page.set_viewport_size({'width': width, 'height': 360})
             for team in ('ally', 'enemy'):
                 for lane in range(3):
-                    for scenario in ('normal', 'special', 'wind', 'travel', 'hurt'):
+                    for scenario in ('normal', 'special', 'wind', 'travel', 'hurt', 'walk'):
                         key = f'{width}-{team}-{lane}-{scenario}'
                         page.evaluate('args=>qaBowSpecial.setup(...args)',
                                       ['afn_toprak_yarici', team, lane, 'normal' if scenario=='hurt' else scenario])
@@ -93,7 +104,8 @@ with sync_playwright() as pw:
                           const rows=[], pics={};
                           for(let i=0;i<52;i++){
                             const row=qaBowSpecial.step(kind);rows.push(row);
-                            const phase=kind==='normal'&&row.hits&&row.atlas===9?'normal':
+                            const phase=kind==='normal'&&row.hits&&(row.atlas===9||row.art===30)?'normal':
+                              kind==='walk'&&row.art>=12&&row.art<24?'walk':
                               kind==='hurt'&&row.art===6?'hurt':
                               kind==='normal'&&row.art===0?'idle':
                               row.tunnel?'travel':row.phase===1?'entry':row.phase===3?'exit':null;
@@ -133,7 +145,9 @@ for key, pair in results.items():
         assert any(any(g[0]=='afn_toprak_yarici' for g in r['graves']) for r in new), key
         if b'const afA03ArtData' in documents['/candidate']:
             assert any(r['art'] in (5,6) for r in new), key
+    elif key.endswith('-walk'):
+        assert len({r['art'] for r in new if r['art'] in range(12,24)}) >= 8, key
     else:
-        contacts = lambda rows: [b['atlas'] for a,b in zip(rows,rows[1:]) if b['hits']>a['hits']]
-        assert contacts(old) == contacts(new) == [9, 9], key
+        contacts = lambda rows,field: [b[field] for a,b in zip(rows,rows[1:]) if b['hits']>a['hits']]
+        assert contacts(old,'atlas') == [9,9] and contacts(new,'art') == [30,30], key
 print(len(results), 'paired scenes;', sum(len(p['/base']) for p in results.values()), 'equal steps')
