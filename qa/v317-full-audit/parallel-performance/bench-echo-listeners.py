@@ -39,11 +39,25 @@ listeners=r"""
  localStorage.setItem('afpFtueOffV1','1');
  const add=EventTarget.prototype.addEventListener,rem=EventTarget.prototype.removeEventListener;
  let phase='boot',registrations=new WeakMap(),active=new Map(),next=0,profiles=new Map();
+ const collectAll=window.__qaRetTraceAll===true;
+ const localTargets=new WeakMap(),localRecords=[];
  const capture=(o)=>typeof o==='boolean'?o:!!o?.capture;
  function target(t){return t===window?'window':t===document?'document':null;}
  function key(t,n,o){return target(t)+'|'+n+'|'+capture(o);}
  window.__qaRetPhase=p=>{phase=p;};
- window.__qaRetListeners=()=>({active:[...active.values()],attempts:[...profiles]});
+ window.__qaRetListeners=()=>{
+  const local={};
+  if(collectAll){
+   for(const x of localRecords){
+    if(x.removed||!x.owner.deref()||!x.callback.deref())continue;
+    const k=x.label+'|'+x.k+'|'+x.stack;
+    (local[k]??={count:0,detached:0,phases:{}}).count++;
+    if(x.owner.deref()?.isConnected===false)local[k].detached++;
+    local[k].phases[x.phase]=(local[k].phases[x.phase]||0)+1;
+   }
+  }
+  return {active:[...active.values()],attempts:[...profiles],local};
+ };
  EventTarget.prototype.addEventListener=function(n,f,o){
   const res=add.apply(this,arguments);
   // once/signal registrations are deliberately untracked (native automatic removal).
@@ -56,12 +70,27 @@ listeners=r"""
     active.set(id,{k,stack,phase});x.set(k,id);profiles.set(site,(profiles.get(site)||0)+1);
    }
   }
+  if(collectAll&&!target(this)&&f&&(typeof f==='function'||typeof f==='object')&&!o?.once&&!o?.signal){
+   let m=localTargets.get(this);if(!m){m=new WeakMap();localTargets.set(this,m);}
+   let by=m.get(f);if(!by){by=new Map();m.set(f,by);}
+   const k=key(this,n,o);
+   if(!by.has(k)){
+    const stack=(new Error().stack||'').split('\n').slice(2,4).map(s=>s.trim()).join(' / ');
+    const label=this.nodeName+(this.id?'#'+this.id:'')||this.constructor?.name;
+    const rec={owner:new WeakRef(this),callback:new WeakRef(f),label,k,phase,stack,removed:false};
+    by.set(k,rec);localRecords.push(rec);
+   }
+  }
   return res;
  };
  EventTarget.prototype.removeEventListener=function(n,f,o){
   const res=rem.apply(this,arguments);
   const x=target(this)&&f&&registrations.get(f), k=key(this,n,o);
   if(x?.has(k)){active.delete(x.get(k));x.delete(k);}
+  if(collectAll&&f&&(typeof f==='function'||typeof f==='object')){
+   const m=localTargets.get(this)?.get(f);
+   if(m?.has(k)){m.get(k).removed=true;m.delete(k);}
+  }
   return res;
  };
 })();
@@ -77,7 +106,8 @@ with sync_playwright() as pw:
  evidence['browser_version']=b.version
  c=b.new_context(viewport={'width':width,'height':360})
  c.route('**/*',lambda r:r.continue_() if r.request.url.startswith(url) else r.abort())
- c.add_init_script(listeners);p=c.new_page()
+ c.add_init_script(('window.__qaRetTraceAll=true;\\n' if os.getenv('TRACE_ALL')=='1' else '')+listeners)
+ p=c.new_page()
  p.on('pageerror',lambda e:evidence['page_errors'].append(str(e)))
  cd=c.new_cdp_session(p)
  def sample(name,collect=False):
