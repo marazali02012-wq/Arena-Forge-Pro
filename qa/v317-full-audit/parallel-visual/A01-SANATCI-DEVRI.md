@@ -1,6 +1,6 @@
 # A01 Gece Yırtıcısı — çizim devri ve kabul kapısı
 
-**Karar:** 32 kare yürüyüşü koru. Baş/omuz için doğrulanan kısa motor geçişi geliştirme kapsamında yeşil; tam görsel kabul **açık**. Bu belge çizim üretmez ve oyunu değiştirmez.
+**Karar:** 32 kare yürüyüşü koru. Baş/omuz için doğrulanan kısa motor geçişi geliştirme kapsamında yeşil; tam görsel kabul **açık**. Dar geçiş ortak geliştirmede `b90fb6d3cacba143abf5703cb13ddccb772a1447` / HTML `19865bae4dbfaa2938ab7c476e9dae027c40a937164dc224d4afb28c1f81db29` ile kayıtlı; son rebase 4 eşli normal/özel çizim + Usta sandığı smoke geçti. Bu belge çizim üretmez ve oyunu değiştirmez.
 
 **Referans:** Kullanıcı kaynak paketi commit `05d7838c8040afd67305b155598634aebfc02ad0`; 240×240 hücre, 32 yürüyüş karesi. Eski motor `fdba4d5f…`, geçiş adayı `ece79020…`. Gerçek kontrollü oyun: 8 eşli senaryo, 740/800×360, iki takım/orta koridor, normal/özel geçiş. [Yavaş A/B oyun kaydı](https://drive.google.com/file/d/12VpBa0B2qh3VpTxdcsP58F49GhvSBzfp/view) · [Tam QA kanıtı](https://drive.google.com/file/d/1JRTqYTqFYqf8qHbWVPSm3p9Qok0_UBI2/view).
 

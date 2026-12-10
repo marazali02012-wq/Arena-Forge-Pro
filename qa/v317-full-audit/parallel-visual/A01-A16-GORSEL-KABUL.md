@@ -4,17 +4,17 @@ Sahip: Visual. Diğer ajanların mekanik/teknik testleri kanıt olarak kullanıl
 
 | ID | Minyon | Son görsel kayıt / bir sonraki kabul |
 |---|---|---|
-| A01 | Gece Yırtıcısı | 32 kare + sınırlı baş köprüsü ölçüldü; kuyruk/palet/uzak pati açık, [devir](A01-SANATCI-DEVRI.md). |
+| A01 | Gece Yırtıcısı | 32 kare + sınırlı baş köprüsü ortak geliştirme HTML’sine işlendi (`b90fb6d3…` / `19865bae…`); kuyruk/palet/uzak pati açık, [devir](A01-SANATCI-DEVRI.md). |
 | A02 | Kök Titanı | Stok ayak/kök referansı mevcut; teknik hareket kanıtı tam yeniden çizim sayılmaz. |
 | A03 | Toprak Yarıcı | Stok hareket/gerçek vuruş referansı mevcut; yeni görsel yok. |
 | A04 | Kehribar Şövalye | Stok el/silah/hasar referansı mevcut; yeni görsel yok. |
 | A05 | Sıçrayan Koçbaşı | Stok kimlik referansı; tam sıçrama/iniş ve gövde estetiği kabulü açık. |
-| A06 | Ateş Elementali | Motor/mesh teknik kanıt ve stok kaynak ayrı; gerçek beden ve animasyon kabulü açık. |
+| A06 | Ateş Elementali | [Stok beden: yürüyüş/normal/hasar/mezar denetimi](A06-ATES-ELEMENTALI-STOK-GORSEL.md); parıltı yüz/el ayrımını azaltıyor, yeni çizim kabulü açık. |
 | A07 | Buz Elementali | Normal/hurt/mezar verisi mevcut; yumruk ve torso tonları karışıyor [2199b4e]; yeni çizim yok. |
 | A08 | Zincir Kıran | [Stok el/zincir/diz ve normal isabet denetlendi](A08-ZINCIR-KIRAN-STOK-GORSEL.md); ana siluet sağlam ancak metal el/diz koyu kütleye karışıyor. Yeni çizim kabulü açık. |
 | A09 | Kırık Kuklacı | Mor hedef işareti için dar V2 öncesi/sonrası kontrolü var [84e3edb]; yenilenmiş gövde kabulü yok. |
 | A10 | Kırık Saat Efendisi | Stok havada duruş/silah-yüz referansı mevcut; yeni görsel yok. |
-| A11 | Donuk Mızrakçı | Stok gerçek hasar tepkisinde F0 görünür; F1–F5 stokta kullanılamıyor [516cf28]; tamamen yenilenmedi. |
+| A11 | Donuk Mızrakçı | Stok gerçek hasar tepkisinde F0 görünür; F1–F5 stokta kullanılamıyor [516cf28]. Ayrı #32 yanlış isabet görseli teknik RED [2cd09ce]; tamamen yenilenmedi. |
 | A12 | Kapı Ustası | Teknik aday mekanik kanıttır; görsel tam kabul ayrı. |
 | A13 | İskelet Savaşçı | Stok mesh referansı; el/silah ve gövde yürüyüşü tam kabulü açık. |
 | A14 | İskelet Kalkanlı | Kemik Duvarı emilimi ve mezar görüldü; eller/kılıç küçük [b79cb26]; tam kabul açık. |
