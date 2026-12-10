@@ -138,6 +138,13 @@
 
 ## QA, test, paket aracı ve rapor kayıtları
 
+### 204f004 · Kolosus sabit kademe ve boşta bellek denetimi
+- **TEST BEKLİYOR** · QA, oyun kodu değişmedi · Ajan 4 / performans paralel kontrolü · 2026-12-10T23:20:46Z.
+- Dal: `dot/phase28-p0-nine-mode-qa`; [`204f004d9c686720c0afed9876786143c3ee2ad0`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/204f004d9c686720c0afed9876786143c3ee2ad0).
+- Girdi/çıktı aynı HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`.
+- 740×360 masaüstü Canvas, aynı belgede beş doğal aktif yenilgi, kademe 1 sabit. Lobi toplam PSS 785,0/750,6/758,1/757,6/759,9 MiB. Son ölçüm 70 sn doğal beklemede 729,0’a, daha sonra yalnız tanı için zorlanan JS temizliğinde 687,1 MiB’a indi. Çizici ayrı ölçüldü. Bu test sürekli artış göstermedi; genel sızıntı, gerçek GPU ve fiziksel Android kararı değil.
+- Dosya: `qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-11-FIXED-STAGE-IDLE.json`. Özel Drive kanıtı doğrulandı; ZIP SHA-256 `28870c722255bed69c044233dc71de3673913ee2d265268094847ba28bcf0ce0`. Entegrasyon kuyruğuna alınmaz.
+
 ### 8db49d2 · Kolosus, art arda 10 maç bellek denetimi
 - **TEST BEKLİYOR** · QA, oyun kodu değişmedi · Ajan 4 / performans paralel kontrolü · 2026-12-10 23:12:28 UTC.
 - Dal: `dot/phase28-p0-nine-mode-qa`; [`8db49d291637e3bfcc651fa78474c87e16f7e067`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8db49d291637e3bfcc651fa78474c87e16f7e067).
