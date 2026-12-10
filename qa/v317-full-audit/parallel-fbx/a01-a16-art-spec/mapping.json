@@ -1,0 +1,210 @@
+[
+  {
+    "a": "A01",
+    "name": "Gece Yırtıcısı",
+    "id": "afn_gece_yirticisi",
+    "m": "58",
+    "equipment": "Dört pati ve ağız; silah yok",
+    "reuse": "Melee_Hook: yalnız bağımsız çene. M29 Wolf ayrı dört ayak referansı, otomatik gövde retarget yok.",
+    "archive": {
+      "path": "qa/v310/m58-fbx-shadow-jaw/REPORT.md",
+      "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+      "blob": "5c79712f7caedd4370311b0431121b767172d16f"
+    }
+  },
+  {
+    "a": "A02",
+    "name": "Kök Titanı",
+    "id": "afn_kok_titani",
+    "m": "29",
+    "equipment": "Dört kök ayağı ve ağır ön gövde",
+    "reuse": "Wolf.fbx Attack ve Idle_2_HeadLow; ayakları değil, gövde/baş eğrisini kullan.",
+    "archive": {
+      "path": "qa/v310/m29-fbx-root/REPORT.md",
+      "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+      "blob": "d7a4789e25aca79a12548aefce6d9ef254843898"
+    }
+  },
+  {
+    "a": "A03",
+    "name": "Toprak Yarıcı",
+    "id": "afn_toprak_yarici",
+    "m": "07",
+    "equipment": "Ön pençeler ve yer hattı; tünelde gövde yok",
+    "reuse": "KayKit Punch_A/Spawn_Ground örnekleri ve 8 sütun eski atlas; yeni gövdeyle eski piksel tabakası karışmasın.",
+    "archive": {
+      "path": "qa/v310/m07-fbx-earth/REPORT.md",
+      "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+      "blob": "57095893eaf0650971efd1d07889e0423a06775c"
+    }
+  },
+  {
+    "a": "A04",
+    "name": "Kehribar Şövalye",
+    "id": "afn_kehribar_sovalye",
+    "m": "23",
+    "equipment": "Kalkan, gövde zırhı, kavrama ve karşı vuruş",
+    "reuse": "Dodge_Forward/Melee_Block_Hit/Sword_Attack üst hareketi; gerçek koruma ve karşı vuruşla.",
+    "archive": {
+      "path": "qa/v310/m23-fbx-amber/REPORT.md",
+      "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+      "blob": "e47018fe74c5af6e8c3b16eecf0f9027ffd1825a"
+    }
+  },
+  {
+    "a": "A05",
+    "name": "Sıçrayan Koçbaşı",
+    "id": "afn_sicrayan_kocbasi",
+    "m": "04",
+    "equipment": "Dört toynak, boynuz ve iniş; insansı kemik yok",
+    "reuse": "Bull.fbx Attack_Headbutt ve Jump_toIdle; 8 sütun eski atlası yeni çizime doğrudan bindirme.",
+    "archive": {
+      "path": "qa/v310/m04-fbx-ram/REPORT.md",
+      "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+      "blob": "7fe97ef1a7244d0db0450b7f50a7728cb708654b"
+    }
+  },
+  {
+    "a": "A06",
+    "name": "Ateş Elementali",
+    "id": "af37_ates_elementali",
+    "m": "30",
+    "equipment": "Ağır alevli gövde; iki boş yumruk",
+    "reuse": "Ranged_Magic_Shoot özel kollar; normal yumruk ayrı.",
+    "archive": {
+      "path": "qa/v310/m30-fbx-fire/REPORT.md",
+      "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+      "blob": "2ea84f4e06ec85547e052c437dbbed34a1457cea"
+    }
+  },
+  {
+    "a": "A07",
+    "name": "Buz Elementali",
+    "id": "af37_buz_elementali",
+    "m": "31",
+    "equipment": "Ağır buzlu gövde; iki boş yumruk",
+    "reuse": "Ranged_Magic_Raise özel kollar; normal yumruk ve kök konumu aynı.",
+    "archive": {
+      "path": "qa/v310/m31-fbx-ice/REPORT.md",
+      "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+      "blob": "e0d549c8b9f9a65674953f86f3c7ddef16e2b34f"
+    }
+  },
+  {
+    "a": "A08",
+    "name": "Zincir Kıran",
+    "id": "afn_zincir_kiran",
+    "m": "59",
+    "equipment": "El, zincir başlangıcı ve kanca ucu ayrı",
+    "reuse": "Melee_2H_Attack_Stab el eğrisi yalnız zincir çıkışında.",
+    "archive": {
+      "path": "qa/v310/m59-fbx-chain-hook/REPORT.md",
+      "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+      "blob": "d8800fd1115a7978e106b88f830b4d4e93eb07f7"
+    }
+  },
+  {
+    "a": "A09",
+    "name": "Kırık Kuklacı",
+    "id": "afn_kirik_kuklaci",
+    "m": "54",
+    "equipment": "Sağ el ip soketi; ip kopmadan kukla bağlantısı",
+    "reuse": "Fishing_Tug sağ el eğrisi yalnız ipin çıkışı/çekişi.",
+    "archive": {
+      "path": "qa/v310/m54-fbx-broken-cord/REPORT.md",
+      "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+      "blob": "4d654b0c48e9b658a111f4d79795a36878f3c3cb"
+    }
+  },
+  {
+    "a": "A10",
+    "name": "Kırık Saat Efendisi",
+    "id": "afn_kirik_saat_efendisi",
+    "m": "55",
+    "equipment": "Saat çekirdeği ve mevcut hover",
+    "reuse": "Interact el örneği yalnız alan çekirdeği.",
+    "archive": {
+      "path": "qa/v310/m55-fbx-clock-field/REPORT.md",
+      "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+      "blob": "45bc0f8ad4f0b3510fc6d1d1210a0a4b901d0c09"
+    }
+  },
+  {
+    "a": "A11",
+    "name": "Donuk Mızrakçı",
+    "id": "afn_donuk_mizrakci",
+    "m": "38",
+    "equipment": "El-mızrak kabzası ve uç; ayak tabanı yerinde",
+    "reuse": "Throw göğüs/kalça/bilek üst bandı; normal gövde ve alt bant ayrı.",
+    "archive": {
+      "path": "qa/v310/m38-fbx-frost-spear/REPORT.md",
+      "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+      "blob": "ec26fda77df2d0077a6cab80426a12d7c9359c5a"
+    }
+  },
+  {
+    "a": "A12",
+    "name": "Kapı Ustası",
+    "id": "afn_kapi_ustasi",
+    "m": "52",
+    "equipment": "İki el/alet ve portal onarım simgesi ayrı",
+    "reuse": "Lockpick iki-el eğrisi yalnız hazırlık/kıvılcım; yeni rig yok.",
+    "archive": {
+      "path": "qa/v310/m52-fbx-gate-repair/REPORT.md",
+      "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+      "blob": "7fa940739fcced35b9132b1c3cd53a96c2c3b9f5"
+    }
+  },
+  {
+    "a": "A13",
+    "name": "İskelet Savaşçı",
+    "id": "af37_iskelet_savasci",
+    "m": "16",
+    "equipment": "Sol kılıç; stok sağ koruma noktası",
+    "reuse": "Sword_Regular_B normal sol el/silah; eski özel kullanım korunur.",
+    "archive": {
+      "path": "qa/v310/m16-fbx-bone/REPORT.md",
+      "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+      "blob": "4e9ff44f7f1d12b3f1de01a4c10face081cffc2d"
+    }
+  },
+  {
+    "a": "A14",
+    "name": "İskelet Kalkanlı",
+    "id": "af37_iskelet_kalkanli",
+    "m": "17",
+    "equipment": "Sol kılıç/sağ kalkan; yüzü örtme",
+    "reuse": "Sword_Regular_Combo normal, Shield_OneShot özel. Rijit silah katmanları ayrı.",
+    "archive": {
+      "path": "qa/v310/m17-fbx-ward/REPORT.md",
+      "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+      "blob": "4bbee96111ba87b93601a9a308aac77949e5ea4c"
+    }
+  },
+  {
+    "a": "A15",
+    "name": "Taş Devi",
+    "id": "af37_tas_devi",
+    "m": "26",
+    "equipment": "Ağır taş gövde, boş yumruk; dev ölçeği küçültülmez",
+    "reuse": "Yeti.fbx Punch/Weapon kol yolu ama alet yok/Jump_Land; gövde ve ayak teması korunur.",
+    "archive": {
+      "path": "qa/v310/m26-fbx-stone/REPORT.md",
+      "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+      "blob": "d8bd826179875c4bc5f7e46645185217bd6cf6c5"
+    }
+  },
+  {
+    "a": "A16",
+    "name": "Orman Ruhu",
+    "id": "af37_orman_ruhu",
+    "m": "47",
+    "equipment": "Orman gövdesi ve bağımsız filiz; yeni silah yok",
+    "reuse": "Farm_PlantSeed sadece özel kol/pelvis; kök hareketi yok.",
+    "archive": {
+      "path": "qa/v310/m47-fbx-taze-filiz/REPORT.md",
+      "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+      "blob": "df43a41dce9dac6e64c2cee2816b751016e3b573"
+    }
+  }
+]

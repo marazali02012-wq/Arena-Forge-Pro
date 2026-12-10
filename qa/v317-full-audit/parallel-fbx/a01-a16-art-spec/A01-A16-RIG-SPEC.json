@@ -1,0 +1,5614 @@
+{
+  "schema": "arena.v320.minion-art-handoff/1",
+  "source": {
+    "artifact": "exact reconstructed V320 HTML",
+    "sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+    "traceCommit": "1b176d2137deddce2b5ba04f7157266d23eb1ee7",
+    "tracePath": "qa/v317-full-audit/v319-visual-candidate/RAPOR.md",
+    "rebuildCommit": "14f6a96392b81ca1f65d0c5e75f685d9f5d45798",
+    "rebuildPath": "qa/v317-full-audit/v319-visual-candidate/patch_v320.py"
+  },
+  "qa": {
+    "screenSizes": [
+      [
+        740,
+        360
+      ],
+      [
+        800,
+        360
+      ]
+    ],
+    "teams": [
+      "ally",
+      "enemy"
+    ],
+    "lanes": [
+      0,
+      1,
+      2
+    ],
+    "states": [
+      "idle",
+      "walk",
+      "normal",
+      "special",
+      "hurt",
+      "grave"
+    ],
+    "a01Stock": "8bdeca9d59d65faf43a77c6259721f4becc0dcaf",
+    "rules": [
+      "No input or draft turns into approved art by being decoded",
+      "Compare body and selected layer at real damage, not just a cosmetic timer",
+      "No world root, HP, speed, energy, economy, targeting, facing rule or grave behavior change",
+      "Check paw/sole ground line, weapon socket, behind/front limbs and opacity using old baseline and approved art",
+      "Get real frames at both sizes, both teams, all lanes; visually inspect crowded readability",
+      "Isolate by ID; wrong or incomplete asset falls back to stock; no release acceptance"
+    ]
+  },
+  "cards": [
+    {
+      "a": "A01",
+      "name": "Gece Yırtıcısı",
+      "id": "afn_gece_yirticisi",
+      "m": "58",
+      "equipment": "Dört pati ve ağız; silah yok",
+      "reuse": "Melee_Hook: yalnız bağımsız çene. M29 Wolf ayrı dört ayak referansı, otomatik gövde retarget yok.",
+      "archive": {
+        "path": "qa/v310/m58-fbx-shadow-jaw/REPORT.md",
+        "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+        "blob": "5c79712f7caedd4370311b0431121b767172d16f"
+      },
+      "selectedV320Roster": true,
+      "cardPortrait": {
+        "sourceSection": "AF_NEW_PORTRAIT_OVERRIDE",
+        "key": "afn_gece_yirticisi",
+        "format": "WEBP",
+        "pixelSize": [
+          384,
+          384
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "sha256": "8ad449248e8c40a152b2649e8b74b1014560120868ee953a38980fcd3c70e779",
+        "bytes": 34750
+      },
+      "assetPack": {
+        "minion.full": null,
+        "minion.portrait": null,
+        "unit.atlas": null
+      },
+      "route": "AFNewMinions",
+      "facing": "left",
+      "geometry": {
+        "cell": 80,
+        "cols": 4,
+        "height": 41.0,
+        "width": 59.0,
+        "stride": 0.125,
+        "hover": 0,
+        "idle": [
+          [
+            20,
+            61,
+            20,
+            38
+          ],
+          [
+            20,
+            61,
+            21,
+            38
+          ],
+          [
+            20,
+            61,
+            21,
+            38
+          ],
+          [
+            20,
+            61,
+            21,
+            38
+          ],
+          [
+            20,
+            61,
+            20,
+            38
+          ],
+          [
+            21,
+            61,
+            20,
+            38
+          ],
+          [
+            21,
+            61,
+            20,
+            38
+          ],
+          [
+            21,
+            61,
+            20,
+            38
+          ]
+        ],
+        "walk": [
+          [
+            21,
+            61,
+            20,
+            38
+          ],
+          [
+            20,
+            60,
+            21,
+            38
+          ],
+          [
+            20,
+            60,
+            20,
+            38
+          ],
+          [
+            21,
+            61,
+            20,
+            38
+          ],
+          [
+            21,
+            61,
+            20,
+            38
+          ],
+          [
+            20,
+            61,
+            20,
+            38
+          ],
+          [
+            20,
+            60,
+            20,
+            38
+          ],
+          [
+            21,
+            61,
+            20,
+            38
+          ]
+        ],
+        "attack": [
+          [
+            20,
+            61,
+            20,
+            38
+          ],
+          [
+            19,
+            61,
+            24,
+            38
+          ],
+          [
+            19,
+            61,
+            25,
+            38
+          ],
+          [
+            21,
+            61,
+            17,
+            38
+          ],
+          [
+            21,
+            61,
+            14,
+            38
+          ],
+          [
+            21,
+            61,
+            12,
+            38
+          ],
+          [
+            21,
+            61,
+            20,
+            38
+          ],
+          [
+            20,
+            61,
+            20,
+            38
+          ]
+        ],
+        "hurt": [
+          [
+            20,
+            61,
+            20,
+            38
+          ],
+          [
+            14,
+            61,
+            25,
+            38
+          ],
+          [
+            14,
+            61,
+            29,
+            38
+          ],
+          [
+            15,
+            62,
+            28,
+            38
+          ],
+          [
+            14,
+            61,
+            26,
+            38
+          ],
+          [
+            14,
+            61,
+            24,
+            38
+          ],
+          [
+            20,
+            61,
+            22,
+            38
+          ],
+          [
+            20,
+            61,
+            21,
+            38
+          ]
+        ],
+        "death": [
+          [
+            20,
+            61,
+            20,
+            38
+          ],
+          [
+            14,
+            61,
+            26,
+            38
+          ],
+          [
+            16,
+            63,
+            28,
+            38
+          ],
+          [
+            25,
+            66,
+            29,
+            38
+          ],
+          [
+            30,
+            58,
+            19,
+            38
+          ],
+          [
+            32,
+            60,
+            19,
+            38
+          ],
+          [
+            33,
+            61,
+            19,
+            38
+          ],
+          [
+            34,
+            61,
+            18,
+            38
+          ]
+        ],
+        "anchor": 61
+      },
+      "stockSprites": {
+        "idle": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_gece_yirticisi/idle",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "a50822544449496aac4cbceac07951330765548d8a06127fb34837f1eb31f14b",
+          "bytes": 34176
+        },
+        "walk": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_gece_yirticisi/walk",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "a5fbc63c7555c3b0711f56fff22270d43862076c257eeb151db3b144946867df",
+          "bytes": 32238
+        },
+        "attack": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_gece_yirticisi/attack",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "71ff06b14d50a3a1402fc05f89391c82be9c03e1b3c665d86fd3a971607bfd7a",
+          "bytes": 33650
+        },
+        "hurt": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_gece_yirticisi/hurt",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "9eed9622e8884643bdc3e7f4a49fbc2b1208b6b26fc639e040714f533a135851",
+          "bytes": 32950
+        },
+        "death": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_gece_yirticisi/death",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "99bc281085c4f94996ad4add2418bba07cceff7f325ec647db41ad42789e9f3a",
+          "bytes": 29232
+        }
+      },
+      "artistContract": {
+        "stockCell": [
+          80,
+          80
+        ],
+        "outputGrid": [
+          4,
+          2
+        ],
+        "frames": 8,
+        "face": "left",
+        "states": [
+          "idle",
+          "walk",
+          "attack",
+          "skill",
+          "hurt",
+          "death"
+        ],
+        "anchor": "[top,feet,front,muzzleY] per frame; preserve stock height, stride, hover; only selected card gets authenticated skill binding"
+      },
+      "stockFBXEffectOnly": {
+        "symbol": "M58_HOOK",
+        "scope": "effect only, not body/backdrop",
+        "samples": 15,
+        "sha256CompactJSON": "7dde5cb31415cb59eed3eff8e4ef51282ee8804dcf2b66fe1174f0d09bbb3a45"
+      },
+      "abilityDeclaration": "group:9,role:'suikastçı',status:'dönüştürüldü',name:'Gölge Çenesi',icon:'🌑',",
+      "acceptance": "pending approved artwork and real comparison"
+    },
+    {
+      "a": "A02",
+      "name": "Kök Titanı",
+      "id": "afn_kok_titani",
+      "m": "29",
+      "equipment": "Dört kök ayağı ve ağır ön gövde",
+      "reuse": "Wolf.fbx Attack ve Idle_2_HeadLow; ayakları değil, gövde/baş eğrisini kullan.",
+      "archive": {
+        "path": "qa/v310/m29-fbx-root/REPORT.md",
+        "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+        "blob": "d7a4789e25aca79a12548aefce6d9ef254843898"
+      },
+      "selectedV320Roster": true,
+      "cardPortrait": {
+        "sourceSection": "AF_NEW_PORTRAIT_OVERRIDE",
+        "key": "afn_kok_titani",
+        "format": "WEBP",
+        "pixelSize": [
+          384,
+          384
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "sha256": "ceb4c63c73623e00d941d1a33ffd5c9ef79dc9cddf34fc8c63071c05b3d9acea",
+        "bytes": 53344
+      },
+      "assetPack": {
+        "minion.full": null,
+        "minion.portrait": null,
+        "unit.atlas": null
+      },
+      "route": "AFNewMinions",
+      "facing": "left",
+      "geometry": {
+        "cell": 80,
+        "cols": 4,
+        "height": 55.5,
+        "width": 61.0,
+        "stride": 0.117,
+        "hover": 0,
+        "idle": [
+          [
+            15,
+            70,
+            17,
+            38
+          ],
+          [
+            14,
+            70,
+            17,
+            38
+          ],
+          [
+            13,
+            70,
+            17,
+            38
+          ],
+          [
+            12,
+            70,
+            17,
+            38
+          ],
+          [
+            12,
+            70,
+            17,
+            38
+          ],
+          [
+            15,
+            70,
+            17,
+            38
+          ],
+          [
+            15,
+            70,
+            17,
+            38
+          ],
+          [
+            15,
+            70,
+            17,
+            38
+          ]
+        ],
+        "walk": [
+          [
+            14,
+            70,
+            13,
+            38
+          ],
+          [
+            14,
+            71,
+            16,
+            38
+          ],
+          [
+            13,
+            71,
+            16,
+            38
+          ],
+          [
+            12,
+            70,
+            16,
+            38
+          ],
+          [
+            12,
+            70,
+            16,
+            38
+          ],
+          [
+            14,
+            70,
+            16,
+            38
+          ],
+          [
+            11,
+            70,
+            15,
+            38
+          ],
+          [
+            14,
+            70,
+            16,
+            38
+          ]
+        ],
+        "attack": [
+          [
+            14,
+            71,
+            17,
+            38
+          ],
+          [
+            13,
+            71,
+            20,
+            38
+          ],
+          [
+            15,
+            71,
+            18,
+            38
+          ],
+          [
+            13,
+            71,
+            16,
+            38
+          ],
+          [
+            13,
+            71,
+            10,
+            38
+          ],
+          [
+            15,
+            71,
+            11,
+            38
+          ],
+          [
+            17,
+            71,
+            18,
+            38
+          ],
+          [
+            15,
+            70,
+            18,
+            38
+          ]
+        ],
+        "hurt": [
+          [
+            14,
+            70,
+            17,
+            38
+          ],
+          [
+            13,
+            70,
+            17,
+            38
+          ],
+          [
+            11,
+            70,
+            17,
+            38
+          ],
+          [
+            9,
+            71,
+            17,
+            38
+          ],
+          [
+            11,
+            70,
+            17,
+            38
+          ],
+          [
+            12,
+            70,
+            17,
+            38
+          ],
+          [
+            14,
+            70,
+            17,
+            38
+          ],
+          [
+            14,
+            70,
+            17,
+            38
+          ]
+        ],
+        "death": [
+          [
+            14,
+            70,
+            18,
+            38
+          ],
+          [
+            18,
+            70,
+            16,
+            38
+          ],
+          [
+            24,
+            70,
+            12,
+            38
+          ],
+          [
+            29,
+            70,
+            10,
+            38
+          ],
+          [
+            32,
+            70,
+            10,
+            38
+          ],
+          [
+            33,
+            70,
+            10,
+            38
+          ],
+          [
+            33,
+            70,
+            10,
+            38
+          ],
+          [
+            33,
+            70,
+            10,
+            38
+          ]
+        ],
+        "anchor": 70
+      },
+      "stockSprites": {
+        "idle": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kok_titani/idle",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "3e87edf60743cc83ce65b0e5b68e7fd645d96c40d02d5bb5a0f34133a0157413",
+          "bytes": 54982
+        },
+        "walk": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kok_titani/walk",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "ffc581bcdd4f6da63e48087e7e22c6ba3d73f792123c693f61325b7a8d8292d4",
+          "bytes": 58050
+        },
+        "attack": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kok_titani/attack",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "5a7661cfeeb78f767d83f5196d6c9586398ba6c0ea8237586c88e7f98e4821ad",
+          "bytes": 52658
+        },
+        "hurt": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kok_titani/hurt",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "37469365b78b1c99f515f3d3970693cd37fff7603d9b9f7ef4ec14fa4dca9371",
+          "bytes": 56132
+        },
+        "death": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kok_titani/death",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "5f59adde52c2954b48189a5713c765de3ffb931f18be38d7a4d4745d65b5f865",
+          "bytes": 44552
+        }
+      },
+      "artistContract": {
+        "stockCell": [
+          80,
+          80
+        ],
+        "outputGrid": [
+          4,
+          2
+        ],
+        "frames": 8,
+        "face": "left",
+        "states": [
+          "idle",
+          "walk",
+          "attack",
+          "skill",
+          "hurt",
+          "death"
+        ],
+        "anchor": "[top,feet,front,muzzleY] per frame; preserve stock height, stride, hover; only selected card gets authenticated skill binding"
+      },
+      "stockFBXUpperBodyCurve": {
+        "map": "afBulkBodyExtras",
+        "archiveSampleSha256": "5584f85da7be86bf1707088f662d1987943588a76b5f93dd33ac52c43d083dc6"
+      },
+      "abilityDeclaration": "group:11,role:'alan',status:'dönüştürüldü',name:'Kök Kuşatması',icon:'🌿',",
+      "acceptance": "pending approved artwork and real comparison"
+    },
+    {
+      "a": "A03",
+      "name": "Toprak Yarıcı",
+      "id": "afn_toprak_yarici",
+      "m": "07",
+      "equipment": "Ön pençeler ve yer hattı; tünelde gövde yok",
+      "reuse": "KayKit Punch_A/Spawn_Ground örnekleri ve 8 sütun eski atlas; yeni gövdeyle eski piksel tabakası karışmasın.",
+      "archive": {
+        "path": "qa/v310/m07-fbx-earth/REPORT.md",
+        "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+        "blob": "57095893eaf0650971efd1d07889e0423a06775c"
+      },
+      "selectedV320Roster": true,
+      "cardPortrait": {
+        "sourceSection": "AF_NEW_PORTRAIT_OVERRIDE",
+        "key": "afn_toprak_yarici",
+        "format": "WEBP",
+        "pixelSize": [
+          384,
+          384
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "sha256": "2002eab6f300e64f23eff1fc0a585b48846aee79ca6f1e48f59aadf2e8f4d225",
+        "bytes": 45532
+      },
+      "assetPack": {
+        "minion.full": null,
+        "minion.portrait": null,
+        "unit.atlas": null
+      },
+      "route": "AFNewMinions",
+      "facing": "left",
+      "geometry": {
+        "cell": 80,
+        "cols": 4,
+        "height": 49.0,
+        "width": 47.0,
+        "stride": 0.114,
+        "hover": 0,
+        "idle": [
+          [
+            14,
+            63,
+            24,
+            38
+          ],
+          [
+            13,
+            63,
+            24,
+            38
+          ],
+          [
+            13,
+            63,
+            24,
+            38
+          ],
+          [
+            13,
+            63,
+            24,
+            38
+          ],
+          [
+            14,
+            63,
+            24,
+            38
+          ],
+          [
+            15,
+            63,
+            24,
+            38
+          ],
+          [
+            15,
+            63,
+            24,
+            38
+          ],
+          [
+            15,
+            63,
+            24,
+            38
+          ]
+        ],
+        "walk": [
+          [
+            15,
+            63,
+            21,
+            38
+          ],
+          [
+            15,
+            63,
+            20,
+            38
+          ],
+          [
+            12,
+            62,
+            24,
+            38
+          ],
+          [
+            13,
+            63,
+            24,
+            38
+          ],
+          [
+            14,
+            63,
+            24,
+            38
+          ],
+          [
+            14,
+            62,
+            24,
+            38
+          ],
+          [
+            12,
+            62,
+            24,
+            38
+          ],
+          [
+            13,
+            63,
+            24,
+            38
+          ]
+        ],
+        "attack": [
+          [
+            14,
+            63,
+            24,
+            38
+          ],
+          [
+            13,
+            63,
+            22,
+            38
+          ],
+          [
+            13,
+            63,
+            23,
+            38
+          ],
+          [
+            14,
+            63,
+            15,
+            38
+          ],
+          [
+            14,
+            63,
+            12,
+            38
+          ],
+          [
+            14,
+            63,
+            10,
+            38
+          ],
+          [
+            13,
+            63,
+            23,
+            38
+          ],
+          [
+            14,
+            63,
+            24,
+            38
+          ]
+        ],
+        "hurt": [
+          [
+            14,
+            63,
+            24,
+            38
+          ],
+          [
+            12,
+            63,
+            21,
+            38
+          ],
+          [
+            11,
+            62,
+            25,
+            38
+          ],
+          [
+            12,
+            63,
+            24,
+            38
+          ],
+          [
+            12,
+            63,
+            22,
+            38
+          ],
+          [
+            12,
+            63,
+            19,
+            38
+          ],
+          [
+            14,
+            63,
+            25,
+            38
+          ],
+          [
+            14,
+            63,
+            24,
+            38
+          ]
+        ],
+        "death": [
+          [
+            14,
+            63,
+            24,
+            38
+          ],
+          [
+            11,
+            63,
+            22,
+            38
+          ],
+          [
+            14,
+            65,
+            24,
+            38
+          ],
+          [
+            23,
+            68,
+            25,
+            38
+          ],
+          [
+            20,
+            59,
+            18,
+            38
+          ],
+          [
+            22,
+            61,
+            18,
+            38
+          ],
+          [
+            23,
+            62,
+            17,
+            38
+          ],
+          [
+            23,
+            62,
+            17,
+            38
+          ]
+        ],
+        "anchor": 63
+      },
+      "stockSprites": {
+        "idle": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_toprak_yarici/idle",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "261df87d99ea2e117c7cb458f5ed9007693a0fa8af67ada09bc371dfc54c15e3",
+          "bytes": 37610
+        },
+        "walk": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_toprak_yarici/walk",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "dde3086e6c11b7f4b35d75b157d914db18544f809bca6d56aedd2d3458ec9a42",
+          "bytes": 35780
+        },
+        "attack": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_toprak_yarici/attack",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "2dad5533d3079a80d9bc3f87945f967cdb9682cdaff329dffac713cd9af87e18",
+          "bytes": 39588
+        },
+        "hurt": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_toprak_yarici/hurt",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "9163eea6edd9066b9c118d9fe7834076cbbe6b874ab24ce741fd1ca3cf745312",
+          "bytes": 38710
+        },
+        "death": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_toprak_yarici/death",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "bd38e00224436b281a6cb547cbcce28e25a8dd811e8a8d3728206caf3077034a",
+          "bytes": 34890
+        }
+      },
+      "artistContract": {
+        "stockCell": [
+          80,
+          80
+        ],
+        "outputGrid": [
+          4,
+          2
+        ],
+        "frames": 8,
+        "face": "left",
+        "states": [
+          "idle",
+          "walk",
+          "attack",
+          "skill",
+          "hurt",
+          "death"
+        ],
+        "anchor": "[top,feet,front,muzzleY] per frame; preserve stock height, stride, hover; only selected card gets authenticated skill binding"
+      },
+      "stockAlternativeFBXAtlas": {
+        "m": 7,
+        "file": "m07-fbx-earth/earth-fbx.webp",
+        "sha256": "1e09fad0195941adea3e7b13408795c4f32725452b06d7eaf9655e0344aa11bc",
+        "cell": 80,
+        "normal": [
+          9,
+          15
+        ],
+        "phases": [
+          [
+            24,
+            6
+          ],
+          null,
+          null
+        ],
+        "anchor": 0,
+        "raster": {
+          "sourceSection": "afBulkAtlases",
+          "key": "afn_toprak_yarici",
+          "format": "WEBP",
+          "pixelSize": [
+            640,
+            400
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "1e09fad0195941adea3e7b13408795c4f32725452b06d7eaf9655e0344aa11bc",
+          "bytes": 163478
+        }
+      },
+      "abilityDeclaration": "group:12,role:'alan',status:'dönüştürüldü',name:'Toprak Çıkışı',icon:'⛰️',",
+      "acceptance": "pending approved artwork and real comparison"
+    },
+    {
+      "a": "A04",
+      "name": "Kehribar Şövalye",
+      "id": "afn_kehribar_sovalye",
+      "m": "23",
+      "equipment": "Kalkan, gövde zırhı, kavrama ve karşı vuruş",
+      "reuse": "Dodge_Forward/Melee_Block_Hit/Sword_Attack üst hareketi; gerçek koruma ve karşı vuruşla.",
+      "archive": {
+        "path": "qa/v310/m23-fbx-amber/REPORT.md",
+        "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+        "blob": "e47018fe74c5af6e8c3b16eecf0f9027ffd1825a"
+      },
+      "selectedV320Roster": true,
+      "cardPortrait": {
+        "sourceSection": "AF_NEW_PORTRAIT_OVERRIDE",
+        "key": "afn_kehribar_sovalye",
+        "format": "WEBP",
+        "pixelSize": [
+          384,
+          384
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "sha256": "1da8017b049feb781631aadd8f529dfec2f0522cb13ab3567a06e49f6745fc24",
+        "bytes": 40114
+      },
+      "assetPack": {
+        "minion.full": null,
+        "minion.portrait": null,
+        "unit.atlas": null
+      },
+      "route": "AFNewMinions",
+      "facing": "left",
+      "geometry": {
+        "cell": 80,
+        "cols": 4,
+        "height": 50.0,
+        "width": 46.0,
+        "stride": 0.113,
+        "hover": 0,
+        "idle": [
+          [
+            13,
+            63,
+            22,
+            38
+          ],
+          [
+            13,
+            63,
+            22,
+            38
+          ],
+          [
+            13,
+            63,
+            22,
+            38
+          ],
+          [
+            13,
+            63,
+            22,
+            38
+          ],
+          [
+            13,
+            63,
+            22,
+            38
+          ],
+          [
+            14,
+            63,
+            22,
+            38
+          ],
+          [
+            14,
+            63,
+            22,
+            38
+          ],
+          [
+            14,
+            63,
+            22,
+            38
+          ]
+        ],
+        "walk": [
+          [
+            14,
+            63,
+            21,
+            38
+          ],
+          [
+            13,
+            62,
+            22,
+            38
+          ],
+          [
+            12,
+            61,
+            20,
+            38
+          ],
+          [
+            13,
+            62,
+            20,
+            38
+          ],
+          [
+            14,
+            63,
+            20,
+            38
+          ],
+          [
+            14,
+            62,
+            20,
+            38
+          ],
+          [
+            12,
+            61,
+            20,
+            38
+          ],
+          [
+            13,
+            62,
+            20,
+            38
+          ]
+        ],
+        "attack": [
+          [
+            13,
+            63,
+            22,
+            38
+          ],
+          [
+            13,
+            63,
+            24,
+            38
+          ],
+          [
+            13,
+            63,
+            26,
+            38
+          ],
+          [
+            16,
+            63,
+            17,
+            38
+          ],
+          [
+            16,
+            63,
+            14,
+            38
+          ],
+          [
+            16,
+            63,
+            12,
+            38
+          ],
+          [
+            14,
+            63,
+            20,
+            38
+          ],
+          [
+            13,
+            63,
+            22,
+            38
+          ]
+        ],
+        "hurt": [
+          [
+            13,
+            63,
+            22,
+            38
+          ],
+          [
+            16,
+            63,
+            18,
+            38
+          ],
+          [
+            15,
+            62,
+            21,
+            38
+          ],
+          [
+            16,
+            63,
+            20,
+            38
+          ],
+          [
+            16,
+            63,
+            19,
+            38
+          ],
+          [
+            16,
+            63,
+            16,
+            38
+          ],
+          [
+            13,
+            63,
+            24,
+            38
+          ],
+          [
+            13,
+            63,
+            23,
+            38
+          ]
+        ],
+        "death": [
+          [
+            13,
+            63,
+            22,
+            38
+          ],
+          [
+            15,
+            62,
+            19,
+            38
+          ],
+          [
+            18,
+            65,
+            21,
+            38
+          ],
+          [
+            26,
+            68,
+            22,
+            38
+          ],
+          [
+            27,
+            59,
+            20,
+            38
+          ],
+          [
+            30,
+            62,
+            19,
+            38
+          ],
+          [
+            31,
+            62,
+            19,
+            38
+          ],
+          [
+            31,
+            63,
+            19,
+            38
+          ]
+        ],
+        "anchor": 63
+      },
+      "stockSprites": {
+        "idle": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kehribar_sovalye/idle",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "b1d17e1ef9375fc41297f691bd2e2d01a19d693bba4a918492607a1bce3d6665",
+          "bytes": 27678
+        },
+        "walk": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kehribar_sovalye/walk",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "f5c5224aae8b75ee4777795af7ed35342679fd913f10e2ee936eb247edfcd9bd",
+          "bytes": 27234
+        },
+        "attack": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kehribar_sovalye/attack",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "d3c0630261aa5c73890d4f0c4e87ee68427f96cd189282ab2a6fd53f23f883fa",
+          "bytes": 29512
+        },
+        "hurt": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kehribar_sovalye/hurt",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "e37531c72b6199acfcd2c29d7bb80d0e0b927ea57f6ec28a9d2aafe693fb2d07",
+          "bytes": 30080
+        },
+        "death": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kehribar_sovalye/death",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "1e78710a31ed7f67f4590a67c153ee9d9fbf6479568fff654c656473c5129366",
+          "bytes": 27620
+        }
+      },
+      "artistContract": {
+        "stockCell": [
+          80,
+          80
+        ],
+        "outputGrid": [
+          4,
+          2
+        ],
+        "frames": 8,
+        "face": "left",
+        "states": [
+          "idle",
+          "walk",
+          "attack",
+          "skill",
+          "hurt",
+          "death"
+        ],
+        "anchor": "[top,feet,front,muzzleY] per frame; preserve stock height, stride, hover; only selected card gets authenticated skill binding"
+      },
+      "stockFBXUpperBodyCurve": {
+        "map": "afBulkBodyExtras",
+        "archiveSampleSha256": "19b96da674cb4360d919207ce095d70c8f68a624a7b67caec9c272189ce379ea"
+      },
+      "abilityDeclaration": "group:10,role:'tank',status:'dönüştürüldü',name:'Kehribar Muhafaza',icon:'🛡️',",
+      "acceptance": "pending approved artwork and real comparison"
+    },
+    {
+      "a": "A05",
+      "name": "Sıçrayan Koçbaşı",
+      "id": "afn_sicrayan_kocbasi",
+      "m": "04",
+      "equipment": "Dört toynak, boynuz ve iniş; insansı kemik yok",
+      "reuse": "Bull.fbx Attack_Headbutt ve Jump_toIdle; 8 sütun eski atlası yeni çizime doğrudan bindirme.",
+      "archive": {
+        "path": "qa/v310/m04-fbx-ram/REPORT.md",
+        "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+        "blob": "7fe97ef1a7244d0db0450b7f50a7728cb708654b"
+      },
+      "selectedV320Roster": true,
+      "cardPortrait": {
+        "sourceSection": "AF_NEW_PORTRAIT_OVERRIDE",
+        "key": "afn_sicrayan_kocbasi",
+        "format": "WEBP",
+        "pixelSize": [
+          384,
+          384
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "sha256": "3acacc7daacb51c5b080ce24a0b904213706e5ff85b242a3c54a8fcdea3e1a0e",
+        "bytes": 39734
+      },
+      "assetPack": {
+        "minion.full": null,
+        "minion.portrait": null,
+        "unit.atlas": null
+      },
+      "route": "AFNewMinions",
+      "facing": "left",
+      "geometry": {
+        "cell": 80,
+        "cols": 4,
+        "height": 53.0,
+        "width": 66.0,
+        "stride": 0.121,
+        "hover": 0,
+        "idle": [
+          [
+            18,
+            68,
+            15,
+            38
+          ],
+          [
+            15,
+            68,
+            15,
+            38
+          ],
+          [
+            14,
+            68,
+            15,
+            38
+          ],
+          [
+            12,
+            68,
+            15,
+            38
+          ],
+          [
+            11,
+            68,
+            15,
+            38
+          ],
+          [
+            15,
+            68,
+            15,
+            38
+          ],
+          [
+            19,
+            68,
+            15,
+            38
+          ],
+          [
+            20,
+            68,
+            15,
+            38
+          ]
+        ],
+        "walk": [
+          [
+            18,
+            68,
+            16,
+            38
+          ],
+          [
+            17,
+            68,
+            17,
+            38
+          ],
+          [
+            18,
+            68,
+            16,
+            38
+          ],
+          [
+            16,
+            68,
+            16,
+            38
+          ],
+          [
+            16,
+            68,
+            17,
+            38
+          ],
+          [
+            18,
+            67,
+            17,
+            38
+          ],
+          [
+            18,
+            68,
+            16,
+            38
+          ],
+          [
+            18,
+            68,
+            16,
+            38
+          ]
+        ],
+        "attack": [
+          [
+            18,
+            68,
+            16,
+            38
+          ],
+          [
+            20,
+            68,
+            16,
+            38
+          ],
+          [
+            24,
+            68,
+            13,
+            38
+          ],
+          [
+            26,
+            68,
+            11,
+            38
+          ],
+          [
+            29,
+            68,
+            10,
+            38
+          ],
+          [
+            23,
+            68,
+            12,
+            38
+          ],
+          [
+            19,
+            68,
+            15,
+            38
+          ],
+          [
+            18,
+            68,
+            15,
+            38
+          ]
+        ],
+        "hurt": [
+          [
+            18,
+            68,
+            16,
+            38
+          ],
+          [
+            16,
+            68,
+            17,
+            38
+          ],
+          [
+            15,
+            68,
+            17,
+            38
+          ],
+          [
+            15,
+            68,
+            17,
+            38
+          ],
+          [
+            17,
+            69,
+            17,
+            38
+          ],
+          [
+            18,
+            68,
+            16,
+            38
+          ],
+          [
+            18,
+            68,
+            16,
+            38
+          ],
+          [
+            19,
+            68,
+            17,
+            38
+          ]
+        ],
+        "death": [
+          [
+            18,
+            68,
+            20,
+            38
+          ],
+          [
+            20,
+            68,
+            19,
+            38
+          ],
+          [
+            24,
+            68,
+            16,
+            38
+          ],
+          [
+            30,
+            68,
+            12,
+            38
+          ],
+          [
+            32,
+            68,
+            11,
+            38
+          ],
+          [
+            36,
+            68,
+            10,
+            38
+          ],
+          [
+            36,
+            68,
+            10,
+            38
+          ],
+          [
+            36,
+            68,
+            10,
+            38
+          ]
+        ],
+        "anchor": 68
+      },
+      "stockSprites": {
+        "idle": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_sicrayan_kocbasi/idle",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "71e17521accd73cee33f310ac85df6827b0a39ef467068fad5b2c82758f3001d",
+          "bytes": 49232
+        },
+        "walk": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_sicrayan_kocbasi/walk",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "3960bbf5a743898149daf10dff6d1b670370ec624b4196d80647d66696fd3e57",
+          "bytes": 46770
+        },
+        "attack": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_sicrayan_kocbasi/attack",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "6a98a451a0f03345497ade0f024adbae29c516d169f8ea377992bd29aadade8c",
+          "bytes": 46246
+        },
+        "hurt": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_sicrayan_kocbasi/hurt",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "dcf4c323d736bd4baab524d112b28b94d331515a1369372e4eee34eff3a725e8",
+          "bytes": 46336
+        },
+        "death": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_sicrayan_kocbasi/death",
+          "format": "WEBP",
+          "pixelSize": [
+            320,
+            160
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "05e9c6d3a9f36154464f6c40508f3bd71b22ec7b5501d1c798cd4e562228fc0d",
+          "bytes": 36982
+        }
+      },
+      "artistContract": {
+        "stockCell": [
+          80,
+          80
+        ],
+        "outputGrid": [
+          4,
+          2
+        ],
+        "frames": 8,
+        "face": "left",
+        "states": [
+          "idle",
+          "walk",
+          "attack",
+          "skill",
+          "hurt",
+          "death"
+        ],
+        "anchor": "[top,feet,front,muzzleY] per frame; preserve stock height, stride, hover; only selected card gets authenticated skill binding"
+      },
+      "stockAlternativeFBXAtlas": {
+        "m": 4,
+        "file": "m04-fbx-ram/ram-fbx.webp",
+        "sha256": "0c76d0a71e00a188358c89c253b5c921abf4f4020f232fdb2b53acb373131b8f",
+        "cell": 80,
+        "normal": [
+          9,
+          15
+        ],
+        "phases": [
+          [
+            24,
+            6
+          ],
+          [
+            30,
+            12
+          ],
+          [
+            42,
+            6
+          ]
+        ],
+        "anchor": 0,
+        "raster": {
+          "sourceSection": "afBulkAtlases",
+          "key": "afn_sicrayan_kocbasi",
+          "format": "WEBP",
+          "pixelSize": [
+            640,
+            480
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "0c76d0a71e00a188358c89c253b5c921abf4f4020f232fdb2b53acb373131b8f",
+          "bytes": 163482
+        }
+      },
+      "abilityDeclaration": "group:12,role:'alan',status:'dönüştürüldü',name:'Koçbaşı İnişi',icon:'💥',",
+      "acceptance": "pending approved artwork and real comparison"
+    },
+    {
+      "a": "A06",
+      "name": "Ateş Elementali",
+      "id": "af37_ates_elementali",
+      "m": "30",
+      "equipment": "Ağır alevli gövde; iki boş yumruk",
+      "reuse": "Ranged_Magic_Shoot özel kollar; normal yumruk ayrı.",
+      "archive": {
+        "path": "qa/v310/m30-fbx-fire/REPORT.md",
+        "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+        "blob": "2ea84f4e06ec85547e052c437dbbed34a1457cea"
+      },
+      "selectedV320Roster": true,
+      "cardPortrait": {
+        "sourceSection": "afp94-card-portait-data",
+        "key": "af37_ates_elementali",
+        "format": "WEBP",
+        "pixelSize": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "alphaRange": null,
+        "sha256": "9adb12d1b4301bf73bd4dbc230aa8f9364aad94ced3b516cc74bec2c11b6181d",
+        "bytes": 18794
+      },
+      "assetPack": {
+        "minion.full": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "minion.full.af37_ates_elementali",
+          "format": "WEBP",
+          "pixelSize": [
+            256,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "2215710d77e0bd85136462df4d57af7b56209ee89641fb96a11c4f339b4a2add",
+          "bytes": 23732
+        },
+        "minion.portrait": null,
+        "unit.atlas": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "unit.atlas.af37_ates_elementali",
+          "format": "WEBP",
+          "pixelSize": [
+            512,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "ef7554e838827011f32cb843cbda0c9bf409c5b9bbbdc52d33818340eac62411",
+          "bytes": 20312
+        }
+      },
+      "route": "AF321 mesh + normal baked attack sheet",
+      "facing": "right",
+      "geometry": {
+        "normalCell": [
+          122,
+          141
+        ],
+        "normalGrid": [
+          4,
+          4
+        ],
+        "normalAnchor": [
+          -55,
+          -132
+        ],
+        "normalStyle": "punch",
+        "rig": {
+          "f": 1,
+          "atk": "punch",
+          "wh": "R",
+          "body": "heavy",
+          "hd": [
+            148.0,
+            70.0
+          ],
+          "hr": 24,
+          "horns": [
+            118,
+            15,
+            180,
+            52
+          ],
+          "nk": [
+            144.0,
+            96.0
+          ],
+          "pv": [
+            133.0,
+            148.0
+          ],
+          "sL": [
+            100.0,
+            105.0
+          ],
+          "eL": [
+            78.0,
+            135.0
+          ],
+          "hL": [
+            73.0,
+            160.0
+          ],
+          "sR": [
+            170.0,
+            108.0
+          ],
+          "eR": [
+            182.0,
+            135.0
+          ],
+          "hR": [
+            183.0,
+            160.0
+          ],
+          "iL": [
+            117.0,
+            160.0
+          ],
+          "kL": [
+            100.0,
+            195.0
+          ],
+          "fL": [
+            90.0,
+            226.0
+          ],
+          "iR": [
+            148.0,
+            160.0
+          ],
+          "kR": [
+            158.0,
+            195.0
+          ],
+          "fR": [
+            167.0,
+            226.0
+          ],
+          "w": [],
+          "fist": 1.4,
+          "ar": 14,
+          "lr": 15,
+          "tone": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "stockSprites": {
+        "bodyAndWeaponTexture": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "unit.atlas.af37_ates_elementali",
+          "format": "WEBP",
+          "pixelSize": [
+            512,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "ef7554e838827011f32cb843cbda0c9bf409c5b9bbbdc52d33818340eac62411",
+          "bytes": 20312
+        },
+        "normalAttack": {
+          "sourceSection": "afBatch2DData",
+          "key": "af37_ates_elementali",
+          "format": "WEBP",
+          "pixelSize": [
+            488,
+            564
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "b09a275160d4bb07e35b031a1a1860b9ff71efdda4016b8570f15fcf78faafe0",
+          "bytes": 296882
+        }
+      },
+      "artistContract": {
+        "meshTexture": [
+          512,
+          256
+        ],
+        "bodyPanel": "x0..255",
+        "weaponPanel": "x256..511 independent sockets",
+        "nativeNormalCell": [
+          122,
+          141
+        ],
+        "normalGrid": [
+          4,
+          4
+        ],
+        "normalFrames": 16,
+        "face": "right",
+        "states": [
+          "idle",
+          "walk",
+          "attack",
+          "skill",
+          "hurt",
+          "death"
+        ],
+        "stateRoute": "The remaining states use the existing AF321 mesh/state machine, not a 4×2 replacement. A changed mesh needs its own re-baked normal sheet, verified by ID and sockets."
+      },
+      "stockFBXRigCurve": {
+        "map": "afBulkRig",
+        "fields": [
+          "m",
+          "model",
+          "special"
+        ],
+        "sha256CompactJSON": "565a0f7cb494ac4b8b60a16b0f7ed213b678ed1126fd28a4616716dcdb76bbf6"
+      },
+      "abilityDeclaration": "group:2,role:'savaşçı',status:'eklendi',name:'Alev Dalgası',icon:'🌋',",
+      "acceptance": "pending approved artwork and real comparison"
+    },
+    {
+      "a": "A07",
+      "name": "Buz Elementali",
+      "id": "af37_buz_elementali",
+      "m": "31",
+      "equipment": "Ağır buzlu gövde; iki boş yumruk",
+      "reuse": "Ranged_Magic_Raise özel kollar; normal yumruk ve kök konumu aynı.",
+      "archive": {
+        "path": "qa/v310/m31-fbx-ice/REPORT.md",
+        "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+        "blob": "e0d549c8b9f9a65674953f86f3c7ddef16e2b34f"
+      },
+      "selectedV320Roster": true,
+      "cardPortrait": {
+        "sourceSection": "afp94-card-portait-data",
+        "key": "af37_buz_elementali",
+        "format": "WEBP",
+        "pixelSize": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "alphaRange": null,
+        "sha256": "2e3c416c10e020e2d859008d8f1c74b47968aa0bec2416f21b9e3d0b0237f6b6",
+        "bytes": 18086
+      },
+      "assetPack": {
+        "minion.full": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "minion.full.af37_buz_elementali",
+          "format": "WEBP",
+          "pixelSize": [
+            256,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "3cec41d96494aaef99b37181dd1026e4a923d664f1c48c9b4181d918cab50f5b",
+          "bytes": 24606
+        },
+        "minion.portrait": null,
+        "unit.atlas": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "unit.atlas.af37_buz_elementali",
+          "format": "WEBP",
+          "pixelSize": [
+            512,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "93259391822bb27cb170d3f76447c62816a4cae565da44c20f2dbed0a26ac9b0",
+          "bytes": 20296
+        }
+      },
+      "route": "AF321 mesh + normal baked attack sheet",
+      "facing": "right",
+      "geometry": {
+        "normalCell": [
+          136,
+          146
+        ],
+        "normalGrid": [
+          4,
+          4
+        ],
+        "normalAnchor": [
+          -61,
+          -133
+        ],
+        "normalStyle": "punch",
+        "rig": {
+          "f": 1,
+          "atk": "punch",
+          "wh": "R",
+          "body": "heavy",
+          "hd": [
+            150.0,
+            70.0
+          ],
+          "hr": 26,
+          "nk": [
+            143.0,
+            98.0
+          ],
+          "pv": [
+            128.0,
+            150.0
+          ],
+          "sL": [
+            95.0,
+            100.0
+          ],
+          "eL": [
+            65.0,
+            130.0
+          ],
+          "hL": [
+            60.0,
+            160.0
+          ],
+          "sR": [
+            172.0,
+            108.0
+          ],
+          "eR": [
+            185.0,
+            135.0
+          ],
+          "hR": [
+            185.0,
+            160.0
+          ],
+          "iL": [
+            110.0,
+            160.0
+          ],
+          "kL": [
+            90.0,
+            195.0
+          ],
+          "fL": [
+            85.0,
+            225.0
+          ],
+          "iR": [
+            148.0,
+            160.0
+          ],
+          "kR": [
+            155.0,
+            195.0
+          ],
+          "fR": [
+            163.0,
+            225.0
+          ],
+          "w": [],
+          "fist": 1.4,
+          "ar": 16,
+          "lr": 16,
+          "tone": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "stockSprites": {
+        "bodyAndWeaponTexture": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "unit.atlas.af37_buz_elementali",
+          "format": "WEBP",
+          "pixelSize": [
+            512,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "93259391822bb27cb170d3f76447c62816a4cae565da44c20f2dbed0a26ac9b0",
+          "bytes": 20296
+        },
+        "normalAttack": {
+          "sourceSection": "afBatch2DData",
+          "key": "af37_buz_elementali",
+          "format": "WEBP",
+          "pixelSize": [
+            544,
+            584
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "8337f7e00770043ab98db921ece10d742d9a8f9943ae4d917f5648c3c7b0357c",
+          "bytes": 339780
+        }
+      },
+      "artistContract": {
+        "meshTexture": [
+          512,
+          256
+        ],
+        "bodyPanel": "x0..255",
+        "weaponPanel": "x256..511 independent sockets",
+        "nativeNormalCell": [
+          136,
+          146
+        ],
+        "normalGrid": [
+          4,
+          4
+        ],
+        "normalFrames": 16,
+        "face": "right",
+        "states": [
+          "idle",
+          "walk",
+          "attack",
+          "skill",
+          "hurt",
+          "death"
+        ],
+        "stateRoute": "The remaining states use the existing AF321 mesh/state machine, not a 4×2 replacement. A changed mesh needs its own re-baked normal sheet, verified by ID and sockets."
+      },
+      "stockFBXRigCurve": {
+        "map": "afBulkRig",
+        "fields": [
+          "m",
+          "model",
+          "special"
+        ],
+        "sha256CompactJSON": "847836216a260580fdd30ae4410e7d907c971293b009f59887892432daaef6d9"
+      },
+      "abilityDeclaration": "group:2,role:'kontrol',status:'dönüştürüldü',name:'Kırılgan Buz',icon:'❄️',",
+      "acceptance": "pending approved artwork and real comparison"
+    },
+    {
+      "a": "A08",
+      "name": "Zincir Kıran",
+      "id": "afn_zincir_kiran",
+      "m": "59",
+      "equipment": "El, zincir başlangıcı ve kanca ucu ayrı",
+      "reuse": "Melee_2H_Attack_Stab el eğrisi yalnız zincir çıkışında.",
+      "archive": {
+        "path": "qa/v310/m59-fbx-chain-hook/REPORT.md",
+        "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+        "blob": "d8800fd1115a7978e106b88f830b4d4e93eb07f7"
+      },
+      "selectedV320Roster": true,
+      "cardPortrait": {
+        "sourceSection": "AF_NEW_PORTRAIT_OVERRIDE",
+        "key": "afn_zincir_kiran",
+        "format": "WEBP",
+        "pixelSize": [
+          384,
+          384
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "sha256": "3394861664d7cd82e032ffa6af1b0e81cd1625dbdbe8260b8c8d80aa6177a7fb",
+        "bytes": 39814
+      },
+      "assetPack": {
+        "minion.full": null,
+        "minion.portrait": null,
+        "unit.atlas": null
+      },
+      "route": "AFNewMinions",
+      "facing": "left",
+      "geometry": {
+        "cell": 256,
+        "cols": 4,
+        "height": 179.2,
+        "width": 206.4,
+        "stride": 0.118,
+        "hover": 0,
+        "idle": [
+          [
+            48.0,
+            224.0,
+            51.2,
+            121.6
+          ],
+          [
+            44.8,
+            224.0,
+            48.0,
+            121.6
+          ],
+          [
+            38.4,
+            224.0,
+            51.2,
+            121.6
+          ],
+          [
+            35.2,
+            224.0,
+            51.2,
+            121.6
+          ],
+          [
+            38.4,
+            224.0,
+            51.2,
+            121.6
+          ],
+          [
+            44.8,
+            224.0,
+            48.0,
+            121.6
+          ],
+          [
+            48.0,
+            224.0,
+            51.2,
+            121.6
+          ],
+          [
+            48.0,
+            224.0,
+            51.2,
+            121.6
+          ]
+        ],
+        "walk": [
+          [
+            48.0,
+            224.0,
+            54.4,
+            121.6
+          ],
+          [
+            38.4,
+            224.0,
+            54.4,
+            121.6
+          ],
+          [
+            32.0,
+            224.0,
+            54.4,
+            121.6
+          ],
+          [
+            38.4,
+            224.0,
+            60.8,
+            121.6
+          ],
+          [
+            48.0,
+            224.0,
+            57.6,
+            121.6
+          ],
+          [
+            41.6,
+            224.0,
+            57.6,
+            121.6
+          ],
+          [
+            35.2,
+            220.8,
+            54.4,
+            121.6
+          ],
+          [
+            48.0,
+            224.0,
+            60.8,
+            121.6
+          ]
+        ],
+        "attack": [
+          [
+            48.0,
+            224.0,
+            60.8,
+            121.6
+          ],
+          [
+            54.4,
+            224.0,
+            70.4,
+            121.6
+          ],
+          [
+            48.0,
+            224.0,
+            51.2,
+            121.6
+          ],
+          [
+            48.0,
+            224.0,
+            32.0,
+            121.6
+          ],
+          [
+            48.0,
+            224.0,
+            32.0,
+            121.6
+          ],
+          [
+            48.0,
+            224.0,
+            28.8,
+            121.6
+          ],
+          [
+            44.8,
+            224.0,
+            38.4,
+            121.6
+          ],
+          [
+            44.8,
+            224.0,
+            60.8,
+            121.6
+          ]
+        ],
+        "hurt": [
+          [
+            48.0,
+            220.8,
+            51.2,
+            121.6
+          ],
+          [
+            44.8,
+            224.0,
+            51.2,
+            121.6
+          ],
+          [
+            38.4,
+            224.0,
+            48.0,
+            121.6
+          ],
+          [
+            35.2,
+            224.0,
+            48.0,
+            121.6
+          ],
+          [
+            35.2,
+            224.0,
+            54.4,
+            121.6
+          ],
+          [
+            38.4,
+            224.0,
+            54.4,
+            121.6
+          ],
+          [
+            44.8,
+            224.0,
+            54.4,
+            121.6
+          ],
+          [
+            48.0,
+            224.0,
+            57.6,
+            121.6
+          ]
+        ],
+        "death": [
+          [
+            48.0,
+            224.0,
+            60.8,
+            121.6
+          ],
+          [
+            54.4,
+            224.0,
+            54.4,
+            121.6
+          ],
+          [
+            67.2,
+            220.8,
+            44.8,
+            121.6
+          ],
+          [
+            86.4,
+            224.0,
+            38.4,
+            121.6
+          ],
+          [
+            89.6,
+            220.8,
+            44.8,
+            121.6
+          ],
+          [
+            105.6,
+            220.8,
+            32.0,
+            121.6
+          ],
+          [
+            112.0,
+            220.8,
+            32.0,
+            121.6
+          ],
+          [
+            112.0,
+            224.0,
+            32.0,
+            121.6
+          ]
+        ],
+        "anchor": 224.0
+      },
+      "stockSprites": {
+        "idle": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_zincir_kiran/idle",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "e4f3df0fe950c217345c602978f92cffdc29465d3ed61f4280b73a55c9ed3082",
+          "bytes": 166490
+        },
+        "walk": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_zincir_kiran/walk",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "8348de50337517d4d1360ce3cc3353b38074c82c3d61a7dec96eb3979d4dcaad",
+          "bytes": 156326
+        },
+        "attack": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_zincir_kiran/attack",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "26db087f4d80bbf21108cb95f6f1eefe569b0d745ae78a3c8995efcf440d32e3",
+          "bytes": 151114
+        },
+        "hurt": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_zincir_kiran/hurt",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "98731804038032e8f9641ee855c3aa6bef9e527950bbc6362120145decd9dcd4",
+          "bytes": 161520
+        },
+        "death": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_zincir_kiran/death",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "7e41afbe212c3dd7718b42a5882e633a1da171868fcb59560dee1b9a03ececdb",
+          "bytes": 130006
+        }
+      },
+      "artistContract": {
+        "stockCell": [
+          256,
+          256
+        ],
+        "outputGrid": [
+          4,
+          2
+        ],
+        "frames": 8,
+        "face": "left",
+        "states": [
+          "idle",
+          "walk",
+          "attack",
+          "skill",
+          "hurt",
+          "death"
+        ],
+        "anchor": "[top,feet,front,muzzleY] per frame; preserve stock height, stride, hover; only selected card gets authenticated skill binding"
+      },
+      "stockFBXEffectOnly": {
+        "symbol": "M59_THRUST",
+        "scope": "effect only, not body/backdrop",
+        "samples": 33,
+        "sha256CompactJSON": "e79a3edaa7b568c3f54d4b793fb624bdb891bb1f08362ad4b3a395264b4040a3"
+      },
+      "abilityDeclaration": "group:12,role:'kontrol',status:'dönüştürüldü',name:'Zincir Kancası',icon:'⛓️',",
+      "acceptance": "pending approved artwork and real comparison"
+    },
+    {
+      "a": "A09",
+      "name": "Kırık Kuklacı",
+      "id": "afn_kirik_kuklaci",
+      "m": "54",
+      "equipment": "Sağ el ip soketi; ip kopmadan kukla bağlantısı",
+      "reuse": "Fishing_Tug sağ el eğrisi yalnız ipin çıkışı/çekişi.",
+      "archive": {
+        "path": "qa/v310/m54-fbx-broken-cord/REPORT.md",
+        "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+        "blob": "4d654b0c48e9b658a111f4d79795a36878f3c3cb"
+      },
+      "selectedV320Roster": true,
+      "cardPortrait": {
+        "sourceSection": "AF_NEW_PORTRAIT_OVERRIDE",
+        "key": "afn_kirik_kuklaci",
+        "format": "WEBP",
+        "pixelSize": [
+          384,
+          384
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "sha256": "a74797a30605aa593eb825f202025cc432b51c98648a850f3199bb455c1aa236",
+        "bytes": 47798
+      },
+      "assetPack": {
+        "minion.full": null,
+        "minion.portrait": null,
+        "unit.atlas": null
+      },
+      "route": "AFNewMinions",
+      "facing": "left",
+      "geometry": {
+        "cell": 256,
+        "cols": 4,
+        "height": 147.2,
+        "width": 150.4,
+        "stride": 0.115,
+        "hover": 0,
+        "idle": [
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            51.2,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            51.2,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            51.2,
+            195.2,
+            51.2,
+            99.2
+          ]
+        ],
+        "walk": [
+          [
+            54.4,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            51.2,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            44.8,
+            192.0,
+            51.2,
+            99.2
+          ],
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            54.4,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            51.2,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            44.8,
+            192.0,
+            51.2,
+            99.2
+          ],
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ]
+        ],
+        "attack": [
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            41.6,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            41.6,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            73.6,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            73.6,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            73.6,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ]
+        ],
+        "hurt": [
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            60.8,
+            198.4,
+            51.2,
+            99.2
+          ],
+          [
+            57.6,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            60.8,
+            198.4,
+            51.2,
+            99.2
+          ],
+          [
+            60.8,
+            198.4,
+            51.2,
+            99.2
+          ],
+          [
+            60.8,
+            198.4,
+            51.2,
+            99.2
+          ],
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ]
+        ],
+        "death": [
+          [
+            48.0,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            57.6,
+            195.2,
+            51.2,
+            99.2
+          ],
+          [
+            64.0,
+            204.8,
+            51.2,
+            99.2
+          ],
+          [
+            89.6,
+            214.4,
+            51.2,
+            99.2
+          ],
+          [
+            99.2,
+            182.4,
+            51.2,
+            102.4
+          ],
+          [
+            105.6,
+            188.8,
+            51.2,
+            108.8
+          ],
+          [
+            108.8,
+            192.0,
+            51.2,
+            112.0
+          ],
+          [
+            112.0,
+            195.2,
+            51.2,
+            115.2
+          ]
+        ],
+        "anchor": 195.2
+      },
+      "stockSprites": {
+        "idle": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kirik_kuklaci/idle",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "6d6773576bf5ee4cbd3ea9a19828757eb609f35d7d2346a95ef4d16172de09e8",
+          "bytes": 131874
+        },
+        "walk": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kirik_kuklaci/walk",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "e2487e0f7d780a10a8d15339d3fcab6d1c38ce907d87f2bd819a3d06867e425e",
+          "bytes": 126364
+        },
+        "attack": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kirik_kuklaci/attack",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "bfc589a208603654bd496df267758ad1e62b83d1dbdf00fc1a9225586527bd03",
+          "bytes": 132436
+        },
+        "hurt": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kirik_kuklaci/hurt",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "a9fca307c02137e856fde9d3316d1e16f963e9d01325c255768638e41808dfc2",
+          "bytes": 126388
+        },
+        "death": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kirik_kuklaci/death",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "27b9aeae258e92ee4e3dc9c5c3b4b874822179bcda9f1042766c3e9d059439c5",
+          "bytes": 105058
+        }
+      },
+      "artistContract": {
+        "stockCell": [
+          256,
+          256
+        ],
+        "outputGrid": [
+          4,
+          2
+        ],
+        "frames": 8,
+        "face": "left",
+        "states": [
+          "idle",
+          "walk",
+          "attack",
+          "skill",
+          "hurt",
+          "death"
+        ],
+        "anchor": "[top,feet,front,muzzleY] per frame; preserve stock height, stride, hover; only selected card gets authenticated skill binding"
+      },
+      "stockFBXEffectOnly": {
+        "symbol": "M54_TUG",
+        "scope": "effect only, not body/backdrop",
+        "samples": 58,
+        "sha256CompactJSON": "c31600e6fa6b7123a61b95c4a4810f99ec52b0399ea60e18a9be5e01ff832752"
+      },
+      "abilityDeclaration": "group:10,role:'kontrol',status:'dönüştürüldü',name:'Kırık İp',icon:'🧵',",
+      "acceptance": "pending approved artwork and real comparison"
+    },
+    {
+      "a": "A10",
+      "name": "Kırık Saat Efendisi",
+      "id": "afn_kirik_saat_efendisi",
+      "m": "55",
+      "equipment": "Saat çekirdeği ve mevcut hover",
+      "reuse": "Interact el örneği yalnız alan çekirdeği.",
+      "archive": {
+        "path": "qa/v310/m55-fbx-clock-field/REPORT.md",
+        "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+        "blob": "45bc0f8ad4f0b3510fc6d1d1210a0a4b901d0c09"
+      },
+      "selectedV320Roster": true,
+      "cardPortrait": {
+        "sourceSection": "AF_NEW_PORTRAIT_OVERRIDE",
+        "key": "afn_kirik_saat_efendisi",
+        "format": "WEBP",
+        "pixelSize": [
+          384,
+          384
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "sha256": "c14a7fe1170228c10784ee44c0207ab82d4ad08c7a5d93056abdf1d1c5d95b89",
+        "bytes": 45002
+      },
+      "assetPack": {
+        "minion.full": null,
+        "minion.portrait": null,
+        "unit.atlas": null
+      },
+      "route": "AFNewMinions",
+      "facing": "left",
+      "geometry": {
+        "cell": 256,
+        "cols": 4,
+        "height": 185.6,
+        "width": 155.2,
+        "stride": 0.111,
+        "hover": 0.17,
+        "idle": [
+          [
+            28.8,
+            217.6,
+            54.4,
+            108.8
+          ],
+          [
+            28.8,
+            211.2,
+            54.4,
+            108.8
+          ],
+          [
+            32.0,
+            217.6,
+            54.4,
+            108.8
+          ],
+          [
+            32.0,
+            217.6,
+            54.4,
+            108.8
+          ],
+          [
+            32.0,
+            211.2,
+            54.4,
+            108.8
+          ],
+          [
+            32.0,
+            220.8,
+            54.4,
+            108.8
+          ],
+          [
+            28.8,
+            214.4,
+            54.4,
+            108.8
+          ],
+          [
+            28.8,
+            214.4,
+            54.4,
+            108.8
+          ]
+        ],
+        "walk": [
+          [
+            32.0,
+            214.4,
+            54.4,
+            108.8
+          ],
+          [
+            35.2,
+            217.6,
+            54.4,
+            108.8
+          ],
+          [
+            38.4,
+            217.6,
+            54.4,
+            108.8
+          ],
+          [
+            38.4,
+            214.4,
+            54.4,
+            108.8
+          ],
+          [
+            41.6,
+            214.4,
+            54.4,
+            108.8
+          ],
+          [
+            38.4,
+            214.4,
+            54.4,
+            108.8
+          ],
+          [
+            32.0,
+            217.6,
+            54.4,
+            108.8
+          ],
+          [
+            32.0,
+            211.2,
+            54.4,
+            108.8
+          ]
+        ],
+        "attack": [
+          [
+            28.8,
+            217.6,
+            54.4,
+            108.8
+          ],
+          [
+            28.8,
+            214.4,
+            54.4,
+            108.8
+          ],
+          [
+            28.8,
+            217.6,
+            54.4,
+            108.8
+          ],
+          [
+            28.8,
+            211.2,
+            54.4,
+            108.8
+          ],
+          [
+            28.8,
+            214.4,
+            54.4,
+            108.8
+          ],
+          [
+            28.8,
+            214.4,
+            54.4,
+            108.8
+          ],
+          [
+            28.8,
+            217.6,
+            54.4,
+            108.8
+          ],
+          [
+            28.8,
+            214.4,
+            54.4,
+            108.8
+          ]
+        ],
+        "hurt": [
+          [
+            28.8,
+            217.6,
+            54.4,
+            108.8
+          ],
+          [
+            35.2,
+            217.6,
+            54.4,
+            108.8
+          ],
+          [
+            32.0,
+            220.8,
+            54.4,
+            108.8
+          ],
+          [
+            38.4,
+            214.4,
+            54.4,
+            108.8
+          ],
+          [
+            35.2,
+            220.8,
+            54.4,
+            108.8
+          ],
+          [
+            32.0,
+            214.4,
+            54.4,
+            108.8
+          ],
+          [
+            32.0,
+            217.6,
+            54.4,
+            108.8
+          ],
+          [
+            32.0,
+            217.6,
+            54.4,
+            108.8
+          ]
+        ],
+        "death": [
+          [
+            28.8,
+            217.6,
+            54.4,
+            108.8
+          ],
+          [
+            32.0,
+            220.8,
+            54.4,
+            108.8
+          ],
+          [
+            44.8,
+            227.2,
+            54.4,
+            108.8
+          ],
+          [
+            70.4,
+            227.2,
+            54.4,
+            108.8
+          ],
+          [
+            89.6,
+            227.2,
+            54.4,
+            108.8
+          ],
+          [
+            108.8,
+            227.2,
+            54.4,
+            112.0
+          ],
+          [
+            144.0,
+            224.0,
+            54.4,
+            147.2
+          ],
+          [
+            150.4,
+            227.2,
+            54.4,
+            153.6
+          ]
+        ],
+        "anchor": 217.6
+      },
+      "stockSprites": {
+        "idle": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kirik_saat_efendisi/idle",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "86778c547c9474a523b108273ca034620c24264a03c004e28cdee5e60c026d42",
+          "bytes": 174168
+        },
+        "walk": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kirik_saat_efendisi/walk",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "61bcfd900f9982f0d3de34faee1f7ae66c7482c7058ad25b3b68ea9df79e8b3d",
+          "bytes": 159878
+        },
+        "attack": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kirik_saat_efendisi/attack",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "30b33d951688623fe370412e4cc4dfe9b4dddd73818e5abca0d6f4a73f325a84",
+          "bytes": 155372
+        },
+        "hurt": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kirik_saat_efendisi/hurt",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "f57992736394011b138dde5c059312002f16dbca1046a749efe24ff401a3b913",
+          "bytes": 157216
+        },
+        "death": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kirik_saat_efendisi/death",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "36c7a6d8a193d0ef4224f7b8ffe93a255051ea5fcb41ca0a000c7373eaad8c89",
+          "bytes": 150080
+        }
+      },
+      "artistContract": {
+        "stockCell": [
+          256,
+          256
+        ],
+        "outputGrid": [
+          4,
+          2
+        ],
+        "frames": 8,
+        "face": "left",
+        "states": [
+          "idle",
+          "walk",
+          "attack",
+          "skill",
+          "hurt",
+          "death"
+        ],
+        "anchor": "[top,feet,front,muzzleY] per frame; preserve stock height, stride, hover; only selected card gets authenticated skill binding"
+      },
+      "stockFBXEffectOnly": {
+        "symbol": "M55_INTERACT",
+        "scope": "effect only, not body/backdrop",
+        "samples": 40,
+        "sha256CompactJSON": "806242e4c504eaf0ff313c472084352a40cebe6e9cc336e70582effeec06f7a5"
+      },
+      "abilityDeclaration": "group:10,role:'kontrol',status:'dönüştürüldü',name:'Kırık Saat Alanı',icon:'🕰️',",
+      "acceptance": "pending approved artwork and real comparison"
+    },
+    {
+      "a": "A11",
+      "name": "Donuk Mızrakçı",
+      "id": "afn_donuk_mizrakci",
+      "m": "38",
+      "equipment": "El-mızrak kabzası ve uç; ayak tabanı yerinde",
+      "reuse": "Throw göğüs/kalça/bilek üst bandı; normal gövde ve alt bant ayrı.",
+      "archive": {
+        "path": "qa/v310/m38-fbx-frost-spear/REPORT.md",
+        "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+        "blob": "ec26fda77df2d0077a6cab80426a12d7c9359c5a"
+      },
+      "selectedV320Roster": true,
+      "cardPortrait": {
+        "sourceSection": "AF_NEW_PORTRAIT_OVERRIDE",
+        "key": "afn_donuk_mizrakci",
+        "format": "WEBP",
+        "pixelSize": [
+          384,
+          384
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "sha256": "8ceb311e2508b805a4e92cf06486d6c1092fc403dfc11e772bd0fccacc730151",
+        "bytes": 39058
+      },
+      "assetPack": {
+        "minion.full": null,
+        "minion.portrait": null,
+        "unit.atlas": null
+      },
+      "route": "AFNewMinions",
+      "facing": "left",
+      "geometry": {
+        "cell": 256,
+        "cols": 4,
+        "height": 160.0,
+        "width": 147.2,
+        "stride": 0.113,
+        "hover": 0,
+        "idle": [
+          [
+            41.6,
+            201.6,
+            83.2,
+            121.6
+          ],
+          [
+            41.6,
+            201.6,
+            86.4,
+            121.6
+          ],
+          [
+            38.4,
+            201.6,
+            86.4,
+            121.6
+          ],
+          [
+            41.6,
+            201.6,
+            86.4,
+            121.6
+          ],
+          [
+            41.6,
+            201.6,
+            83.2,
+            121.6
+          ],
+          [
+            44.8,
+            201.6,
+            83.2,
+            121.6
+          ],
+          [
+            44.8,
+            201.6,
+            83.2,
+            121.6
+          ],
+          [
+            44.8,
+            201.6,
+            83.2,
+            121.6
+          ]
+        ],
+        "walk": [
+          [
+            44.8,
+            201.6,
+            80.0,
+            121.6
+          ],
+          [
+            41.6,
+            201.6,
+            80.0,
+            121.6
+          ],
+          [
+            38.4,
+            198.4,
+            86.4,
+            121.6
+          ],
+          [
+            41.6,
+            201.6,
+            83.2,
+            121.6
+          ],
+          [
+            44.8,
+            201.6,
+            80.0,
+            121.6
+          ],
+          [
+            41.6,
+            201.6,
+            83.2,
+            121.6
+          ],
+          [
+            38.4,
+            198.4,
+            86.4,
+            121.6
+          ],
+          [
+            41.6,
+            201.6,
+            83.2,
+            121.6
+          ]
+        ],
+        "attack": [
+          [
+            41.6,
+            201.6,
+            83.2,
+            121.6
+          ],
+          [
+            57.6,
+            201.6,
+            92.8,
+            121.6
+          ],
+          [
+            57.6,
+            201.6,
+            96.0,
+            121.6
+          ],
+          [
+            64.0,
+            201.6,
+            54.4,
+            121.6
+          ],
+          [
+            64.0,
+            201.6,
+            44.8,
+            121.6
+          ],
+          [
+            64.0,
+            201.6,
+            38.4,
+            121.6
+          ],
+          [
+            41.6,
+            201.6,
+            83.2,
+            121.6
+          ],
+          [
+            41.6,
+            201.6,
+            83.2,
+            121.6
+          ]
+        ],
+        "hurt": [
+          [
+            41.6,
+            201.6,
+            83.2,
+            121.6
+          ],
+          [
+            64.0,
+            201.6,
+            83.2,
+            121.6
+          ],
+          [
+            60.8,
+            201.6,
+            92.8,
+            121.6
+          ],
+          [
+            64.0,
+            204.8,
+            92.8,
+            121.6
+          ],
+          [
+            64.0,
+            201.6,
+            86.4,
+            121.6
+          ],
+          [
+            64.0,
+            201.6,
+            80.0,
+            121.6
+          ],
+          [
+            41.6,
+            201.6,
+            89.6,
+            121.6
+          ],
+          [
+            41.6,
+            201.6,
+            86.4,
+            121.6
+          ]
+        ],
+        "death": [
+          [
+            41.6,
+            201.6,
+            83.2,
+            121.6
+          ],
+          [
+            60.8,
+            201.6,
+            86.4,
+            121.6
+          ],
+          [
+            70.4,
+            208.0,
+            92.8,
+            121.6
+          ],
+          [
+            92.8,
+            217.6,
+            96.0,
+            121.6
+          ],
+          [
+            112.0,
+            188.8,
+            70.4,
+            121.6
+          ],
+          [
+            121.6,
+            198.4,
+            67.2,
+            124.8
+          ],
+          [
+            121.6,
+            201.6,
+            67.2,
+            124.8
+          ],
+          [
+            124.8,
+            201.6,
+            64.0,
+            128.0
+          ]
+        ],
+        "anchor": 201.6
+      },
+      "stockSprites": {
+        "idle": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_donuk_mizrakci/idle",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "aacd509d0b21650c3d50512a8b70959be63b31b9443750e823014123d788611f",
+          "bytes": 116924
+        },
+        "walk": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_donuk_mizrakci/walk",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "bbfcda42533dc23a4fb35773710e332cc00851869899447de220f442e603dcf6",
+          "bytes": 112560
+        },
+        "attack": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_donuk_mizrakci/attack",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "827efff438df1bbf5d875606e757419c3b119295622c07002185f202c656113a",
+          "bytes": 116786
+        },
+        "hurt": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_donuk_mizrakci/hurt",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "3e9fad9e835e71520fa4b135fa9480535c3d1a0e7a13754dbb45feb2ae4ec214",
+          "bytes": 117116
+        },
+        "death": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_donuk_mizrakci/death",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "69aec37c36f3fe7182ed352302f5d10dbfd1c659a583577af5373bc16e5e472d",
+          "bytes": 99554
+        }
+      },
+      "artistContract": {
+        "stockCell": [
+          256,
+          256
+        ],
+        "outputGrid": [
+          4,
+          2
+        ],
+        "frames": 8,
+        "face": "left",
+        "states": [
+          "idle",
+          "walk",
+          "attack",
+          "skill",
+          "hurt",
+          "death"
+        ],
+        "anchor": "[top,feet,front,muzzleY] per frame; preserve stock height, stride, hover; only selected card gets authenticated skill binding"
+      },
+      "stockFBXUpperBodyCurve": {
+        "map": "afBulkBodyExtras",
+        "archiveSampleSha256": "eec0830d028268fb10d73a059d3c565a8819653dff6a44674f84c9071f52cc5e"
+      },
+      "abilityDeclaration": "group:9,role:'menzilli',status:'dönüştürüldü',name:'Delen Buz Mızrağı',icon:'🔱',",
+      "acceptance": "pending approved artwork and real comparison"
+    },
+    {
+      "a": "A12",
+      "name": "Kapı Ustası",
+      "id": "afn_kapi_ustasi",
+      "m": "52",
+      "equipment": "İki el/alet ve portal onarım simgesi ayrı",
+      "reuse": "Lockpick iki-el eğrisi yalnız hazırlık/kıvılcım; yeni rig yok.",
+      "archive": {
+        "path": "qa/v310/m52-fbx-gate-repair/REPORT.md",
+        "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+        "blob": "7fa940739fcced35b9132b1c3cd53a96c2c3b9f5"
+      },
+      "selectedV320Roster": true,
+      "cardPortrait": {
+        "sourceSection": "AF_NEW_PORTRAIT_OVERRIDE",
+        "key": "afn_kapi_ustasi",
+        "format": "WEBP",
+        "pixelSize": [
+          384,
+          384
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "sha256": "4c8ec4ebe429e39b0180e3d72f489de484ccf829d5471651a0fcb30a3721f4f1",
+        "bytes": 35422
+      },
+      "assetPack": {
+        "minion.full": null,
+        "minion.portrait": null,
+        "unit.atlas": null
+      },
+      "route": "AFNewMinions",
+      "facing": "left",
+      "geometry": {
+        "cell": 256,
+        "cols": 4,
+        "height": 184.0,
+        "width": 166.4,
+        "stride": 0.113,
+        "hover": 0,
+        "idle": [
+          [
+            38.4,
+            220.8,
+            80.0,
+            121.6
+          ],
+          [
+            35.2,
+            220.8,
+            76.8,
+            121.6
+          ],
+          [
+            32.0,
+            220.8,
+            76.8,
+            121.6
+          ],
+          [
+            28.8,
+            220.8,
+            76.8,
+            121.6
+          ],
+          [
+            28.8,
+            217.6,
+            76.8,
+            121.6
+          ],
+          [
+            35.2,
+            217.6,
+            76.8,
+            121.6
+          ],
+          [
+            38.4,
+            217.6,
+            76.8,
+            121.6
+          ],
+          [
+            38.4,
+            217.6,
+            80.0,
+            121.6
+          ]
+        ],
+        "walk": [
+          [
+            38.4,
+            201.6,
+            86.4,
+            121.6
+          ],
+          [
+            38.4,
+            204.8,
+            89.6,
+            121.6
+          ],
+          [
+            38.4,
+            201.6,
+            86.4,
+            121.6
+          ],
+          [
+            38.4,
+            204.8,
+            83.2,
+            121.6
+          ],
+          [
+            38.4,
+            201.6,
+            83.2,
+            121.6
+          ],
+          [
+            38.4,
+            201.6,
+            86.4,
+            121.6
+          ],
+          [
+            38.4,
+            204.8,
+            89.6,
+            121.6
+          ],
+          [
+            41.6,
+            204.8,
+            89.6,
+            121.6
+          ]
+        ],
+        "attack": [
+          [
+            35.2,
+            214.4,
+            80.0,
+            121.6
+          ],
+          [
+            32.0,
+            214.4,
+            83.2,
+            121.6
+          ],
+          [
+            32.0,
+            214.4,
+            86.4,
+            121.6
+          ],
+          [
+            32.0,
+            214.4,
+            89.6,
+            121.6
+          ],
+          [
+            35.2,
+            214.4,
+            67.2,
+            121.6
+          ],
+          [
+            38.4,
+            214.4,
+            44.8,
+            121.6
+          ],
+          [
+            38.4,
+            214.4,
+            60.8,
+            121.6
+          ],
+          [
+            38.4,
+            214.4,
+            80.0,
+            121.6
+          ]
+        ],
+        "hurt": [
+          [
+            48.0,
+            224.0,
+            86.4,
+            121.6
+          ],
+          [
+            48.0,
+            224.0,
+            80.0,
+            121.6
+          ],
+          [
+            44.8,
+            224.0,
+            80.0,
+            121.6
+          ],
+          [
+            41.6,
+            224.0,
+            80.0,
+            121.6
+          ],
+          [
+            44.8,
+            224.0,
+            80.0,
+            121.6
+          ],
+          [
+            44.8,
+            224.0,
+            80.0,
+            121.6
+          ],
+          [
+            44.8,
+            224.0,
+            80.0,
+            121.6
+          ],
+          [
+            48.0,
+            224.0,
+            86.4,
+            121.6
+          ]
+        ],
+        "death": [
+          [
+            32.0,
+            217.6,
+            86.4,
+            121.6
+          ],
+          [
+            38.4,
+            220.8,
+            83.2,
+            121.6
+          ],
+          [
+            54.4,
+            224.0,
+            83.2,
+            121.6
+          ],
+          [
+            70.4,
+            224.0,
+            76.8,
+            121.6
+          ],
+          [
+            70.4,
+            214.4,
+            73.6,
+            121.6
+          ],
+          [
+            83.2,
+            214.4,
+            57.6,
+            121.6
+          ],
+          [
+            108.8,
+            214.4,
+            41.6,
+            121.6
+          ],
+          [
+            128.0,
+            217.6,
+            44.8,
+            131.2
+          ]
+        ],
+        "anchor": 217.6
+      },
+      "stockSprites": {
+        "idle": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kapi_ustasi/idle",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "fb44972bcaac72ca5495b987c6e3bc327b4a9725273a5e0bfab65492bdc851ac",
+          "bytes": 129638
+        },
+        "walk": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kapi_ustasi/walk",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "7ef03b40c54878028a648ea906b072beafcc207febbde1bdbb3c9354d0bbea37",
+          "bytes": 114742
+        },
+        "attack": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kapi_ustasi/attack",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "76981eb414cfdcca0e981304886975142a202621f2f75bc8865138d4abd1fb07",
+          "bytes": 130802
+        },
+        "hurt": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kapi_ustasi/hurt",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "e77b8380323de97826bbf33bc5ab0aa47dd4675fee4fd3146713056795ef8bfe",
+          "bytes": 128680
+        },
+        "death": {
+          "sourceSection": "af_new_minions.js / embedded",
+          "key": "afn_kapi_ustasi/death",
+          "format": "WEBP",
+          "pixelSize": [
+            1024,
+            512
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "85b7222cded34dfc9f1761a1f99117af0392732deca50f55c52b78d8304ae37a",
+          "bytes": 119264
+        }
+      },
+      "artistContract": {
+        "stockCell": [
+          256,
+          256
+        ],
+        "outputGrid": [
+          4,
+          2
+        ],
+        "frames": 8,
+        "face": "left",
+        "states": [
+          "idle",
+          "walk",
+          "attack",
+          "skill",
+          "hurt",
+          "death"
+        ],
+        "anchor": "[top,feet,front,muzzleY] per frame; preserve stock height, stride, hover; only selected card gets authenticated skill binding"
+      },
+      "stockFBXEffectOnly": {
+        "symbol": "M52_LOCK",
+        "scope": "effect only, not body/backdrop",
+        "samples": 91,
+        "sha256CompactJSON": "368583a0b2ee8f161cf3896d0010bc32dc9901d1fd2cef3dc8fc74309a8c8f5e"
+      },
+      "abilityDeclaration": "group:9,role:'destek',status:'dönüştürüldü',name:'Kapı Tamiri',icon:'🛠️',",
+      "acceptance": "pending approved artwork and real comparison"
+    },
+    {
+      "a": "A13",
+      "name": "İskelet Savaşçı",
+      "id": "af37_iskelet_savasci",
+      "m": "16",
+      "equipment": "Sol kılıç; stok sağ koruma noktası",
+      "reuse": "Sword_Regular_B normal sol el/silah; eski özel kullanım korunur.",
+      "archive": {
+        "path": "qa/v310/m16-fbx-bone/REPORT.md",
+        "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+        "blob": "4e9ff44f7f1d12b3f1de01a4c10face081cffc2d"
+      },
+      "selectedV320Roster": true,
+      "cardPortrait": {
+        "sourceSection": "afp94-card-portait-data",
+        "key": "af37_iskelet_savasci",
+        "format": "WEBP",
+        "pixelSize": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "alphaRange": null,
+        "sha256": "a48cd743771b542b9b447cee3de4999aef53357519852217c8bc06c672729967",
+        "bytes": 20720
+      },
+      "assetPack": {
+        "minion.full": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "minion.full.af37_iskelet_savasci",
+          "format": "WEBP",
+          "pixelSize": [
+            256,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "9c47de10d8eb38023536f05c0c0bf6cf64a844a3d755e88347c3a5a416e1ba78",
+          "bytes": 13286
+        },
+        "minion.portrait": null,
+        "unit.atlas": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "unit.atlas.af37_iskelet_savasci",
+          "format": "WEBP",
+          "pixelSize": [
+            512,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "358a87073daa4bbd3343266a520a6f6256da80f04c5199643fc246df17916a3b",
+          "bytes": 11338
+        }
+      },
+      "route": "AF321 mesh + normal baked attack sheet",
+      "facing": "right",
+      "geometry": {
+        "normalCell": [
+          138,
+          140
+        ],
+        "normalGrid": [
+          4,
+          4
+        ],
+        "normalAnchor": [
+          -61,
+          -132
+        ],
+        "normalStyle": "slash",
+        "rig": {
+          "f": 1,
+          "atk": "slash",
+          "wh": "L",
+          "hd": [
+            136.0,
+            117.0
+          ],
+          "hr": 18,
+          "nk": [
+            131.0,
+            138.0
+          ],
+          "pv": [
+            128.0,
+            173.0
+          ],
+          "sL": [
+            111.0,
+            143.0
+          ],
+          "eL": [
+            94.0,
+            157.0
+          ],
+          "hL": [
+            88.0,
+            167.0
+          ],
+          "sR": [
+            148.0,
+            147.0
+          ],
+          "eR": [
+            161.0,
+            160.0
+          ],
+          "hR": [
+            164.0,
+            167.0
+          ],
+          "iL": [
+            118.0,
+            178.0
+          ],
+          "kL": [
+            101.0,
+            197.0
+          ],
+          "fL": [
+            88.0,
+            228.0
+          ],
+          "iR": [
+            140.0,
+            178.0
+          ],
+          "kR": [
+            144.0,
+            200.0
+          ],
+          "fR": [
+            148.0,
+            228.0
+          ],
+          "w": [
+            {
+              "h": "L",
+              "t": "sword",
+              "p": [
+                [
+                  94,
+                  172
+                ],
+                [
+                  88,
+                  167
+                ],
+                [
+                  71,
+                  125
+                ]
+              ],
+              "r": 5
+            }
+          ],
+          "shd": {
+            "h": "R",
+            "c": [
+              170,
+              172
+            ],
+            "rx": 18,
+            "ry": 32
+          },
+          "body": "biped",
+          "ar": 9,
+          "lr": 10,
+          "tone": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "stockSprites": {
+        "bodyAndWeaponTexture": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "unit.atlas.af37_iskelet_savasci",
+          "format": "WEBP",
+          "pixelSize": [
+            512,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "358a87073daa4bbd3343266a520a6f6256da80f04c5199643fc246df17916a3b",
+          "bytes": 11338
+        },
+        "normalAttack": {
+          "sourceSection": "afBatch2DData",
+          "key": "af37_iskelet_savasci",
+          "format": "WEBP",
+          "pixelSize": [
+            552,
+            560
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "899e1d5ab1a76236cc85b3cce359842913ad224389f4eb6ba9c73456f6493b98",
+          "bytes": 343206
+        }
+      },
+      "artistContract": {
+        "meshTexture": [
+          512,
+          256
+        ],
+        "bodyPanel": "x0..255",
+        "weaponPanel": "x256..511 independent sockets",
+        "nativeNormalCell": [
+          138,
+          140
+        ],
+        "normalGrid": [
+          4,
+          4
+        ],
+        "normalFrames": 16,
+        "face": "right",
+        "states": [
+          "idle",
+          "walk",
+          "attack",
+          "skill",
+          "hurt",
+          "death"
+        ],
+        "stateRoute": "The remaining states use the existing AF321 mesh/state machine, not a 4×2 replacement. A changed mesh needs its own re-baked normal sheet, verified by ID and sockets."
+      },
+      "stockFBXRigCurve": {
+        "map": "afBulkRig",
+        "fields": [
+          "m",
+          "model",
+          "normal"
+        ],
+        "sha256CompactJSON": "acf696141965e44ccb65f5386793b7c7bacf97fc804df9bcdc4a84ca200e18c7"
+      },
+      "abilityDeclaration": "group:5,role:'savaşçı',status:'dönüştürüldü',name:'Son Kemik',icon:'☠️',",
+      "acceptance": "pending approved artwork and real comparison"
+    },
+    {
+      "a": "A14",
+      "name": "İskelet Kalkanlı",
+      "id": "af37_iskelet_kalkanli",
+      "m": "17",
+      "equipment": "Sol kılıç/sağ kalkan; yüzü örtme",
+      "reuse": "Sword_Regular_Combo normal, Shield_OneShot özel. Rijit silah katmanları ayrı.",
+      "archive": {
+        "path": "qa/v310/m17-fbx-ward/REPORT.md",
+        "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+        "blob": "4bbee96111ba87b93601a9a308aac77949e5ea4c"
+      },
+      "selectedV320Roster": true,
+      "cardPortrait": {
+        "sourceSection": "afp94-card-portait-data",
+        "key": "af37_iskelet_kalkanli",
+        "format": "WEBP",
+        "pixelSize": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "alphaRange": null,
+        "sha256": "90b3a2709693051931f4ae6b2215f86f94d930c88005fd779a21049ec5d79778",
+        "bytes": 22082
+      },
+      "assetPack": {
+        "minion.full": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "minion.full.af37_iskelet_kalkanli",
+          "format": "WEBP",
+          "pixelSize": [
+            256,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "ec7fa0d99011158c63cf1dd1cf06c5b2b2f5a1bc3c27ae131e66b7bac242eee9",
+          "bytes": 12302
+        },
+        "minion.portrait": null,
+        "unit.atlas": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "unit.atlas.af37_iskelet_kalkanli",
+          "format": "WEBP",
+          "pixelSize": [
+            512,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "53aef430a7f9ea16fe8ce6e69e52a62779c4b0bedfea76c737798d66f9230e43",
+          "bytes": 10304
+        }
+      },
+      "route": "AF321 mesh + normal baked attack sheet",
+      "facing": "right",
+      "geometry": {
+        "normalCell": [
+          128,
+          149
+        ],
+        "normalGrid": [
+          4,
+          4
+        ],
+        "normalAnchor": [
+          -48,
+          -137
+        ],
+        "normalStyle": "bash",
+        "rig": {
+          "f": 1,
+          "atk": "bash",
+          "wh": "L",
+          "hd": [
+            126.0,
+            125.0
+          ],
+          "hr": 16,
+          "horns": [
+            108,
+            95,
+            150,
+            125
+          ],
+          "nk": [
+            123.0,
+            145.0
+          ],
+          "pv": [
+            121.0,
+            180.0
+          ],
+          "sL": [
+            100.0,
+            150.0
+          ],
+          "eL": [
+            92.0,
+            170.0
+          ],
+          "hL": [
+            98.0,
+            180.0
+          ],
+          "sR": [
+            140.0,
+            153.0
+          ],
+          "eR": [
+            148.0,
+            168.0
+          ],
+          "hR": [
+            156.0,
+            175.0
+          ],
+          "iL": [
+            110.0,
+            185.0
+          ],
+          "kL": [
+            98.0,
+            205.0
+          ],
+          "fL": [
+            92.0,
+            230.0
+          ],
+          "iR": [
+            132.0,
+            185.0
+          ],
+          "kR": [
+            134.0,
+            205.0
+          ],
+          "fR": [
+            143.0,
+            228.0
+          ],
+          "w": [
+            {
+              "h": "L",
+              "t": "sword",
+              "p": [
+                [
+                  92,
+                  178
+                ],
+                [
+                  100,
+                  180
+                ],
+                [
+                  138,
+                  203
+                ]
+              ],
+              "r": 5
+            }
+          ],
+          "shd": {
+            "h": "R",
+            "c": [
+              164,
+              170
+            ],
+            "rx": 17,
+            "ry": 34
+          },
+          "body": "biped",
+          "ar": 8,
+          "lr": 9,
+          "tone": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "stockSprites": {
+        "bodyAndWeaponTexture": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "unit.atlas.af37_iskelet_kalkanli",
+          "format": "WEBP",
+          "pixelSize": [
+            512,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "53aef430a7f9ea16fe8ce6e69e52a62779c4b0bedfea76c737798d66f9230e43",
+          "bytes": 10304
+        },
+        "normalAttack": {
+          "sourceSection": "afBatch2DData",
+          "key": "af37_iskelet_kalkanli",
+          "format": "WEBP",
+          "pixelSize": [
+            512,
+            596
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "8481d6d29fa22dccce61ff1b79b985a3c66c78799109aaaf87761fd78c168f96",
+          "bytes": 358196
+        }
+      },
+      "artistContract": {
+        "meshTexture": [
+          512,
+          256
+        ],
+        "bodyPanel": "x0..255",
+        "weaponPanel": "x256..511 independent sockets",
+        "nativeNormalCell": [
+          128,
+          149
+        ],
+        "normalGrid": [
+          4,
+          4
+        ],
+        "normalFrames": 16,
+        "face": "right",
+        "states": [
+          "idle",
+          "walk",
+          "attack",
+          "skill",
+          "hurt",
+          "death"
+        ],
+        "stateRoute": "The remaining states use the existing AF321 mesh/state machine, not a 4×2 replacement. A changed mesh needs its own re-baked normal sheet, verified by ID and sockets."
+      },
+      "stockFBXRigCurve": {
+        "map": "afBulkRig",
+        "fields": [
+          "m",
+          "model",
+          "normal",
+          "special"
+        ],
+        "sha256CompactJSON": "67222a8e789c0e83e37e7a333be32d68b2dbbf7d1054d24a9155a037b5090298"
+      },
+      "abilityDeclaration": "group:5,role:'tank',status:'dönüştürüldü',name:'Kemik Duvarı',icon:'🛡️',",
+      "acceptance": "pending approved artwork and real comparison"
+    },
+    {
+      "a": "A15",
+      "name": "Taş Devi",
+      "id": "af37_tas_devi",
+      "m": "26",
+      "equipment": "Ağır taş gövde, boş yumruk; dev ölçeği küçültülmez",
+      "reuse": "Yeti.fbx Punch/Weapon kol yolu ama alet yok/Jump_Land; gövde ve ayak teması korunur.",
+      "archive": {
+        "path": "qa/v310/m26-fbx-stone/REPORT.md",
+        "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+        "blob": "d8bd826179875c4bc5f7e46645185217bd6cf6c5"
+      },
+      "selectedV320Roster": true,
+      "cardPortrait": {
+        "sourceSection": "afp94-card-portait-data",
+        "key": "af37_tas_devi",
+        "format": "WEBP",
+        "pixelSize": [
+          512,
+          512
+        ],
+        "mode": "RGBA",
+        "alphaRange": [
+          0,
+          255
+        ],
+        "sha256": "285e18ef51707034a5302de0c85b93400c9f25140f8dbe87f5bc1baa4b049852",
+        "bytes": 168354
+      },
+      "assetPack": {
+        "minion.full": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "minion.full.af37_tas_devi",
+          "format": "WEBP",
+          "pixelSize": [
+            256,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "f5037800a9b7458fe455ba92ef502cead9c1cf450bdd5d9b8096584874a909ed",
+          "bytes": 24688
+        },
+        "minion.portrait": null,
+        "unit.atlas": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "unit.atlas.af37_tas_devi",
+          "format": "WEBP",
+          "pixelSize": [
+            512,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "b4537418ffd69f6aa87dddf9a81da7c3d8a961c7ef99ad692454b41087c14258",
+          "bytes": 20146
+        }
+      },
+      "route": "AF321 mesh + normal baked attack sheet",
+      "facing": "right",
+      "geometry": {
+        "normalCell": [
+          155,
+          155
+        ],
+        "normalGrid": [
+          4,
+          4
+        ],
+        "normalAnchor": [
+          -66,
+          -133
+        ],
+        "normalStyle": "punch",
+        "rig": {
+          "f": 1,
+          "atk": "punch",
+          "wh": "R",
+          "body": "heavy",
+          "hd": [
+            148.0,
+            58.0
+          ],
+          "hr": 28,
+          "nk": [
+            140.0,
+            88.0
+          ],
+          "pv": [
+            120.0,
+            148.0
+          ],
+          "sL": [
+            70.0,
+            95.0
+          ],
+          "eL": [
+            40.0,
+            125.0
+          ],
+          "hL": [
+            45.0,
+            155.0
+          ],
+          "sR": [
+            175.0,
+            105.0
+          ],
+          "eR": [
+            195.0,
+            130.0
+          ],
+          "hR": [
+            200.0,
+            155.0
+          ],
+          "iL": [
+            100.0,
+            160.0
+          ],
+          "kL": [
+            85.0,
+            195.0
+          ],
+          "fL": [
+            80.0,
+            228.0
+          ],
+          "iR": [
+            140.0,
+            160.0
+          ],
+          "kR": [
+            150.0,
+            195.0
+          ],
+          "fR": [
+            155.0,
+            228.0
+          ],
+          "w": [],
+          "fist": 1.6,
+          "ar": 17,
+          "lr": 17,
+          "tone": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "stockSprites": {
+        "bodyAndWeaponTexture": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "unit.atlas.af37_tas_devi",
+          "format": "WEBP",
+          "pixelSize": [
+            512,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "b4537418ffd69f6aa87dddf9a81da7c3d8a961c7ef99ad692454b41087c14258",
+          "bytes": 20146
+        },
+        "normalAttack": {
+          "sourceSection": "afBatch2DData",
+          "key": "af37_tas_devi",
+          "format": "WEBP",
+          "pixelSize": [
+            620,
+            620
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "f002920fc76388b351d36471acecc5e75acd70407fd32a1236b8b4565e0ea1f8",
+          "bytes": 438348
+        }
+      },
+      "artistContract": {
+        "meshTexture": [
+          512,
+          256
+        ],
+        "bodyPanel": "x0..255",
+        "weaponPanel": "x256..511 independent sockets",
+        "nativeNormalCell": [
+          155,
+          155
+        ],
+        "normalGrid": [
+          4,
+          4
+        ],
+        "normalFrames": 16,
+        "face": "right",
+        "states": [
+          "idle",
+          "walk",
+          "attack",
+          "skill",
+          "hurt",
+          "death"
+        ],
+        "stateRoute": "The remaining states use the existing AF321 mesh/state machine, not a 4×2 replacement. A changed mesh needs its own re-baked normal sheet, verified by ID and sockets."
+      },
+      "stockFBXRigCurve": {
+        "map": "afBulkRig",
+        "fields": [
+          "m",
+          "model",
+          "normal",
+          "special"
+        ],
+        "sha256CompactJSON": "f2bd843ce4567912aba16a23b4a550e17c908e61ee30329d3ac04858f6cfe221"
+      },
+      "abilityDeclaration": "group:8,role:'alan',status:'dönüştürüldü',name:'Yer Sarsıntısı',icon:'🪨',",
+      "acceptance": "pending approved artwork and real comparison"
+    },
+    {
+      "a": "A16",
+      "name": "Orman Ruhu",
+      "id": "af37_orman_ruhu",
+      "m": "47",
+      "equipment": "Orman gövdesi ve bağımsız filiz; yeni silah yok",
+      "reuse": "Farm_PlantSeed sadece özel kol/pelvis; kök hareketi yok.",
+      "archive": {
+        "path": "qa/v310/m47-fbx-taze-filiz/REPORT.md",
+        "commit": "228d032538938460a4bc9d321f2f8081afe55c32",
+        "blob": "df43a41dce9dac6e64c2cee2816b751016e3b573"
+      },
+      "selectedV320Roster": true,
+      "cardPortrait": {
+        "sourceSection": "afp94-card-portait-data",
+        "key": "af37_orman_ruhu",
+        "format": "WEBP",
+        "pixelSize": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "alphaRange": null,
+        "sha256": "3a10aab5d9be87d9c7498f88fb812d3497a5667c774bdb21c964e2b0c1f7c5b5",
+        "bytes": 21414
+      },
+      "assetPack": {
+        "minion.full": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "minion.full.af37_orman_ruhu",
+          "format": "WEBP",
+          "pixelSize": [
+            256,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "b0af1e36dc42cd7a73419cace76512e8a79bc058088d48a1c2357694e5c51cba",
+          "bytes": 23986
+        },
+        "minion.portrait": null,
+        "unit.atlas": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "unit.atlas.af37_orman_ruhu",
+          "format": "WEBP",
+          "pixelSize": [
+            512,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "d4f64599720244b9c6bd47749afcd2d739f0031dd2d965a39b7337331ca23978",
+          "bytes": 20672
+        }
+      },
+      "route": "AF321 mesh + normal baked attack sheet",
+      "facing": "right",
+      "geometry": {
+        "normalCell": [
+          131,
+          144
+        ],
+        "normalGrid": [
+          4,
+          4
+        ],
+        "normalAnchor": [
+          -59,
+          -133
+        ],
+        "normalStyle": "punch",
+        "rig": {
+          "f": 1,
+          "atk": "punch",
+          "wh": "R",
+          "body": "heavy",
+          "hd": [
+            150.0,
+            85.0
+          ],
+          "hr": 26,
+          "hat": [
+            90,
+            20,
+            190,
+            62
+          ],
+          "nk": [
+            143.0,
+            112.0
+          ],
+          "pv": [
+            132.0,
+            160.0
+          ],
+          "sL": [
+            100.0,
+            113.0
+          ],
+          "eL": [
+            78.0,
+            135.0
+          ],
+          "hL": [
+            70.0,
+            158.0
+          ],
+          "sR": [
+            170.0,
+            123.0
+          ],
+          "eR": [
+            185.0,
+            145.0
+          ],
+          "hR": [
+            193.0,
+            170.0
+          ],
+          "iL": [
+            116.0,
+            165.0
+          ],
+          "kL": [
+            100.0,
+            195.0
+          ],
+          "fL": [
+            90.0,
+            226.0
+          ],
+          "iR": [
+            150.0,
+            165.0
+          ],
+          "kR": [
+            158.0,
+            195.0
+          ],
+          "fR": [
+            163.0,
+            227.0
+          ],
+          "w": [],
+          "fist": 1.4,
+          "ar": 16,
+          "lr": 16,
+          "tone": [
+            1.0,
+            1.0
+          ]
+        }
+      },
+      "stockSprites": {
+        "bodyAndWeaponTexture": {
+          "sourceSection": "AF_ART_PACK",
+          "key": "unit.atlas.af37_orman_ruhu",
+          "format": "WEBP",
+          "pixelSize": [
+            512,
+            256
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "d4f64599720244b9c6bd47749afcd2d739f0031dd2d965a39b7337331ca23978",
+          "bytes": 20672
+        },
+        "normalAttack": {
+          "sourceSection": "afBatch2DData",
+          "key": "af37_orman_ruhu",
+          "format": "WEBP",
+          "pixelSize": [
+            524,
+            576
+          ],
+          "mode": "RGBA",
+          "alphaRange": [
+            0,
+            255
+          ],
+          "sha256": "6cb7166b880083ae8e5411d3fd00c1179e67ef47ab2ea8ab73e8726cf3683653",
+          "bytes": 371604
+        }
+      },
+      "artistContract": {
+        "meshTexture": [
+          512,
+          256
+        ],
+        "bodyPanel": "x0..255",
+        "weaponPanel": "x256..511 independent sockets",
+        "nativeNormalCell": [
+          131,
+          144
+        ],
+        "normalGrid": [
+          4,
+          4
+        ],
+        "normalFrames": 16,
+        "face": "right",
+        "states": [
+          "idle",
+          "walk",
+          "attack",
+          "skill",
+          "hurt",
+          "death"
+        ],
+        "stateRoute": "The remaining states use the existing AF321 mesh/state machine, not a 4×2 replacement. A changed mesh needs its own re-baked normal sheet, verified by ID and sockets."
+      },
+      "stockFBXRigCurve": {
+        "map": "afBulkRig",
+        "fields": [
+          "m",
+          "model",
+          "special"
+        ],
+        "sha256CompactJSON": "4df42c8909d300a33347d4a1e206c08855a53c9886380de44f327e418f60bd49"
+      },
+      "abilityDeclaration": "group:3,role:'destek',status:'dönüştürüldü',name:'Taze Filiz',icon:'🌿',",
+      "acceptance": "pending approved artwork and real comparison"
+    }
+  ]
+}
