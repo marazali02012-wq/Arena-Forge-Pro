@@ -5,7 +5,7 @@ const {createServer}=require('node:http');
 const allowed=new Set(['e36a3a2f0f3ef1cd61ee77fb4e55a0458fdb5247f5bc44881b366cec51a03be2','c6d1b0db05a27bb5708ed4a031a57b2329aa3764f269d197eafea76148106e2c','d413d237e402b7567c3390716b25d78325555582e3688f238a2665d23ffa4447']);
 const [html,out='battle-evidence',mode='smoke']=process.argv.slice(2);
 const raw=fs.readFileSync(html),sha=crypto.createHash('sha256').update(raw).digest('hex');assert(allowed.has(sha),'unknown source hash');
-const marker='})();\n\n\n</script>\n<script id="v246HeroicHomeLayout">';
+const marker='})();\n\n\n\n</script>\n<script id="v246HeroicHomeLayout">';
 const probe=`
 window.afM01RemoteQA=(()=>{
  const id='af37_kilicli_asker';let actors=[],hits=[],baseErrors=0;
