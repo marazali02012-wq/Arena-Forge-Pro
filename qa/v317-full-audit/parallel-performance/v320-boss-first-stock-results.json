@@ -1,0 +1,279 @@
+{
+  "stock_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "candidate_sha256": "8ba956c1dfaecc52552e132353cca66842801c635126933896594e979919d2c2",
+  "tested_instrumented_sha256": "76f275f90c1f6d7004bd32fa953dc5f6def52ba52f03f023eaf0d81652f9b626",
+  "kind": "stock",
+  "rows": [
+    {
+      "width": 740,
+      "mode": "tower",
+      "boot": {
+        "builds": [
+          "boss.ancient_giant",
+          "boss.death_lord",
+          "boss.forest_guardian",
+          "boss.infernal_behemoth",
+          "boss.shadow_stalker",
+          "boss.lava_dragon",
+          "boss.storm_dragon",
+          "boss.venom_hydra",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "playing": false
+      },
+      "route": {
+        "mode": "tower",
+        "expected": "boss.ancient_giant",
+        "playing": true
+      },
+      "prep": {
+        "exists": true,
+        "normalized": true,
+        "rig": true,
+        "building": false,
+        "failed": false,
+        "full": [
+          "boss.ancient_giant",
+          "boss.death_lord",
+          "boss.forest_guardian",
+          "boss.infernal_behemoth",
+          "boss.shadow_stalker",
+          "boss.lava_dragon",
+          "boss.storm_dragon",
+          "boss.venom_hydra",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "elapsed": 0.7124000000000117
+      },
+      "first": {
+        "key": "boss.ancient_giant",
+        "ok": true,
+        "textured": true,
+        "images": 1,
+        "rig": true,
+        "kind": "mesh",
+        "mode": "tower",
+        "initialBossCount": 1,
+        "x": 617.7853953981953,
+        "y": 152.91520266574977,
+        "px": 99.27839999999999,
+        "lane": 1,
+        "hp": 130,
+        "norm": true,
+        "renderMode": "2d",
+        "atlasW": 512,
+        "atlasH": 256,
+        "engineTime": 35.031299999999995,
+        "dispatchMs": 54.09999999997672
+      },
+      "canvas_sha256": "010a62193307202c1e67f45fa13ee1aa2406d2c5bed76a7d0ff375b0f3ccd844",
+      "first_rig_atlas_sha256": "a2e6d308afdfb3ca74b2ee9cca14baace37878bbde176a2100758a3710c365d6",
+      "hud_sha256": "47eecc5fd776cebc2db691058b807ec8215f1f23f2598e8ef53bd2111bdab409",
+      "page_errors": [],
+      "first_frame_green": true
+    },
+    {
+      "width": 740,
+      "mode": "dark",
+      "boot": {
+        "builds": [
+          "boss.ancient_giant",
+          "boss.lava_dragon",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "playing": false
+      },
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_kullerin_hukumdari",
+        "playing": true
+      },
+      "prep": {
+        "exists": true,
+        "normalized": false,
+        "rig": false,
+        "building": false,
+        "failed": false,
+        "full": [
+          "boss.ancient_giant",
+          "boss.lava_dragon",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "elapsed": 0.6848999999999534
+      },
+      "first": {
+        "key": "afp263:boss_kullerin_hukumdari",
+        "ok": false,
+        "textured": false,
+        "images": 0,
+        "rig": false,
+        "kind": null,
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 617.7904418752,
+        "y": 151.94468750000001,
+        "px": 0,
+        "lane": 1,
+        "hp": 118,
+        "norm": false,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.0314,
+        "dispatchMs": 29.20000000001164
+      },
+      "canvas_sha256": "6040febbe5a74f5879966f2ba126198b91813ce328deba404a920116414282f8",
+      "first_rig_atlas_sha256": null,
+      "hud_sha256": "729f5b12c6d100d7dc8b43007706d549acb809bb88b1b3c8486fb6513f0b66fd",
+      "page_errors": [],
+      "first_frame_green": false
+    },
+    {
+      "width": 800,
+      "mode": "tower",
+      "boot": {
+        "builds": [
+          "boss.ancient_giant",
+          "boss.death_lord",
+          "boss.forest_guardian",
+          "boss.infernal_behemoth",
+          "boss.shadow_stalker",
+          "boss.lava_dragon",
+          "boss.storm_dragon",
+          "boss.venom_hydra",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "playing": false
+      },
+      "route": {
+        "mode": "tower",
+        "expected": "boss.ancient_giant",
+        "playing": true
+      },
+      "prep": {
+        "exists": true,
+        "normalized": true,
+        "rig": true,
+        "building": false,
+        "failed": false,
+        "full": [
+          "boss.ancient_giant",
+          "boss.death_lord",
+          "boss.forest_guardian",
+          "boss.infernal_behemoth",
+          "boss.shadow_stalker",
+          "boss.lava_dragon",
+          "boss.storm_dragon",
+          "boss.venom_hydra",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "elapsed": 0.6954000000000352
+      },
+      "first": {
+        "key": "boss.ancient_giant",
+        "ok": true,
+        "textured": true,
+        "images": 1,
+        "rig": true,
+        "kind": "mesh",
+        "mode": "tower",
+        "initialBossCount": 1,
+        "x": 667.870537489408,
+        "y": 152.91519372096514,
+        "px": 99.27839999999999,
+        "lane": 1,
+        "hp": 130,
+        "norm": true,
+        "renderMode": "2d",
+        "atlasW": 512,
+        "atlasH": 256,
+        "engineTime": 35.031299999999995,
+        "dispatchMs": 47.40000000002328
+      },
+      "canvas_sha256": "a4af60391a63711b754f366f707a6d3853258edcdf640dbe469eb64868549ad8",
+      "first_rig_atlas_sha256": "a2e6d308afdfb3ca74b2ee9cca14baace37878bbde176a2100758a3710c365d6",
+      "hud_sha256": "d17b01a12328381a3703eb9933f1c1995c3be4557c1bb5a593acbeb8deab383a",
+      "page_errors": [],
+      "first_frame_green": true
+    },
+    {
+      "width": 800,
+      "mode": "dark",
+      "boot": {
+        "builds": [
+          "boss.ancient_giant",
+          "boss.death_lord",
+          "boss.forest_guardian",
+          "boss.infernal_behemoth",
+          "boss.shadow_stalker",
+          "boss.lava_dragon",
+          "boss.storm_dragon",
+          "boss.venom_hydra",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "playing": false
+      },
+      "route": {
+        "mode": "duel",
+        "expected": "afp263:boss_kullerin_hukumdari",
+        "playing": true
+      },
+      "prep": {
+        "exists": true,
+        "normalized": false,
+        "rig": false,
+        "building": false,
+        "failed": false,
+        "full": [
+          "boss.ancient_giant",
+          "boss.death_lord",
+          "boss.forest_guardian",
+          "boss.infernal_behemoth",
+          "boss.shadow_stalker",
+          "boss.lava_dragon",
+          "boss.storm_dragon",
+          "boss.venom_hydra",
+          "boss.spider_queen"
+        ],
+        "errors": [],
+        "elapsed": 0.7087000000000236
+      },
+      "first": {
+        "key": "afp263:boss_kullerin_hukumdari",
+        "ok": false,
+        "textured": false,
+        "images": 0,
+        "rig": false,
+        "kind": null,
+        "mode": "duel",
+        "initialBossCount": 1,
+        "x": 667.8815587839999,
+        "y": 151.94468750000001,
+        "px": 0,
+        "lane": 1,
+        "hp": 118,
+        "norm": false,
+        "renderMode": "2d",
+        "atlasW": 0,
+        "atlasH": 0,
+        "engineTime": 45.031299999999995,
+        "dispatchMs": 42
+      },
+      "canvas_sha256": "4e061a9828cff56c35cfd496e57bfc22272965eb3547f872aa3a8b55378a4803",
+      "first_rig_atlas_sha256": null,
+      "hud_sha256": "3a54db42c535749fbf22f77d1b1c0e468c8f8317780c1288cfda390fdf2decec",
+      "page_errors": [],
+      "first_frame_green": false
+    }
+  ],
+  "complete": true,
+  "browser": "142.0.7444.59",
+  "green": false
+}
