@@ -128,6 +128,22 @@
 
 ## QA, test, paket aracı ve rapor kayıtları
 
+### 950ec7c · P0 gerçek Kolosus 2v2 uyumluluk engeli
+- **TEKNİK ENGEL** · QA / rapor · Ajan 5 · 2026-12-10 22:48:29 UTC
+- Dal: `dot/phase28-p0-online`; commit: [`950ec7cf66daa4bd750c17f781c45e6925b8559a`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/950ec7cf66daa4bd750c17f781c45e6925b8559a).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; yeni oyun HTML’i yok.
+- Test: önceki kontrollü rozet/oda kaynağı dört koltuk atadı, dört kişi hazır olmadan başlatmadı ve 3A geri döndü. Exact aday ve hazır normal servis iki koltuklu; eski taşıma ve takım sonuç kuralı uyumlu/onaylı değil. Dört oyunculu gerçek maç yapılmadı, birleştirme yok.
+- Özel Drive SHA-256 `a5983c0d2507affb4ebfa035d50652e8aacb1cfaefbee909b53e3e0b5d1149e5`.
+- Dosyalar: `qa/v317-full-audit/phase28-p0-online/P0-2V2-SINIR.md`.
+
+### b17ea0d · P0 gerçek Kolosus 2v2 uyumluluk kaynak denetimi
+- **TEKNİK ENGEL** · QA / rapor · Ajan 5 · 2026-12-10 22:48:26 UTC
+- Dal: `dot/phase28-p0-online`; commit: [`b17ea0d29521fedff5b59e15fd24598cd80e6793`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b17ea0d29521fedff5b59e15fd24598cd80e6793).
+- Kaynak HTML: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; yeni oyun HTML’i yok.
+- Test: önceki kontrollü rozet/oda kaynağı dört koltuk atadı, dört kişi hazır olmadan başlatmadı ve 3A geri döndü. Exact aday ve hazır normal servis iki koltuklu; eski taşıma ve takım sonuç kuralı uyumlu/onaylı değil. Dört oyunculu gerçek maç yapılmadı, birleştirme yok.
+- Özel Drive SHA-256 `a5983c0d2507affb4ebfa035d50652e8aacb1cfaefbee909b53e3e0b5d1149e5`.
+- Dosyalar: `qa/v317-full-audit/phase28-p0-online/verify_colossus_compat.py`.
+
 ### b056169 · P0 Karanlık Geçit tamamlayıcı 800×360 zaferi
 - **TEST BEKLİYOR** · QA / rapor · Ajan 4 · 2026-12-10 22:46:52 UTC
 - Dal: `dot/phase28-p0-nine-mode-qa`; commit: [`b056169fb68cdab8ba2dbc599aa7d2dc258a3045`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b056169fb68cdab8ba2dbc599aa7d2dc258a3045).
