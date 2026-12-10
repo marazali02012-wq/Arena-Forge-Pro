@@ -1,0 +1,951 @@
+{
+  "method": "Sanitized CDP trace; ParseHTML ∪ EvaluateScript/FunctionCall/EventDispatch/RunMicrotasks/v8 evaluation and compilation spans on renderer main thread only",
+  "cases": [
+    {
+      "source_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+      "width": 740,
+      "state": "fresh",
+      "browser": "142.0.7444.59",
+      "raw_bytes_read": 32963979,
+      "navigation_start_marker": true,
+      "nearest_trace_navigation_marker_offset_ms": 0.55,
+      "nav": {
+        "observed": 5444.399999999907,
+        "responseStart": 17.799999999813735,
+        "responseEnd": 4893.5,
+        "domInteractive": 5075.600000000093,
+        "domContentLoaded": 5255.100000000093,
+        "loadEvent": 5360.600000000093,
+        "transferSize": 84500118,
+        "decodedBodySize": 84499818
+      },
+      "page_errors": [],
+      "profile": {
+        "duration_ms": 5443.85,
+        "main_groups_union_ms": {
+          "html_parse": 3123.605,
+          "script_evaluate": 2367.427,
+          "script_compile": 398.584,
+          "image_decode": 188.481,
+          "style_layout": 728.594,
+          "paint_raster": 37.408,
+          "main_queue": 5421.004
+        },
+        "main_categories_exclusive_priority_ms": {
+          "image_decode": 188.481,
+          "html_parse": 3123.605,
+          "script_compile": 30.672,
+          "script_evaluate": 1266.679,
+          "style_layout": 343.384,
+          "paint_raster": 37.408
+        },
+        "main_event_names": {
+          "Commit": {
+            "events": 82,
+            "active_ms": 15.478
+          },
+          "Decode Image": {
+            "events": 75,
+            "active_ms": 186.164
+          },
+          "Decode LazyPixelRef": {
+            "events": 75,
+            "active_ms": 188.481
+          },
+          "EvaluateScript": {
+            "events": 113,
+            "active_ms": 869.838
+          },
+          "EventDispatch": {
+            "events": 330,
+            "active_ms": 1151.805
+          },
+          "FunctionCall": {
+            "events": 1012,
+            "active_ms": 1485.349
+          },
+          "Layerize": {
+            "events": 82,
+            "active_ms": 5.903
+          },
+          "Layout": {
+            "events": 34,
+            "active_ms": 312.376
+          },
+          "Paint": {
+            "events": 210,
+            "active_ms": 16.027
+          },
+          "ParseHTML": {
+            "events": 723,
+            "active_ms": 3123.605
+          },
+          "RunTask": {
+            "events": 3040,
+            "active_ms": 5421.004
+          },
+          "ThreadControllerImpl::RunTask": {
+            "events": 2951,
+            "active_ms": 5305.747
+          },
+          "UpdateLayer": {
+            "events": 466,
+            "active_ms": 0.688
+          },
+          "UpdateLayoutTree": {
+            "events": 116,
+            "active_ms": 416.218
+          },
+          "V8.CompileCode": {
+            "events": 1282,
+            "active_ms": 390.95
+          },
+          "v8.compile": {
+            "events": 111,
+            "active_ms": 345.132
+          }
+        },
+        "image_decode_threads": [
+          {
+            "pid": 64,
+            "tid": 64,
+            "name": "CrRendererMain",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 188.481,
+                "events": 75
+              },
+              "Decode Image": {
+                "active_ms": 186.164,
+                "events": 75
+              }
+            },
+            "image_union_ms": 188.481
+          },
+          {
+            "pid": 64,
+            "tid": 71,
+            "name": "ThreadPoolForegroundWorker",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 77.635,
+                "events": 14
+              },
+              "ImageDecodeTask": {
+                "active_ms": 90.566,
+                "events": 90
+              },
+              "Decode Image": {
+                "active_ms": 77.192,
+                "events": 14
+              }
+            },
+            "image_union_ms": 90.566
+          },
+          {
+            "pid": 64,
+            "tid": 77,
+            "name": "ThreadPoolForegroundWorker",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 43.853,
+                "events": 14
+              },
+              "ImageDecodeTask": {
+                "active_ms": 51.222,
+                "events": 44
+              },
+              "Decode Image": {
+                "active_ms": 40.06,
+                "events": 14
+              }
+            },
+            "image_union_ms": 52.03
+          },
+          {
+            "pid": 64,
+            "tid": 87,
+            "name": "ThreadPoolForegroundWorker",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 16.499,
+                "events": 33
+              },
+              "ImageDecodeTask": {
+                "active_ms": 26.066,
+                "events": 74
+              },
+              "Decode Image": {
+                "active_ms": 16.034,
+                "events": 33
+              }
+            },
+            "image_union_ms": 26.066
+          },
+          {
+            "pid": 64,
+            "tid": 89,
+            "name": "ThreadPoolForegroundWorker",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 45.311,
+                "events": 9
+              },
+              "ImageDecodeTask": {
+                "active_ms": 53.245,
+                "events": 55
+              },
+              "Decode Image": {
+                "active_ms": 45.134,
+                "events": 9
+              }
+            },
+            "image_union_ms": 53.245
+          }
+        ],
+        "count": 19801
+      },
+      "raw_sha256": "d6584a5d190cd75436d3d56e0341c3b5823945411e5e16663f29aa5db64513cb"
+    },
+    {
+      "source_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+      "width": 740,
+      "state": "same-process-reload",
+      "browser": "142.0.7444.59",
+      "raw_bytes_read": 32756545,
+      "navigation_start_marker": true,
+      "nearest_trace_navigation_marker_offset_ms": 0.066,
+      "nav": {
+        "observed": 4167.4000000003725,
+        "responseStart": 64,
+        "responseEnd": 3794.8000000002794,
+        "domInteractive": 3918,
+        "domContentLoaded": 4036,
+        "loadEvent": 4093.100000000093,
+        "transferSize": 84500118,
+        "decodedBodySize": 84499818
+      },
+      "page_errors": [],
+      "profile": {
+        "duration_ms": 4167.334,
+        "main_groups_union_ms": {
+          "html_parse": 1918.005,
+          "script_evaluate": 1714.73,
+          "script_compile": 167.718,
+          "image_decode": 191.857,
+          "style_layout": 665.704,
+          "paint_raster": 33.686,
+          "main_queue": 4108.384
+        },
+        "main_categories_exclusive_priority_ms": {
+          "image_decode": 191.857,
+          "html_parse": 1918.005,
+          "script_compile": 9.84,
+          "script_evaluate": 1116.413,
+          "style_layout": 348.104,
+          "paint_raster": 33.686
+        },
+        "main_event_names": {
+          "Commit": {
+            "events": 70,
+            "active_ms": 9.425
+          },
+          "Decode Image": {
+            "events": 87,
+            "active_ms": 187.945
+          },
+          "Decode LazyPixelRef": {
+            "events": 87,
+            "active_ms": 191.857
+          },
+          "EvaluateScript": {
+            "events": 113,
+            "active_ms": 393.274
+          },
+          "EventDispatch": {
+            "events": 335,
+            "active_ms": 1100.74
+          },
+          "FunctionCall": {
+            "events": 997,
+            "active_ms": 1302.626
+          },
+          "Layerize": {
+            "events": 70,
+            "active_ms": 7.678
+          },
+          "Layout": {
+            "events": 31,
+            "active_ms": 157.77
+          },
+          "Paint": {
+            "events": 234,
+            "active_ms": 16.583
+          },
+          "ParseHTML": {
+            "events": 707,
+            "active_ms": 1918.005
+          },
+          "RunTask": {
+            "events": 2756,
+            "active_ms": 4108.384
+          },
+          "ThreadControllerImpl::RunTask": {
+            "events": 2690,
+            "active_ms": 4004.095
+          },
+          "UpdateLayer": {
+            "events": 460,
+            "active_ms": 0.669
+          },
+          "UpdateLayoutTree": {
+            "events": 103,
+            "active_ms": 507.934
+          },
+          "V8.CompileCode": {
+            "events": 302,
+            "active_ms": 162.271
+          },
+          "v8.compile": {
+            "events": 111,
+            "active_ms": 151.917
+          }
+        },
+        "image_decode_threads": [
+          {
+            "pid": 64,
+            "tid": 64,
+            "name": "CrRendererMain",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 191.857,
+                "events": 87
+              },
+              "Decode Image": {
+                "active_ms": 187.945,
+                "events": 87
+              }
+            },
+            "image_union_ms": 191.857
+          },
+          {
+            "pid": 64,
+            "tid": 71,
+            "name": "ThreadPoolForegroundWorker",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 46.558,
+                "events": 6
+              },
+              "ImageDecodeTask": {
+                "active_ms": 50.471,
+                "events": 83
+              },
+              "Decode Image": {
+                "active_ms": 43.361,
+                "events": 6
+              }
+            },
+            "image_union_ms": 50.471
+          },
+          {
+            "pid": 64,
+            "tid": 77,
+            "name": "ThreadPoolForegroundWorker",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 31.666,
+                "events": 17
+              },
+              "ImageDecodeTask": {
+                "active_ms": 36.47,
+                "events": 43
+              },
+              "Decode Image": {
+                "active_ms": 31.499,
+                "events": 17
+              }
+            },
+            "image_union_ms": 36.47
+          },
+          {
+            "pid": 64,
+            "tid": 87,
+            "name": "ThreadPoolForegroundWorker",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 14.131,
+                "events": 26
+              },
+              "ImageDecodeTask": {
+                "active_ms": 19.691,
+                "events": 76
+              },
+              "Decode Image": {
+                "active_ms": 13.942,
+                "events": 26
+              }
+            },
+            "image_union_ms": 19.691
+          },
+          {
+            "pid": 64,
+            "tid": 89,
+            "name": "ThreadPoolForegroundWorker",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 29.554,
+                "events": 8
+              },
+              "ImageDecodeTask": {
+                "active_ms": 36.166,
+                "events": 68
+              },
+              "Decode Image": {
+                "active_ms": 29.473,
+                "events": 8
+              }
+            },
+            "image_union_ms": 36.166
+          }
+        ],
+        "count": 17365
+      },
+      "raw_sha256": "d59c6e23e40eb11161de117de1ccb4fa0b2027306e5cf9973c5ea01985a3b5c5"
+    },
+    {
+      "source_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+      "width": 800,
+      "state": "fresh",
+      "browser": "142.0.7444.59",
+      "raw_bytes_read": 34113564,
+      "navigation_start_marker": true,
+      "nearest_trace_navigation_marker_offset_ms": 0.107,
+      "nav": {
+        "observed": 4052.6999999997206,
+        "responseStart": 4.5,
+        "responseEnd": 3555.100000000093,
+        "domInteractive": 3698.6999999997206,
+        "domContentLoaded": 3833.100000000093,
+        "loadEvent": 3910.899999999907,
+        "transferSize": 84500118,
+        "decodedBodySize": 84499818
+      },
+      "page_errors": [],
+      "profile": {
+        "duration_ms": 4052.593,
+        "main_groups_union_ms": {
+          "html_parse": 1948.34,
+          "script_evaluate": 2062.224,
+          "script_compile": 264.818,
+          "image_decode": 182.478,
+          "style_layout": 740.223,
+          "paint_raster": 27.592,
+          "main_queue": 4042.961
+        },
+        "main_categories_exclusive_priority_ms": {
+          "image_decode": 182.478,
+          "html_parse": 1948.34,
+          "script_compile": 28.341,
+          "script_evaluate": 1215.055,
+          "style_layout": 308.246,
+          "paint_raster": 27.592
+        },
+        "main_event_names": {
+          "Commit": {
+            "events": 68,
+            "active_ms": 4.16
+          },
+          "Decode Image": {
+            "events": 87,
+            "active_ms": 174.468
+          },
+          "Decode LazyPixelRef": {
+            "events": 87,
+            "active_ms": 182.478
+          },
+          "EvaluateScript": {
+            "events": 113,
+            "active_ms": 624.709
+          },
+          "EventDispatch": {
+            "events": 336,
+            "active_ms": 1148.329
+          },
+          "FunctionCall": {
+            "events": 1013,
+            "active_ms": 1426.265
+          },
+          "Layerize": {
+            "events": 68,
+            "active_ms": 6.071
+          },
+          "Layout": {
+            "events": 31,
+            "active_ms": 304.487
+          },
+          "Paint": {
+            "events": 186,
+            "active_ms": 17.361
+          },
+          "ParseHTML": {
+            "events": 715,
+            "active_ms": 1948.34
+          },
+          "RunTask": {
+            "events": 2845,
+            "active_ms": 4042.961
+          },
+          "ThreadControllerImpl::RunTask": {
+            "events": 2767,
+            "active_ms": 3916.314
+          },
+          "UpdateLayer": {
+            "events": 388,
+            "active_ms": 0.538
+          },
+          "UpdateLayoutTree": {
+            "events": 104,
+            "active_ms": 435.736
+          },
+          "V8.CompileCode": {
+            "events": 1245,
+            "active_ms": 258.627
+          },
+          "v8.compile": {
+            "events": 111,
+            "active_ms": 220.718
+          }
+        },
+        "image_decode_threads": [
+          {
+            "pid": 160,
+            "tid": 160,
+            "name": "CrRendererMain",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 182.478,
+                "events": 87
+              },
+              "Decode Image": {
+                "active_ms": 174.468,
+                "events": 87
+              }
+            },
+            "image_union_ms": 182.478
+          },
+          {
+            "pid": 160,
+            "tid": 163,
+            "name": "ThreadPoolForegroundWorker",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 61.181,
+                "events": 19
+              },
+              "ImageDecodeTask": {
+                "active_ms": 74.908,
+                "events": 54
+              },
+              "Decode Image": {
+                "active_ms": 60.926,
+                "events": 19
+              }
+            },
+            "image_union_ms": 75.269
+          },
+          {
+            "pid": 160,
+            "tid": 165,
+            "name": "ThreadPoolForegroundWorker",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 14.973,
+                "events": 26
+              },
+              "ImageDecodeTask": {
+                "active_ms": 21.164,
+                "events": 74
+              },
+              "Decode Image": {
+                "active_ms": 12.285,
+                "events": 26
+              }
+            },
+            "image_union_ms": 21.263
+          },
+          {
+            "pid": 160,
+            "tid": 175,
+            "name": "ThreadPoolForegroundWorker",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 42.436,
+                "events": 5
+              },
+              "ImageDecodeTask": {
+                "active_ms": 44.41,
+                "events": 46
+              },
+              "Decode Image": {
+                "active_ms": 42.357,
+                "events": 5
+              }
+            },
+            "image_union_ms": 44.41
+          },
+          {
+            "pid": 160,
+            "tid": 176,
+            "name": "ThreadPoolForegroundWorker",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 46.568,
+                "events": 15
+              },
+              "ImageDecodeTask": {
+                "active_ms": 58.278,
+                "events": 65
+              },
+              "Decode Image": {
+                "active_ms": 46.083,
+                "events": 15
+              }
+            },
+            "image_union_ms": 58.278
+          }
+        ],
+        "count": 18443
+      },
+      "raw_sha256": "d05a15b286f1491273a2409b61170ff43ba2edf16ca19adb7f3658cc32c3fbca"
+    },
+    {
+      "source_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+      "width": 800,
+      "state": "same-process-reload",
+      "browser": "142.0.7444.59",
+      "raw_bytes_read": 32008043,
+      "navigation_start_marker": true,
+      "nearest_trace_navigation_marker_offset_ms": 0.079,
+      "nav": {
+        "observed": 3807.3000000002794,
+        "responseStart": 4,
+        "responseEnd": 3228.3000000002794,
+        "domInteractive": 3525.8000000002794,
+        "domContentLoaded": 3649.2000000001863,
+        "loadEvent": 3699.7000000001863,
+        "transferSize": 84500118,
+        "decodedBodySize": 84499818
+      },
+      "page_errors": [],
+      "profile": {
+        "duration_ms": 3807.221,
+        "main_groups_union_ms": {
+          "html_parse": 2114.946,
+          "script_evaluate": 1488.542,
+          "script_compile": 164.425,
+          "image_decode": 155.702,
+          "style_layout": 624.786,
+          "paint_raster": 30.549,
+          "main_queue": 3798.678
+        },
+        "main_categories_exclusive_priority_ms": {
+          "image_decode": 155.702,
+          "html_parse": 2114.946,
+          "script_compile": 6.71,
+          "script_evaluate": 918.996,
+          "style_layout": 317.545,
+          "paint_raster": 30.549
+        },
+        "main_event_names": {
+          "Commit": {
+            "events": 68,
+            "active_ms": 10.335
+          },
+          "Decode Image": {
+            "events": 87,
+            "active_ms": 153.654
+          },
+          "Decode LazyPixelRef": {
+            "events": 87,
+            "active_ms": 155.702
+          },
+          "EvaluateScript": {
+            "events": 113,
+            "active_ms": 401.359
+          },
+          "EventDispatch": {
+            "events": 337,
+            "active_ms": 891.861
+          },
+          "FunctionCall": {
+            "events": 1013,
+            "active_ms": 1076.068
+          },
+          "Layerize": {
+            "events": 68,
+            "active_ms": 5.84
+          },
+          "Layout": {
+            "events": 30,
+            "active_ms": 142.585
+          },
+          "Paint": {
+            "events": 212,
+            "active_ms": 14.374
+          },
+          "ParseHTML": {
+            "events": 709,
+            "active_ms": 2114.946
+          },
+          "RunTask": {
+            "events": 2760,
+            "active_ms": 3798.678
+          },
+          "ThreadControllerImpl::RunTask": {
+            "events": 2702,
+            "active_ms": 3727.69
+          },
+          "UpdateLayer": {
+            "events": 432,
+            "active_ms": 0.649
+          },
+          "UpdateLayoutTree": {
+            "events": 100,
+            "active_ms": 482.201
+          },
+          "V8.CompileCode": {
+            "events": 287,
+            "active_ms": 159.34
+          },
+          "v8.compile": {
+            "events": 111,
+            "active_ms": 151.787
+          }
+        },
+        "image_decode_threads": [
+          {
+            "pid": 160,
+            "tid": 160,
+            "name": "CrRendererMain",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 155.702,
+                "events": 87
+              },
+              "Decode Image": {
+                "active_ms": 153.654,
+                "events": 87
+              }
+            },
+            "image_union_ms": 155.702
+          },
+          {
+            "pid": 160,
+            "tid": 163,
+            "name": "ThreadPoolForegroundWorker",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 53.536,
+                "events": 26
+              },
+              "ImageDecodeTask": {
+                "active_ms": 57.104,
+                "events": 121
+              },
+              "Decode Image": {
+                "active_ms": 53.23,
+                "events": 26
+              }
+            },
+            "image_union_ms": 57.104
+          },
+          {
+            "pid": 160,
+            "tid": 165,
+            "name": "ThreadPoolForegroundWorker",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 25.12,
+                "events": 10
+              },
+              "ImageDecodeTask": {
+                "active_ms": 26.94,
+                "events": 45
+              },
+              "Decode Image": {
+                "active_ms": 24.967,
+                "events": 10
+              }
+            },
+            "image_union_ms": 26.94
+          },
+          {
+            "pid": 160,
+            "tid": 175,
+            "name": "ThreadPoolForegroundWorker",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 11.748,
+                "events": 8
+              },
+              "ImageDecodeTask": {
+                "active_ms": 13.839,
+                "events": 35
+              },
+              "Decode Image": {
+                "active_ms": 11.506,
+                "events": 8
+              }
+            },
+            "image_union_ms": 13.839
+          },
+          {
+            "pid": 160,
+            "tid": 176,
+            "name": "ThreadPoolForegroundWorker",
+            "same_renderer": true,
+            "image": {
+              "Decode LazyPixelRef": {
+                "active_ms": 32.426,
+                "events": 13
+              },
+              "ImageDecodeTask": {
+                "active_ms": 37.512,
+                "events": 57
+              },
+              "Decode Image": {
+                "active_ms": 29.365,
+                "events": 13
+              }
+            },
+            "image_union_ms": 37.512
+          }
+        ],
+        "count": 17292
+      },
+      "raw_sha256": "51893ee6a822a8eeaa10a3d37ce14144887f0c9e2dc039da347fa4fd51c6540a"
+    }
+  ],
+  "parse_union": [
+    {
+      "width": 740,
+      "state": "fresh",
+      "pid": 64,
+      "tid": 64,
+      "nav": {
+        "observed": 5444.399999999907,
+        "responseStart": 17.799999999813735,
+        "responseEnd": 4893.5,
+        "domInteractive": 5075.600000000093,
+        "domContentLoaded": 5255.100000000093,
+        "loadEvent": 5360.600000000093,
+        "transferSize": 84500118,
+        "decodedBodySize": 84499818
+      },
+      "parse": 3123.605,
+      "script": 2368.322,
+      "parse_or_script": 4609.437,
+      "overlap": 882.49,
+      "parse_only": 2241.115,
+      "script_only": 1485.832,
+      "span_pct": 84.67,
+      "after_content_load": 189.3,
+      "duration": 5443.85
+    },
+    {
+      "width": 740,
+      "state": "same-process-reload",
+      "pid": 64,
+      "tid": 64,
+      "nav": {
+        "observed": 4167.4000000003725,
+        "responseStart": 64,
+        "responseEnd": 3794.8000000002794,
+        "domInteractive": 3918,
+        "domContentLoaded": 4036,
+        "loadEvent": 4093.100000000093,
+        "transferSize": 84500118,
+        "decodedBodySize": 84499818
+      },
+      "parse": 1918.005,
+      "script": 1715.419,
+      "parse_or_script": 3236.115,
+      "overlap": 397.309,
+      "parse_only": 1520.696,
+      "script_only": 1318.11,
+      "span_pct": 77.65,
+      "after_content_load": 131.4,
+      "duration": 4167.334
+    },
+    {
+      "width": 800,
+      "state": "fresh",
+      "pid": 160,
+      "tid": 160,
+      "nav": {
+        "observed": 4052.6999999997206,
+        "responseStart": 4.5,
+        "responseEnd": 3555.100000000093,
+        "domInteractive": 3698.6999999997206,
+        "domContentLoaded": 3833.100000000093,
+        "loadEvent": 3910.899999999907,
+        "transferSize": 84500118,
+        "decodedBodySize": 84499818
+      },
+      "parse": 1948.34,
+      "script": 2062.958,
+      "parse_or_script": 3374.214,
+      "overlap": 637.084,
+      "parse_only": 1311.256,
+      "script_only": 1425.874,
+      "span_pct": 83.26,
+      "after_content_load": 219.6,
+      "duration": 4052.593
+    },
+    {
+      "width": 800,
+      "state": "same-process-reload",
+      "pid": 160,
+      "tid": 160,
+      "nav": {
+        "observed": 3807.3000000002794,
+        "responseStart": 4,
+        "responseEnd": 3228.3000000002794,
+        "domInteractive": 3525.8000000002794,
+        "domContentLoaded": 3649.2000000001863,
+        "loadEvent": 3699.7000000001863,
+        "transferSize": 84500118,
+        "decodedBodySize": 84499818
+      },
+      "parse": 2114.946,
+      "script": 1488.797,
+      "parse_or_script": 3196.354,
+      "overlap": 407.389,
+      "parse_only": 1707.557,
+      "script_only": 1081.408,
+      "span_pct": 83.96,
+      "after_content_load": 158.1,
+      "duration": 3807.221
+    }
+  ]
+}
