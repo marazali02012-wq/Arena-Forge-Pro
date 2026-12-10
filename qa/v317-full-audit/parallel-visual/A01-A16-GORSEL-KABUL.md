@@ -13,10 +13,10 @@ Sahip: Visual. Diğer ajanların mekanik/teknik testleri kanıt olarak kullanıl
 | A07 | Buz Elementali | Normal/hurt/mezar verisi mevcut; yumruk ve torso tonları karışıyor [2199b4e]; yeni çizim yok. |
 | A08 | Zincir Kıran | [Stok el/zincir/diz ve normal isabet denetlendi](A08-ZINCIR-KIRAN-STOK-GORSEL.md); ana siluet sağlam ancak metal el/diz koyu kütleye karışıyor. Yeni çizim kabulü açık. |
 | A09 | Kırık Kuklacı | Mor hedef işareti dar DEV olarak b837… ortak yapıda; [iki yeni exact kare ve iptal yeniden göz denetimi](A13-A09-GORSEL-KANIT.md). Yenilenmiş gövde kabulü yok. |
-| A10 | Kırık Saat Efendisi | Stok havada duruş/silah-yüz referansı mevcut; yeni görsel yok. |
+| A10 | Kırık Saat Efendisi | Stok hover kaydı korunuyor; [yalnız sahte #18 alan grafiği adayda görsel GREEN](A10-ALAN-KARE-DENETIMI.md), yeni gövde yok. |
 | A11 | Donuk Mızrakçı | Stok gerçek hasar tepkisinde F0 görünür; F1–F5 stokta kullanılamıyor [516cf28]. Ayrı #32 yanlış isabet görseli teknik RED [2cd09ce]; tamamen yenilenmedi. |
 | A12 | Kapı Ustası | Teknik aday mekanik kanıttır; görsel tam kabul ayrı. |
-| A13 | İskelet Savaşçı | [Eş kaynaklı kılıç/kalkan ve tarihî gerçek kare denetimi](A13-A09-GORSEL-KANIT.md); güncel gerçek kabza bağlı (0 px); isabette kılıç ucu 64 ms geç öne çıkıyor, animasyon fazı RED. Tam kabul açık. |
+| A13 | İskelet Savaşçı | [Eş kaynaklı kılıç/kalkan ve tarihî gerçek kare denetimi](A13-A09-GORSEL-KANIT.md); güncel gerçek kabza bağlı (0 px); isabette kılıç ucu 64 ms geç öne çıkıyor, animasyon fazı RED; [ilk zamanlama adayı da ani kılıç sıçraması nedeniyle RED](A13-FAZ-ADAYI-RED.md). Tam kabul açık. |
 | A14 | İskelet Kalkanlı | Kemik Duvarı emilimi ve mezar görüldü; eller/kılıç küçük [b79cb26]; tam kabul açık. |
 | A15 | Taş Devi | Stok çıplak taş yumruk; özel temas havada kalıyor, yalnız retime çözmedi [04a601f / Combat]; çizim/rig açık. |
 | A16 | Orman Ruhu | +6/+24 destek işliyor; yumrukvari duruş desteği iyi anlatmıyor [1bf19a]; yeni görsel yok. |
