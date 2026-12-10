@@ -1,0 +1,9 @@
+# P0 Kupa Savaşı: bağlantı kaybı, bekleme süresi ve ödülsüz hükmen sonuç
+
+- Başlangıç 6337026eb12f6d9a9464bce14c4f6d1e4b1bbc28; değişmemiş tam HTML SHA256 79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73. Yerel fixture relay candidate.js SHA256 6bcada581d0643832da9baee62bd5eabd19d635daf9576f8753b4cb1b47ba23a.
+- 740×360 / 800×360, aynı yerel normal Arena odası. Yalnız koltuk 2 bağlantısı kesildi; 27 sn sonra açıldı. Maç veya sonuç paketi üretilmedi. Koltuk 2 23,040 sn'de SONUÇ DOĞRULANAMADI; koltuk 1 25,071 sn'de tek HÜKMEN ZAFER, ek ödül yok. Ağdaki bekleme 25,001 sn ve nedeni peer_disconnected / unranked_forfeit. Bağlantı geri geldiğinde kapanmış maç otomatik başlamadı; elle normal menü iki kez açıldı. Kesinti öncesi 48/48 aktarılan aynı durum; bağımsız iki simülasyon değil.
+- Kupa güncelleme paketi, kupa RPC'si ve yerel maç makbuzu yok. Hesap başına 100 kupa, 425 kredi ve 0/0 galibiyet/mağlubiyet; 4/4 yeniden açışta korundu, ayrıca kredi yazımı yok. Sayfa hatası 0; temiz koşu çıkışı 0.
+- İlk koşu tek yeniden açışta 250→425 görünce RED oldu. Maç oynamayan iki denk profil aynı değişimi gösterdi: başlangıç kasa hakları 25 kupa/+75 ve 100 kupa/+100, yazma çağrısı settleTrophyRewards, iki makbuz listesi [25,100]. İkinci normal açış tekrarlamadı. Temiz koşuda sıradan açılış hakları maçtan önce işlendi. Maç ödül sızıntısı bulunmadı.
+- Tekrar: özel QA ZIP'indeki run_triage_grace.sh ve triage_grace_p0.py aynı dizinde, mevcut loopback /tmp/p28-modes/server fixture'ı ve sabit HTML ile çalıştırılır. QA_NO_MATCH=1 aynı başlatıcıda kontrolü çalıştırır. Ürün değişmedi, geri dönüş gerekmiyor. Canlı/Play, cihaz ve gerçek kupa hizmeti kapsam dışı.
+
+[Özel QA kanıtı](https://drive.google.com/file/d/1OYpwBX6lOznkNvruniEiUZr0Oh69hxdB/view?usp=drivesdk) · SHA256 `1374a66ed6d7e001863d0ec83b43d9f4ab7f1f6d8d7dcfe6db7f4f0b12148a51`.
