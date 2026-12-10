@@ -1,0 +1,278 @@
+{
+  "source_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "test_copy_sha256": "646498a6b57a07e4dffe56d9d22ace151a0496be5eb19ff7918f76e48a525547",
+  "rows": [
+    {
+      "width": 740,
+      "mode": "canvas",
+      "load_ms": 709.7,
+      "draw_med_ms": 1.9,
+      "draw_p95_ms": 10.8,
+      "count": 24,
+      "diag": {
+        "version": "3.24.0",
+        "pendingShots": 0,
+        "dpr": 1.5,
+        "deviceDpr": 1,
+        "canvas": [
+          1110,
+          540
+        ],
+        "css": [
+          740,
+          360
+        ],
+        "mode": "2d",
+        "engine": {
+          "gl": false,
+          "glError": "",
+          "lost": false,
+          "kinds": 71,
+          "failed": [],
+          "drawCalls": 0,
+          "frames": 0,
+          "fallback2d": 148,
+          "lastFlushMs": 0,
+          "verts": 114632,
+          "cpuSkinBakes": 56,
+          "cpuSkinDraws": 596,
+          "ready": 71
+        },
+        "projectiles": 0,
+        "lowPower": false
+      },
+      "gl_flush_max_ms": 0,
+      "process": [
+        {
+          "type": "browser",
+          "cpu_ms": 0.0,
+          "rss_kib": 88956
+        },
+        {
+          "type": "renderer",
+          "cpu_ms": 70.0,
+          "rss_kib": 570204
+        },
+        {
+          "type": "GPU",
+          "cpu_ms": 50.0,
+          "rss_kib": 209196
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "cpu_ms": 0.0,
+          "rss_kib": 59232
+        },
+        {
+          "type": "audio.mojom.AudioService",
+          "cpu_ms": 0.0,
+          "rss_kib": 51168
+        }
+      ]
+    },
+    {
+      "width": 740,
+      "mode": "webgl",
+      "load_ms": 1438.1,
+      "draw_med_ms": 1.7,
+      "draw_p95_ms": 7.9,
+      "count": 24,
+      "diag": {
+        "version": "3.24.0",
+        "pendingShots": 0,
+        "dpr": 1.5,
+        "deviceDpr": 1,
+        "canvas": [
+          1110,
+          540
+        ],
+        "css": [
+          740,
+          360
+        ],
+        "mode": "gl",
+        "engine": {
+          "gl": true,
+          "glError": "",
+          "lost": false,
+          "kinds": 71,
+          "failed": [],
+          "drawCalls": 72,
+          "frames": 93,
+          "fallback2d": 0,
+          "lastFlushMs": 0.09999999997671694,
+          "verts": 114632,
+          "rendererKind": "software",
+          "modeHeals": 1,
+          "ready": 71
+        },
+        "projectiles": 0,
+        "lowPower": false
+      },
+      "gl_flush_max_ms": 0.30000000004656613,
+      "process": [
+        {
+          "type": "browser",
+          "cpu_ms": 0.0,
+          "rss_kib": 87228
+        },
+        {
+          "type": "renderer",
+          "cpu_ms": 50.0,
+          "rss_kib": 547108
+        },
+        {
+          "type": "GPU",
+          "cpu_ms": 50.0,
+          "rss_kib": 221284
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "cpu_ms": 0.0,
+          "rss_kib": 59272
+        },
+        {
+          "type": "audio.mojom.AudioService",
+          "cpu_ms": 0.0,
+          "rss_kib": 51280
+        }
+      ]
+    },
+    {
+      "width": 800,
+      "mode": "webgl",
+      "load_ms": 1080.2,
+      "draw_med_ms": 5.3,
+      "draw_p95_ms": 14,
+      "count": 24,
+      "diag": {
+        "version": "3.24.0",
+        "pendingShots": 0,
+        "dpr": 1.5,
+        "deviceDpr": 1,
+        "canvas": [
+          1200,
+          540
+        ],
+        "css": [
+          800,
+          360
+        ],
+        "mode": "gl",
+        "engine": {
+          "gl": true,
+          "glError": "",
+          "lost": false,
+          "kinds": 71,
+          "failed": [],
+          "drawCalls": 72,
+          "frames": 93,
+          "fallback2d": 0,
+          "lastFlushMs": 0.09999999997671694,
+          "verts": 114632,
+          "rendererKind": "software",
+          "modeHeals": 1,
+          "ready": 71
+        },
+        "projectiles": 0,
+        "lowPower": false
+      },
+      "gl_flush_max_ms": 4.400000000023283,
+      "process": [
+        {
+          "type": "browser",
+          "cpu_ms": 0.0,
+          "rss_kib": 88084
+        },
+        {
+          "type": "renderer",
+          "cpu_ms": 110.0,
+          "rss_kib": 547856
+        },
+        {
+          "type": "GPU",
+          "cpu_ms": 110.0,
+          "rss_kib": 217928
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "cpu_ms": 0.0,
+          "rss_kib": 59728
+        },
+        {
+          "type": "audio.mojom.AudioService",
+          "cpu_ms": 0.0,
+          "rss_kib": 51688
+        }
+      ]
+    },
+    {
+      "width": 800,
+      "mode": "canvas",
+      "load_ms": 672.9,
+      "draw_med_ms": 3.9,
+      "draw_p95_ms": 14.9,
+      "count": 24,
+      "diag": {
+        "version": "3.24.0",
+        "pendingShots": 0,
+        "dpr": 1.5,
+        "deviceDpr": 1,
+        "canvas": [
+          1200,
+          540
+        ],
+        "css": [
+          800,
+          360
+        ],
+        "mode": "2d",
+        "engine": {
+          "gl": false,
+          "glError": "",
+          "lost": false,
+          "kinds": 71,
+          "failed": [],
+          "drawCalls": 0,
+          "frames": 0,
+          "fallback2d": 175,
+          "lastFlushMs": 0,
+          "verts": 114632,
+          "cpuSkinBakes": 83,
+          "cpuSkinDraws": 569,
+          "ready": 71
+        },
+        "projectiles": 0,
+        "lowPower": false
+      },
+      "gl_flush_max_ms": 0,
+      "process": [
+        {
+          "type": "browser",
+          "cpu_ms": 10.0,
+          "rss_kib": 88712
+        },
+        {
+          "type": "renderer",
+          "cpu_ms": 100.0,
+          "rss_kib": 575692
+        },
+        {
+          "type": "GPU",
+          "cpu_ms": 170.0,
+          "rss_kib": 218780
+        },
+        {
+          "type": "network.mojom.NetworkService",
+          "cpu_ms": 0.0,
+          "rss_kib": 59752
+        },
+        {
+          "type": "audio.mojom.AudioService",
+          "cpu_ms": 0.0,
+          "rss_kib": 51360
+        }
+      ]
+    }
+  ]
+}
