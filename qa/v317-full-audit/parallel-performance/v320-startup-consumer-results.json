@@ -1,0 +1,311 @@
+{
+  "source_sha256": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "afxAssets": {
+    "bytes": 1724155,
+    "sha256": "2372c843155253a34e4acebb6a1a04410950f9f29693437295b41210e7d66d82",
+    "image_payload_count": 62,
+    "base64_chars": 1714920
+  },
+  "af_new_minions": {
+    "bytes": 17187944,
+    "sha256": "0fd67c01dca45cb01904f88bc2f00baea801ba80ccb4f71f2a753705e0478a5a",
+    "image_payload_count": 117,
+    "base64_chars": 17128384
+  },
+  "afp_motor": {
+    "bytes": 37354839,
+    "sha256": "5918ec1feb1b190aa31081db10502d8c53b72e2d30a526357f48ba1e67d9496e",
+    "image_payload_count": 272,
+    "base64_chars": 35267848
+  },
+  "source_line_ranges": {
+    "fxLines": [
+      18433,
+      18451
+    ],
+    "minionLines": [
+      11942,
+      12223
+    ]
+  },
+  "rows": [
+    {
+      "width": 740,
+      "stages": [
+        {
+          "name": "boot",
+          "parses": [],
+          "groups": {},
+          "fx": {
+            "active": 0,
+            "pending": 0,
+            "state": 0,
+            "loaded": 0,
+            "requested": 0,
+            "failed": 0,
+            "cap": 36
+          },
+          "newMinionLoaded": 0,
+          "newMinionFailed": 0
+        },
+        {
+          "name": "guest",
+          "parses": [],
+          "groups": {},
+          "fx": {
+            "active": 0,
+            "pending": 0,
+            "state": 0,
+            "loaded": 0,
+            "requested": 0,
+            "failed": 0,
+            "cap": 36
+          },
+          "newMinionLoaded": 0,
+          "newMinionFailed": 0
+        },
+        {
+          "name": "echo-intro",
+          "parses": [],
+          "groups": {},
+          "fx": {
+            "active": 0,
+            "pending": 0,
+            "state": 0,
+            "loaded": 0,
+            "requested": 0,
+            "failed": 0,
+            "cap": 36
+          },
+          "newMinionLoaded": 0,
+          "newMinionFailed": 0
+        },
+        {
+          "name": "first-effects-requested",
+          "parses": [
+            {
+              "phase": "real-start",
+              "ms": 1.1999999999534339,
+              "chars": 1724155
+            }
+          ],
+          "groups": {
+            "AFX sheet real-start": {
+              "count": 23,
+              "data_chars": 590629,
+              "ready": 23,
+              "arbitrarySetTimeMs": 1.0000000001164153
+            },
+            "bulk atlas real-start": {
+              "count": 1,
+              "data_chars": 466855,
+              "ready": 1,
+              "arbitrarySetTimeMs": 1
+            },
+            "new sprite real-start": {
+              "count": 16,
+              "data_chars": 3078648,
+              "ready": 16,
+              "arbitrarySetTimeMs": 5.000000000116415
+            }
+          },
+          "fx": {
+            "active": 0,
+            "pending": 0,
+            "state": 2,
+            "loaded": 23,
+            "requested": 23,
+            "failed": 0,
+            "cap": 36
+          },
+          "newMinionLoaded": 16,
+          "newMinionFailed": 0
+        },
+        {
+          "name": "natural-first-enemy",
+          "parses": [
+            {
+              "phase": "real-start",
+              "ms": 1.1999999999534339,
+              "chars": 1724155
+            }
+          ],
+          "groups": {
+            "AFX sheet real-start": {
+              "count": 23,
+              "data_chars": 590629,
+              "ready": 23,
+              "arbitrarySetTimeMs": 1.0000000001164153
+            },
+            "bulk atlas real-start": {
+              "count": 1,
+              "data_chars": 466855,
+              "ready": 1,
+              "arbitrarySetTimeMs": 1
+            },
+            "new sprite real-start": {
+              "count": 16,
+              "data_chars": 3078648,
+              "ready": 16,
+              "arbitrarySetTimeMs": 5.000000000116415
+            }
+          },
+          "fx": {
+            "active": 1,
+            "pending": 0,
+            "state": 2,
+            "loaded": 23,
+            "requested": 23,
+            "failed": 0,
+            "cap": 36
+          },
+          "newMinionLoaded": 16,
+          "newMinionFailed": 0
+        }
+      ],
+      "page_errors": [],
+      "frame_sha256": "ea49a90e2c263f8f539d1f68d191f950d480b9fd4772cfb9386957310ebfd43d",
+      "complete": true
+    },
+    {
+      "width": 800,
+      "stages": [
+        {
+          "name": "boot",
+          "parses": [],
+          "groups": {},
+          "fx": {
+            "active": 0,
+            "pending": 0,
+            "state": 0,
+            "loaded": 0,
+            "requested": 0,
+            "failed": 0,
+            "cap": 36
+          },
+          "newMinionLoaded": 0,
+          "newMinionFailed": 0
+        },
+        {
+          "name": "guest",
+          "parses": [],
+          "groups": {},
+          "fx": {
+            "active": 0,
+            "pending": 0,
+            "state": 0,
+            "loaded": 0,
+            "requested": 0,
+            "failed": 0,
+            "cap": 36
+          },
+          "newMinionLoaded": 0,
+          "newMinionFailed": 0
+        },
+        {
+          "name": "echo-intro",
+          "parses": [],
+          "groups": {},
+          "fx": {
+            "active": 0,
+            "pending": 0,
+            "state": 0,
+            "loaded": 0,
+            "requested": 0,
+            "failed": 0,
+            "cap": 36
+          },
+          "newMinionLoaded": 0,
+          "newMinionFailed": 0
+        },
+        {
+          "name": "first-effects-requested",
+          "parses": [
+            {
+              "phase": "real-start",
+              "ms": 1.099999999976717,
+              "chars": 1724155
+            }
+          ],
+          "groups": {
+            "new sprite real-start": {
+              "count": 16,
+              "data_chars": 3078648,
+              "ready": 16,
+              "arbitrarySetTimeMs": 6.399999999906868
+            },
+            "bulk atlas real-start": {
+              "count": 1,
+              "data_chars": 466855,
+              "ready": 1,
+              "arbitrarySetTimeMs": 0.9000000000232831
+            },
+            "AFX sheet real-start": {
+              "count": 23,
+              "data_chars": 602373,
+              "ready": 23,
+              "arbitrarySetTimeMs": 1.400000000023283
+            }
+          },
+          "fx": {
+            "active": 0,
+            "pending": 0,
+            "state": 2,
+            "loaded": 23,
+            "requested": 23,
+            "failed": 0,
+            "cap": 36
+          },
+          "newMinionLoaded": 16,
+          "newMinionFailed": 0
+        },
+        {
+          "name": "natural-first-enemy",
+          "parses": [
+            {
+              "phase": "real-start",
+              "ms": 1.099999999976717,
+              "chars": 1724155
+            }
+          ],
+          "groups": {
+            "new sprite real-start": {
+              "count": 16,
+              "data_chars": 3078648,
+              "ready": 16,
+              "arbitrarySetTimeMs": 6.399999999906868
+            },
+            "bulk atlas real-start": {
+              "count": 1,
+              "data_chars": 466855,
+              "ready": 1,
+              "arbitrarySetTimeMs": 0.9000000000232831
+            },
+            "AFX sheet real-start": {
+              "count": 23,
+              "data_chars": 602373,
+              "ready": 23,
+              "arbitrarySetTimeMs": 1.400000000023283
+            }
+          },
+          "fx": {
+            "active": 1,
+            "pending": 0,
+            "state": 2,
+            "loaded": 23,
+            "requested": 23,
+            "failed": 0,
+            "cap": 36
+          },
+          "newMinionLoaded": 16,
+          "newMinionFailed": 0
+        }
+      ],
+      "page_errors": [],
+      "frame_sha256": "0642af1fe0d64dca306736be91e9bc0a47680ba3702d4e99c8279e163cc4b129",
+      "complete": true
+    }
+  ],
+  "complete": true,
+  "browser": "142.0.7444.59"
+}
