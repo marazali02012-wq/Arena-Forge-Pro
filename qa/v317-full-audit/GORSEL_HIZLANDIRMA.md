@@ -17,3 +17,10 @@ Yetkili AGENTS / R1.2 ve mevcut iş sırası değişmez; M01 görsel kabulü aç
 - Blender CLI batch render ve aynı rig/clip için hash cache potansiyeli: erişim ve lisans doğrulanırsa tek M01 pilot; henüz uygulanmadı. RIG-PIPELINE/IK/silah socket/gerçek cihaz kabulü açık. Güncel Faz28 gerçek savaş private ortam erişimi açık; eski public V310 görselleri güncel sürüm onayı değildir.
 - Kaynaklar: https://pillow.readthedocs.io/en/stable/reference/Image.html ; https://playwright.dev/docs/test-snapshots ; https://docs.blender.org/manual/en/latest/advanced/command_line/render.html
 - [Drive özel QA yedeği](https://drive.google.com/file/d/1Yn5Yyc7s4uhCDEsBcAdowoVgXFZi48on/view), 1303714 bayt SHA256 dc0a0e96fc1316070286be945c6f44408b4d48de2c2cd92aaa122414a2c574aa, CRC temiz, upload başarılı, uzak hash tekrar ölçülmedi. Özel atlas görselleri yalnız Drive'da. Public GitHub'a yalnız QA kodu/özet gitti. Ana dal/canlı/Play/ortak HTML değişmedi.
+
+## Faz 28 M01 · AF321 rig ve atlas üretim pilotu
+
+- [Yürüyüş adayı ve üretim komutları](m01-stride/README.md). Mevcut ağırlıklı rig, doku, mesafe fazı ve ayak IK’si kullanıldı. Görsel adım frekansı yaklaşık %19 düştü. Bir vakada ortalama basış sapması arttı ve en büyük sapma 2,434 CSS px kaldı. Normal, Yan Yana ve mezarda 658 eşli motor örneği eşit. Gövde örtüşmesi sürüyor.
+- `bake.cjs` tek Chromium koşusunda 88 şeffaf poz çizdi. `pack.py` BATCH-VISUAL-QA alfa ölçümüyle lossless WebP ve çıpa manifesti üretti. Tekrar çalıştırmada `CACHE_HIT` ve 88 PNG hash’i doğrulandı. EVENT-FRAME, yürüyüş ve kenar çiftlerinde 1.316 savaş karesini taradı. Atlas bağımsız üretim çıktısıdır.
+- Cloud’da doğrulanmış Drive ZIP’i ve önceki GitHub Actions Playwright kayıt aracıyla Faz 28 savaşı çalıştı. G05–G08 birleşik adayının M01 normal savaş regresyonunda 456 örnek eşit. A03, A01, M03 ve Echo/Lonca hedef vakaları açık.
+- [Özel Drive yedeği](https://drive.google.com/file/d/1n-sY-Bbr6g5PS9aa44CNkNgsxt_gGuwF/view). 20 eşli savaş videosu, atlas, izler ve yeniden üretim kodu. ZIP CRC temiz. Drive metadata SHA-256 `29546837782be68979255dbdf14461825da2d741ea032000495c9d59960e02bc` yerel dosyayla eş, 12.514.083 bayt, yalnız sahip erişimi.

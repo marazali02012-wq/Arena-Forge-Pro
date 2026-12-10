@@ -4,11 +4,11 @@ import argparse,json,math
 from pathlib import Path
 BASE='c6d1b0db05a27bb5708ed4a031a57b2329aa3764f269d197eafea76148106e2c'
 CAND='d413d237e402b7567c3390716b25d78325555582e3688f238a2665d23ffa4447'
-def compare(a,b):
- assert a['sha']==BASE and b['sha']==CAND,'wrong hashes'
+def compare(a,b,expected_candidate=CAND):
+ assert a['sha']==BASE and b['sha']==expected_candidate,'wrong hashes'
  ac,bc=a['cases'],b['cases'];assert ac and [c['label'] for c in ac]==[c['label'] for c in bc],'different case order or missing cases'
  def project(t):
-  return {'t':t['t'],'actors':[{k:x[k] for k in ('team','x','hp','live')} for x in t['actors']],'hits':t['hits'],'errors':t['errors']}
+  return {'t':t['t'],'actors':[{k:x[k] for k in ('team','x','hp','live')} for x in t['actors']],'hits':t['hits'],'errors':t['errors'],**{k:t[k] for k in ('specialHits','graves') if k in t}}
  rows=[]
  for x,y in zip(ac,bc):
   u,v=x['trace'],y['trace'];assert u and v and u[-1]['hits'] and v[-1]['hits'],'missing combat hit'
