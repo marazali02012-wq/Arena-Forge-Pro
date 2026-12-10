@@ -1,0 +1,1242 @@
+{
+  "800-ally-L1-advance": {
+    "bridge": [
+      [
+        172,
+        "attack",
+        0.14
+      ],
+      [
+        173,
+        "attack",
+        0.11666666666666665
+      ],
+      [
+        174,
+        "attack",
+        0.0933333333333333
+      ],
+      [
+        175,
+        "attack",
+        0.06999999999999995
+      ],
+      [
+        176,
+        "attack",
+        0.046666666666666586
+      ],
+      [
+        177,
+        "attack",
+        0.023333333333333237
+      ]
+    ],
+    "hits": [
+      [
+        179,
+        [
+          3000,
+          2974
+        ]
+      ]
+    ],
+    "diff": [],
+    "drawDiff": [],
+    "measure": [
+      {
+        "tick": 170,
+        "state": "walk",
+        "mask": [
+          {
+            "topCss": 94.67,
+            "lowerN": 274,
+            "cutCss": 130.97,
+            "midGateN": 63
+          },
+          {
+            "topCss": 94.67,
+            "lowerN": 284,
+            "cutCss": 130.97,
+            "midGateN": 61
+          }
+        ]
+      },
+      {
+        "tick": 171,
+        "state": "walk",
+        "mask": [
+          {
+            "topCss": 94.67,
+            "lowerN": 243,
+            "cutCss": 130.97,
+            "midGateN": 71
+          },
+          {
+            "topCss": 94.67,
+            "lowerN": 241,
+            "cutCss": 130.97,
+            "midGateN": 71
+          }
+        ]
+      },
+      {
+        "tick": 172,
+        "state": "attack",
+        "mask": [
+          {
+            "topCss": 89.33,
+            "lowerN": 476,
+            "cutCss": 130.97,
+            "midGateN": 119
+          },
+          {
+            "topCss": 96.0,
+            "lowerN": 479,
+            "cutCss": 130.97,
+            "midGateN": 111
+          }
+        ]
+      },
+      {
+        "tick": 173,
+        "state": "attack",
+        "mask": [
+          {
+            "topCss": 89.33,
+            "lowerN": 478,
+            "cutCss": 130.97,
+            "midGateN": 118
+          },
+          {
+            "topCss": 94.67,
+            "lowerN": 473,
+            "cutCss": 130.97,
+            "midGateN": 110
+          }
+        ]
+      },
+      {
+        "tick": 177,
+        "state": "attack",
+        "mask": [
+          {
+            "topCss": 85.33,
+            "lowerN": 494,
+            "cutCss": 130.97,
+            "midGateN": 98
+          },
+          {
+            "topCss": 86.0,
+            "lowerN": 514,
+            "cutCss": 130.97,
+            "midGateN": 97
+          }
+        ]
+      },
+      {
+        "tick": 178,
+        "state": "attack",
+        "mask": [
+          {
+            "topCss": 85.33,
+            "lowerN": 508,
+            "cutCss": 130.97,
+            "midGateN": 98
+          },
+          {
+            "topCss": 85.33,
+            "lowerN": 494,
+            "cutCss": 130.97,
+            "midGateN": 98
+          }
+        ]
+      }
+    ]
+  },
+  "800-ally-L1-charge": {
+    "bridge": [
+      [
+        62,
+        "skill",
+        0.14
+      ],
+      [
+        63,
+        "skill",
+        0.11666666666666665
+      ],
+      [
+        64,
+        "skill",
+        0.0933333333333333
+      ],
+      [
+        65,
+        "skill",
+        0.06999999999999995
+      ],
+      [
+        66,
+        "skill",
+        0.046666666666666586
+      ],
+      [
+        67,
+        "skill",
+        0.023333333333333237
+      ]
+    ],
+    "hits": [
+      [
+        129,
+        [
+          3000,
+          2984
+        ]
+      ]
+    ],
+    "diff": [],
+    "drawDiff": [],
+    "measure": [
+      {
+        "tick": 60,
+        "state": "walk",
+        "mask": [
+          {
+            "topCss": 94.0,
+            "lowerN": 303,
+            "cutCss": 130.78,
+            "midGateN": 78
+          },
+          {
+            "topCss": 94.67,
+            "lowerN": 295,
+            "cutCss": 130.78,
+            "midGateN": 82
+          }
+        ]
+      },
+      {
+        "tick": 61,
+        "state": "walk",
+        "mask": [
+          {
+            "topCss": 94.67,
+            "lowerN": 259,
+            "cutCss": 130.78,
+            "midGateN": 90
+          },
+          {
+            "topCss": 94.67,
+            "lowerN": 245,
+            "cutCss": 130.78,
+            "midGateN": 89
+          }
+        ]
+      },
+      {
+        "tick": 62,
+        "state": "skill",
+        "mask": [
+          {
+            "topCss": 87.33,
+            "lowerN": 652,
+            "cutCss": 130.78,
+            "midGateN": 102
+          },
+          {
+            "topCss": 93.33,
+            "lowerN": 638,
+            "cutCss": 130.78,
+            "midGateN": 102
+          }
+        ]
+      },
+      {
+        "tick": 63,
+        "state": "skill",
+        "mask": [
+          {
+            "topCss": 87.33,
+            "lowerN": 620,
+            "cutCss": 130.78,
+            "midGateN": 106
+          },
+          {
+            "topCss": 92.67,
+            "lowerN": 633,
+            "cutCss": 130.78,
+            "midGateN": 115
+          }
+        ]
+      },
+      {
+        "tick": 67,
+        "state": "skill",
+        "mask": [
+          {
+            "topCss": 87.33,
+            "lowerN": 695,
+            "cutCss": 130.78,
+            "midGateN": 101
+          },
+          {
+            "topCss": 88.0,
+            "lowerN": 672,
+            "cutCss": 130.78,
+            "midGateN": 108
+          }
+        ]
+      },
+      {
+        "tick": 68,
+        "state": "skill",
+        "mask": [
+          {
+            "topCss": 88.0,
+            "lowerN": 640,
+            "cutCss": 130.78,
+            "midGateN": 98
+          },
+          {
+            "topCss": 87.33,
+            "lowerN": 668,
+            "cutCss": 130.78,
+            "midGateN": 107
+          }
+        ]
+      }
+    ]
+  },
+  "800-enemy-L1-advance": {
+    "bridge": [
+      [
+        172,
+        "attack",
+        0.14
+      ],
+      [
+        173,
+        "attack",
+        0.11666666666666665
+      ],
+      [
+        174,
+        "attack",
+        0.0933333333333333
+      ],
+      [
+        175,
+        "attack",
+        0.06999999999999995
+      ],
+      [
+        176,
+        "attack",
+        0.046666666666666586
+      ],
+      [
+        177,
+        "attack",
+        0.023333333333333237
+      ]
+    ],
+    "hits": [
+      [
+        179,
+        [
+          3000,
+          2974
+        ]
+      ]
+    ],
+    "diff": [],
+    "drawDiff": [],
+    "measure": [
+      {
+        "tick": 170,
+        "state": "walk",
+        "mask": [
+          {
+            "topCss": 94.0,
+            "lowerN": 174,
+            "cutCss": 130.76,
+            "midGateN": 75
+          },
+          {
+            "topCss": 94.0,
+            "lowerN": 177,
+            "cutCss": 130.76,
+            "midGateN": 76
+          }
+        ]
+      },
+      {
+        "tick": 171,
+        "state": "walk",
+        "mask": [
+          {
+            "topCss": 94.0,
+            "lowerN": 248,
+            "cutCss": 130.75,
+            "midGateN": 79
+          },
+          {
+            "topCss": 94.0,
+            "lowerN": 221,
+            "cutCss": 130.75,
+            "midGateN": 71
+          }
+        ]
+      },
+      {
+        "tick": 172,
+        "state": "attack",
+        "mask": [
+          {
+            "topCss": 89.33,
+            "lowerN": 471,
+            "cutCss": 130.75,
+            "midGateN": 118
+          },
+          {
+            "topCss": 94.67,
+            "lowerN": 477,
+            "cutCss": 130.75,
+            "midGateN": 107
+          }
+        ]
+      },
+      {
+        "tick": 173,
+        "state": "attack",
+        "mask": [
+          {
+            "topCss": 89.33,
+            "lowerN": 467,
+            "cutCss": 130.75,
+            "midGateN": 114
+          },
+          {
+            "topCss": 94.0,
+            "lowerN": 459,
+            "cutCss": 130.75,
+            "midGateN": 111
+          }
+        ]
+      },
+      {
+        "tick": 177,
+        "state": "attack",
+        "mask": [
+          {
+            "topCss": 84.67,
+            "lowerN": 535,
+            "cutCss": 130.75,
+            "midGateN": 92
+          },
+          {
+            "topCss": 85.33,
+            "lowerN": 523,
+            "cutCss": 130.75,
+            "midGateN": 92
+          }
+        ]
+      },
+      {
+        "tick": 178,
+        "state": "attack",
+        "mask": [
+          {
+            "topCss": 84.67,
+            "lowerN": 526,
+            "cutCss": 130.75,
+            "midGateN": 92
+          },
+          {
+            "topCss": 84.67,
+            "lowerN": 504,
+            "cutCss": 130.75,
+            "midGateN": 94
+          }
+        ]
+      }
+    ]
+  },
+  "800-enemy-L1-charge": {
+    "bridge": [
+      [
+        62,
+        "skill",
+        0.14
+      ],
+      [
+        63,
+        "skill",
+        0.11666666666666665
+      ],
+      [
+        64,
+        "skill",
+        0.0933333333333333
+      ],
+      [
+        65,
+        "skill",
+        0.06999999999999995
+      ],
+      [
+        66,
+        "skill",
+        0.046666666666666586
+      ],
+      [
+        67,
+        "skill",
+        0.023333333333333237
+      ]
+    ],
+    "hits": [
+      [
+        129,
+        [
+          3000,
+          2984
+        ]
+      ]
+    ],
+    "diff": [],
+    "drawDiff": [],
+    "measure": [
+      {
+        "tick": 60,
+        "state": "walk",
+        "mask": [
+          {
+            "topCss": 94.67,
+            "lowerN": 217,
+            "cutCss": 130.95,
+            "midGateN": 73
+          },
+          {
+            "topCss": 94.67,
+            "lowerN": 235,
+            "cutCss": 130.95,
+            "midGateN": 78
+          }
+        ]
+      },
+      {
+        "tick": 61,
+        "state": "walk",
+        "mask": [
+          {
+            "topCss": 94.67,
+            "lowerN": 227,
+            "cutCss": 130.94,
+            "midGateN": 62
+          },
+          {
+            "topCss": 94.67,
+            "lowerN": 224,
+            "cutCss": 130.94,
+            "midGateN": 71
+          }
+        ]
+      },
+      {
+        "tick": 62,
+        "state": "skill",
+        "mask": [
+          {
+            "topCss": 88.0,
+            "lowerN": 683,
+            "cutCss": 130.94,
+            "midGateN": 113
+          },
+          {
+            "topCss": 94.0,
+            "lowerN": 704,
+            "cutCss": 130.94,
+            "midGateN": 96
+          }
+        ]
+      },
+      {
+        "tick": 63,
+        "state": "skill",
+        "mask": [
+          {
+            "topCss": 87.33,
+            "lowerN": 671,
+            "cutCss": 130.94,
+            "midGateN": 99
+          },
+          {
+            "topCss": 92.67,
+            "lowerN": 720,
+            "cutCss": 130.94,
+            "midGateN": 110
+          }
+        ]
+      },
+      {
+        "tick": 67,
+        "state": "skill",
+        "mask": [
+          {
+            "topCss": 87.33,
+            "lowerN": 674,
+            "cutCss": 130.94,
+            "midGateN": 102
+          },
+          {
+            "topCss": 88.67,
+            "lowerN": 679,
+            "cutCss": 130.94,
+            "midGateN": 98
+          }
+        ]
+      },
+      {
+        "tick": 68,
+        "state": "skill",
+        "mask": [
+          {
+            "topCss": 87.33,
+            "lowerN": 679,
+            "cutCss": 130.94,
+            "midGateN": 101
+          },
+          {
+            "topCss": 87.33,
+            "lowerN": 676,
+            "cutCss": 130.94,
+            "midGateN": 99
+          }
+        ]
+      }
+    ]
+  },
+  "740-ally-L1-advance": {
+    "bridge": [
+      [
+        172,
+        "attack",
+        0.14
+      ],
+      [
+        173,
+        "attack",
+        0.11666666666666665
+      ],
+      [
+        174,
+        "attack",
+        0.0933333333333333
+      ],
+      [
+        175,
+        "attack",
+        0.06999999999999995
+      ],
+      [
+        176,
+        "attack",
+        0.046666666666666586
+      ],
+      [
+        177,
+        "attack",
+        0.023333333333333237
+      ]
+    ],
+    "hits": [
+      [
+        179,
+        [
+          3000,
+          2974
+        ]
+      ]
+    ],
+    "diff": [],
+    "drawDiff": [],
+    "measure": [
+      {
+        "tick": 170,
+        "state": "walk",
+        "mask": [
+          {
+            "topCss": 94.67,
+            "lowerN": 272,
+            "cutCss": 130.97,
+            "midGateN": 66
+          },
+          {
+            "topCss": 94.67,
+            "lowerN": 294,
+            "cutCss": 130.97,
+            "midGateN": 74
+          }
+        ]
+      },
+      {
+        "tick": 171,
+        "state": "walk",
+        "mask": [
+          {
+            "topCss": 94.67,
+            "lowerN": 246,
+            "cutCss": 130.97,
+            "midGateN": 68
+          },
+          {
+            "topCss": 94.67,
+            "lowerN": 256,
+            "cutCss": 130.97,
+            "midGateN": 62
+          }
+        ]
+      },
+      {
+        "tick": 172,
+        "state": "attack",
+        "mask": [
+          {
+            "topCss": 89.33,
+            "lowerN": 487,
+            "cutCss": 130.97,
+            "midGateN": 110
+          },
+          {
+            "topCss": 95.4,
+            "lowerN": 455,
+            "cutCss": 130.97,
+            "midGateN": 114
+          }
+        ]
+      },
+      {
+        "tick": 173,
+        "state": "attack",
+        "mask": [
+          {
+            "topCss": 89.33,
+            "lowerN": 481,
+            "cutCss": 130.97,
+            "midGateN": 113
+          },
+          {
+            "topCss": 94.67,
+            "lowerN": 480,
+            "cutCss": 130.97,
+            "midGateN": 126
+          }
+        ]
+      },
+      {
+        "tick": 177,
+        "state": "attack",
+        "mask": [
+          {
+            "topCss": 84.67,
+            "lowerN": 515,
+            "cutCss": 130.97,
+            "midGateN": 97
+          },
+          {
+            "topCss": 86.0,
+            "lowerN": 516,
+            "cutCss": 130.97,
+            "midGateN": 92
+          }
+        ]
+      },
+      {
+        "tick": 178,
+        "state": "attack",
+        "mask": [
+          {
+            "topCss": 84.93,
+            "lowerN": 532,
+            "cutCss": 130.97,
+            "midGateN": 90
+          },
+          {
+            "topCss": 85.03,
+            "lowerN": 536,
+            "cutCss": 130.97,
+            "midGateN": 90
+          }
+        ]
+      }
+    ]
+  },
+  "740-ally-L1-charge": {
+    "bridge": [
+      [
+        62,
+        "skill",
+        0.14
+      ],
+      [
+        63,
+        "skill",
+        0.11666666666666665
+      ],
+      [
+        64,
+        "skill",
+        0.0933333333333333
+      ],
+      [
+        65,
+        "skill",
+        0.06999999999999995
+      ],
+      [
+        66,
+        "skill",
+        0.046666666666666586
+      ],
+      [
+        67,
+        "skill",
+        0.023333333333333237
+      ]
+    ],
+    "hits": [
+      [
+        129,
+        [
+          3000,
+          2984
+        ]
+      ]
+    ],
+    "diff": [],
+    "drawDiff": [],
+    "measure": [
+      {
+        "tick": 60,
+        "state": "walk",
+        "mask": [
+          {
+            "topCss": 94.0,
+            "lowerN": 236,
+            "cutCss": 130.78,
+            "midGateN": 52
+          },
+          {
+            "topCss": 94.2,
+            "lowerN": 226,
+            "cutCss": 130.78,
+            "midGateN": 68
+          }
+        ]
+      },
+      {
+        "tick": 61,
+        "state": "walk",
+        "mask": [
+          {
+            "topCss": 94.0,
+            "lowerN": 222,
+            "cutCss": 130.78,
+            "midGateN": 81
+          },
+          {
+            "topCss": 94.0,
+            "lowerN": 223,
+            "cutCss": 130.78,
+            "midGateN": 79
+          }
+        ]
+      },
+      {
+        "tick": 62,
+        "state": "skill",
+        "mask": [
+          {
+            "topCss": 87.33,
+            "lowerN": 636,
+            "cutCss": 130.78,
+            "midGateN": 108
+          },
+          {
+            "topCss": 93.33,
+            "lowerN": 651,
+            "cutCss": 130.78,
+            "midGateN": 97
+          }
+        ]
+      },
+      {
+        "tick": 63,
+        "state": "skill",
+        "mask": [
+          {
+            "topCss": 87.33,
+            "lowerN": 636,
+            "cutCss": 130.78,
+            "midGateN": 112
+          },
+          {
+            "topCss": 92.67,
+            "lowerN": 668,
+            "cutCss": 130.78,
+            "midGateN": 95
+          }
+        ]
+      },
+      {
+        "tick": 67,
+        "state": "skill",
+        "mask": [
+          {
+            "topCss": 87.33,
+            "lowerN": 656,
+            "cutCss": 130.78,
+            "midGateN": 100
+          },
+          {
+            "topCss": 88.67,
+            "lowerN": 667,
+            "cutCss": 130.78,
+            "midGateN": 94
+          }
+        ]
+      },
+      {
+        "tick": 68,
+        "state": "skill",
+        "mask": [
+          {
+            "topCss": 88.0,
+            "lowerN": 641,
+            "cutCss": 130.78,
+            "midGateN": 102
+          },
+          {
+            "topCss": 88.0,
+            "lowerN": 670,
+            "cutCss": 130.78,
+            "midGateN": 98
+          }
+        ]
+      }
+    ]
+  },
+  "740-enemy-L1-advance": {
+    "bridge": [
+      [
+        172,
+        "attack",
+        0.14
+      ],
+      [
+        173,
+        "attack",
+        0.11666666666666665
+      ],
+      [
+        174,
+        "attack",
+        0.0933333333333333
+      ],
+      [
+        175,
+        "attack",
+        0.06999999999999995
+      ],
+      [
+        176,
+        "attack",
+        0.046666666666666586
+      ],
+      [
+        177,
+        "attack",
+        0.023333333333333237
+      ]
+    ],
+    "hits": [
+      [
+        179,
+        [
+          3000,
+          2974
+        ]
+      ]
+    ],
+    "diff": [],
+    "drawDiff": [],
+    "measure": [
+      {
+        "tick": 170,
+        "state": "walk",
+        "mask": [
+          {
+            "topCss": 94.0,
+            "lowerN": 225,
+            "cutCss": 130.76,
+            "midGateN": 67
+          },
+          {
+            "topCss": 94.0,
+            "lowerN": 238,
+            "cutCss": 130.76,
+            "midGateN": 76
+          }
+        ]
+      },
+      {
+        "tick": 171,
+        "state": "walk",
+        "mask": [
+          {
+            "topCss": 94.0,
+            "lowerN": 243,
+            "cutCss": 130.75,
+            "midGateN": 72
+          },
+          {
+            "topCss": 94.0,
+            "lowerN": 205,
+            "cutCss": 130.75,
+            "midGateN": 75
+          }
+        ]
+      },
+      {
+        "tick": 172,
+        "state": "attack",
+        "mask": [
+          {
+            "topCss": 89.33,
+            "lowerN": 464,
+            "cutCss": 130.75,
+            "midGateN": 124
+          },
+          {
+            "topCss": 94.67,
+            "lowerN": 465,
+            "cutCss": 130.75,
+            "midGateN": 118
+          }
+        ]
+      },
+      {
+        "tick": 173,
+        "state": "attack",
+        "mask": [
+          {
+            "topCss": 89.33,
+            "lowerN": 486,
+            "cutCss": 130.75,
+            "midGateN": 120
+          },
+          {
+            "topCss": 94.0,
+            "lowerN": 453,
+            "cutCss": 130.75,
+            "midGateN": 119
+          }
+        ]
+      },
+      {
+        "tick": 177,
+        "state": "attack",
+        "mask": [
+          {
+            "topCss": 84.67,
+            "lowerN": 521,
+            "cutCss": 130.75,
+            "midGateN": 100
+          },
+          {
+            "topCss": 86.0,
+            "lowerN": 519,
+            "cutCss": 130.75,
+            "midGateN": 96
+          }
+        ]
+      },
+      {
+        "tick": 178,
+        "state": "attack",
+        "mask": [
+          {
+            "topCss": 84.67,
+            "lowerN": 516,
+            "cutCss": 130.75,
+            "midGateN": 101
+          },
+          {
+            "topCss": 84.67,
+            "lowerN": 517,
+            "cutCss": 130.75,
+            "midGateN": 101
+          }
+        ]
+      }
+    ]
+  },
+  "740-enemy-L1-charge": {
+    "bridge": [
+      [
+        62,
+        "skill",
+        0.14
+      ],
+      [
+        63,
+        "skill",
+        0.11666666666666665
+      ],
+      [
+        64,
+        "skill",
+        0.0933333333333333
+      ],
+      [
+        65,
+        "skill",
+        0.06999999999999995
+      ],
+      [
+        66,
+        "skill",
+        0.046666666666666586
+      ],
+      [
+        67,
+        "skill",
+        0.023333333333333237
+      ]
+    ],
+    "hits": [
+      [
+        129,
+        [
+          3000,
+          2984
+        ]
+      ]
+    ],
+    "diff": [],
+    "drawDiff": [],
+    "measure": [
+      {
+        "tick": 60,
+        "state": "walk",
+        "mask": [
+          {
+            "topCss": 94.67,
+            "lowerN": 209,
+            "cutCss": 130.95,
+            "midGateN": 63
+          },
+          {
+            "topCss": 94.67,
+            "lowerN": 264,
+            "cutCss": 130.95,
+            "midGateN": 63
+          }
+        ]
+      },
+      {
+        "tick": 61,
+        "state": "walk",
+        "mask": [
+          {
+            "topCss": 94.67,
+            "lowerN": 240,
+            "cutCss": 130.94,
+            "midGateN": 72
+          },
+          {
+            "topCss": 94.67,
+            "lowerN": 257,
+            "cutCss": 130.94,
+            "midGateN": 76
+          }
+        ]
+      },
+      {
+        "tick": 62,
+        "state": "skill",
+        "mask": [
+          {
+            "topCss": 88.0,
+            "lowerN": 705,
+            "cutCss": 130.94,
+            "midGateN": 125
+          },
+          {
+            "topCss": 94.0,
+            "lowerN": 631,
+            "cutCss": 130.94,
+            "midGateN": 126
+          }
+        ]
+      },
+      {
+        "tick": 63,
+        "state": "skill",
+        "mask": [
+          {
+            "topCss": 88.0,
+            "lowerN": 698,
+            "cutCss": 130.94,
+            "midGateN": 123
+          },
+          {
+            "topCss": 93.3,
+            "lowerN": 648,
+            "cutCss": 130.94,
+            "midGateN": 128
+          }
+        ]
+      },
+      {
+        "tick": 67,
+        "state": "skill",
+        "mask": [
+          {
+            "topCss": 87.33,
+            "lowerN": 660,
+            "cutCss": 130.94,
+            "midGateN": 124
+          },
+          {
+            "topCss": 88.67,
+            "lowerN": 706,
+            "cutCss": 130.94,
+            "midGateN": 127
+          }
+        ]
+      },
+      {
+        "tick": 68,
+        "state": "skill",
+        "mask": [
+          {
+            "topCss": 87.33,
+            "lowerN": 651,
+            "cutCss": 130.94,
+            "midGateN": 121
+          },
+          {
+            "topCss": 87.33,
+            "lowerN": 650,
+            "cutCss": 130.94,
+            "midGateN": 123
+          }
+        ]
+      }
+    ]
+  }
+}
