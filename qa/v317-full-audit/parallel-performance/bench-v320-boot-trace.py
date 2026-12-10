@@ -49,9 +49,9 @@ def normalize(trace,start,stop,pid,tid):
   n=e.get('name','');p=e.get('pid');t=e.get('tid');a=e.get('ts',0)
   if n=='thread_name':
    names[str((p,t))]=str(e.get('args',{}).get('name',''))[:70]
-  if n not in wanted: # stack terminators need not have an event name
-   if e.get('ph')!='E':continue
   ph=e.get('ph');key=(p,t)
+  if ph not in ('B','E','X'):continue
+  if ph=='X' and n not in wanted:continue
   if ph=='B':
    stacks.setdefault(key,[]).append((n,a));continue
   if ph=='E':
