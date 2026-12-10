@@ -1,0 +1,172 @@
+{
+  "sha256": "205362b2842ffef77a902a3356b0f8d413528ff30bb37c373d4b4268ed7e1ddc",
+  "rows": [
+    {
+      "width": 800,
+      "before": {
+        "raid": {
+          "darkWins": 0
+        },
+        "coins": 250,
+        "cups": 400,
+        "chests": 0,
+        "ledger": {
+          "wins": 0,
+          "losses": 0,
+          "draws": 0,
+          "tokens": 0,
+          "streak": 0,
+          "best": 0,
+          "history": [],
+          "definition": {
+            "name": "Karanl\u0131k M\u00fch\u00fcr",
+            "icon": "\ud83c\udf18",
+            "win": 2,
+            "rule": "Karanl\u0131k Ge\u00e7it zaferi ba\u015f\u0131na +2 Karanl\u0131k M\u00fch\u00fcr; 3 galibiyetlik seride +3 m\u00fch\u00fcr.",
+            "streakEvery": 3,
+            "bonus": 3
+          }
+        }
+      },
+      "after": {
+        "raid": {
+          "darkWins": 0
+        },
+        "coins": 625,
+        "cups": 390,
+        "chests": 1,
+        "ledger": {
+          "wins": 0,
+          "losses": 1,
+          "draws": 0,
+          "tokens": 0,
+          "streak": 0,
+          "best": 0,
+          "history": [
+            {
+              "at": 1796879868372,
+              "result": "loss",
+              "stage": 0,
+              "tokens": 0,
+              "bonus": 0
+            }
+          ],
+          "lastResult": "loss",
+          "lastStage": 0,
+          "lastTokens": 0,
+          "definition": {
+            "name": "Karanl\u0131k M\u00fch\u00fcr",
+            "icon": "\ud83c\udf18",
+            "win": 2,
+            "rule": "Karanl\u0131k Ge\u00e7it zaferi ba\u015f\u0131na +2 Karanl\u0131k M\u00fch\u00fcr; 3 galibiyetlik seride +3 m\u00fch\u00fcr.",
+            "streakEvery": 3,
+            "bonus": 3
+          }
+        }
+      },
+      "reopen": [
+        {
+          "raid": {
+            "darkWins": 0
+          },
+          "coins": 625,
+          "cups": 390,
+          "chests": 1,
+          "ledger": {
+            "wins": 0,
+            "losses": 1,
+            "draws": 0,
+            "tokens": 0,
+            "streak": 0,
+            "best": 0,
+            "history": [
+              {
+                "at": 1796879868372,
+                "result": "loss",
+                "stage": 0,
+                "tokens": 0,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "loss",
+            "lastStage": 0,
+            "lastTokens": 0,
+            "definition": {
+              "name": "Karanl\u0131k M\u00fch\u00fcr",
+              "icon": "\ud83c\udf18",
+              "win": 2,
+              "rule": "Karanl\u0131k Ge\u00e7it zaferi ba\u015f\u0131na +2 Karanl\u0131k M\u00fch\u00fcr; 3 galibiyetlik seride +3 m\u00fch\u00fcr.",
+              "streakEvery": 3,
+              "bonus": 3
+            }
+          }
+        },
+        {
+          "raid": {
+            "darkWins": 0
+          },
+          "coins": 625,
+          "cups": 390,
+          "chests": 1,
+          "ledger": {
+            "wins": 0,
+            "losses": 1,
+            "draws": 0,
+            "tokens": 0,
+            "streak": 0,
+            "best": 0,
+            "history": [
+              {
+                "at": 1796879868372,
+                "result": "loss",
+                "stage": 0,
+                "tokens": 0,
+                "bonus": 0
+              }
+            ],
+            "lastResult": "loss",
+            "lastStage": 0,
+            "lastTokens": 0,
+            "definition": {
+              "name": "Karanl\u0131k M\u00fch\u00fcr",
+              "icon": "\ud83c\udf18",
+              "win": 2,
+              "rule": "Karanl\u0131k Ge\u00e7it zaferi ba\u015f\u0131na +2 Karanl\u0131k M\u00fch\u00fcr; 3 galibiyetlik seride +3 m\u00fch\u00fcr.",
+              "streakEvery": 3,
+              "bonus": 3
+            }
+          }
+        }
+      ],
+      "results": [
+        {
+          "v": "loss",
+          "mode": "duel",
+          "resultMode": "",
+          "kind": "dark",
+          "sec": 41,
+          "gain": {
+            "cups": -10,
+            "credits": 375,
+            "tp": 44,
+            "dust": 0,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 9,
+            "kills": 7,
+            "damage": 1740,
+            "towerDamage": 39742,
+            "portalTaken": 39819,
+            "spells": 0,
+            "lost": 6
+          }
+        }
+      ],
+      "errors": [],
+      "drags": 9,
+      "spawn_seen": false,
+      "attack_visible": false
+    }
+  ]
+}
