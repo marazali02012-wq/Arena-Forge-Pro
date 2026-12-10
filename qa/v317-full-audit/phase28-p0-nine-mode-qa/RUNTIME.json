@@ -1,0 +1,100 @@
+{
+  "candidate_sha256": "79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73",
+  "candidate_bytes": 87515930,
+  "branch_base": "6337026eb12f6d9a9464bce14c4f6d1e4b1bbc28",
+  "scope": "isolated localhost Chromium",
+  "sefer": [
+    {
+      "width": 740,
+      "before_loss": [
+        40,
+        35,
+        45
+      ],
+      "retry_win_actual": [
+        282,
+        100,
+        120
+      ],
+      "retry_win_shown": [
+        282,
+        100,
+        120
+      ],
+      "expected": [
+        282,
+        100,
+        120
+      ],
+      "chest_delta": {
+        "loss_actual": 1,
+        "win_actual": 1,
+        "win_shown": 1
+      },
+      "reopens": 2,
+      "loss_seconds": 45,
+      "win_seconds": 28,
+      "result_sha256": "44ebe589a36c23f0eeba027ae3fee94456e89d162578ea00fb99a05484f71c80"
+    },
+    {
+      "width": 800,
+      "before_loss": [
+        40,
+        35,
+        45
+      ],
+      "retry_win_actual": [
+        282,
+        100,
+        120
+      ],
+      "retry_win_shown": [
+        282,
+        100,
+        120
+      ],
+      "expected": [
+        282,
+        100,
+        120
+      ],
+      "chest_delta": null,
+      "reopens": 2,
+      "loss_seconds": 61,
+      "win_seconds": 30,
+      "result_sha256": "ce55b1f50cb42c07e259fc5eb446bcc53cdbbc9d6d780097362a0b8494c1c89e"
+    }
+  ],
+  "echo": {
+    "natural": {
+      "width": 800,
+      "drags": 5,
+      "seconds": 27.16,
+      "state": {
+        "allyHP": 39264,
+        "enemyHP": 0,
+        "units": 2,
+        "playing": true,
+        "mode": "echo",
+        "wave": "1/4 · İSKELET ORDUSU · TEMİZLENDİ"
+      },
+      "title": "1. DALGA TEMİZLENDİ"
+    },
+    "after_continue": {
+      "allyHP": 39264,
+      "enemyHP": 0,
+      "units": 2,
+      "playing": true,
+      "mode": "echo",
+      "wave": "2/4 · ZEHİRCİLER · BAŞLANGIÇ"
+    },
+    "tested_geometry_widths": [
+      740,
+      800
+    ],
+    "result_sha256": "10af92c54c3279c93926734494dba08c5ac842e2170dc740273808af8b8c59fb",
+    "scope": "first natural wave and actual continue; full match not verified"
+  },
+  "full_mode_acceptance_total": 1,
+  "nine_mode_acceptance": "OPEN"
+}
