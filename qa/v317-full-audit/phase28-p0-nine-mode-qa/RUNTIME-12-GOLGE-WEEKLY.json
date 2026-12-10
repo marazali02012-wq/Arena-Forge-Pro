@@ -1,0 +1,399 @@
+{
+  "method": "Exact Phase 28 local desktop 740×360. Age-of-week unchanged. Do not interpret a stage-entitlement fixture as end-to-end stages 1/2 played. Native rewardLine isolates the weekly grant; AFQV tile credits also include ordinary and level credits. No online, 800, next-week change, or Android claim.",
+  "proof": {
+    "id": "1SpoJI97qOKlW5ueXTYXIvDeOUvAEdnZp",
+    "sha256": "0e3850a2f44686aaac48568aab4bc6670056dbfa3321f6ad9aabdbfed13ec4a9",
+    "rawResultSha256": "684bcba542f2d9d3434c5acfeeb1bd2d548bf4ca977d68e75d1091a30e1919cc"
+  },
+  "status": "PASS",
+  "width": 740,
+  "sha256": "79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73",
+  "cycles": [
+    {
+      "cycle": 1,
+      "phase": "reopened",
+      "prior": {
+        "stage": 3,
+        "darkWins": 3,
+        "clears": 0,
+        "weekly": false,
+        "week": null,
+        "credits": 575,
+        "dust": 0,
+        "cups": 400,
+        "l": {
+          "wins": 0,
+          "tokens": 0,
+          "lastStage": null,
+          "history": []
+        },
+        "saved": {
+          "stage": 0,
+          "clears": 0,
+          "week": null,
+          "credits": 575,
+          "dust": 0,
+          "tokens": 0
+        }
+      },
+      "hp": [
+        34821,
+        27229
+      ],
+      "drags": 7,
+      "terminal": [
+        {
+          "v": "win",
+          "mode": "duel",
+          "resultMode": "",
+          "kind": "secret",
+          "sec": 28,
+          "gain": {
+            "cups": 32,
+            "credits": 475,
+            "tp": 125,
+            "dust": 15,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 7,
+            "kills": 3,
+            "damage": 652,
+            "towerDamage": 39819,
+            "portalTaken": 15827,
+            "spells": 0,
+            "lost": 5
+          }
+        }
+      ],
+      "seconds": 28.52,
+      "after": {
+        "stage": 1,
+        "darkWins": 3,
+        "clears": 1,
+        "weekly": true,
+        "week": "2026-H50",
+        "credits": 1050,
+        "dust": 15,
+        "cups": 432,
+        "l": {
+          "wins": 1,
+          "tokens": 6,
+          "lastStage": 3,
+          "history": [
+            {
+              "at": 1796946073490,
+              "result": "win",
+              "stage": 3,
+              "tokens": 6,
+              "bonus": 5
+            }
+          ]
+        },
+        "saved": {
+          "stage": 0,
+          "clears": 1,
+          "week": "2026-H50",
+          "credits": 1050,
+          "dust": 15,
+          "tokens": 6
+        }
+      },
+      "native": "Zafer kazandın! Savaş raporundan birliklerini, hasarını ve ödüllerini inceleyebilirsin. · 🌑 MOD GANİMETİ: +6 Gölge Mührü (TOPLAM 6)",
+      "rewardLine": "+125 TP · +475 KREDİ · +32 KUPA · HESAP SEVİYESİ 2 (+100 KREDİ SEVİYE ÖDÜLÜ) · KORVAYN +75 TP · KAHRAMAN PARÇALARI 100 KATLI KULEDEN KAZANILIR. · GÖLGE YOLU TAMAMLANDI: +250 KREDİ, +15 YADİGÂR TOZU · DÜNYA LV.2 (+1) · +10 SIRADAN RÜNÜ · +8 NADİR RÜNÜ · +5 EPİK RÜNÜ · +3 EFSANEVİ RÜN · +3 PLATİN RÜNÜ · 🌑 MOD GANİMETİ: +6 Gölge Mührü (TOPLAM 6)",
+      "ui": "GİZLİ BÖLGE\nKupa\n+32\nTP\n+125\nSezon XP\n+120\nKazanılan Ödüller\n+475\nKredi\n+6\nGölge Mührü\n+15\nYadigâr tozu\n+1\nSandık\nSavaş Detayı\nDEVAM »",
+      "tiles": {
+        "Kredi": 475,
+        "Gölge Mührü": 6,
+        "Yadigâr tozu": 15,
+        "Sandık": 1
+      },
+      "reopens": [
+        {
+          "stage": 1,
+          "darkWins": 3,
+          "clears": 1,
+          "weekly": true,
+          "week": "2026-H50",
+          "credits": 1050,
+          "dust": 15,
+          "cups": 432,
+          "l": {
+            "wins": 1,
+            "tokens": 6,
+            "lastStage": 3,
+            "history": [
+              {
+                "at": 1796946073490,
+                "result": "win",
+                "stage": 3,
+                "tokens": 6,
+                "bonus": 5
+              }
+            ]
+          },
+          "saved": {
+            "stage": 0,
+            "clears": 1,
+            "week": "2026-H50",
+            "credits": 1050,
+            "dust": 15,
+            "tokens": 6
+          }
+        },
+        {
+          "stage": 1,
+          "darkWins": 3,
+          "clears": 1,
+          "weekly": true,
+          "week": "2026-H50",
+          "credits": 1050,
+          "dust": 15,
+          "cups": 432,
+          "l": {
+            "wins": 1,
+            "tokens": 6,
+            "lastStage": 3,
+            "history": [
+              {
+                "at": 1796946073490,
+                "result": "win",
+                "stage": 3,
+                "tokens": 6,
+                "bonus": 5
+              }
+            ]
+          },
+          "saved": {
+            "stage": 0,
+            "clears": 1,
+            "week": "2026-H50",
+            "credits": 1050,
+            "dust": 15,
+            "tokens": 6
+          }
+        }
+      ]
+    },
+    {
+      "cycle": 2,
+      "phase": "reopened",
+      "prior": {
+        "stage": 3,
+        "darkWins": 3,
+        "clears": 1,
+        "weekly": true,
+        "week": "2026-H50",
+        "credits": 1050,
+        "dust": 15,
+        "cups": 432,
+        "l": {
+          "wins": 1,
+          "tokens": 6,
+          "lastStage": 3,
+          "history": [
+            {
+              "at": 1796946073490,
+              "result": "win",
+              "stage": 3,
+              "tokens": 6,
+              "bonus": 5
+            }
+          ]
+        },
+        "saved": {
+          "stage": 0,
+          "clears": 1,
+          "week": "2026-H50",
+          "credits": 1050,
+          "dust": 15,
+          "tokens": 6
+        }
+      },
+      "hp": [
+        39819,
+        15157
+      ],
+      "drags": 7,
+      "terminal": [
+        {
+          "v": "win",
+          "mode": "duel",
+          "resultMode": "",
+          "kind": "secret",
+          "sec": 26,
+          "gain": {
+            "cups": 32,
+            "credits": 125,
+            "tp": 125,
+            "dust": 0,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 7,
+            "kills": 5,
+            "damage": 649,
+            "towerDamage": 39819,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 4
+          }
+        }
+      ],
+      "seconds": 25.95,
+      "after": {
+        "stage": 1,
+        "darkWins": 3,
+        "clears": 2,
+        "weekly": true,
+        "week": "2026-H50",
+        "credits": 1175,
+        "dust": 15,
+        "cups": 464,
+        "l": {
+          "wins": 2,
+          "tokens": 12,
+          "lastStage": 3,
+          "history": [
+            {
+              "at": 1796946111688,
+              "result": "win",
+              "stage": 3,
+              "tokens": 6,
+              "bonus": 5
+            },
+            {
+              "at": 1796946073490,
+              "result": "win",
+              "stage": 3,
+              "tokens": 6,
+              "bonus": 5
+            }
+          ]
+        },
+        "saved": {
+          "stage": 0,
+          "clears": 2,
+          "week": "2026-H50",
+          "credits": 1175,
+          "dust": 15,
+          "tokens": 12
+        }
+      },
+      "native": "Zafer kazandın! Savaş raporundan birliklerini, hasarını ve ödüllerini inceleyebilirsin. · 🌑 MOD GANİMETİ: +6 Gölge Mührü (TOPLAM 12)",
+      "rewardLine": "+125 TP · +125 KREDİ · +32 KUPA · KORVAYN +75 TP · KAHRAMAN PARÇALARI 100 KATLI KULEDEN KAZANILIR. · GÖLGE YOLU TAMAMLANDI (bu haftanın ödülü zaten alındı) · DÜNYA LV.3 (+1) · +10 SIRADAN RÜNÜ · +8 NADİR RÜNÜ · +5 EPİK RÜNÜ · +3 EFSANEVİ RÜN · +3 PLATİN RÜNÜ · 🌑 MOD GANİMETİ: +6 Gölge Mührü (TOPLAM 12)",
+      "ui": "GİZLİ BÖLGE\nKupa\n+32\nTP\n+125\nSezon XP\n+120\nKazanılan Ödüller\n+125\nKredi\n+6\nGölge Mührü\n+1\nSandık\nSavaş Detayı\nDEVAM »",
+      "tiles": {
+        "Kredi": 125,
+        "Gölge Mührü": 6,
+        "Sandık": 1
+      },
+      "reopens": [
+        {
+          "stage": 1,
+          "darkWins": 3,
+          "clears": 2,
+          "weekly": true,
+          "week": "2026-H50",
+          "credits": 1175,
+          "dust": 15,
+          "cups": 464,
+          "l": {
+            "wins": 2,
+            "tokens": 12,
+            "lastStage": 3,
+            "history": [
+              {
+                "at": 1796946111688,
+                "result": "win",
+                "stage": 3,
+                "tokens": 6,
+                "bonus": 5
+              },
+              {
+                "at": 1796946073490,
+                "result": "win",
+                "stage": 3,
+                "tokens": 6,
+                "bonus": 5
+              }
+            ]
+          },
+          "saved": {
+            "stage": 0,
+            "clears": 2,
+            "week": "2026-H50",
+            "credits": 1175,
+            "dust": 15,
+            "tokens": 12
+          }
+        },
+        {
+          "stage": 1,
+          "darkWins": 3,
+          "clears": 2,
+          "weekly": true,
+          "week": "2026-H50",
+          "credits": 1175,
+          "dust": 15,
+          "cups": 464,
+          "l": {
+            "wins": 2,
+            "tokens": 12,
+            "lastStage": 3,
+            "history": [
+              {
+                "at": 1796946111688,
+                "result": "win",
+                "stage": 3,
+                "tokens": 6,
+                "bonus": 5
+              },
+              {
+                "at": 1796946073490,
+                "result": "win",
+                "stage": 3,
+                "tokens": 6,
+                "bonus": 5
+              }
+            ]
+          },
+          "saved": {
+            "stage": 0,
+            "clears": 2,
+            "week": "2026-H50",
+            "credits": 1175,
+            "dust": 15,
+            "tokens": 12
+          }
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "fixture": "Two prior Gölge Yolu stage victories represented by stage entitlement only, not played; both tested finals use actual match and UI. Dark prerequisites: 400 historical cups, floor 10, five historical wins, three Dark wins. Existing level 20 roster progression fixture, deterministic RNG. No weekly receipt or balances seeded.",
+  "normalizedBeforeFirst": {
+    "stage": 1,
+    "darkWins": 3,
+    "clears": 0,
+    "weekly": false,
+    "week": null,
+    "credits": 575,
+    "dust": 0,
+    "cups": 400,
+    "l": {
+      "wins": 0,
+      "tokens": 0,
+      "lastStage": null,
+      "history": []
+    },
+    "saved": {
+      "stage": 0,
+      "clears": 0,
+      "week": null,
+      "credits": 575,
+      "dust": 0,
+      "tokens": 0
+    }
+  }
+}
