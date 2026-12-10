@@ -1,0 +1,13 @@
+# Faz 28 dokuz yamalı aday · Kolosus 2v2 uyumluluk sınırı
+Release başı 6337026eb12f6d9a9464bce14c4f6d1e4b1bbc28; HTML SHA-256 79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73. Normal yerel test sunucusu 3.60.106 SHA-256 6bcada581d0643832da9baee62bd5eabd19d635daf9576f8753b4cb1b47ba23a. Bu uyumluluk denetimi yeni 2v2 oyun/transport değildir.
+
+1. Exact release normal kuyruk partySize:2 kullanır. Eski Kolosus başlangıç bağlamı gelen koltuğu yalnız 1/2'ye indirger; 3 ve 4 için ayrı koltuk, el veya normal maç kaydı burada oluşmaz. İzinli yerel normal server yalnız parti boyu 2 ve arena/secret/dark/flag verir; Kolosus savaş kuyruğu yok. Tek oyuncu ve “İki Oyunculu Kolosus” paneli dört koltuk kanıtı değildir.
+2. Eski 964715b22403ef725ff4c2acc3b19078a519a1c5 kitinin doğrulayıcısı farklı 591a4bb8d0caa207abd48b1bb4871dca928bd3b1e6a84d6ac919286e48b94b7b HTML'ye kilitli. Kendi loopback viewer'ı, /ws/qaN test oturumları, stdio ile beslenen motor sahneleri ve kind paketleri var. Bunlar normal /ws ve type paketleriyle çalışan 79f oyun istemcisinin karşı ucu değil. Eski kiti release kabulü saymadım.
+3. Gerçekten yeniden kullanılabilir en küçük parça mevcut dört koltuk roster çekirdeği. Arşivdeki özgün dosya digest'i doğrulandı ve ağ bağlantısız Node VM'de olağan dört sentetik katılım test edildi. Sonuç: 1A / 2B / 3A / 4B; dördüncü koltuk hazır olunca açılır, 3. koltuk bağlantısı kesilip yeniden geldiğinde 3A kalır. Aynı roster'ı ikinci kez yazmadım veya bağlantısız ürüne eklemedim.
+4. Kural farkı: eski kitin takım sonucu boss-damage-qa-v1 prototipi; exact legacy Kolosus süre sonu kontrol puanına bakıyor. Gerçek takım zafer koşulu, eşitlik ve ödül davranışı onaylanmadı. İki yolu sessizce birleştirmedim.
+
+Sonraki bağımlılık: dört koltuğu ayrı kuyrukta gerçekten kabul eden yetkili yerel server ve release tarafında yalnız o mod için gerçek 4-seat sunum/oturum adaptörü. Mevcut 1v1 rota değişmeden kalmalı. Dört normal test kimliği; her koltuğa yalnız kendi el girdisi; ortak boss, takım skoru ve kabul edilmiş sonuç; kopan oyuncu aynı koltuk; eşitlik/bitiren takım/tek makbuz. Gerçek servis, hesap ve insan maçı kabulü ayrı. Oyun, sunucu, Play ve canlı değişmedi; tarayıcı veya ağ aracı çalıştırılmadı.
+
+Tekrar: python verify_colossus_compat.py EXACT_NINE.html YEREL_NORMAL_SERVER.js ESKI_ODA.cjs ESKI_LOOPBACK_RELAY.cjs. İlk iki dosya özel çalışma kopyaları; eski iki dosya yukarıdaki Git commit'inde kolosus-roster-probe/room.cjs ve kolosus-integrated/relay.cjs altında. Verifier dosyaları yeniden yazmaz, soket açmaz.
+
+Özel ZIP SHA-256 `a5983c0d2507affb4ebfa035d50652e8aacb1cfaefbee909b53e3e0b5d1149e5`; 3.956 bayt, CRC ve yalnız sahip izinli Drive geri okuması eş. Oyunun HTML kopyası veya test kimliği bilgisi yok.
