@@ -16,21 +16,28 @@ fixture = fixture.replace(b'ready(){draw(0);return window.__AFPBattleSceneArtRea
     b"""ready(){
       draw(0);
       if(typeof afA03Ground==='function')afA03Ground(1,.5,.2,1);
-      return window.__AFPBattleSceneArtReady===true&&
+      return (!window.qaA03Ready||window.qaA03Ready())&&window.__AFPBattleSceneArtReady===true&&
         (typeof afA03Ground!=='function'||af310EarthImage?.naturalWidth===512);
     }""")
 fixture = fixture.replace(b'   drawn=[];me.__qaBulkArm=false;',
     b"""   if(cut==='travel'&&me._af285S===AF285_CAST&&elapsed>=me._af285A+.20)
      af285Cancel(me,af285Def(me),'QA');
-   window.a03GroundDraws=[];window.a03Atlas=null;
+   window.a03GroundDraws=[];window.a03Atlas=null;window.a03ArtFrame=null;
    drawn=[];me.__qaBulkArm=false;""")
+fixture = fixture.replace(b'   units=[me,target];',b'''   if(variant==='walk'){
+     me.x=.5-dir*.34;
+     me.speed=dir*.08;
+     me._af285R=9999;
+   }
+   units=[me,target];''')
 fixture = fixture.replace(b'if(cut&&me._af285S', b"if(cut==='wind'&&me._af285S")
-fixture = fixture.replace(b'   window.a03GroundDraws=[];', b'''   if(cut==='hurt'&&(frame===3||frame===22)){
+fixture = fixture.replace(b'   window.a03GroundDraws=[];', b'''   if(cut==='hurt'&&frame===0)me.cd=99;
+   if(cut==='hurt'&&(frame===3||frame===22)){
      if(frame===22)me.hp=1;
      af323ApplyHit(target,me,50);
    }
    window.a03GroundDraws=[];''')
-fixture = fixture.replace(b'    atlas:me.__qaBulkAtlas??null,', b"""    atlas:window.a03Atlas, body:!!me._vis,
+fixture = fixture.replace(b'    atlas:me.__qaBulkAtlas??null,', b"""    atlas:window.a03Atlas, art:window.a03ArtFrame, body:!!me._vis,
     ground:window.a03GroundDraws, graves:fallenUnits.map(f=>[f.heroType,f.x,f.lane]),""")
 fixture = fixture.replace(b"f.k==='fx_302_earth'",
     b"f.k==='lib'&&AF285_LIBKEYS[Math.floor(f.a)]==='fx_302_earth'")
@@ -42,8 +49,13 @@ for path, html in (('/base', baseline), ('/candidate', candidate)):
     data = html.read_bytes()
     assert data.count(hook) == data.count(marker) == 1
     documents[path] = data.replace(marker, fixture + marker).replace(hook, hook + b"""
-  if(u.uid===701)window.a03Atlas=sprite?.frame??null;""")
-    if path == '/candidate':
+  if(u.uid===701){window.a03Atlas=sprite?.frame??null;window.a03ArtFrame=sprite?.a03Art??null;}""")
+    if b'function afA03LoadArt()' in data:
+        art_hook = b' function draw(u, ctx, now, x, y, px) {'
+        assert documents[path].count(art_hook) == 1
+        documents[path] = documents[path].replace(art_hook,
+            b'window.qaA03Ready=()=>ready(afA03LoadArt());\n'+art_hook)
+    if path == '/candidate' or b'function afA03Ground(' in data:
         assert documents[path].count(ground) == 1
         documents[path] = documents[path].replace(ground, ground + b"""
     window.a03GroundDraws?.push({lane,x,p,entry});""")
@@ -84,7 +96,7 @@ with sync_playwright() as pw:
             page.set_viewport_size({'width': width, 'height': 360})
             for team in ('ally', 'enemy'):
                 for lane in range(3):
-                    for scenario in ('normal', 'special', 'wind', 'travel', 'hurt'):
+                    for scenario in ('normal', 'special', 'wind', 'travel', 'hurt', 'walk'):
                         key = f'{width}-{team}-{lane}-{scenario}'
                         page.evaluate('args=>qaBowSpecial.setup(...args)',
                                       ['afn_toprak_yarici', team, lane, 'normal' if scenario=='hurt' else scenario])
@@ -92,13 +104,17 @@ with sync_playwright() as pw:
                           const rows=[], pics={};
                           for(let i=0;i<52;i++){
                             const row=qaBowSpecial.step(kind);rows.push(row);
-                            const phase=row.tunnel?'travel':row.phase===1?'entry':row.phase===3?'exit':null;
+                            const phase=kind==='normal'&&row.hits&&(row.atlas===9||row.art===30)?'normal':
+                              kind==='walk'&&row.art>=12&&row.art<24?'walk':
+                              kind==='hurt'&&row.art===6?'hurt':
+                              kind==='normal'&&row.art===0?'idle':
+                              row.tunnel?'travel':row.phase===1?'entry':row.phase===3?'exit':null;
                             if(capture&&phase&&!pics[phase]&&
                                (phase!=='entry'||row.ground?.some(f=>f.entry)))
                               pics[phase]=qaBowSpecial.shot();
                           }
                           return [rows,pics];
-                        }''', [scenario, path == '/candidate' and lane == 1 and scenario == 'special'])
+                        }''', [scenario, path == '/candidate' and lane == 1])
                         for name, data in pictures.items():
                             (output / f'{key}-{name}.webp').write_bytes(base64.b64decode(data.split(',')[1]))
                         assert not errors and not any(row['err'] for row in rows), (key, errors)
@@ -119,7 +135,7 @@ for key, pair in results.items():
         assert sum(not g['entry'] for g in b['ground']) <= 1
     if key.endswith('-special'):
         assert any(r['hp'][1]<3000 and r['impactFx'] for r in new), key
-        assert any(r['phase']==3 and r['atlas'] in range(30,40) for r in new), key
+        assert any(r['phase']==3 and (r['atlas'] in range(30,40) or r['art'] in (0,11)) for r in new), key
         assert all(len(r['ground'])==1 for r in new if r['tunnel']), key
     elif key.endswith(('-wind', '-travel')):
         assert not any(r['phase']==3 or r['impactFx'] for r in new), key
@@ -127,7 +143,11 @@ for key, pair in results.items():
     elif key.endswith('-hurt'):
         assert any(r['hp'][0]<3000 and r['hp'][0]>0 for r in new), key
         assert any(any(g[0]=='afn_toprak_yarici' for g in r['graves']) for r in new), key
+        if b'const afA03ArtData' in documents['/candidate']:
+            assert any(r['art'] in (5,6) for r in new), key
+    elif key.endswith('-walk'):
+        assert len({r['art'] for r in new if r['art'] in range(12,24)}) >= 8, key
     else:
-        contacts = lambda rows: [b['atlas'] for a,b in zip(rows,rows[1:]) if b['hits']>a['hits']]
-        assert contacts(old) == contacts(new) == [9, 9], key
+        contacts = lambda rows,field: [b[field] for a,b in zip(rows,rows[1:]) if b['hits']>a['hits']]
+        assert contacts(old,'atlas') == [9,9] and contacts(new,'art') == [30,30], key
 print(len(results), 'paired scenes;', sum(len(p['/base']) for p in results.values()), 'equal steps')
