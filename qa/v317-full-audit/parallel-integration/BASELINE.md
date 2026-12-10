@@ -37,3 +37,9 @@ Doğrulanmamış oyun değişikliği, başarısız aday, canlı/Play yayını, A
 ## Paralel dal envanteri
 
 GitHub ilk ve ikinci sayfa toplam **116 uzak dal**. Kayıtlı 109 tarihî dalın tamamı aynı HEAD’de; silinen 0, değişen 0. Ek 7: recovery dalı ve altı paralel çalışma dalı. Bu bir Git referans karşılaştırmasıdır; 116 dalda oyun çalıştırıldığı anlamına gelmez.
+
+## M01–M07 makine kanıtlarının çapraz denetimi
+
+Her alt grupta genişlik × takım × koridor anahtarlarının 12/12 benzersiz dağılımını eldeki gerçek test JSON'undan doğruladım. M03 özel: 12 kayıt, 13 HP ve hazırlık pozu, adayda uçan ok izi yok; toplam 2.088 mevcut eşli adım. M02/M04: 12+12 kayıt, 1.200 adım. M05/M06/M07: 5×12 grup ve 4.440 adım; M07 özelde 26 gömülü adımda çizim yok ve 30–39 kareleri ardından seçiliyor; kesintide hasar ve çıkış yok. Bu doğrulama **mevcut kanıt verisinin kontrolü**, yeni tarayıcı koşusu değildir.
+
+Önceki V319–V320 karşılaştırma görseli [özel Drive dosyasında](https://drive.google.com/file/d/1p51DTHiO9-nnGA2NjlF0VhRccApqvKIk/view): 313.707 bayt, metadata SHA256 `3235a6768a542354ec70fe2ea2cac9ad9363367edee1e07313db24cc5d7d4af0`; sahibi dışında paylaşım yok. Yedek klasörünün erişimi de yalnız sahibine ait.
