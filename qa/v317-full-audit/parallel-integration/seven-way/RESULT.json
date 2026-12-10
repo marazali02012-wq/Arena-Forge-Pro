@@ -1,0 +1,264 @@
+{
+  "stock": "0be1f941d3a0b38c77e9f0865f9e782530087061f9527f5baeee6029da8e2bd4",
+  "candidate": "d159429acc5be36a690835a61e3078fb202228d044fbcb36a0536284ba33daa8",
+  "cases": 36,
+  "ticks": 3024,
+  "stockGhostCasts": 108,
+  "stockGhostPulls": 12,
+  "candidateGhostCasts": 0,
+  "candidateGhostPulls": 0,
+  "detail": [
+    {
+      "case": "740-ally-0-special",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "740-ally-0-cut",
+      "stockGhostCasts": 9,
+      "stockGhostPulls": 1,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "740-ally-0-miss",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "740-ally-1-special",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "740-ally-1-cut",
+      "stockGhostCasts": 9,
+      "stockGhostPulls": 1,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "740-ally-1-miss",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "740-ally-2-special",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "740-ally-2-cut",
+      "stockGhostCasts": 9,
+      "stockGhostPulls": 1,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "740-ally-2-miss",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "740-enemy-0-special",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "740-enemy-0-cut",
+      "stockGhostCasts": 9,
+      "stockGhostPulls": 1,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "740-enemy-0-miss",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "740-enemy-1-special",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "740-enemy-1-cut",
+      "stockGhostCasts": 9,
+      "stockGhostPulls": 1,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "740-enemy-1-miss",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "740-enemy-2-special",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "740-enemy-2-cut",
+      "stockGhostCasts": 9,
+      "stockGhostPulls": 1,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "740-enemy-2-miss",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-ally-0-special",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-ally-0-cut",
+      "stockGhostCasts": 9,
+      "stockGhostPulls": 1,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-ally-0-miss",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-ally-1-special",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-ally-1-cut",
+      "stockGhostCasts": 9,
+      "stockGhostPulls": 1,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-ally-1-miss",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-ally-2-special",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-ally-2-cut",
+      "stockGhostCasts": 9,
+      "stockGhostPulls": 1,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-ally-2-miss",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-enemy-0-special",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-enemy-0-cut",
+      "stockGhostCasts": 9,
+      "stockGhostPulls": 1,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-enemy-0-miss",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-enemy-1-special",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-enemy-1-cut",
+      "stockGhostCasts": 9,
+      "stockGhostPulls": 1,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-enemy-1-miss",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-enemy-2-special",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-enemy-2-cut",
+      "stockGhostCasts": 9,
+      "stockGhostPulls": 1,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    },
+    {
+      "case": "800-enemy-2-miss",
+      "stockGhostCasts": 0,
+      "stockGhostPulls": 0,
+      "candidateGhostCasts": 0,
+      "candidateGhostPulls": 0
+    }
+  ]
+}
