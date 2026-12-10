@@ -116,12 +116,17 @@ with sync_playwright() as pw:
    assert stops, [e.get('name') for e in trace if 'afp' in str(e.get('name'))][:15]
    stop=stops[-1];t=stop['ts']
    starts=[e for e in trace if e.get('name')=='navigationStart' and e.get('pid')==stop['pid'] and e.get('tid')==stop['tid'] and e.get('ts',0)<t]
-   # UserTiming timestamp zero corresponds to the document's timeOrigin. Start fallback is observed/performance.now duration.
-   start=starts[-1]['ts'] if starts else round(t-nav['observed']*1000)
-   assert 0<t-start<120_000_000,(t,start)
+   # Same renderer/thread can report iframe or superseded navigation starts.
+   # Match only to the target document's actual Performance.timeOrigin.
+   origin=round(t-nav['observed']*1000)
+   near=min(starts,key=lambda x:abs(x['ts']-origin)) if starts else None
+   offset=round((near['ts']-origin)/1000,3) if near else None
+   use_marker=near is not None and abs(offset)<5
+   start=near['ts'] if use_marker else origin
+   assert 0<t-start<120_000_000 and abs((t-start)/1000-nav['observed'])<5,(t,start,nav)
    profile=normalize(trace,start,t,stop['pid'],stop['tid']); del trace,parts
    assert profile['main_groups_union_ms']['html_parse']>0 and profile['main_groups_union_ms']['script_evaluate']>0,profile['main_groups_union_ms']
-   result={'source_sha256':sha,'width':width,'state':state,'browser':b.version,'trace_categories':categories,'raw_bytes_read':size,'navigation_start_marker':bool(starts),'nav':nav,'profile':profile,'page_errors':list(page_errors)}
+   result={'source_sha256':sha,'width':width,'state':state,'browser':b.version,'trace_categories':categories,'raw_bytes_read':size,'navigation_start_marker':use_marker,'nearest_trace_navigation_marker_offset_ms':offset,'nav':nav,'profile':profile,'page_errors':list(page_errors)}
    f=out/f'{width}-{state}.json';tmp=f.with_suffix('.tmp')
    tmp.write_text(json.dumps(result,separators=(',',':'))+'\n');tmp.replace(f)
    assert not page_errors,page_errors
