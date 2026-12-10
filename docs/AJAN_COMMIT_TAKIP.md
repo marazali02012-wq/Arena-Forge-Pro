@@ -138,6 +138,13 @@
 
 ## QA, test, paket aracı ve rapor kayıtları
 
+### 8db49d2 · Kolosus, art arda 10 maç bellek denetimi
+- **TEST BEKLİYOR** · QA, oyun kodu değişmedi · Ajan 4 / performans paralel kontrolü · 2026-12-10 23:12:28 UTC.
+- Dal: `dot/phase28-p0-nine-mode-qa`; [`8db49d291637e3bfcc651fa78474c87e16f7e067`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8db49d291637e3bfcc651fa78474c87e16f7e067).
+- Girdi/çıktı HTML SHA-256 aynı: `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`.
+- 740×360 masaüstü Canvas, tek belge/bağlam: 10/10 doğal solo maç, 10 tek makbuz, 0 sayfa hatası. İlk isabet çevresindeki sınırlı örneklerde 9/10 p95 16,7–16,8 ms; bir maçta 33,3 ms. Lobi Chromium toplam PSS ilk maçtan son maça 782,2→900,6 MiB; JS yığını 69,1→69,1 MiB. Kademeler farklı; aynı kademe, uzun boşta bekleme ve fiziksel Android açık.
+- Dosya: `qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-10-CANVAS-RETENTION.json`. Özel Drive kanıtı doğrulandı; ZIP SHA-256 `5c481985548ce0ff72a1030b39553172c60a6743d1e1aeddd6f73ca857af62cb`. Entegrasyon kuyruğuna alınmaz.
+
 ### fb23a6e · P0 Yankı dört dalga 740×360 doğal zafer
 - **TEST BEKLİYOR** · QA / rapor · Ajan 4 · 2026-12-10 22:58:39 UTC
 - Dal: `dot/phase28-p0-nine-mode-qa`; commit: [`fb23a6e4e7a9b7cbc9ac40b79afe3e3a6239c0ba`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fb23a6e4e7a9b7cbc9ac40b79afe3e3a6239c0ba).
