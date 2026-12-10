@@ -1,0 +1,8 @@
+# Yedi + Q08 / Gizli Bölge, 740×360
+- Aday: 3a2f63f9f2067668df71e6700d0764050a87f14efadad4ef4970451bb9b103b1; reçete d732459804161f7bcaa06dc0d355f4f07618b20e. A01 yok.
+- Yerel Chromium; çevrimiçi istekler kapalı. Misafir giriş; test kurulumu yalnızca mevcut Gizli Bölge kilidini açtı. Sonucu motor üretti: savunma yapılmadan rakip gerçek portalı bitirdi (39.819 HP; 30 oyun saniyesi). Sahte DOM/sonuç eklenmedi.
+- Sonuçta rehber gizli, sonuç düğmesiyle kesişim 0 px² ve merkez tıklaması doğru düğmeye gidiyor. Gerçek Moda Dön ve geri akışından sonra kılavuz 1/4 geri geldi, Q08 görünürlük sınıfı silindi.
+- Sonuç/çıkış/yeniden açış profilleri birebir eşit: 1 mağlubiyet kaydı, 0 zafer, 575 kredi, 390 kupa, 1 sandık, sıfır tarayıcı JS hatası. Mağlubiyet sonrası eski “ilk zaferin” metni halen yanlış; Q08'in hedefi bunu değiştirmek değil.
+- Test koşucusu ilk çalıştırmada `loss` parametresini RED beklentisi olarak yorumlayıp finalde yanlış assertion ile çıktı 1 verdi. Kaydedilen gerçek koşu JSON'unda GREEN şartları bağımsız yeniden uygulandı ve geçti; maç tekrar oynatılmadı. Tekrar üretimde üçüncü konumsal parametre `green` olmalı (maç yine mağlubiyetle doğal biter), beklenen HTML SHA her iki doğrulama konumunda birleşik SHA ile sabitlenmeli.
+- Ham JSON SHA256 76790577f77299c0a2cabf052341f81371c5a7643d895014b113fb3db6710d43; iki gerçek PNG SHA256 sonuç=1340a3c05e0441c9ffe7c03aecf481e14f45faf96ed9db008a86a2b99bbe45ff, geri=f0180ddbbe56e0c07133fa080e2cf704a0072567bb1db243228301c06ddbc7fa.
+- Başka genişliklerin eski bağımsız sonucu ayrı. Birleşik 800, WebGL, fiziksel cihaz, üretim, sunucu, AAB ve genel sürüm kabulü iddia edilmez. Runtime/recovery/main değişmedi.
