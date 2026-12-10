@@ -1,0 +1,194 @@
+{
+  "sha256": "205362b2842ffef77a902a3356b0f8d413528ff30bb37c373d4b4268ed7e1ddc",
+  "rows": [
+    {
+      "width": 740,
+      "sample": {
+        "initial": {
+          "guest": true,
+          "hasSession": true,
+          "queue": {
+            "networkStatus": "BA\u011eLANTI HEN\u00dcZ KURULMADI",
+            "lastNetworkError": "",
+            "serverHost": "arena-forge-online-server.onrender.com",
+            "guest": true,
+            "active": false,
+            "mode": null,
+            "stage": "closed",
+            "serverConfigured": true,
+            "peerRoom": null,
+            "remainingSeconds": null,
+            "matchedWaiting": false,
+            "realPvP": false,
+            "localOpponent": false
+          }
+        },
+        "result": {
+          "ok": true,
+          "mode": "flag",
+          "queued": true,
+          "level": 0
+        },
+        "milestones": [
+          {
+            "ms": 4.7,
+            "stage": "queue",
+            "remaining": 10,
+            "room": null,
+            "realPvP": false,
+            "localOpponent": false,
+            "running": false,
+            "network": "TEKRAR BA\u011eLANILIYOR: ba\u011flant\u0131 ba\u015far\u0131s\u0131z: \u00c7evrim i\u00e7i sunucuya ba\u011flant\u0131 kurulamad\u0131."
+          },
+          {
+            "ms": 1056.3,
+            "stage": "queue",
+            "remaining": 9,
+            "room": null,
+            "realPvP": false,
+            "localOpponent": false,
+            "running": false,
+            "network": "TEKRAR BA\u011eLANILIYOR: ba\u011flant\u0131 ba\u015far\u0131s\u0131z: \u00c7evrim i\u00e7i sunucuya ba\u011flant\u0131 kurulamad\u0131."
+          },
+          {
+            "ms": 2065.2,
+            "stage": "queue",
+            "remaining": 8,
+            "room": null,
+            "realPvP": false,
+            "localOpponent": false,
+            "running": false,
+            "network": "TEKRAR BA\u011eLANILIYOR: ba\u011flant\u0131 ba\u015far\u0131s\u0131z: \u00c7evrim i\u00e7i sunucuya ba\u011flant\u0131 kurulamad\u0131."
+          },
+          {
+            "ms": 3047,
+            "stage": "queue",
+            "remaining": 7,
+            "room": null,
+            "realPvP": false,
+            "localOpponent": false,
+            "running": false,
+            "network": "TEKRAR BA\u011eLANILIYOR: ba\u011flant\u0131 ba\u015far\u0131s\u0131z: \u00c7evrim i\u00e7i sunucuya ba\u011flant\u0131 kurulamad\u0131."
+          },
+          {
+            "ms": 4060.1,
+            "stage": "queue",
+            "remaining": 6,
+            "room": null,
+            "realPvP": false,
+            "localOpponent": false,
+            "running": false,
+            "network": "TEKRAR BA\u011eLANILIYOR: ba\u011flant\u0131 ba\u015far\u0131s\u0131z: \u00c7evrim i\u00e7i sunucuya ba\u011flant\u0131 kurulamad\u0131."
+          },
+          {
+            "ms": 5048.4,
+            "stage": "queue",
+            "remaining": 5,
+            "room": null,
+            "realPvP": false,
+            "localOpponent": false,
+            "running": false,
+            "network": "TEKRAR BA\u011eLANILIYOR: ba\u011flant\u0131 ba\u015far\u0131s\u0131z: \u00c7evrim i\u00e7i sunucuya ba\u011flant\u0131 kurulamad\u0131."
+          },
+          {
+            "ms": 6044.6,
+            "stage": "queue",
+            "remaining": 4,
+            "room": null,
+            "realPvP": false,
+            "localOpponent": false,
+            "running": false,
+            "network": "TEKRAR BA\u011eLANILIYOR: ba\u011flant\u0131 ba\u015far\u0131s\u0131z: \u00c7evrim i\u00e7i sunucuya ba\u011flant\u0131 kurulamad\u0131."
+          },
+          {
+            "ms": 7049,
+            "stage": "queue",
+            "remaining": 3,
+            "room": null,
+            "realPvP": false,
+            "localOpponent": false,
+            "running": false,
+            "network": "TEKRAR BA\u011eLANILIYOR: ba\u011flant\u0131 ba\u015far\u0131s\u0131z: \u00c7evrim i\u00e7i sunucuya ba\u011flant\u0131 kurulamad\u0131."
+          },
+          {
+            "ms": 8067.4,
+            "stage": "queue",
+            "remaining": 2,
+            "room": null,
+            "realPvP": false,
+            "localOpponent": false,
+            "running": false,
+            "network": "TEKRAR BA\u011eLANILIYOR: ba\u011flant\u0131 ba\u015far\u0131s\u0131z: \u00c7evrim i\u00e7i sunucuya ba\u011flant\u0131 kurulamad\u0131."
+          },
+          {
+            "ms": 9075.1,
+            "stage": "queue",
+            "remaining": 1,
+            "room": null,
+            "realPvP": false,
+            "localOpponent": false,
+            "running": false,
+            "network": "TEKRAR BA\u011eLANILIYOR: ba\u011flant\u0131 ba\u015far\u0131s\u0131z: \u00c7evrim i\u00e7i sunucuya ba\u011flant\u0131 kurulamad\u0131."
+          },
+          {
+            "ms": 10045.7,
+            "stage": "matched",
+            "remaining": null,
+            "room": null,
+            "realPvP": false,
+            "localOpponent": false,
+            "running": false,
+            "network": "10 saniyede iki cihaz ayn\u0131 ger\u00e7ek odaya ba\u011flanamad\u0131."
+          },
+          {
+            "ms": 11250,
+            "stage": "ready",
+            "remaining": null,
+            "room": null,
+            "realPvP": false,
+            "localOpponent": false,
+            "running": false,
+            "network": "10 saniyede iki cihaz ayn\u0131 ger\u00e7ek odaya ba\u011flanamad\u0131."
+          },
+          {
+            "ms": 15036.4,
+            "stage": "closed",
+            "remaining": null,
+            "room": null,
+            "realPvP": false,
+            "localOpponent": true,
+            "running": true,
+            "network": "10 saniyede iki cihaz ayn\u0131 ger\u00e7ek odaya ba\u011flanamad\u0131."
+          }
+        ],
+        "mode": "flag",
+        "final": {
+          "networkStatus": "10 saniyede iki cihaz ayn\u0131 ger\u00e7ek odaya ba\u011flanamad\u0131.",
+          "lastNetworkError": "10 saniyede iki cihaz ayn\u0131 ger\u00e7ek odaya ba\u011flanamad\u0131.",
+          "serverHost": "arena-forge-online-server.onrender.com",
+          "guest": true,
+          "active": false,
+          "mode": null,
+          "stage": "closed",
+          "serverConfigured": true,
+          "peerRoom": null,
+          "remainingSeconds": null,
+          "matchedWaiting": false,
+          "realPvP": false,
+          "localOpponent": true
+        }
+      },
+      "battle": {
+        "playing": true,
+        "lanes": [
+          101.2,
+          152.5,
+          203.7
+        ],
+        "enemyUnits": 1
+      },
+      "blocked_ws": [],
+      "errors": []
+    }
+  ]
+}
