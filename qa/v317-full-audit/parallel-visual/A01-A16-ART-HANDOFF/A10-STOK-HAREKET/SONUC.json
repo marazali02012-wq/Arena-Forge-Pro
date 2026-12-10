@@ -1,0 +1,3226 @@
+{
+  "sha": "585578e4e04d746909a44728a166be4e791f5e76d378fc198f5c67d84a1cd777",
+  "mode": "Chromium Canvas 2D",
+  "summary": {
+    "normal": {
+      "runs": 12,
+      "hits": 12,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "draws": 480,
+      "lift": [
+        9.95,
+        10.78
+      ],
+      "core_gap": [
+        5.28,
+        7.91
+      ],
+      "draw_from_lane": [
+        0.0,
+        0.0
+      ],
+      "frontreach": [
+        19.24,
+        35.2
+      ]
+    },
+    "hurt": {
+      "runs": 12,
+      "hits": 24,
+      "frames": [
+        0
+      ],
+      "draws": 48,
+      "lift": [
+        9.95,
+        10.78
+      ],
+      "core_gap": [
+        6.99,
+        7.57
+      ],
+      "draw_from_lane": [
+        0.0,
+        0.0
+      ],
+      "frontreach": [
+        20.5,
+        22.21
+      ]
+    },
+    "walk": {
+      "runs": 12,
+      "hits": 0,
+      "frames": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "draws": 1440,
+      "lift": [
+        9.95,
+        10.78
+      ],
+      "core_gap": [
+        5.6,
+        8.25
+      ],
+      "draw_from_lane": [
+        0.0,
+        0.0
+      ],
+      "frontreach": [
+        20.5,
+        25.97
+      ]
+    }
+  },
+  "perFrameFirst": {
+    "740-ally-L0-normal": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 6.99,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 19.24,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 101.19582916666667
+      },
+      "1": {
+        "tick": 7,
+        "elapsed": 10.128,
+        "gap64": 6.29,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.4,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 101.19582916666667
+      },
+      "2": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.3,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 27.13,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 101.19582916666667
+      },
+      "3": {
+        "tick": 19,
+        "elapsed": 10.32,
+        "gap64": 5.28,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 32.49,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 101.19582916666667
+      },
+      "4": {
+        "tick": 24,
+        "elapsed": 10.4,
+        "gap64": 5.98,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 32.49,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 101.19582916666667
+      },
+      "5": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 5.98,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 28.39,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 101.19582916666667
+      },
+      "6": {
+        "tick": 32,
+        "elapsed": 10.528,
+        "gap64": 7.3,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.66,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 101.19582916666667
+      },
+      "7": {
+        "tick": 36,
+        "elapsed": 10.592,
+        "gap64": 5.98,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.19,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 101.19582916666667
+      }
+    },
+    "740-ally-L0-hurt": {
+      "0": {
+        "tick": 12,
+        "elapsed": 10.208,
+        "gap64": 6.99,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.5,
+        "hp": [
+          2978,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 101.19582916666667
+      }
+    },
+    "740-ally-L1-normal": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 7.28,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.04,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      },
+      "1": {
+        "tick": 7,
+        "elapsed": 10.128,
+        "gap64": 6.56,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.33,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      },
+      "2": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.61,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 28.26,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      },
+      "3": {
+        "tick": 19,
+        "elapsed": 10.32,
+        "gap64": 5.5,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 33.84,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      },
+      "4": {
+        "tick": 24,
+        "elapsed": 10.4,
+        "gap64": 6.23,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 33.84,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      },
+      "5": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 6.23,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 29.57,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      },
+      "6": {
+        "tick": 32,
+        "elapsed": 10.528,
+        "gap64": 7.61,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.64,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      },
+      "7": {
+        "tick": 36,
+        "elapsed": 10.592,
+        "gap64": 6.23,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.03,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      }
+    },
+    "740-ally-L1-hurt": {
+      "0": {
+        "tick": 12,
+        "elapsed": 10.208,
+        "gap64": 7.28,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.36,
+        "hp": [
+          2978,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 152.4522875
+      }
+    },
+    "740-ally-L2-normal": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 7.57,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.84,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 203.7087458333333
+      },
+      "1": {
+        "tick": 7,
+        "elapsed": 10.128,
+        "gap64": 6.82,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.26,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 203.7087458333333
+      },
+      "2": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.91,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 29.39,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 203.7087458333333
+      },
+      "3": {
+        "tick": 19,
+        "elapsed": 10.32,
+        "gap64": 5.72,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 35.2,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 203.7087458333333
+      },
+      "4": {
+        "tick": 24,
+        "elapsed": 10.4,
+        "gap64": 6.48,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 35.2,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 203.7087458333333
+      },
+      "5": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 6.48,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 30.75,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 203.7087458333333
+      },
+      "6": {
+        "tick": 32,
+        "elapsed": 10.528,
+        "gap64": 7.91,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 25.63,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 203.7087458333333
+      },
+      "7": {
+        "tick": 36,
+        "elapsed": 10.592,
+        "gap64": 6.48,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.87,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 203.7087458333333
+      }
+    },
+    "740-ally-L2-hurt": {
+      "0": {
+        "tick": 12,
+        "elapsed": 10.208,
+        "gap64": 7.57,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.21,
+        "hp": [
+          2978,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.352,
+        "groundY": 203.7087458333333
+      }
+    },
+    "740-enemy-L0-normal": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 6.99,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 19.24,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 101.26062916666666
+      },
+      "1": {
+        "tick": 7,
+        "elapsed": 10.128,
+        "gap64": 6.29,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.4,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 101.26062916666666
+      },
+      "2": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.3,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 27.13,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 101.26062916666666
+      },
+      "3": {
+        "tick": 19,
+        "elapsed": 10.32,
+        "gap64": 5.28,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 32.49,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 101.26062916666666
+      },
+      "4": {
+        "tick": 24,
+        "elapsed": 10.4,
+        "gap64": 5.98,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 32.49,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 101.26062916666666
+      },
+      "5": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 5.98,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 28.39,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 101.26062916666666
+      },
+      "6": {
+        "tick": 32,
+        "elapsed": 10.528,
+        "gap64": 7.3,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.66,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 101.26062916666666
+      },
+      "7": {
+        "tick": 36,
+        "elapsed": 10.592,
+        "gap64": 5.98,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.19,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 101.26062916666666
+      }
+    },
+    "740-enemy-L0-hurt": {
+      "0": {
+        "tick": 12,
+        "elapsed": 10.208,
+        "gap64": 6.99,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.5,
+        "hp": [
+          2978,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 101.26062916666666
+      }
+    },
+    "740-enemy-L1-normal": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 7.28,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.04,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      },
+      "1": {
+        "tick": 7,
+        "elapsed": 10.128,
+        "gap64": 6.56,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.33,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      },
+      "2": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.61,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 28.26,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      },
+      "3": {
+        "tick": 19,
+        "elapsed": 10.32,
+        "gap64": 5.5,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 33.84,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      },
+      "4": {
+        "tick": 24,
+        "elapsed": 10.4,
+        "gap64": 6.23,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 33.84,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      },
+      "5": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 6.23,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 29.57,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      },
+      "6": {
+        "tick": 32,
+        "elapsed": 10.528,
+        "gap64": 7.61,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.64,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      },
+      "7": {
+        "tick": 36,
+        "elapsed": 10.592,
+        "gap64": 6.23,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.03,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      }
+    },
+    "740-enemy-L1-hurt": {
+      "0": {
+        "tick": 12,
+        "elapsed": 10.208,
+        "gap64": 7.28,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.36,
+        "hp": [
+          2978,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 152.5170875
+      }
+    },
+    "740-enemy-L2-normal": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 7.57,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.84,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 203.7735458333333
+      },
+      "1": {
+        "tick": 7,
+        "elapsed": 10.128,
+        "gap64": 6.82,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.26,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 203.7735458333333
+      },
+      "2": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.91,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 29.39,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 203.7735458333333
+      },
+      "3": {
+        "tick": 19,
+        "elapsed": 10.32,
+        "gap64": 5.72,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 35.2,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 203.7735458333333
+      },
+      "4": {
+        "tick": 24,
+        "elapsed": 10.4,
+        "gap64": 6.48,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 35.2,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 203.7735458333333
+      },
+      "5": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 6.48,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 30.75,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 203.7735458333333
+      },
+      "6": {
+        "tick": 32,
+        "elapsed": 10.528,
+        "gap64": 7.91,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 25.63,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 203.7735458333333
+      },
+      "7": {
+        "tick": 36,
+        "elapsed": 10.592,
+        "gap64": 6.48,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.87,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 203.7735458333333
+      }
+    },
+    "740-enemy-L2-hurt": {
+      "0": {
+        "tick": 12,
+        "elapsed": 10.208,
+        "gap64": 7.57,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.21,
+        "hp": [
+          2978,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.648,
+        "groundY": 203.7735458333333
+      }
+    },
+    "800-ally-L0-normal": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 6.99,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 19.24,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 101.19582916666667
+      },
+      "1": {
+        "tick": 7,
+        "elapsed": 10.128,
+        "gap64": 6.29,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.4,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 101.19582916666667
+      },
+      "2": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.3,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 27.13,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 101.19582916666667
+      },
+      "3": {
+        "tick": 19,
+        "elapsed": 10.32,
+        "gap64": 5.28,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 32.49,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 101.19582916666667
+      },
+      "4": {
+        "tick": 24,
+        "elapsed": 10.4,
+        "gap64": 5.98,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 32.49,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 101.19582916666667
+      },
+      "5": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 5.98,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 28.39,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 101.19582916666667
+      },
+      "6": {
+        "tick": 32,
+        "elapsed": 10.528,
+        "gap64": 7.3,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.66,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 101.19582916666667
+      },
+      "7": {
+        "tick": 36,
+        "elapsed": 10.592,
+        "gap64": 5.98,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.19,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 101.19582916666667
+      }
+    },
+    "800-ally-L0-hurt": {
+      "0": {
+        "tick": 12,
+        "elapsed": 10.208,
+        "gap64": 6.99,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.5,
+        "hp": [
+          2978,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 101.19582916666667
+      }
+    },
+    "800-ally-L1-normal": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 7.28,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.04,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      },
+      "1": {
+        "tick": 7,
+        "elapsed": 10.128,
+        "gap64": 6.56,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.33,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      },
+      "2": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.61,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 28.26,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      },
+      "3": {
+        "tick": 19,
+        "elapsed": 10.32,
+        "gap64": 5.5,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 33.84,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      },
+      "4": {
+        "tick": 24,
+        "elapsed": 10.4,
+        "gap64": 6.23,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 33.84,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      },
+      "5": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 6.23,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 29.57,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      },
+      "6": {
+        "tick": 32,
+        "elapsed": 10.528,
+        "gap64": 7.61,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.64,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      },
+      "7": {
+        "tick": 36,
+        "elapsed": 10.592,
+        "gap64": 6.23,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.03,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      }
+    },
+    "800-ally-L1-hurt": {
+      "0": {
+        "tick": 12,
+        "elapsed": 10.208,
+        "gap64": 7.28,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.36,
+        "hp": [
+          2978,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 152.4522875
+      }
+    },
+    "800-ally-L2-normal": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 7.57,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.84,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 203.7087458333333
+      },
+      "1": {
+        "tick": 7,
+        "elapsed": 10.128,
+        "gap64": 6.82,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.26,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 203.7087458333333
+      },
+      "2": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.91,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 29.39,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 203.7087458333333
+      },
+      "3": {
+        "tick": 19,
+        "elapsed": 10.32,
+        "gap64": 5.72,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 35.2,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 203.7087458333333
+      },
+      "4": {
+        "tick": 24,
+        "elapsed": 10.4,
+        "gap64": 6.48,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 35.2,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 203.7087458333333
+      },
+      "5": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 6.48,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 30.75,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 203.7087458333333
+      },
+      "6": {
+        "tick": 32,
+        "elapsed": 10.528,
+        "gap64": 7.91,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 25.63,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 203.7087458333333
+      },
+      "7": {
+        "tick": 36,
+        "elapsed": 10.592,
+        "gap64": 6.48,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.87,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 203.7087458333333
+      }
+    },
+    "800-ally-L2-hurt": {
+      "0": {
+        "tick": 12,
+        "elapsed": 10.208,
+        "gap64": 7.57,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.21,
+        "hp": [
+          2978,
+          3000
+        ],
+        "facing": 1,
+        "x": 379.84,
+        "groundY": 203.7087458333333
+      }
+    },
+    "800-enemy-L0-normal": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 6.99,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 19.24,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 101.26062916666666
+      },
+      "1": {
+        "tick": 7,
+        "elapsed": 10.128,
+        "gap64": 6.29,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.4,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 101.26062916666666
+      },
+      "2": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.3,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 27.13,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 101.26062916666666
+      },
+      "3": {
+        "tick": 19,
+        "elapsed": 10.32,
+        "gap64": 5.28,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 32.49,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 101.26062916666666
+      },
+      "4": {
+        "tick": 24,
+        "elapsed": 10.4,
+        "gap64": 5.98,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 32.49,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 101.26062916666666
+      },
+      "5": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 5.98,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 28.39,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 101.26062916666666
+      },
+      "6": {
+        "tick": 32,
+        "elapsed": 10.528,
+        "gap64": 7.3,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.66,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 101.26062916666666
+      },
+      "7": {
+        "tick": 36,
+        "elapsed": 10.592,
+        "gap64": 5.98,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.19,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 101.26062916666666
+      }
+    },
+    "800-enemy-L0-hurt": {
+      "0": {
+        "tick": 12,
+        "elapsed": 10.208,
+        "gap64": 6.99,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.5,
+        "hp": [
+          2978,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 101.26062916666666
+      }
+    },
+    "800-enemy-L1-normal": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 7.28,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.04,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      },
+      "1": {
+        "tick": 7,
+        "elapsed": 10.128,
+        "gap64": 6.56,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.33,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      },
+      "2": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.61,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 28.26,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      },
+      "3": {
+        "tick": 19,
+        "elapsed": 10.32,
+        "gap64": 5.5,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 33.84,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      },
+      "4": {
+        "tick": 24,
+        "elapsed": 10.4,
+        "gap64": 6.23,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 33.84,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      },
+      "5": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 6.23,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 29.57,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      },
+      "6": {
+        "tick": 32,
+        "elapsed": 10.528,
+        "gap64": 7.61,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.64,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      },
+      "7": {
+        "tick": 36,
+        "elapsed": 10.592,
+        "gap64": 6.23,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.03,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      }
+    },
+    "800-enemy-L1-hurt": {
+      "0": {
+        "tick": 12,
+        "elapsed": 10.208,
+        "gap64": 7.28,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.36,
+        "hp": [
+          2978,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 152.5170875
+      }
+    },
+    "800-enemy-L2-normal": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 7.57,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.84,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 203.7735458333333
+      },
+      "1": {
+        "tick": 7,
+        "elapsed": 10.128,
+        "gap64": 6.82,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.26,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 203.7735458333333
+      },
+      "2": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.91,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 29.39,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 203.7735458333333
+      },
+      "3": {
+        "tick": 19,
+        "elapsed": 10.32,
+        "gap64": 5.72,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 35.2,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 203.7735458333333
+      },
+      "4": {
+        "tick": 24,
+        "elapsed": 10.4,
+        "gap64": 6.48,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 35.2,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 203.7735458333333
+      },
+      "5": {
+        "tick": 28,
+        "elapsed": 10.464,
+        "gap64": 6.48,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 30.75,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 203.7735458333333
+      },
+      "6": {
+        "tick": 32,
+        "elapsed": 10.528,
+        "gap64": 7.91,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 25.63,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 203.7735458333333
+      },
+      "7": {
+        "tick": 36,
+        "elapsed": 10.592,
+        "gap64": 6.48,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.87,
+        "hp": [
+          3000,
+          2976
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 203.7735458333333
+      }
+    },
+    "800-enemy-L2-hurt": {
+      "0": {
+        "tick": 12,
+        "elapsed": 10.208,
+        "gap64": 7.57,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.21,
+        "hp": [
+          2978,
+          3000
+        ],
+        "facing": -1,
+        "x": 420.16,
+        "groundY": 203.7735458333333
+      }
+    },
+    "740-ally-L0-walk": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 6.29,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.5,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.99846399999996,
+        "groundY": 101.19695236666666
+      },
+      "1": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.3,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.45,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 360.40249599999987,
+        "groundY": 101.21155396666667
+      },
+      "2": {
+        "tick": 26,
+        "elapsed": 10.432,
+        "gap64": 7.3,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.4,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 368.80652799999973,
+        "groundY": 101.22615556666666
+      },
+      "3": {
+        "tick": 40,
+        "elapsed": 10.656,
+        "gap64": 6.61,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.03,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 377.8570240000001,
+        "groundY": 101.24188036666666
+      },
+      "4": {
+        "tick": 53,
+        "elapsed": 10.864,
+        "gap64": 6.61,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.97,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 386.2610560000004,
+        "groundY": 101.25648196666667
+      },
+      "5": {
+        "tick": 66,
+        "elapsed": 11.072000000000001,
+        "gap64": 6.61,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.66,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 394.6650880000007,
+        "groundY": 101.27108356666666
+      },
+      "6": {
+        "tick": 80,
+        "elapsed": 11.296000000000001,
+        "gap64": 7.62,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.76,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 403.71558400000106,
+        "groundY": 101.28680836666666
+      },
+      "7": {
+        "tick": 93,
+        "elapsed": 11.504000000000001,
+        "gap64": 5.6,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.45,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 412.11961600000143,
+        "groundY": 101.30140996666667
+      }
+    },
+    "740-ally-L1-walk": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 6.56,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.36,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.99846399999996,
+        "groundY": 152.4534107
+      },
+      "1": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.61,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.34,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 360.40249599999987,
+        "groundY": 152.4680123
+      },
+      "2": {
+        "tick": 26,
+        "elapsed": 10.432,
+        "gap64": 7.61,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.33,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 368.80652799999973,
+        "groundY": 152.48261390000002
+      },
+      "3": {
+        "tick": 40,
+        "elapsed": 10.656,
+        "gap64": 6.88,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.99,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 377.8570240000001,
+        "groundY": 152.4983387
+      },
+      "4": {
+        "tick": 53,
+        "elapsed": 10.864,
+        "gap64": 6.88,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.97,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 386.2610560000004,
+        "groundY": 152.5129403
+      },
+      "5": {
+        "tick": 66,
+        "elapsed": 11.072000000000001,
+        "gap64": 6.88,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.64,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 394.6650880000007,
+        "groundY": 152.52754190000002
+      },
+      "6": {
+        "tick": 80,
+        "elapsed": 11.296000000000001,
+        "gap64": 7.94,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.67,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 403.71558400000106,
+        "groundY": 152.5432667
+      },
+      "7": {
+        "tick": 93,
+        "elapsed": 11.504000000000001,
+        "gap64": 5.83,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.34,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 412.11961600000143,
+        "groundY": 152.5578683
+      }
+    },
+    "740-ally-L2-walk": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 6.82,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.21,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 351.99846399999996,
+        "groundY": 203.7098690333333
+      },
+      "1": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.91,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.24,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 360.40249599999987,
+        "groundY": 203.72447063333328
+      },
+      "2": {
+        "tick": 26,
+        "elapsed": 10.432,
+        "gap64": 7.91,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.26,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 368.80652799999973,
+        "groundY": 203.7390722333333
+      },
+      "3": {
+        "tick": 40,
+        "elapsed": 10.656,
+        "gap64": 7.16,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.95,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 377.8570240000001,
+        "groundY": 203.7547970333333
+      },
+      "4": {
+        "tick": 53,
+        "elapsed": 10.864,
+        "gap64": 7.16,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 25.97,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 386.2610560000004,
+        "groundY": 203.76939863333328
+      },
+      "5": {
+        "tick": 66,
+        "elapsed": 11.072000000000001,
+        "gap64": 7.16,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 25.63,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 394.6650880000007,
+        "groundY": 203.7840002333333
+      },
+      "6": {
+        "tick": 80,
+        "elapsed": 11.296000000000001,
+        "gap64": 8.25,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.58,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 403.71558400000106,
+        "groundY": 203.7997250333333
+      },
+      "7": {
+        "tick": 93,
+        "elapsed": 11.504000000000001,
+        "gap64": 6.07,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.24,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 412.11961600000143,
+        "groundY": 203.81432663333328
+      }
+    },
+    "740-enemy-L0-walk": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 6.29,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.5,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.001536,
+        "groundY": 101.25950596666667
+      },
+      "1": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.3,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.45,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 379.5975039999997,
+        "groundY": 101.24490436666666
+      },
+      "2": {
+        "tick": 26,
+        "elapsed": 10.432,
+        "gap64": 7.3,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.4,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 371.1934719999993,
+        "groundY": 101.23030276666667
+      },
+      "3": {
+        "tick": 40,
+        "elapsed": 10.656,
+        "gap64": 6.61,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.03,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 362.1429759999994,
+        "groundY": 101.21457796666667
+      },
+      "4": {
+        "tick": 53,
+        "elapsed": 10.864,
+        "gap64": 6.61,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.97,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 353.73894399999955,
+        "groundY": 101.19997636666666
+      },
+      "5": {
+        "tick": 66,
+        "elapsed": 11.072000000000001,
+        "gap64": 6.61,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.66,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 345.33491199999963,
+        "groundY": 101.18537476666667
+      },
+      "6": {
+        "tick": 80,
+        "elapsed": 11.296000000000001,
+        "gap64": 7.62,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.76,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 336.2844159999998,
+        "groundY": 101.16964996666667
+      },
+      "7": {
+        "tick": 93,
+        "elapsed": 11.504000000000001,
+        "gap64": 5.6,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.45,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 327.8803839999999,
+        "groundY": 101.15504836666666
+      }
+    },
+    "740-enemy-L1-walk": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 6.56,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.36,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.001536,
+        "groundY": 152.5159643
+      },
+      "1": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.61,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.34,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 379.5975039999997,
+        "groundY": 152.50136270000002
+      },
+      "2": {
+        "tick": 26,
+        "elapsed": 10.432,
+        "gap64": 7.61,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.33,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 371.1934719999993,
+        "groundY": 152.4867611
+      },
+      "3": {
+        "tick": 40,
+        "elapsed": 10.656,
+        "gap64": 6.88,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.99,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 362.1429759999994,
+        "groundY": 152.4710363
+      },
+      "4": {
+        "tick": 53,
+        "elapsed": 10.864,
+        "gap64": 6.88,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.97,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 353.73894399999955,
+        "groundY": 152.45643470000002
+      },
+      "5": {
+        "tick": 66,
+        "elapsed": 11.072000000000001,
+        "gap64": 6.88,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.64,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 345.33491199999963,
+        "groundY": 152.4418331
+      },
+      "6": {
+        "tick": 80,
+        "elapsed": 11.296000000000001,
+        "gap64": 7.94,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.67,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 336.2844159999998,
+        "groundY": 152.4261083
+      },
+      "7": {
+        "tick": 93,
+        "elapsed": 11.504000000000001,
+        "gap64": 5.83,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.34,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 327.8803839999999,
+        "groundY": 152.41150670000002
+      }
+    },
+    "740-enemy-L2-walk": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 6.82,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.21,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 388.001536,
+        "groundY": 203.7724226333333
+      },
+      "1": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.91,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.24,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 379.5975039999997,
+        "groundY": 203.7578210333333
+      },
+      "2": {
+        "tick": 26,
+        "elapsed": 10.432,
+        "gap64": 7.91,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.26,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 371.1934719999993,
+        "groundY": 203.74321943333328
+      },
+      "3": {
+        "tick": 40,
+        "elapsed": 10.656,
+        "gap64": 7.16,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.95,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 362.1429759999994,
+        "groundY": 203.7274946333333
+      },
+      "4": {
+        "tick": 53,
+        "elapsed": 10.864,
+        "gap64": 7.16,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 25.97,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 353.73894399999955,
+        "groundY": 203.7128930333333
+      },
+      "5": {
+        "tick": 66,
+        "elapsed": 11.072000000000001,
+        "gap64": 7.16,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 25.63,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 345.33491199999963,
+        "groundY": 203.69829143333328
+      },
+      "6": {
+        "tick": 80,
+        "elapsed": 11.296000000000001,
+        "gap64": 8.25,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.58,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 336.2844159999998,
+        "groundY": 203.6825666333333
+      },
+      "7": {
+        "tick": 93,
+        "elapsed": 11.504000000000001,
+        "gap64": 6.07,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.24,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 327.8803839999999,
+        "groundY": 203.6679650333333
+      }
+    },
+    "800-ally-L0-walk": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 6.29,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.5,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 380.53887999999995,
+        "groundY": 101.19695236666666
+      },
+      "1": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.3,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.45,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 389.62431999999984,
+        "groundY": 101.21155396666667
+      },
+      "2": {
+        "tick": 26,
+        "elapsed": 10.432,
+        "gap64": 7.3,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.4,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 398.70975999999973,
+        "groundY": 101.22615556666666
+      },
+      "3": {
+        "tick": 40,
+        "elapsed": 10.656,
+        "gap64": 6.61,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.03,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 408.49408000000005,
+        "groundY": 101.24188036666666
+      },
+      "4": {
+        "tick": 53,
+        "elapsed": 10.864,
+        "gap64": 6.61,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.97,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 417.5795200000004,
+        "groundY": 101.25648196666667
+      },
+      "5": {
+        "tick": 66,
+        "elapsed": 11.072000000000001,
+        "gap64": 6.61,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.66,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 426.6649600000008,
+        "groundY": 101.27108356666666
+      },
+      "6": {
+        "tick": 80,
+        "elapsed": 11.296000000000001,
+        "gap64": 7.62,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.76,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 436.4492800000012,
+        "groundY": 101.28680836666666
+      },
+      "7": {
+        "tick": 93,
+        "elapsed": 11.504000000000001,
+        "gap64": 5.6,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.45,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 445.5347200000015,
+        "groundY": 101.30140996666667
+      }
+    },
+    "800-ally-L1-walk": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 6.56,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.36,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 380.53887999999995,
+        "groundY": 152.4534107
+      },
+      "1": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.61,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.34,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 389.62431999999984,
+        "groundY": 152.4680123
+      },
+      "2": {
+        "tick": 26,
+        "elapsed": 10.432,
+        "gap64": 7.61,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.33,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 398.70975999999973,
+        "groundY": 152.48261390000002
+      },
+      "3": {
+        "tick": 40,
+        "elapsed": 10.656,
+        "gap64": 6.88,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.99,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 408.49408000000005,
+        "groundY": 152.4983387
+      },
+      "4": {
+        "tick": 53,
+        "elapsed": 10.864,
+        "gap64": 6.88,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.97,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 417.5795200000004,
+        "groundY": 152.5129403
+      },
+      "5": {
+        "tick": 66,
+        "elapsed": 11.072000000000001,
+        "gap64": 6.88,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.64,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 426.6649600000008,
+        "groundY": 152.52754190000002
+      },
+      "6": {
+        "tick": 80,
+        "elapsed": 11.296000000000001,
+        "gap64": 7.94,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.67,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 436.4492800000012,
+        "groundY": 152.5432667
+      },
+      "7": {
+        "tick": 93,
+        "elapsed": 11.504000000000001,
+        "gap64": 5.83,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.34,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 445.5347200000015,
+        "groundY": 152.5578683
+      }
+    },
+    "800-ally-L2-walk": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 6.82,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.21,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 380.53887999999995,
+        "groundY": 203.7098690333333
+      },
+      "1": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.91,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.24,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 389.62431999999984,
+        "groundY": 203.72447063333328
+      },
+      "2": {
+        "tick": 26,
+        "elapsed": 10.432,
+        "gap64": 7.91,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.26,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 398.70975999999973,
+        "groundY": 203.7390722333333
+      },
+      "3": {
+        "tick": 40,
+        "elapsed": 10.656,
+        "gap64": 7.16,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.95,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 408.49408000000005,
+        "groundY": 203.7547970333333
+      },
+      "4": {
+        "tick": 53,
+        "elapsed": 10.864,
+        "gap64": 7.16,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 25.97,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 417.5795200000004,
+        "groundY": 203.76939863333328
+      },
+      "5": {
+        "tick": 66,
+        "elapsed": 11.072000000000001,
+        "gap64": 7.16,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 25.63,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 426.6649600000008,
+        "groundY": 203.7840002333333
+      },
+      "6": {
+        "tick": 80,
+        "elapsed": 11.296000000000001,
+        "gap64": 8.25,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.58,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 436.4492800000012,
+        "groundY": 203.7997250333333
+      },
+      "7": {
+        "tick": 93,
+        "elapsed": 11.504000000000001,
+        "gap64": 6.07,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.24,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": 1,
+        "x": 445.5347200000015,
+        "groundY": 203.81432663333328
+      }
+    },
+    "800-enemy-L0-walk": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 6.29,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 20.5,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 419.46112,
+        "groundY": 101.25950596666667
+      },
+      "1": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.3,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.45,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 410.37567999999965,
+        "groundY": 101.24490436666666
+      },
+      "2": {
+        "tick": 26,
+        "elapsed": 10.432,
+        "gap64": 7.3,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.4,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 401.2902399999993,
+        "groundY": 101.23030276666667
+      },
+      "3": {
+        "tick": 40,
+        "elapsed": 10.656,
+        "gap64": 6.61,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.03,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 391.5059199999994,
+        "groundY": 101.21457796666667
+      },
+      "4": {
+        "tick": 53,
+        "elapsed": 10.864,
+        "gap64": 6.61,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.97,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 382.4204799999995,
+        "groundY": 101.19997636666666
+      },
+      "5": {
+        "tick": 66,
+        "elapsed": 11.072000000000001,
+        "gap64": 6.61,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.66,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 373.33503999999965,
+        "groundY": 101.18537476666667
+      },
+      "6": {
+        "tick": 80,
+        "elapsed": 11.296000000000001,
+        "gap64": 7.62,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.76,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 363.5507199999998,
+        "groundY": 101.16964996666667
+      },
+      "7": {
+        "tick": 93,
+        "elapsed": 11.504000000000001,
+        "gap64": 5.6,
+        "logicalLift": 9.95,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.45,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 354.4652799999999,
+        "groundY": 101.15504836666666
+      }
+    },
+    "800-enemy-L1-walk": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 6.56,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 21.36,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 419.46112,
+        "groundY": 152.5159643
+      },
+      "1": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.61,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.34,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 410.37567999999965,
+        "groundY": 152.50136270000002
+      },
+      "2": {
+        "tick": 26,
+        "elapsed": 10.432,
+        "gap64": 7.61,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.33,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 401.2902399999993,
+        "groundY": 152.4867611
+      },
+      "3": {
+        "tick": 40,
+        "elapsed": 10.656,
+        "gap64": 6.88,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.99,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 391.5059199999994,
+        "groundY": 152.4710363
+      },
+      "4": {
+        "tick": 53,
+        "elapsed": 10.864,
+        "gap64": 6.88,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.97,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 382.4204799999995,
+        "groundY": 152.45643470000002
+      },
+      "5": {
+        "tick": 66,
+        "elapsed": 11.072000000000001,
+        "gap64": 6.88,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.64,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 373.33503999999965,
+        "groundY": 152.4418331
+      },
+      "6": {
+        "tick": 80,
+        "elapsed": 11.296000000000001,
+        "gap64": 7.94,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.67,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 363.5507199999998,
+        "groundY": 152.4261083
+      },
+      "7": {
+        "tick": 93,
+        "elapsed": 11.504000000000001,
+        "gap64": 5.83,
+        "logicalLift": 10.37,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.34,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 354.4652799999999,
+        "groundY": 152.41150670000002
+      }
+    },
+    "800-enemy-L2-walk": {
+      "0": {
+        "tick": 0,
+        "elapsed": 10.016,
+        "gap64": 6.82,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 22.21,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 419.46112,
+        "groundY": 203.7724226333333
+      },
+      "1": {
+        "tick": 13,
+        "elapsed": 10.224,
+        "gap64": 7.91,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.24,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 410.37567999999965,
+        "groundY": 203.7578210333333
+      },
+      "2": {
+        "tick": 26,
+        "elapsed": 10.432,
+        "gap64": 7.91,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.26,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 401.2902399999993,
+        "groundY": 203.74321943333328
+      },
+      "3": {
+        "tick": 40,
+        "elapsed": 10.656,
+        "gap64": 7.16,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 24.95,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 391.5059199999994,
+        "groundY": 203.7274946333333
+      },
+      "4": {
+        "tick": 53,
+        "elapsed": 10.864,
+        "gap64": 7.16,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 25.97,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 382.4204799999995,
+        "groundY": 203.7128930333333
+      },
+      "5": {
+        "tick": 66,
+        "elapsed": 11.072000000000001,
+        "gap64": 7.16,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 25.63,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 373.33503999999965,
+        "groundY": 203.69829143333328
+      },
+      "6": {
+        "tick": 80,
+        "elapsed": 11.296000000000001,
+        "gap64": 8.25,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.58,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 363.5507199999998,
+        "groundY": 203.6825666333333
+      },
+      "7": {
+        "tick": 93,
+        "elapsed": 11.504000000000001,
+        "gap64": 6.07,
+        "logicalLift": 10.78,
+        "drawAnchorDelta": 0.0,
+        "frontreach64": 23.24,
+        "hp": [
+          3000,
+          3000
+        ],
+        "facing": -1,
+        "x": 354.4652799999999,
+        "groundY": 203.6679650333333
+      }
+    }
+  }
+}
