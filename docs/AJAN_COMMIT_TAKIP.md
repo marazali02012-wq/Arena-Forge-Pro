@@ -4,6 +4,7 @@
 
 | Yama | Doğrulanmış commit | Kalan koşul |
 |---|---|---|
+| M18 Buz Şövalyesi: temas olmadığında sahte buz | [30458af](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/30458af59da6045217ab91ed69ca8b7985ca3990) | Birleşik aday, fiziksel Android |
 | M16 İskelet Savaşçı: Son Kemik gerçek hasar işareti | [7f1b879](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7f1b8794eb39e22d7b9c104b39245d800b9fe152) | Birleşik aday, doğal maç ve Android |
 | M10 Kızıl Düellocu: boşa çıkan hamlede sahte temas | [c83d155](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c83d15551407ba21dbe2e71b6feed1c15160e813) | Birleşik aday ve doğal maç |
 | M03 Orman Okçusu: yedek çizimde ok gerçek yaydan çıkar | [1aacbe5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1aacbe520b6a9fa374070d348f02ba9b3550e62d) | Birleşik aday, eski gerçek Android/WebView |
@@ -60,6 +61,12 @@
 **Görev devri:** 1, 2, 3 ve 6 numaralı işlerin eski ajan oturumu yeni oturumda görünmedi; yeni ajanlar önceki dalı ve aynı kanıtı devraldı. 4 ve 5 mevcut görevde kaldı. Kayıt dalı dışında birleştirme yapılmadı.
 
 ## Oyun yamaları ve birleşik adaylar
+
+### 30458af · M18 Buz Şövalyesi: sahte buz teması
+- **ENTEGRASYONA HAZIR** · İzole çizim yaması · Ajan 2 · 2026-12-11T00:02:29Z · `dot/phase28-art`.
+- [`30458af59da6045217ab91ed69ca8b7985ca3990`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/30458af59da6045217ab91ed69ca8b7985ca3990) · `qa/v317-full-audit/phase28-m18-contact/m18_contact_receipt.py`.
+- Kaynak/geri dönüş `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday `fab461a9bc0f9208149aa5dc30c992d52663f19c9d1b95690c39be9a034ab35a`.
+- 740/800 kontrollü gerçek Canvas 60 eşli senaryo, 5760 eş motor adımı. 12 etkisiz bağışıklık senaryosunda 492 sahte çizim→0; 48 geçerli temas/emme/yeni tempo/iptal kontrolü, hasar ve 27 orijinal FBX anahtarı aynı. 740 dost/800 rakip kareleri gözle. Özel ZIP SHA-256 `5469704cba5874e127e9cc40ece2ab8f64b346376c5490a8c7a911f2d4e2c2b9`. Birleşik aday, Android ve mevcut bağışıklık-tempo kuralı ayrı.
 
 ### 7f1b879 · M16 İskelet Savaşçı: Son Kemik temas işareti
 - **ENTEGRASYONA HAZIR** · İzole görsel yama · Ajan 3 · 2026-12-11T00:01:42Z · `dot/phase28-combat`.
