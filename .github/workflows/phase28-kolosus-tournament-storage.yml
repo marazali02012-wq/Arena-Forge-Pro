@@ -42,6 +42,7 @@ jobs:
           psql -X -v ON_ERROR_STOP=1 -f persistence.sql
           psql -X -v ON_ERROR_STOP=1 -f queue.sql
           psql -X -v ON_ERROR_STOP=1 -f verified-results.sql
+          psql -X -v ON_ERROR_STOP=1 -f room-claim.sql
       - name: Verify persistence and concurrent membership
         run: |
           python3 persistence.test.py
