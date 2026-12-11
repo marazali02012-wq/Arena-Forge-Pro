@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the exact private Phase 28 QA HTML with the reviewed reward and reconnect patches."""
+"""Build the exact private Phase 28 QA HTML with the reviewed reward, reconnect and A04 animation changes."""
 import argparse
 import hashlib
 import os
@@ -8,7 +8,10 @@ import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+from a04.apply import apply as apply_a04
+
 PHASE = Path(__file__).resolve().parent
+A04_SHA256 = "d4251dfbb2488ad49eb23b9c1b732b0e199542634de0db76101edb3459063cca"
 CANDIDATE_SHA256 = 'a895baa2b0719caa742e584036c6670c51b11e06388f2e4f28f901652abb0e12'
 
 
@@ -29,7 +32,13 @@ def build(source, output):
             digest = hashlib.file_digest(stream, 'sha256').hexdigest()
         if digest != CANDIDATE_SHA256:
             raise ValueError('unverified_combined_candidate')
-        os.link(candidate, output)
+        integrated = Path(tmp) / "a04.html"
+        integrated.write_bytes(apply_a04(candidate.read_bytes().decode()).encode())
+        with integrated.open("rb") as stream:
+            digest = hashlib.file_digest(stream, "sha256").hexdigest()
+        if digest != A04_SHA256:
+            raise ValueError("unverified_a04_candidate")
+        os.link(integrated, output)
     return digest
 
 
