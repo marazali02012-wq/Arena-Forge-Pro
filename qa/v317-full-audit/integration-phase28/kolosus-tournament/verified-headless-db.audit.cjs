@@ -1,0 +1,97 @@
+'use strict';
+// Use a disposable loopback PostgreSQL database with the isolated QA migrations.
+const assert=require('node:assert/strict');
+const {createHash,randomUUID}=require('node:crypto');
+const {readFileSync}=require('node:fs');
+const {Client}=require('pg');
+const {createHeadlessReplay,createVerifiedMatchWorker}=require('./verified-match-worker.cjs');
+const {createTrophySettler}=require('./verified-result-pump.cjs');
+
+const endpoint=new URL(process.env.PGURL);
+assert(['127.0.0.1','localhost'].includes(endpoint.hostname));
+const schedule=[
+ [100,1,'af37_cuce_savasci'],[100,2,'af37_kilicli_asker'],[200,1,'af37_dovus_ustasi'],
+ [400,1,'afn_alize_bicakli'],[600,1,'af37_zehirci'],[800,1,'af37_isik_sifacisi'],
+ [900,1,'mage'],[1000,1,'afn_donuk_mizrakci'],[1100,1,'af37_orman_okcu'],
+ [1200,1,'af37_iskelet_savasci'],[1200,1,'af37_kilicli_asker'],[1400,1,'mage']
+];
+
+async function run(){
+ const client=new Client({connectionString:endpoint.href});
+ await client.connect();
+ await client.query('BEGIN');
+ const query=(sql,values)=>client.query(sql,values);
+ function rpc(role){
+   return {rpc:async(name,args)=>{
+     assert.match(name,/^afp_kt_[a-z_]+$/);
+     const values=Object.values(args);
+     const list=Object.keys(args).map((key,i)=>{
+       assert.match(key,/^p_[a-z_]+$/);
+       return key+' => $'+(i+1);
+     });
+     await query('SET LOCAL ROLE '+role);
+     const row=await query('SELECT public.'+name+'('+list.join(',')+') AS result',values);
+     await query('RESET ROLE');
+     return {data:row.rows[0].result,error:null};
+   }};
+ }
+ try{
+   const [tournamentId,matchId,recordId,a,b]=Array.from({length:5},()=>randomUUID());
+   const ids=[a,b];
+   const start=Date.now()-150000,end=start+120000;
+   const state={phase:'semifinal',matches:[{id:matchId,players:ids,status:'ready',round:'semifinal'}]};
+   await query('INSERT INTO public.afp_kt_candidate_state(id,body) VALUES($1,$2)',[tournamentId,state]);
+   await query("INSERT INTO public.afp_mode_matches(id,mode_id,server_room_id,build_id) VALUES($1,'colossus',$2,'qa')",[recordId,matchId]);
+   await query('INSERT INTO public.afp_mode_match_players(match_id,user_id,seat) VALUES($1,$2,1),($1,$3,2)',[recordId,a,b]);
+   await query('INSERT INTO public.afp_player_trophies(user_id,trophies) VALUES($1,100),($2,100)',ids);
+   const relay=rpc('service_role'),writer=rpc('afp_kt_progression_writer'),verifier=rpc('afp_kt_verifier');
+   const raw=readFileSync(process.argv[3],'utf8');
+   const digest=createHash('sha256').update(raw).digest('hex');
+   for(const id of ids){
+     const version=await writer.rpc('afp_kt_publish_combat_profile',{p_user:id,p_expected_revision:0,p_profile:raw});
+     assert.equal(version.data,'1');
+   }
+   await relay.rpc('afp_kt_candidate_claim_room',{p_tournament:tournamentId,p_match:matchId,p_players:JSON.stringify(ids)});
+   await relay.rpc('afp_kt_candidate_capture_profiles',{p_match:matchId,p_tournament:tournamentId,p_record:recordId});
+   await query("UPDATE public.afp_mode_matches SET status='finished',started_at=to_timestamp($2/1000.0),finished_at=to_timestamp($3/1000.0) WHERE id=$1",[recordId,start,end]);
+
+   const seqs=[0,0];
+   const actions=schedule.map(([frame,seat,heroType],i)=>({
+     seq:i+1,seat,receivedAt:start+frame*40,actionType:'playCard',
+     payload:{heroType,lane:seat===1?1:2,x:.39,deployMode:'normal',_net:{matchId,userId:ids[seat-1],seat,seq:++seqs[seat-1]}}
+   }));
+   const journal={verified:false,scope:'server_observed_peer_relay',issues:[],actions,
+     header:{version:1,mode:'colossus',seed:42,startAt:start,matchId,tournamentId,recordId,players:ids.map((userId,i)=>({seat:i+1,userId}))},
+     terminal:{kind:'consensus',reason:'objective',winnerSeat:2,endedAt:end}};
+   await relay.rpc('afp_kt_candidate_journal_put',{p_body:journal});
+
+   const replay=createHeadlessReplay({htmlPath:process.argv[2],starterSha256:digest});
+   const verify=createVerifiedMatchWorker({verifierDb:verifier,replay:input=>{
+     assert.deepEqual(input.players.map(p=>p.rankedProgress.trophies),[100,100]);
+     return replay(input);
+   }});
+   const invalid=createVerifiedMatchWorker({verifierDb:verifier,replay:async()=>({})});
+   await assert.rejects(()=>invalid(matchId),/independent_terminal_required/);
+   const result=await verify(matchId);
+   assert(result.inserted);
+   assert.equal(result.record.winner,a);
+   const settle=createTrophySettler(relay);
+   const first=await settle(matchId),retry=await settle(matchId);
+   assert.equal(first.newSettlement,true);
+   assert.equal(retry.newSettlement,false);
+   assert.deepEqual(first.receipt,retry.receipt);
+   assert.equal(first.receipt.winner.after,125);
+   assert.equal(first.receipt.loser.after,80);
+   const final=await query('SELECT verified,result_json FROM public.afp_mode_matches WHERE id=$1',[recordId]);
+   assert(final.rows[0].verified);
+   assert.equal(final.rows[0].result_json.winner,a);
+   const ledger=await query('SELECT count(*)::integer AS n FROM public.afp_trophy_ledger WHERE match_id=$1',[matchId]);
+   assert.equal(ledger.rows[0].n,2);
+   console.log(JSON.stringify({elapsedMs:result.record.elapsedMs,terminalHash:result.record.terminalHash,
+     peerWinnerIgnored:true,winnerTrophies:125,loserTrophies:80,ledgerEntries:2,retryPaid:false}));
+ }finally{
+   await query('ROLLBACK');
+   await client.end();
+ }
+}
+run().catch(error=>{console.error(error,error.cause?.stderr);process.exitCode=1;});

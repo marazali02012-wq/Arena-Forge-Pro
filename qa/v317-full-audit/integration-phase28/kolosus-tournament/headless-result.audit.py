@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the pinned real engine on a paired starter-profile journal in isolated Chromium."""
+"""Run the pinned engine with paired starter profiles in isolated Chromium."""
 import hashlib
 import json
 import os
@@ -135,9 +135,8 @@ def replay(browser, url, inputs):
           return {frame,consumed:i,minHp,...state};
         }''', plan)
         assert not errors, errors
-        assert value['consumed'] == len(SCRIPTED)
-        assert value['score']['ally'] == 100 and value['minHp'] < 1000
-        assert value['final']['winnerSeat'] == 1 and value['final']['reason'] == 'objective'
+        if not value['final'] or value['consumed'] != len(plan['actions']):
+            raise ValueError('incomplete_independent_terminal')
         return value
     finally:
         context.close()
@@ -145,6 +144,17 @@ def replay(browser, url, inputs):
 
 def main():
     raw = patch(Path(sys.argv[1]).resolve())
+    worker = len(sys.argv) == 4 and sys.argv[2] == '--worker'
+    if len(sys.argv) != (4 if worker else 2):
+        raise ValueError('usage: HTML [--worker APPROVED_STARTER_SHA256]')
+    if worker:
+        inputs = json.load(sys.stdin)
+        approved = sys.argv[3]
+        if len(approved) != 64 or len(inputs['players']) != 2 or any(
+            profile['profileSha256'] != approved or sha(profile['raw'].encode()) != approved
+            for profile in inputs['players']
+        ):
+            raise ValueError('unsupported_independent_profile')
     class Handler(BaseHTTPRequestHandler):
         def log_message(self, *_):
             pass
@@ -163,8 +173,16 @@ def main():
         Thread(target=server.serve_forever, daemon=True).start()
         url = f'http://127.0.0.1:{server.server_port}/'
         browser = playwright.chromium.launch(executable_path=os.environ.get('CHROMIUM', '/usr/bin/chromium'),
-                                             args=['--no-sandbox','--disable-dev-shm-usage','--proxy-server=127.0.0.1:9','--proxy-bypass-list=127.0.0.1'])
+                                             args=['--disable-dev-shm-usage','--proxy-server=127.0.0.1:9','--proxy-bypass-list=127.0.0.1'],
+                                             chromium_sandbox=worker)
         try:
+            if worker:
+                first = replay(browser, url, inputs)
+                second = replay(browser, url, inputs)
+                if first != second:
+                    raise ValueError('independent_replay_diverged')
+                print(json.dumps({'engineBuildSha256': PIN, **first}))
+                return
             context, page, errors = open_game(browser, url)
             starter = page.evaluate('''()=>{const base=structuredClone(profile);
               base.preparedDeckTypes=AFPOnlineBattleInternal.commanderSnapshot().deck;
@@ -175,6 +193,8 @@ def main():
             a = replay(browser, url, prepared(starter, 1))
             b = replay(browser, url, prepared(starter, 2))
             assert a == b, (a, b)
+            assert a['score']['ally'] == 100 and a['minHp'] < 1000
+            assert a['final']['winnerSeat'] == 1 and a['final']['reason'] == 'objective'
             print(json.dumps({'scope': 'isolated_equal_starter_full_engine', 'engineSha256': PIN,
                               'claimedWinnerIgnored': True, 'result': a}, ensure_ascii=False))
         finally:

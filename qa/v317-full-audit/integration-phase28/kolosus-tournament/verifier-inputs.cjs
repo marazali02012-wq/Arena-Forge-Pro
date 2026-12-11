@@ -18,8 +18,13 @@ function profile(row){
  if(!id(hero)||!obj(heroes)||!Object.hasOwn(heroes,hero))fail('invalid_profile_commander');
  const h=heroes[hero];
  if(!obj(h)||h.unlocked!==true||!level(h.lv)||!Array.isArray(h.load)||h.load.length!==2||h.load[0]===h.load[1]||!obj(h.spells)||h.load.some(s=>!id(s)||!Object.hasOwn(h.spells,s)||!level(h.spells[s])))fail('invalid_profile_abilities');
+ const rankedProgress=row.rankedProgress;
+ if(rankedProgress!==undefined&&(!obj(rankedProgress)||typeof rankedProgress.legacySeeded!=='boolean'||
+    !['trophies','wins','losses','draws'].every(k=>Number.isSafeInteger(rankedProgress[k])&&rankedProgress[k]>=0)||
+    rankedProgress.trophies>20000))fail('invalid_ranked_progress');
  // The engine must still validate IDs, legal unlocks, gear and deck copy limits against its own catalog.
- return {userId:row.userId,seat:row.seat,revision:row.revision,profileSha256:row.profileSha256,raw:row.profile,commander:{hero,level:h.lv,abilities:h.load.map(s=>({id:s,level:h.spells[s]})),deck:deck.slice()}};
+ return {userId:row.userId,seat:row.seat,revision:row.revision,profileSha256:row.profileSha256,raw:row.profile,
+  ...(rankedProgress===undefined?{}:{rankedProgress}),commander:{hero,level:h.lv,abilities:h.load.map(s=>({id:s,level:h.spells[s]})),deck:deck.slice()}};
 }
 function prepare(bundle,matchId){
  if(!obj(bundle))fail('missing_verifier_inputs');
