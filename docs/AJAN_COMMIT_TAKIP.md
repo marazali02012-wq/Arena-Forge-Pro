@@ -24,6 +24,9 @@
 ### M-listesi yeniden açıldı · 11 Aralık 2026
 Önceki M adayları ve testler saklanıyor. Yukarıdaki eski **ENTEGRASYONA HAZIR** satırları eski test durumudur; bu yeni kök neden turunun onayı değildir. M adayları yeni kontrol bitmeden ortak oyuna alınmaz. M21 önceki tur izole arşivde; yeni sıra M01–M06.
 
+- **M11, yeni hedef seçimi adayı — TEST BEKLİYOR:** Dövüş Ustası karşı vuruşu, önceki yakın hedef darbe öncesi ölürse menzilli rakibe dönüyordu. En yakın hedef yedeği artık hazırlıktaki mevcut menzilli filtresini kullanıyor. Stok 18/48, `3edde102865496dbba48c1020dde1a7c77314cc50cff4a44b003fc0330aa7402` izole aday 48/48 kaynak vakası (iki takım/üç koridor). Doğal maç/görsel ve ortak sürüm açık; özel kanıt SHA doğrulandı. Arşivdeki iki elli poz ayrı iş.
+- **M05, gerçek iki hedef yerel maç:** 740×360 otorite / 800×360 ikinci istemci. İki gerçek kart bırakışı ile Alize bir özel hamlede iki Okçuya 18 ve 11 hasar verdi; aynı anda tek atılma. İptal ayrı senaryo. Canlı sunucu/fiziksel cihaz kabulü değil.
+
 - **M07, rakip tünel izi kök nedeni:** Önceki yerel Canvas kaydında her rakip vakasındaki 16 hareketli toz çizimi 0 olur; sabit giriş ve gerçek çıkış değişmez. 96 kaynak/ablasyon kontrolü yerel ve aynalanan takım kuralını doğruladı. Ağ görüntüsünde tünel sahibi taşınmadığı için dost izinin iptal sonrası kalması ayrı ve görsel olarak açık. Eski aday saklanır, yeni ortak kabul yok.
 
 - **M02, darbe geometrisi:** Aynı stok 79f029f… üzerinde 48 kontrollü Canvas vakası/2.592 adım, iki boyut, iki takım, üç koridor. 24 gerçek darbe karesinde kalkan ayak hizasından 13,09–14,11 CSS px yukarıda. Mevcut kalkan bilekte; tam kol uzanması ve en iyimser kalkan açısıyla bile sabit omuzla 4,95–5,56 CSS px açık kalıyor. Gövdeyle eşleşen poz gerekiyor; ürün yaması yok. Özel ZIP bütünlüğü doğrulandı.
