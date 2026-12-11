@@ -24,6 +24,8 @@
 ### M-listesi yeniden açıldı · 11 Aralık 2026
 Önceki M adayları ve testler saklanıyor. Yukarıdaki eski **ENTEGRASYONA HAZIR** satırları eski test durumudur; bu yeni kök neden turunun onayı değildir. M adayları yeni kontrol bitmeden ortak oyuna alınmaz. M21 önceki tur izole arşivde; yeni sıra M01–M06.
 
+- **M07, rakip tünel izi kök nedeni:** Önceki yerel Canvas kaydında her rakip vakasındaki 16 hareketli toz çizimi 0 olur; sabit giriş ve gerçek çıkış değişmez. 96 kaynak/ablasyon kontrolü yerel ve aynalanan takım kuralını doğruladı. Ağ görüntüsünde tünel sahibi taşınmadığı için dost izinin iptal sonrası kalması ayrı ve görsel olarak açık. Eski aday saklanır, yeni ortak kabul yok.
+
 - **M02, darbe geometrisi:** Aynı stok 79f029f… üzerinde 48 kontrollü Canvas vakası/2.592 adım, iki boyut, iki takım, üç koridor. 24 gerçek darbe karesinde kalkan ayak hizasından 13,09–14,11 CSS px yukarıda. Mevcut kalkan bilekte; tam kol uzanması ve en iyimser kalkan açısıyla bile sabit omuzla 4,95–5,56 CSS px açık kalıyor. Gövdeyle eşleşen poz gerekiyor; ürün yaması yok. Özel ZIP bütünlüğü doğrulandı.
 - **M05, yeni 740 doğal kontrol:** 62,96 oyun saniyesi, iki gerçek kart bırakışı, üç özel isabet (her biri −18), 3 karşılık gelen hareket efekti, hata yok. İkinci hedefe uygun rakip oluşmadı; ikinci isabet ve iptal doğal senaryo olarak açık. Özel ZIP bütünlüğü doğrulandı. Ürün yaması yok.
 
