@@ -4,7 +4,6 @@
 
 | Yama | Doğrulanmış commit | Kalan koşul |
 |---|---|---|
-| M01 orta koridor: aynı komutlarda konum farkı | [63f44aa](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/63f44aaa55b5a5fa2be5197ff7bd85c568cf5601) | Birleşik aday regresyonu; eski 88/89 HP ayrı açık |
 | M01 V3: yalnız ayak basışı | [fea829e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fea829ee0c32be5ada62b46368e1251e7a59c828) | Gövde örtüşmesi ve tam M01 görsel kabulü ayrı açık; M02 yetkisi yok |
 
 **Kuyruktan çıkanlar:** Sezon, Kupa Yolu ve Gökyüzü, Sefer ve Yankı üzerine [1284311](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/128431165b4946c68e73b76165e1d6d3981fda77) bağımsız Dot adayında 7/7 birleşik testten geçti.  Sefer ve Yankı, [614c344](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/614c344bb0937d5ad77a66c4d878a809a9b5d7c6) izole ortak adayında birleşti ve tarayıcı testi geçti. Bu, `integration/phase28-cloud-verified` işaretçisinin güncellendiği, Play yayını veya cihaz kabulü anlamına gelmez. Adı verilen ortak dalın kontrol edilen ucu [0a96060](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0a96060e5b0e71154d6b59b8fd9bb3dffce12a8b). Üretim ve canlı sistem ayrı.
@@ -12,6 +11,10 @@
 ## Yeni P0 yayın sırası
 
 ### M-listesi yeniden açıldı · 11 Aralık 2026
+
+- **HIZLI ÖDÜL ÖZEL GELİŞTİRME YEDEĞİ:** Bağımsız taban `b8e7c150ffca374e587d1fd81efe9ab33014998b`, kaynak `80796b2f86ad073f2c23bc89f34491804bd0152e46c4d9590aaa6f8933eb130d`. Yalnız sonuç ekranı zamanlamasıyla oynanabilir HTML `297901b04ff8da60549244c0542f12adfd65c60228bea4c90384750a3f252667`, bayt eşit geri alma doğrulandı. Tek index.html ZIP 63.472.576 bayt, CRC/iç SHA-256 eşleşti; ZIP SHA-256 `611ca1dfe38f1c2121d59f2c96faa4f0383efb298da7102174947577509091b6`. Drive'daki üç parça <30 MB, her birinin boyut/hash ve sahibi dışında erişim olmadığı ayrı doğrulandı; bağlantılar sadece özel indekste. APK/AAB, ortak dal değişikliği veya Play yayını değil.
+
+- **ORTA KORİDOR KONTROLLÜ REGRESYON:** Exact `80796b2f…`, `e815784` yedi hunk ters alınarak sentetik RED: 36 eşli denemede animasyon fazına bağlı fark; değişmemiş exact GREEN: 72/72 faz durumunda uygun karşı yan ve saldırı izni, menzil ve diğer koridor kontrolleri korundu. Gerçek hasar/maç testi değil. `63f44aa` istikrarlı M01 tercihi güncel kaynakta bir etkin çağrı üzerinden var (eski tarifte iki); eski tarif yeniden uygulanmayacak. Alt koridor 88/89 can farkı ve görsel kabul açık.
 
 - **KARANLIK-800-MODA-DON-HIZLI — QA, oyun yaması değil:** Yalnız yerel Chromium, 800×360, hızlı ödül adayı `297901b04ff8da60549244c0542f12adfd65c60228bea4c90384750a3f252667`. Doğal Karanlık Geçit yenilgisi (47 sn / 11 kart). Düğme merkezi +111,9 ms'de tıklanabilir, tek güvenilir kullanıcı-tipi MODA DÖN tıklaması +228,7 ms, sayaç −10. Aynı moda döndü, yeni maç başlamadı. −10 kupa/+50 kredi/0 mühür, bir kayıp makbuzu; normal yeniden girişte değerler aynı, 0 çalışma zamanı hatası. Özel Drive ZIP SHA-256 `36f0f5f5efb2bc0f4dc23dd07d25f364536922cff9f0a7a35ee5b7ac9c54c5d9` (248.640 B), uzaktan hash ve sahibi dışında erişim olmadığı doğrulandı. Telefon, canlı, üretim ve ortak adayda entegrasyon değil.
 
