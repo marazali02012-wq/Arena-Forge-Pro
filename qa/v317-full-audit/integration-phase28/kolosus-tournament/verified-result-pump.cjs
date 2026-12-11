@@ -23,12 +23,8 @@ function createResultPump({store,reader,settle=null,onError=()=>{}}){
     try{
      // Do not trust the pending list or any incoming match payload. Read the
      // immutable record through the verified-only store before transition.
-     await advance(store,r.tournamentId,r.resultId,async id=>{
-       const record=await reader.get(id);
-       if(settle&&record?.verified===true&&record.confirmed===true&&!record.suspect&&record.kind==='server_verified'&&
-          record.resultId===id&&record.tournamentId===r.tournamentId)await settle(record.matchId);
-       return record;
-     });
+     await advance(store,r.tournamentId,r.resultId,id=>reader.get(id),
+       settle?record=>settle(record.matchId):undefined);
      applied++;
     }catch(e){failed++;onError(e);}
    }
