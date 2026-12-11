@@ -73,3 +73,13 @@ END $$;
 
 REVOKE ALL ON FUNCTION public.afp_kt_candidate_create(jsonb),public.afp_kt_candidate_load(uuid),public.afp_kt_candidate_cas(uuid,bigint,jsonb) FROM PUBLIC,anon,authenticated;
 GRANT EXECUTE ON FUNCTION public.afp_kt_candidate_create(jsonb),public.afp_kt_candidate_load(uuid),public.afp_kt_candidate_cas(uuid,bigint,jsonb) TO service_role;
+
+-- Recover active assignment by server-authenticated account after process restart.
+CREATE FUNCTION public.afp_kt_candidate_find(p_account uuid) RETURNS jsonb
+LANGUAGE sql SECURITY DEFINER SET search_path = pg_catalog,public AS $$
+ SELECT s.body FROM public.afp_kt_candidate_members m
+ JOIN public.afp_kt_candidate_state s ON s.id=m.tournament_id
+ WHERE m.account_id=p_account
+$$;
+REVOKE ALL ON FUNCTION public.afp_kt_candidate_find(uuid) FROM PUBLIC,anon,authenticated;
+GRANT EXECUTE ON FUNCTION public.afp_kt_candidate_find(uuid) TO service_role;
