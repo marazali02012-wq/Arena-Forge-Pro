@@ -2,9 +2,9 @@
 function need(x,msg){if(!x)throw Error(msg);}
 function block(s,a,b){const i=s.indexOf(a),j=s.indexOf(b,i+1);need(i>=0&&j>i,'extract '+a);return s.slice(i,j);}
 function undo(s,e){for(const [a,b] of [...e].reverse()){need(s.split(b).length===2,'reverse');s=s.replace(b,a);}return s;}
-async function audit(original,wire,ktObjectiveCheck){
+async function audit(original,wire,ktObjectiveCheck,latest=false){
  const full=wire(original);need(full.edits.length>=34,'missing final binding edits');
- const after=undo(full.source,full.edits.slice(34)),before=undo(after,full.edits.slice(31,34));
+ const pinned=undo(full.source,full.edits.slice(34)),before=undo(pinned,full.edits.slice(31,34)),after=latest?full.source:pinned;
  new Function(after);need(undo(full.source,full.edits)===original,'reverse');
  const checks=[];
  function fixture(src,tournament=true){
