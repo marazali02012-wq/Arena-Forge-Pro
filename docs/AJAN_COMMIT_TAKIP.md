@@ -4,8 +4,6 @@
 
 | Yama | Doğrulanmış commit | Kalan koşul |
 |---|---|---|
-| M16 İskelet Savaşçı: Son Kemik gerçek hasar işareti | [7f1b879](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7f1b8794eb39e22d7b9c104b39245d800b9fe152) | Birleşik aday, doğal maç ve Android |
-| M04 Koçbaşı: yanlış arka hedefe sıçrama | [b1f8931](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b1f89310b7af1faf5c9c6c7f0c473c5936b97797) | Birleşik aday, doğal tam maç ve fiziksel Android |
 | M01 orta koridor: aynı komutlarda konum farkı | [63f44aa](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/63f44aaa55b5a5fa2be5197ff7bd85c568cf5601) | Birleşik aday regresyonu; eski 88/89 HP ayrı açık |
 | M01 V3: yalnız ayak basışı | [fea829e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fea829ee0c32be5ada62b46368e1251e7a59c828) | Gövde örtüşmesi ve tam M01 görsel kabulü ayrı açık; M02 yetkisi yok |
 | P0 orta koridor: dost engel yüzünden vuramayan yakın dövüşçü | [e815784](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e815784246e2691dadc0520e9e996b8ac2658f03) | Tam maç ve yeni birleşik aday regresyonu |
@@ -16,6 +14,8 @@
 ## Yeni P0 yayın sırası
 
 ### M-listesi yeniden açıldı · 11 Aralık 2026
+
+- **M04 / M16 KAYNAK DOĞRULAMASI — tekrar uygulanmayacak:** `80796b2f86ad073f2c23bc89f34491804bd0152e46c4d9590aaa6f8933eb130d` içinde [M04 `b1f8931`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b1f89310b7af1faf5c9c6c7f0c473c5936b97797) rüzgâr hazırlığından çıkışta önde, aynı koridorda ve engelsiz hedefi yeniden kontrol ediyor; gerekirse öne yeniden hedefliyor veya sıçramayı iptal ediyor. [M16 `7f1b879`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7f1b8794eb39e22d7b9c104b39245d800b9fe152) Son Kemik temas çizimini yalnız aynı efekt nesnesine bağlı pozitif hasar makbuzuyla açıyor; mezar taşı davranışı değişmiyor. İki yama birleştirme kuyruğundan çıkarıldı; doğal tam maç, görsel kabul ve fiziksel Android bu denetimde yapılmadı.
 
 - **ODUL-ERKEN-DEVAM-800-GERCEK — QA, oyun yaması değil:** Hızlı aday `297901b04ff8da60549244c0542f12adfd65c60228bea4c90384750a3f252667`, 800×360 Chromium. Doğal yerel Gizli Bölge aşama 1 zaferi (46 sn / 12 kart). Düğmenin merkezi +106,1 ms'de tıklanabilir; tek gerçek DEVAM tıklaması +189,8 ms, ekranda +30 görünüyordu. Aynı Gizli Bölge paneline döndü; yeni maç açılmadı. Bir kez +32 kupa/+125 kredi/+1 mühür; normal yeniden girişte aynı, sıfır hata. Sahibe özel rota PNG + özet JSON ZIP 280.030 B SHA-256 `f7eae6eeed49fe8a5c3fbd42719179a972147687ffc047a6a8cdba2d1876fc6c`. Telefon, canlı veya bütün oyun kabulü değil.
 
