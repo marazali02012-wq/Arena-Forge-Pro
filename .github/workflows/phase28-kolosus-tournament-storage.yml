@@ -72,3 +72,7 @@ jobs:
           psql -X -v ON_ERROR_STOP=1 -f server-profile.fixture.sql
           psql -X -v ON_ERROR_STOP=1 -f start-profile-snapshot.sql
           node --test --test-concurrency=1 start-profile-snapshot.audit.cjs
+      - name: Verify paired authority input bytes and receipt binding
+        run: |
+          psql -X -v ON_ERROR_STOP=1 -f verifier-inputs.sql
+          node --test --test-concurrency=1 verifier-inputs.audit.cjs
