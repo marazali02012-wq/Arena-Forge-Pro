@@ -153,6 +153,8 @@ begin
   if p_match_id is null or length(p_match_id) < 6 or p_winner is null or p_loser is null or p_winner = p_loser then
     return jsonb_build_object('ok', false, 'reason', 'gecersiz_istek');
   end if;
+  -- A retry can arrive before the first transaction commits its ledger rows.
+  perform pg_catalog.pg_advisory_xact_lock(pg_catalog.hashtextextended(p_match_id, 0));
   -- idempotent: aynı maç ikinci kez işlenmez
   select jsonb_build_object('ok', true, 'applied', false, 'duplicate', true,
            'winner', jsonb_build_object('user_id', w.user_id, 'delta', w.delta, 'after', w.trophies_after),
@@ -160,7 +162,9 @@ begin
     into prior
     from public.afp_trophy_ledger w join public.afp_trophy_ledger l on l.match_id = w.match_id
    where w.match_id = p_match_id and w.user_id = p_winner and l.user_id = p_loser
-     and w.outcome in ('win','draw') and l.outcome in ('loss','draw');
+     and w.opponent_id = l.user_id and l.opponent_id = w.user_id
+     and w.outcome = case when coalesce(p_draw,false) then 'draw' else 'win' end
+     and l.outcome = case when coalesce(p_draw,false) then 'draw' else 'loss' end;
   if prior is not null then return prior; end if;
   if exists (select 1 from public.afp_trophy_ledger where match_id = p_match_id) then
     return jsonb_build_object('ok', false, 'reason', 'maç_taraflari_uyusmuyor');
@@ -170,8 +174,8 @@ begin
     return jsonb_build_object('ok', false, 'reason', 'sure_gecersiz');
   end if;
   -- satırları sabit sırayla kilitle (kilitlenme önleme)
-  insert into public.afp_player_trophies(user_id) values (p_winner), (p_loser) on conflict (user_id) do nothing;
   first_id := least(p_winner, p_loser); second_id := greatest(p_winner, p_loser);
+  insert into public.afp_player_trophies(user_id) values (first_id), (second_id) on conflict (user_id) do nothing;
   perform 1 from public.afp_player_trophies where user_id = first_id for update;
   perform 1 from public.afp_player_trophies where user_id = second_id for update;
   select * into wr from public.afp_player_trophies where user_id = p_winner;
