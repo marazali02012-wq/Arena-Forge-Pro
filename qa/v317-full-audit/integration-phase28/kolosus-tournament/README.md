@@ -1,4 +1,16 @@
-# Kolosus — corrected user rule, isolated four-player tournament
+# Kolosus turnuvası QA
+
+Dört katılımcı iki ayrı 1v1 yarı final oynar. Yarı final galipleri 1v1 finalde karşılaşır. Dört oyuncunun aynı odadaki testleri [dört koltuklu Kolosus](../colossus-four-seat/README.md) dizinindedir.
+
+| Bölüm | Dosyalar ve kanıt |
+| --- | --- |
+| Eşleşme ve oda | [bracket.cjs](bracket.cjs), [wire-server.cjs](wire-server.cjs), [taşıma denetimi](evidence/TRANSPORT-QA.md) |
+| Başlangıç profili ve hamleler | [profil anlık görüntüsü](evidence/PROFILE-SNAPSHOT-QA.md), [hamle günlüğü](evidence/ACTION-JOURNAL-QA.md) |
+| Bağımsız sunucu sonucu | [doğrulayıcı girdileri](evidence/VERIFIER-INPUTS-QA.md), [doğrulama işçisi](verified-match-worker.cjs) |
+| Kupa ve şampiyon ödül hakkı | [kupa makbuzu](evidence/TROPHY-RECEIPT-QA.md), [şampiyon hak kaydı](champion-reward-outbox.sql) |
+| Diğer denetimler ve test ortamı | [Denetim arşivi](evidence), [GitHub test akışı](../../../../.github/workflows/phase28-kolosus-tournament-storage.yml) |
+
+## Initial four-player tournament record
 User clarified: four players, two parallel 1v1 matches, first winner waits, losers eliminated, winners play 1v1 final, last winner champion. This supersedes earlier shared-boss 2v2 plan for this tournament. Do not change existing solo/1v1 battle rules or eight-player LHS.
 Exact22 HTML SHA256 0f1c40e0ea5d2792554a18266a26d2dafb9b5838802feb0ba747ba85751f2484 unchanged. In its code, existing LHS uses authenticated /api/v1/lhs/join, state, leave and tournamentMatchId; existing normal transport partySize:2. Dot compatibility report 950ec7c documents normal local server lacks four-seat Kolosus. Actual server tournament implementation not located through connector; no invented compatibility or fake engine. Reuse existing 1v1 engine, not four seats in one match. Authoritative result verifier must be implemented server-side; peer consensus is insufficient.
 New server-only bracket module fba77bd06192f51b28218da0e4c330f7f342eb23 and tests 6dabdc80287ce01ee6738d9edcd04362b44a6c38. Node test: 8/8 pass, queue, duplicate account, room access, winner waits, elimination, both result orders, draw, invalid/conflicting results, reconnect view after serialization and concurrent CAS. Tests use simulated verified result records and memory CAS, not actual game/network/persistent DB. Draw rematch is provisional decision; reward intent pending policy, no payout or trophy mutation. Four authenticated accounts in a single tournament; global queue uniqueness, durable transaction store, integration with real server result authority, existing match assignment, reconnect/timeout policy and UI still needed. No live deploy, main/shared/central edits, no Play, no new APK. Full long preflight specification reread not certified.

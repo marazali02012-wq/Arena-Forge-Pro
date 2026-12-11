@@ -1,4 +1,13 @@
-# Özel Faz 28 entegrasyon adayı
+# Faz 28 entegrasyonu
+
+| Bölüm | İçerik |
+| --- | --- |
+| [Yayın QA kaydı](RELEASE-QA-2026-12-11.md) | Aday, test sonuçları, paket ve yayın engelleri |
+| [Dört koltuklu Kolosus](colossus-four-seat/README.md) | Oda, bağlantı, saha ve boss testleri |
+| [Kolosus turnuvası](kolosus-tournament/README.md) | Dört katılımcılı 1v1 eşleşmeler, bağımsız sonuç, profil ve kupa defteri |
+| [Denetim arşivi](evidence/README.md) | Önceki adayların hash, teslim ve regresyon kayıtları |
+
+## İlk bağımsız Faz 28 adayı
 
 **HTML SHA-256** `d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b`
 

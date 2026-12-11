@@ -3,11 +3,11 @@ on:
   push:
     branches: [qa/phase28-independent-integration]
     paths:
-      - 'qa/v317-full-audit/integration-phase28/colossus-room.cjs'
-      - 'qa/v317-full-audit/integration-phase28/colossus-adapter.cjs'
-      - 'qa/v317-full-audit/integration-phase28/colossus-session.cjs'
-      - 'qa/v317-full-audit/integration-phase28/colossus-reconnect.test.cjs'
-      - 'qa/v317-full-audit/integration-phase28/colossus-session-reconnect.test.cjs'
+      - 'qa/v317-full-audit/integration-phase28/colossus-four-seat/colossus-room.cjs'
+      - 'qa/v317-full-audit/integration-phase28/colossus-four-seat/colossus-adapter.cjs'
+      - 'qa/v317-full-audit/integration-phase28/colossus-four-seat/colossus-session.cjs'
+      - 'qa/v317-full-audit/integration-phase28/colossus-four-seat/colossus-reconnect.test.cjs'
+      - 'qa/v317-full-audit/integration-phase28/colossus-four-seat/colossus-session-reconnect.test.cjs'
       - '.github/workflows/phase28-kolosus-session-transport.yml'
 permissions:
   contents: read
@@ -17,7 +17,7 @@ jobs:
     timeout-minutes: 3
     defaults:
       run:
-        working-directory: qa/v317-full-audit/integration-phase28
+        working-directory: qa/v317-full-audit/integration-phase28/colossus-four-seat
     steps:
       - uses: actions/checkout@v4
         with:
