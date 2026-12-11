@@ -201,6 +201,11 @@
 
 ## QA, test, paket aracı ve rapor kayıtları
 
+### ebdddfa · M12 Mızrak Ustası ikinci vuruş görsel RED
+- **TEST BEKLİYOR** · QA · Ajan 5 · 2026-12-11T00:05:16Z · `dot/phase28-m12-native-qa`.
+- [`ebdddfa077d99e52191c44f1ef318d566580ce85`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ebdddfa077d99e52191c44f1ef318d566580ce85) · `qa/v317-full-audit/phase28-m12/M12-MIZRAK-RED.md` · kaynak ve çıktı `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73` aynı.
+- 740/800 doğal yerel savaş, ilk −18 ve ikinci −16 yaklaşık 0,167 sn aralıkla aynı hedefte. İkinci temas karelerinde mızrak geri toplamada. Özel Drive dosyası SHA-256 `407e843e92cc7ff76e093e3109f21e496005ed8535a1c5f3b234d02127a1eb2f`. Oyun yaması yok; ayrı görsel düzeltme gerekli.
+
 ### 948db79 · M05 Alize Bıçaklı doğal özel saldırı
 - **TEST BEKLİYOR** · Yerel kapsam geçti; ikinci hedef ve fiziksel Android ayrı · Ajan 5 · 2026-12-10T23:44:54Z.
 - `dot/phase28-m05-alize-qa`; [`948db799f0642951ba0c15a41cc9a7f0a5202944`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/948db799f0642951ba0c15a41cc9a7f0a5202944), `qa/v317-full-audit/phase28-m05/M05-ALIZE-DOGAL.md`.
