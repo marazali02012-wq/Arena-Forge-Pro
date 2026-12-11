@@ -104,6 +104,11 @@ const queueExpiry = setInterval(() => {`);
         }
         startAt=Date.now()+3500;
       }`);
+ // Rejoin must not install an already closed socket or accept an old owner.
+ edit("  const user = await authenticate(m.accessToken);\n  const room = activeRooms.get(String(m.roomId || ''));", "  const user = await authenticate(m.accessToken);\n  if(ws.readyState!==WebSocket.OPEN)throw new Error('rejoin_socket_closed');\n  const room = activeRooms.get(String(m.roomId || ''));");
+ edit("  if (p) { clearTimeout(p.timer); room.pending.delete(user.id); }", "  if (p) { clearTimeout(p.timer); room.pending.delete(user.id); }\n  if(old&&old!==ws){old.roomId=null;if(old.readyState===WebSocket.OPEN){try{old.terminate();}catch{}}}");
+ edit("  const room = activeRooms.get(roomId); if (!room) return;\n  // 3.60.104:", "  const room = activeRooms.get(roomId); if (!room || room.clients.get(ws.userId)?.socket!==ws) return;\n  // 3.60.104:");
+ edit("  const room = ws.roomId ? activeRooms.get(ws.roomId) : null;", "  const room = ws.roomId ? activeRooms.get(ws.roomId) : null;\n  if(room&&room.clients.get(ws.userId)?.socket!==ws)throw new Error('stale_room_socket');");
  return {source,edits};
 }
 module.exports={wire};
