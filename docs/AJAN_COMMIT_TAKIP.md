@@ -65,6 +65,11 @@
 
 ## Oyun yamaları ve birleşik adaylar
 
+### dedb76b · M21 Altın Muhafız: hedef yoksa sahte kalkan kubbesi
+- **TEST BEKLİYOR** · Önceki turda yerel test edildi, M01’den başlayan yeni kök neden sırasına kadar tutuluyor · Ajan 3 · 2026-12-11T00:21:18Z · `dot/phase28-combat`.
+- [`dedb76b4d6e097f44e61a7605c6f955ad4e5c954`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/dedb76b4d6e097f44e61a7605c6f955ad4e5c954) · `qa/v317-full-audit/phase28-combat/m21-shield-grant-fx.py` · kaynak/geri dönüş `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`, aday `a666d972f48b4a4466e5f6d9dd10a1a28ce50a942847c2e607924e8a06f10b30`.
+- 740/800 Canvas 16 çift/32 koşu/1440 adım. Cast sırasında hedef ölünce stokta asıl kalkan oluşmuyor, genel atlas 26 yine çiziyordu: 100→0 sahte çizim. Geçerli ve tam HP’de gerçek kalkan 200→200; hedef/HP/mezar aynı. Kendi hedefi kaynak kontrolü, cihaz/ortak yok. Özel kanıt SHA-256 `cbd2cc7edc7251d075f2e284de9e377b1d1e53de038cc68bfdffb6e467573afd`.
+
 ### d64c7b5 · M20 Alev Bekçisi patlama merkezini koru
 - **ENTEGRASYONA HAZIR** · İzole çizim yaması · Ajan 3 · 2026-12-11T00:13:40Z · `dot/phase28-combat`.
 - [`d64c7b5e5389efc6ebf1a2282b73f9eca847ee40`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d64c7b5e5389efc6ebf1a2282b73f9eca847ee40) · `qa/v317-full-audit/phase28-combat/m20-ember-fixed-world.py`.
