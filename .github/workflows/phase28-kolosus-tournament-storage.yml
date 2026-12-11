@@ -1,0 +1,46 @@
+name: Phase 28 Kolosus tournament isolated storage
+on:
+  push:
+    branches: [qa/phase28-independent-integration]
+    paths:
+      - 'qa/v317-full-audit/integration-phase28/kolosus-tournament/**'
+      - '.github/workflows/phase28-kolosus-tournament-storage.yml'
+permissions:
+  contents: read
+jobs:
+  storage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: local-qa-only
+          POSTGRES_DB: tournament_qa
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d tournament_qa"
+          --health-interval 5s
+          --health-timeout 3s
+          --health-retries 10
+    env:
+      PGHOST: 127.0.0.1
+      PGUSER: postgres
+      PGPASSWORD: local-qa-only
+      PGDATABASE: tournament_qa
+    defaults:
+      run:
+        working-directory: qa/v317-full-audit/integration-phase28/kolosus-tournament
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Create disposable roles and schema
+        run: |
+          psql -X -v ON_ERROR_STOP=1 -c 'CREATE ROLE anon NOLOGIN; CREATE ROLE authenticated NOLOGIN; CREATE ROLE service_role NOLOGIN;'
+          psql -X -v ON_ERROR_STOP=1 -f persistence.sql
+      - name: Verify persistence and concurrent membership
+        run: python3 persistence.test.py
+      - name: Verify existing bracket
+        run: node --test bracket.test.cjs
