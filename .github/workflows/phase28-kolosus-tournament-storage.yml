@@ -38,7 +38,7 @@ jobs:
           persist-credentials: false
       - name: Create disposable roles and schema
         run: |
-          psql -X -v ON_ERROR_STOP=1 -c 'CREATE ROLE anon NOLOGIN; CREATE ROLE authenticated NOLOGIN; CREATE ROLE service_role NOLOGIN; CREATE ROLE afp_kt_verifier NOLOGIN; CREATE ROLE afp_kt_recovery NOLOGIN;'
+          psql -X -v ON_ERROR_STOP=1 -c 'CREATE ROLE anon NOLOGIN; CREATE ROLE authenticated NOLOGIN; CREATE ROLE service_role NOLOGIN; CREATE ROLE afp_kt_verifier NOLOGIN; CREATE ROLE afp_kt_recovery NOLOGIN; CREATE ROLE afp_kt_payout_writer NOLOGIN;'
           psql -X -v ON_ERROR_STOP=1 -f persistence.sql
           psql -X -v ON_ERROR_STOP=1 -f queue.sql
           psql -X -v ON_ERROR_STOP=1 -f verified-results.sql
@@ -52,8 +52,8 @@ jobs:
         run: |
           psql -X -v ON_ERROR_STOP=1 -f settlement-guard.sql
           psql -X -v ON_ERROR_STOP=1 -f verified-claim-guard.sql
-      - name: Verify one champion entitlement per independently settled final
-        run: psql -X -v ON_ERROR_STOP=1 -f champion-reward-outbox.sql -f champion-reward-outbox.test.sql
+      - name: Verify one champion entitlement and delivery per independently settled final
+        run: psql -X -v ON_ERROR_STOP=1 -f champion-reward-outbox.sql -f champion-reward-delivery.sql -f champion-reward-outbox.test.sql
       - name: Verify existing bracket
         run: node --test --test-concurrency=1 *.test.cjs
       - name: Install exact relay WebSocket dependency for isolated transport QA

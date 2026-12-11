@@ -6,7 +6,7 @@ DECLARE
  winner uuid:=gen_random_uuid(); loser uuid:=gen_random_uuid();
  finalists jsonb:=jsonb_build_array(winner,loser);
  entrants jsonb:=finalists||jsonb_build_array(gen_random_uuid(),gen_random_uuid());
- final_ref text:='qa-final:'||final;
+ final_ref text:='qa-final:'||final; reward_ref text:='kolosus:'||tournament;
  pending jsonb; ready jsonb; complete jsonb; receipt jsonb;
 BEGIN
  ready=jsonb_build_object('id',final,'round','final','slot',0,'players',finalists,
@@ -48,6 +48,35 @@ BEGIN
  IF receipt IS DISTINCT FROM jsonb_build_object('tournamentId',tournament,'finalMatchId',final,
    'account',winner,'rewardId','kolosus:'||tournament,'status','pending_policy')
  THEN RAISE EXCEPTION 'wrong outbox receipt'; END IF;
+ BEGIN
+   PERFORM public.afp_kt_candidate_confirm_champion_delivery(reward_ref,winner,'qa-wallet-1');
+   RAISE EXCEPTION 'relay confirmed champion delivery';
+ EXCEPTION WHEN insufficient_privilege THEN NULL;
+ END;
+ RESET ROLE;
+
+ SET LOCAL ROLE afp_kt_payout_writer;
+ BEGIN
+   PERFORM public.afp_kt_candidate_confirm_champion_delivery(reward_ref,loser,'qa-wallet-1');
+   RAISE EXCEPTION 'delivery accepted for wrong account';
+ EXCEPTION WHEN raise_exception THEN
+   IF SQLERRM<>'champion_entitlement_required' THEN RAISE; END IF;
+ END;
+ IF NOT public.afp_kt_candidate_confirm_champion_delivery(reward_ref,winner,'qa-wallet-1')
+ THEN RAISE EXCEPTION 'first delivery not recorded'; END IF;
+ IF public.afp_kt_candidate_confirm_champion_delivery(reward_ref,winner,'qa-wallet-1')
+ THEN RAISE EXCEPTION 'delivery recorded twice'; END IF;
+ BEGIN
+   PERFORM public.afp_kt_candidate_confirm_champion_delivery(reward_ref,winner,'qa-wallet-2');
+   RAISE EXCEPTION 'second receipt accepted';
+ EXCEPTION WHEN raise_exception THEN
+   IF SQLERRM<>'champion_delivery_conflict' THEN RAISE; END IF;
+ END;
+ RESET ROLE;
+
+ SET LOCAL ROLE service_role;
+ IF public.afp_kt_candidate_champion_reward(tournament)->>'status' IS DISTINCT FROM 'delivery_confirmed'
+ THEN RAISE EXCEPTION 'delivery confirmation missing'; END IF;
  RESET ROLE;
  SET LOCAL ROLE authenticated;
  BEGIN
