@@ -10,6 +10,8 @@
 
 ## Yeni P0 yayın sırası
 
+- **QA · Sefer201 / stok BOT kapsamı 36/59.** `423eeed` / `5cd2aed5…` 800×360, tek doğal zafer, 0 JS. Kırık Kuklacı sahaya çıktı; ölçülen gerçek çekiş/yeni zamanlayıcı yok; M53/M54/M58 aynı-nesne kabulü yok. 15 stok maçta 36 tür sahada, 34 normal hasar, 19 pozitif özel hasar, 35 çizim; 19 aynı maçta dört kayıt, 0 tam görsel kabul. Ürün değişmedi.
+
 - **QA · Stok BOT kapsamı 34/59; ilk gerçek doğuş izlemesi.** Aynı `423eeed` / `5cd2aed5…` üzerinde 14 tam stok BOT sonucu (sekiz önceki, üç portal hizası, 800 orta doğuş, 740 M55 Sancak, 740 Sefer21); 14 doğal zafer, 0 JS. Kümülatif 34 sahada, 32 normal hasar, 19 pozitif özel hasar, 33 çizim, 19 aynı maçta dört kayıt; 0 tam görsel kabul. Modern Sancak doğuş 800 orta 42,07 sn: 30 fiziksel doğuşun 30'unda istenen koridor uydu, 0 portal arkası, 29 aktörde 12 ayrı çizim çağrısı, 2 rakip orta portal ağzı. Bu çağrı sayımı açılış animasyonu/ekran görünürlüğü kabulü değil. M55 stok Sancak 47,35 sn ve Sefer21 34,90 sn bitti; hedef M55/M53/M58 sahaya çıkmadı, özel etki onayı yok. Oyun/canlı/Play değişmedi.
 
 - **QA · Portal V3.1 kontrollü Canvas A/B: görsel kabul yok.** `fca8c16d18c7f00415ea2fc219837cb11a7a1d851582aa931d4672ce3b4fcfe8`: 740/800 × iki takım × üç koridor, aynı slot7 tanığı ile 12 sabit dünya konumu ve HP; yerel Canvas çiziminde fark 6,95–7,00 px dikey, 0 yatay, 0 JS. A/B aynı sabit giriş: 800 dost alt ve 740 rakip üst örneklerinde siluetler hâlâ birbirini ve efektleri örtüyor; sayısal açılma görsel kabul değil. Gerçek saldırı/ayak/legacy-WebGL bağımsız açık; aday birleştirilmedi. Ana/canlı/Play yok.
