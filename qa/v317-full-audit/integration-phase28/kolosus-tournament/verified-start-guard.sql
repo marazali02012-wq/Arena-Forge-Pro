@@ -18,8 +18,8 @@ BEGIN
  SELECT count(*),count(DISTINCT seat) FILTER(WHERE seat IN(1,2)),
         coalesce(jsonb_agg(user_id::text ORDER BY seat),'[]'::jsonb)
  INTO total,seats,roster FROM public.afp_mode_match_players WHERE match_id=mid;
- IF total<>2 OR seats<>2 OR NOT (roster @> NEW.body->'players')
- OR NOT (NEW.body->'players' @> roster)
+ IF total<>2 OR seats<>2 OR NOT (roster @> (NEW.body->'players'))
+ OR NOT ((NEW.body->'players') @> roster)
  THEN RAISE EXCEPTION 'verified_started_roster_mismatch'; END IF;
  RETURN NEW;
 END $$;
