@@ -37,4 +37,17 @@ for(const kind of ['leave','closing','removed','replaced','missing','permission'
  else{a.equal(result.status,'aborted');a.equal(result.battleStarts,0);if(kind!=='dbfail'){a.equal(old.status,'started');a.equal(old.battleStarts,2);}if(kind==='leave')a.equal(result.abortWrites,1);}
  console.log(JSON.stringify({kind,old,result}));
 });
-for(const kind of ['success','permission','missing','dbfail'])test('ordinary Arena unchanged: '+kind,{timeout:3000},async()=>a.deepEqual(await run(before,kind,false),await run(next.source,kind,false)));
+for(const kind of ['leave','closing','removed','replaced','dbfail'])test('Arena aborts pending start: '+kind,{timeout:3000},async()=>{
+ const old=await run(before,kind,false),result=await run(next.source,kind,false);
+ if(kind!=='dbfail')a.equal(old.status,'started');
+ a.equal(result.status,'aborted');
+ a.equal(result.battleStarts,0);
+ if(kind==='leave')a.equal(result.abortWrites,1);
+});
+for(const kind of ['success','permission','missing'])test('Arena still starts: '+kind,{timeout:3000},async()=>{
+ const result=await run(next.source,kind,false);
+ a.equal(result.status,'started');
+ a.equal(result.battleStarts,2);
+ a.equal(result.recordId,kind==='success'?'db':null);
+ a.equal(result.startAt,kind==='missing'?4500:13500);
+});

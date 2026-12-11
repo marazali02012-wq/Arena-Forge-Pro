@@ -87,23 +87,18 @@ const queueExpiry = setInterval(() => {`);
  edit("      room.recordId = null; // Degrade to unranked; rewardDecision checks recordId.", "      if(room.tournamentId)throw new Error('tournament_start_persist_failed');\n      room.recordId = null; // Degrade to unranked; rewardDecision checks recordId.");
  edit("      const startAt = Date.now() + 3500;", "      let startAt = Date.now() + 3500;");
  edit("      catch (error) { room.status = 'aborted'; for (const peer of room.sockets) send(peer, 'server_error', { code: 'START_PERSIST_FAILED', message: error.message }); return; }", `      catch (error) {
-        if(room.tournamentId){
-          if(room.status==='ready')markRoomAborted(room,'tournament_start_failed');
-          else if(room.status==='aborted')dbUpdate(room,{status:'aborted'},'tournament start reconciliation');
-        }else room.status='aborted';
+        if(room.status==='ready')markRoomAborted(room,'battle_start_failed');
+        else if(room.status==='aborted')dbUpdate(room,{status:'aborted'},'battle start reconciliation');
         for (const peer of room.sockets) send(peer, 'server_error', { code: 'START_PERSIST_FAILED', message: error.message }); return;
       }
-      if(room.tournamentId){
-        // Awaiting persistence allows a close/leave callback to abort this room.
-        // Never resurrect it or emit battle_start to a disconnected pair.
-        if(room.status!=='ready'||activeRooms.get(room.id)!==room||!room.recordId||room.clients.size!==2||
-          room.sockets.length!==2||room.sockets.some(peer=>peer.readyState!==WebSocket.OPEN||room.clients.get(peer.userId)?.socket!==peer)){
-          if(room.status==='ready')markRoomAborted(room,'tournament_start_cancelled');
-          else if(room.status==='aborted')dbUpdate(room,{status:'aborted'},'tournament start reconciliation');
-          return;
-        }
-        startAt=Date.now()+3500;
-      }`);
+      // The database await can overlap a close callback in every battle mode.
+      if(room.status!=='ready'||activeRooms.get(room.id)!==room||(room.tournamentId&&!room.recordId)||room.clients.size!==2||
+        room.sockets.length!==2||room.sockets.some(peer=>peer.readyState!==WebSocket.OPEN||room.clients.get(peer.userId)?.socket!==peer)){
+        if(room.status==='ready')markRoomAborted(room,'battle_start_cancelled');
+        else if(room.status==='aborted')dbUpdate(room,{status:'aborted'},'battle start reconciliation');
+        return;
+      }
+      startAt=Date.now()+3500;`);
  // Rejoin must not install an already closed socket or accept an old owner.
  edit("  const user = await authenticate(m.accessToken);\n  const room = activeRooms.get(String(m.roomId || ''));", "  const user = await authenticate(m.accessToken);\n  if(ws.readyState!==WebSocket.OPEN)throw new Error('rejoin_socket_closed');\n  const room = activeRooms.get(String(m.roomId || ''));");
  edit("  if (p) { clearTimeout(p.timer); room.pending.delete(user.id); }", "  if (p) { clearTimeout(p.timer); room.pending.delete(user.id); }\n  if(old&&old!==ws){old.roomId=null;if(old.readyState===WebSocket.OPEN){try{old.terminate();}catch{}}}");
@@ -155,7 +150,9 @@ const queueExpiry = setInterval(() => {`);
     return;
   }`);
  // Repeated concessions are not new gameplay actions and must not fill the queue.
- edit("    if (actionType === 'concede' && !room.concedeFrom) room.concedeFrom = own.seat;", "    if(actionType==='concede'&&room.concedeFrom)return;\n    if (actionType === 'concede' && !room.concedeFrom) room.concedeFrom = own.seat;");
+ edit("    if (actionType === 'concede' && !room.concedeFrom) room.concedeFrom = own.seat;", `    if(room.finalSnapshotSeq){send(ws,'action_rejected',{roomId:room.id,code:'battle_finalized'});return;}
+    if(actionType==='concede'&&room.concedeFrom)return;
+    if (actionType === 'concede' && !room.concedeFrom) room.concedeFrom = own.seat;`);
  // A disputed terminal result must be retrievable during the existing TTL.
  edit("  room.finishedUntil = outcome.kind === 'consensus' ? endedAt + FINISHED_ROOM_TTL_MS : 0;", "  room.finishedUntil = outcome.kind === 'consensus'||outcome.reason==='rejoin_action_overflow' ? endedAt + FINISHED_ROOM_TTL_MS : 0;");
  // Lost mutation reply: read the existing receipt, never repeat the payout.

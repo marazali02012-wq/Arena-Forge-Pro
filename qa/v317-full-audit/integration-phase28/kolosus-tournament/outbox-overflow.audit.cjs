@@ -4,8 +4,9 @@ function need(x,m){if(!x)throw Error(m);}
 function block(s,a,b){const i=s.indexOf(a),j=s.indexOf(b,i+1);need(i>=0&&j>i,'extract '+a);return s.slice(i,j);}
 function undo(s,e){for(const [a,b] of [...e].reverse()){need(s.split(b).length===2,'reverse');s=s.replace(b,a);}return s;}
 async function audit(original,wire,objective){
- const full=wire(original);need(full.edits.length===40,'unexpected edit count');
- const after=full.source,before=undo(after,full.edits.slice(37));new Function(after);need(undo(after,full.edits)===original,'exact reverse');
+ const full=wire(original);need(full.edits.length>=40,'unexpected edit count');
+ const after=undo(full.source,full.edits.slice(40)),before=undo(after,full.edits.slice(37,40));
+ new Function(full.source);need(undo(full.source,full.edits)===original,'exact reverse');
  function fixture(src,mode){
   const log=[],outcomes=[],ws1={userId:'u1',roomId:'r',readyState:1,terminate(){this.readyState=3;}},ws2={userId:'u2',roomId:null,readyState:3,terminate(){this.readyState=3;}};
   const p={timer:{},outbox:[],since:1000};
@@ -19,17 +20,23 @@ async function audit(original,wire,objective){
  }
  async function run(src,mode,k){
   const f=fixture(src,mode);let err=null;
-  if(k==='repeated_concede'){for(let i=0;i<305;i++)await f.action('concede');}
+  if(k==='after_final'){
+   f.room.finalSnapshotSeq=1;
+   await f.action();
+   await f.action('concede');
+  }
+  else if(k==='repeated_concede'){for(let i=0;i<305;i++)await f.action('concede');}
   else {const count=k==='overflow'?301:k==='exact_limit'?300:3;for(let i=0;i<count;i++)await f.action();}
   const count=f.p.outbox.length,seq=f.room.actionSeq,status=f.room.status;
   try{await f.rejoin();}catch(e){err=e.message;}
-  return {count,seq,status,err,verdict:f.outcomes[0]||null,verdictCount:f.outcomes.length,replayed:f.log.filter(x=>x.uid==='u2'&&x.type==='battle_action').map(x=>x.payload.seq),verdictDelivered:f.log.some(x=>x.uid==='u2'&&x.type==='verdict')};
+  return {count,seq,status,err,verdict:f.outcomes[0]||null,verdictCount:f.outcomes.length,replayed:f.log.filter(x=>x.uid==='u2'&&x.type==='battle_action').map(x=>x.payload.seq),verdictDelivered:f.log.some(x=>x.uid==='u2'&&x.type==='verdict'),rejected:f.log.filter(x=>x.type==='action_rejected').map(x=>x.payload.code),conceded:f.room.concedeFrom};
  }
  const checks=[];
- for(const mode of ['arena','colossus'])for(const k of ['normal','exact_limit','overflow','repeated_concede']){
+ for(const mode of ['arena','colossus'])for(const k of ['normal','exact_limit','overflow','repeated_concede','after_final']){
   const a=await run(before,mode,k),z=await run(after,mode,k);
   if(k==='overflow'){need(a.status==='started'&&a.replayed.length===300&&a.seq===301,'RED overflow');need(z.status==='finished'&&z.verdictCount===1&&z.verdict.kind==='disputed'&&z.verdict.reason==='rejoin_action_overflow'&&z.replayed.length===0&&z.verdictDelivered&&!z.err,'overflow handling');}
   else if(k==='repeated_concede'){need(a.seq===305&&a.count===300,'RED repeat');need(z.seq===1&&z.count===1&&z.replayed.length===1&&z.status==='started'&&z.verdictCount===0,'repeat gate');}
+  else if(k==='after_final'){need(a.seq===2&&a.replayed.length===2,'RED actions after final');need(z.seq===0&&z.count===0&&z.replayed.length===0&&z.conceded===0&&z.rejected.length===2&&z.rejected.every(x=>x==='battle_finalized'),'final action gate');}
   else need(JSON.stringify(a)===JSON.stringify(z)&&z.replayed.length===z.count&&z.replayed.every((x,i)=>x===i+1),'normal ordering');
   checks.push({mode,case:k,old:{status:a.status,seq:a.seq,replayed:a.replayed.length},new:{status:z.status,seq:z.seq,replayed:z.replayed.length,verdict:z.verdict,verdictDelivered:z.verdictDelivered}});
  }
