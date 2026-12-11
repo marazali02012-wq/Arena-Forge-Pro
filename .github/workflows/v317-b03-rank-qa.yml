@@ -6,8 +6,7 @@ on:
       - 'qa/v317-full-audit/b03-rank-cache/test-sql.py'
       - '.github/workflows/v317-b03-rank-qa.yml'
       - 'sunucu/01_kupa_otorite.sql'
-      - 'sunucu/*rank*.sql'
-      - 'sunucu/*siralama*.sql'
+      - 'sunucu/supabase/v309_trophy_leaderboard.sql'
 permissions:
   contents: read
 jobs:
