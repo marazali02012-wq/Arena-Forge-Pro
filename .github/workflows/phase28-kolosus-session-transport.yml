@@ -1,0 +1,28 @@
+name: Phase 28 four-seat session transport
+on:
+  push:
+    branches: [qa/phase28-independent-integration]
+    paths:
+      - 'qa/v317-full-audit/integration-phase28/colossus-room.cjs'
+      - 'qa/v317-full-audit/integration-phase28/colossus-adapter.cjs'
+      - 'qa/v317-full-audit/integration-phase28/colossus-session.cjs'
+      - 'qa/v317-full-audit/integration-phase28/colossus-reconnect.test.cjs'
+      - 'qa/v317-full-audit/integration-phase28/colossus-session-reconnect.test.cjs'
+      - '.github/workflows/phase28-kolosus-session-transport.yml'
+permissions:
+  contents: read
+jobs:
+  reconnect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    defaults:
+      run:
+        working-directory: qa/v317-full-audit/integration-phase28
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify room, adapter and session reconnect (no assets or services)
+        run: |
+          node --check colossus-session.cjs
+          node --test colossus-room.test.cjs colossus-reconnect.test.cjs colossus-session-reconnect.test.cjs
