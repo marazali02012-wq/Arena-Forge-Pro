@@ -47,14 +47,12 @@ jobs:
           psql -X -v ON_ERROR_STOP=1 -f sunucu/01_kupa_otorite.sql
       - name: Build and test atomic settlement candidate
         run: |
-          python3 qa/v317-full-audit/b02-trophy-atomic/build.py sunucu/01_kupa_otorite.sql /tmp/b02-settle.sql
-          python3 qa/v317-full-audit/b02-trophy-atomic/test.py /tmp/b02-settle.sql
+          python3 qa/v317-full-audit/b02-trophy-atomic/test.py
       - name: Save test results
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: b02-postgres-qa
           path: |
-            before.json
             after.json
           if-no-files-found: warn

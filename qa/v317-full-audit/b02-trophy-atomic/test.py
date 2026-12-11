@@ -72,6 +72,10 @@ def run(label):
     print(label, sum(v['pass'] for v in results.values()), '/',len(results),flush=True)
     return results
 if __name__=='__main__':
+    if len(sys.argv) == 1:
+        integrated = run('after')
+        assert all(case['pass'] for case in integrated.values()), [k for k,v in integrated.items() if not v['pass']]
+        sys.exit(0)
     before=run('before')
     patch=Path(sys.argv[1]).resolve()
     subprocess.run(PSQL+['-f',str(patch)],check=True,timeout=30)

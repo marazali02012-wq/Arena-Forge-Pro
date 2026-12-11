@@ -48,8 +48,6 @@ jobs:
           psql -X -v ON_ERROR_STOP=1 -f sunucu/01_kupa_otorite.sql
       - name: Apply tested B02 settlement candidate and test existing ranking migration
         run: |
-          python3 qa/v317-full-audit/b02-trophy-atomic/build.py sunucu/01_kupa_otorite.sql /tmp/b02-settle.sql
-          psql -X -v ON_ERROR_STOP=1 -f /tmp/b02-settle.sql
           python3 qa/v317-full-audit/b03-rank-cache/test-sql.py
       - name: Save evidence
         if: always()
