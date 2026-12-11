@@ -43,4 +43,4 @@ jobs:
       - name: Verify persistence and concurrent membership
         run: python3 persistence.test.py
       - name: Verify existing bracket
-        run: node --test bracket.test.cjs
+        run: node --test *.test.cjs
