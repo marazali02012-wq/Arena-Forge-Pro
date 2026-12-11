@@ -3,9 +3,9 @@
 function need(ok,why){if(!ok)throw Error(why);}
 function block(src,a,b){const i=src.indexOf(a),j=src.indexOf(b,i+1);need(i>=0&&j>i,'extract '+a);return src.slice(i,j);}
 function undo(src,edits){for(const [a,b] of [...edits].reverse()){need(src.split(b).length===2,'reverse anchor');src=src.replace(b,a);}return src;}
-async function audit(original,wire){
+async function audit(original,wire,latest=false){
  const result=wire(original);need(result.edits.length>=31,'missing edits');
- const after=undo(result.source,result.edits.slice(31)),before=undo(after,result.edits.slice(27,31));
+ const pinned=undo(result.source,result.edits.slice(31)),before=undo(pinned,result.edits.slice(27,31)),after=latest?result.source:pinned;
  new Function(after);need(undo(result.source,result.edits)===original,'exact reverse');
  async function run(src,kind,mode){
   const log=[],old={userId:'u1',roomId:'r',readyState:kind==='finished_replace'?2:3,terminate(){this.readyState=3;log.push('old_terminated');}},peer={userId:'u2',roomId:'r',readyState:1},replacement={readyState:1,terminate(){this.readyState=3;}};
