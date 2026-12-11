@@ -4,6 +4,7 @@
 
 | Yama | Doğrulanmış commit | Kalan koşul |
 |---|---|---|
+| M16 İskelet Savaşçı: Son Kemik gerçek hasar işareti | [7f1b879](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7f1b8794eb39e22d7b9c104b39245d800b9fe152) | Birleşik aday, doğal maç ve Android |
 | M10 Kızıl Düellocu: boşa çıkan hamlede sahte temas | [c83d155](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c83d15551407ba21dbe2e71b6feed1c15160e813) | Birleşik aday ve doğal maç |
 | M03 Orman Okçusu: yedek çizimde ok gerçek yaydan çıkar | [1aacbe5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1aacbe520b6a9fa374070d348f02ba9b3550e62d) | Birleşik aday, eski gerçek Android/WebView |
 | M07 Toprak Yarıcı: rakipte yanlış yeraltı izi | [d1a2eb5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d1a2eb569d4b7f2098a7fe5b3550532861c43a91) | Birleşik aday, doğal maç, fiziksel Android |
@@ -59,6 +60,12 @@
 **Görev devri:** 1, 2, 3 ve 6 numaralı işlerin eski ajan oturumu yeni oturumda görünmedi; yeni ajanlar önceki dalı ve aynı kanıtı devraldı. 4 ve 5 mevcut görevde kaldı. Kayıt dalı dışında birleştirme yapılmadı.
 
 ## Oyun yamaları ve birleşik adaylar
+
+### 7f1b879 · M16 İskelet Savaşçı: Son Kemik temas işareti
+- **ENTEGRASYONA HAZIR** · İzole görsel yama · Ajan 3 · 2026-12-11T00:01:42Z · `dot/phase28-combat`.
+- [`7f1b8794eb39e22d7b9c104b39245d800b9fe152`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7f1b8794eb39e22d7b9c104b39245d800b9fe152) · `qa/v317-full-audit/phase28-combat/m16-son-kemik-cue.py`.
+- Kaynak/geri dönüş `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday `9ef78f98de8386d32d78c002f6749ad827f83897ab30c5352925147c6d12c986`.
+- 740/800 gerçek kontrollü Canvas 20 eş çift/40 koşu/2280 adım. Sekiz gerçek −2 isabette eski yönlü işaret, 72 çizim; 12 koruma/hedef yok çiftinde çizim yok. Mezar, asıl hasar, yön ve kayıt değişmedi. Özel kanıt ZIP SHA-256 `fedc8b8024261e57a93ec33ff964541ed39ca6bc8add9269e221c24146347fe9`. Birleşik aday, doğal maç ve fiziksel test ayrı.
 
 ### c83d155 · M10 Kızıl Düellocu: doğrulanmış temas efekti
 - **ENTEGRASYONA HAZIR** · İzole çizim yaması · Ajan 4 · 2026-12-11T00:00:02Z · `dot/phase28-systems`.
