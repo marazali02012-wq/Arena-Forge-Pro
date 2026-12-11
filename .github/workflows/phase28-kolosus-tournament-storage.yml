@@ -58,3 +58,8 @@ jobs:
         run: npm install --no-audit --no-fund --no-save --ignore-scripts --omit=optional --no-package-lock --prefix "$RUNNER_TEMP/afp-kt-ws" ws@8.23.0
       - name: Exercise real loopback HTTP and WebSocket tournament transport
         run: NODE_PATH="$RUNNER_TEMP/afp-kt-ws/node_modules" node --test transport.audit.cjs
+      - name: Test persisted start guard against disposable match tables
+        run: |
+          psql -X -v ON_ERROR_STOP=1 -f mode-start.fixture.sql
+          psql -X -v ON_ERROR_STOP=1 -f verified-start-guard.sql
+          node --test --test-concurrency=1 verified-start.audit.cjs
