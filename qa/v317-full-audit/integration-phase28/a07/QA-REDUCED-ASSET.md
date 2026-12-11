@@ -1,0 +1,8 @@
+# A07 Buz Elementali — motor QA, tam doku kabulü açık
+
+- Girdi A06 SHA256 `ece3ef4fa0db99acdabedaf658628ec53b1607a53584c741fb023d27687ea604`; ayrı A07 aday SHA256 `7e56c43e68cd26dbf6b3a924a22e7594099a706eff7a0eb56e4e50da44f803dd`. Yeniden üretim ve geri dönüş bayt düzeyinde eş. 20 kare atlas, 32/32 sentetik çizici testi.
+- Tam kaynak Chromium denemesi kaynak/bellek sınırında tamamlanmadı. İki izole test HTML'sinde aynı 713 görüntü URI'si aynı boyutlu nötr PNG ile değiştirildi. A07 atlası korundu. Motor kodu üzerinde başka değişiklik yok (test gözlem kancası hariç). Bu tam dokulu exact savaş doğrulaması değildir.
+- 740 dost üst koridor özel saldırı 32/32; üç hedef 15+10+10 HP, yavaşlatma/kökleme ve doğrulanmış kare 14. 800 rakip orta koridor yürüyüş/normal 175/175, 25+25 HP ve kare 10. Alt koridor portal ölüm/mezar 66/66. Toplam 273/273 mekanik iz eş, JS/motor hatası 0. Görsel konum ve yeni çizici durumları mekanik eşlik karşılaştırmasının dışında.
+- Hafif test HTML'sinde kontrollü başlangıç eli ve geçerli otomatik kart komutlarıyla tam bot maçı 60,1 oyun saniyesinde zafer; 9 komut, 1 A07 oynandı; 344 A07 çizim kaydı, idle/walk/normal/special/hurt durumları; JS/motor hatası 0. Fiziksel Android, WebGL ve canlı PvP yok.
+- Özel Drive Faz 28 / 04: `A07_Motor_Gecis_QA.zip` (3.041.690 bayt), SHA256 `8502608d23d7026e8b61e94b6dbdfb31c0aaac98d5d935812560d55eb7edb0aa`, Drive metadata eşleşti. Paket atlas, manifest, kurucu, test kodları, izler, test ekranları içerir.
+- Nihai kabul açık: tam dokulu exact aday testi. 8,5/10 yeterlilik eşiği geçerli; yeni çizim döngüsü yok. A01–A06, mevcut kurucu, üretim HTML ve yayın değiştirilmedi. Bu commit yalnız QA kaydıdır.
