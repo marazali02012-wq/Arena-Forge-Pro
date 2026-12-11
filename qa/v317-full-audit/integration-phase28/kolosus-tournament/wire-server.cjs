@@ -1,0 +1,52 @@
+'use strict';
+// Local/private QA builder only. Does not contain or publish the source server.
+function wire(source){
+ const edits=[];
+ function edit(from,to){if(source.split(from).length!==2)throw Error('anchor_mismatch:'+from.slice(0,100));source=source.replace(from,to);edits.push([from,to]);}
+ edit("const joiningUsers = new Set();",`const joiningUsers = new Set();
+// Isolated, default-off Kolosus routing; no payout or trusted result promotion.
+const KT_ENABLED = process.env.AFP_KOLOSUS_TOURNAMENT_QA === '1';
+const ktRouting = KT_ENABLED ? require('./kolosus-tournament/room-routing.cjs').createRouting({
+  store: require('./kolosus-tournament/binding.cjs').createStore(adminClient),
+  isOpen: ws => ws.readyState === WebSocket.OPEN,
+  isBusy: uid => [...waitingQueues.values()].some(q=>q.some(e=>e.user.id===uid)) ||
+    [...activeRooms.values()].some(r=>!['finished','aborted'].includes(r.status)&&r.clients.has(uid)),
+  openRoom: x => createMatchedRoom('colossus',x.players,x),
+  notify: (ws,type,payload) => send(ws,type,payload),
+  ttlMs: QUEUE_TTL_MS
+}) : null;`);
+ edit("async function createMatchedRoom(modeId, players) {\n  const roomId = crypto.randomUUID();",`async function createMatchedRoom(modeId, players, tournament = null) {
+  const roomId = tournament ? tournament.matchId : crypto.randomUUID();
+  if(tournament && (!KT_ENABLED || modeId!=='colossus' || players.length!==2 ||
+    activeRooms.has(roomId) || players.some(p=>p.user.isGuest || p.ws.readyState!==WebSocket.OPEN))) throw new Error('tournament_room_unavailable');`);
+ edit("  const recordId = await persistRoom(modeId, roomId, players);\n  const room = {",`  const recordId = await persistRoom(modeId, roomId, players);
+  if(tournament && (!recordId || players.some(p=>p.ws.readyState!==WebSocket.OPEN))){
+    if(recordId) await adminClient.from('afp_mode_matches').update({status:'aborted'}).eq('id',recordId);
+    throw new Error('tournament_room_persistence_or_socket_failed');
+  }
+  const room = {
+    ...(tournament ? {tournamentId:tournament.tournamentId,tournamentRound:tournament.round}:{}),`);
+ edit("  activeRooms.set(roomId, room);\n}\nasync function joinQueue", "  activeRooms.set(roomId, room);\n  return room;\n}\nasync function joinQueue");
+ edit("  if (!BATTLE_MODES.has(modeId)) throw new Error('online_battle_not_supported_for_mode');",`  const ktRequested = KT_ENABLED && modeId==='colossus' && typeof hello.tournamentMatchId==='string' && hello.tournamentMatchId.length>0;
+  if (!BATTLE_MODES.has(modeId) && !ktRequested) throw new Error('online_battle_not_supported_for_mode');`);
+ edit("    if (alreadyQueued || alreadyInRoom) throw new Error('account_already_in_queue_or_match');",`    if (alreadyQueued || alreadyInRoom || ktRouting?.hasAccount(user.id)) throw new Error('account_already_in_queue_or_match');
+    if(ktRequested){
+      if(user.isGuest) throw new Error('authenticated_account_required');
+      if(ws.readyState!==WebSocket.OPEN) throw new Error('socket_closed_before_queue');
+      ws.userId=user.id;ws.modeId=modeId;ws.buildId=hello.buildId;ws.partySize=2;ws.isAlive=true;ws.canRejoin=hello.rejoin===1;
+      try{
+        const state=await ktRouting.join(user,ws,hello.tournamentMatchId);
+        if(state.status==='waiting')send(ws,'queue_waiting',{modeId,queueSize:1,partySize:2,distinctUsers:1,queueTimeoutMs:QUEUE_TTL_MS});
+      }catch(error){if(!ws.roomId){ws.userId=null;ws.modeId=null;}throw error;}
+      return;
+    }`);
+ edit("    if (!BATTLE_MODES.has(room.modeId)) throw new Error('online_battle_not_supported_for_mode');",`    if (!BATTLE_MODES.has(room.modeId) && !(KT_ENABLED && room.modeId==='colossus' && room.tournamentId)) throw new Error('online_battle_not_supported_for_mode');`);
+ edit("  if (room.isGuest) return none('unranked_guest');","  if (room.tournamentId) return none('tournament_rewards_pending');\n  if (room.isGuest) return none('unranked_guest');");
+ edit("if (message.type === 'cancel_queue') { removeFromQueue(ws);","if (message.type === 'cancel_queue') { ktRouting?.cancel(ws); removeFromQueue(ws);");
+ edit("if (message.type === 'leave') { send(ws, 'left_room'","if (message.type === 'leave') { ktRouting?.cancel(ws); send(ws, 'left_room'");
+ edit("if (helloTimeout) clearTimeout(helloTimeout); removeFromQueue(ws); removeFromRoom(ws);","if (helloTimeout) clearTimeout(helloTimeout); ktRouting?.cancel(ws); removeFromQueue(ws); removeFromRoom(ws);");
+ edit("const queueExpiry = setInterval(() => {\n  const now = Date.now();","const queueExpiry = setInterval(() => {\n  ktRouting?.expire();\n  const now = Date.now();");
+ return {source,edits};
+}
+module.exports={wire};
+if(require.main===module){const fs=require('node:fs'),crypto=require('node:crypto');const bytes=fs.readFileSync(process.argv[2]);const blob=crypto.createHash('sha1').update('blob '+bytes.length+'\0').update(bytes).digest('hex');if(blob!=='324d891a17a559e8013bcda0c88279010cd46fa1')throw Error('wrong_private_server_source');const original=bytes.toString('utf8');const result=wire(original);let back=result.source;for(const [from,to] of [...result.edits].reverse()){if(back.split(to).length!==2)throw Error('reverse anchor');back=back.replace(to,from)}if(back!==original)throw Error('reverse mismatch');new Function(result.source);fs.writeFileSync(process.argv[3],result.source,{flag:'wx'});console.log('exact reverse and syntax PASS',result.edits.length);}
