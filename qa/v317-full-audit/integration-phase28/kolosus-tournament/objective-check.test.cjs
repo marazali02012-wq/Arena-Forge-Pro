@@ -1,0 +1,12 @@
+'use strict';
+const {test}=require('node:test'),a=require('node:assert/strict'),{observe,terminal}=require('./objective-check.cjs');
+const st=(elapsed,ally,enemy,pulse=0,extra={})=>({elapsed,colossus:{hp:1000,maxHp:1000,control:0,owner:null,x:.5,score:{ally,enemy},pulse,phase:1,...extra}});
+const room=(s)=>{let r={finalSnapshotSeq:9};a.equal(observe(r,s),null);return r};
+test('normal score gains, crystal bonus, lost intermediate snapshots allowed',()=>{const r=room(st(0,0,0));a.equal(observe(r,st(5,5.75,0,1)),null);a.equal(observe(r,st(20,48,0,2)),null);});
+test('unexplained score jump, backward time, decreasing score/pulse rejected',()=>{for(const v of [st(6,60,0,1),st(4,5.75,0,1),st(6,1,0,1),st(6,5.75,0,0)]){const r=room(st(5,5.75,0,1));a.ok(observe(r,v));a.equal(r.ktObjective.elapsed,5);}});
+test('objective terminal requires final frozen snapshot',()=>{a.equal(terminal({},1,'objective'),'colossus_final_missing');let r=room(st(100,100,20));delete r.finalSnapshotSeq;a.equal(terminal(r,1,'objective'),'colossus_final_missing');});
+test('100 points winner both seats, contradictory winner and draw rejected',()=>{for(const [s,w] of [[st(100,100,20),1],[st(100,20,100),2],[st(100,100,100),1]]){const r=room(s);a.equal(terminal(r,w,'objective'),null);for(const bad of [0,1,2].filter(n=>n!==w))a.equal(terminal(r,bad,'objective'),'colossus_score_winner_mismatch');}});
+test('timeout compares raw fractional scores, draw only exact equality',()=>{for(const [x,y,w] of [[49.1,49.2,2],[49.2,49.1,1],[49.1,49.1,0]]){const r=room(st(180,x,y));a.equal(terminal(r,w,'objective'),null);for(const bad of [0,1,2].filter(n=>n!==w))a.ok(terminal(r,bad,'objective'));}});
+test('early finish and portal result denied',()=>{const r=room(st(80,30,20));a.equal(terminal(r,1,'objective'),'colossus_early_finish');a.equal(terminal(r,1,'portal'),'colossus_invalid_reason');});
+test('concede must be server-observed; no draw or conceding side wins',()=>{a.equal(terminal({concedeFrom:2},1,'opponent-concede'),null);for(const w of [0,2])a.ok(terminal({concedeFrom:2},w,'concede'));a.ok(terminal({},1,'concede'));});
+test('invalid or missing snapshot fields fail closed',()=>{for(const v of [{},st(10,101,0),st(10,-1,0),st(10,0,0,-1),st(10,0,0,0,{maxHp:900}),st(10,0,0,0,{owner:'x'}),st(10,0,0,0,{x:NaN}),st(10,'0',0)])a.equal(observe({},v),'colossus_invalid_snapshot');});
