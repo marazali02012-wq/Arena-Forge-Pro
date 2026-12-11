@@ -67,3 +67,8 @@ jobs:
         run: |
           psql -X -v ON_ERROR_STOP=1 -f journal-storage.sql
           node --test --test-concurrency=1 journal-storage.audit.cjs
+      - name: Verify immutable pre-start authority profiles
+        run: |
+          psql -X -v ON_ERROR_STOP=1 -f server-profile.fixture.sql
+          psql -X -v ON_ERROR_STOP=1 -f start-profile-snapshot.sql
+          node --test --test-concurrency=1 start-profile-snapshot.audit.cjs
