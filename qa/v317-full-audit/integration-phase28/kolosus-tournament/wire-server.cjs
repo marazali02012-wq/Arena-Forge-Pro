@@ -174,6 +174,50 @@ const queueExpiry = setInterval(() => {`);
         }catch{/* unavailable receipt: preserve the original failure */}
         return settlement;
       })(),`);
+ // After the original settlement deadline, notify only with a read-only
+ // duplicate receipt. The client's pending verdict keeps its existing wait.
+ edit("function sendFinalVerdict(room, peer) {", `async function readLateTrophyReceipt(room,winnerSeat){
+  const draw=winnerSeat===0,winner=room.seats[draw?1:winnerSeat],loser=room.seats[draw?2:otherSeat(winnerSeat)];
+  if(!winner||!loser||winner===loser)return null;
+  // Two bounded attempts, no mutation, no infinite timer or retry.
+  for(let attempt=0;attempt<2;attempt++){
+    if(attempt)await new Promise(resolve=>setTimeout(resolve,750));
+    if(activeRooms.get(room.id)!==room||room.status!=='finished'||Date.now()>=room.finishedUntil)return null;
+    let timer,data=null;
+    try{
+      const reply=await Promise.race([
+        adminClient.rpc('afp_trophy_candidate_read_receipt',{p_match_id:room.id,p_winner:winner,p_loser:loser,p_draw:draw}),
+        new Promise(resolve=>{timer=setTimeout(()=>resolve(null),1000);})
+      ]);
+      if(reply&&!reply.error)data=reply.data;
+    }catch{}finally{if(timer)clearTimeout(timer);}
+    const valid=(entry,id)=>entry?.user_id===id&&Number.isInteger(entry.after)&&entry.after>=0&&entry.after<=20000&&Number.isInteger(entry.delta);
+    if(data?.ok===true&&data.applied===false&&data.duplicate===true&&valid(data.winner,winner)&&valid(data.loser,loser)&&
+      (draw?(data.winner.delta===0&&data.loser.delta===0):(data.winner.delta>=0&&data.loser.delta<=0)))return data;
+  }
+  return null;
+}
+function sendFinalVerdict(room, peer) {`);
+ edit("  const rewardBlock = decision.block ||", "  const lateReceiptPending=eligible&&TROPHY_AUTHORITY_ENABLED&&settlement?.reason==='settle_unavailable';\n  const rewardBlock = decision.block ||");
+ edit("endedAt, trophyPending: !!trophy, ...(trophy ? { trophy } : {})", "endedAt, trophyPending: !!trophy||lateReceiptPending, ...(trophy ? { trophy } : {})");
+ edit("  for (const peer of room.sockets) sendFinalVerdict(room, peer);\n}", `  for (const peer of room.sockets) sendFinalVerdict(room, peer);
+  if(lateReceiptPending){
+    const receipt=await readLateTrophyReceipt(room,winnerSeat);
+    if(!receipt||activeRooms.get(room.id)!==room||room.status!=='finished'||Date.now()>=room.finishedUntil)return;
+    for(const seat of [1,2]){
+      const entry=seat===(winnerSeat||1)?receipt.winner:receipt.loser;
+      const frame=room.verdict?.[seat];
+      if(!frame||frame.type!=='battle_result'||frame.payload.rewardsEnabled!==false||frame.payload.trophy)continue;
+      const trophy={roomId:room.id,matchId:room.id,authoritative:true,ok:true,applied:false,duplicate:true,delta:entry.delta,after:entry.after};
+      frame.payload.trophy=trophy;
+      frame.payload.rewardBlock=null;
+      const peer=room.clients.get(room.seats[seat])?.socket;
+      if(peer)send(peer,'trophy_update',trophy);
+    }
+    // Persisted result keeps the original settlement timeout classification.
+    // Ledger remains the authoritative record; never issue a second payout.
+  }
+}`);
  return {source,edits};
 }
 module.exports={wire};
