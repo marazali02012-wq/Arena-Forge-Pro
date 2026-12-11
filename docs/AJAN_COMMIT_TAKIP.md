@@ -4,6 +4,7 @@
 
 | Yama | Doğrulanmış commit | Kalan koşul |
 |---|---|---|
+| M20 Alev Bekçisi: patlama yakındaki askere kaymasın | [d64c7b5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d64c7b5e5389efc6ebf1a2282b73f9eca847ee40) | Birleşik aday, doğal maç ve Android |
 | M18 Buz Şövalyesi: temas olmadığında sahte buz | [30458af](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/30458af59da6045217ab91ed69ca8b7985ca3990) | Birleşik aday, fiziksel Android |
 | M16 İskelet Savaşçı: Son Kemik gerçek hasar işareti | [7f1b879](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7f1b8794eb39e22d7b9c104b39245d800b9fe152) | Birleşik aday, doğal maç ve Android |
 | M10 Kızıl Düellocu: boşa çıkan hamlede sahte temas | [c83d155](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c83d15551407ba21dbe2e71b6feed1c15160e813) | Birleşik aday ve doğal maç |
@@ -63,6 +64,12 @@
 **Görev devri:** 1, 2, 3 ve 6 numaralı işlerin eski ajan oturumu yeni oturumda görünmedi; yeni ajanlar önceki dalı ve aynı kanıtı devraldı. 4 ve 5 mevcut görevde kaldı. Kayıt dalı dışında birleştirme yapılmadı.
 
 ## Oyun yamaları ve birleşik adaylar
+
+### d64c7b5 · M20 Alev Bekçisi patlama merkezini koru
+- **ENTEGRASYONA HAZIR** · İzole çizim yaması · Ajan 3 · 2026-12-11T00:13:40Z · `dot/phase28-combat`.
+- [`d64c7b5e5389efc6ebf1a2282b73f9eca847ee40`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d64c7b5e5389efc6ebf1a2282b73f9eca847ee40) · `qa/v317-full-audit/phase28-combat/m20-ember-fixed-world.py`.
+- Kaynak/geri dönüş `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday `329acc7d9a16d6ae092bc137f042072ac7272ad810b26758e4dcd08897fc9771`.
+- 740/800 kontrollü Canvas 16 çift/32 koşu/1.344 adım. Kök neden: sabit patlama çizerken ortak çizici yakındaki ilk birime bağlanıyordu. Yanlış bağlanan 64 kare→0; 288 çizim sayısı, gerçek hasar/koruma, aura ve görsel varlık aynı. Kalabalık yaklaşımı isabet sonrası kontrollü. Özel ZIP SHA-256 `7f4152af9a60902674f8a88f4c481f997c03bf44821f30ded9af171e016710ce`. Doğal tam maç, Android ve ortak aday ayrı.
 
 ### 30458af · M18 Buz Şövalyesi: sahte buz teması
 - **ENTEGRASYONA HAZIR** · İzole çizim yaması · Ajan 2 · 2026-12-11T00:02:29Z · `dot/phase28-art`.
