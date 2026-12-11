@@ -1,0 +1,25 @@
+'use strict';
+const {test}=require('node:test'),a=require('node:assert/strict');
+const {TeamClient}=require('./colossus-team-client.cjs');
+const {Session,ids,MAX_TICKS}=require('./colossus-session.cjs').loadSession(process.env.EXACT_HTML);
+const users=['a','b','c','d'],type='af37_kilicli_asker',deck=[type,...ids.filter(x=>x!==type).slice(0,11)],stats={hp:100,atk:20,speed:.012,mass:100,power:20,period:1,level:1};
+function fixture(){
+ const s=new Session({roomId:'team-client',userIds:users,rosters:Object.fromEntries(users.map(x=>[x,ids])),statsFor:()=>stats,seed:12345});
+ const sockets=['s1','s2','s3','s4'],clients=[],active=new Map();
+ const deliver=frames=>{for(const e of frames)active.get(e.socket)?.accept(e.frame);return frames;};
+ for(let i=0;i<4;i++){const c=new TeamClient({roomId:'team-client',seat:i+1,send:msg=>deliver(s.receive(sockets[i],msg))});clients.push(c);active.set(sockets[i],c);deliver(s.connect(sockets[i],users[i],0));}
+ clients.forEach(c=>c.ready());clients.forEach(c=>c.setup(deck));
+ const reconnect=i=>{const c=clients[i],old=sockets[i];active.delete(old);deliver(s.disconnect(old));c.disconnected();const cursor=c.resume();sockets[i]='r'+i;active.set(sockets[i],c);return deliver(s.connect(sockets[i],users[i],cursor));};
+ const drop=i=>{const old=sockets[i];active.delete(old);deliver(s.disconnect(old));clients[i].disconnected();return ()=>{const c=clients[i],cursor=c.resume();sockets[i]='r'+i;active.set(sockets[i],c);return deliver(s.connect(sockets[i],users[i],cursor));};};
+ return {s,clients,sockets,deliver,reconnect,drop};
+}
+const card=c=>c.view().own.hand.find(x=>x.type===type&&x.cost<=c.view().own.gold);
+function actor(f,except=-1){const i=f.clients.findIndex((c,i)=>i!==except&&card(c));a.ok(i>=0);return i;}
+test('four seat clients have separate resources, canonical frame identity and mirrored team positions',()=>{
+ const f=fixture(),before=f.clients.map(c=>c.view().own);a.deepEqual(f.clients.map(c=>c.view().team),['A','A','B','B']);const i=actor(f),c=card(f.clients[i]);f.clients[i].play(c.id,1,.2);f.deliver(f.s.tick());const v=f.clients.map(c=>c.view());a.equal(new Set(v.map(x=>x.fingerprint)).size,1);a.equal(v[i].own.gold,before[i].gold-c.cost);for(let j=0;j<4;j++)if(j!==i)a.equal(v[j].own.gold,before[j].gold);for(let j=0;j<4;j++){a.ok(v[j].units.every(u=>u.isOwner===(j===i)));a.equal(v[j].units[0].team,j<2===i<2?'ally':'enemy');}a.ok(Math.abs(v[0].units[0].x+v[2].units[0].x-1)<1e-8);
+});
+test('rejoin after missed teammate command and same tick command keeps cursor and resource state',()=>{const f=fixture(),i=actor(f),j=(i+1)%4,restore=f.drop(j);f.clients[i].play(card(f.clients[i]).id,1,.2);a.equal(f.clients[j].cursor(),0);restore();a.equal(f.clients[j].cursor(),1);const v=f.clients[j].view();a.equal(v.sequence,1);a.equal(v.tick,0);f.deliver(f.s.tick());a.equal(f.clients[j].view().fingerprint,f.clients[i].view().fingerprint);});
+test('cross seat or room snapshot is rejected, stale snapshot cannot overwrite current state',()=>{const f=fixture();const one=f.s.snapshots()[0].frame,two=f.s.snapshots()[1].frame;const c=f.clients[0];a.throws(()=>c.accept(two),/wrong_snapshot/);a.throws(()=>c.accept({...one,roomId:'other'}),/wrong_snapshot/);f.deliver(f.s.tick());const current=c.view();c.accept(one);a.deepEqual(c.view(),current);a.throws(()=>c.accept({...f.s.snapshots()[0].frame,fingerprint:'different'}),/conflicting_tick/);});
+test('duplicate command acknowledgement never advances cursor twice or spends again',()=>{const f=fixture(),i=actor(f),c=f.clients[i],r=card(c);let event;const original=f.deliver;const out=f.s.receive(f.sockets[i],{type:'command',sequence:1,data:{type:'play',cardId:r.id,lane:1,x:.2}});original(out);event=out[0].frame;for(const client of f.clients)client.accept(event);a.equal(c.cursor(),1);a.throws(()=>f.s.receive(f.sockets[i],{type:'command',sequence:1,data:{type:'play',cardId:r.id,lane:1,x:.2}}),/invalid_sequence/);f.deliver(f.s.tick());a.equal(c.view().own.gold,2-r.cost);});
+test('four clients read one authoritative boss result with opposite team outcomes',()=>{const f=fixture(),i=actor(f);f.clients[i].play(card(f.clients[i]).id,1,.2);let end;for(let k=0;k<MAX_TICKS&&f.s.phase()==='started';k++)end=f.deliver(f.s.tick());a.equal(f.s.phase(),'ended');const vs=f.clients.map(c=>c.view());a.equal(new Set(vs.map(v=>v.fingerprint)).size,1);a.ok(vs[0].result);a.notEqual(vs[0].result.winner,'draw');a.equal(vs.filter(v=>v.result.outcome==='win').length,2);a.equal(vs.filter(v=>v.result.outcome==='loss').length,2);for(const e of end)if(e.frame.type==='battle_end')f.clients[f.sockets.indexOf(e.socket)].accept(e.frame);a.throws(()=>f.clients[i].play(1,1,.2),/not_playable/);});
+test('after command acknowledgement another play waits for a fresh authoritative resource snapshot',()=>{const f=fixture(),i=actor(f),c=f.clients[i],r=card(c);c.play(r.id,1,.2);a.equal(c.cursor(),1);a.throws(()=>c.play(r.id,1,.2),/not_playable/);f.deliver(f.s.tick());a.equal(c.view().sequence,1);a.equal(c.view().own.gold,2-r.cost);});
