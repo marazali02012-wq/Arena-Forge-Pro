@@ -4,30 +4,14 @@ const assert=require('node:assert/strict');
 const {randomUUID}=require('node:crypto');
 const {Pool}=require('pg');
 const bracket=require('./bracket.cjs');
-const {createChampionPayoutWorker}=require('./champion-payout-worker.cjs');
+const {execFile}=require('node:child_process');
+const {promisify}=require('node:util');
+const {join}=require('node:path');
 
 async function run(){
  const endpoint=new URL(process.env.PGURL);
  assert(['127.0.0.1','localhost'].includes(endpoint.hostname));
  const db=new Pool({connectionString:endpoint.href,statement_timeout:5000});
- const statements={
-   afp_kt_candidate_pending_champion_deliveries:'SELECT public.afp_kt_candidate_pending_champion_deliveries() AS value',
-   afp_kt_candidate_confirm_champion_delivery:'SELECT public.afp_kt_candidate_confirm_champion_delivery($1,$2,$3) AS value'
- };
- const payoutDb={rpc:async(name,{p_reward_id,p_account,p_receipt_id})=>{
-   assert(Object.hasOwn(statements,name));
-   const client=await db.connect();
-   try{
-     await client.query('BEGIN');
-     await client.query('SET LOCAL ROLE afp_kt_payout_writer');
-     const {rows}=await client.query(statements[name],name.endsWith('_deliveries')?[]:[p_reward_id,p_account,p_receipt_id]);
-     await client.query('COMMIT');
-     return {data:rows[0].value};
-   }finally{
-     await client.query('ROLLBACK');
-     client.release();
-   }
- }};
  try{
    const accounts=Array.from({length:4},()=>randomUUID());
    let state=accounts.reduce(bracket.join,bracket.create());
@@ -48,26 +32,50 @@ async function run(){
      tournamentId:state.id,players:final.players,outcome:'win',winner:account}));
    assert.equal((await db.query('SELECT public.afp_kt_candidate_cas($1,$2,$3) AS updated',[state.id,state.revision,complete])).rows[0].updated,true);
 
-   // The wallet fixture commits a durable receipt separate from the acknowledgement.
-   await db.query('CREATE TABLE qa_champion_wallet(reward_id text PRIMARY KEY, account uuid NOT NULL, receipt_id text NOT NULL)');
-   const walletBarrier=Promise.withResolvers();
-   let arrivals=0;
-   const wallet={deliverApprovedChampionReward:async request=>{
-     assert.equal(request.idempotencyKey,request.rewardId);
-     if(++arrivals===2)walletBarrier.resolve();
-     await walletBarrier.promise;
-     await db.query('INSERT INTO qa_champion_wallet VALUES($1,$2,$3) ON CONFLICT (reward_id) DO NOTHING',
-       [request.rewardId,request.account,randomUUID()]);
-     const {rows:[row]}=await db.query('SELECT account,receipt_id FROM qa_champion_wallet WHERE reward_id=$1',[request.rewardId]);
-     return {durable:true,rewardId:request.rewardId,account:row.account,receiptId:row.receipt_id};
-   }};
-   const worker=()=>createChampionPayoutWorker({db:payoutDb,wallet});
-   const outcomes=await Promise.all([worker()(),worker()()]);
-   assert.deepEqual(outcomes,Array.from({length:2},()=>({busy:false,confirmed:1,failed:0})));
-   assert.equal((await worker()()).confirmed,0);
+   // Disposable fixture wallet with one committed receipt per idempotency key.
+   await db.query(`
+     CREATE TABLE qa_champion_wallet(reward_id text PRIMARY KEY, account uuid NOT NULL, receipt_id text NOT NULL);
+     CREATE ROLE qa_wallet_login LOGIN PASSWORD 'qa-only-test-password';
+     CREATE ROLE qa_payout_login LOGIN PASSWORD 'qa-only-test-password';
+     GRANT afp_kt_payout_writer TO qa_payout_login;
+     CREATE FUNCTION public.afp_wallet_deliver_approved_champion_reward(
+       p_reward text,p_account uuid,p_tournament uuid,p_final uuid,p_key text
+     ) RETURNS jsonb
+     LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog,public AS $$
+     DECLARE item public.qa_champion_wallet%ROWTYPE;
+     BEGIN
+       IF p_key IS DISTINCT FROM p_reward OR p_key IS DISTINCT FROM 'kolosus:'||p_tournament::text
+          OR p_final IS NULL THEN RAISE EXCEPTION 'invalid_wallet_request'; END IF;
+       INSERT INTO public.qa_champion_wallet VALUES(p_key,p_account,gen_random_uuid())
+       ON CONFLICT (reward_id) DO NOTHING;
+       SELECT * INTO STRICT item FROM public.qa_champion_wallet WHERE reward_id=p_key;
+       IF item.account IS DISTINCT FROM p_account THEN RAISE EXCEPTION 'invalid_wallet_account'; END IF;
+       RETURN jsonb_build_object('durable',true,'rewardId',p_reward,'account',item.account,'receiptId',item.receipt_id);
+     END $$;
+     REVOKE ALL ON FUNCTION public.afp_wallet_deliver_approved_champion_reward(text,uuid,uuid,uuid,text) FROM PUBLIC;
+     GRANT EXECUTE ON FUNCTION public.afp_wallet_deliver_approved_champion_reward(text,uuid,uuid,uuid,text) TO qa_wallet_login;
+   `);
+   function connection(role){
+     const url=new URL(endpoint);
+     url.username=role;
+     url.password='qa-only-test-password';
+     return url.href;
+   }
+   const payout=connection('qa_payout_login'),wallet=connection('qa_wallet_login');
+   const service=async(payoutUrl, walletUrl)=>{
+     const {stdout}=await promisify(execFile)(process.execPath,[join(__dirname,'champion-payout-service.cjs')],{
+       env:{...process.env,AFP_KT_PAYOUT_DATABASE_URL:payoutUrl,AFP_KT_WALLET_DATABASE_URL:walletUrl},timeout:8000});
+     return JSON.parse(stdout);
+   };
+   await assert.rejects(()=>service(wallet,payout),/database unavailable/);
+   assert.equal((await db.query('SELECT count(*)::integer AS count FROM public.qa_champion_wallet')).rows[0].count,0);
+   const outcomes=await Promise.all([service(payout,wallet),service(payout,wallet)]);
+   assert(outcomes.every(result=>result.failed===0));
+   assert(outcomes.some(result=>result.confirmed===1));
+   assert.deepEqual(await service(payout,wallet),{busy:false,confirmed:0,failed:0});
    const {rows}=await db.query('SELECT w.account FROM qa_champion_wallet w JOIN public.afp_kt_candidate_champion_deliveries d USING(reward_id,receipt_id)');
    assert.deepEqual(rows,[{account}]);
-   console.log('PAYOUT DB PASS: verified final, one committed fixture wallet receipt and one delivery acknowledgement');
+   console.log('PAYOUT SERVICE PASS: isolated logins, swapped login rejected, one committed wallet receipt under retry');
  }finally{
    await db.end();
  }
