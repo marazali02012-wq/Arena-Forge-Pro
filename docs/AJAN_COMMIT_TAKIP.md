@@ -24,6 +24,9 @@
 ### M-listesi yeniden açıldı · 11 Aralık 2026
 Önceki M adayları ve testler saklanıyor. Yukarıdaki eski **ENTEGRASYONA HAZIR** satırları eski test durumudur; bu yeni kök neden turunun onayı değildir. M adayları yeni kontrol bitmeden ortak oyuna alınmaz. M21 önceki tur izole arşivde; yeni sıra M01–M06.
 
+- **M11 / DOT → kontrollü Canvas onayı, doğal maç açık.** İzole gerçek oyun düzeltme tarifi: [86d64b2](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/86d64b217fdff364ca814645cce218b97a0ec7f9), `dot/phase28-m11-counter-target`, `qa/v317-full-audit/phase28-m11/counter-target.py`. Kaynak 79f029f…; birebir aday 3edde102865496dbba48c1020dde1a7c77314cc50cff4a44b003fc0330aa7402. 48/48 kontrollü stok/aday Canvas çifti, 740/800, iki takım, üç koridor. 12 yanlış okçu hasarı iptal, 12 geçerli yakın dövüş yedeğine aynı anda −16, 24 geçerli kontrol aynı. Güvenli Drive kanıtı doğrulandı. Ortak dala alınmadı; doğal maç teyidi ve iki elli animasyon ayrı.
+- **M05 görsel kanıt paketi doğrulandı.** Çift hedef gerçek yerel maç kanıtı özel Drive yedeğinde. İptal denemesinde iki gerçek bırakış oldu ve Alize isabet etti ama hiçbir sersemletme oluşmadı: tetiklenmeyen düzenek, oyun hatası veya iptal onayı değil.
+
 - **M11, yeni hedef seçimi adayı — TEST BEKLİYOR:** Dövüş Ustası karşı vuruşu, önceki yakın hedef darbe öncesi ölürse menzilli rakibe dönüyordu. En yakın hedef yedeği artık hazırlıktaki mevcut menzilli filtresini kullanıyor. Stok 18/48, `3edde102865496dbba48c1020dde1a7c77314cc50cff4a44b003fc0330aa7402` izole aday 48/48 kaynak vakası (iki takım/üç koridor). Doğal maç/görsel ve ortak sürüm açık; özel kanıt SHA doğrulandı. Arşivdeki iki elli poz ayrı iş.
 - **M05, gerçek iki hedef yerel maç:** 740×360 otorite / 800×360 ikinci istemci. İki gerçek kart bırakışı ile Alize bir özel hamlede iki Okçuya 18 ve 11 hasar verdi; aynı anda tek atılma. İptal ayrı senaryo. Canlı sunucu/fiziksel cihaz kabulü değil.
 
