@@ -11,13 +11,16 @@ def create(i):
  assert sql('SELECT public.afp_kt_candidate_create('+lit(s)+')').stdout.strip()=='t'
  return s
 def load(s): return json.loads(sql(f"SELECT public.afp_kt_candidate_load('{s['id']}')").stdout)
+def find(account):
+ raw=sql(f"SELECT public.afp_kt_candidate_find('{account}')").stdout.strip()
+ return json.loads(raw) if raw else None
 def nextstate(s,**kw): return dict(s,revision=s['revision']+1,**kw)
 def cas(s,n,ok=True): return sql(f"SELECT public.afp_kt_candidate_cas('{s['id']}',{s['revision']},{lit(n)})",ok=ok)
 def check(name,fn):
  fn(); print('PASS',name,flush=True)
 def persist():
  s=create(1); n=nextstate(s,players=[uid(10)])
- assert cas(s,n).stdout.strip()=='t' and load(s)==n
+ assert cas(s,n).stdout.strip()=='t' and load(s)==n and find(uid(10))==n
  assert cas(s,n).stdout.strip()=='f'
 def exclusive():
  a,b=create(2),create(3); x=uid(11)
@@ -25,7 +28,8 @@ def exclusive():
  p=cas(b,nextstate(b,players=[x]),False)
  assert p.returncode and 'account_in_other_tournament' in p.stderr and load(b)==b
  a=load(a);assert cas(a,nextstate(a,players=[])).stdout.strip()=='t'
- assert cas(b,nextstate(b,players=[x])).stdout.strip()=='t'
+ assert find(x) is None
+ assert cas(b,nextstate(b,players=[x])).stdout.strip()=='t' and find(x)['id']==b['id']
 def race():
  a,b=create(4),create(5); x=uid(12)
  with concurrent.futures.ThreadPoolExecutor(2) as pool:
@@ -49,12 +53,12 @@ def terminal():
  # CAS is a trusted storage interface, not an authoritative match verifier.
  f=nextstate(n,phase='final'); assert cas(n,f).stdout.strip()=='t'
  done=nextstate(f,phase='complete',champion=uid(21))
- assert cas(f,done).stdout.strip()=='t'
+ assert cas(f,done).stdout.strip()=='t' and find(uid(21)) is None
  assert cas(done,nextstate(done,phase='queue'),False).returncode
  s2=create(9);assert cas(s2,nextstate(s2,players=[uid(21)])).stdout.strip()=='t'
 def denied():
  for role in ['anon','authenticated']:
-  for q in [f"SELECT public.afp_kt_candidate_load('{uid(1)}')",f"SELECT public.afp_kt_candidate_create('{{}}'::jsonb)",f"SELECT public.afp_kt_candidate_cas('{uid(1)}',1,'{{}}'::jsonb)","SELECT * FROM public.afp_kt_candidate_state","SELECT * FROM public.afp_kt_candidate_members"]:
+  for q in [f"SELECT public.afp_kt_candidate_find('{uid(10)}')",f"SELECT public.afp_kt_candidate_load('{uid(1)}')",f"SELECT public.afp_kt_candidate_create('{{}}'::jsonb)",f"SELECT public.afp_kt_candidate_cas('{uid(1)}',1,'{{}}'::jsonb)","SELECT * FROM public.afp_kt_candidate_state","SELECT * FROM public.afp_kt_candidate_members"]:
    p=sql(q,role,False);assert p.returncode and 'permission denied' in p.stderr
  for t in ['state','members']:
   p=sql('SELECT * FROM public.afp_kt_candidate_'+t,'service_role',False);assert p.returncode and 'permission denied' in p.stderr
