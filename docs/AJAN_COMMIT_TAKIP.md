@@ -10,6 +10,8 @@
 
 ## Yeni P0 yayın sırası
 
+- **QA · Kupa Yolu 800×360 doğal Arena BOT** (2026-12-11, ödül doğrulaması): `80796b2f86ad073f2c23bc89f34491804bd0152e46c4d9590aaa6f8933eb130d` → hızlı sunum adayı `297901b04ff8da60549244c0542f12adfd65c60228bea4c90384750a3f252667`. 43 saniye ve 10 kabul edilen kart; kupa 90→115, tek +25. Sayaç 0 iken tek gerçek Devam (+124,4 ms) Kupa Yolu’nu açtı, yeni maç başlamadı. [25,100] ödül kayıtları iki ayrı soğuk açılışta değişmedi, ikinci ödeme yok. Gerçek 800×360 ekran: 100 kupa, Gölge Avcı +3 Parça, ALINDI; 0 ekran kodu hatası. Kanıt PNG SHA-256 `11913b4e4d3ea11f059335dc9c5fa26962c1bc1074add54208b477e6e9a27515`; özel doğrulama, fiziksel Android veya yayın kabulü değil. Oyun kaynağı bu kayıtta değişmedi; kamuya paket veya profil eklenmedi.
+
 ### M-listesi yeniden açıldı · 11 Aralık 2026
 
 - **M01 iki yerel istemcide baş örtüşmesi yeniden oluştu — QA:** Exact `80796b2f…`, 740/800, aynı kazanılmış soyun iki kayıt kopyası, ayrı yerel misafir kimlikleri, normal kart sürükleme, bot yok. 740 otorite Canvas alt koridor: iki taraftan M01 ikilileri aynı karede 97 kez çizildi. En yakın rakip baş merkezleri 5,047 px, yarıçap toplamı 10,775 px. Rakip dizisi hem ayrık hem örtüşen karede aynı 2→3 çizim sırasında; ayak konumları ayrı. Dost örtüşme 5,253 px. Tüm ortak anlık görüntüler 178/178 eşleşti (yalnız çakışma anları için ayrı sayı değil), 0 hata. 800 takipçide yerel grup bilgisi ayrı sınır; tam maç veya görsel kabul değil. İlk karşılaşma ekranları ve ölçüm özel ZIP `f44ef2f0d131f7d3bccf5ec34e20e04bf8fbc4f2dc7101edcd6b6c66ec527e18`, 1.110.247 B; ekranlar azami örtüşme anı değil.
