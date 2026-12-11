@@ -46,8 +46,8 @@ BEGIN
  AND status IN('started','finished') AND started_at IS NOT NULL AND isfinite(started_at) AND started_at<=clock_timestamp())
  THEN RAISE EXCEPTION 'journal_match_not_started'; END IF;
  roster=jsonb_build_array(players->0->'userId',players->1->'userId');
- SELECT count(*),count(DISTINCT seat) FILTER(WHERE seat IN(1,2)),coalesce(jsonb_agg(user_id::text ORDER BY seat),'[]'::jsonb)
- INTO n,db_seats,db_roster FROM public.afp_mode_match_players WHERE match_id=rid;
+ SELECT count(*),count(DISTINCT mp.seat) FILTER(WHERE mp.seat IN(1,2)),coalesce(jsonb_agg(mp.user_id::text ORDER BY mp.seat),'[]'::jsonb)
+ INTO n,db_seats,db_roster FROM public.afp_mode_match_players mp WHERE mp.match_id=rid;
  IF n<>2 OR db_seats<>2 OR roster IS DISTINCT FROM db_roster OR NOT (roster @> (slot->'players')) OR NOT ((slot->'players') @> roster)
  THEN RAISE EXCEPTION 'journal_wrong_roster'; END IF;
  FOR r IN SELECT value FROM jsonb_array_elements(p_body->'actions') LOOP
@@ -62,7 +62,7 @@ BEGIN
   IF p_body->'issues'='[]'::jsonb THEN
    IF stamp<last_ms OR stamp>end_ms THEN RAISE EXCEPTION 'journal_invalid_clock'; END IF;
    net=r->'payload'->'_net';ns=cseq[seat]+1;
-   IF net->>'matchId' IS DISTINCT FROM m::text OR net->>'userId' IS DISTINCT FROM players->(seat-1)->>'userId'
+   IF net->>'matchId' IS DISTINCT FROM m::text OR net->>'userId' IS DISTINCT FROM (players->(seat-1)->>'userId')
    OR net->'seat' IS DISTINCT FROM to_jsonb(seat) OR net->'seq' IS DISTINCT FROM to_jsonb(ns)
    THEN RAISE EXCEPTION 'journal_invalid_client_sequence'; END IF;
    cseq[seat]=ns;
