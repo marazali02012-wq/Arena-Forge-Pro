@@ -76,3 +76,7 @@ jobs:
         run: |
           psql -X -v ON_ERROR_STOP=1 -f verifier-inputs.sql
           node --test --test-concurrency=1 verifier-inputs.audit.cjs
+      - name: Verify privileged profile publishing and revision retries
+        run: |
+          psql -X -v ON_ERROR_STOP=1 -c 'CREATE ROLE afp_kt_progression_writer NOLOGIN;'
+          psql -X -v ON_ERROR_STOP=1 -f profile-publisher.sql -f profile-publisher.test.sql
