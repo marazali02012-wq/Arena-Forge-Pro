@@ -66,8 +66,8 @@ test('four sockets play the boss objective and recover one terminal verdict per 
   const card=seat.frames.find(f=>f.type==='pilot_snapshot').own.hand.find(c=>c.type===cardId);
   assert(card);
   seat.send({type:'command',sequence:1,data:{type:'play',cardId:card.id,lane:i%2,x:.4}});
+  await until(()=>seats.every(peer=>peer.frames.filter(f=>f.type==='command').length===i+1));
  }
- await until(()=>seats.every(seat=>seat.frames.filter(f=>f.type==='command').length===4));
  seats[3].ws.close();
  await until(()=>sockets.size===3);
  seats[3]=await connect(users[3],4);
