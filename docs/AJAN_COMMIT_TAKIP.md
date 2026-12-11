@@ -5,13 +5,10 @@
 | Yama | Doğrulanmış commit | Kalan koşul |
 |---|---|---|
 | M20 Alev Bekçisi: patlama yakındaki askere kaymasın | [d64c7b5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d64c7b5e5389efc6ebf1a2282b73f9eca847ee40) | Birleşik aday, doğal maç ve Android |
-| M18 Buz Şövalyesi: temas olmadığında sahte buz | [30458af](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/30458af59da6045217ab91ed69ca8b7985ca3990) | Birleşik aday, fiziksel Android |
 | M16 İskelet Savaşçı: Son Kemik gerçek hasar işareti | [7f1b879](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7f1b8794eb39e22d7b9c104b39245d800b9fe152) | Birleşik aday, doğal maç ve Android |
 | M10 Kızıl Düellocu: boşa çıkan hamlede sahte temas | [c83d155](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c83d15551407ba21dbe2e71b6feed1c15160e813) | Birleşik aday ve doğal maç |
-| M03 Orman Okçusu: yedek çizimde ok gerçek yaydan çıkar | [1aacbe5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1aacbe520b6a9fa374070d348f02ba9b3550e62d) | Birleşik aday, eski gerçek Android/WebView |
 | M07 Toprak Yarıcı: rakipte yanlış yeraltı izi | [d1a2eb5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d1a2eb569d4b7f2098a7fe5b3550532861c43a91) | Birleşik aday, doğal maç, fiziksel Android |
 | M04 Koçbaşı: yanlış arka hedefe sıçrama | [b1f8931](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b1f89310b7af1faf5c9c6c7f0c473c5936b97797) | Birleşik aday, doğal tam maç ve fiziksel Android |
-| M06 Bulut Dalgıcı: isabetli dalışın iniş animasyonu | [323e721](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/323e721afe7c6bc54213770d1c1d5953ca8c46e8) | Birleşik aday, tam maç ve fiziksel Android/WebGL |
 | M01 orta koridor: aynı komutlarda konum farkı | [63f44aa](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/63f44aaa55b5a5fa2be5197ff7bd85c568cf5601) | Birleşik aday regresyonu; eski 88/89 HP ayrı açık |
 | M01 V3: yalnız ayak basışı | [fea829e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fea829ee0c32be5ada62b46368e1251e7a59c828) | Gövde örtüşmesi ve tam M01 görsel kabulü ayrı açık; M02 yetkisi yok |
 | P0 orta koridor: dost engel yüzünden vuramayan yakın dövüşçü | [e815784](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e815784246e2691dadc0520e9e996b8ac2658f03) | Tam maç ve yeni birleşik aday regresyonu |
@@ -22,6 +19,10 @@
 ## Yeni P0 yayın sırası
 
 ### M-listesi yeniden açıldı · 11 Aralık 2026
+
+- **ODUL-ERKEN-DEVAM-800-GERCEK — QA, oyun yaması değil:** Hızlı aday `297901b04ff8da60549244c0542f12adfd65c60228bea4c90384750a3f252667`, 800×360 Chromium. Doğal yerel Gizli Bölge aşama 1 zaferi (46 sn / 12 kart). Düğmenin merkezi +106,1 ms'de tıklanabilir; tek gerçek DEVAM tıklaması +189,8 ms, ekranda +30 görünüyordu. Aynı Gizli Bölge paneline döndü; yeni maç açılmadı. Bir kez +32 kupa/+125 kredi/+1 mühür; normal yeniden girişte aynı, sıfır hata. Sahibe özel rota PNG + özet JSON ZIP 280.030 B SHA-256 `f7eae6eeed49fe8a5c3fbd42719179a972147687ffc047a6a8cdba2d1876fc6c`. Telefon, canlı veya bütün oyun kabulü değil.
+
+- **ENTEGRASYON-KAYNAK-KONTROLÜ — 11 Aralık:** Doğrulanmış `80796b2f86ad073f2c23bc89f34491804bd0152e46c4d9590aaa6f8933eb130d` içinde M03, M06 (yerel Canvas) ve M18 yama işaretleri birebir mevcut; yeniden uygulanmayacak. Yeni görsel kabul sayılmaz. M01 yürüyüş denemesi `178bf0b5` farklı tabana bağlı ve gövde örtüşmesini çözmüyor; aday dışında kaldı.
 Önceki M adayları ve testler saklanıyor. Yukarıdaki eski **ENTEGRASYONA HAZIR** satırları eski test durumudur; bu yeni kök neden turunun onayı değildir. M adayları yeni kontrol bitmeden ortak oyuna alınmaz. M21 önceki tur izole arşivde; yeni sıra M01–M06.
 
 - **ODUL-ERKEN-DEVAM-740-GERCEK — QA, oyun yaması değil:** Hızlı aday `297901b04ff8da60549244c0542f12adfd65c60228bea4c90384750a3f252667`, 740×360, 51 sn / 13 kart doğal yerel Gizli Bölge aşama1 zaferi. İlk merkez hedefi +107,8ms, tek gerçek DEVAM tıklaması +223,9ms ve sayaç +31 gösteriyordu; Gizli Bölge paneline normal döndü, yeni maç yok. Yerel kayıt +32 kupa/+125 kredi/+1 mühür sadece bir kez, tıklama ve normal yeniden giriş sonrası aynı; hata yok. Sahibe özel rota PNG + sade JSON ZIP 264.686 B SHA-256 `52069eaadcf3ee69a54951ed47df7a1040253b0d9b615559fd1d8070ba35e2ac`. Tek masaüstü zafer örneği; yayın/fiziksel kabul değil.
@@ -241,7 +242,8 @@ Ayrı entegrasyon dalında 20 yamalı `3dec8bf7846d4bc12e13eeffdadb88d64d12eb437
 - 740/800 kontrollü Canvas 16 çift/32 koşu/1.344 adım. Kök neden: sabit patlama çizerken ortak çizici yakındaki ilk birime bağlanıyordu. Yanlış bağlanan 64 kare→0; 288 çizim sayısı, gerçek hasar/koruma, aura ve görsel varlık aynı. Kalabalık yaklaşımı isabet sonrası kontrollü. Özel ZIP SHA-256 `7f4152af9a60902674f8a88f4c481f997c03bf44821f30ded9af171e016710ce`. Doğal tam maç, Android ve ortak aday ayrı.
 
 ### 30458af · M18 Buz Şövalyesi: sahte buz teması
-- **ENTEGRASYONA HAZIR** · İzole çizim yaması · Ajan 2 · 2026-12-11T00:02:29Z · `dot/phase28-art`.
+- **ENTEGRE EDİLDİ (bağımsız aday, kaynak doğrulaması)** · `30458af` yamadaki Buz Şövalyesi: doğrulanmamış temasta sahte buz. `80796b2…` byte doğrulaması; yeni doğal maç/Android kabulü değil.
+- Önceki kayıt: · İzole çizim yaması · Ajan 2 · 2026-12-11T00:02:29Z · `dot/phase28-art`.
 - [`30458af59da6045217ab91ed69ca8b7985ca3990`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/30458af59da6045217ab91ed69ca8b7985ca3990) · `qa/v317-full-audit/phase28-m18-contact/m18_contact_receipt.py`.
 - Kaynak/geri dönüş `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday `fab461a9bc0f9208149aa5dc30c992d52663f19c9d1b95690c39be9a034ab35a`.
 - 740/800 kontrollü gerçek Canvas 60 eşli senaryo, 5760 eş motor adımı. 12 etkisiz bağışıklık senaryosunda 492 sahte çizim→0; 48 geçerli temas/emme/yeni tempo/iptal kontrolü, hasar ve 27 orijinal FBX anahtarı aynı. 740 dost/800 rakip kareleri gözle. Özel ZIP SHA-256 `5469704cba5874e127e9cc40ece2ab8f64b346376c5490a8c7a911f2d4e2c2b9`. Birleşik aday, Android ve mevcut bağışıklık-tempo kuralı ayrı.
@@ -259,7 +261,8 @@ Ayrı entegrasyon dalında 20 yamalı `3dec8bf7846d4bc12e13eeffdadb88d64d12eb437
 - 740/800 kontrollü gerçek Canvas, iki takım/üç koridor, 36 eş vaka/1692 eş adım. Boşa çıkan 228 çizim→0; geçerli ve kalkan emilimli 456→456. Hasar, işaret, konum, evre ve HUD korunuyor. Özel kanıt ZIP SHA-256 `01cb26932417e002db0fdaef9ffb93d0bd18cbfdff74f616b8426456d0d095a4`. Birleşik aday/tam doğal maç/fiziksel cihaz ayrı.
 
 ### 1aacbe5 · M03 Orman Okçusu: yedek yay çiziminde doğru ok çıkışı
-- **ENTEGRASYONA HAZIR** · İzole çizim yaması · Ajan 2 · 2026-12-10T23:53:07Z · `dot/phase28-art`.
+- **ENTEGRE EDİLDİ (bağımsız aday, kaynak doğrulaması)** · `1aacbe5` yamadaki Orman Okçusu: yedek yay tutuşu ve ok çıkışı. `80796b2…` byte doğrulaması; yeni doğal maç/Android kabulü değil.
+- Önceki kayıt: · İzole çizim yaması · Ajan 2 · 2026-12-10T23:53:07Z · `dot/phase28-art`.
 - [`1aacbe520b6a9fa374070d348f02ba9b3550e62d`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1aacbe520b6a9fa374070d348f02ba9b3550e62d) · `qa/v317-full-audit/phase28-m03-legacy/m03_legacy_grip.py`.
 - Kaynak/geri dönüş `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday `85f19b492866f36733e82e4ce6915664bf0f71a98e706100f84eea81bfce721b`.
 - 740/800 kontrollü gerçek Canvas, iki takım, 8 eş senaryo/464 adım. Sağlam yay 36→36, atlas okuma hatasında yedek görünür okçu 0→36 gerçek ok çizimi. Ok gerçek görsel tutuş noktasından çıkıyor, hasar ve yavaşlama aynı. İlk yanlış başlangıç V1 reddedildi. Özel kanıt ZIP SHA-256 `b16d43ebe57d2ddb8ac47a822d7d866195d6a2d3c7e7c14ec241d83fd70558d0`. Fiziksel Android/WebGL/doğal yükleme kesintisi ve ortak aday ayrı.
@@ -278,7 +281,8 @@ Ayrı entegrasyon dalında 20 yamalı `3dec8bf7846d4bc12e13eeffdadb88d64d12eb437
 - Özel Drive kanıtı SHA-256 `16711cc2877af37ac3f75d9fa262dbbdba69cc4b5e7c262f9a04ed7281e398c2`. Tam doğal maç/Android/WebGL/ortak sürüm ayrı.
 
 ### 323e721 · M06 Bulut Dalgıcı gerçek isabet inişi
-- **ENTEGRASYONA HAZIR** · İzole oyun yaması · Ajan 6 kaynak teşhisi, Dot yama/test · 2026-12-10T23:48:44Z · `dot/phase28-m06-landing`.
+- **ENTEGRE EDİLDİ (bağımsız aday, kaynak doğrulaması)** · `323e721` yamadaki Bulut Dalgıcı: doğrulanmış isabette Canvas inişi. `80796b2…` byte doğrulaması; yeni doğal maç/Android kabulü değil.
+- Önceki kayıt: · İzole oyun yaması · Ajan 6 kaynak teşhisi, Dot yama/test · 2026-12-10T23:48:44Z · `dot/phase28-m06-landing`.
 - [`323e721afe7c6bc54213770d1c1d5953ca8c46e8`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/323e721afe7c6bc54213770d1c1d5953ca8c46e8) · `qa/v317-full-audit/phase28-m06/m06-confirmed-landing.py`.
 - Kaynak/geri dönüş `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday `ce02f6280bb76517dbbfcbba6e01b8cf24e2bc109ab77fee350fa19836690a8b`.
 - 740/800 gerçek masaüstü Canvas kontrollü savaş, iki takım ve üç koridor: 48 eşli senaryo, 2.112 adım, 12 pozitif isabetin her birinde 41–47 kareleri, 36 olumsuz kontrolde yeni kare yok. Hasar, hedef, konum ve mevcut görseller korunuyor; ortak sürüm, tam maç, fiziksel Android/WebGL açık.
