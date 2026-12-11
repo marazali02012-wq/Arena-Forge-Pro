@@ -4,10 +4,7 @@
 
 | Yama | Doğrulanmış commit | Kalan koşul |
 |---|---|---|
-| M20 Alev Bekçisi: patlama yakındaki askere kaymasın | [d64c7b5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d64c7b5e5389efc6ebf1a2282b73f9eca847ee40) | Birleşik aday, doğal maç ve Android |
 | M16 İskelet Savaşçı: Son Kemik gerçek hasar işareti | [7f1b879](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7f1b8794eb39e22d7b9c104b39245d800b9fe152) | Birleşik aday, doğal maç ve Android |
-| M10 Kızıl Düellocu: boşa çıkan hamlede sahte temas | [c83d155](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c83d15551407ba21dbe2e71b6feed1c15160e813) | Birleşik aday ve doğal maç |
-| M07 Toprak Yarıcı: rakipte yanlış yeraltı izi | [d1a2eb5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d1a2eb569d4b7f2098a7fe5b3550532861c43a91) | Birleşik aday, doğal maç, fiziksel Android |
 | M04 Koçbaşı: yanlış arka hedefe sıçrama | [b1f8931](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b1f89310b7af1faf5c9c6c7f0c473c5936b97797) | Birleşik aday, doğal tam maç ve fiziksel Android |
 | M01 orta koridor: aynı komutlarda konum farkı | [63f44aa](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/63f44aaa55b5a5fa2be5197ff7bd85c568cf5601) | Birleşik aday regresyonu; eski 88/89 HP ayrı açık |
 | M01 V3: yalnız ayak basışı | [fea829e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fea829ee0c32be5ada62b46368e1251e7a59c828) | Gövde örtüşmesi ve tam M01 görsel kabulü ayrı açık; M02 yetkisi yok |
@@ -22,7 +19,7 @@
 
 - **ODUL-ERKEN-DEVAM-800-GERCEK — QA, oyun yaması değil:** Hızlı aday `297901b04ff8da60549244c0542f12adfd65c60228bea4c90384750a3f252667`, 800×360 Chromium. Doğal yerel Gizli Bölge aşama 1 zaferi (46 sn / 12 kart). Düğmenin merkezi +106,1 ms'de tıklanabilir; tek gerçek DEVAM tıklaması +189,8 ms, ekranda +30 görünüyordu. Aynı Gizli Bölge paneline döndü; yeni maç açılmadı. Bir kez +32 kupa/+125 kredi/+1 mühür; normal yeniden girişte aynı, sıfır hata. Sahibe özel rota PNG + özet JSON ZIP 280.030 B SHA-256 `f7eae6eeed49fe8a5c3fbd42719179a972147687ffc047a6a8cdba2d1876fc6c`. Telefon, canlı veya bütün oyun kabulü değil.
 
-- **ENTEGRASYON-KAYNAK-KONTROLÜ — 11 Aralık:** Doğrulanmış `80796b2f86ad073f2c23bc89f34491804bd0152e46c4d9590aaa6f8933eb130d` içinde M03, M06 (yerel Canvas) ve M18 yama işaretleri birebir mevcut; yeniden uygulanmayacak. Yeni görsel kabul sayılmaz. M01 yürüyüş denemesi `178bf0b5` farklı tabana bağlı ve gövde örtüşmesini çözmüyor; aday dışında kaldı.
+- **ENTEGRASYON-KAYNAK-KONTROLÜ — 11 Aralık:** Doğrulanmış `80796b2f86ad073f2c23bc89f34491804bd0152e46c4d9590aaa6f8933eb130d` içinde M03, M06 (yerel Canvas), M07, M10, M18 ve M20 yama davranışlarının kaynak karşılığı mevcut; yeniden uygulanmayacak. Yeni görsel kabul sayılmaz. M01 yürüyüş denemesi `178bf0b5` farklı tabana bağlı ve gövde örtüşmesini çözmüyor; aday dışında kaldı.
 Önceki M adayları ve testler saklanıyor. Yukarıdaki eski **ENTEGRASYONA HAZIR** satırları eski test durumudur; bu yeni kök neden turunun onayı değildir. M adayları yeni kontrol bitmeden ortak oyuna alınmaz. M21 önceki tur izole arşivde; yeni sıra M01–M06.
 
 - **ODUL-ERKEN-DEVAM-740-GERCEK — QA, oyun yaması değil:** Hızlı aday `297901b04ff8da60549244c0542f12adfd65c60228bea4c90384750a3f252667`, 740×360, 51 sn / 13 kart doğal yerel Gizli Bölge aşama1 zaferi. İlk merkez hedefi +107,8ms, tek gerçek DEVAM tıklaması +223,9ms ve sayaç +31 gösteriyordu; Gizli Bölge paneline normal döndü, yeni maç yok. Yerel kayıt +32 kupa/+125 kredi/+1 mühür sadece bir kez, tıklama ve normal yeniden giriş sonrası aynı; hata yok. Sahibe özel rota PNG + sade JSON ZIP 264.686 B SHA-256 `52069eaadcf3ee69a54951ed47df7a1040253b0d9b615559fd1d8070ba35e2ac`. Tek masaüstü zafer örneği; yayın/fiziksel kabul değil.
@@ -236,7 +233,8 @@ Ayrı entegrasyon dalında 20 yamalı `3dec8bf7846d4bc12e13eeffdadb88d64d12eb437
 - 740/800 Canvas 16 çift/32 koşu/1440 adım. Cast sırasında hedef ölünce stokta asıl kalkan oluşmuyor, genel atlas 26 yine çiziyordu: 100→0 sahte çizim. Geçerli ve tam HP’de gerçek kalkan 200→200; hedef/HP/mezar aynı. Kendi hedefi kaynak kontrolü, cihaz/ortak yok. Özel kanıt SHA-256 `cbd2cc7edc7251d075f2e284de9e377b1d1e53de038cc68bfdffb6e467573afd`.
 
 ### d64c7b5 · M20 Alev Bekçisi patlama merkezini koru
-- **ENTEGRASYONA HAZIR** · İzole çizim yaması · Ajan 3 · 2026-12-11T00:13:40Z · `dot/phase28-combat`.
+- **ENTEGRE EDİLDİ (bağımsız aday, kaynak doğrulaması)** · `80796b2…`. Zemine sabitleme koşulu, genişletilmiş ortak blokta mevcut. Yeni maç veya fiziksel kabul değil.
+- Önceki kayıt: · İzole çizim yaması · Ajan 3 · 2026-12-11T00:13:40Z · `dot/phase28-combat`.
 - [`d64c7b5e5389efc6ebf1a2282b73f9eca847ee40`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d64c7b5e5389efc6ebf1a2282b73f9eca847ee40) · `qa/v317-full-audit/phase28-combat/m20-ember-fixed-world.py`.
 - Kaynak/geri dönüş `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday `329acc7d9a16d6ae092bc137f042072ac7272ad810b26758e4dcd08897fc9771`.
 - 740/800 kontrollü Canvas 16 çift/32 koşu/1.344 adım. Kök neden: sabit patlama çizerken ortak çizici yakındaki ilk birime bağlanıyordu. Yanlış bağlanan 64 kare→0; 288 çizim sayısı, gerçek hasar/koruma, aura ve görsel varlık aynı. Kalabalık yaklaşımı isabet sonrası kontrollü. Özel ZIP SHA-256 `7f4152af9a60902674f8a88f4c481f997c03bf44821f30ded9af171e016710ce`. Doğal tam maç, Android ve ortak aday ayrı.
@@ -255,7 +253,8 @@ Ayrı entegrasyon dalında 20 yamalı `3dec8bf7846d4bc12e13eeffdadb88d64d12eb437
 - 740/800 gerçek kontrollü Canvas 20 eş çift/40 koşu/2280 adım. Sekiz gerçek −2 isabette eski yönlü işaret, 72 çizim; 12 koruma/hedef yok çiftinde çizim yok. Mezar, asıl hasar, yön ve kayıt değişmedi. Özel kanıt ZIP SHA-256 `fedc8b8024261e57a93ec33ff964541ed39ca6bc8add9269e221c24146347fe9`. Birleşik aday, doğal maç ve fiziksel test ayrı.
 
 ### c83d155 · M10 Kızıl Düellocu: doğrulanmış temas efekti
-- **ENTEGRASYONA HAZIR** · İzole çizim yaması · Ajan 4 · 2026-12-11T00:00:02Z · `dot/phase28-systems`.
+- **ENTEGRE EDİLDİ (bağımsız aday, kaynak doğrulaması)** · `80796b2…`. Aynı isabet işareti: bildirim, ekleme ve görsel süzgeç mevcut; komşu satırlar değişmiş. Yeni maç veya fiziksel kabul değil.
+- Önceki kayıt: · İzole çizim yaması · Ajan 4 · 2026-12-11T00:00:02Z · `dot/phase28-systems`.
 - [`c83d15551407ba21dbe2e71b6feed1c15160e813`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c83d15551407ba21dbe2e71b6feed1c15160e813) · `qa/v317-full-audit/phase28-systems/m10-duel-mark-render-receipt.py`.
 - Kaynak/geri dönüş `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday `6fbb88223ef935449510874c20ae255ba85be37c19b65d478e73ece4e06c58cc`.
 - 740/800 kontrollü gerçek Canvas, iki takım/üç koridor, 36 eş vaka/1692 eş adım. Boşa çıkan 228 çizim→0; geçerli ve kalkan emilimli 456→456. Hasar, işaret, konum, evre ve HUD korunuyor. Özel kanıt ZIP SHA-256 `01cb26932417e002db0fdaef9ffb93d0bd18cbfdff74f616b8426456d0d095a4`. Birleşik aday/tam doğal maç/fiziksel cihaz ayrı.
@@ -268,7 +267,8 @@ Ayrı entegrasyon dalında 20 yamalı `3dec8bf7846d4bc12e13eeffdadb88d64d12eb437
 - 740/800 kontrollü gerçek Canvas, iki takım, 8 eş senaryo/464 adım. Sağlam yay 36→36, atlas okuma hatasında yedek görünür okçu 0→36 gerçek ok çizimi. Ok gerçek görsel tutuş noktasından çıkıyor, hasar ve yavaşlama aynı. İlk yanlış başlangıç V1 reddedildi. Özel kanıt ZIP SHA-256 `b16d43ebe57d2ddb8ac47a822d7d866195d6a2d3c7e7c14ec241d83fd70558d0`. Fiziksel Android/WebGL/doğal yükleme kesintisi ve ortak aday ayrı.
 
 ### d1a2eb5 · M07 Toprak Yarıcı: rakibe yeraltı hareket izini gösterme
-- **ENTEGRASYONA HAZIR** · İzole çizim yaması · Ajan 4 · 2026-12-10T23:52:32Z · `dot/phase28-systems`.
+- **ENTEGRE EDİLDİ (bağımsız aday, kaynak doğrulaması)** · `80796b2…`. Rakip yeraltı izini çizmeyen koşul (tek eşleşme). Yeni maç veya fiziksel kabul değil.
+- Önceki kayıt: · İzole çizim yaması · Ajan 4 · 2026-12-10T23:52:32Z · `dot/phase28-systems`.
 - [`d1a2eb569d4b7f2098a7fe5b3550532861c43a91`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d1a2eb569d4b7f2098a7fe5b3550532861c43a91) · `qa/v317-full-audit/phase28-systems/m07-tunnel-render-guard.py`.
 - Kaynak/geri dönüş `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday `8bb4b6bd99c4f34d80fe8e444ffc765e33511a29234ff3bb7750bb4075d93ebd`.
 - 740/800 gerçek kontrollü Canvas, iki takım/üç koridor, 12 eş senaryo/552 eş adım. Rakipte hareketli yeraltı izi 96→0; dostta 96→96. Sabit giriş uyarısı, çıkış ve hasar korunuyor; ekranlar incelendi. Özel kanıt ZIP SHA-256 `b7b0e158b83b225be88979b0a30df98d6c2a791ac9f0e9ee9fed28c6e07cbb93`. Tam doğal maç, fiziksel cihaz ve ortak entegrasyon ayrı.
