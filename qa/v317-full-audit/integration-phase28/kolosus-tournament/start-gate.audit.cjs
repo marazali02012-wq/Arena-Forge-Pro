@@ -9,6 +9,7 @@ a.ok(full.edits.length>=27);const next={source:undo(full.source,full.edits.slice
 let before=next.source,back=next.source;
 function undo(src,edits){for(const [from,to] of [...edits].reverse()){a.equal(src.split(to).length,2);src=src.replace(to,from);}return src;}
 before=undo(before,next.edits.slice(-4));back=undo(back,next.edits);a.equal(back,original);new Function(before);
+if(process.argv.includes('--latest')){next.source=full.source;new Function(next.source);a.equal(undo(full.source,full.edits),original);}
 function block(src,start,end){const i=src.indexOf(start),j=src.indexOf(end,i+1);a.ok(i>=0&&j>i);return src.slice(i,j);}
 async function run(src,kind,tournament=true){
  const sockets=[{userId:'u1',readyState:1,roomId:'r'},{userId:'u2',readyState:1,roomId:'r'}],logs=[];
