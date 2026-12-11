@@ -15,6 +15,14 @@ const ktRouting = KT_ENABLED ? require('./kolosus-tournament/room-routing.cjs').
   notify: (ws,type,payload) => send(ws,type,payload),
   ttlMs: QUEUE_TTL_MS
 }) : null;`);
+ edit("const guildApi = createGuildHandler(authClient, adminClient);",`const guildApi = createGuildHandler(authClient, adminClient);
+const ktApi = KT_ENABLED ? require('./kolosus-tournament/queue-api.cjs').createApi({
+  store:require('./kolosus-tournament/queue-api.cjs').queueStore(adminClient),authenticate,json
+}) : null;`);
+ edit("const server = http.createServer((req, res) => {",`const server = http.createServer((req, res) => {
+  if(ktApi && req.url?.startsWith('/api/v1/kolosus/')){
+    void ktApi(req,res).catch(()=>{if(!res.headersSent)json(res,503,{error:'tournament_unavailable'});else res.end();});return;
+  }`);
  edit("async function createMatchedRoom(modeId, players) {\n  const roomId = crypto.randomUUID();",`async function createMatchedRoom(modeId, players, tournament = null) {
   const roomId = tournament ? tournament.matchId : crypto.randomUUID();
   if(tournament && (!KT_ENABLED || modeId!=='colossus' || players.length!==2 ||
