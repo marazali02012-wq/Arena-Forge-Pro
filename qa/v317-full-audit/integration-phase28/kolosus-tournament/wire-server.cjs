@@ -54,6 +54,13 @@ const ktApi = KT_ENABLED ? require('./kolosus-tournament/queue-api.cjs').createA
  edit("if (message.type === 'leave') { send(ws, 'left_room'","if (message.type === 'leave') { ktRouting?.cancel(ws); send(ws, 'left_room'");
  edit("if (helloTimeout) clearTimeout(helloTimeout); removeFromQueue(ws); removeFromRoom(ws);","if (helloTimeout) clearTimeout(helloTimeout); ktRouting?.cancel(ws); removeFromQueue(ws); removeFromRoom(ws);");
  edit("const queueExpiry = setInterval(() => {\n  const now = Date.now();","const queueExpiry = setInterval(() => {\n  ktRouting?.expire();\n  const now = Date.now();");
+ edit("const KT_ENABLED = process.env.AFP_KOLOSUS_TOURNAMENT_QA === '1';", "const KT_ENABLED = process.env.AFP_KOLOSUS_TOURNAMENT_QA === '1';\nconst ktObjectiveCheck = KT_ENABLED ? require('./kolosus-tournament/objective-check.cjs') : null;");
+ edit("    inspectState(room, state, now);", "    if(room.tournamentId){const problem=ktObjectiveCheck.observe(room,state);if(problem)markSuspect(room,1,problem);}\n    inspectState(room, state, now);");
+ edit("    return finishRoom(room, consistent ? { kind: 'consensus', winnerSeat: a.winnerSeat, reason: a.reason || b.reason || 'reports_consistent' } : { kind: 'disputed', reason: 'reports_mismatch' });",`    if(consistent && room.tournamentId){
+      const problem=room.suspect || ktObjectiveCheck.terminal(room,a.winnerSeat,a.reason);
+      if(problem)return finishRoom(room,{kind:'disputed',reason:problem});
+    }
+    return finishRoom(room, consistent ? { kind: 'consensus', winnerSeat: a.winnerSeat, reason: a.reason || b.reason || 'reports_consistent' } : { kind: 'disputed', reason: 'reports_mismatch' });`);
  return {source,edits};
 }
 module.exports={wire};
