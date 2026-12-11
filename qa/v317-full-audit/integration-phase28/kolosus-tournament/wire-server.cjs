@@ -148,6 +148,16 @@ const queueExpiry = setInterval(() => {`);
  edit("  if (!timedOut) {\n    if (!room.resultTimer)", "  if(room.pending?.size){if(room.resultTimer){clearTimeout(room.resultTimer);room.resultTimer=null;}return;}\n  if (!timedOut) {\n    if (!room.resultTimer)");
  edit("  room.pending.set(uid, { timer, since: Date.now(), outbox: [] });", "  room.pending.set(uid, { timer, since: Date.now(), outbox: [] });\n  if(room.resultTimer){clearTimeout(room.resultTimer);room.resultTimer=null;}");
  edit("  for (const peer of room.sockets) if (peer !== ws) send(peer, 'peer_rejoined', { roomId: room.id, modeId: room.modeId, seat });", "  for (const peer of room.sockets) if (peer !== ws) send(peer, 'peer_rejoined', { roomId: room.id, modeId: room.modeId, seat });\n  if(p&&room.status==='started'&&room.results.size===1&&!room.pending.size)settleResults(room,false);");
+ // Never silently drop a command and then resume a corrupted simulation.
+ edit("  if (p) { if (p.outbox.length < MAX_OUTBOX) p.outbox.push(payload); return; }", `  if (p) {
+    if(p.outbox.length<MAX_OUTBOX)p.outbox.push(payload);
+    else finishRoom(room,{kind:'disputed',reason:'rejoin_action_overflow'});
+    return;
+  }`);
+ // Repeated concessions are not new gameplay actions and must not fill the queue.
+ edit("    if (actionType === 'concede' && !room.concedeFrom) room.concedeFrom = own.seat;", "    if(actionType==='concede'&&room.concedeFrom)return;\n    if (actionType === 'concede' && !room.concedeFrom) room.concedeFrom = own.seat;");
+ // A disputed terminal result must be retrievable during the existing TTL.
+ edit("  room.finishedUntil = outcome.kind === 'consensus' ? endedAt + FINISHED_ROOM_TTL_MS : 0;", "  room.finishedUntil = outcome.kind === 'consensus'||outcome.reason==='rejoin_action_overflow' ? endedAt + FINISHED_ROOM_TTL_MS : 0;");
  return {source,edits};
 }
 module.exports={wire};
