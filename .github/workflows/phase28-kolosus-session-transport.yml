@@ -8,6 +8,8 @@ on:
       - 'qa/v317-full-audit/integration-phase28/colossus-four-seat/colossus-session.cjs'
       - 'qa/v317-full-audit/integration-phase28/colossus-four-seat/colossus-reconnect.test.cjs'
       - 'qa/v317-full-audit/integration-phase28/colossus-four-seat/colossus-session-reconnect.test.cjs'
+      - 'qa/v317-full-audit/integration-phase28/colossus-four-seat/colossus-replay.test.cjs'
+      - 'qa/v317-full-audit/integration-phase28/colossus-four-seat/transport-worker*.cjs'
       - '.github/workflows/phase28-kolosus-session-transport.yml'
 permissions:
   contents: read
@@ -25,4 +27,4 @@ jobs:
       - name: Verify room, adapter and session reconnect (no assets or services)
         run: |
           node --check colossus-session.cjs
-          node --test colossus-room.test.cjs colossus-reconnect.test.cjs colossus-session-reconnect.test.cjs
+          node --test colossus-room.test.cjs colossus-reconnect.test.cjs colossus-session-reconnect.test.cjs colossus-replay.test.cjs transport-worker-reconnect.test.cjs
