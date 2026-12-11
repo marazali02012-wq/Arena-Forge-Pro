@@ -9,7 +9,7 @@ const M01='af37_kilicli_asker',MAX_TICKS=4500;
 function loadSession(path){
  const {SeatResources,ids}=loadRules(path),{Deployment}=loadDeployment(path),{FieldPilot}=loadField(path);
  class Session {
-  #adapter;#resources;#deploy;#field;#sockets=new Map();#users;#phase='waiting';#tick=0;#last=null;#result=null;
+  #adapter;#resources;#deploy;#field;#sockets=new Map();#users;#phase='waiting';#tick=0;#sequence=0;#last=null;#result=null;
   constructor({roomId,userIds,rosters,statsFor,seed}){
    if(!Array.isArray(userIds)||userIds.length!==4||new Set(userIds).size!==4||!Number.isSafeInteger(seed)||seed<1||seed>0xffffffff-3||typeof statsFor!=='function')throw Error('invalid_session');
    this.#users=userIds.slice();this.#resources=new SeatResources({mode:'duel'});this.#field=new FieldPilot(roomId);
@@ -23,7 +23,7 @@ function loadSession(path){
      return this.#deploy.play(id,req);
    }});
   }
-  #observe(frames){if(frames.some(e=>e.frame.type==='battle_start'))this.#phase='started';return frames;}
+  #observe(frames){if(frames.some(e=>e.frame.type==='battle_start'))this.#phase='started';for(const e of frames)if(e.frame.type==='command')this.#sequence=Math.max(this.#sequence,e.frame.event.serverSequence);return frames;}
   connect(socket,id,cursor,options){
    // Transport supplies authenticated replacement permission, never client payload.
    const out=this.#observe(this.#adapter.connect(socket,id,cursor,options));
@@ -38,9 +38,9 @@ function loadSession(path){
   #shared(){
     // Primitive canonical view only: not a full simulation checkpoint.
     const units=this.#deploy.state().map(u=>({unitId:u.unitId,seat:u.seat,team:u.team,heroType:u.heroType,lane:u.lane,x:u.x,hp:u.hp,cd:u.cd??0,windEnd:u._af290WindEnd??0,target:u._afTgt?.unitId??null,slotBit:u._afM01SlotBit??null})).sort((a,b)=>a.unitId.localeCompare(b.unitId));
-    return {tick:this.#tick,units,objective:structuredClone(this.#last?.objective??this.#field.objectiveState()),result:this.#result&&{...this.#result}};
+    return {tick:this.#tick,sequence:this.#sequence,units,objective:structuredClone(this.#last?.objective??this.#field.objectiveState()),result:this.#result&&{...this.#result}};
   }
-  #snapshot(socket,id){const shared=this.#shared();return {socket,frame:{type:'pilot_snapshot',shared,fingerprint:crypto.createHash('sha256').update(JSON.stringify(shared)).digest('hex'),own:this.#resources.state(id)}};}
+  #snapshot(socket,id){const shared=this.#shared();return {socket,frame:{type:'pilot_snapshot',roomId:shared.objective.roomId,seat:this.#users.indexOf(id)+1,shared,fingerprint:crypto.createHash('sha256').update(JSON.stringify(shared)).digest('hex'),own:this.#resources.state(id)}};}
   snapshots(){if(!['started','ended'].includes(this.#phase))return [];return [...this.#sockets].map(([socket,id])=>this.#snapshot(socket,id));}
   tick(){if(this.#phase!=='started')throw Error('not_started');this.#last=this.#deploy.advanceField(this.#field);this.#tick++;
    let winner=this.#last.objective.result,reason='control_target';if(!winner&&this.#tick>=MAX_TICKS){winner=this.#field.timeout();this.#last.objective=this.#field.objectiveState();reason='time_limit';}
