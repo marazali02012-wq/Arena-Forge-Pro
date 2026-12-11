@@ -22,6 +22,11 @@ BEGIN
  IF NOT public.afp_kt_candidate_claim_room(tournament,final,finalists) THEN RAISE EXCEPTION 'claim failed'; END IF;
  IF public.afp_kt_candidate_champion_reward(tournament) IS NOT NULL THEN RAISE EXCEPTION 'premature reward'; END IF;
  BEGIN
+  PERFORM public.afp_kt_candidate_pending_champion_deliveries();
+  RAISE EXCEPTION 'relay read payout queue';
+ EXCEPTION WHEN insufficient_privilege THEN NULL;
+ END;
+ BEGIN
    PERFORM public.afp_kt_candidate_cas(tournament,0,complete);
    RAISE EXCEPTION 'unverified final was accepted';
  EXCEPTION WHEN raise_exception THEN
@@ -56,6 +61,7 @@ BEGIN
  RESET ROLE;
 
  SET LOCAL ROLE afp_kt_payout_writer;
+ IF NOT (public.afp_kt_candidate_pending_champion_deliveries() @> jsonb_build_array(jsonb_build_object('rewardId',reward_ref,'account',winner,'tournamentId',tournament,'finalMatchId',final))) THEN RAISE EXCEPTION 'verified entitlement missing from payout queue'; END IF;
  BEGIN
    PERFORM public.afp_kt_candidate_confirm_champion_delivery(reward_ref,loser,'qa-wallet-1');
    RAISE EXCEPTION 'delivery accepted for wrong account';
@@ -72,6 +78,7 @@ BEGIN
  EXCEPTION WHEN raise_exception THEN
    IF SQLERRM<>'champion_delivery_conflict' THEN RAISE; END IF;
  END;
+ IF EXISTS(SELECT 1 FROM jsonb_array_elements(public.afp_kt_candidate_pending_champion_deliveries()) AS q(x) WHERE x->>'rewardId'=reward_ref) THEN RAISE EXCEPTION 'delivered entitlement still pending'; END IF;
  RESET ROLE;
 
  SET LOCAL ROLE service_role;
