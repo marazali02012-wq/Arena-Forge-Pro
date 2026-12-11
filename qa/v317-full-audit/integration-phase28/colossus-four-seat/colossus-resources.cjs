@@ -1,11 +1,10 @@
 'use strict';
 // QA prototype: extract resource rules from the pinned private HTML, isolate one VM state per player.
 // Not a sandbox for arbitrary source, not a combat engine, not a production authorization layer.
-const fs=require('node:fs'), vm=require('node:vm'), crypto=require('node:crypto'), a=require('node:assert/strict');
-const PIN='6857567ac26df82a1c6f702b8430fa7173b737277eb9ee34a62a05185966dc1c';
+const vm=require('node:vm'), a=require('node:assert/strict');
+const {readApprovedSource}=require('./colossus-source.cjs');
 function loadRules(path){
- const raw=fs.readFileSync(path);a.equal(crypto.createHash('sha256').update(raw).digest('hex'),PIN);
- const s=raw.toString('utf8');
+ const {text:s,hash}=readApprovedSource(path);
  function cut(x,y){const i=s.indexOf(x),j=s.indexOf(y,i+x.length);a(i>=0&&j>i,x);return s.slice(i,j);}
  const ids=JSON.parse(s.match(/const AF59_SELECTED_IDS=Object.freeze\((\[[^\]]+\])\);/)[1]);
  const rarity=JSON.parse(s.match(/const AF273_RARITY=Object.freeze\((\{[^}]+\})\);/)[1]);
@@ -40,6 +39,6 @@ function loadRules(path){
   tick(){if(this.#states.size!==4)throw Error('not_ready');this.#clock++;for(const c of this.#states.values()){c.elapsed=this.#clock*.04;c.goldClock+=c.dt;resourceTick.runInContext(c);}}
   play(id,request){const c=this.#states.get(id);if(!c)throw Error('unknown_seat');if(this.#states.size!==4||!request||request.type!=='play'||!Number.isSafeInteger(request.cardId)||!Number.isInteger(request.lane)||request.lane<0||request.lane>2)return null;c.request={cardId:request.cardId,lane:request.lane};const v=spend.runInContext(c);return v&&JSON.parse(JSON.stringify(v));}
  }
- return {SeatResources,ids,rarity,source:PIN};
+ return {SeatResources,ids,rarity,source:hash};
 }
 module.exports={loadRules};

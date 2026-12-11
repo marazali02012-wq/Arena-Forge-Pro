@@ -83,10 +83,16 @@ test('four sockets play the boss objective and recover one terminal verdict per 
  assert.equal(session.phase(),'ended');
  deliver(frames);
  await until(()=>seats.every(seat=>seat.frames.some(f=>f.type==='battle_end')));
+ const terminalFingerprints=new Set();
  for(const seat of seats){
+  const terminal=seat.frames.findLast(f=>f.type==='pilot_snapshot');
+  assert.deepEqual(terminal.shared.result,{winner:'A',reason:'control_target'});
+  terminalFingerprints.add(terminal.fingerprint);
   const result=seat.frames.filter(f=>f.type==='battle_end');
   assert.equal(result.length,1);
   assert.deepEqual(result[0].result,{winner:'A',reason:'control_target'});
  }
+ assert.equal(terminalFingerprints.size,1);
+ t.diagnostic('terminal fingerprint '+terminalFingerprints.values().next().value);
  assert.deepEqual(errors,[]);
 });

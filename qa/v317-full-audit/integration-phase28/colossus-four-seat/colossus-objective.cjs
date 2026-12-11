@@ -1,9 +1,9 @@
 'use strict';
 // Isolated objective bridge, not the full battle engine. Units and ticks must come from a trusted simulation.
-const fs=require('node:fs'),crypto=require('node:crypto'),vm=require('node:vm'),assert=require('node:assert/strict');
-const PIN='6857567ac26df82a1c6f702b8430fa7173b737277eb9ee34a62a05185966dc1c';
+const vm=require('node:vm'),assert=require('node:assert/strict');
+const {readApprovedSource}=require('./colossus-source.cjs');
 function loadObjective(path){
- const b=fs.readFileSync(path);assert.equal(crypto.createHash('sha256').update(b).digest('hex'),PIN);const s=b.toString('utf8');
+ const {text:s,hash}=readApprovedSource(path);
  function cut(a,z){const i=s.indexOf(a),j=s.indexOf(z,i+a.length);assert(i>=0&&j>i&&s.indexOf(a,i+1)<0,a);return s.slice(i,j);}
  const src=cut('function newColossusState(){',' function initColossusContext(')+cut(' function colossusStep(){',' const tickWithColossus=tick;');
  const boot=new vm.Script(src+'\nwindow.__AFPColossusState=newColossusState();');const step=new vm.Script('colossusStep()');
@@ -18,6 +18,6 @@ function loadObjective(path){
   timeout(){if(this.#end)return this.#end;const s=this.state();this.#end=s.score.A===s.score.B?'draw':s.score.A>s.score.B?'A':'B';this.#c.playing=false;return this.#end;}
   view(seat){if(!Number.isInteger(seat)||seat<1||seat>4)throw Error('invalid_seat');const s=this.state(),flip=seat>2;return {...s,x:flip?1-s.x:s.x,control:flip?-s.control:s.control,owner:s.owner===null?null:(s.owner===(flip?'B':'A')?'ally':'enemy'),score:{ally:s.score[flip?'B':'A'],enemy:s.score[flip?'A':'B']}};}
  }
- return {Objective,sourceHash:PIN};
+ return {Objective,sourceHash:hash};
 }
 module.exports={loadObjective};

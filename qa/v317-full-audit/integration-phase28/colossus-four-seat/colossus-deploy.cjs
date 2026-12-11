@@ -1,10 +1,11 @@
 'use strict';
 // QA deployment bridge: actual source placement/spawn with injected trusted stats.
 // Passive/equipment callbacks are deliberately disabled; no combat tick or production wiring.
-const fs=require('node:fs'),vm=require('node:vm'),crypto=require('node:crypto'),a=require('node:assert/strict');
+const vm=require('node:vm'),a=require('node:assert/strict');
+const {readApprovedSource}=require('./colossus-source.cjs');
 function loadDeployment(path){
- const b=fs.readFileSync(path);a.equal(crypto.createHash('sha256').update(b).digest('hex'),'6857567ac26df82a1c6f702b8430fa7173b737277eb9ee34a62a05185966dc1c');
- const s=b.toString('utf8');const ids=JSON.parse(s.match(/const AF59_SELECTED_IDS=Object.freeze\((\[[^\]]+\])\);/)[1]);
+ const {text:s}=readApprovedSource(path);
+ const ids=JSON.parse(s.match(/const AF59_SELECTED_IDS=Object.freeze\((\[[^\]]+\])\);/)[1]);
  const cut=(x,y)=>{const i=s.indexOf(x),j=s.indexOf(y,i+x.length);a(i>=0&&j>i,x);return s.slice(i,j)};
  const fn=x=>cut('function '+x+'(','\n}').concat('\n}');
  const src=cut('const AF214_SQUADS=','const HEROIC_PORTAL_HP=')+cut('const AF290_ROLES=','function af290BasicReady')+

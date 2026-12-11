@@ -9,3 +9,5 @@ node --test colossus-room.test.cjs colossus-replay.test.cjs colossus-reconnect.t
 ```
 
 Saha, deste ve boss testleri için [12 yamalı aday](../evidence/staging/P0-TWELVE-PATCH-PIN.md) HTML dosyasının mutlak yolunu `EXACT_HTML` olarak ver. Socket denetimi ayrıca `ws` gerektirir. `colossus-contract.cjs` ayrı olarak [11 yamalı kaynak](../evidence/staging/P0-ELEVEN-PATCH-PIN.md) ile çalışır.
+
+Faz 28 tabanı `80796b2f…` ve hızlı ödül arayüzü adayı `297901b0…` de hash kapısından geçer. `colossus-socket.audit.cjs` dört ayrı bağlantının aynı takım sonucunu ve aynı terminal parmak izini aldığını kontrol eder. `colossus-contract.cjs` seçilen HTML'nin bağlantı sözleşmesini ayrıca okur.

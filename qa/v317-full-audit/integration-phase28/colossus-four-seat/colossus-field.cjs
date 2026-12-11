@@ -1,11 +1,11 @@
 'use strict';
 // QA-only M01 pilot. Real source motion, windup, hit and boss pulse damage.
 // Scheduler, base stats, incoming modifiers, passives and portal combat are not production logic.
-const fs=require('node:fs'),vm=require('node:vm'),crypto=require('node:crypto'),a=require('node:assert/strict');
+const vm=require('node:vm'),a=require('node:assert/strict');
+const {readApprovedSource}=require('./colossus-source.cjs');
 const {loadObjective}=require('./colossus-objective.cjs');
-const PIN='6857567ac26df82a1c6f702b8430fa7173b737277eb9ee34a62a05185966dc1c';
 function loadField(path){
- const raw=fs.readFileSync(path);a.equal(crypto.createHash('sha256').update(raw).digest('hex'),PIN);const s=raw.toString('utf8');
+ const {text:s}=readApprovedSource(path);
  function cut(x,y){const i=s.indexOf(x),j=s.indexOf(y,i+x.length);a(i>=0&&j>i,x);return s.slice(i,j);}
  const fn=n=>cut('function '+n+'(','\n}')+'\n}';const one=n=>s.match(new RegExp('function '+n+'\\([^\\n]+'))[0];
  const src=[cut('const AF290_ROLES=','function af290Matchup('),cut('const AF264 =','const AF264_PASSIVES ='),fn('af264Type'),one('afp179IsBuried'),one('af264Buried'),one('af264Rooted'),one('af264Hidden'),one('af264Targetable'),fn('af264Victims'),fn('af264RearAttack'),cut('const AF268_GUNS=','const AF264_COST='),fn('af334CanRetainRangeTarget'),fn('afp296FaceTo'),s.match(/const AFP296_FACE_DEADZONE\s*=\s*[^;]+;/)[0],one('unitAttackRange'),one('af378D').split(' /*')[0],cut('function af323IsShooter(','// v3.40.53: AF37 combat-role'),fn('requiredUnitGap'),fn('afHeroicSpecialClearance'),fn('afHeroicOrdinaryMelee'),fn('af310MeleeClearance'),fn('af34055CanCrowdPortal'),fn('af214CrowdSlotBit'),fn('moveUnitWithSpacing'),fn('af264Pierce'),fn('af323ApplyHit'),fn('af327DealDamage')].join('\n');
