@@ -82,6 +82,28 @@ const queueExpiry = setInterval(() => {`);
     if(claim.error || claim.data!==true)throw new Error('tournament_room_claim_denied');
   }
   const recordId = await persistRoom(modeId, roomId, players);`);
+ // Tournament start must retain its durable record, even on permission errors.
+ edit("  if (!room.recordId) return; // Unranked guest room: start without database persistence.", "  if (!room.recordId && room.tournamentId) throw new Error('tournament_start_record_required');\n  if (!room.recordId) return; // Unranked guest room: start without database persistence.");
+ edit("      room.recordId = null; // Degrade to unranked; rewardDecision checks recordId.", "      if(room.tournamentId)throw new Error('tournament_start_persist_failed');\n      room.recordId = null; // Degrade to unranked; rewardDecision checks recordId.");
+ edit("      const startAt = Date.now() + 3500;", "      let startAt = Date.now() + 3500;");
+ edit("      catch (error) { room.status = 'aborted'; for (const peer of room.sockets) send(peer, 'server_error', { code: 'START_PERSIST_FAILED', message: error.message }); return; }", `      catch (error) {
+        if(room.tournamentId){
+          if(room.status==='ready')markRoomAborted(room,'tournament_start_failed');
+          else if(room.status==='aborted')dbUpdate(room,{status:'aborted'},'tournament start reconciliation');
+        }else room.status='aborted';
+        for (const peer of room.sockets) send(peer, 'server_error', { code: 'START_PERSIST_FAILED', message: error.message }); return;
+      }
+      if(room.tournamentId){
+        // Awaiting persistence allows a close/leave callback to abort this room.
+        // Never resurrect it or emit battle_start to a disconnected pair.
+        if(room.status!=='ready'||activeRooms.get(room.id)!==room||!room.recordId||room.clients.size!==2||
+          room.sockets.length!==2||room.sockets.some(peer=>peer.readyState!==WebSocket.OPEN||room.clients.get(peer.userId)?.socket!==peer)){
+          if(room.status==='ready')markRoomAborted(room,'tournament_start_cancelled');
+          else if(room.status==='aborted')dbUpdate(room,{status:'aborted'},'tournament start reconciliation');
+          return;
+        }
+        startAt=Date.now()+3500;
+      }`);
  return {source,edits};
 }
 module.exports={wire};
