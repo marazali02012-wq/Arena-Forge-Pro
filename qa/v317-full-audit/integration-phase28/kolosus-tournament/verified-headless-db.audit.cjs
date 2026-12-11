@@ -56,16 +56,43 @@ async function run(){
    await query('INSERT INTO public.afp_player_trophies(user_id,trophies) VALUES($1,100),($2,100)',ids);
    const raw=readFileSync(process.argv[3],'utf8');
    const digest=createHash('sha256').update(raw).digest('hex');
-   const opponentRaw=process.argv[4]==='--advanced'?execFileSync('python3',[
+   const syncProgression=process.argv[4]==='--progression';
+   const opponentRaw=(process.argv[4]==='--advanced'||syncProgression)?execFileSync('python3',[
      join(__dirname,'headless-result.audit.py'),'--advanced-fixture',process.argv[3]
    ],{encoding:'utf8'}):undefined;
    const opponentSha256=opponentRaw===undefined?undefined:createHash('sha256').update(opponentRaw).digest('hex');
-   for(const [i,id] of ids.entries()){
-     const version=await writer.rpc('afp_kt_publish_combat_profile',{p_user:id,p_expected_revision:0,p_profile:i===1?(opponentRaw??raw):raw});
-     assert.equal(version.data,'1');
+   if(syncProgression){
+     const sync=id=>writer.rpc('afp_kt_sync_server_combat_profile',{p_user:id});
+     await query('SAVEPOINT check_missing_export');
+     await assert.rejects(()=>sync(a),/progression_source_unavailable/);
+     await query('ROLLBACK TO SAVEPOINT check_missing_export');
+     await query(`CREATE TABLE public.qa_combat_progression(user_id uuid PRIMARY KEY,revision bigint,profile text);
+       CREATE VIEW public.afp_progression_combat_export AS SELECT * FROM public.qa_combat_progression;`);
+     await query('INSERT INTO public.qa_combat_progression VALUES($1,40,$3),($2,40,$3)',[a,b,raw]);
+     for(const id of ids)assert.equal((await sync(id)).data,'1');
+     await query('UPDATE public.qa_combat_progression SET revision=42,profile=$2 WHERE user_id=$1',[b,opponentRaw]);
+     assert.equal((await sync(b)).data,'2');
+     assert.equal((await sync(b)).data,'2');
+     await query('SAVEPOINT check_rewritten_revision');
+     await query('UPDATE public.qa_combat_progression SET profile=$2 WHERE user_id=$1',[b,raw]);
+     await assert.rejects(()=>sync(b),/progression_source_revision_conflict/);
+     await query('ROLLBACK TO SAVEPOINT check_rewritten_revision');
+     await query('SAVEPOINT check_relay');
+     await assert.rejects(()=>relay.rpc('afp_kt_sync_server_combat_profile',{p_user:b}),/permission denied/);
+     await query('ROLLBACK TO SAVEPOINT check_relay');
+   }else{
+     for(const [i,id] of ids.entries()){
+       const version=await writer.rpc('afp_kt_publish_combat_profile',{p_user:id,p_expected_revision:0,p_profile:i===1?(opponentRaw??raw):raw});
+       assert.equal(version.data,'1');
+     }
    }
    await relay.rpc('afp_kt_candidate_claim_room',{p_tournament:tournamentId,p_match:matchId,p_players:JSON.stringify(ids)});
    await relay.rpc('afp_kt_candidate_capture_profiles',{p_match:matchId,p_tournament:tournamentId,p_record:recordId});
+   if(syncProgression){
+     // The next profile revision may change, but this match must use its frozen loadout.
+     await query('UPDATE public.qa_combat_progression SET revision=43,profile=$2 WHERE user_id=$1',[b,raw]);
+     assert.equal((await writer.rpc('afp_kt_sync_server_combat_profile',{p_user:b})).data,'3');
+   }
    await query("UPDATE public.afp_mode_matches SET status='finished',started_at=to_timestamp($2/1000.0),finished_at=to_timestamp($3/1000.0) WHERE id=$1",[recordId,start,end]);
 
    const seqs=[0,0];
@@ -126,7 +153,7 @@ async function run(){
    const ledger=await query('SELECT count(*)::integer AS n FROM public.afp_trophy_ledger WHERE match_id=$1',[matchId]);
    assert.equal(ledger.rows[0].n,2);
    console.log(JSON.stringify({elapsedMs:result.record.elapsedMs,terminalHash:result.record.terminalHash,
-     advancedOpponent:opponentRaw!==undefined,peerWinnerIgnored:true,winnerTrophies:125,loserTrophies:80,ledgerEntries:2,retryPaid:false}));
+     advancedOpponent:opponentRaw!==undefined,syncProgression,peerWinnerIgnored:true,winnerTrophies:125,loserTrophies:80,ledgerEntries:2,retryPaid:false}));
  }finally{
    await query('ROLLBACK');
    await client.end();

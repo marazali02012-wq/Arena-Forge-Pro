@@ -10,6 +10,11 @@ Dört katılımcı iki ayrı 1v1 yarı final oynar. Yarı final galipleri 1v1 fi
 | Kupa ve şampiyon ödül hakkı | [kupa makbuzu](evidence/TROPHY-RECEIPT-QA.md), [şampiyon hak kaydı](champion-reward-outbox.sql) |
 | Diğer denetimler ve test ortamı | [Denetim arşivi](evidence), [GitHub test akışı](../../../../.github/workflows/phase28-kolosus-tournament-storage.yml) |
 
+## İzole sunucu bağlantıları
+
+- Şampiyon ödemesi için [işçi](champion-payout-service.cjs), `AFP_KT_PAYOUT_DATABASE_URL` ile ödül hakkı kuyruğunu, `AFP_KT_WALLET_DATABASE_URL` ile yetkili cüzdanı kullanır. Cüzdan `public.afp_wallet_deliver_approved_champion_reward(text,uuid,uuid,uuid,text)` işlevini sağlar. İşlev ödül kimliğini tekrar anahtarı olarak kullanır ve kalıcı teslimden sonra `durable`, `rewardId`, `account` ve `receiptId` döndürür.
+- [İlerleme eşitlemesi](progression-profile-sync.sql), yetkili ilerleme servisinin `afp_progression_combat_export` görünümündeki kart, deste ve ekipman kaydını alır. Görünüm yalnız sunucunun sahiplik ve ilerleme verilerine dayanır. Profil yayımlayıcı rolü maçtan önce `afp_kt_sync_server_combat_profile` çağırır. Maç başladıktan sonraki değişiklikler yakalanmış profili değiştirmez. Bağımsız motorun mevcut onaylı profil çifti kapısı uygulanır.
+
 ## Initial four-player tournament record
 User clarified: four players, two parallel 1v1 matches, first winner waits, losers eliminated, winners play 1v1 final, last winner champion. This supersedes earlier shared-boss 2v2 plan for this tournament. Do not change existing solo/1v1 battle rules or eight-player LHS.
 Exact22 HTML SHA256 0f1c40e0ea5d2792554a18266a26d2dafb9b5838802feb0ba747ba85751f2484 unchanged. In its code, existing LHS uses authenticated /api/v1/lhs/join, state, leave and tournamentMatchId; existing normal transport partySize:2. Dot compatibility report 950ec7c documents normal local server lacks four-seat Kolosus. Actual server tournament implementation not located through connector; no invented compatibility or fake engine. Reuse existing 1v1 engine, not four seats in one match. Authoritative result verifier must be implemented server-side; peer consensus is insufficient.
