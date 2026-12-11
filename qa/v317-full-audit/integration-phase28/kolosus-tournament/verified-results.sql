@@ -33,8 +33,8 @@ BEGIN
  SELECT x INTO slot FROM jsonb_array_elements(s->'matches') a(x) WHERE x->>'id'=m::text;
  IF slot IS NULL OR slot->>'status' IS DISTINCT FROM 'ready' OR slot->>'round' IS DISTINCT FROM s->>'phase'
  THEN RAISE EXCEPTION 'wrong_match'; END IF;
- IF jsonb_array_length(p_record->'players')<>2 OR NOT (p_record->'players' @> slot->'players')
- OR NOT (slot->'players' @> p_record->'players')
+ IF jsonb_array_length(p_record->'players')<>2 OR NOT ((p_record->'players') @> (slot->'players'))
+ OR NOT ((slot->'players') @> (p_record->'players'))
  OR (p_record->>'outcome'='draw' AND p_record->'winner' IS DISTINCT FROM 'null'::jsonb)
  OR (p_record->>'outcome'='win' AND (p_record->>'winner' IS NULL OR NOT (slot->'players' ? (p_record->>'winner'))))
  THEN RAISE EXCEPTION 'wrong_players_or_winner'; END IF;
