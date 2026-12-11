@@ -52,6 +52,8 @@ jobs:
         run: |
           psql -X -v ON_ERROR_STOP=1 -f settlement-guard.sql
           psql -X -v ON_ERROR_STOP=1 -f verified-claim-guard.sql
+      - name: Verify one champion entitlement per independently settled final
+        run: psql -X -v ON_ERROR_STOP=1 -f champion-reward-outbox.sql -f champion-reward-outbox.test.sql
       - name: Verify existing bracket
         run: node --test --test-concurrency=1 *.test.cjs
       - name: Install exact relay WebSocket dependency for isolated transport QA
