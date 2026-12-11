@@ -37,7 +37,7 @@ function loadSession(path){
   receive(socket,message){const out=this.#observe(this.#adapter.receive(socket,message));return [...out,...(out.some(e=>e.frame.type==='battle_start')?this.snapshots():[])];}
   #shared(){
     // Primitive canonical view only: not a full simulation checkpoint.
-    const units=this.#deploy.state().map(u=>({unitId:u.unitId,seat:u.seat,team:u.team,heroType:u.heroType,lane:u.lane,x:u.x,hp:u.hp,cd:u.cd??0,windEnd:u._af290WindEnd??0,target:u._afTgt?.unitId??null,slotBit:u._afM01SlotBit??null})).sort((a,b)=>a.unitId.localeCompare(b.unitId));
+    const units=this.#deploy.state().map(u=>({unitId:u.unitId,seat:u.seat,team:u.team,heroType:u.heroType,lane:u.lane,x:u.x,hp:u.hp,maxHp:u.maxHp,level:u.level,cd:u.cd??0,windEnd:u._af290WindEnd??0,target:u._afTgt?.unitId??null,slotBit:u._afM01SlotBit??null})).sort((a,b)=>a.unitId.localeCompare(b.unitId));
     return {tick:this.#tick,sequence:this.#sequence,units,objective:structuredClone(this.#last?.objective??this.#field.objectiveState()),result:this.#result&&{...this.#result}};
   }
   #snapshot(socket,id){const shared=this.#shared();return {socket,frame:{type:'pilot_snapshot',roomId:shared.objective.roomId,seat:this.#users.indexOf(id)+1,shared,fingerprint:crypto.createHash('sha256').update(JSON.stringify(shared)).digest('hex'),own:this.#resources.state(id)}};}

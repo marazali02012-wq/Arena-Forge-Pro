@@ -2,8 +2,9 @@
 import asyncio,json,secrets,sys,os
 from pathlib import Path
 from websockets.asyncio.server import serve
+from websockets.exceptions import ConnectionClosed
 
-async def main(html):
+async def main(html, browser=None):
     script=Path(__file__).with_suffix('.cjs')
     env={**os.environ,'EXACT_HTML':str(Path(html).resolve())}
     worker=await asyncio.create_subprocess_exec('node',str(script),'worker',env=env,stdin=asyncio.subprocess.PIPE,stdout=asyncio.subprocess.PIPE)
@@ -19,8 +20,17 @@ async def main(html):
                 try:await ws.send(json.dumps(e['frame']))
                 except Exception as ex:
                     if ws.state.name=='OPEN':raise ex
+    async def tick_to_result():
+        while True:
+            async with lock:
+                r=await rpc(op='advance')
+                await deliver(r)
+            if r['phase']=='ended':
+                return
+            await asyncio.sleep(.06)
+    battle=None
     async def handler(ws):
-        nonlocal counter,commands
+        nonlocal counter,commands,battle
         counter+=1;sid=str(counter);attached=False
         try:
             raw=await asyncio.wait_for(ws.recv(),5);msg=json.loads(raw)
@@ -42,7 +52,13 @@ async def main(html):
                     if m.get('type')=='command':
                         commands+=1
                         if commands==4:
-                            end=await rpc(op='finish');await deliver(end)
+                            if browser:
+                                battle=asyncio.create_task(tick_to_result())
+                            else:
+                                end=await rpc(op='finish');await deliver(end)
+        except ConnectionClosed as ex:
+            if ex.rcvd is None or ex.rcvd.code not in (1000,1001,4000):
+                errors.append(str(ex))
         except Exception as ex:errors.append(str(ex))
         finally:
             async with lock:
@@ -51,11 +67,15 @@ async def main(html):
     try:
         async with serve(handler,'127.0.0.1',0) as server:
             endpoint='ws://127.0.0.1:'+str(server.sockets[0].getsockname()[1])
-            proc=await asyncio.create_subprocess_exec('node',str(script),endpoint,json.dumps(tokens),env=env,stdout=asyncio.subprocess.PIPE,stderr=asyncio.subprocess.PIPE)
-            try:out,err=await asyncio.wait_for(proc.communicate(),40)
+            cmd=([sys.executable,str(Path(__file__).with_name('colossus-browser.audit.py')),browser,endpoint,json.dumps(tokens)]
+                 if browser else ['node',str(script),endpoint,json.dumps(tokens)])
+            proc=await asyncio.create_subprocess_exec(*cmd,env=env,stdout=asyncio.subprocess.PIPE,stderr=asyncio.subprocess.PIPE)
+            try:out,err=await asyncio.wait_for(proc.communicate(),100 if browser else 40)
             except TimeoutError:proc.kill();await proc.wait();raise
+            if battle:
+                await battle
             print(out.decode(),end='');print(err.decode(),end='');print(json.dumps({'acceptedCommands':commands,'errors':errors,'exit':proc.returncode}))
             assert proc.returncode==0 and commands==4 and not errors
     finally:
         worker.terminate();await worker.wait()
-if __name__=='__main__':asyncio.run(main(sys.argv[1]))
+if __name__=='__main__':asyncio.run(main(*sys.argv[1:]))

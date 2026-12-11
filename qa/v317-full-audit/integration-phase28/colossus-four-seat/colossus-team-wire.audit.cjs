@@ -11,6 +11,7 @@ if(process.argv[2]==='worker'){
    case 'connect':events=s.connect(m.socket,m.user,m.cursor,{replaceExisting:m.resume});break;
    case 'disconnect':events=s.disconnect(m.socket);break;
    case 'receive':events=s.receive(m.socket,m.message);if(m.message.type==='command'&&s.phase()==='started')events.push(...s.tick());break;
+   case 'advance':for(let i=0;i<20&&s.phase()==='started';i++)events=s.tick();break;
    case 'finish':for(let i=0;i<MAX_TICKS&&s.phase()==='started';i++){events=s.tick();damaged||=events.some(e=>e.frame.shared?.objective.hp<e.frame.shared?.objective.maxHp);}a.equal(s.phase(),'ended');a.ok(damaged);break;
    default:throw Error('unknown_op');
   }}catch(e){error=e.message;}console.log(JSON.stringify({events,error,phase:s.phase(),damaged}));

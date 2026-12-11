@@ -33,3 +33,12 @@ EXACT_HTML=/path/a895baa2.html node --test colossus-*.test.cjs
 ```
 
 Geri dönüş: a9cfa658 öncesi snapshot sözleşmesi korunmuş Git geçmişindedir; HTML değiştirilmedi. Yeni istemci henüz HTML'ye bağlanmadı. Gerçek dört tam istemcili 2v2 için kalan P0: gerçek çizim/komut köprüsü, tüm kart/yeteneklerin motor desteği, gerçek ağ taşıması ve doğrulanmış sunucu sonucu/ödül. Ana dal, ortak dal, Play ve canlı sistem değişmedi. Güncel R1.2 ve şartname kaynakları kontrol edildi; uzun şartnamenin tüm tarihsel satırlarının yeniden okunması teyit edilmedi.
+
+## Tam Chromium ekranlarıyla dört koltuklu QA
+
+```sh
+python3 build-four-seat-client.py /path/combined-a895.html /path/four-seat.html
+python3 colossus-team-wire.audit.py /path/combined-a895.html /path/four-seat.html
+```
+
+Yerel sunucu mevcut M01 motorunu çalıştırır. İzole tarayıcı bağlayıcısı dört ayrı koltuk için oyunun mevcut kart sürükleme, savaş alanı, boss ve sonuç ekranlarını kullanır. Dört istemcide boss hasarı, dördüncü koltuğun aynı odaya dönüşü, ortak terminal hash ve birer sonuç doğrulandı. İki zafer, iki mağlubiyet. Aynı aday üzerinde normal Arena 1v1 eşleşmesi ve kart hamlesi ayrıca geçti. 59 minyonlu sunucu motoru ve ödeme bu pilotta açık.
