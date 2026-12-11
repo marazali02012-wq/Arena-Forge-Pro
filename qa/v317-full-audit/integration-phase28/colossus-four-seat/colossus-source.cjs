@@ -12,8 +12,11 @@ const approved=[
 function readApprovedSource(path,{clientContract=false}={}){
  const raw=readFileSync(path);
  const hash=createHash('sha256').update(raw).digest('hex');
- const historicalClient='af196cb3808279c67ee2fc7ecacfeb3ed66e47580180dd2af197fa2dcd234832';
- if(!approved.includes(hash)&&!(clientContract&&hash===historicalClient))throw new Error('unsupported_colossus_source');
+ const contractOnly=[
+   'af196cb3808279c67ee2fc7ecacfeb3ed66e47580180dd2af197fa2dcd234832',
+   'a895baa2b0719caa742e584036c6670c51b11e06388f2e4f28f901652abb0e12',
+ ];
+ if(!approved.includes(hash)&&!(clientContract&&contractOnly.includes(hash)))throw new Error('unsupported_colossus_source');
  return {text:raw.toString('utf8'),hash};
 }
 module.exports={readApprovedSource};
