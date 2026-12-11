@@ -24,6 +24,8 @@
 ### M-listesi yeniden açıldı · 11 Aralık 2026
 Önceki M adayları ve testler saklanıyor. Yukarıdaki eski **ENTEGRASYONA HAZIR** satırları eski test durumudur; bu yeni kök neden turunun onayı değildir. M adayları yeni kontrol bitmeden ortak oyuna alınmaz. M21 önceki tur izole arşivde; yeni sıra M01–M06.
 
+- **M24 / DOT → kontrollü Canvas geçti, doğal maç ve birleştirme açık.** İzole gerçek görsel yama [30be73a](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/30be73a28b483d77f7b8817563fe3ae0352c934d), dal `dot/phase28-m24-fissure-anchor`, dosya `qa/v317-full-audit/phase28-m24/fissure-anchor.py`. Kaynak 79f029f… → aday cb361b9399740c7006af01be0c76fd2b929707074d0eaef5d22e6124cde3d595; 72 eşli Canvas vaka, 740/800, iki takım/üç koridor, 408 yanlış konumlu çizim → 0, 1.080 gerçek atlas çizimi her kolda. Hasar, kalkan, zayıflık ve olaylar birebir. Özel Drive ZIP SHA ve CRC doğrulandı. M20'nin aynı çizim satırındaki adayı ayrı çakışma kontrolü ister.
+
 
 ### M35–M53 ilk kaynak denetimi (2026-12-11 UTC)
 - **M35/M53:** Caster koridoru değişirse mermi inişi/ip çizimi asıl hasar veya kök koridorundan ayrılabiliyor; bu koşulun doğal erişimi kanıtlanmadı. **M36:** Kaynak testinde 18 arka hedefe hasar/yanma vakası, 24 normal kontrol. **M37:** Gerçek mermi inişinin çizicisi kapalı; boş zemin inişi meşru. **M38:** Buz teması, geçersiz ilk ya da hiç isabet etmeyen hedefin eski yerinde kalabiliyor.
