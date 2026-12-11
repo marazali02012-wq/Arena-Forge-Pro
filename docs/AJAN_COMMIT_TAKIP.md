@@ -6,14 +6,16 @@
 |---|---|---|
 | M01 orta koridor: aynı komutlarda konum farkı | [63f44aa](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/63f44aaa55b5a5fa2be5197ff7bd85c568cf5601) | Birleşik aday regresyonu; eski 88/89 HP ayrı açık |
 | M01 V3: yalnız ayak basışı | [fea829e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fea829ee0c32be5ada62b46368e1251e7a59c828) | Gövde örtüşmesi ve tam M01 görsel kabulü ayrı açık; M02 yetkisi yok |
-| P0 orta koridor: dost engel yüzünden vuramayan yakın dövüşçü | [e815784](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e815784246e2691dadc0520e9e996b8ac2658f03) | Tam maç ve yeni birleşik aday regresyonu |
-| P0 A11: Donuk Mızrakçı hasar tepkisi | [b401669](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b4016690dae33b37fd74a1bfefff44542469c349) | Birleşik aday ve gerçek cihaz regresyonu |
 
 **Kuyruktan çıkanlar:** Sezon, Kupa Yolu ve Gökyüzü, Sefer ve Yankı üzerine [1284311](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/128431165b4946c68e73b76165e1d6d3981fda77) bağımsız Dot adayında 7/7 birleşik testten geçti.  Sefer ve Yankı, [614c344](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/614c344bb0937d5ad77a66c4d878a809a9b5d7c6) izole ortak adayında birleşti ve tarayıcı testi geçti. Bu, `integration/phase28-cloud-verified` işaretçisinin güncellendiği, Play yayını veya cihaz kabulü anlamına gelmez. Adı verilen ortak dalın kontrol edilen ucu [0a96060](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0a96060e5b0e71154d6b59b8fd9bb3dffce12a8b). Üretim ve canlı sistem ayrı.
 
 ## Yeni P0 yayın sırası
 
 ### M-listesi yeniden açıldı · 11 Aralık 2026
+
+- **KARANLIK-800-MODA-DON-HIZLI — QA, oyun yaması değil:** Yalnız yerel Chromium, 800×360, hızlı ödül adayı `297901b04ff8da60549244c0542f12adfd65c60228bea4c90384750a3f252667`. Doğal Karanlık Geçit yenilgisi (47 sn / 11 kart). Düğme merkezi +111,9 ms'de tıklanabilir, tek güvenilir kullanıcı-tipi MODA DÖN tıklaması +228,7 ms, sayaç −10. Aynı moda döndü, yeni maç başlamadı. −10 kupa/+50 kredi/0 mühür, bir kayıp makbuzu; normal yeniden girişte değerler aynı, 0 çalışma zamanı hatası. Özel Drive ZIP SHA-256 `36f0f5f5efb2bc0f4dc23dd07d25f364536922cff9f0a7a35ee5b7ac9c54c5d9` (248.640 B), uzaktan hash ve sahibi dışında erişim olmadığı doğrulandı. Telefon, canlı, üretim ve ortak adayda entegrasyon değil.
+
+- **ORTA KORİDOR / A11 KAYNAK DOĞRULAMASI:** Exact `80796b2f86ad073f2c23bc89f34491804bd0152e46c4d9590aaa6f8933eb130d`: [e815784](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e815784246e2691dadc0520e9e996b8ac2658f03) dost engel ve uygun saldırı konumu için yedi değişikliğin tümü; [b401669](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b4016690dae33b37fd74a1bfefff44542469c349) Donuk Mızrakçı sekiz hasar karesi etkin, saldırı önceliği korunuyor. Yeniden uygulanmayacak; bu iki kaynak denetimi görsel kabul veya yeni doğal maç kanıtı değil.
 
 - **M04 / M16 KAYNAK DOĞRULAMASI — tekrar uygulanmayacak:** `80796b2f86ad073f2c23bc89f34491804bd0152e46c4d9590aaa6f8933eb130d` içinde [M04 `b1f8931`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b1f89310b7af1faf5c9c6c7f0c473c5936b97797) rüzgâr hazırlığından çıkışta önde, aynı koridorda ve engelsiz hedefi yeniden kontrol ediyor; gerekirse öne yeniden hedefliyor veya sıçramayı iptal ediyor. [M16 `7f1b879`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7f1b8794eb39e22d7b9c104b39245d800b9fe152) Son Kemik temas çizimini yalnız aynı efekt nesnesine bağlı pozitif hasar makbuzuyla açıyor; mezar taşı davranışı değişmiyor. İki yama birleştirme kuyruğundan çıkarıldı; doğal tam maç, görsel kabul ve fiziksel Android bu denetimde yapılmadı.
 
