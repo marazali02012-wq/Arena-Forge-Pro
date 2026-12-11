@@ -49,7 +49,23 @@ const ktApi = KT_ENABLED ? require('./kolosus-tournament/queue-api.cjs').createA
       return;
     }`);
  edit("    if (!BATTLE_MODES.has(room.modeId)) throw new Error('online_battle_not_supported_for_mode');",`    if (!BATTLE_MODES.has(room.modeId) && !(KT_ENABLED && room.modeId==='colossus' && room.tournamentId)) throw new Error('online_battle_not_supported_for_mode');`);
- edit("  if (room.isGuest) return none('unranked_guest');","  if (room.tournamentId) return none('tournament_rewards_pending');\n  if (room.isGuest) return none('unranked_guest');");
+ edit("  if (room.isGuest) return none('unranked_guest');", `  if (room.tournamentId) return none('tournament_rewards_pending');
+  if (room.isGuest) return none('unranked_guest');
+  if (outcome.kind === 'consensus') {
+    const reports = [...room.results.values()];
+    const id = 'r1:' + room.id;
+    if (reports.length !== 2 || reports.some(report => report.resultId !== id)) return none('terminal_unconfirmed');
+    const conceded = outcome.winnerSeat > 0 && room.concedeFrom === 3 - outcome.winnerSeat &&
+      reports.every(report => ['concede', 'opponent-concede'].includes(report.reason));
+    if (!conceded) {
+      const final = room.lastStateMsg?.state?.final;
+      const reasons = room.modeId === 'flag' ? ['flags'] : ['portal', 'timeout', 'draw'];
+      if (!reasons.includes(outcome.reason) || !room.finalSnapshotSeq || final?.matchId !== room.id ||
+          final.resultId !== id || final.winnerSeat !== outcome.winnerSeat ||
+          (outcome.reason === 'draw' && outcome.winnerSeat !== 0) ||
+          (outcome.reason === 'portal' && outcome.winnerSeat === 0)) return none('terminal_unconfirmed');
+    }
+  }`);
  edit("if (message.type === 'cancel_queue') { removeFromQueue(ws);","if (message.type === 'cancel_queue') { ktRouting?.cancel(ws); removeFromQueue(ws);");
  edit("if (message.type === 'leave') { send(ws, 'left_room'","if (message.type === 'leave') { ktRouting?.cancel(ws); send(ws, 'left_room'");
  edit("if (helloTimeout) clearTimeout(helloTimeout); removeFromQueue(ws); removeFromRoom(ws);","if (helloTimeout) clearTimeout(helloTimeout); ktRouting?.cancel(ws); removeFromQueue(ws); removeFromRoom(ws);");
