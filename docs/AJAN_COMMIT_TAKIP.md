@@ -25,6 +25,15 @@
 Önceki M adayları ve testler saklanıyor. Yukarıdaki eski **ENTEGRASYONA HAZIR** satırları eski test durumudur; bu yeni kök neden turunun onayı değildir. M adayları yeni kontrol bitmeden ortak oyuna alınmaz. M21 önceki tur izole arşivde; yeni sıra M01–M06.
 
 
+### M35–M53 ilk kaynak denetimi (2026-12-11 UTC)
+- **M35/M53:** Caster koridoru değişirse mermi inişi/ip çizimi asıl hasar veya kök koridorundan ayrılabiliyor; bu koşulun doğal erişimi kanıtlanmadı. **M36:** Kaynak testinde 18 arka hedefe hasar/yanma vakası, 24 normal kontrol. **M37:** Gerçek mermi inişinin çizicisi kapalı; boş zemin inişi meşru. **M38:** Buz teması, geçersiz ilk ya da hiç isabet etmeyen hedefin eski yerinde kalabiliyor.
+- **M39–M42:** Büyü Mührü ikinci temas çizimi, İkiz Kıvılcım ikinci mermi sunumu, Kor Çemberi sınır/gecikmeli iniş çizimi ve Kesilen Soluk saldırı-temposu işareti mevcut çizici rotasında ayrı görünmüyor; ilk efektler ve mevcut hasar/yetenekler korunacak. Gözle savaş kabulü yapılmadı.
+- **M43:** 42 kaynak vakasının 12'sinde gerçek dost şifası değişmedi ama ışık yakındaki rakibe kaydı. **M44:** 54 kaynak vakasında 36 başarısız Ruh Payı'nda tamamlanma halkası; 18 geçerli kontrol. **M45:** Arka yarıya eski sınırda çizilen çağırma ışığı, Ruh Çağırıcı'nın ileri doğan kendi ruhuna yetişmiyor. **M46:** Zehir gerçekten düşmana uygulanıyor, çizimi yakındaki dosta bağlanabiliyor.
+- **M47:** Başka şifacı tetiklediğinde parlayan Taze Filiz ve görünmeyen ilk geçerli kendi şifası. **M48:** Gerçek hasar yokken yüzde 40 eşiği pembe temas çiziyor, geçerli atılım ayrı. **M49:** Kaynak alıcı testinde 12 sahte yıldırım atlası; 12 gerçek etki kontrolü. **M50:** Tempo/yavaşlama alıcı pakette, özel marker yerel; genel mermi çizimi var. **M51:** Ana hedef tam canlıyken ikinci hedefin iyileştirme önceliği doğal tasarım teyidi bekliyor. **M52:** Gerçek kalkan değeri ve süre değişmezken kubbe geçici olarak altından maviye dönüyor.
+- Yukarıdaki satırlar kaynak düzeyi. M06 iki yerel istemci gerçek aynı maça girdi; 353 eşleşen kayıt gözlendi, fakat M06 hazır ele gelmedi. Yerel gerçek iniş/ikinci koltuk ve yeniden bağlanma kabulü açık. M14'te açılış elinde Samuray yoktu; maç görseli kusur kanıtı değil.
+
+
+
 ### M22–M34 ilk kaynak denetimi (2026-12-11 UTC)
 - **M22:** Kalkan gerçekten kırıldıktan sonra ortak çizici etkiyi yakındaki gövdeye kaydırıyor; 36 kaynak vakasında 6/6 kalabalık konum hatası. M23: Kehribar Şövalye'nin arşivden gelen iki darbe/karşı vuruş klibi, gerçek yönlendirme veya karşı isabete bağlanmamış.
 - **M24:** Kutup çatlağı gerçek sabit konum yerine başka gövdeye bağlanıyor. İzole kaynak karşılaştırmasında 60 vakada boyut, 48'inde ayrıca x değişiyordu; 300 kontrol aynı. Tarayıcı A/B düzeneği hazır; gerçek görüntü onayı bekliyor.
