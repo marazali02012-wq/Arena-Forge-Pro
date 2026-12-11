@@ -24,6 +24,17 @@
 ### M-listesi yeniden açıldı · 11 Aralık 2026
 Önceki M adayları ve testler saklanıyor. Yukarıdaki eski **ENTEGRASYONA HAZIR** satırları eski test durumudur; bu yeni kök neden turunun onayı değildir. M adayları yeni kontrol bitmeden ortak oyuna alınmaz. M21 önceki tur izole arşivde; yeni sıra M01–M06.
 
+
+### M22–M34 ilk kaynak denetimi (2026-12-11 UTC)
+- **M22:** Kalkan gerçekten kırıldıktan sonra ortak çizici etkiyi yakındaki gövdeye kaydırıyor; 36 kaynak vakasında 6/6 kalabalık konum hatası. M23: Kehribar Şövalye'nin arşivden gelen iki darbe/karşı vuruş klibi, gerçek yönlendirme veya karşı isabete bağlanmamış.
+- **M24:** Kutup çatlağı gerçek sabit konum yerine başka gövdeye bağlanıyor. İzole kaynak karşılaştırmasında 60 vakada boyut, 48'inde ayrıca x değişiyordu; 300 kontrol aynı. Tarayıcı A/B düzeneği hazır; gerçek görüntü onayı bekliyor.
+- **M25:** 25→29 özel poz geçişi yeni regresyon değil, eski arşivde de var; görsel sıçrama doğal savaşta doğrulanmadı. M26: Taş Devi teması elin en aşağı pozundan önce; eski yeniden eşleme yere teması kanıtlamadı.
+- **M27:** Zararsız süre dolumu ve gerçek kırılmanın kubbe kapanış kareleri 24/24 aynı, hasar ve ek patlama ayrı. M28: Hedef kaçtığında veya havuz sınırı dolduğunda havuz oluşmuyor ama 24 numaralı görsel koşulsuz üretiliyor.
+- **M29:** Kaynak aktarım testinde hedef ölünce ana istemci kökü çizmezken ikinci istemci eski zeminde çizdi. M30: İlerleyen alev çizimi kapalı; mevcut sabit atlasın en parlak karesi gerçek hasardan yaklaşık .625 s sonra. Gerçek savaş estetiği açık.
+- **M31:** Altı karma vakada buz bağışık hedefe çizilirken başka hedef hasar aldı; altı tam bağışıklık vakasında hasarsız temas çıktı. M32: Geçerli ok/işaret çağrıları ortak kapatma sonrası çizilmedi ve yalnız M03 için geri açılmış. M33: İki arbalet oku ve isabetin eski çizicileri no-op, ayrı atlas çalışıyor. M34: Mühendis Nişancı (eski M19 iş etiketi değil), en belirgin çizgi isabet kontrolünden sonra eski konumu gösteriyor; hareketli hedefte gerçek maç RED henüz yok.
+- Bu satırların tamamı ilk kaynak/varlık denetimi; görsel onay, yeni ortak oyun yaması veya fiziksel cihaz kabulü değildir.
+
+
 - **M11 / DOT → kontrollü Canvas onayı, doğal maç açık.** İzole gerçek oyun düzeltme tarifi: [86d64b2](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/86d64b217fdff364ca814645cce218b97a0ec7f9), `dot/phase28-m11-counter-target`, `qa/v317-full-audit/phase28-m11/counter-target.py`. Kaynak 79f029f…; birebir aday 3edde102865496dbba48c1020dde1a7c77314cc50cff4a44b003fc0330aa7402. 48/48 kontrollü stok/aday Canvas çifti, 740/800, iki takım, üç koridor. 12 yanlış okçu hasarı iptal, 12 geçerli yakın dövüş yedeğine aynı anda −16, 24 geçerli kontrol aynı. Güvenli Drive kanıtı doğrulandı. Ortak dala alınmadı; doğal maç teyidi ve iki elli animasyon ayrı.
 - **M05 görsel kanıt paketi doğrulandı.** Çift hedef gerçek yerel maç kanıtı özel Drive yedeğinde. İptal denemesinde iki gerçek bırakış oldu ve Alize isabet etti ama hiçbir sersemletme oluşmadı: tetiklenmeyen düzenek, oyun hatası veya iptal onayı değil.
 
