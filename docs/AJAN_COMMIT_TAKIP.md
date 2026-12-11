@@ -4,6 +4,7 @@
 
 | Yama | Doğrulanmış commit | Kalan koşul |
 |---|---|---|
+| M10 Kızıl Düellocu: boşa çıkan hamlede sahte temas | [c83d155](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c83d15551407ba21dbe2e71b6feed1c15160e813) | Birleşik aday ve doğal maç |
 | M03 Orman Okçusu: yedek çizimde ok gerçek yaydan çıkar | [1aacbe5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1aacbe520b6a9fa374070d348f02ba9b3550e62d) | Birleşik aday, eski gerçek Android/WebView |
 | M07 Toprak Yarıcı: rakipte yanlış yeraltı izi | [d1a2eb5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d1a2eb569d4b7f2098a7fe5b3550532861c43a91) | Birleşik aday, doğal maç, fiziksel Android |
 | M04 Koçbaşı: yanlış arka hedefe sıçrama | [b1f8931](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b1f89310b7af1faf5c9c6c7f0c473c5936b97797) | Birleşik aday, doğal tam maç ve fiziksel Android |
@@ -58,6 +59,12 @@
 **Görev devri:** 1, 2, 3 ve 6 numaralı işlerin eski ajan oturumu yeni oturumda görünmedi; yeni ajanlar önceki dalı ve aynı kanıtı devraldı. 4 ve 5 mevcut görevde kaldı. Kayıt dalı dışında birleştirme yapılmadı.
 
 ## Oyun yamaları ve birleşik adaylar
+
+### c83d155 · M10 Kızıl Düellocu: doğrulanmış temas efekti
+- **ENTEGRASYONA HAZIR** · İzole çizim yaması · Ajan 4 · 2026-12-11T00:00:02Z · `dot/phase28-systems`.
+- [`c83d15551407ba21dbe2e71b6feed1c15160e813`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c83d15551407ba21dbe2e71b6feed1c15160e813) · `qa/v317-full-audit/phase28-systems/m10-duel-mark-render-receipt.py`.
+- Kaynak/geri dönüş `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`; aday `6fbb88223ef935449510874c20ae255ba85be37c19b65d478e73ece4e06c58cc`.
+- 740/800 kontrollü gerçek Canvas, iki takım/üç koridor, 36 eş vaka/1692 eş adım. Boşa çıkan 228 çizim→0; geçerli ve kalkan emilimli 456→456. Hasar, işaret, konum, evre ve HUD korunuyor. Özel kanıt ZIP SHA-256 `01cb26932417e002db0fdaef9ffb93d0bd18cbfdff74f616b8426456d0d095a4`. Birleşik aday/tam doğal maç/fiziksel cihaz ayrı.
 
 ### 1aacbe5 · M03 Orman Okçusu: yedek yay çiziminde doğru ok çıkışı
 - **ENTEGRASYONA HAZIR** · İzole çizim yaması · Ajan 2 · 2026-12-10T23:53:07Z · `dot/phase28-art`.
