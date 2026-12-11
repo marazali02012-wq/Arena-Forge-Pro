@@ -49,7 +49,9 @@ jobs:
           python3 persistence.test.py
           python3 queue.test.py
       - name: Install strict verified transition guard
-        run: psql -X -v ON_ERROR_STOP=1 -f settlement-guard.sql
+        run: |
+          psql -X -v ON_ERROR_STOP=1 -f settlement-guard.sql
+          psql -X -v ON_ERROR_STOP=1 -f verified-claim-guard.sql
       - name: Verify existing bracket
         run: node --test --test-concurrency=1 *.test.cjs
       - name: Install exact relay WebSocket dependency for isolated transport QA
