@@ -21,6 +21,17 @@
 
 ## Yeni P0 yayın sırası
 
+### M-listesi yeniden açıldı · 11 Aralık 2026
+Önceki M adayları ve testler saklanıyor. Yukarıdaki eski **ENTEGRASYONA HAZIR** satırları eski test durumudur; bu yeni kök neden turunun onayı değildir. M adayları yeni kontrol bitmeden ortak oyuna alınmaz. M21 önceki tur izole arşivde; yeni sıra M01–M06.
+- **M01:** 800 alt koridor stock izinde yakın askerin takım içi derinliği +5,80756 CSS karşısında aynı anda gelen −6,48 yan konum ofsetiyle çakışıyor. Gerçek t45–47 adımları yan ofset karışımıyla birebir eşleşiyor; t70’te aynı düşman durma çizgisi, t90/97’de pozun başları üst üste getiriyor. Doğru çizim sırası ve güncel poz önbelleğinde de oluyor. Çıkarılmış tek-terim karşılaştırması nedeni ayırdı; ürün çözümü/ayak-kılıç-kapak onayı yok.
+- **M02:** Genel `tau` darbe anında gerçekten .35→0 değişiyor, fakat özel FBX kalkan anahtarı `bulkGrip` ağırlık 1 ile kol matrisini üstüne yazıyor. 16 gerçek darbe karesinde kalkan farkı <.000009 CSS px, normal 432 satır aynı; zamanlama adayı RED. Darbe anahtarı görseli açık.
+- **M03:** İskelet atlası hazır değilken bağımsız özgün sprite çiziliyor; eski ok çizeri kemik matrisi olmadan çıkıyor. Kontrollü gerçek Canvas 232 stock yedek/gövdeli ve 232 hazır kontrolle ayrıldı; adayın etkisi bu koşulla sınırlı. Eski Android’de doğal atlas arızası kanıtlanmadı.
+- **M04:** Önceki yerel RED ve onarım kayıtları saklandı; kalkış denetimi için ayrı kaynak karşı-olgusu yürütülüyor.
+- **M05:** İlk doğal isabet geçişi eski kanıt; iki hedef sırası ve başka koridor olumsuz kontrolü yeniden araştırılıyor. Henüz yeni hata kanıtı yok.
+- **M06:** Eski atlas REC aralığı boşken gerçek hasar sonrası motor REC’e geçiyor. Yalnız aralığı açan karşı-olgu 24 emme/boşa hamlede yanlış kare üretir; gerçek hasara bağlı per-cast aday 12 isabette çalışıyor, 36 kontrolde yeni kare yok. Yerel Canvas; çevrim içi ikinci koltuk açık.
+
+Ayrı entegrasyon dalında 20 yamalı `3dec8bf7846d4bc12e13eeffdadb88d64d12eb437898920fb58e78b61dcb64a0` hazırlanmış ama kabul edilmemiştir; 79f kök neden matrisiyle karıştırılmaz.
+
 **Zorunlu kök neden kapısı:** Önce gerçek RED, tetikleyici, kaynak kod/varlık ve ayrı kontrol. Sonra en küçük güvenli yama, aynı koşul GREEN, regresyon ve görsel işlerde 740×360/800×360 önce/sonra. Kök neden kanıtlanmadıysa açık bırak; belirtiyi örten aday birleştirilmez.
 
 - M02 Ağır Zırhlı zamanlama adayı **REDDEDİLDİ**: 740/800 masaüstü Canvas, 32 eş senaryo/1.728 adım. Hasar, siper ve kesilme korunuyor; gerçek darbe karesinde kalkan inişi iyileşmedi. Özel görsel kanıt saklandı. Oyun değişmedi.
