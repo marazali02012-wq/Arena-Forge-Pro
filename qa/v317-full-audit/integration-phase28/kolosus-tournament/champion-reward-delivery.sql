@@ -51,4 +51,20 @@ LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,public AS $$
  WHERE r.tournament_id=p_tournament
 $$;
 
+-- Only the payout worker can discover undelivered entitlements. This is not
+-- a wallet credit or a claim/lease: concurrent delivery must use reward_id
+-- as the durable wallet idempotency key.
+CREATE FUNCTION public.afp_kt_candidate_pending_champion_deliveries() RETURNS jsonb
+LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,public AS $
+ SELECT coalesce(jsonb_agg(jsonb_build_object('rewardId',q.reward_id,
+  'account',q.account_id,'tournamentId',q.tournament_id,'finalMatchId',q.final_match_id)
+  ORDER BY q.created_at,q.reward_id),'[]'::jsonb)
+ FROM (SELECT r.* FROM public.afp_kt_candidate_champion_rewards r
+  WHERE NOT EXISTS(SELECT 1 FROM public.afp_kt_candidate_champion_deliveries d WHERE d.reward_id=r.reward_id)
+  ORDER BY r.created_at,r.reward_id LIMIT 32) q
+$;
+REVOKE ALL ON FUNCTION public.afp_kt_candidate_pending_champion_deliveries()
+ FROM PUBLIC,anon,authenticated,service_role,afp_kt_verifier,afp_kt_recovery,afp_kt_payout_writer;
+GRANT EXECUTE ON FUNCTION public.afp_kt_candidate_pending_champion_deliveries() TO afp_kt_payout_writer;
+
 COMMIT;
