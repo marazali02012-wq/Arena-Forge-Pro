@@ -20,6 +20,8 @@
 
 ## Yeni P0 yayın sırası
 
+**Zorunlu kök neden kapısı:** Önce gerçek RED, tetikleyici, kaynak kod/varlık ve ayrı kontrol. Sonra en küçük güvenli yama, aynı koşul GREEN, regresyon ve görsel işlerde 740×360/800×360 önce/sonra. Kök neden kanıtlanmadıysa açık bırak; belirtiyi örten aday birleştirilmez.
+
 - M02 Ağır Zırhlı zamanlama adayı **REDDEDİLDİ**: 740/800 masaüstü Canvas, 32 eş senaryo/1.728 adım. Hasar, siper ve kesilme korunuyor; gerçek darbe karesinde kalkan inişi iyileşmedi. Özel görsel kanıt saklandı. Oyun değişmedi.
 
 - M01 görsel kalkan V3 `944464f7050a1311589e86e17babd619c6e942d1f72daad2adfb8ed675b52b2c` **REDDEDİLDİ**: 740/800 gerçek Canvas 202 eş motor adımı ve 18 aktif kalkan çizimi; hasar, sayı, mezar, ayak ve kılıç korundu. 800 kritik kare yeni duruşu çizmedi; 740 omuz/kalkan örtüşmesi sürdü. Özel Drive görsel kanıtı doğrulandı; SHA-256 `e950f5c49d5f8e3f3d9f104cfe55d7e8ce26f1468ae1f8932e050e4a6fce0457`. Ürün commit’i, ortak değişiklik veya M02 başlangıcı yok.
