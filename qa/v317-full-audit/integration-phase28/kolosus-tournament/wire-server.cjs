@@ -77,6 +77,11 @@ const queueExpiry = setInterval(() => {`);
  edit("function finalDigest(state) {", "function finalDigest(state, tournament = false) {");
  edit("  const raw = JSON.stringify(obj); let h = 0x811c9dc5;", "  if(tournament){const o=state.colossus;obj.k=o?[o.hp,o.maxHp,o.control,o.owner,o.x,o.score?.ally,o.score?.enemy,o.pulse,o.phase]:null;}\n  const raw = JSON.stringify(obj); let h = 0x811c9dc5;");
  edit("room.lastDigest = finalDigest(state);","room.lastDigest = finalDigest(state, !!room.tournamentId);");
+ edit("  const recordId = await persistRoom(modeId, roomId, players);",`  if(tournament){
+    const claim=await adminClient.rpc('afp_kt_candidate_claim_room',{p_tournament:tournament.tournamentId,p_match:roomId,p_players:players.map(p=>p.user.id)});
+    if(claim.error || claim.data!==true)throw new Error('tournament_room_claim_denied');
+  }
+  const recordId = await persistRoom(modeId, roomId, players);`);
  return {source,edits};
 }
 module.exports={wire};
