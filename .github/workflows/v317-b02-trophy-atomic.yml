@@ -1,10 +1,11 @@
 name: V317 B02 isolated PostgreSQL QA
 on:
   push:
-    branches: [recovery/v317-full-audit]
+    branches: [recovery/v317-full-audit, qa/phase28-independent-integration]
     paths:
       - 'qa/v317-full-audit/b02-trophy-atomic/**'
       - '.github/workflows/v317-b02-trophy-atomic.yml'
+      - 'sunucu/01_kupa_otorite.sql'
 permissions:
   contents: read
 jobs:
