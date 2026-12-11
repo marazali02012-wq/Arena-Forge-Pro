@@ -74,6 +74,9 @@ const ktApi = KT_ENABLED ? require('./kolosus-tournament/queue-api.cjs').createA
 })() : null;
 const queueExpiry = setInterval(() => {`);
  edit("function shutdown() { clearInterval(heartbeat); clearInterval(queueExpiry);", "function shutdown() { if(ktResultTimer)clearInterval(ktResultTimer); clearInterval(heartbeat); clearInterval(queueExpiry);");
+ edit("function finalDigest(state) {", "function finalDigest(state, tournament = false) {");
+ edit("  const raw = JSON.stringify(obj); let h = 0x811c9dc5;", "  if(tournament){const o=state.colossus;obj.k=o?[o.hp,o.maxHp,o.control,o.owner,o.x,o.score?.ally,o.score?.enemy,o.pulse,o.phase]:null;}\n  const raw = JSON.stringify(obj); let h = 0x811c9dc5;");
+ edit("room.lastDigest = finalDigest(state);","room.lastDigest = finalDigest(state, !!room.tournamentId);");
  return {source,edits};
 }
 module.exports={wire};
