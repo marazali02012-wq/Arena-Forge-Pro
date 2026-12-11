@@ -26,3 +26,13 @@ EXACT_HTML=/path/ack-candidate.html node --test ack-guard.test.cjs
 ```
 
 Yerel Node 22.16.0: önceki aday 8/11, yeni aday 11/11. Önceki yedi senaryo korunuyor. Yeni aday SHA-256 `a895baa2b0719caa742e584036c6670c51b11e06388f2e4f28f901652abb0e12`, 87.531.366 bayt; ters dönüş bayt eşit. GitHub'daki yama ve test blobları yerel dosyalarla birebir eşleşti. Dot kontrolü `7130238`. Tam Chromium sayfası denemesi çalışma ortamında ERR_BLOCKED_BY_ADMINISTRATOR ile durdu; engel aşılmadı. Bu testler kontrollü soket/saat ile gerçek kaynak kodu üzerinde çalıştı; gerçek maç, 2v2, üretim veya cihaz kabulü değildir. Uzun şartnamenin tam yeniden okunması bu turda teyit edilmedi. Canlı oyun, ortak dal ve Play değişmedi.
+
+## Gerçek yerel WebSocket taşıma doğrulaması
+
+Node 22.16.0 yerleşik WebSocket ve Python websockets 16.0 ile iki ayrı istemci bağlamı, gerçek loopback bağlantısı ve izole test sunucusu kullanıldı. Üretim sunucusuna bağlanılmadı. Gerçek HTML'nin ağ betiği çıkarıldı; sadece tarayıcı ortamı ve soket hedefi test için sağlandı. Normal dönüş, yanlış oda onayı, yanlış koltuk onayı: önceki aday 1/3 (iki yanlış onay kabul edildi), düzeltilmiş aday 3/3; her başarılı koşuda bir hamle karşı istemciye tek kez ulaştı, doğru oda/koltuk korundu. Normal dönüş bir, hatalı onaydan sonra doğru dönüş iki deneme. İkinci istemci bağlantısı kopmadı. Aday hash değişmedi.
+
+```sh
+python wire-audit.py /path/ack-candidate.html
+```
+
+Test dosyalarının blob özetleri yerel/GitHub eşit: wire-audit.py `296ecae47224bc5e85f21bffd92ea924b187b9b6`, wire-client.cjs `ceaf99ae69fac1a1a9fcaac0bb7e83feec0315cc`. R1.2 NETCODE-SYNC, RED-TEST, DELTA-DEBUG uygulanmış; uzun şartnamenin tüm tarihsel satırlarının yeniden okunması teyit edilmedi. Bu gerçek ağ taşıma testidir, tam oyun motorlu savaş, gerçek hesap, ödül veya fiziksel cihaz kabulü değildir. Chromium erişim engeli sürüyor. Ürün, ortak dal ve canlı ortam değiştirilmedi.
