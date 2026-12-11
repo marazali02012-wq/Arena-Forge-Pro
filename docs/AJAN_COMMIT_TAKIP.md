@@ -24,6 +24,8 @@
 ### M-listesi yeniden açıldı · 11 Aralık 2026
 Önceki M adayları ve testler saklanıyor. Yukarıdaki eski **ENTEGRASYONA HAZIR** satırları eski test durumudur; bu yeni kök neden turunun onayı değildir. M adayları yeni kontrol bitmeden ortak oyuna alınmaz. M21 önceki tur izole arşivde; yeni sıra M01–M06.
 
+- **M36 / Ajan 5 + DOT → kontrollü savaş geçti.** Oyun yaması [edfa37d](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/edfa37d36071d392478307a8d77b5a2f89621da0), `dot/phase28-m36-forward-target`, `qa/v317-full-audit/phase28-m36/forward-target.py`; exact 79f029f… → 6ff7692e5e1607384c0ff8fcb0f2a6687e10c7cbda70bbb02f86df23aaae3c0a. 740/800, iki takım 16 kontrollü eşli savaş. Gerçek Alize sıçramasındaki arkaya hasar/yanma 12 → 0. Geçerli yedek zırhlı 11, doğrudan öndeki Alize 13 (aynı ham 12,6 hasar); görsel korundu. Özel ZIP SHA/CRC doğrulandı. Ortak aday, doğal tam maç ve fiziksel cihaz açık.
+
 
 ### M54–M59 ilk kaynak denetimi
 - Resmî **M19 Buz Muhafızı**: iki kalkan görseli üst üste; sağlam şerit kırık animasyonda kalabiliyor. Yedek görüntüyü tümden kaldırma. Eski M19 iş etiketiyle geçen Mühendis Nişancı resmî M34.
