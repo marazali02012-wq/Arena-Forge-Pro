@@ -54,9 +54,16 @@ BEGIN
   RAISE EXCEPTION 'relay can claim verification';
  EXCEPTION WHEN insufficient_privilege THEN NULL;
  END;
+ BEGIN
+  PERFORM public.afp_kt_candidate_claim_verification_pair(starter_hash,starter_hash);
+  RAISE EXCEPTION 'relay can claim an approved profile pair';
+ EXCEPTION WHEN insufficient_privilege THEN NULL;
+ END;
  RESET ROLE;
 
  SET LOCAL ROLE afp_kt_verifier;
+ IF public.afp_kt_candidate_claim_verification_pair(starter_hash,repeat('0',64)) IS NOT NULL
+ THEN RAISE EXCEPTION 'unsupported opponent profile was queued'; END IF;
  IF public.afp_kt_candidate_claim_verification(repeat('0',64)) IS NOT NULL
  THEN RAISE EXCEPTION 'unsupported profile was queued'; END IF;
  IF public.afp_kt_candidate_claim_verification(starter_hash) IS DISTINCT FROM m

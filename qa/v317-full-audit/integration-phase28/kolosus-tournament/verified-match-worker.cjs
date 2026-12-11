@@ -4,10 +4,13 @@ const {execFile}=require('node:child_process');
 const {join}=require('node:path');
 const {readInputs}=require('./verifier-inputs.cjs');
 
-function createHeadlessReplay({htmlPath,starterSha256,chromium='/usr/bin/chromium',python='python3'}){
+function createHeadlessReplay({htmlPath,starterSha256,opponentSha256,chromium='/usr/bin/chromium',python='python3'}){
  if(!htmlPath||!/^[a-f0-9]{64}$/.test(starterSha256||''))throw Error('approved_starter_required');
+ if(opponentSha256!==undefined&&!/^[a-f0-9]{64}$/.test(opponentSha256))throw Error('approved_opponent_required');
+ const args=[join(__dirname,'headless-result.audit.py'),htmlPath,'--worker',starterSha256];
+ if(opponentSha256!==undefined)args.push(opponentSha256);
  return inputs=>new Promise((resolve,reject)=>{
-   const worker=execFile(python,[join(__dirname,'headless-result.audit.py'),htmlPath,'--worker',starterSha256],
+   const worker=execFile(python,args,
      {timeout:120000,maxBuffer:65536,env:{PATH:process.env.PATH,LANG:'C.UTF-8',CHROMIUM:chromium}},(err,stdout)=>{
        if(err){reject(Error('independent_replay_failed',{cause:err}));return;}
        try{resolve(JSON.parse(stdout));}catch(error){reject(error);}

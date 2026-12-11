@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Run the pinned engine with paired starter profiles in isolated Chromium."""
+"""Run the pinned engine with an approved profile pair in isolated Chromium."""
 import hashlib
 import json
 import os
@@ -62,6 +62,21 @@ def patch(html):
     return source
 
 
+def advanced_fixture(raw):
+    data = json.loads(raw)
+    card = data['preparedDeckTypes'][0]
+    data['heroLevels'][card] = 12
+    data['equippedByHero'][card] = {'weapon': 'training_blade', 'armor': 'leather_vest'}
+    data['preparedDeckTypes'][1:3] = reversed(data['preparedDeckTypes'][1:3])
+    hero = data['af332']['sel']
+    commander = data['af332']['heroes'][hero]
+    commander['lv'] = 8
+    commander['spells'][commander['load'][0]] = 5
+    commander['gear']['head'] = 'qa-head'
+    data['af332']['items'].append(dict(id='qa-head', hero=hero, slot='head', rar='rare', lv=3))
+    return json.dumps(data)
+
+
 def prepared(raw, claimed_winner):
     users = ['qa-ally', 'qa-enemy']
     players = [dict(seat=i+1, userId=user) for i, user in enumerate(users)]
@@ -106,40 +121,49 @@ def open_game(browser, url, raw=None):
     return context, page, errors
 
 
-def replay(browser, url, inputs):
+def replay(browser, url, inputs, advanced=False):
     plan = inputs['plan']
     own, enemy = inputs['players']
-    assert own['profileSha256'] == enemy['profileSha256']
+    if not advanced and own['profileSha256'] != enemy['profileSha256']:
+        raise ValueError('unsupported_independent_profile')
     context, page, errors = open_game(browser, url, own['raw'])
     try:
-        page.evaluate('''({plan, own, enemy, ownRaw, enemyRaw})=>{
+        page.evaluate('''({plan, own, enemy, ownRaw, enemyRaw, advanced})=>{
           AFPServerBattleEngine.qaProfile(ownRaw,own);
           AFPServerBattleEngine.qaProfile(enemyRaw,enemy);
           const current=AFPOnlineBattleInternal.commanderSnapshot();
           for(const field of ['hero','level','abilities','deck']){
-            if(JSON.stringify(current[field])!==JSON.stringify(own[field]))throw Error('starter_profile_changed');
+            if(JSON.stringify(current[field])!==JSON.stringify(own[field]))throw Error('battle_profile_changed');
           }
           let rng=plan.seed;
           Math.random=()=>{rng=(Math.imul(rng,1664525)+1013904223)>>>0;return rng/4294967296;};
           window.requestAnimationFrame=()=>0;
           AFPServerBattleEngine.start({modeId:'colossus',seed:plan.seed,matchId:plan.matchId,
             opponentCommander:{...enemy,netRev:75}});
+          if(advanced)AFPServerBattleEngine.qaApplyOpponentProfile(enemyRaw,enemy);
         }''', {'plan': {'seed': plan['seed'], 'matchId': plan['matchId']}, 'own': own['commander'], 'enemy': enemy['commander'],
-              'ownRaw': own['raw'], 'enemyRaw': enemy['raw']})
-        value = page.evaluate('''({actions,observedDurationMs})=>{
+              'ownRaw': own['raw'], 'enemyRaw': enemy['raw'], 'advanced': advanced})
+        value = page.evaluate('''({actions,observedDurationMs,advanced})=>{
           const api=AFPServerBattleEngine;
           let frame=0, i=0, state=api.qaAdvance(0), minHp=state.hp;
+          const projected=[];
           const bound=Math.min(4600,Math.ceil(observedDurationMs/40));
           for(;frame<bound&&!state.final&&state.playing;frame++){
             for(;i<actions.length&&actions[i].at<=frame*40;i++){
-              const a=actions[i],r=api.action(a.seat,a.type,a.payload);
+              const a=actions[i];
+              let r;
+              if(advanced&&a.seat===2&&['playCard','castAbility'].includes(a.type)){
+                const receipt=api.qaOpponentAction(a.type,a.payload);
+                r=receipt.result;
+                projected.push({seq:a.seq,spawned:receipt.spawned,spell:receipt.spell});
+              }else r=api.action(a.seat,a.type,a.payload);
               if(!r?.ok) throw Error('journal_action_rejected:'+a.seq);
             }
             state=api.qaAdvance(1);
             minHp=Math.min(minHp,state.hp);
           }
-          return {frame,consumed:i,minHp,...state};
-        }''', plan)
+          return {frame,consumed:i,minHp,projected,...state};
+        }''', {**plan, 'advanced': advanced})
         assert not errors, errors
         if not value['final'] or value['consumed'] != len(plan['actions']):
             raise ValueError('incomplete_independent_terminal')
@@ -208,16 +232,20 @@ def check_advanced_profile(page, starter):
 
 
 def main():
+    if len(sys.argv) == 3 and sys.argv[1] == '--advanced-fixture':
+        print(advanced_fixture(Path(sys.argv[2]).read_text()), end='')
+        return
     raw = patch(Path(sys.argv[1]).resolve())
-    worker = len(sys.argv) == 4 and sys.argv[2] == '--worker'
-    if len(sys.argv) != (4 if worker else 2):
-        raise ValueError('usage: HTML [--worker APPROVED_STARTER_SHA256]')
+    worker = len(sys.argv) in (4, 5) and sys.argv[2] == '--worker'
+    advanced = worker and len(sys.argv) == 5
+    if not worker and len(sys.argv) != 2:
+        raise ValueError('usage: HTML [--worker APPROVED_STARTER_SHA256 [APPROVED_OPPONENT_SHA256]]')
     if worker:
         inputs = json.load(sys.stdin)
-        approved = sys.argv[3]
-        if len(approved) != 64 or len(inputs['players']) != 2 or any(
-            profile['profileSha256'] != approved or sha(profile['raw'].encode()) != approved
-            for profile in inputs['players']
+        approved = [sys.argv[3], sys.argv[4] if advanced else sys.argv[3]]
+        if len(inputs['players']) != 2 or any(
+            len(digest) != 64 or profile['profileSha256'] != digest or sha(profile['raw'].encode()) != digest
+            for profile, digest in zip(inputs['players'], approved)
         ):
             raise ValueError('unsupported_independent_profile')
     class Handler(BaseHTTPRequestHandler):
@@ -242,8 +270,8 @@ def main():
                                              chromium_sandbox=worker)
         try:
             if worker:
-                first = replay(browser, url, inputs)
-                second = replay(browser, url, inputs)
+                first = replay(browser, url, inputs, advanced)
+                second = replay(browser, url, inputs, advanced)
                 if first != second:
                     raise ValueError('independent_replay_diverged')
                 print(json.dumps({'engineBuildSha256': PIN, **first}))

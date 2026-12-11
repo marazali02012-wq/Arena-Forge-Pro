@@ -10,7 +10,7 @@ function qaProfile(raw, expected) {
       JSON.stringify(deck) !== JSON.stringify(expected.deck)) fail('deck');
 
   const commander = record.af332?.heroes?.[expected.hero];
-  if (!AF332_HEROES[expected.hero] || record.af332.sel !== expected.hero ||
+  if (!AF332_HEROES[expected.hero] || record.af332?.sel !== expected.hero ||
       commander?.unlocked !== true || commander.lv !== expected.level ||
       !Number.isInteger(commander.lv) || commander.lv < 1 || commander.lv > AF332_MAX_LV ||
       !Array.isArray(commander.load) || commander.load.length !== 2 ||
@@ -61,8 +61,7 @@ function qaProfile(raw, expected) {
   }
 }
 
-// QA-only enemy wiring for an advanced-profile battle probe. The ranked
-// verifier still admits only approved starter records until full parity passes.
+// QA-only enemy projection for exact, explicitly approved profile pairs.
 function qaApplyOpponentProfile(raw, expected) {
   if (!session || !af332B?.enemy || af327E.type !== expected.hero) throw Error('opponent_not_started');
   const projection = qaProfile(raw, expected);

@@ -1,8 +1,10 @@
 'use strict';
 // Use a disposable loopback PostgreSQL database with the isolated QA migrations.
 const assert=require('node:assert/strict');
+const {execFileSync}=require('node:child_process');
 const {createHash,randomUUID}=require('node:crypto');
 const {readFileSync}=require('node:fs');
+const {join}=require('node:path');
 const {Client}=require('pg');
 const {createHeadlessReplay}=require('./verified-match-worker.cjs');
 const {createVerificationStep}=require('./verified-queue-worker.cjs');
@@ -54,8 +56,12 @@ async function run(){
    await query('INSERT INTO public.afp_player_trophies(user_id,trophies) VALUES($1,100),($2,100)',ids);
    const raw=readFileSync(process.argv[3],'utf8');
    const digest=createHash('sha256').update(raw).digest('hex');
-   for(const id of ids){
-     const version=await writer.rpc('afp_kt_publish_combat_profile',{p_user:id,p_expected_revision:0,p_profile:raw});
+   const opponentRaw=process.argv[4]==='--advanced'?execFileSync('python3',[
+     join(__dirname,'headless-result.audit.py'),'--advanced-fixture',process.argv[3]
+   ],{encoding:'utf8'}):undefined;
+   const opponentSha256=opponentRaw===undefined?undefined:createHash('sha256').update(opponentRaw).digest('hex');
+   for(const [i,id] of ids.entries()){
+     const version=await writer.rpc('afp_kt_publish_combat_profile',{p_user:id,p_expected_revision:0,p_profile:i===1?(opponentRaw??raw):raw});
      assert.equal(version.data,'1');
    }
    await relay.rpc('afp_kt_candidate_claim_room',{p_tournament:tournamentId,p_match:matchId,p_players:JSON.stringify(ids)});
@@ -63,21 +69,35 @@ async function run(){
    await query("UPDATE public.afp_mode_matches SET status='finished',started_at=to_timestamp($2/1000.0),finished_at=to_timestamp($3/1000.0) WHERE id=$1",[recordId,start,end]);
 
    const seqs=[0,0];
-   const actions=schedule.map(([frame,seat,heroType],i)=>({
-     seq:i+1,seat,receivedAt:start+frame*40,actionType:'playCard',
-     payload:{heroType,lane:seat===1?1:2,x:.39,deployMode:'normal',_net:{matchId,userId:ids[seat-1],seat,seq:++seqs[seat-1]}}
+   const matchSchedule=opponentRaw===undefined?schedule:[...schedule,[500,2,null]].sort((a,b)=>a[0]-b[0]);
+   const actions=matchSchedule.map(([frame,seat,heroType],i)=>({
+     seq:i+1,seat,receivedAt:start+frame*40,actionType:heroType?'playCard':'castAbility',
+     payload:{...(heroType?{heroType,lane:seat===1?1:2,x:.39,deployMode:'normal'}:{slot:0,lane:1,x:.6}),_net:{matchId,userId:ids[seat-1],seat,seq:++seqs[seat-1]}}
    }));
    const journal={verified:false,scope:'server_observed_peer_relay',issues:[],actions,
      header:{version:1,mode:'colossus',seed:42,startAt:start,matchId,tournamentId,recordId,players:ids.map((userId,i)=>({seat:i+1,userId}))},
      terminal:{kind:'consensus',reason:'objective',winnerSeat:2,endedAt:end}};
    await relay.rpc('afp_kt_candidate_journal_put',{p_body:journal});
 
-   const replay=createHeadlessReplay({htmlPath:process.argv[2],starterSha256:digest});
-   const verifyNext=createVerificationStep({verifierDb:verifier,starterSha256:digest,replay:input=>{
+   const replay=createHeadlessReplay({htmlPath:process.argv[2],starterSha256:digest,opponentSha256});
+   const verifyNext=createVerificationStep({verifierDb:verifier,starterSha256:digest,opponentSha256,replay:input=>{
      assert.deepEqual(input.players.map(p=>p.rankedProgress.trophies),[100,100]);
-     return replay(input);
+     assert.deepEqual(input.players.map(p=>p.profileSha256),[digest,opponentSha256??digest]);
+     return replay(input).then(computed=>{
+       if(opponentRaw!==undefined){
+         assert(computed.projected[0].spawned.length>0);
+         assert(computed.projected[0].spawned.every(unit=>unit.level===12));
+         assert(computed.projected[1].spell.multiplier>1);
+         assert(computed.minHp<1000);
+       }
+       return computed;
+     });
    }});
-   const invalid=createVerificationStep({verifierDb:verifier,starterSha256:digest,replay:async()=>({})});
+   const invalid=createVerificationStep({verifierDb:verifier,starterSha256:digest,opponentSha256,replay:async()=>({})});
+   if(opponentSha256!==undefined){
+     const wrongOrder=createVerificationStep({verifierDb:verifier,starterSha256:opponentSha256,opponentSha256:digest,replay});
+     assert.equal(await wrongOrder(),null);
+   }
    await assert.rejects(()=>invalid(),/independent_terminal_required/);
    assert.equal(await verifyNext(),null);
    await query("UPDATE public.afp_kt_candidate_verifier_leases SET retry_at=clock_timestamp()-interval '1 second' WHERE match_id=$1",[matchId]);
@@ -106,7 +126,7 @@ async function run(){
    const ledger=await query('SELECT count(*)::integer AS n FROM public.afp_trophy_ledger WHERE match_id=$1',[matchId]);
    assert.equal(ledger.rows[0].n,2);
    console.log(JSON.stringify({elapsedMs:result.record.elapsedMs,terminalHash:result.record.terminalHash,
-     peerWinnerIgnored:true,winnerTrophies:125,loserTrophies:80,ledgerEntries:2,retryPaid:false}));
+     advancedOpponent:opponentRaw!==undefined,peerWinnerIgnored:true,winnerTrophies:125,loserTrophies:80,ledgerEntries:2,retryPaid:false}));
  }finally{
    await query('ROLLBACK');
    await client.end();
