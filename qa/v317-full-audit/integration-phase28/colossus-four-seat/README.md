@@ -21,3 +21,15 @@ EXACT_HTML=/absolute/path/index.html node --test colossus-real-source-resume.tes
 ```
 
 M01 pilotu gerçek kaynaktan çıkarılan hareket, isabet ve boss işlevlerini kullanır; bu test dört tam tarayıcı istemcisi, canlı kimlik doğrulaması veya gerçek ödül teslimi değildir. Exact istemcinin createHandshake fonksiyonu hâlâ yalnız partySize=2 kabul ediyor. İki taraflı oyun durumunu ve gerçek ağ taşımasını değiştirmeden yalnız bu sınırı kaldırmak yeterli değildir. Tam 2v2, gerçek cihaz ve birleşik yayın paketi açık. HTML değişmedi; geri dönüş için önceki kaynak commit'leri ve Drive yedeği korunuyor.
+
+## Dört koltuklu ayrı istemci katmanı · 11.12.2026
+
+Sol son QA başı a9cfa658, Dot 71302383, ortak dal 0a96060e kontrol edildi. İki oyunculu gerçek istemci ve turnuva akışı korunuyor. Dört koltuklu pilotun anlık görüntüsüne oda/koltuk ve kabul edilen global komut sırası eklendi. Yeni `TeamClient` yalnız pilot protokolünü tüketir: her koltukta ayrı kart/enerji, B takımı için ters saha ve göreli dost/rakip, aynı tick içinde gelen yeni komutun ayrı sürümü, tek komut onayı, eksik hamle replay'i, diğer koltuğun/odanın snapshot reddi ve iki kazanan/iki kaybeden görünümü. Üretim kimlik doğrulaması ve UI entegrasyonu değildir.
+
+R1.2 NETCODE-SYNC, DESYNC-FINGERPRINT, RED-TEST: eski session ile yeni sözleşme 0/6 (oda/koltuk/sıra alanları yok), yeni session 6/6. Exact 297901b0 ve birleşik a895baa2 ile ayrı ayrı 70/70 yerel test geçti (Node 22.16.0). Her iki HTML'nin AFP_MULTIMODE_ONLINE_FOUNDATION_V1 betiği dışındaki bütün baytları eş; bu nedenle yalnız izole pilot kaynak hash listesine a895baa2 eklendi. Kapsam: kaynak çıkarımlı M01 saha/amaç, mevcut oda, kaynak, tekrar, kopma testleri ve altı yeni istemci senaryosu. Gerçek dört tarayıcı, tüm kartlar, canlı servis ve ödül teslimi değildir.
+
+```sh
+EXACT_HTML=/path/a895baa2.html node --test colossus-*.test.cjs
+```
+
+Geri dönüş: a9cfa658 öncesi snapshot sözleşmesi korunmuş Git geçmişindedir; HTML değiştirilmedi. Yeni istemci henüz HTML'ye bağlanmadı. Gerçek dört tam istemcili 2v2 için kalan P0: gerçek çizim/komut köprüsü, tüm kart/yeteneklerin motor desteği, gerçek ağ taşıması ve doğrulanmış sunucu sonucu/ödül. Ana dal, ortak dal, Play ve canlı sistem değişmedi. Güncel R1.2 ve şartname kaynakları kontrol edildi; uzun şartnamenin tüm tarihsel satırlarının yeniden okunması teyit edilmedi.
