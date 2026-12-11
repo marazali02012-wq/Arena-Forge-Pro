@@ -38,11 +38,12 @@ jobs:
           persist-credentials: false
       - name: Create disposable roles and schema
         run: |
-          psql -X -v ON_ERROR_STOP=1 -c 'CREATE ROLE anon NOLOGIN; CREATE ROLE authenticated NOLOGIN; CREATE ROLE service_role NOLOGIN; CREATE ROLE afp_kt_verifier NOLOGIN;'
+          psql -X -v ON_ERROR_STOP=1 -c 'CREATE ROLE anon NOLOGIN; CREATE ROLE authenticated NOLOGIN; CREATE ROLE service_role NOLOGIN; CREATE ROLE afp_kt_verifier NOLOGIN; CREATE ROLE afp_kt_recovery NOLOGIN;'
           psql -X -v ON_ERROR_STOP=1 -f persistence.sql
           psql -X -v ON_ERROR_STOP=1 -f queue.sql
           psql -X -v ON_ERROR_STOP=1 -f verified-results.sql
           psql -X -v ON_ERROR_STOP=1 -f room-claim.sql
+          psql -X -v ON_ERROR_STOP=1 -f room-recovery.sql
       - name: Verify persistence and concurrent membership
         run: |
           python3 persistence.test.py
