@@ -24,10 +24,13 @@ function loadSession(path){
    }});
   }
   #observe(frames){if(frames.some(e=>e.frame.type==='battle_start'))this.#phase='started';return frames;}
-  connect(socket,id,cursor){
-   const out=this.#observe(this.#adapter.connect(socket,id,cursor));
+  connect(socket,id,cursor,options){
+   // Transport supplies authenticated replacement permission, never client payload.
+   const out=this.#observe(this.#adapter.connect(socket,id,cursor,options));
    if(this.#phase==='ended')return [this.#snapshot(socket,id),...out];
+   for(const e of out)if(e.frame.type==='connection_replaced')this.#sockets.delete(e.socket);
    this.#sockets.set(socket,id);
+   if(out.some(e=>e.frame.type==='battle_start'))return [...out,...this.snapshots()];
    return this.#phase==='started'?[...out,this.#snapshot(socket,id)]:out;
   }
   disconnect(socket){const out=this.#adapter.disconnect(socket);this.#sockets.delete(socket);return out;}
