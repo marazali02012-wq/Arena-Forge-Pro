@@ -51,8 +51,11 @@ def patch(html):
     assert sha(source) == PIN
     for old, new in (
         (before.encode(), after.encode()),
-        (b' function snapshot(){if(!session)return null;', ADVANCE + b' function snapshot(){if(!session)return null;'),
-        (b'{start,action,snapshot,status}', b'{start,action,snapshot,status,qaAdvance}'),
+        (b":.7,deployMode:rear?'behind-enemy':'normal'});if(r.ok)session.accepted[seat]++;return r;",
+         b":.7,deployMode:rear?'behind-enemy':'normal',peerLevel:session.qaOpponent?.stats[heroType]?.level});if(r.ok)session.accepted[seat]++;return r;"),
+        (b' function snapshot(){if(!session)return null;',
+         (ROOT / 'advanced-profile.audit.js').read_bytes() + ADVANCE + b' function snapshot(){if(!session)return null;'),
+        (b'{start,action,snapshot,status}', b'{start,action,snapshot,status,qaAdvance,qaProfile,qaApplyOpponentProfile,qaOpponentAction}'),
     ):
         assert source.count(old) == 1
         source = source.replace(old, new, 1)
@@ -109,7 +112,9 @@ def replay(browser, url, inputs):
     assert own['profileSha256'] == enemy['profileSha256']
     context, page, errors = open_game(browser, url, own['raw'])
     try:
-        page.evaluate('''({plan, own, enemy})=>{
+        page.evaluate('''({plan, own, enemy, ownRaw, enemyRaw})=>{
+          AFPServerBattleEngine.qaProfile(ownRaw,own);
+          AFPServerBattleEngine.qaProfile(enemyRaw,enemy);
           const current=AFPOnlineBattleInternal.commanderSnapshot();
           for(const field of ['hero','level','abilities','deck']){
             if(JSON.stringify(current[field])!==JSON.stringify(own[field]))throw Error('starter_profile_changed');
@@ -119,7 +124,8 @@ def replay(browser, url, inputs):
           window.requestAnimationFrame=()=>0;
           AFPServerBattleEngine.start({modeId:'colossus',seed:plan.seed,matchId:plan.matchId,
             opponentCommander:{...enemy,netRev:75}});
-        }''', {'plan': {'seed': plan['seed'], 'matchId': plan['matchId']}, 'own': own['commander'], 'enemy': enemy['commander']})
+        }''', {'plan': {'seed': plan['seed'], 'matchId': plan['matchId']}, 'own': own['commander'], 'enemy': enemy['commander'],
+              'ownRaw': own['raw'], 'enemyRaw': enemy['raw']})
         value = page.evaluate('''({actions,observedDurationMs})=>{
           const api=AFPServerBattleEngine;
           let frame=0, i=0, state=api.qaAdvance(0), minHp=state.hp;
@@ -140,6 +146,65 @@ def replay(browser, url, inputs):
         return value
     finally:
         context.close()
+
+
+def check_advanced_profile(page, starter):
+    return page.evaluate('''raw=>{
+      const inspect=AFPServerBattleEngine.qaProfile;
+      const expect=p=>{
+        const hero=p.af332.sel,c=p.af332.heroes[hero];
+        return {hero,level:c.lv,abilities:c.load.map(id=>({id,level:c.spells[id]})),deck:p.preparedDeckTypes};
+      };
+      const run=p=>inspect(JSON.stringify(p),expect(p));
+      const assert=(ok,detail)=>{if(!ok)throw Error('advanced_profile_mismatch:'+JSON.stringify(detail));};
+      const base=JSON.parse(raw),type=base.preparedDeckTypes[0];
+      const initial=run(base),advanced=structuredClone(base),c=advanced.af332.heroes[advanced.af332.sel];
+      advanced.preparedDeckTypes.reverse();
+      advanced.heroLevels[type]=12;
+      c.lv=8;c.spells[c.load[0]]=5;
+      const progressed=run(advanced);
+      advanced.equippedByHero[type]={weapon:'training_blade',armor:'leather_vest'};
+      advanced.af332.items.push({id:'qa-head',hero:advanced.af332.sel,slot:'head',rar:'rare',lv:3});
+      c.gear.head='qa-head';
+      const equipped=run(advanced);
+      assert(equipped.deck.at(-1)===type&&equipped.stats[type].level===12);
+      assert(progressed.stats[type].atk>initial.stats[type].atk);
+      assert(equipped.stats[type].hp>progressed.stats[type].hp&&equipped.stats[type].atk>progressed.stats[type].atk);
+      assert(equipped.totals.gear.spellPower>0&&equipped.abilities[0].multiplier>progressed.abilities[0].multiplier);
+      assert(equipped.abilities[0].level===5&&Number.isFinite(equipped.abilities[0].cooldown));
+      const mutations=[
+        ['deck',p=>p.preparedDeckTypes.fill(type)],
+        ['card_level',p=>p.heroLevels[type]=31],
+        ['card_gear',p=>p.equipmentOwned=[]],
+        ['commander_gear',p=>p.af332.items[0].hero='valen'],
+        ['commander',p=>p.af332.heroes[p.af332.sel].load[0]='unknown_spell']
+      ];
+      for(const [reason,change] of mutations){
+        const bad=structuredClone(advanced);change(bad);
+        let error;try{run(bad);}catch(e){error=e.message;}
+        assert(error==='invalid_combat_'+reason);
+      }
+      assert(JSON.stringify(run(base))===JSON.stringify(initial));
+      // Put the audited minion into the opponent's opening hand and exercise
+      // the existing deployment and cast functions in a real running battle.
+      advanced.preparedDeckTypes.splice(advanced.preparedDeckTypes.indexOf(type),1);
+      advanced.preparedDeckTypes.unshift(type);
+      const opponent=expect(advanced),api=AFPServerBattleEngine;
+      window.requestAnimationFrame=()=>0;
+      api.start({modeId:'colossus',seed:42,matchId:'advanced-profile-probe',
+        opponentCommander:{...opponent,netRev:75}});
+      const projection=api.qaApplyOpponentProfile(JSON.stringify(advanced),opponent);
+      api.qaAdvance(500);
+      const deploy=api.qaOpponentAction('playCard',{heroType:type,lane:2,x:.61,deployMode:'normal'});
+      assert(deploy.result.ok&&deploy.spawned.length>0&&deploy.spawned.every(unit=>unit.level===12),deploy);
+      assert(deploy.spawned.reduce((hp,unit)=>hp+unit.hp,0)===projection.stats[type].hp,deploy);
+      const cast=api.qaOpponentAction('castAbility',{slot:0,lane:1,x:.4});
+      assert(cast.result.ok&&cast.spell.multiplier===projection.abilities[0].multiplier&&
+        cast.spell.cooldown===projection.abilities[0].cooldown,cast);
+      return {deployed:deploy.spawned.length,cast:cast.spell,card:type,baseLevel:initial.stats[type].level,advancedLevel:equipped.stats[type].level,
+        gearedAttack:equipped.stats[type].atk,commanderGear:equipped.totals.gear.spellPower,
+        ability:equipped.abilities[0],rejected:mutations.length};
+    }''', starter)
 
 
 def main():
@@ -189,6 +254,7 @@ def main():
               return JSON.stringify(base);
             }''')
             assert not errors, errors
+            progression = check_advanced_profile(page, starter)
             context.close()
             a = replay(browser, url, prepared(starter, 1))
             b = replay(browser, url, prepared(starter, 2))
@@ -196,7 +262,8 @@ def main():
             assert a['score']['ally'] == 100 and a['minHp'] < 1000
             assert a['final']['winnerSeat'] == 1 and a['final']['reason'] == 'objective'
             print(json.dumps({'scope': 'isolated_equal_starter_full_engine', 'engineSha256': PIN,
-                              'claimedWinnerIgnored': True, 'result': a}, ensure_ascii=False))
+                              'claimedWinnerIgnored': True, 'result': a,
+                              'advancedProfileAudit': progression}, ensure_ascii=False))
         finally:
             browser.close()
             server.shutdown()
