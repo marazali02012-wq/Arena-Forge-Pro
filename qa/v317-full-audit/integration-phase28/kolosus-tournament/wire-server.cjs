@@ -109,6 +109,40 @@ const queueExpiry = setInterval(() => {`);
  edit("  if (p) { clearTimeout(p.timer); room.pending.delete(user.id); }", "  if (p) { clearTimeout(p.timer); room.pending.delete(user.id); }\n  if(old&&old!==ws){old.roomId=null;if(old.readyState===WebSocket.OPEN){try{old.terminate();}catch{}}}");
  edit("  const room = activeRooms.get(roomId); if (!room) return;\n  // 3.60.104:", "  const room = activeRooms.get(roomId); if (!room || room.clients.get(ws.userId)?.socket!==ws) return;\n  // 3.60.104:");
  edit("  const room = ws.roomId ? activeRooms.get(ws.roomId) : null;", "  const room = ws.roomId ? activeRooms.get(ws.roomId) : null;\n  if(room&&room.clients.get(ws.userId)?.socket!==ws)throw new Error('stale_room_socket');");
+ // Keep the client protocol intact: the winner reports opponent-concede,
+ // the loser reports concede. Neither is independently verified combat.
+ edit("    if (state.final) room.finalSnapshotSeq = clientSeq;", `    if(state.final&&room.tournamentId){
+      const f=state.final;
+      const reasonOk=f.resultReason==='objective'||(f.resultReason==='opponent-concede'&&f.winnerSeat===1&&room.concedeFrom===2);
+      if(f.matchId!==room.id||f.resultId!=='r1:'+room.id||f.decidedBySeat!==1||
+        !reasonOk||f.finalSnapshotSeq!==clientSeq||
+        ![0,1,2].includes(f.winnerSeat)||f.finalStateHash!==finalDigest(state,true)){
+        markSuspect(room,1,'colossus_final_metadata_invalid');
+        send(ws,'action_rejected',{roomId:room.id,code:'colossus_final_metadata_invalid'});return;
+      }
+      room.ktFinal={seq:clientSeq,winner:f.winnerSeat,id:f.resultId,hash:f.finalStateHash,reason:f.resultReason};
+    }
+    if (state.final) room.finalSnapshotSeq = clientSeq;`);
+ edit("    room.results.set(ws.userId, { seat: own.seat, result, winnerSeat, selfConsistent: winnerSeat === derived,", `    if(room.tournamentId){
+      const reason=message.resultReason,f=room.ktFinal;
+      const identity=message.matchId===room.id&&message.resultId==='r1:'+room.id&&winnerSeat===derived;
+      const exact=reason==='objective'&&f&&f.reason==='objective'&&message.finalSnapshotSeq===f.seq&&
+        room.finalSnapshotSeq===f.seq&&winnerSeat===f.winner&&message.finalStateHash===f.hash&&f.hash===room.lastDigest;
+      const observed=winnerSeat!==0&&room.concedeFrom===3-winnerSeat;
+      const loss=observed&&reason==='concede'&&own.seat===room.concedeFrom&&message.finalSnapshotSeq===0&&message.finalStateHash==='';
+      const win=observed&&reason==='opponent-concede'&&own.seat===winnerSeat;
+      // Winner's local snapshot need not be the authority's snapshot on seat 2.
+      // Concession is established by the actual server-observed action instead.
+      if(!identity||(!exact&&!loss&&!win)){
+        send(ws,'action_rejected',{roomId:room.id,code:'colossus_result_unbound'});return;
+      }
+    }
+    room.results.set(ws.userId, { seat: own.seat, result, winnerSeat, selfConsistent: winnerSeat === derived,`);
+ edit("    if(consistent && room.tournamentId){\n      const problem=room.suspect || ktObjectiveCheck.terminal(room,a.winnerSeat,a.reason);", `    if(consistent && room.tournamentId){
+      const pairedConcede=(a.reason==='concede'&&b.reason==='opponent-concede')||(b.reason==='concede'&&a.reason==='opponent-concede');
+      const problem=room.suspect || (a.reason!==b.reason&&!pairedConcede?'colossus_reason_mismatch':ktObjectiveCheck.terminal(room,a.winnerSeat,a.reason));
+      // Preserve the existing unverified/unrewarded concession policy.
+`);
  return {source,edits};
 }
 module.exports={wire};
