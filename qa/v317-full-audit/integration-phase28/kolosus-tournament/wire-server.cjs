@@ -78,10 +78,11 @@ const ktApi = KT_ENABLED ? require('./kolosus-tournament/queue-api.cjs').createA
     }
     return finishRoom(room, consistent ? { kind: 'consensus', winnerSeat: a.winnerSeat, reason: a.reason || b.reason || 'reports_consistent' } : { kind: 'disputed', reason: 'reports_mismatch' });`);
  edit("const queueExpiry = setInterval(() => {", `const ktResultTimer = KT_ENABLED ? (() => {
-  const {createResultReader,createResultPump}=require('./kolosus-tournament/verified-result-pump.cjs');
+  const {createResultReader,createResultPump,createTrophySettler}=require('./kolosus-tournament/verified-result-pump.cjs');
   const drain=createResultPump({
     store:require('./kolosus-tournament/binding.cjs').createStore(adminClient),
     reader:createResultReader(adminClient),
+    settle:process.env.AFP_KOLOSUS_VERIFIED_TROPHIES_QA==='1'?createTrophySettler(adminClient):null,
     onError:()=>console.warn('[kolosus] verified transition retry needed')
   });
   const timer=setInterval(()=>{void drain().catch(()=>console.warn('[kolosus] verified result store unavailable'));},2000);

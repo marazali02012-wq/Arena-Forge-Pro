@@ -40,7 +40,8 @@ BEGIN
  -- Do not interpret or upgrade opaque profile content here.
  v=jsonb_build_object('matchId',p_match,'tournamentId',p_tournament,'recordId',p_record,'players',v);
  digest=encode(sha256(convert_to(v::text,'UTF8')),'hex');
- INSERT INTO public.afp_kt_candidate_start_profiles(match_id,tournament_id,record_id,body,snapshot_hash) VALUES(p_match,p_tournament,p_record,v,digest);
+ INSERT INTO public.afp_kt_candidate_start_profiles(match_id,tournament_id,record_id,body,snapshot_hash)
+ VALUES(p_match,p_tournament,p_record,v,digest) RETURNING snapshot_hash INTO digest;
  RETURN digest;
 END $$;
 CREATE FUNCTION public.afp_kt_candidate_start_profiles_get(p_match uuid) RETURNS jsonb

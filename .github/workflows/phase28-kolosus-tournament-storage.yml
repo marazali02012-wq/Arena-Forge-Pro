@@ -80,3 +80,7 @@ jobs:
         run: |
           psql -X -v ON_ERROR_STOP=1 -c 'CREATE ROLE afp_kt_progression_writer NOLOGIN;'
           psql -X -v ON_ERROR_STOP=1 -f profile-publisher.sql -f profile-publisher.test.sql
+      - name: Verify independent settlement and server-ranked profile projection
+        run: |
+          psql -X -v ON_ERROR_STOP=1 -c "CREATE SCHEMA auth; CREATE FUNCTION auth.uid() RETURNS uuid LANGUAGE sql AS 'SELECT NULL::uuid';"
+          psql -X -v ON_ERROR_STOP=1 -f ../../../../sunucu/01_kupa_otorite.sql -f ranked-profile-projection.sql -f verified-trophy-settlement.sql -f verified-trophy-settlement.test.sql
