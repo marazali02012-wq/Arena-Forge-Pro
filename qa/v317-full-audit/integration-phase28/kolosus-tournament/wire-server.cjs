@@ -158,6 +158,22 @@ const queueExpiry = setInterval(() => {`);
  edit("    if (actionType === 'concede' && !room.concedeFrom) room.concedeFrom = own.seat;", "    if(actionType==='concede'&&room.concedeFrom)return;\n    if (actionType === 'concede' && !room.concedeFrom) room.concedeFrom = own.seat;");
  // A disputed terminal result must be retrievable during the existing TTL.
  edit("  room.finishedUntil = outcome.kind === 'consensus' ? endedAt + FINISHED_ROOM_TTL_MS : 0;", "  room.finishedUntil = outcome.kind === 'consensus'||outcome.reason==='rejoin_action_overflow' ? endedAt + FINISHED_ROOM_TTL_MS : 0;");
+ // Lost mutation reply: read the existing receipt, never repeat the payout.
+ edit("      settleAuthoritativeTrophies(room, winnerSeat, endedAt),", `      (async()=>{
+        let settlement;
+        try{settlement=await settleAuthoritativeTrophies(room,winnerSeat,endedAt);}
+        catch{settlement={ok:false,reason:'rpc_error'};}
+        if(settlement?.reason!=='rpc_error')return settlement;
+        const draw=winnerSeat===0,winner=room.seats[draw?1:winnerSeat],loser=room.seats[draw?2:otherSeat(winnerSeat)];
+        if(!winner||!loser||winner===loser)return settlement;
+        try{
+          const {data,error}=await adminClient.rpc('afp_trophy_candidate_read_receipt',{p_match_id:room.id,p_winner:winner,p_loser:loser,p_draw:draw});
+          const valid=(entry,id)=>entry?.user_id===id&&Number.isInteger(entry.after)&&entry.after>=0&&entry.after<=20000&&Number.isInteger(entry.delta);
+          if(!error&&data?.ok===true&&data.applied===false&&data.duplicate===true&&valid(data.winner,winner)&&valid(data.loser,loser)&&
+            (draw?(data.winner.delta===0&&data.loser.delta===0):(data.winner.delta>=0&&data.loser.delta<=0)))return data;
+        }catch{/* unavailable receipt: preserve the original failure */}
+        return settlement;
+      })(),`);
  return {source,edits};
 }
 module.exports={wire};
