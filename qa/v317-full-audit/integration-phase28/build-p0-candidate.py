@@ -11,7 +11,7 @@ from tempfile import TemporaryDirectory
 from a04.apply import apply as apply_a04
 
 PHASE = Path(__file__).resolve().parent
-A04_SHA256 = "d4251dfbb2488ad49eb23b9c1b732b0e199542634de0db76101edb3459063cca"
+A04_SHA256 = "5cd2aed5e2f61e9581e0a466f4a46b8a5c05980f63bc1a6802dd7b57adade548"
 CANDIDATE_SHA256 = 'a895baa2b0719caa742e584036c6670c51b11e06388f2e4f28f901652abb0e12'
 
 

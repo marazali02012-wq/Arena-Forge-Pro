@@ -17,7 +17,7 @@ def apply(source):
         ('let afA02Image;', renderer + '\nlet afA02Image;'),
         ('if(battle)afBulkAtlasGet(type);', "if (battle && type==='afn_kehribar_sovalye') afA04Preload();\n   if(battle)afBulkAtlasGet(type);"),
         ('if (u.hp < st.hp || (u.hitFlash', "if (u.hp < st.hp || type!=='afn_kehribar_sovalye' && (u.hitFlash"),
-        ("   if (type === 'afn_kok_titani' && !u._afBattleGhost)", """   if (type === 'afn_kehribar_sovalye' && !u._afBattleGhost && u.hp > 0 && !window.__AF285Pose?.(u)) {
+        ("   if (type === 'afn_kok_titani' && !u._afBattleGhost)", """   if (type === 'afn_kehribar_sovalye' && !u._afBattleGhost && u.hp > 0) {
      const sprite = afA04Draw(u,ctx,st,now,x,y,px,facing,alpha,moving,realWind,recovery);
      if (sprite) return sprite;
    }
