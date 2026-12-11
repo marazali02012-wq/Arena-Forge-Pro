@@ -143,6 +143,11 @@ const queueExpiry = setInterval(() => {`);
       const problem=room.suspect || (a.reason!==b.reason&&!pairedConcede?'colossus_reason_mismatch':ktObjectiveCheck.terminal(room,a.winnerSeat,a.reason));
       // Preserve the existing unverified/unrewarded concession policy.
 `);
+ // Keep a pending reconnect's existing grace period ahead of result timeout.
+ // Two valid reports can settle immediately; never create an extra grace window.
+ edit("  if (!timedOut) {\n    if (!room.resultTimer)", "  if(room.pending?.size){if(room.resultTimer){clearTimeout(room.resultTimer);room.resultTimer=null;}return;}\n  if (!timedOut) {\n    if (!room.resultTimer)");
+ edit("  room.pending.set(uid, { timer, since: Date.now(), outbox: [] });", "  room.pending.set(uid, { timer, since: Date.now(), outbox: [] });\n  if(room.resultTimer){clearTimeout(room.resultTimer);room.resultTimer=null;}");
+ edit("  for (const peer of room.sockets) if (peer !== ws) send(peer, 'peer_rejoined', { roomId: room.id, modeId: room.modeId, seat });", "  for (const peer of room.sockets) if (peer !== ws) send(peer, 'peer_rejoined', { roomId: room.id, modeId: room.modeId, seat });\n  if(p&&room.status==='started'&&room.results.size===1&&!room.pending.size)settleResults(room,false);");
  return {source,edits};
 }
 module.exports={wire};
