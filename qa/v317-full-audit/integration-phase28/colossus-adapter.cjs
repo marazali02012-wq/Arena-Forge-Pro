@@ -12,10 +12,12 @@ class ColossusAdapter {
   #broadcast(type,data){return [...this.#connections.keys()].map(s=>this.#send(s,type,data));}
   #state(){return this.#broadcast('state',{state:this.#room.state()});}
   #maybeStart(){const s=this.#room.state();if(s.phase==='setup'&&s.players.every(p=>p.online&&p.ready&&p.configured)){this.#room.start();return this.#broadcast('battle_start',{state:this.#room.state()});}return [];}
-  connect(socket,id,afterSequence){
+  connect(socket,id,afterSequence,{replaceExisting=false}={}){
     if(typeof socket!=='string'||!socket||this.#connections.has(socket))throw new Error('invalid_socket');
     if(!this.#ids.includes(id))throw new Error('not_member');
-    if([...this.#connections.values()].some(p=>p.id===id))throw new Error('already_connected');
+    const previous=[...this.#connections].find(([,p])=>p.id===id);
+    // Only the authenticated transport may opt in to replacing its own old connection.
+    if(previous&&(!replaceExisting||!this.#room))throw new Error('already_connected');
     if(this.#room){
       const state=this.#room.state(),through=state.sequence;
       if(!Number.isSafeInteger(afterSequence)||afterSequence<0||afterSequence>through)throw new Error('invalid_replay_cursor');
@@ -25,10 +27,17 @@ class ColossusAdapter {
       const oldest=this.#journal[0]?.serverSequence??through+1;
       if(afterSequence<oldest-1)throw new Error('replay_history_unavailable');
       const missing=this.#journal.filter(e=>e.serverSequence>afterSequence);
+      // Validate the replay window before evicting anything. No asynchronous gap.
+      const replaced=[];
+      if(previous){
+        const [oldSocket,old]=previous;
+        this.#room.disconnect(id,old.epoch);this.#connections.delete(oldSocket);
+        replaced.push(this.#send(oldSocket,'connection_replaced',{}));
+      }
       const p=this.#room.rejoin(id);this.#connections.set(socket,{id,epoch:p.epoch});
       const replay=[];
       for(let i=0;i<missing.length;i+=32)replay.push(this.#send(socket,'replay',{events:structuredClone(missing.slice(i,i+32))}));
-      return [this.#send(socket,'rejoined',{player:p,state:this.#room.state()}),...replay,this.#send(socket,'replay_end',{through}),...this.#state(),...this.#maybeStart()];
+      return [...replaced,this.#send(socket,'rejoined',{player:p,state:this.#room.state()}),...replay,this.#send(socket,'replay_end',{through}),...this.#state(),...this.#maybeStart()];
     }
     this.#connections.set(socket,{id,epoch:1});
     if(this.#connections.size<4)return this.#broadcast('waiting',{count:this.#connections.size});
