@@ -4,8 +4,11 @@ const assert=require('node:assert/strict');
 const {createHash,randomUUID}=require('node:crypto');
 const {readFileSync}=require('node:fs');
 const {Client}=require('pg');
-const {createHeadlessReplay,createVerifiedMatchWorker}=require('./verified-match-worker.cjs');
-const {createTrophySettler}=require('./verified-result-pump.cjs');
+const {createHeadlessReplay}=require('./verified-match-worker.cjs');
+const {createVerificationStep}=require('./verified-queue-worker.cjs');
+const {createResultReader,createResultPump,createTrophySettler}=require('./verified-result-pump.cjs');
+const {createStore}=require('./binding.cjs');
+const bracket=require('./bracket.cjs');
 
 const endpoint=new URL(process.env.PGURL);
 assert(['127.0.0.1','localhost'].includes(endpoint.hostname));
@@ -26,7 +29,7 @@ async function run(){
      assert.match(name,/^afp_kt_[a-z_]+$/);
      const values=Object.values(args);
      const list=Object.keys(args).map((key,i)=>{
-       assert.match(key,/^p_[a-z_]+$/);
+       assert.match(key,/^p_[a-z0-9_]+$/);
        return key+' => $'+(i+1);
      });
      await query('SET LOCAL ROLE '+role);
@@ -36,15 +39,19 @@ async function run(){
    }};
  }
  try{
-   const [tournamentId,matchId,recordId,a,b]=Array.from({length:5},()=>randomUUID());
+   const [recordId,a,b,c,d]=Array.from({length:5},()=>randomUUID());
    const ids=[a,b];
    const start=Date.now()-150000,end=start+120000;
-   const state={phase:'semifinal',matches:[{id:matchId,players:ids,status:'ready',round:'semifinal'}]};
-   await query('INSERT INTO public.afp_kt_candidate_state(id,body) VALUES($1,$2)',[tournamentId,state]);
+   const relay=rpc('service_role'),writer=rpc('afp_kt_progression_writer'),verifier=rpc('afp_kt_verifier');
+   const store=createStore(relay);
+   let state=bracket.create();
+   const tournamentId=state.id;
+   assert(await store.create(state));
+   for(const account of [a,b,c,d])state=await bracket.transact(store,tournamentId,s=>bracket.join(s,account));
+   const matchId=state.matches[0].id;
    await query("INSERT INTO public.afp_mode_matches(id,mode_id,server_room_id,build_id) VALUES($1,'colossus',$2,'qa')",[recordId,matchId]);
    await query('INSERT INTO public.afp_mode_match_players(match_id,user_id,seat) VALUES($1,$2,1),($1,$3,2)',[recordId,a,b]);
    await query('INSERT INTO public.afp_player_trophies(user_id,trophies) VALUES($1,100),($2,100)',ids);
-   const relay=rpc('service_role'),writer=rpc('afp_kt_progression_writer'),verifier=rpc('afp_kt_verifier');
    const raw=readFileSync(process.argv[3],'utf8');
    const digest=createHash('sha256').update(raw).digest('hex');
    for(const id of ids){
@@ -66,17 +73,25 @@ async function run(){
    await relay.rpc('afp_kt_candidate_journal_put',{p_body:journal});
 
    const replay=createHeadlessReplay({htmlPath:process.argv[2],starterSha256:digest});
-   const verify=createVerifiedMatchWorker({verifierDb:verifier,replay:input=>{
+   const verifyNext=createVerificationStep({verifierDb:verifier,starterSha256:digest,replay:input=>{
      assert.deepEqual(input.players.map(p=>p.rankedProgress.trophies),[100,100]);
      return replay(input);
    }});
-   const invalid=createVerifiedMatchWorker({verifierDb:verifier,replay:async()=>({})});
-   await assert.rejects(()=>invalid(matchId),/independent_terminal_required/);
-   const result=await verify(matchId);
+   const invalid=createVerificationStep({verifierDb:verifier,starterSha256:digest,replay:async()=>({})});
+   await assert.rejects(()=>invalid(),/independent_terminal_required/);
+   assert.equal(await verifyNext(),null);
+   await query("UPDATE public.afp_kt_candidate_verifier_leases SET retry_at=clock_timestamp()-interval '1 second' WHERE match_id=$1",[matchId]);
+   const result=await verifyNext();
    assert(result.inserted);
+   assert.equal(result.record.matchId,matchId);
    assert.equal(result.record.winner,a);
+   assert.equal(await verifyNext(),null);
    const settle=createTrophySettler(relay);
-   const first=await settle(matchId),retry=await settle(matchId);
+   let first;
+   const pump=createResultPump({store,reader:createResultReader(relay),settle:async id=>{first=await settle(id);}});
+   assert.deepEqual(await pump(),{busy:false,applied:1,failed:0});
+   assert.deepEqual(await pump(),{busy:false,applied:0,failed:0});
+   const retry=await settle(matchId);
    assert.equal(first.newSettlement,true);
    assert.equal(retry.newSettlement,false);
    assert.deepEqual(first.receipt,retry.receipt);
@@ -85,6 +100,9 @@ async function run(){
    const final=await query('SELECT verified,result_json FROM public.afp_mode_matches WHERE id=$1',[recordId]);
    assert(final.rows[0].verified);
    assert.equal(final.rows[0].result_json.winner,a);
+   state=await store.load(tournamentId);
+   assert.equal(state.matches[0].winner,a);
+   assert.equal(state.matches[0].resultId,result.record.resultId);
    const ledger=await query('SELECT count(*)::integer AS n FROM public.afp_trophy_ledger WHERE match_id=$1',[matchId]);
    assert.equal(ledger.rows[0].n,2);
    console.log(JSON.stringify({elapsedMs:result.record.elapsedMs,terminalHash:result.record.terminalHash,

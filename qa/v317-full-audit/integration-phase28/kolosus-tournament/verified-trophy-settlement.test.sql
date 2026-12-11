@@ -7,7 +7,8 @@ DECLARE
  a uuid:=gen_random_uuid(); b uuid:=gen_random_uuid();
  players jsonb:=jsonb_build_array(a,b);
  profile text:='{"fixture":true,"trophies":19000}';
- captured text; journal_hash text; rec jsonb; paid jsonb; retry jsonb;
+ captured text; journal_hash text; starter_hash text:=encode(sha256(convert_to(profile,'UTF8')),'hex');
+ rec jsonb; paid jsonb; retry jsonb;
  started_ms bigint:=floor(extract(epoch FROM clock_timestamp())*1000)-120000;
  finish_ms bigint:=started_ms+104000;
  failed_role text;
@@ -48,6 +49,25 @@ BEGIN
  'matchId',m,'tournamentId',t,'recordId',rid,'players',jsonb_build_array(
   jsonb_build_object('seat',1,'userId',a),jsonb_build_object('seat',2,'userId',b))),
  'terminal',jsonb_build_object('endedAt',finish_ms,'kind','consensus','reason','objective','winnerSeat',2)));
+ BEGIN
+  PERFORM public.afp_kt_candidate_claim_verification(starter_hash);
+  RAISE EXCEPTION 'relay can claim verification';
+ EXCEPTION WHEN insufficient_privilege THEN NULL;
+ END;
+ RESET ROLE;
+
+ SET LOCAL ROLE afp_kt_verifier;
+ IF public.afp_kt_candidate_claim_verification(repeat('0',64)) IS NOT NULL
+ THEN RAISE EXCEPTION 'unsupported profile was queued'; END IF;
+ IF public.afp_kt_candidate_claim_verification(starter_hash) IS DISTINCT FROM m
+ THEN RAISE EXCEPTION 'finished journal was not queued'; END IF;
+ IF public.afp_kt_candidate_claim_verification(starter_hash) IS NOT NULL
+ THEN RAISE EXCEPTION 'active replay was claimed twice'; END IF;
+ RESET ROLE;
+ UPDATE public.afp_kt_candidate_verifier_leases SET retry_at=clock_timestamp()-interval '1 second' WHERE match_id=m;
+ SET LOCAL ROLE afp_kt_verifier;
+ IF public.afp_kt_candidate_claim_verification(starter_hash) IS DISTINCT FROM m
+ THEN RAISE EXCEPTION 'expired replay was lost'; END IF;
  RESET ROLE;
 
  rec=jsonb_build_object('verified',true,'confirmed',true,'kind','server_verified','resultId','engine:'||m::text,
@@ -56,6 +76,11 @@ BEGIN
  'engineBuildSha256','80796b2f86ad073f2c23bc89f34491804bd0152e46c4d9590aaa6f8933eb130d');
  SET LOCAL ROLE afp_kt_verifier;
  IF NOT public.afp_kt_candidate_verified_put(rec) THEN RAISE EXCEPTION 'receipt missing'; END IF;
+ RESET ROLE;
+ UPDATE public.afp_kt_candidate_verifier_leases SET retry_at=clock_timestamp()-interval '1 second' WHERE match_id=m;
+ SET LOCAL ROLE afp_kt_verifier;
+ IF public.afp_kt_candidate_claim_verification(starter_hash) IS NOT NULL
+ THEN RAISE EXCEPTION 'verified result was queued again'; END IF;
  RESET ROLE;
  FOREACH failed_role IN ARRAY ARRAY['anon','authenticated','afp_kt_verifier','afp_kt_progression_writer'] LOOP
   EXECUTE format('SET LOCAL ROLE %I',failed_role);
