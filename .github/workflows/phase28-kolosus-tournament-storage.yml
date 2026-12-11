@@ -63,3 +63,7 @@ jobs:
           psql -X -v ON_ERROR_STOP=1 -f mode-start.fixture.sql
           psql -X -v ON_ERROR_STOP=1 -f verified-start-guard.sql
           node --test --test-concurrency=1 verified-start.audit.cjs
+      - name: Test durable sealed journal and hash-bound verifier gate
+        run: |
+          psql -X -v ON_ERROR_STOP=1 -f journal-storage.sql
+          node --test --test-concurrency=1 journal-storage.audit.cjs
