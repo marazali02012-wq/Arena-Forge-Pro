@@ -61,6 +61,19 @@ const ktApi = KT_ENABLED ? require('./kolosus-tournament/queue-api.cjs').createA
       if(problem)return finishRoom(room,{kind:'disputed',reason:problem});
     }
     return finishRoom(room, consistent ? { kind: 'consensus', winnerSeat: a.winnerSeat, reason: a.reason || b.reason || 'reports_consistent' } : { kind: 'disputed', reason: 'reports_mismatch' });`);
+ edit("const queueExpiry = setInterval(() => {", `const ktResultTimer = KT_ENABLED ? (() => {
+  const {createResultReader,createResultPump}=require('./kolosus-tournament/verified-result-pump.cjs');
+  const drain=createResultPump({
+    store:require('./kolosus-tournament/binding.cjs').createStore(adminClient),
+    reader:createResultReader(adminClient),
+    onError:()=>console.warn('[kolosus] verified transition retry needed')
+  });
+  const timer=setInterval(()=>{void drain().catch(()=>console.warn('[kolosus] verified result store unavailable'));},2000);
+  timer.unref?.();
+  return timer;
+})() : null;
+const queueExpiry = setInterval(() => {`);
+ edit("function shutdown() { clearInterval(heartbeat); clearInterval(queueExpiry);", "function shutdown() { if(ktResultTimer)clearInterval(ktResultTimer); clearInterval(heartbeat); clearInterval(queueExpiry);");
  return {source,edits};
 }
 module.exports={wire};
