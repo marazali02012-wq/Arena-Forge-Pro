@@ -24,16 +24,21 @@ function loadSession(path){
    }});
   }
   #observe(frames){if(frames.some(e=>e.frame.type==='battle_start'))this.#phase='started';return frames;}
-  connect(socket,id,cursor){const out=this.#observe(this.#adapter.connect(socket,id,cursor));this.#sockets.set(socket,id);return [...out,...(this.#phase==='started'?[this.#snapshot(socket)]:[])];}
+  connect(socket,id,cursor){
+   const out=this.#observe(this.#adapter.connect(socket,id,cursor));
+   if(this.#phase==='ended')return [this.#snapshot(socket,id),...out];
+   this.#sockets.set(socket,id);
+   return this.#phase==='started'?[...out,this.#snapshot(socket,id)]:out;
+  }
   disconnect(socket){const out=this.#adapter.disconnect(socket);this.#sockets.delete(socket);return out;}
   receive(socket,message){const out=this.#observe(this.#adapter.receive(socket,message));return [...out,...(out.some(e=>e.frame.type==='battle_start')?this.snapshots():[])];}
   #shared(){
     // Primitive canonical view only: not a full simulation checkpoint.
     const units=this.#deploy.state().map(u=>({unitId:u.unitId,seat:u.seat,team:u.team,heroType:u.heroType,lane:u.lane,x:u.x,hp:u.hp,cd:u.cd??0,windEnd:u._af290WindEnd??0,target:u._afTgt?.unitId??null,slotBit:u._afM01SlotBit??null})).sort((a,b)=>a.unitId.localeCompare(b.unitId));
-    return {tick:this.#tick,units,objective:this.#last?.objective??this.#field.objectiveState(),result:this.#result};
+    return {tick:this.#tick,units,objective:structuredClone(this.#last?.objective??this.#field.objectiveState()),result:this.#result&&{...this.#result}};
   }
-  #snapshot(socket){const id=this.#sockets.get(socket);if(!id)throw Error('not_connected');const shared=this.#shared();return {socket,frame:{type:'pilot_snapshot',shared,fingerprint:crypto.createHash('sha256').update(JSON.stringify(shared)).digest('hex'),own:this.#resources.state(id)}};}
-  snapshots(){if(!['started','ended'].includes(this.#phase))return [];return [...this.#sockets.keys()].map(s=>this.#snapshot(s));}
+  #snapshot(socket,id){const shared=this.#shared();return {socket,frame:{type:'pilot_snapshot',shared,fingerprint:crypto.createHash('sha256').update(JSON.stringify(shared)).digest('hex'),own:this.#resources.state(id)}};}
+  snapshots(){if(!['started','ended'].includes(this.#phase))return [];return [...this.#sockets].map(([socket,id])=>this.#snapshot(socket,id));}
   tick(){if(this.#phase!=='started')throw Error('not_started');this.#last=this.#deploy.advanceField(this.#field);this.#tick++;
    let winner=this.#last.objective.result,reason='control_target';if(!winner&&this.#tick>=MAX_TICKS){winner=this.#field.timeout();this.#last.objective=this.#field.objectiveState();reason='time_limit';}
    let out=[];if(winner){this.#result={winner,reason};this.#phase='ended';out=this.#adapter.finish(this.#result);}return [...this.snapshots(),...out];

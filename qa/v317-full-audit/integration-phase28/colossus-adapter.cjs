@@ -19,6 +19,9 @@ class ColossusAdapter {
     if(this.#room){
       const state=this.#room.state(),through=state.sequence;
       if(!Number.isSafeInteger(afterSequence)||afterSequence<0||afterSequence>through)throw new Error('invalid_replay_cursor');
+      // A final result is readable even after gameplay replay history expires.
+      // Keep the returning player out of the finished room's connection map.
+      if(state.phase==='ended')return [this.#send(socket,'battle_end',{result:state.result})];
       const oldest=this.#journal[0]?.serverSequence??through+1;
       if(afterSequence<oldest-1)throw new Error('replay_history_unavailable');
       const missing=this.#journal.filter(e=>e.serverSequence>afterSequence);
