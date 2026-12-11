@@ -1,0 +1,26 @@
+name: A05 A04 source transfer
+on:
+  push:
+    branches: [qa/phase28-independent-integration]
+    paths: ['.github/workflows/a05-a04-source-transfer.yml']
+permissions:
+  contents: read
+jobs:
+  archive-existing-a04:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 423eeed66374bd4ae21890f775f8c70ae01b3979
+          sparse-checkout: qa/v317-full-audit/integration-phase28
+          persist-credentials: false
+      - uses: actions/upload-artifact@v4
+        with:
+          name: a04-source-transfer
+          retention-days: 3
+          if-no-files-found: error
+          path: |
+            qa/v317-full-audit/integration-phase28/a04/
+            qa/v317-full-audit/integration-phase28/client-resume/patch.py
+            qa/v317-full-audit/integration-phase28/client-resume/ack-guard.py
