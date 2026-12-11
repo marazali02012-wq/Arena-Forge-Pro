@@ -1,10 +1,13 @@
 name: V317 B03 isolated leaderboard QA
 on:
   push:
-    branches: [recovery/v317-full-audit]
+    branches: [recovery/v317-full-audit, qa/phase28-independent-integration]
     paths:
       - 'qa/v317-full-audit/b03-rank-cache/test-sql.py'
       - '.github/workflows/v317-b03-rank-qa.yml'
+      - 'sunucu/01_kupa_otorite.sql'
+      - 'sunucu/*rank*.sql'
+      - 'sunucu/*siralama*.sql'
 permissions:
   contents: read
 jobs:
