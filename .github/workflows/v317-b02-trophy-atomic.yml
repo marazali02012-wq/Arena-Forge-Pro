@@ -6,6 +6,7 @@ on:
       - 'qa/v317-full-audit/b02-trophy-atomic/**'
       - '.github/workflows/v317-b02-trophy-atomic.yml'
       - 'sunucu/01_kupa_otorite.sql'
+      - 'qa/v317-full-audit/integration-phase28/kolosus-tournament/trophy-receipt*.sql'
 permissions:
   contents: read
 jobs:
@@ -49,6 +50,10 @@ jobs:
       - name: Build and test atomic settlement candidate
         run: |
           python3 qa/v317-full-audit/b02-trophy-atomic/test.py
+      - name: Test read-only receipt reconciliation on real PostgreSQL
+        run: |
+          psql -X -v ON_ERROR_STOP=1 -f qa/v317-full-audit/integration-phase28/kolosus-tournament/trophy-receipt.sql
+          psql -X -v ON_ERROR_STOP=1 -f qa/v317-full-audit/integration-phase28/kolosus-tournament/trophy-receipt.test.sql
       - name: Save test results
         if: always()
         uses: actions/upload-artifact@v4
