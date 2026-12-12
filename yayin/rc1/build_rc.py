@@ -328,6 +328,7 @@ def main():
     guarded('dot13_m28_m32', dot_rc13.rc13('m28_m32'))
     guarded('dot13_m38_m40', dot_rc13.rc13('m38_m40'))
     guarded('qa_reset_cloud_guard', dot_rc13.qa_html('reset_cloud_guard'))
+    guarded('qa_cloud_restore_write_lock', dot_rc13.qa_html('cloud_restore_write_lock'))
     # Server referee = online compose output without the Android stamp (Astra convention: referee vs package differ only in meta/title).
     ref = out / 'referee.html'
     if ref.exists(): ref.unlink()
