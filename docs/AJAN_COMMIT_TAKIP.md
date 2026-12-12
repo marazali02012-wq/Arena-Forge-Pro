@@ -1252,3 +1252,6 @@ fad4ca2 — 32 hatalı yanıt sonraki makbuzları durduruyordu. Dönen sıra ve 
 
 ### 2026-12-12 — Astra RC1.2 R1.2 / astra/phase28-p0
 3737a3b — İki adım arasındaki dönüşte eski kopma süresi silindi. İki gerçek hakem süreci yeniden başlatma, sekiz test koltuğu geçti. Bulut ve tanı yamalarıyla derleyici çıktıları birleşik paket ve hakemle bayt eşit. Drive 1KVXqixCx-CH2Y1xUP77VODSxUaaT-MFW
+
+### 2026-12-12 — Astra RC1.2 R1.2 / astra/phase28-p0
+a17ef5c — 11/11 kaynak adayı uygulandı. Sunucu 6be25e5 çevrimdışı hazırlama geçti. Dokuz mod 63 sonuç ve tekrar, yerel PKCE/hesap/revizyon/istemci 4/4. Gerçek Google ve AAB açık. Drive 1kMwOytW0BXxgOWSKasVFcMqrPBG_gBtO
