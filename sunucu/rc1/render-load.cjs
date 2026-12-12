@@ -21,7 +21,7 @@ if(process.argv[2]==='worker'){
  const report={status:'starting',auth:'fixture',database:'fixture',transport:'loopback WebSocket',waves:[]};
  const ws=require('ws');
  const server=http.createServer((req,res)=>{
-  if(req.url!=='/health'){res.writeHead(404);return res.end()}
+  if(req.url.split('?')[0]!=='/health'){res.writeHead(404);return res.end()}
   res.setHeader('Content-Type','application/json');res.setHeader('Cache-Control','no-store');res.end(JSON.stringify(report));
  });
  if(process.env.RENDER)server.listen(Number(process.env.PORT),'0.0.0.0');
@@ -34,6 +34,7 @@ if(process.argv[2]==='worker'){
   while(!ok()){if(Date.now()>end||child.exitCode!==null)throw Error('timed_out');await delay(15)}
  }
  async function wave(n){
+  report.current={clients:n,phase:'start'};
   const sockets=[],rooms=new Map(),latencies=[],startup=[],start=performance.now();
   let errors=0,received=0;
   try{
@@ -55,14 +56,20 @@ if(process.argv[2]==='worker'){
      }
     });
    }
-   await until(()=>startup.length===n);
+   await until(()=>{Object.assign(report.current,{started:startup.length,errors});return startup.length===n},30000);
    if(rooms.size!==n/2||[...rooms.values()].some(x=>x!==2))throw Error('room_count');
    for(const s of sockets)s.expected=[];
    const action=JSON.stringify({type:'action',actionType:'playCard',payload:{cardId:'k1',heroType:'korvayn',lane:1,x:.3}});
+   report.current.phase='relay';
    for(let i=0;i<20;i++){
     const sent=performance.now();
     for(const s of sockets){s.expected.push(sent);s.send(action)}
-    await delay(150);
+    await until(()=>{
+     Object.assign(report.current,{batch:i+1,received,errors});
+     if(errors)throw Error('relay_errors');
+     return received===(i+1)*n;
+    });
+    await delay(300);
    }
    await until(()=>received===20*n);
    const stats=once(child,'message');child.send('stats');
@@ -77,7 +84,7 @@ if(process.argv[2]==='worker'){
    if(row.errors)throw Error('relay_errors');
    await delay(500);
   }
-  report.status='passed';
+  delete report.current;report.status='passed';
  })().catch(e=>{report.status='failed';report.error=e.message;process.exitCode=1})
  .finally(()=>{child.kill();console.log(JSON.stringify(report))});
 }
