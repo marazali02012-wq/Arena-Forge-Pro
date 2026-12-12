@@ -1,5 +1,7 @@
 # Astra RC1 sunucu geçişi
 
+> 3.60.325 için [RC1.3 geçiş planını](RC13-GECIS.md) kullanın. Aşağıdaki işlemler eski 322 sürümüne aittir.
+
 **Karar beklemede.** RC1 549a61a, oyun 3.60.322 ve çevrim içi servis 6be25e5. R1.2, komut merkezi, X10, olumsuz senaryolar ve kök neden kontrolü uygulandı. Görseller değişmedi. Canlıya yazılmadı.
 
 ## Özel paket ve prova
