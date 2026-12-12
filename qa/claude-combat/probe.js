@@ -17,12 +17,14 @@ window.afStall=(()=>{
    const oldAttack=attack;let attacks=0;
    let atkFalse=0;const falseBy={};attack=function(u,t){const hp0=t&&t.hp;const r=oldAttack.apply(this,arguments);if(r===false){atkFalse++;const k=(u.heroType||u.enemyType)+(af378InLoop?'|loop':'');falseBy[k]=(falseBy[k]||0)+1;}else{u.__lastAtk=elapsed;u.__atkN=(u.__atkN||0)+1;}attacks++;return r};
    const stalls=new Map(),drawT=[],tickT=[];const oldTick=tick,oldDraw=draw;
-   const oldDH=drawHero;let dOrder=null,inv=0,invFrames=0,pairsChecked=0;drawHero=function(u){if(dOrder&&u)dOrder.push(u);return oldDH.apply(this,arguments)};
+   const oldDH=drawHero;let jumpBig=0,jumpMax=0,jumpY=0,jumpX=0,jumpBy={};let dOrder=null,inv=0,invFrames=0,pairsChecked=0;drawHero=function(u){if(dOrder&&u)dOrder.push(u);return oldDH.apply(this,arguments)};
    draw=function(...a){const t0=performance.now();dOrder=[];try{return oldDraw.apply(this,a)}finally{drawT.push(performance.now()-t0);const o=dOrder;dOrder=null;let fi=0;
      for(let i=0;i<o.length;i++){const a=o[i],va=a._vis;if(!va||a.hp<=0)continue;for(let j=i+1;j<o.length;j++){const b=o[j],vb=b._vis;if(!vb||b.hp<=0||b.lane!==a.lane)continue;
        const ox=Math.min(va.x+va.px*.3,vb.x+vb.px*.3)-Math.max(va.x-va.px*.3,vb.x-vb.px*.3);if(ox<=Math.min(va.px,vb.px)*.15)continue;pairsChecked++;
        if(va.y>vb.y+2){fi++;}}}
-     inv+=fi;if(fi)invFrames++;}};
+     inv+=fi;if(fi)invFrames++;
+     for(const u of o){const v=u._vis;if(!v||u.hp<=0){u.__pv=null;continue;}const pv=u.__pv;if(pv){const dy=Math.abs(v.y-pv.y),dx=Math.abs(v.x-pv.x)-Math.abs(laneX(u.x)-laneX(pv.ux));const th=Math.max(3,v.px*.06);if(dy>8)jumpBig++;if(dy>jumpMax)jumpMax=dy;if(dy>th){jumpY++;const k=(u._afMeleeSlotActive?'flank':'')+(u._afCrowdPassActive?'crowd':'')+(u._afTower?'tower':'')+((u._af285S|0)?'skill':'');jumpBy[k]=(jumpBy[k]||0)+1;}if(dx>th)jumpX++;}u.__pv={x:v.x,y:v.y,ux:u.x};}
+   }};
    const spikes=[];let lastN=0;tick=function(...a){const t0=performance.now();const n0=units.length;try{return oldTick.apply(this,a)}finally{const dt=performance.now()-t0;tickT.push(dt);if(dt>18&&spikes.length<60)spikes.push([+elapsed.toFixed(2),+dt.toFixed(1),units.length-n0,units.length]);check();}};
    let spawnClock=0,lastEl=0,i2=n;
    const seenShot=new WeakSet();let shotsRes=0,shotsFizz=0;
@@ -58,7 +60,7 @@ window.afStall=(()=>{
    const end=()=>{stop();tick=oldTick;draw=oldDraw;attack=oldAttack;drawHero=oldDH;
      const st=a=>{const v=a.slice().sort((x,y)=>x-y),at=p=>+(v[Math.min(v.length-1,Math.floor(v.length*p))]||0).toFixed(2);return{n:v.length,p50:at(.5),p95:at(.95),max:at(1)}};
      const list=[...stalls.values()].sort((a,b)=>b.frames-a.frames);
-     resolve({summary:{elapsed:+elapsed.toFixed(2),attacks,units:units.length,live:units.filter(u=>u.hp>0).length,stallUnits:list.length,stallFrames:list.reduce((s,x)=>s+x.frames,0),depthInv:inv,plays,playRej,result:{playing,enemyHP:typeof enemyHP!=='undefined'?[...enemyHP]:null,allyTowerHP:typeof allyTowerHP!=='undefined'?[...allyTowerHP]:null},special:Object.entries(sp).map(([k,r])=>[k,r.units.size,r.casts,+r.fight.toFixed(1),+r.readyFight.toFixed(1)]).sort((a,b)=>b[4]-a[4]),trans:window.__trans||0,flick,moveFlick,flickBy:Object.entries(flickBy).sort((a,b)=>b[1]-a[1]).slice(0,8),mem,spikes,shotsRes,shotsFizz,atkFalse,falseBy:Object.entries(falseBy).sort((a,b)=>b[1]-a[1]).slice(0,8),depthInvFrames:invFrames,pairs:pairsChecked,tick:st(tickT),draw:st(drawT),errors:window.__arenaForgeTickErrors||0,drawErrors:window.__afDrawErrors||0},stalls:list.slice(0,40)});};
+     resolve({summary:{elapsed:+elapsed.toFixed(2),attacks,units:units.length,live:units.filter(u=>u.hp>0).length,stallUnits:list.length,stallFrames:list.reduce((s,x)=>s+x.frames,0),depthInv:inv,jumpBig,jumpMax:+jumpMax.toFixed(1),jumpY,jumpX,jumpBy,plays,playRej,result:{playing,enemyHP:typeof enemyHP!=='undefined'?[...enemyHP]:null,allyTowerHP:typeof allyTowerHP!=='undefined'?[...allyTowerHP]:null},special:Object.entries(sp).map(([k,r])=>[k,r.units.size,r.casts,+r.fight.toFixed(1),+r.readyFight.toFixed(1)]).sort((a,b)=>b[4]-a[4]),trans:window.__trans||0,flick,moveFlick,flickBy:Object.entries(flickBy).sort((a,b)=>b[1]-a[1]).slice(0,8),mem,spikes,shotsRes,shotsFizz,atkFalse,falseBy:Object.entries(falseBy).sort((a,b)=>b[1]-a[1]).slice(0,8),depthInvFrames:invFrames,pairs:pairsChecked,tick:st(tickT),draw:st(drawT),errors:window.__arenaForgeTickErrors||0,drawErrors:window.__afDrawErrors||0},stalls:list.slice(0,40)});};
    loop(0);
  })};
 })();

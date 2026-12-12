@@ -116,3 +116,20 @@ maç sonuna kadar. `NAT=1 node stall.cjs HTML OUT.json 0 150000 21 740|800`.
 
 Kalan bekleme kayıtlarının tamamı `_afPortalLock=1` (portala vuran birim sonradan doğan rakibe dönmez — v3.60.303 kullanıcı kuralı).
 Son kareler: `evidence/C1-C3-dogal-740-son.png`, `evidence/C1-C3-dogal-800-son.png`. Bu bot oynanışıdır; insan oyunu/denge ölçümü değildir.
+
+## C5 — Yan yuva değişiminde minyonun tek karede dikey sıçraması
+
+**Kök neden:** `af34034MeleeFlankOffset` = `taraf × min(px·0,22, H·0,018) × blend`. Blend 1'e ulaştıktan sonra yuva tarafı
+yeniden seçildiğinde (+1→−1 vb.) çizim y'si tek karede ~13 px atlıyordu. 30 sn kalabalıkta dikey sıçramaların %95'i bu yoldan.
+
+**Düzeltme:** Fonksiyon dönüşü zamana bağlı üstel yumuşatılır (k=14/sn, τ≈70 ms), aynı `elapsed` için önbellekli
+(drawHero, `af320DrawHeroLegacy` ve C3 sıralaması aynı değeri görür). Duraklamada donar; ilk görünüş, >0,5 sn boşluk veya
+>0,9 gövde farkı anında uygulanır. Yalnız çizim; konum/çarpışma/hedef/hasar değişmez.
+
+| Seed (36 birim, 30 sn) | >8 px tek kare dikey sıçrama | >eşik (max(3 px, 0,06 gövde)) | en büyük |
+|---|---|---|---|
+| 11 · C3 → C5 | 121 → 10 | 234 → 129 | 99,9 → 99,8 px (yetenek zıplama pozu, kasıtlı) |
+| 5 · C3 → C5 | 130 → 11 | 236 → 135 | 99,9 → 100 px |
+
+Kalan eşik üstü sayım büyük ölçüde yumuşatmanın kendi ilk adımları (30 Hz çizimde ≈6 px). JS/draw hata 0.
+Sınırlama: hareketin video ile kare kare insan denetimi bu oturumda yapılmadı; sayısal ölçümdür.

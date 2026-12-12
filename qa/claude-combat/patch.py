@@ -42,6 +42,19 @@ P('C3', 'kalabalık derinlik sırası',
 
 
 
+# C5 — Yan yuva tarafı değiştiğinde (ör. +1 → −1) dikey çizim ofseti blend zaten 1 olduğu
+# için tek karede 2×k (≈13 px) sıçrıyordu; 30 sn kalabalıkta 198 sıçramanın %95'i bu.
+# af34034MeleeFlankOffset dönüşü zamana bağlı üstel yumuşatılır (τ≈70 ms), aynı elapsed için
+# önbellekli (drawHero, legacy çizici ve C3 sıralaması aynı değeri görür). Duraklamada donar;
+# ilk görünüş, 0,5 sn'den uzun boşluk veya 0,9 gövdeden büyük fark anında uygulanır. Yalnız çizim.
+P('C5', 'yan yuva ofseti yumuşatma',
+  "    offset+=u._afCrowdPassSide*Math.min(px*.34,H*.028)*cb;\n  }\n  return offset;\n}",
+  "    offset+=u._afCrowdPassSide*Math.min(px*.34,H*.028)*cb;\n  }\n"
+  "  /*CLAUDE-C5*/if(u._c5T===elapsed&&Number.isFinite(u._c5O))return u._c5O;"
+  "{let o=u._c5O;const dt=elapsed-(Number.isFinite(u._c5T)?u._c5T:elapsed);"
+  "if(!Number.isFinite(o)||dt<0||dt>.5||Math.abs(offset-o)>px*.9)o=offset;else o+=(offset-o)*Math.min(1,dt*14);"
+  "u._c5T=elapsed;u._c5O=o;return o;}\n}")
+
 def main():
     a = sys.argv[1:]
     revert = '--revert' in a
