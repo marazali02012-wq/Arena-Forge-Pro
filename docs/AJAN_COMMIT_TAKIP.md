@@ -1286,3 +1286,6 @@ fb4858c — Gerçek yerel host, dört Chromium istemcisi ve PostgreSQL. 22 sn bo
 
 ### 2026-12-12 — Astra RC1.3 R1.2 / astra/phase28-p0
 ddc6e6d — ffcc4f3 sonrası host-match eski 324 sabitinden kurtarıldı. 50bd17e8 ve ae90c6c0 yeniden üretildi. İki eski paket ve değiştirilmiş girdi reddedildi. Önceki 87f69a7e üzerinde 4/4 beraberlik, bot devri ve PostgreSQL geçti. Drive 1PLe0acPZ76S4-G4WurIQJAdya6mcWb5c.
+
+### 2026-12-12 — Astra RC1.3 R1.2 / astra/phase28-p0
+efba5f9 — QA Google etkin, PKCE yönlendirmesi 302 accounts.google.com. Mevcut kayda yazmayan giriş denetimi ve ayrı hesap/revizyon kontrolü yerel testte geçti. Gerçek kullanıcı girişi ve senkronizasyon henüz doğrulanmadı. Drive 1eoiU2EWOXuc3cbEPKdYQCnIMK-SOwDYP
