@@ -18,7 +18,7 @@
 
 | Kod | Minyon | Grup | Durum | Kanıt / açık iş |
 |---|---|---:|---|---|
-| M01 | Kılıçlı Asker | 1 | REDDEDİLDİ (W1/W2) | [3cabd65](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3cabd65f923c04a58e9f2b23c705f4c94fdb5be2): iki ekranda arka askerin gerçek üçlü döngüsü; ön poz/maç açık. |
+| M01 | Kılıçlı Asker | 1 | REDDEDİLDİ (W1/W2) | [5f73a71](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/5f73a717b166c5565d8bfbbdb237e45c9f1fd08d): ön askerin üç fazı ve gerçek isabeti ölçüldü; yeni çizim/doğal maç açık. |
 | M02 | Ağır Zırhlı | 1 | TEST BEKLİYOR | Kalkan ve silahın aynı karede okunması açık. |
 | M03 | Orman Okçusu | 1 | TEST BEKLİYOR | Eski ok yedeği mevcut; birleşik maç kapsamı açık. |
 | M04 | Sıçrayan Koçbaşı | 1 | TEST BEKLİYOR | A05 ile aynı kart; eski ayrı ölüm/ileri hedef kanıtı var. |
@@ -54,7 +54,7 @@
 | M34 | Mühendis Nişancı | 4 | REDDEDİLDİ (önceki aday) | Önceki efektin ince çizgiye dönüştüğü aday görsel RED. |
 | M35 | Savaş Mühendisi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M36 | Alev Silahçısı | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M37 | El Arabalı Topçu | 4 | TEST BEKLİYOR | [b197639](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b197639196cd7a523e3264de9dceed0abe7ab437): 5 enerji ve yürüyüş gerçek; normal atış/özel iniş açık. |
+| M37 | El Arabalı Topçu | 4 | TEST BEKLİYOR | [6b23f6a](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6b23f6a324bef79d636556b1af1e8395e5a3d51f): ileri bırakma sınırı gözlendi, özel iniş hâlâ açık. |
 | M38 | Donuk Mızrakçı | 4 | TEST BEKLİYOR | A11; yanlış temas/atış izi ayrı. |
 | M39 | Büyücü | 4 | TEST BEKLİYOR | [2b672af](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2b672afbf7219b6ad81f0e44bd02f1d9c9ca99c7): 740/800 gerçek temas var; ikinci darbenin ayrı efekti kanıtlanmadı. |
 | M40 | Mavi Büyücü | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -79,6 +79,10 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M01 ön actor · gerçek üç faz, TEST BEKLİYOR.** 2026-12-12T07:04:53Z · Ajan 1 [5f73a71](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/5f73a717b166c5565d8bfbbdb237e45c9f1fd08d) `dot/phase28-m01-m10-visual`, `qa/v317-full-audit/p28-m01-m10-visual/M01-NATIVE-FRONT-CONTACT.md`. Exact bb564 740/800; kontrollü tek stok Kehribar yerleşimi, HP/hasar/saat değişmedi. Öndeki gerçek oyuncu aynı yetenek: hazırlık 14,44, birincil hasar 14,68 (156→150), toparlanma 14,72; partner canlı, ön çizim/arka silüet örtüşme alfa128 57,3/68,5% hazırlık ve 50,0/66,7% temas. Gerçek çizilen K1/K2 40 ms cache kaydı; K3 güncel. Önceki W2 arka/ön farklı senaryo ile karıştırılmadı; yeni çizim/yama yok. Özel Drive 1602875 B CRC ve sahibiyle sınırlı SHA-256 `1cbc594b02f0698b77656b634a2ad6aed6dcf5193e3836f2854b0e822c0a0649` eş. Doğal tam maç/ortak kabul açık.
+
+**M37 R4 · ileri istek/gerçek doğuş ayrıldı, TEST BEKLİYOR.** 2026-12-12T07:04:16Z · Ajan 4 [6b23f6a](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6b23f6a324bef79d636556b1af1e8395e5a3d51f) `dot/phase28-m31-m40-visual`, `qa/v317-full-audit/integration-phase28/m37-stock-native/NATIVE-740-R4-LATE-LOSS.md`. Exact bb564 740 BOT, 5 enerjiyle 37,9907 sn gerçek hamle, x=.50 istek→.071818 doğuş, rakip portal tarafına kadar gelmiş; kaynakta meşru dağıtım sınırı mevcut. 40,0073 sn doğal kayıp, 81 gövde karesi; normal/özel iniş 0; saldırı/painter kusur iddiası yok. Yerel 3.173.683 B CRC kanıt, Drive doğrulanmadı. Ayrı uzun Sefer tanısı sırada, ana/ortak yok.
 
 **M31/A07 · M43 birleşik adayda 740 doğal efekt regresyonu GEÇTİ, genel görsel kabul değil.** 2026-12-12T07:01:51Z · Ajan 5 [3aff3f6](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3aff3f67b774c27ddf96b6e8b30bc05aca348365) `dot/phase28-m41-m50-visual`, `qa/v317-full-audit/phase28-m43-recipient/A07-740-COMBINED-REGRESSION.md`. Exact `9ae3938651170def15fc214fa08dd09d7f7a988e780e1ec13195cb3698a71de9` doğrulandı, izleyici geri dönüş exact. 740 Sefer3, yerel Kupa Yolu 2300 eşiği/aşama seçimi test kurulumu; gerçek claim/deck/UI ve savaş. 70,009 sn doğal savunma zaferi, 16/9 hamle, tek Sefer sonucu ve aşama 4. Orta dost A07 gerçek temas42,576 sn, hedef UID21 54→43 HP, 31 ileri/0 geri çizim, 0 hata. Diğer koridorlar, exact 800/fiziksel ayrı. Özel Drive 1576207 B CRC ve yalnız sahip SHA-256 `880572e916c4af2c35f1aaf7d59c388deb889b7dab1ea6ef362fe4ed87ebaac3` eş. Ortak/canlı/Play yok.
 
