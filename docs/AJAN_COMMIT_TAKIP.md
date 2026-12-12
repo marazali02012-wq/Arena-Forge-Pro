@@ -2,6 +2,8 @@
 
 ## Entegrasyon kuyruğu
 
+**Ayrı birleşik test bekleyen aday:** M43 ışık alıcısı [baedd7b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/baedd7b993c166b5abaad3f3fb5327c754cac3f5). Exact kaynak ve ters dönüş doğrulandı; bir sonraki tek oynanabilir adayda çakışma analizi ve gerçek maç regresyonu olmadan birleştirme yok.
+
 | Yama | Doğrulanmış commit | Kalan koşul |
 |---|---|---|
 | M01 V3: yalnız ayak basışı | [fea829e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fea829ee0c32be5ada62b46368e1251e7a59c828) | Gövde örtüşmesi ve tam M01 görsel kabulü ayrı açık; M02 yetkisi yok |
@@ -58,7 +60,7 @@
 | M40 | Mavi Büyücü | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M41 | Ateş Büyücüsü | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M42 | Gece Büyücüsü | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M43 | Işık Şifacısı | 5 | TEST BEKLİYOR | [04c70fe](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/04c70fe9cd3b4bd363fe3fa3259b2650125ccaba): 740 dostta doğru alıcı; yakın rakip vakası 740’ta oluşmadı. |
+| M43 | Işık Şifacısı | 5 | TEST BEKLİYOR | [baedd7b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/baedd7b993c166b5abaad3f3fb5327c754cac3f5): 24 eşleştirilmiş gerçek Canvas geçti; birleşik gerçek maç ve tam kabul açık. |
 | M44 | Nekromancı | 5 | TEST BEKLİYOR | Önceki kontrollü makbuz adayı; doğal görsel kabul ayrı. |
 | M45 | Ruh Çağırıcı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M46 | Zehirci | 5 | TEST BEKLİYOR | [66df9a6](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/66df9a6253199fce5ba3624431f19ac6af39b072): 216 sentetik vaka, gerçek şişe isabeti açık. |
@@ -77,6 +79,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M43 · 24/24 eşleştirilmiş gerçek Canvas, birleşik teste aday (henüz değil tam görsel kabul).** 2026-12-12T06:51:38Z · Ajan 5 [baedd7b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/baedd7b993c166b5abaad3f3fb5327c754cac3f5) `dot/phase28-m41-m50-visual`, `qa/v317-full-audit/phase28-m43-recipient/MATCHED-NATIVE-CANVAS.md`. Exact bb564 → `9ae3938651170def15fc214fa08dd09d7f7a988e780e1ec13195cb3698a71de9`; 3 edit, inverse byte-eş. 740/800 × 2 takım × 3 koridor × rakip yakın/uzak. 12 yakın senaryoda stok ışığı rakibe çizdi, aday iyileşen alıcıya; 12 uzakta tam raster eş. Gerçek motor iyileşmeleri +18/+6, rakip HP 50 ve atlas geçerli; 12 fark yalnız ölçülen ilgili bölge, 0 hata. Önceki doğal 800 olumlu, 740 doğal yakın rakip kısmi; eşleştirilmiş bu 24 kontrollü, tam maç değildir. İki özel Drive paketi (kanıt 836841 B, tarif 6771 B) CRC ve yalnız sahip SHA-256 `8382d55125a4e3ad2e25683aee03e5576279b1cd01b283f05aef50326118bae3`, `705b461a1adc2a0550c9ecf5c1298464a10a345c3f03e03cebd874e361fc854c` eş. Ortak dal/canlı/Play değişmedi.
 
 **M37 El Arabalı Topçu · güncel stokta gözlenmedi, TEST BEKLİYOR.** 2026-12-12T06:50:30Z · Ajan 4 [8e59cd7](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8e59cd7d480994b3fb70a7c736b1cdd19a7b9749) `dot/phase28-m31-m40-visual`, `qa/v317-full-audit/integration-phase28/m37-stock-native/NATIVE-740-NO-WITNESS.md`. Exact bb564 740 Arena yerel BOT, 15,262 sn kuyruk, geçerli destede sahipli Sv1 M37; 12 geçerli başka kart, 52,684 sn doğal zafer, 0 hata. M37 oynanmadı; elde/enerji kaydı eksik, iniş veya özel efekt sonucu yok. Önceki farklı kaynak RED taşınmadı. Yerel CRC'li 311.383 B kanıt, Drive yok, ortak/oyun değişmedi.
 
