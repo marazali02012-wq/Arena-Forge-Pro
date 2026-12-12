@@ -1295,3 +1295,6 @@ c0f1cee — ffcc4f3 + hesap yuvası ve yarım kalan geçiş koruması. 325 paket
 
 ### 2026-12-12 — Astra RC1.3 R1.2 / astra/phase28-p0
 c0f1cee — Özel 325 QA paketi üretildi. ZIP testi geçti. Paylaşım kapalı Drive parçaları 00 1oeE_82RJ7UiQw5czoC8slvARXsepTEPx ve 01 1vNxk5z3c-M5p88xvbwU8B7dRyGHDf-2J. Birleşik SHA256 20ff0291cd1f90223766aaaa3988ec61aff77b1232ebec7e5557763f85e1fcca. QA Supabase RLS açık, doğrudan yazma ve anonim kayıt kapalı. Gerçek hesap kabulü bekliyor.
+
+### 2026-12-12 — Astra RC1.3 R1.2 / astra/phase28-p0
+a706d72 — c0f1cee üzerinde 4 Chromium istemcisi, hızlandırılmamış yerel sunucu. Bildirim gecikmesine duyarlı ölçüm kaldırıldı. İlk bot kaydı 25105 ms, koltuk 3 geri döndü. 4/4 B ve PostgreSQL kadrosu eşleşti. Drive 1jT9gjn8CP4oP-l1kRCHHhHDNCV7Q45rE
