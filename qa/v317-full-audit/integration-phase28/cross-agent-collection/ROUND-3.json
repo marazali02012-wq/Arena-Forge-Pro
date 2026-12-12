@@ -1,0 +1,423 @@
+{
+  "base": "5c4fc2c48149354f3ed422ecd28ed96e095479a1",
+  "previous": "a262b64cb89d60725ff3128b733aae3daccc760e",
+  "shared": "0a96060e5b0e71154d6b59b8fd9bb3dffce12a8b",
+  "sources": [
+    {
+      "branch": "dot/phase28-m28-pool-receipt",
+      "sha": "77ec7c32da89f8afbfa06543b68fa6f4ac4cdded",
+      "changed_qa_blobs": 17
+    },
+    {
+      "branch": "dot/phase28-m31-confirmed-ice",
+      "sha": "65e3da799cfb48875b96c2a50c44bc63b5759b2b",
+      "changed_qa_blobs": 17
+    },
+    {
+      "branch": "dot/phase28-m32-scout-marker",
+      "sha": "466aa02f356335aa368a13b7c01f206180832905",
+      "changed_qa_blobs": 17
+    },
+    {
+      "branch": "dot/phase28-m33-hit-origin",
+      "sha": "8560822bf8f8aeddcec9c026238cc1a4b86c5e4f",
+      "changed_qa_blobs": 17
+    },
+    {
+      "branch": "dot/phase28-m36-forward-target",
+      "sha": "edfa37d36071d392478307a8d77b5a2f89621da0",
+      "changed_qa_blobs": 17
+    },
+    {
+      "branch": "dot/phase28-m44-soul-receipt",
+      "sha": "054c4518da96f028a50566b40fd4b5cf142f4b12",
+      "changed_qa_blobs": 17
+    },
+    {
+      "branch": "dot/phase28-m47-vine-heal",
+      "sha": "4be868a3c466c3520b9882ced2aa53f785b4dc1c",
+      "changed_qa_blobs": 17
+    },
+    {
+      "branch": "dot/phase28-m52-shield-dome",
+      "sha": "b80d637b8501c70f41b6dc5b5a5e7402d38fab66",
+      "changed_qa_blobs": 17
+    },
+    {
+      "branch": "dot/phase28-m59-chain-handoff",
+      "sha": "f3db42eb61f1551be43b3f8f945240958c343694",
+      "changed_qa_blobs": 17
+    },
+    {
+      "branch": "dot/phase28-online-modes",
+      "sha": "dbfc346ddb1c0517d4f0ce4fed95b000157ba7fe",
+      "changed_qa_blobs": 8
+    },
+    {
+      "branch": "dot/phase28-reward-ui-fast",
+      "sha": "34155235443309de1dd85b7655e03f7ea16407a8",
+      "changed_qa_blobs": 99
+    },
+    {
+      "branch": "dot/phase28-six-fix-smoke",
+      "sha": "8283f7400115f5f83daad9784477fb7d4fe668f5",
+      "changed_qa_blobs": 18
+    },
+    {
+      "branch": "dot/phase28-verified-merge",
+      "sha": "614c344bb0937d5ad77a66c4d878a809a9b5d7c6",
+      "changed_qa_blobs": 10
+    }
+  ],
+  "imports": [
+    {
+      "path": "qa/v317-full-audit/phase28-m28/pool-receipt.py",
+      "sha": "961568cc611291b0fa02ab7b85a2563659a245af"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-m31/confirmed-ice.py",
+      "sha": "d2f69c4211d363156fcba40665559d8971089362"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/agent-m32/patch-m32.py",
+      "sha": "68bc55a0182f06254d38e804621d050559017f79"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/agent-m33/patch-m33.py",
+      "sha": "39f3405be0cff9aa151a191c49635a333dc9a23d"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-m36/forward-target.py",
+      "sha": "ff252b499088e913d9efadd284345a74656da1d7"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-m44/soul-receipt.py",
+      "sha": "0cf30619e60230f1cdf067f1ce52cbec6cb1506d"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/agent-m47/patch-m47.py",
+      "sha": "672cb0fce371f78b2246bd8211414568a1685b20"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/agent-m52/patch-m52.py",
+      "sha": "bf68c6f024d43af3ad1a249bb23f12052b8c2464"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-m59/chain-handoff.py",
+      "sha": "2ceb5b904fef0886f94ac225b373a3337127c076"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-online-modes/ARENA-SONUC.md",
+      "sha": "6624fd681736c886038bf9e71dd9503aeec18cbf"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-online-modes/KARANLIK-GECIT-STOK.md",
+      "sha": "96615af7f31bf4116afab1205955684feb190edd"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-online-modes/PORTAL-MINYON-YAZISI.md",
+      "sha": "26e17571a8d87ef7459cd89594875306e025fcc3"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-online-modes/README.md",
+      "sha": "e4aaf3a9b03e4cae739fb161f562101571dac471"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-online-modes/SKY-STOK.md",
+      "sha": "13c1da76d2b791245942bdd2ea6036e26c4e7236"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-online-modes/sky-guide/README.md",
+      "sha": "9407367a2821e23a2c7075e9bcbf5d718146a162"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-online-modes/sky-guide/sky_guide_patch.py",
+      "sha": "6d98e965b5b1d6a4b7991f77eac4ef32d1c65758"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-online-modes/source_guard.cjs",
+      "sha": "f6134a8c1afdbf44503fc113d3d1d9e1f265b49f"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/DOT10-KOLOSUS-ISOLATED.md",
+      "sha": "42a57a881be27c1cb357912366481351af708d70"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/DOT11-KOLOSUS-ISOLATED.md",
+      "sha": "b9c43761b790dd475328a6e8221d4180da6db36c"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/DOT13-KOLOSUS-ISOLATED.md",
+      "sha": "9c4761df25a4707b1a393955c19f28878ca489e0"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/DOT8-KOLOSUS-ISOLATED.md",
+      "sha": "b45a2dd03973dfbbbbcc62972ce6a4122a55f55a"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/M11-ISOLATED-AND-B03.md",
+      "sha": "ff51bcd090eca9c05bcea0e98ecc1dbe0d781a0f"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/P0-DAMAGE-NINE.md",
+      "sha": "40832c2185f7296a275d27b66cd987f8e1177e51"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/P0-EIGHTEEN-STAGED.md",
+      "sha": "064c780884eeb3aabaa778b02db63e4bc0c69c84"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/P0-ELEVEN-PATCH-PIN.md",
+      "sha": "080969c66f3142fa4fdd54710769ee7419da94d6"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/P0-G08-NINE.md",
+      "sha": "44fab7dcb780b7b4b043ff506f1dd00afa24c2a1"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/P0-NINE-PATCH-PIN.md",
+      "sha": "825ce0d46a2237764b9cdc5cdeaf09792cac09f3"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/P0-SIXTEEN-STAGED.md",
+      "sha": "d19a86c5d3c93bbe4e39a97aaa4e1a8a8820e52b"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/P0-TARGET-NINE.md",
+      "sha": "8321eb6cf148ab3cb77c9209e0c0b64f03642ea6"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/P0-TWELVE-PATCH-PIN.md",
+      "sha": "8c192f95e53e2da702e00ec0d1c9cb6519aace6c"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/P0-TWENTY-STAGED.md",
+      "sha": "7ee823a58c668a47980f9f17fc2767563de5464a"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/P0-TWENTYONE-STAGED.md",
+      "sha": "52a0704213f642243f535d0fe0b9989f326e24fc"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/P0-TWENTYTWO-STAGED.md",
+      "sha": "1c186ab081515fd76cccf1d42d12905609d1345b"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/colossus-adapter.cjs",
+      "sha": "14489f9da56fd7d1e47eeb7a97a9b8d86b4fa241"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/colossus-contract.cjs",
+      "sha": "8c7c88a46793b227732a7bc7e712eefae2d23a0b"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/colossus-deploy.cjs",
+      "sha": "8dc005e0214798fb760dd5e3b92a1c841fb0da4a"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/colossus-deploy.test.cjs",
+      "sha": "bf6f0ab0127148cdfc1892db7bb1c5d275308f7b"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/colossus-field.cjs",
+      "sha": "a9fbf6556b0d76882558d1406fd466d6d25a18c1"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/colossus-field.test.cjs",
+      "sha": "c10d08d74fe192ed96a9299704d65c1eebd0844f"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/colossus-objective.cjs",
+      "sha": "72b51798c3b340a8cd06ae0d30f0153a17cbb14a"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/colossus-objective.test.cjs",
+      "sha": "c413a4da3e78af579bdbe8dc50ef756e612fd566"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/colossus-replay.test.cjs",
+      "sha": "3d28fc83f027613c576718d0ba97261372d265db"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/colossus-resources.cjs",
+      "sha": "58b8dd807e402e37f55bee475201041cb890f7b3"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/colossus-resources.test.cjs",
+      "sha": "21a0184089f0434d46694f4c577fe90209e48694"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/colossus-room.cjs",
+      "sha": "aafbe50ff0a7feeed8c1f60025a666cb040f7bd5"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/colossus-room.test.cjs",
+      "sha": "ffe1f61367b93204efacf6457a4a2b196640b923"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/colossus-session.cjs",
+      "sha": "1c441f87fe0e3c58bb417b78fb801e3b2229e470"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/colossus-session.test.cjs",
+      "sha": "078e4d38287f4c1f7d90f97daa2fe13584feb114"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/colossus-target-parity.test.cjs",
+      "sha": "d7e5a088b3ea2038ef3ba9ddafdd5f6f47ee6f35"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/colossus-twelve-compat.test.cjs",
+      "sha": "6f03ec892af9d096e2ba93fded30ee00e462569b"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/kolosus-tournament/TRANSPORT-QA.md",
+      "sha": "3b52fa8d59362bcd80811ccbbe9e63d7f427d28a"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/kolosus-tournament/WAITING-QA.md",
+      "sha": "50506d04bd3681aa04ef450c03bc613215e74313"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/transport-worker.cjs",
+      "sha": "e12cab816e4c2480dcdf3a7da9e658106df9f394"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-six-fix-smoke/M59-DOGAL.md",
+      "sha": "09dde3a5c7a9541a66dc8664895b0735d382bf60"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-six-fix-smoke/compose-six.py",
+      "sha": "268a9ec7c352c3e28d05e7909d130edbb58acaa7"
+    }
+  ],
+  "blocked": [
+    {
+      "branch": "dot/phase28-m28-pool-receipt",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-m31-confirmed-ice",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-m32-scout-marker",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-m33-hit-origin",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-m36-forward-target",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-m44-soul-receipt",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-m47-vine-heal",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-m52-shield-dome",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-m59-chain-handoff",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-reward-ui-fast",
+      "path": "qa/v317-full-audit/integration-phase28/kolosus-tournament/README.md",
+      "kept": "0c7d94797bb2997375fce08eaca5ad745dc259e5",
+      "proposed": "d5cb5a648fcf09c8368b263f79eee45296f93c80",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-reward-ui-fast",
+      "path": "qa/v317-full-audit/integration-phase28/kolosus-tournament/binding.cjs",
+      "kept": "232620fb1616e590c66c611f738f0dc1efee7fa1",
+      "proposed": "a438d9b041643e8d7a0ecce5ce65b09cdce36bf5",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-reward-ui-fast",
+      "path": "qa/v317-full-audit/integration-phase28/kolosus-tournament/room-claim.test.cjs",
+      "kept": "09513d8220f864214557304f42676cb6bd938ed1",
+      "proposed": "46176827f0961f3d7f6e6269f3bba7051cdeed90",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-reward-ui-fast",
+      "path": "qa/v317-full-audit/integration-phase28/kolosus-tournament/settlement-guard.test.cjs",
+      "kept": "83a495248ccf88fc5511b1d4ebf241fbe3f2d8dc",
+      "proposed": "789713335535806d83a3e49f4e76e848b8c6a297",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-reward-ui-fast",
+      "path": "qa/v317-full-audit/integration-phase28/kolosus-tournament/verified-flow.test.cjs",
+      "kept": "a6f96ec6e97e6c4fcb416d00deb79acd5cb6e1db",
+      "proposed": "e9e3de41b30488ce166ebc80d204777d5cf6d4ab",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-reward-ui-fast",
+      "path": "qa/v317-full-audit/integration-phase28/kolosus-tournament/verified-result-pump.cjs",
+      "kept": "4f455c515148653946d4ac8bd13047b9e67cfc06",
+      "proposed": "39345f2691d6628ed7a813a118c126c34be1c2b2",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-reward-ui-fast",
+      "path": "qa/v317-full-audit/integration-phase28/kolosus-tournament/wire-server.cjs",
+      "kept": "b4f83226036cd681c90d0fd72665323d32a0a068",
+      "proposed": "1d3ee9585593decd8ecc72a3db32c8244d0744ae",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-reward-ui-fast",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-six-fix-smoke",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    }
+  ],
+  "policy": "QA-only collection. Existing paths never overwritten. Older source patches and rejected trials are references, not activation."
+}

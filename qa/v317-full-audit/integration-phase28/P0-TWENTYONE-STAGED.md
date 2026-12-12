@@ -1,0 +1,10 @@
+# P0.1 — twenty-one patch isolated candidate / NOT ACCEPTED
+Builder e8f8f24f98c642a19597c5088173ad45ae30aa29; source RED/GREEN test ad1bded06a6e1e8b37ccfff91b121a19913a1277. Agent M20 d64c7b5e5389efc6ebf1a2282b73f9eca847ee40.
+Base20 3dec8bf7846d4bc12e13eeffdadb88d64d12eb437898920fb58e78b61dcb64a0. Candidate21 c2501acd0986effa1361b92f18cb297bb179039022084a6024661a5fef26391d; 87,522,619 bytes. Standalone nine-base candidate exact 329acc7d9a16d6ae092bc137f042072ac7272ad810b26758e4dcd08897fc9771. Only script 33 changed; syntax and exact reverse gate passed.
+Root cause: shared lib renderer follows a nearby live unit rather than original world anchor for M20 fire_shield. Extracted real function with mocked position/draw callbacks reproduced 509 vs expected 500 in controlled fixture. Candidate 500 for both teams and all lanes; original no-neighbor, ram and unrelated card/effect behavior retained. 6 new cases and 101 prior controlled cases rerun, 107/107 pass. Prior source hash assertions updated to exact21; no natural match, visual or real four-client verification. No M01 acceptance. Both AGENTS and R1.2 hashes checked unchanged, central queue relevant records read; full specification reread not certified. Previous browser restriction unresolved, not reattempted this turn.
+Drive four ZIPs uploaded and independently downloaded again: byte equality, CRC, size under 30 MB. Multipart rejoin exact.
+- Arena_Faz28_21Yama_STAGED_01.zip 22000615 0175caa8c378ce861586eb29ae3427a18c4c3115cc683b18b960262076fe9af7
+- Arena_Faz28_21Yama_STAGED_02.zip 22000615 aaf87e7bbeef576f2a704a53294301cf96d3c6ea34f6730bac73f9f555fac53b
+- Arena_Faz28_21Yama_STAGED_03.zip 19471266 3bcb258c8b07af2d4eee11b67f93ebb76f2090bbf5dec2d5788464663ebb538b
+- Arena_Faz28_21Yama_STAGED_QA.zip 43032 dce42b608b877cbb96f0a3c8d32aef0d37e366890a8efa1ddf23a2754dc454f1
+All known queued non-M01 agent source patches staged as of this read. Keep 20/18/16/13 rollback, do not promote. Next prioritize M01 visual and natural-match verification, rather than test count. Main, shared integration, central tracker, live and Play unchanged.

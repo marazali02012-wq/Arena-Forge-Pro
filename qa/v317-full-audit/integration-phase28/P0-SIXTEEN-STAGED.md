@@ -1,0 +1,11 @@
+# Phase 28 — 16-patch staged candidate, NOT accepted
+Builder commit 0696e59cbf2c6b316457982ba8258e43a5a5d814, exact blob a4264c6823dc476597ad806140ac5eb6d96feb77.
+Base13: 1f8506d75deaa58c6944af719800d6dabadfed66c60e85af15072e006aaa131c. Rebuilt from 12-patch base and exact Drive delivery. Candidate16: 1f163070728b281b87e751c0c477e7dbc8fe46fe7292af8523b691bcd43b30ab, 87,518,384 bytes.
+Agent commits b1f89310b7af1faf5c9c6c7f0c473c5936b97797 (M04 front target), 323e721afe7c6bc54213770d1c1d5953ca8c46e8 (M06 confirmed-hit landing), d1a2eb569d4b7f2098a7fe5b3550532861c43a91 (M07 enemy burrow trace). All three exact standalone hashes reproduced on nine-patch input. Only scripts 32 and 33 changed; six application orders identical, exact rollback and syntax passed. Staged already-existing agent work, no M02 visual acceptance or new minion drawing.
+Controlled source tests: eight guard cases, eight reconnect cases, 61 Colossus pilot cases. All passed on staged16; Colossus still not integrated into a full four-client game. No natural match or physical Android validation on staged16. Local browser denied by administrator policy. Prior M01 shield V3 montage inspected: 740 tick 81–83 overlap remains, 800 tick 82 new pose not consumed; rejection maintained. Do not promote this candidate pending real browser and device regression.
+Private Drive backup (all four uploaded and downloaded again; byte-equal, CRC clean; under 30 MB each; no private link in public repo):
+- Arena_Faz28_16Yama_STAGED_01.zip 22000615 a36659c893641f615976fee7b473125f7275a424e46d606c2e817ba999aa615b
+- Arena_Faz28_16Yama_STAGED_02.zip 22000615 7502545dacba5e3df8c29e9f54ddc61489dc03548e4cef607cb5176f0ffdb9d6
+- Arena_Faz28_16Yama_STAGED_03.zip 19470213 8c4202b25a1961eb35954dc12c43de04d4b41bd4f6ca101809b35bf3bd97af47
+- Arena_Faz28_16Yama_STAGED_QA.zip 40809 acfc6f1412bd2b456650b4d2cfd6040ec821769c2b2b895c1876eb45b7ad40ce (builder, extracted-function tests, logs).
+AGENTS and command center consulted; lengthy R1.2, tracking and specification full reread not certified due output truncation. Source and regression gate work only. Main, common integration, central tracker, live and Play untouched. Next: real visual audit M01 at both sizes and full staged16 natural match regression; retain original13 as rollback.

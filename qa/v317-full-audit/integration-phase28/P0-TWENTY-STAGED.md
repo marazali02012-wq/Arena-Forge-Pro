@@ -1,0 +1,11 @@
+# P0.1 — twenty-patch staged candidate / NOT ACCEPTED
+Builder commit b64fd0d415bf436637ecfcd8025f24544b500751. Base18 050520e3637703710b30f0889bb8665c6439f283428a83bd838cba7bea13be4c.
+Candidate SHA256 3dec8bf7846d4bc12e13eeffdadb88d64d12eb437898920fb58e78b61dcb64a0, 87,522,536 bytes.
+M03 1aacbe520b6a9fa374070d348f02ba9b3550e62d, M16 7f1b8794eb39e22d7b9c104b39245d800b9fe152. Original standalone hashes exactly reproduced on base9. M16 archived facet extracted from blob 76f74176d4caf70aafea010286e90b4da3465ab8; exact facet sha256 58dbee23864796c7e3750fc2ef462e512e87950a5562338421dbc728793117e3. Only inline script 33 changed; syntax, exact rollback, both orders equal. No new assets or minion visual acceptance. Run builder with BASE9 BASE18 FACET OUTPUT.
+Existing 89/89 controlled regression cases passed on exact20. Additional 12/12 extracted source cases with stub callbacks, two teams/three lanes: real embedded M03 sprite signature, projected grip and stale/hidden guard; M16 actual onDeath and emit functions, positive-only directional cue and expiry. Source checks not full engine or visual tests. The M16 WeakMap cue is local and remote reconstruction/rejoin is not demonstrated: online visual parity remains open. M01 remains rejected; no new M02 visual work. Local browser policy previously blocked; no new browser result this turn. M20 agent queue d64c7b5 pending. R1.2 and both AGENTS read; relevant latest central record inspected; complete long specification reread not certified. No main, shared integration, live, Play or central tracker mutation.
+Private Drive upload and readback 4/4 byte-identical, CRC clean, each under 30 MB:
+- Arena_Faz28_20Yama_STAGED_01.zip 22000615 6606d3c4ac720e523f966f02b25e736e77e9c6ac760bb9f3bc4143599591b757
+- Arena_Faz28_20Yama_STAGED_02.zip 22000615 216a30dfe7e7c7bedb544c6194d771f2c994f0052e37dfa7076195eab1208cc3
+- Arena_Faz28_20Yama_STAGED_03.zip 19471269 d8539de36320a09fefca1bc30719bb8b0072a260efd57cb3f9b910c1a32a8538
+- Arena_Faz28_20Yama_STAGED_QA.zip 44686 3493c08c3a9fa3a77bbda264a74c6b24eee644e79d33cf9e67c5b605bb730054
+QA contains exact facet, builder, new tests and all regression scripts/logs. Local multipart join reproduced exact HTML. Retain 18/16/13 rollback; do not promote before natural match, real M01 visuals, four-client Colossus and device gates.
