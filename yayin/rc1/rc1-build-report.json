@@ -294,23 +294,43 @@
       "note": ""
     },
     {
-      "step": "android_stamp",
+      "step": "qa_account_slot_guard",
       "status": "applied",
       "input": "ae90c6c0da13a1b18db2371b7a9a9f71c96b32f2c7ec3e6ec81e4c1baa60e3e6",
-      "output": "50bd17e865f7e82f5f4db4e9ad7aded102eb0970fe8a0856c2598ee1a222da96",
-      "bytes": 92545784,
+      "output": "7b1549f851ac243e235e69a2f6727045503a1742d796cfc4142a93a4860e5dbc",
+      "bytes": 92545939,
+      "delta": 155,
+      "edits": 2,
+      "note": ""
+    },
+    {
+      "step": "qa_account_rollback",
+      "status": "applied",
+      "input": "7b1549f851ac243e235e69a2f6727045503a1742d796cfc4142a93a4860e5dbc",
+      "output": "054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36",
+      "bytes": 92547781,
+      "delta": 1842,
+      "edits": 15,
+      "note": ""
+    },
+    {
+      "step": "android_stamp",
+      "status": "applied",
+      "input": "054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36",
+      "output": "f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5",
+      "bytes": 92547781,
       "delta": 0,
       "edits": 2,
       "note": "v3.60.325"
     }
   ],
-  "referee_sha256": "ae90c6c0da13a1b18db2371b7a9a9f71c96b32f2c7ec3e6ec81e4c1baa60e3e6",
-  "referee_bytes": 92545784,
+  "referee_sha256": "054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36",
+  "referee_bytes": 92547781,
   "syntax": {
     "scripts": 112,
     "modules_skipped": 0,
     "errors": []
   },
-  "final_sha256": "50bd17e865f7e82f5f4db4e9ad7aded102eb0970fe8a0856c2598ee1a222da96",
-  "final_bytes": 92545784
+  "final_sha256": "f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5",
+  "final_bytes": 92547781
 }

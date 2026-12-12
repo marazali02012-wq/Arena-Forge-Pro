@@ -275,3 +275,13 @@ Savaş motoru ölçümü: 30 birim kalabalıkta saldırmadan bekleme 0, gövde d
 
 **Drive (özel):** https://drive.google.com/drive/folders/1siuwBjGFrGa3AfIt0dSmFrIh9QLxFEgm — HTML 15 + AAB 11 parça, manifest, derleme raporu; AAB part11 geri okuma eşleşti.
 **Açık:** fiziksel cihaz; Play Console son kodu + imza + yükleme; canlı dağıtım ve üretim DB (onay gerekli); Dot M28/M32 324 kodu.
+
+### RC1.3 NİHAİ (Astra 7d3f131 ile hizalı)
+Astra, ChatGPT'nin hesap yuvası koruması ve hesap geri alma düzeltmelerini derleyiciye ekledi (c0f1cee3); Claude derlemesi Astra'nın pinlerini birebir verdi:
+paket `f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5`, hakem `054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36`,
+imzasız AAB `ca616e38d7f8ead50a9fc291e7f2feb9acecfced5d98d669bef6a0c233969bd6` (3.60.325, 65 giriş, gömülü HTML eşit).
+Etkilenen testler: P0 20/20, hesap QA 25/25, dokuz mod 18/18 (farklar değişmedi), 60 sn kalabalık 28,4 FPS / p50 14,8 ms / RSS ≤1,23 GB,
+kalabalıkta bekleme 0 ve derinlik 0. Savaş/çizim kodu değişmediği için 59 minyon testi 50bd17e8 sonucu geçerli.
+Drive: https://drive.google.com/drive/folders/1nTVUAKGwpQX6Ax0Lyq_ebdcfqdRK_xxg (26 parça + manifest; geri okuma eşleşti).
+Taslak 50bd17e8 AAB'si aynı sürüm kodunu taşır; yüklenmemeli.
+**Yayın kapısı açık:** gerçek Google hesabıyla giriş testi Astra'dan teslim alınmadı; fiziksel cihaz; imza ve Play (kullanıcı onayı).

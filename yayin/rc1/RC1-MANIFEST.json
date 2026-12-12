@@ -1,5 +1,5 @@
 {
- "release": "Arena Forge Pro Faz 28 RC1.3 (aday)",
+ "release": "Arena Forge Pro Faz 28 RC1.3 NİHAİ aday (Astra ile hizalı)",
  "version_name": "3.60.325",
  "version_code": 325,
  "date": "2026-12-12",
@@ -93,12 +93,12 @@
  },
  "outputs": {
   "package_html": {
-   "sha256": "50bd17e865f7e82f5f4db4e9ad7aded102eb0970fe8a0856c2598ee1a222da96",
-   "bytes": 92545784
+   "sha256": "f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5",
+   "bytes": 92547781
   },
   "referee_html": {
-   "sha256": "ae90c6c0da13a1b18db2371b7a9a9f71c96b32f2c7ec3e6ec81e4c1baa60e3e6",
-   "bytes": 92545784,
+   "sha256": "054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36",
+   "bytes": 92547781,
    "pinned_in": [
     "sunucu/kolosus/host.cjs",
     "sunucu/duel/referee.cjs",
@@ -113,10 +113,10 @@
    "yayin/rc1/p0-tests.sh"
   ],
   "aab_unsigned": {
-   "sha256": "16f057d210e7c75e3b69425cf2c29a76dde072969da8d8a1ccdf6f2b0165c397",
-   "bytes": 67971325,
+   "sha256": "ca616e38d7f8ead50a9fc291e7f2feb9acecfced5d98d669bef6a0c233969bd6",
+   "bytes": 67972213,
    "entries": 65,
-   "checks": "bundletool 1.18.3 validate, com.arenaforgepro.game, 3.60.325/325, compile/target 36 min 24, imza yok, gömülü HTML = paket HTML"
+   "checks": "bundletool validate, 3.60.325/325, gömülü HTML = paket HTML, imza yok"
   },
   "reproducible": "iki bağımsız derleme bayt bayt aynı"
  },
@@ -325,10 +325,24 @@
    "edits": 3
   },
   {
-   "step": "android_stamp",
+   "step": "qa_account_slot_guard",
    "status": "applied",
    "input": "ae90c6c0da13a1b18db2371b7a9a9f71c96b32f2c7ec3e6ec81e4c1baa60e3e6",
-   "output": "50bd17e865f7e82f5f4db4e9ad7aded102eb0970fe8a0856c2598ee1a222da96",
+   "output": "7b1549f851ac243e235e69a2f6727045503a1742d796cfc4142a93a4860e5dbc",
+   "edits": 2
+  },
+  {
+   "step": "qa_account_rollback",
+   "status": "applied",
+   "input": "7b1549f851ac243e235e69a2f6727045503a1742d796cfc4142a93a4860e5dbc",
+   "output": "054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36",
+   "edits": 15
+  },
+  {
+   "step": "android_stamp",
+   "status": "applied",
+   "input": "054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36",
+   "output": "f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5",
    "edits": 2
   }
  ],
@@ -342,27 +356,29 @@
   "ChatGPT rc12-fixed-pins / Android guard (QA sabitli)": "QA HTML a02d7bb9’a sabitli; koruma genel biçimde build_aab.sh ve p0-tests.sh’e alındı"
  },
  "drive_backup": {
-  "folder": "https://drive.google.com/drive/folders/1siuwBjGFrGa3AfIt0dSmFrIh9QLxFEgm",
-  "manifest": "RC1.3_Transfer_Manifest.json",
+  "folder": "https://drive.google.com/drive/folders/1nTVUAKGwpQX6Ax0Lyq_ebdcfqdRK_xxg",
+  "manifest": "RC1.3F_Transfer_Manifest.json",
   "parts": {
    "html": 15,
    "aab": 11
   },
-  "readback": "AAB part11 hash eşleşti"
+  "readback": "AAB part11 eşleşti"
  },
  "tests": {
-  "p0": "p0-tests.sh 20 bölüm geçti, pipefail ve sabit paket/hakem hash kapısı (evidence/p0-rc13.txt)",
-  "nine_modes": "18/18, farklar RC1.1/RC1.2 ile birebir (evidence/nine-modes-rc13.json)",
-  "minions_59": "59/59 × 2 (evidence/m59-smoke-rc13.json)",
+  "p0": "20 bölüm geçti (evidence/p0-rc13-final.txt)",
+  "nine_modes": "18/18, farklar değişmedi (evidence/nine-modes-rc13-final.json)",
+  "minions_59": "59/59 × 2 — savaş kodu değişmeden önceki 50bd17e8 derlemesinde (evidence/m59-smoke-rc13.json)",
   "performance": "30/60/120 sn çizilen FPS 27,1/28,6/29,4; gerçek kare maliyeti p50 21,4 ms (evidence/perf-stall-rc13.json)",
-  "combat_stall": "kalabalık 30 birim: bekleme 0, derinlik ters sırası 0; 740 doğal maçta tek işaret portal kilidi kuralı (tasarım), hata değil"
+  "combat_stall": "kalabalık 30 birim: bekleme 0, derinlik ters sırası 0; 740 doğal maçta tek işaret portal kilidi kuralı (tasarım), hata değil",
+  "account_qa": "hesap yuvası 10/10, geri alma 15/15",
+  "performance_final": "60 sn kalabalık 28,4 FPS, çizim p50 14,8 ms, RSS ≤1,23 GB; kalabalıkta bekleme 0, derinlik 0"
  },
  "open": [
-  "fiziksel cihaz testi (kullanıcı)",
-  "Play Console son sürüm kodu + imza + yükleme (kullanıcı)",
-  "canlı Render/Supabase dağıtımı ve üretim DB geçişi (onay gerekli)",
-  "Dot M28/M32 324 kodu yayımlanınca eklenmeli",
-  "Astra sunucu/qa/rc12 kayıtları QA paketi a02d7bb9’a sabitli (RC1.3 hash’leriyle yeniden doğrulanmalı)"
+  "GERÇEK GOOGLE GİRİŞ TESTİ: Astra’dan teslim alınmadı (yalnız izole QA araçları var) — yayın onayı verilmez",
+  "fiziksel cihaz testi",
+  "imza + Play Console (kullanıcı onayı)",
+  "canlı dağıtım/üretim DB (onay)",
+  "Dot M28/M32 324 kodu"
  ],
  "included_optimizations": {
   "P2_skin2D_layer_clip": {
@@ -397,7 +413,14 @@
    "p0 pipefail",
    "receipt backlog",
    "rejoin grace",
-   "mode receipt retry"
+   "mode receipt retry",
+   "account-slot-guard",
+   "account-rollback (Astra c0f1cee3)"
   ]
+ },
+ "draft_superseded": {
+  "package_html_sha256": "50bd17e865f7e82f5f4db4e9ad7aded102eb0970fe8a0856c2598ee1a222da96",
+  "aab": "16f057d2…",
+  "note": "aynı sürüm kodu; Play’e yüklenmemeli"
  }
 }
