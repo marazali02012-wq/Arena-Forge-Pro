@@ -1,5 +1,5 @@
 {
-  "version_code": 324,
+  "version_code": 325,
   "skip": [],
   "perf_p2": true,
   "steps": [
@@ -124,11 +124,141 @@
       "note": ""
     },
     {
-      "step": "perf_p2",
+      "step": "dot12_m22",
       "status": "applied",
       "input": "ca2335117c59cfa8da533da7f72e8b7d8321976f80f433f0371da6b203bc60ab",
-      "output": "dce0beb4578f9a4e5a21ff36049da5a88bcffd14ad03499c966be2e651203a5c",
-      "bytes": 92537637,
+      "output": "7fc9447357c7d6b6318b5d1da13f64307f07f1eae48f2e6e2d8acd65ea8c21fc",
+      "bytes": 92537592,
+      "delta": 437,
+      "edits": "m22 Dot RC1.2 Δ+437",
+      "note": ""
+    },
+    {
+      "step": "dot12_m24",
+      "status": "applied",
+      "input": "7fc9447357c7d6b6318b5d1da13f64307f07f1eae48f2e6e2d8acd65ea8c21fc",
+      "output": "66c67863838de73dae9db60ac30bff379b677dbfc0418c4d24f2fd463d6ec333",
+      "bytes": 92537669,
+      "delta": 77,
+      "edits": "m24 Dot RC1.2 Δ+77",
+      "note": ""
+    },
+    {
+      "step": "dot12_m31",
+      "status": "applied",
+      "input": "66c67863838de73dae9db60ac30bff379b677dbfc0418c4d24f2fd463d6ec333",
+      "output": "f6779fc706755b50394507523bf0fd9a5b9a3a6f3327b97792cbae83295673c0",
+      "bytes": 92538122,
+      "delta": 453,
+      "edits": "m31 Dot RC1.2 Δ+453",
+      "note": ""
+    },
+    {
+      "step": "dot12_m33",
+      "status": "applied",
+      "input": "f6779fc706755b50394507523bf0fd9a5b9a3a6f3327b97792cbae83295673c0",
+      "output": "712b850c88ffa771ce345098433befe9ef6063b78c9a3c0191bf304ad7bd5cfc",
+      "bytes": 92538518,
+      "delta": 396,
+      "edits": "m33 Dot RC1.2 Δ+396",
+      "note": ""
+    },
+    {
+      "step": "dot12_m36",
+      "status": "applied",
+      "input": "712b850c88ffa771ce345098433befe9ef6063b78c9a3c0191bf304ad7bd5cfc",
+      "output": "2d9d186803f2cead0898cb4ad903dab6766d0099f60a10bff51eb7a23bfb1794",
+      "bytes": 92538542,
+      "delta": 24,
+      "edits": "m36 Dot RC1.2 Δ+24",
+      "note": ""
+    },
+    {
+      "step": "dot12_m44",
+      "status": "applied",
+      "input": "2d9d186803f2cead0898cb4ad903dab6766d0099f60a10bff51eb7a23bfb1794",
+      "output": "79d08e04d492f32536c096c3cf7a2e4c430a76b2082dd6809743c16b09f4db5f",
+      "bytes": 92538709,
+      "delta": 167,
+      "edits": "m44 Dot RC1.2 Δ+167",
+      "note": ""
+    },
+    {
+      "step": "dot12_m47",
+      "status": "applied",
+      "input": "79d08e04d492f32536c096c3cf7a2e4c430a76b2082dd6809743c16b09f4db5f",
+      "output": "1be4c1db18118daf74afef73fa74e3eb6eba6f1ac4d1ceb93b6045685143005f",
+      "bytes": 92539674,
+      "delta": 965,
+      "edits": "m47 Dot RC1.2 Δ+965",
+      "note": ""
+    },
+    {
+      "step": "dot12_m52",
+      "status": "applied",
+      "input": "1be4c1db18118daf74afef73fa74e3eb6eba6f1ac4d1ceb93b6045685143005f",
+      "output": "00c1fa69eb34ee6df87819a41822d7c30161db6bb8e3d711865256b88b481792",
+      "bytes": 92539795,
+      "delta": 121,
+      "edits": "m52 Dot RC1.2 Δ+121",
+      "note": ""
+    },
+    {
+      "step": "dot12_m54",
+      "status": "applied",
+      "input": "00c1fa69eb34ee6df87819a41822d7c30161db6bb8e3d711865256b88b481792",
+      "output": "fc549ea7e1eed741aa70625b2d1502adb990ac821bb5dd399ff22b092ed476b0",
+      "bytes": 92539827,
+      "delta": 32,
+      "edits": "m54 Dot RC1.2 Δ+32",
+      "note": ""
+    },
+    {
+      "step": "dot12_m59",
+      "status": "applied",
+      "input": "fc549ea7e1eed741aa70625b2d1502adb990ac821bb5dd399ff22b092ed476b0",
+      "output": "87105fe02f071eec51f89adcfad3ebdeef24cbc01b19321a9d4e324886e3b011",
+      "bytes": 92540357,
+      "delta": 530,
+      "edits": "m59 Dot RC1.2 Δ+530",
+      "note": ""
+    },
+    {
+      "step": "dot_m06",
+      "status": "applied",
+      "input": "87105fe02f071eec51f89adcfad3ebdeef24cbc01b19321a9d4e324886e3b011",
+      "output": "6c1479f94eb779c81aa63f48772ab829cc6fc28e403e154f0f21abea1afaa2ed",
+      "bytes": 92540508,
+      "delta": 151,
+      "edits": "m06 Δ+151",
+      "note": ""
+    },
+    {
+      "step": "dot_m11",
+      "status": "applied",
+      "input": "6c1479f94eb779c81aa63f48772ab829cc6fc28e403e154f0f21abea1afaa2ed",
+      "output": "9849e1e63062e10a92b0ee0bc7e42738856bfbc9f64d8128a00c6e835e224ac4",
+      "bytes": 92540533,
+      "delta": 25,
+      "edits": "m11 Δ+25",
+      "note": ""
+    },
+    {
+      "step": "reward_fast",
+      "status": "applied",
+      "input": "9849e1e63062e10a92b0ee0bc7e42738856bfbc9f64d8128a00c6e835e224ac4",
+      "output": "377411aad0c07a8da9600075c6ba9141a26a40a54ab5cd160bb54eb8b9ccf001",
+      "bytes": 92540532,
+      "delta": -1,
+      "edits": 5,
+      "note": ""
+    },
+    {
+      "step": "perf_p2",
+      "status": "applied",
+      "input": "377411aad0c07a8da9600075c6ba9141a26a40a54ab5cd160bb54eb8b9ccf001",
+      "output": "6d984cec6ff6c1112c0fa29efd2e987f3dcfc6c0b1976d469044d59579a4ec9f",
+      "bytes": 92541014,
       "delta": 482,
       "edits": 1,
       "note": ""
@@ -136,31 +266,51 @@
     {
       "step": "astra_compose",
       "status": "applied",
-      "input": "dce0beb4578f9a4e5a21ff36049da5a88bcffd14ad03499c966be2e651203a5c",
-      "output": "cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea",
-      "bytes": 92541377,
+      "input": "6d984cec6ff6c1112c0fa29efd2e987f3dcfc6c0b1976d469044d59579a4ec9f",
+      "output": "ba5033bd4ca351a27eb7a736e0f5fceedc0125066c0b416eca92f1908678c8ad",
+      "bytes": 92544754,
       "delta": 3740,
       "edits": "hakem/istemci ortak çevrim içi motor",
       "note": ""
     },
     {
+      "step": "qa_cloud_restore_guard",
+      "status": "applied",
+      "input": "ba5033bd4ca351a27eb7a736e0f5fceedc0125066c0b416eca92f1908678c8ad",
+      "output": "91019972b503b817eb48a7735b282de2196e0dd4c65d4eac7f9c0560527169c2",
+      "bytes": 92545597,
+      "delta": 843,
+      "edits": 3,
+      "note": ""
+    },
+    {
+      "step": "qa_audit_lifecycle",
+      "status": "applied",
+      "input": "91019972b503b817eb48a7735b282de2196e0dd4c65d4eac7f9c0560527169c2",
+      "output": "ae90c6c0da13a1b18db2371b7a9a9f71c96b32f2c7ec3e6ec81e4c1baa60e3e6",
+      "bytes": 92545784,
+      "delta": 187,
+      "edits": 3,
+      "note": ""
+    },
+    {
       "step": "android_stamp",
       "status": "applied",
-      "input": "cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea",
-      "output": "40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e",
-      "bytes": 92541377,
+      "input": "ae90c6c0da13a1b18db2371b7a9a9f71c96b32f2c7ec3e6ec81e4c1baa60e3e6",
+      "output": "50bd17e865f7e82f5f4db4e9ad7aded102eb0970fe8a0856c2598ee1a222da96",
+      "bytes": 92545784,
       "delta": 0,
       "edits": 2,
-      "note": "v3.60.324"
+      "note": "v3.60.325"
     }
   ],
-  "referee_sha256": "cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea",
-  "referee_bytes": 92541377,
+  "referee_sha256": "ae90c6c0da13a1b18db2371b7a9a9f71c96b32f2c7ec3e6ec81e4c1baa60e3e6",
+  "referee_bytes": 92545784,
   "syntax": {
     "scripts": 112,
     "modules_skipped": 0,
     "errors": []
   },
-  "final_sha256": "40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e",
-  "final_bytes": 92541377
+  "final_sha256": "50bd17e865f7e82f5f4db4e9ad7aded102eb0970fe8a0856c2598ee1a222da96",
+  "final_bytes": 92545784
 }

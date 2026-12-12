@@ -246,3 +246,32 @@ Hakem pini: `sunucu/kolosus/host.cjs`, `sunucu/duel/referee.cjs`, `sunucu/rc1/pr
 
 **Açık ve kullanıcıya ait:** fiziksel cihaz; Play Console son kodu + imza + yükleme; canlı Render/Supabase dağıtımı ve üretim DB geçişi (onay gerekli);
 Astra'nın özel paketini 3.60.324 hash'leriyle yeniden doğrulaması.
+
+---
+
+## 12.12.2026 (4) — RC1.3 (3.60.325) aday: Dot 324 tarifleri + ChatGPT QA + ödül ekranı
+
+| Çıktı | SHA-256 | Bayt |
+|---|---|---|
+| paket HTML | `50bd17e865f7e82f5f4db4e9ad7aded102eb0970fe8a0856c2598ee1a222da96` | 92.545.784 |
+| hakem HTML | `ae90c6c0da13a1b18db2371b7a9a9f71c96b32f2c7ec3e6ec81e4c1baa60e3e6` | 92.545.784 |
+| imzasız AAB (65 giriş, bundletool doğrulandı) | `16f057d210e7c75e3b69425cf2c29a76dde072969da8d8a1ccdf6f2b0165c397` | 67.971.325 |
+
+İki derleme bayt bayt aynı, 0 çakışma, 0 sözdizimi hatası. P2, C1, C3, C5 V2 korunuyor; C2, C4, P1, M12 yok.
+
+- **Dot 324 tarifleri** (özel Drive paketleri, `qa/v317-full-audit/integration-phase28/dot-rc12/`): M22, M24, M31, M33, M36, M44, M47, M52, M54, M59 —
+  her biri Dot'un kaydettiği aday SHA-256'sını 3.60.324 üzerinde birebir verir (10/10). M06 ve M11 değişmeyen eski tariflerle (çapalar aynı).
+  **Dışarıda:** M28, M32 (Dot'un 324 kodu yayımlanmadı; eski tarif farklı çıktı).
+- **Ödül ekranı hızlandırması** (Dot reward-ui-fast, 324 aralıkları). **Yankı İstilası CSS düzeltmesi** 324'te zaten vardı.
+- **ChatGPT QA c2ee12c2:** bulut geri yükleme koruması + teşhis yaşam döngüsü (HTML, hakem dahil); P0 pipefail, makbuz birikimi,
+  yeniden bağlanma süresi, mod makbuzu tekrar (kaynak). QA-sabitli Android koruma ve sabit pin yamaları genel biçimde uygulandı.
+- **Astra** `7d8860a4` dahil birleştirildi; RC1.2 için QA paketine sabitlediği pinler RC1.3 hash'lerine eşitlendi (`sunucu/qa/rc12/` kayıtları Astra'nın).
+
+**Testler (son derleme):** P0 20 bölüm geçti (pipefail + sabit hash kapısı; Kolosus 2v2 4 istemci, boss isabeti, yeniden bağlanma, hata 0;
+Astra facts/journal/import/duel/Google QA dahil). Dokuz mod × 800/740 18/18, farklar RC1.1/RC1.2 ile birebir. 59 minyon × 2: 59/59, hata 0.
+Performans (30/60/120 sn kalabalık): çizilen FPS 27,1 / 28,6 / 29,4; gerçek kare maliyeti p50 21,4 ms, p99 73 ms; RSS ≤1,32 GB; hata 0.
+Savaş motoru ölçümü: 30 birim kalabalıkta saldırmadan bekleme 0, gövde derinlik ters sırası 0; 740 doğal maçta tek işaret Dövüş Ustası'nın
+**portal kilidi** (tasarım: portala vurmaya başlayan birim portal ayaktayken sonradan gelen minyona dönmez) — hata değil.
+
+**Drive (özel):** https://drive.google.com/drive/folders/1siuwBjGFrGa3AfIt0dSmFrIh9QLxFEgm — HTML 15 + AAB 11 parça, manifest, derleme raporu; AAB part11 geri okuma eşleşti.
+**Açık:** fiziksel cihaz; Play Console son kodu + imza + yükleme; canlı dağıtım ve üretim DB (onay gerekli); Dot M28/M32 324 kodu.

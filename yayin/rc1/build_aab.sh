@@ -39,5 +39,5 @@ with zipfile.ZipFile(aab) as z:
     assert z.read('base/assets/launch/war-arena.webp') == open(stage + '/app/src/main/assets/launch/war-arena.webp', 'rb').read()
 print('verified unsigned AAB', hashlib.sha256(open(aab, 'rb').read()).hexdigest())
 PY
-cp -n "$AAB" "$TARGET"; chmod 600 "$TARGET"
+cp "$AAB" "$TARGET"; chmod 600 "$TARGET"
 sha256sum "$TARGET"

@@ -1,0 +1,183 @@
+{
+ "perf_rc13": {
+  "rc13-30": {
+   "renderedFps": 27.09,
+   "fps": 577.52,
+   "drawOver33": 44,
+   "heapMB": {
+    "start": 197.5,
+    "end": 233.3,
+    "max": 305.5
+   },
+   "rssMB": {
+    "start": 850,
+    "end": 1245,
+    "max": 1268
+   },
+   "errors": 0,
+   "units": 41,
+   "draw": {
+    "n": 813,
+    "p50": 14.8,
+    "p95": 34.5,
+    "p99": 71.5,
+    "max": 671.6
+   },
+   "drawPlusFlush": null,
+   "pageErrors": 0
+  },
+  "rc13-60": {
+   "renderedFps": 28.62,
+   "fps": 662.22,
+   "drawOver33": 59,
+   "heapMB": {
+    "start": 206.1,
+    "end": 224.6,
+    "max": 300.5
+   },
+   "rssMB": {
+    "start": 876,
+    "end": 1287,
+    "max": 1305
+   },
+   "errors": 0,
+   "units": 42,
+   "draw": {
+    "n": 1717,
+    "p50": 14.3,
+    "p95": 25.8,
+    "p99": 51,
+    "max": 631.1
+   },
+   "drawPlusFlush": null,
+   "pageErrors": 0
+  },
+  "rc13-120": {
+   "renderedFps": 29.4,
+   "fps": 565.96,
+   "drawOver33": 77,
+   "heapMB": {
+    "start": 208.3,
+    "end": 234,
+    "max": 303.4
+   },
+   "rssMB": {
+    "start": 864,
+    "end": 1312,
+    "max": 1323
+   },
+   "errors": 0,
+   "units": 42,
+   "draw": {
+    "n": 3528,
+    "p50": 16.4,
+    "p95": 24.4,
+    "p99": 42.8,
+    "max": 660.9
+   },
+   "drawPlusFlush": null,
+   "pageErrors": 0
+  },
+  "rc13-flush-60": {
+   "renderedFps": 28.26,
+   "fps": 595.04,
+   "drawOver33": 60,
+   "heapMB": {
+    "start": 204.7,
+    "end": 241.9,
+    "max": 292.9
+   },
+   "rssMB": {
+    "start": 849,
+    "end": 1280,
+    "max": 1280
+   },
+   "errors": 0,
+   "units": 42,
+   "draw": {
+    "n": 1696,
+    "p50": 15.3,
+    "p95": 28.7,
+    "p99": 58.5,
+    "max": 540.1
+   },
+   "drawPlusFlush": {
+    "n": 1696,
+    "p50": 21.4,
+    "p95": 41.5,
+    "p99": 73.4,
+    "max": 628.2
+   },
+   "pageErrors": 0
+  }
+ },
+ "stall_probe": {
+  "r324-740": {
+   "attacks": 40,
+   "units": 8,
+   "live": 8,
+   "stallUnits": 0,
+   "stallFrames": 0,
+   "depthInv": 0,
+   "depthInvFrames": 0,
+   "pairs": 98,
+   "jumpBig": 0
+  },
+  "r324-800": {
+   "attacks": 47,
+   "units": 7,
+   "live": 7,
+   "stallUnits": 0,
+   "stallFrames": 0,
+   "depthInv": 0,
+   "depthInvFrames": 0,
+   "pairs": 592,
+   "jumpBig": 0
+  },
+  "r325-740": {
+   "attacks": 54,
+   "units": 7,
+   "live": 7,
+   "stallUnits": 0,
+   "stallFrames": 0,
+   "depthInv": 0,
+   "depthInvFrames": 0,
+   "pairs": 425,
+   "jumpBig": 0
+  },
+  "r325-800": {
+   "attacks": 59,
+   "units": 7,
+   "live": 7,
+   "stallUnits": 0,
+   "stallFrames": 0,
+   "depthInv": 0,
+   "depthInvFrames": 0,
+   "pairs": 652,
+   "jumpBig": 0
+  },
+  "r324-crowd": {
+   "attacks": 392,
+   "units": 30,
+   "live": 30,
+   "stallUnits": 0,
+   "stallFrames": 0,
+   "depthInv": 0,
+   "depthInvFrames": 0,
+   "pairs": 14621,
+   "jumpBig": 4
+  },
+  "r325-crowd": {
+   "attacks": 392,
+   "units": 30,
+   "live": 30,
+   "stallUnits": 0,
+   "stallFrames": 0,
+   "depthInv": 1,
+   "depthInvFrames": 1,
+   "pairs": 15200,
+   "jumpBig": 3
+  },
+  "note": "r325 = 87f69a7e taslağı (eski tarifler); son 50bd17e8 derlemesinde mekanik değişmeyen Dot çizim düzenlemeleri farkı"
+ }
+}
