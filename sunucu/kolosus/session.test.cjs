@@ -10,18 +10,22 @@ test('four sockets, private hands, reconnect, replay and final verdict',{timeout
   const actions=[];
   const journal=require('./receipt.cjs').openJournal(':memory:');
   t.after(()=>journal.close());
-  const match=createSession('game01',{
+  let matchId;
+  const queue=require('./queue.cjs').createQueue(id=>{
+    matchId=id;
+    return createSession(id,{
     start(players){starts++;assert.equal(players.map(p=>p.team).join(''),'AABB')},
     viewFor(seat){return {hp,hand:[seat]}},
     play(seat,c){if(c.cardId!==seat)return false;actions.push([seat,c]);hp--;return true},
     verdict(){return hp===0?{winner:'A'}:null}
-  },journal);
-  server.on('connection',s=>{if(!match.attach(uid,s).ok)s.close()});
+    },journal);
+  });
+  server.on('connection',s=>{queue.route(uid,s,{partySize:4,modeId:'colossus',matchId})});
   async function connect(id){
     uid=id;
     const s=new WebSocket('ws://127.0.0.1:'+server.address().port+'/ws');
     s.on('message',raw=>s.state=JSON.parse(raw));
-    s.post=data=>s.send(JSON.stringify({matchId:'game01',...data}));
+    s.post=data=>s.send(JSON.stringify({matchId,...data}));
     await once(s,'message');return s;
   }
   async function until(s,check){while(!check(s.state))await once(s,'message')}
@@ -39,7 +43,7 @@ test('four sockets, private hands, reconnect, replay and final verdict',{timeout
   assert.equal(clients[2].state.seat,3);
   clients[2].post(play);clients[2].post({...play,cardId:3});
   await Promise.all(clients.map(s=>until(s,m=>m.type==='battle_result')));
-  clients.forEach(s=>assert.deepEqual(s.state.result,{matchId:'game01',winner:'A'}));
+  clients.forEach(s=>assert.deepEqual(s.state.result,{matchId,winner:'A'}));
   assert.equal(starts,1);
   assert.deepEqual(actions,[[2,{cardId:2,lane:1,x:.25,side:'ally'}],[3,{cardId:3,lane:1,x:.75,side:'enemy'}]]);
 });
