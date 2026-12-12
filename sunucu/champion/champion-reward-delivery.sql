@@ -27,6 +27,10 @@ BEGIN
   RAISE EXCEPTION 'champion_entitlement_required';
  END IF;
 
+ IF NOT EXISTS(SELECT FROM public.afp_champion_credit_receipt
+   WHERE reward_id=p_reward_id AND account_id=p_account AND receipt_id::text=p_receipt_id)
+ THEN RAISE EXCEPTION 'wallet_receipt_required'; END IF;
+
  INSERT INTO public.afp_kt_candidate_champion_deliveries(reward_id,receipt_id)
  VALUES(p_reward_id,p_receipt_id) ON CONFLICT (reward_id) DO NOTHING;
  IF FOUND THEN RETURN true; END IF;
