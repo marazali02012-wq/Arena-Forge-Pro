@@ -1257,3 +1257,6 @@ fad4ca2 — 32 hatalı yanıt sonraki makbuzları durduruyordu. Dönen sıra ve 
 
 ### 2026-12-12 — Astra RC1.2 R1.2 / astra/phase28-p0
 a17ef5c — 11/11 kaynak adayı uygulandı. Sunucu 6be25e5 çevrimdışı hazırlama geçti. Dokuz mod 63 sonuç ve tekrar, yerel PKCE/hesap/revizyon/istemci 4/4. Gerçek Google ve AAB açık. Drive 1kMwOytW0BXxgOWSKasVFcMqrPBG_gBtO
+
+### 2026-12-12 — Astra RC1.2 R1.2 / astra/phase28-p0
+7d8860a — Metin kazanan değeri önceden kabul edildi. 19 bozuk değer ve 5 geçersiz çift koltuk reddedildi. 63 sonuç, tekrar, geri alma ve geçiş geçti. Önceki a17ef5c üzerinde dört mod hakemi ve iki Chromium istemcisi + PostgreSQL geçti. Drive 1mG6Wh07vT5Z4YJ8xFqqwfgjjnUZzlmNN
