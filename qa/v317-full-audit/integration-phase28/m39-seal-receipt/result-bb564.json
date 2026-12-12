@@ -1,0 +1,100 @@
+{
+  "input": "bb5644046840fb34c8e6b80e56da323f2a600efae54ccd616020b8229d93eef9",
+  "cases": 54,
+  "positiveContact": 18,
+  "burstWithoutContact": 6,
+  "legacyPrimitiveCalls": 0,
+  "scope": "exact-source control with mocked surrounding systems, no browser or integrated painter claims",
+  "casesByMode": {
+    "hp": {
+      "team": "ally",
+      "lane": 0,
+      "mode": "hp",
+      "hp": 41,
+      "shield": 0,
+      "burst": 1,
+      "legacyPaint": 0,
+      "combat": 1
+    },
+    "shield": {
+      "team": "ally",
+      "lane": 0,
+      "mode": "shield",
+      "hp": 0,
+      "shield": 41.06399999999999,
+      "burst": 1,
+      "legacyPaint": 0,
+      "combat": 0
+    },
+    "partial": {
+      "team": "ally",
+      "lane": 0,
+      "mode": "partial",
+      "hp": 31,
+      "shield": 10,
+      "burst": 1,
+      "legacyPaint": 0,
+      "combat": 1
+    },
+    "lane": {
+      "team": "ally",
+      "lane": 0,
+      "mode": "lane",
+      "hp": 0,
+      "shield": 0,
+      "burst": 0,
+      "legacyPaint": 0,
+      "combat": 0
+    },
+    "range": {
+      "team": "ally",
+      "lane": 0,
+      "mode": "range",
+      "hp": 0,
+      "shield": 0,
+      "burst": 0,
+      "legacyPaint": 0,
+      "combat": 0
+    },
+    "removed": {
+      "team": "ally",
+      "lane": 0,
+      "mode": "removed",
+      "hp": 0,
+      "shield": 0,
+      "burst": 0,
+      "legacyPaint": 0,
+      "combat": 0
+    },
+    "dead": {
+      "team": "ally",
+      "lane": 0,
+      "mode": "dead",
+      "hp": 0,
+      "shield": 0,
+      "burst": 0,
+      "legacyPaint": 0,
+      "combat": 0
+    },
+    "immune-late": {
+      "team": "ally",
+      "lane": 0,
+      "mode": "immune-late",
+      "hp": 0,
+      "shield": 0,
+      "burst": 1,
+      "legacyPaint": 0,
+      "combat": 0
+    },
+    "immune-early": {
+      "team": "ally",
+      "lane": 0,
+      "mode": "immune-early",
+      "hp": 0,
+      "shield": 0,
+      "burst": 0,
+      "legacyPaint": 0,
+      "combat": 0
+    }
+  }
+}
