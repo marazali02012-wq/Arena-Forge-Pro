@@ -1246,3 +1246,6 @@ Kupa Yolu 800×360 QA kanıt ZIP'i: 310.576 B; özel Drive kopyası SHA-256 `cf2
 
 ### 2026-12-12 — Astra RC1.2 R1.2 / astra/phase28-p0
 c5b5f7f — Birleşik a02d7bb9, dört Chromium istemcisi + hakem, otomatik yerel WS savaşı 180,1 oyun sn. Koltuk 3 döndü, 4/4 A, ikinci kayıt yok. Fiziksel/canlı açık. Drive 17eMzMmRvFrLKxFVEtgrhDiw58OS4acEw
+
+### 2026-12-12 — Astra RC1.2 R1.2 / astra/phase28-p0
+fad4ca2 — 32 hatalı yanıt sonraki makbuzları durduruyordu. Dönen sıra ve tam bekleyen sayısı. PostgreSQL 17 + SQLite, 32 kayıp yanıt sonrası 33 maç 132 koltuk, tekrar yok. DB zinciri 7/7. Drive 1-IdcfvoWy3PEzjcDDOJ4paXkgVxUZNBa
