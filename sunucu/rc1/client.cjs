@@ -49,6 +49,45 @@ function patch(src){
           if(ok)window.__AFPModeRewardPanelRefreshV37858?.();
         });
       }`);
+ edit('window.afpFourSeat=function(referee,matchId,seed,profiles){','window.afpFourSeat=function(referee,matchId,seed,profiles,nativeMode){');
+ edit("api.startOnlineBattle('colossus',seed,commander,matchId,referee?1:2);","api.startOnlineBattle(nativeMode||'colossus',seed,commander,matchId,referee?1:2);");
+ edit('       const boss=window.__AFPColossusState;\n       window.fourState=',`       if(nativeMode){
+         if(m.result){
+           finished=true;
+           const winner=m.result.winnerSeat;
+           api.finishAuthoritativeResult(winner===0?'draw':winner===m.seat?'win':'loss','',{state:'rewarded'});
+         }
+         return;
+       }
+       const boss=window.__AFPColossusState;
+       window.fourState=`);
+ edit("  try{c=API.connect(id,{partySize:2,tournamentMatchId:queueOptions.tournamentMatchId});",`  if(window.afpManagedMode?.()&&['arena','dark','secret','flag'].includes(id)&&!window.__AFPFriendSocket?.active?.()){
+   endSession();stopClock();
+   const hello=API.createHandshake(id,{partySize:2});
+   const ws=active=new WebSocket(url);
+   let adapter;
+   ws.onopen=()=>{if(gen===queueGen&&active===ws)ws.send(JSON.stringify({...hello,nativeDuel:1}));else ws.close()};
+   ws.onmessage=e=>{
+     if(gen!==queueGen||active!==ws)return;
+     const m=JSON.parse(e.data);
+     if(m.type==='queue_waiting')return searching();
+     if(m.type==='server_error')return ws.close();
+     if(m.type!=='match_found'||m.modeId!==id||!window.afpManagedMode()||
+        API.createHandshake(id,{partySize:2}).accessToken!==hello.accessToken)return ws.close();
+     try{
+       adapter=window.afpFourSeat(false,m.matchId,m.seed,null,id);
+       adapter.connect(ws);dismissOverlay();
+     }catch{ws.close()}
+   };
+   ws.onclose=()=>{
+     if(active!==ws)return;
+     active=null;
+     if(adapter)adapter.abort();
+     else if(gen===queueGen)setStatus('Hakem bağlantısı kapandı.','Bağlantı','done');
+   };
+   return true;
+  }
+  try{c=API.connect(id,{partySize:2,tournamentMatchId:queueOptions.tournamentMatchId});`);
  return src;
 }
 module.exports={patch,bridge};
