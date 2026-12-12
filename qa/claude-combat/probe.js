@@ -3,7 +3,7 @@ window.afStall=(()=>{
  const raf=requestAnimationFrame.bind(window),stop=()=>{if(af316Raf)cancelAnimationFrame(af316Raf)};
  const seedFn=s=>{let x=s>>>0;Math.random=()=>{x=(Math.imul(x,1664525)+1013904223)>>>0;return x/4294967296;};};
  return {run:(n,ms,seed)=>new Promise(resolve=>{
-   stop();seedFn(seed);window.__AF321_FORCE_2D=true;window.__AFPOnlineContext=null;window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;
+   stop();seedFn(seed);window.__AF321_FORCE_2D=!window.__afGL;window.__AFPOnlineContext=null;window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;
    try{startGame('arena');}finally{window.__afVsPass=false;window.__AFPQueueFallbackBypass=false;}
    stop();
    const meta=window.__AF37Meta||{};let roster=Object.keys(meta).filter(k=>{try{return heroStats(k)}catch(_){return false}});
@@ -63,7 +63,7 @@ window.afStall=(()=>{
    const end=()=>{stop();tick=oldTick;draw=oldDraw;attack=oldAttack;drawHero=oldDH;
      const st=a=>{const v=a.slice().sort((x,y)=>x-y),at=p=>+(v[Math.min(v.length-1,Math.floor(v.length*p))]||0).toFixed(2);return{n:v.length,p50:at(.5),p95:at(.95),max:at(1)}};
      const list=[...stalls.values()].sort((a,b)=>b.frames-a.frames);
-     resolve({summary:{elapsed:+elapsed.toFixed(2),attacks,units:units.length,live:units.filter(u=>u.hp>0).length,stallUnits:list.length,stallFrames:list.reduce((s,x)=>s+x.frames,0),depthInv:inv,trk:window.__trk?{t:window.__trk.t,from:window.__trk.from,to:window.__trk.to,type:window.__trk.u.heroType,frames:window.__trk.frames}:null,jumpBig,jumpMax:+jumpMax.toFixed(1),jumpY,jumpX,jumpBy,plays,playRej,result:{playing,enemyHP:typeof enemyHP!=='undefined'?[...enemyHP]:null,allyTowerHP:typeof allyTowerHP!=='undefined'?[...allyTowerHP]:null},special:Object.entries(sp).map(([k,r])=>[k,r.units.size,r.casts,+r.fight.toFixed(1),+r.readyFight.toFixed(1)]).sort((a,b)=>b[4]-a[4]),trans:window.__trans||0,flick,moveFlick,flickBy:Object.entries(flickBy).sort((a,b)=>b[1]-a[1]).slice(0,8),mem,spikes,shotsRes,shotsFizz,atkFalse,falseBy:Object.entries(falseBy).sort((a,b)=>b[1]-a[1]).slice(0,8),depthInvFrames:invFrames,pairs:pairsChecked,tick:st(tickT),draw:st(drawT),errors:window.__arenaForgeTickErrors||0,drawErrors:window.__afDrawErrors||0},stalls:list.slice(0,40)});};
+     resolve({summary:{elapsed:+elapsed.toFixed(2),attacks,units:units.length,live:units.filter(u=>u.hp>0).length,stallUnits:list.length,stallFrames:list.reduce((s,x)=>s+x.frames,0),depthInv:inv,gl:(()=>{try{return AF321.hasGL()}catch(e){return 'err:'+e}})(),trk:window.__trk?{t:window.__trk.t,from:window.__trk.from,to:window.__trk.to,type:window.__trk.u.heroType,frames:window.__trk.frames}:null,jumpBig,jumpMax:+jumpMax.toFixed(1),jumpY,jumpX,jumpBy,plays,playRej,result:{playing,enemyHP:typeof enemyHP!=='undefined'?[...enemyHP]:null,allyTowerHP:typeof allyTowerHP!=='undefined'?[...allyTowerHP]:null},special:Object.entries(sp).map(([k,r])=>[k,r.units.size,r.casts,+r.fight.toFixed(1),+r.readyFight.toFixed(1)]).sort((a,b)=>b[4]-a[4]),trans:window.__trans||0,flick,moveFlick,flickBy:Object.entries(flickBy).sort((a,b)=>b[1]-a[1]).slice(0,8),mem,spikes,shotsRes,shotsFizz,atkFalse,falseBy:Object.entries(falseBy).sort((a,b)=>b[1]-a[1]).slice(0,8),depthInvFrames:invFrames,pairs:pairsChecked,tick:st(tickT),draw:st(drawT),errors:window.__arenaForgeTickErrors||0,drawErrors:window.__afDrawErrors||0},stalls:list.slice(0,40)});};
    loop(0);
  })};
 })();

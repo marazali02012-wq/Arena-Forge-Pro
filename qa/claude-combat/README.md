@@ -136,3 +136,16 @@ Sınırlama: hareketin video ile kare kare insan denetimi bu oturumda yapılmad�
 Kare şeridi: `evidence/C5-yuva-degisimi-kare-seridi.png` (üst C3, alt C5; yuva tarafı değişen ilk birimden sonraki 9 çizim).
 RNG ayrışması nedeniyle iki sürüm farklı birimi yakaladı (Kızıl Şövalye −2→+2 / Ork Güreşçi −2→+1); birebir A/B değildir,
 görsel kabul iddiası yok — fiziksel cihazda hareket denetimi kullanıcıya ait.
+
+## WebGL yolu (SwiftShader, `GL=1`)
+
+Önceki QA notlarındaki "WebGL bağlamı kurulamadı" engeli bu ortamda `--use-angle=swiftshader --enable-unsafe-swiftshader` ile aşıldı;
+`AF321.hasGL()=true`. Yazılım GPU olduğu için kare süreleri (~330 ms) performans ölçüsü **değildir**; yalnız doğruluk.
+
+| 36 birim, 15 sn, seed 11, 740×360 @2x | Bekleme birim/kare | Ters derinlik / çift | >8 px sıçrama | hata |
+|---|---|---|---|---|
+| v310 taban | 5 / 664 | 8034 / 20715 | 43 | 0 |
+| C1+C2+C3+C5 | 0 / 0 | 0 / 20162 | 2 | 0 |
+
+Kare: `evidence/C1-C5-webgl-swiftshader-15s.png`. Görünen büyük turuncu "Zırh Delen Mermi" efektine dokunulmadı
+(M34'ün inceltilmiş adayı kullanıcı tarafından RED edilmişti).
