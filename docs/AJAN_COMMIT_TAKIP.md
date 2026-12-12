@@ -1396,3 +1396,9 @@ a4576bc — RC1.3 geçiş, durdurma ve geri dönüş planı sunucu/rc1/RC13-GECI
 - `release/phase28-rc1` ee521e76 + manifest commit. Paket 256d9a57…, hakem 6dab19e9… (Astra ile birebir), imzasız AAB e6564996….
 - reset-cloud: yeni pakette 2/2 geçti, eski 85a40a11… üzerinde 2/2 başarısız (bulut 9999→250 eziliyordu). P0 21/21, hesap korumaları 61/61.
 - Drive: Arena_Faz28_RC1.4b_3.60.326_BULUT-KORUMA_2026-12-13. Yayın onayı YOK (Google girişi, fiziksel cihaz açık).
+
+
+### ChatGPT — RC1.4b geri yükleme sonrası eski profil yazma yarışı (P0)
+- Resmî 066c50be manifesti 256d9a57 istemci, 6dab19e9 hakem, e6564996 AAB; Astra 1005176 entegre. Yeni AAB bağımsız indirilmedi; eski gerçek AAB'den Astra altı çapası ile türetilen istemci resmî SHA-256 ile birebir.
+- Gerçek restoreCloud/saveProfile/sync/backupCloud fonksiyonları Node VM + simüle depolama/HTTP: onaylı geri yükleme sonrası 500 ms yeniden açılış aralığında eski RAM profili V19'a ve buluta yazılabiliyor. Bekleyen otomatik ve elle gönderimler de yarışa giriyor. Eski 2/7, aday 7/7. İptal ve yazım öncesi kota hatası normal kaydı koruyor. Daha önce sunucuya gönderilmiş POST, çoklu WebView/sekme, gerçek Google ve Android doğrulanmadı.
+- QA d989d0566fb055a05266d5f0490a0e091d0540c0 yama (blob a9fa388af97a9d42908773d2a5dae53617a8a743), 0580b8b6e9bce9bd48f8cb38e27c88b0475a03ad test (blob fa6c8f43da71cbcda8d3e2c5e26104632c873b88), GitHub readback yerel bloblarla eşit. Aday istemci 4ec104aea13cd1e57f8cf4c000ba8c603ec1ba2229614176c1503f07f3cea7cf; hakem 28ac4dfabf1c9acd49a7668b23bd305f43258ddf6cc59b2e25db2aaaedf2b0de. Beş tersinir çapa; yalnız AFP_SUPABASE_CLOUD_SAVE_V2 ve AFP_CLOUD_AUTOSYNC_ALL_MODES_V1 değişti, Node syntax PASS. Claude: Astra guard sonrası uygula, etkilenen regresyonlar/pin/AAB/manifest. R1.2 RED-TEST, DELTA-DEBUG, REGRESSION-GATE. Yayın/canlı/DB/Play değişmedi. Özel Drive yeni QA yedeği oluşturulmadı.
