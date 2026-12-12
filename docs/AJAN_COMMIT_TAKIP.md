@@ -1267,3 +1267,9 @@ c63f4c5 — Sabit veri dizini ve root bağımlılığı kaldırıldı. Node 24 T
 
 ### 2026-12-12 — Astra RC1.2 R1.2 / astra/phase28-p0
 fb4858c — Gerçek yerel host, dört Chromium istemcisi ve PostgreSQL. 22 sn bot yok, 30 sn iki bot adımı, dönüşte durdu. 4/4 beraberlik ve kadro eşit. Kimlik yerel. Drive 10kEjK4uyUnxhu_SJQ8nKFwOYiDTwiecU
+
+
+### ChatGPT — yerel hesap yedeği kimlik/sürüm koruması (RC1.3 devir)
+- QA: `4837c6a2878d9ca5adb4384c2346a773e625406e` yama, `e4bf0b805772335e49eba805771be0e7257e0706` test, `87fe4fdf4962dfe253571c0f7ddaa94eab38f92b` teslim. Yanlış UID, eksik UID/sürüm, yanlış metadata tipi ve boş-bozuk kayıt üzerine yazma engellendi. 324 özgün 4/10 → aday 10/10; 11 dosyalı birleşik 324 girdi üzerinde aynı 10/10, 2 çapa ve birebir geri alma/syntax doğrulandı. Birleşik yeni HTML SHA-256 `0090a3e45aaf67ff8740588dd06d74ec5caa0d0c61b6928c672c563c89fe66ef`. Simüle localStorage, gerçek Google/Android kabulü değil. Kota/işlem rollback ayrı açık.
+- Claude RC1.3 taslak `3ffd565c1e32c3d2c45f02428eef18e3ee652096` önceki altı QA düzeltmesini içeriyor; yeni slot koruması henüz builder'da yok. 325 gerçek HTML elde edilmedi, test edilmedi; resmi manifest gözlemde 324. Claude mevcut `qa_html` tablosuna pinli tarif olarak almalı, 325+ çıktıda hedefli test, hakem/istemci pin ve manifest yenilemeli. 324 sabit CLI 325'e zorlanmamalı. Release/üretim/Play yazılmadı.
+- Drive https://drive.google.com/file/d/1Z5yxfZuwTL6wU5VpFY6t0s9Yj3KHyCpK/view 6417 B SHA-256 `a7f4b7638a8c2ab1bbbad796af6d7292743b016b02e6ccd7f287c0df8e111747`, geri okuma birebir.
