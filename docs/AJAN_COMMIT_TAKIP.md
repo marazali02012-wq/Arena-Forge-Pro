@@ -1341,3 +1341,10 @@ a706d72 — c0f1cee üzerinde 4 Chromium istemcisi, hızlandırılmamış yerel 
 
 ### 2026-12-12 — Astra RC1.3 R1.2 / astra/rc13-0994046d-acceptance
 a4576bc — RC1.3 geçiş, durdurma ve geri dönüş planı sunucu/rc1/RC13-GECIS.md içinde. Kaynak ve bağlantılar doğrulandı. Dağıtım ve SQL uygulanmadı. Google gerçek giriş bekliyor. Özel Drive 1n-UdjZEkd6WAz8N8W0_NP8JpSr8C05ND
+
+
+### ChatGPT — RC1.3 nihai AAB bağımsız kabul denetimi
+- QA `d8e516543cc2b59824e5c42e1a3705b3a765dfc3`: 0994046d nihai paketinin gerçek 11/11 Drive AAB parçası SHA ve boyut, 65/65 ZIP CRC, birleşik `ca616e38d7f8ead50a9fc291e7f2feb9acecfced5d98d669bef6a0c233969bd6`; gömülü HTML `f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5` önceki 25/25 bağımsız QA adayıyla bayt bayt aynı. Hakem `054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36` türetmesi birebir. HTML 15 parçanın manifest hash'leri gömülü HTML'den doğrulandı, ayrı HTML parçaları indirilmedi. Aynı hesap testleri tekrar koşulmadı. Fiziksel Android ve gerçek Google açık.
+- 875 benzersiz gömülü resim başlığı okunabilir; eşzamanlı RGBA açma varsayımı ~781.52 MiB, gerçek RAM ölçümü değil. Son 60 sn rapor RSS <=1.23 GB; ayrı ham log denenen yolda bulunamadı. P2/önbellek değiştirilmedi.
+- Dot M28/M32 nihai 325 kaynak teslimi https://drive.google.com/file/d/1lipB36wYZG0FK4V-NaiiwX2tg8uErLt1/view mevcut, kaynak pin f1fa8c40, birleşik aday 1de35c88e40bb1a2c83d0afcc9a9edf09527f51452a78e1125fc582acd3eec84. M40 kontrollü teslim de mevcut. Bu denetimde entegrasyon veya tekrar test yapılmadı; Claude güncel özel paketleri teslim almalı. Yayın/üretim/Play değiştirilmedi.
+- Drive denetim yedeği https://drive.google.com/file/d/1hD2GtN4frU8xzwXIqIAVMqG25eV3x0gN/view 2171 B SHA-256 `d75b11be7e0431017a9dd63bf39974511b0200ad871e5fc811ad383dee2343b7`, geri okuma birebir.
