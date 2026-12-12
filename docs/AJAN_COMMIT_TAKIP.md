@@ -1304,3 +1304,10 @@ a706d72 — c0f1cee üzerinde 4 Chromium istemcisi, hızlandırılmamış yerel 
 
 ### 2026-12-12 — Astra RC1.3 R1.2 / astra/phase28-p0
 7d3f131 — CLAUDE ENTEGRASYON TESLİMİ. astra/phase28-p0, resmî ffcc4f3 tabanını içeriyor. İki RC1.3 istemcisinin gerçek createHandshake çıktısı yerel sürüm denetiminden geçti (325, v3.60.26, protokol 1, dört koltuk). Bu bir protokol kontrolü. Resmî paket/hakem 50bd17e8/ae90c6c0. Hesap korumalı Astra paketi/hakemi f1fa8c40/05426619 birlikte kullanılmalı, farklı çiftlerin hash kontrolleri uyuşmaz. Tam hashler sunucu/qa/rc12/rc13-account-candidate.json içinde. Astra testleri a706d72 ile aynı oyun kaynaklarında. İki PG yeniden başlatması geçti. AÇIK — Google gerçek kullanıcı girişi, kayıt ve aynı hesapla yeniden giriş. İzole localhost:3000 hazır, tarayıcı otomatik açılamadı, kullanıcı dönüşü alınmadı. Üretim ve Play değişmedi. Özel kanıt Drive 10T9g3d2fOiaV6toOtKz5ACmeVvC9dw7E.
+
+### 5d55400 · Claude · RC1.3 (3.60.325) birleşik aday — `release/phase28-rc1`
+- Commit: [5d55400e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/5d55400e) (taban RC1.2 2a8a3767). Paket `50bd17e8…`, hakem `ae90c6c0…`, imzasız AAB `16f057d2…` (65 giriş, kod 325, gömülü HTML eşit).
+- Birleşenler: Dot 324 tarifleri M22/M24/M31/M33/M36/M44/M47/M52/M54/M59 (Dot aday SHA-256 10/10 birebir, `qa/v317-full-audit/integration-phase28/dot-rc12/`), Dot M06/M11 eski tarif, ödül ekranı hızlandırması, ChatGPT QA c2ee12c2 (bulut geri yükleme, teşhis yaşam döngüsü, P0 pipefail, makbuz birikimi, yeniden bağlanma, mod makbuzu), Astra 7d8860a4. P2/C1/C3/C5V2 korundu; C2/C4/P1/M12 yok.
+- Dışarıda: M28/M32 (Dot 324 kodu yayımlanmadı). Astra `sunucu/qa/rc12/` kayıtları a02d7bb9 QA paketine sabitli — RC1.3 hash'leriyle yeniden doğrulanmalı.
+- Test: P0 20 bölüm geçti; dokuz mod 740/800 18/18 (ödül/kupa farkı değişmedi); 59/59 minyon × 2; 30/60/120 sn kalabalık 27,1/28,6/29,4 FPS, kare p50 21,4 ms; kalabalıkta bekleme 0 ve derinlik ters sırası 0. Fiziksel cihaz, Play ve canlı sunucu değişmedi/test edilmedi.
+- Drive (özel): https://drive.google.com/drive/folders/1siuwBjGFrGa3AfIt0dSmFrIh9QLxFEgm — 26 parça + manifest; geri okuma eşleşti.
