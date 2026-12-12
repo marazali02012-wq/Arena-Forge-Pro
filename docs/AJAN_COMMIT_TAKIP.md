@@ -54,7 +54,7 @@
 | M36 | Alev Silahçısı | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M37 | El Arabalı Topçu | 4 | TEST BEKLİYOR | Eski 740 doğal maçta özel iniş çizilmedi; güncel adayda yeniden doğrula. |
 | M38 | Donuk Mızrakçı | 4 | TEST BEKLİYOR | A11; yanlış temas/atış izi ayrı. |
-| M39 | Büyücü | 4 | TEST BEKLİYOR | [3073641](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3073641b4e4e438305a73338ff8bfa0965b502b5): 740 orta, üç gerçek temas; ayrı ikinci efekt henüz kanıtlanmadı. |
+| M39 | Büyücü | 4 | TEST BEKLİYOR | [2b672af](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2b672afbf7219b6ad81f0e44bd02f1d9c9ca99c7): 740/800 gerçek temas var; ikinci darbenin ayrı efekti kanıtlanmadı. |
 | M40 | Mavi Büyücü | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M41 | Ateş Büyücüsü | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M42 | Gece Büyücüsü | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M39 800 · dört gerçek temas, TEST BEKLİYOR.** 2026-12-12T06:45:24Z · Ajan 4 [2b672af](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2b672afbf7219b6ad81f0e44bd02f1d9c9ca99c7) `dot/phase28-m31-m40-visual`, `qa/v317-full-audit/integration-phase28/m39-seal-receipt/NATIVE-800-ATTRIBUTION.md`. Exact bb564, 800 Arena yerel BOT zafer, gerçek 15,12 sn kuyruk, orta tek Büyücü. Dört gecikmeli (~133 ms) isabet −5 ölümcül/−23/−19/−22 HP. 205 dağıtım ve 12 gerçek kompozit pencere; 10 yakın aday, 2 aday yok, olay+kare+koridor açısından 0 kesin boya bağı. Mor halka var; ikinci darbeye özel işaret ve kaynağı açık. Özel Drive 19423588 B, CRC ve sahibiyle sınırlı SHA-256 `6c06de1866fff4e94f738cb0eacbc4cfcd36cd8f2a98899ac459d11c84470f55` eş. Ortak oyun/entegrasyon değişmedi.
 
 **M30 V2 · gerçek temas ve yerde alev, görsel TEST BEKLİYOR.** 2026-12-12T06:43:13Z · Ajan 3 [71cc594](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/71cc5949aca6973c699064ae41b74467b43db15d) `dot/phase28-m21-m30-visual`, `qa/v317-full-audit/phase28-m21-m30/STATE.md`. Exact `04e20277eb2e6f196c80c1ecf958479ab07e1bf309362f7fbeedcc3c228c72cb`, inverse bb564, doğal 740×360 Sefer23 alt koridor 65,172 sn kayıp, 17 oyuncu/10 BOT, 0 hata. İki gerçek özel saldırı, üç gerçek hedef −16'şar HP, iki ayrı ilerleyen iz ve 3 doğru konumlu darbe çizimi. Eski yüksek perde yok; kalabalık/portal önünde darbe işareti görsel olarak ayrışmıyor. 800 ve diğer yön/koridorlar açık. Özel Drive 10499094 B, CRC ve sahibiyle sınırlı SHA-256 `0160823e10eae057b3f565e81d1670520c32759019a5e9471a429316b3c876ac` eş. Ortak oyun/entegrasyon değişmedi.
 
