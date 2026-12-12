@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Claude savaş motoru yamaları: çapa tabanlı, sıralı, geri alınabilir.
 Kullanım: python3 patch.py GIRDI.html CIKTI.html [--only C1,C2] [--revert]
+          python3 patch.py GIRDI.html --check   (yazmadan çapa denetimi)
 Her yama çapası girdi HTML'de TAM BİR KEZ bulunmalıdır; aksi halde hiçbir şey yazılmaz.
 --revert: yamalı dosyadan özgün dosyayı birebir geri üretir."""
 import sys, hashlib
@@ -58,14 +59,23 @@ P('C5', 'yan yuva ofseti yumuşatma',
 def main():
     a = sys.argv[1:]
     revert = '--revert' in a
+    check = '--check' in a
     only = None
     if '--only' in a:
         only = set(a[a.index('--only')+1].split(','))
     pos = [x for i, x in enumerate(a) if not x.startswith('--') and not (i > 0 and a[i-1] == '--only')]
-    src, dst = pos[:2]
+    src = pos[0]; dst = pos[1] if len(pos) > 1 else None
     s = open(src, encoding='utf-8').read()
     sel = [p for p in PATCHES if only is None or p[0] in only]
     if revert: sel = list(reversed(sel))
+    if check:
+        ok = True
+        for pid, desc, old, new in sel:
+            n_old, n_new = s.count(old), s.count(new)
+            st = 'UYGULANABILIR' if n_old == 1 and n_new == 0 else ('ZATEN UYGULU' if n_new == 1 else f'CAPA {n_old} KEZ')
+            ok &= st != f'CAPA {n_old} KEZ'
+            print(pid, desc, '->', st)
+        sys.exit(0 if ok else 2)
     for pid, desc, old, new in sel:
         f, t = (new, old) if revert else (old, new)
         n = s.count(f)

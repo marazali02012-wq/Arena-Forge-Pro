@@ -149,3 +149,17 @@ görsel kabul iddiası yok — fiziksel cihazda hareket denetimi kullanıcıya a
 
 Kare: `evidence/C1-C5-webgl-swiftshader-15s.png`. Görünen büyük turuncu "Zırh Delen Mermi" efektine dokunulmadı
 (M34'ün inceltilmiş adayı kullanıcı tarafından RED edilmişti).
+
+## Uygulama ve denetim özeti
+
+`python3 patch.py ADAY.html --check` yazmadan her yamanın durumunu verir (UYGULANABILIR / ZATEN UYGULU / ÇAPA n KEZ; çıkış 0/2).
+
+| Girdi | C1 | C2 | C3 | C5 |
+|---|---|---|---|---|
+| `v310-source/index.html` a7b255b9… | uygulanabilir | uygulanabilir | uygulanabilir | uygulanabilir |
+| eski Android `app/src/main/assets/www/index.html` 8edc9f61… | çapa yok (eski sürüm) | uygulanabilir | uygulanabilir | uygulanabilir |
+| Drive adayları bb564…, bcbaa3a7…, 1340f572… | bu oturumda erişilemedi — sahibi `--check` ile denetlemeli |
+
+Çıktı: v310-source + C1,C2,C3,C5 → SHA-256 `066297fdbb9313c42d7eb4941e8697b2fae6703c6340f6c17e0f0683cda3f693`; `--revert` ile birebir
+`a7b255b9…` geri gelir. Ana dal, canlı sunucu, Play, Astra sunucusu, A14–A16 çizimleri ve mezar taşları değiştirilmedi;
+bu dal yalnız `qa/claude-combat/` ekler (oyun HTML'i git'te değiştirilmedi).
