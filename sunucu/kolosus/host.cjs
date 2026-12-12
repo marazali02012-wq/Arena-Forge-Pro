@@ -9,6 +9,11 @@ function factory(env,admin){
  if(!env.AFP_FOUR_DB)throw Error('persistent referee database required');
  const slots=require('./profiles.cjs').gearSlots(html);
  const journal=openJournal(env.AFP_FOUR_DB);
+ const log=require('./recovery.cjs').recovery(env.AFP_FOUR_DB,PIN);
+ const max=Number(env.AFP_FOUR_MAX??1);
+ if(!Number.isSafeInteger(max)||max<1)throw Error('invalid referee capacity');
+ const savedRooms=log.rooms();
+ if(savedRooms.length>max)throw Error('insufficient recovery capacity');
  let syncing=false;
  async function sync(){
    if(syncing)return;
@@ -27,10 +32,10 @@ function factory(env,admin){
  });
  server.listen(0,'127.0.0.1');server.unref();
  let count=0;
- return function createMatch(id,users,release){
-   if(count>=Number(env.AFP_FOUR_MAX||1))throw Error('referee_capacity');
+ function createMatch(id,users,release,saved){
+   if(count>=max)throw Error('referee_capacity');
    count++;
-   const seed=crypto.randomInt(1,2147483647),sockets=new Set(),offline=new Map();
+   const seed=saved?.seed??crypto.randomInt(1,2147483647),sockets=new Set(),offline=new Map();
    let browser,page,cache,task,closed=false,busy=false,lastBot=0;
    const expire=setTimeout(()=>stop(1011),60000);
    function stop(code){
@@ -39,7 +44,7 @@ function factory(env,admin){
      for(const ws of sockets)ws.close(code);
      if(browser)void browser.close().catch(()=>{});
    }
-   async function update(steps,play,bots=[]){
+   async function update(steps,play,bots=[],expected){
      cache=await page.evaluate(([steps,play,bots])=>{
        const f=window.referee;
        const accepted=play?f.play(...play):false;
@@ -51,6 +56,12 @@ function factory(env,admin){
        }
        return {accepted,stats:f.advance(steps),views:[1,2,3,4].map(i=>f.viewFor(i))};
      },[steps,play,bots]);
+     if(closed)throw Error('room closed');
+     if(play&&!cache.accepted){
+       if(expected!==undefined)throw Error('rejected replay');
+       return;
+     }
+     log.record(id,[steps,play,bots],cache,expected);
    }
    async function frame(){
      if(busy||closed)return;
@@ -72,20 +83,34 @@ function factory(env,admin){
    const session=createSession(id,{
      async start(){
        try{
-         const profiles=await require('./profiles.cjs').loadProfiles(admin,users,slots);
+         const profiles=saved?saved.profiles:await require('./profiles.cjs').loadProfiles(admin,users,slots);
          browser=await chromium.launch({executablePath:env.CHROMIUM,chromiumSandbox:env.AFP_LOCAL_QA!=='1',
           args:['--disable-gpu','--proxy-server=127.0.0.1:9','--disable-dev-shm-usage']});
          if(closed){await browser.close();throw Error('room closed')}
          page=await browser.newPage({viewport:{width:740,height:360}});
-         await page.addInitScript(()=>localStorage.setItem('afpFtueOffV1','1'));
+         await page.addInitScript(seed=>{
+           localStorage.setItem('afpFtueOffV1','1');
+           let state=seed;
+           Math.random=()=>((state=Math.imul(1664525,state)+1013904223>>>0)/4294967296);
+         },seed);
          await page.goto('http://127.0.0.1:'+server.address().port+'/');
          await page.evaluate(([id,seed,profiles])=>{window.referee=afpFourSeat(true,id,seed,profiles);referee.start()},[id,seed,profiles]);
-         await update(0);clearTimeout(expire);task=setInterval(frame,100);
+         if(!saved)log.begin(id,{users,profiles,seed});
+         if(saved?.events.length){
+           for(const event of saved.events)await update(...JSON.parse(event.input),event.digest);
+         }else await update(0);
+         clearTimeout(expire);task=setInterval(frame,100);
        }catch(e){stop(1011);throw e}
      },
-     async play(i,cmd){await update(0,[i,cmd]);return cache.accepted},
+     async play(i,cmd){
+       try{await update(0,[i,cmd]);return cache.accepted}
+       catch(e){stop(1011);throw e}
+     },
      viewFor:i=>cache.views[i-1],verdict:()=>cache.stats.verdict
-   },journal);
+   },{commit(...args){journal.commit(...args);log.clean()}});
+   if(saved)session.restore(users,saved.events).catch(e=>{
+     console.error('[colossus] recovery failed',id,e.message);stop(1011);
+   });
    return {attach(uid,ws){
      if(closed||!users.includes(uid))return {ok:false};
      ws.fourMatched=true;sockets.add(ws);ws.once('close',()=>sockets.delete(ws));
@@ -93,5 +118,7 @@ function factory(env,admin){
      return session.attach(uid,ws);
    }};
  };
+ createMatch.saved=savedRooms;
+ return createMatch;
 }
 module.exports={factory};
