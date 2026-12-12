@@ -45,7 +45,7 @@
 | M27 | Kristal Golem | 3 | TEST BEKLİYOR | Önce zaman dolması / kalkan kırılması görsel ayrımı. |
 | M28 | Lav Golemi | 3 | TEST BEKLİYOR | Kontrollü sahte lav kaldırma adayı; birleşik maç açık. |
 | M29 | Kök Titanı | 3 | TEST BEKLİYOR | A02; takipçi görünümü ile yerel sonuç ayrı. |
-| M30 | Ateş Elementali | 3 | REDDEDİLDİ (ilk dalga adayı) | [7a188e0](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7a188e0b392c3802268887e477006613a97efd22): gerçek maçta dalga göründü fakat hedefi örttü. |
+| M30 | Ateş Elementali | 3 | TEST BEKLİYOR | [1fe48b3](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1fe48b3cea79d095524ccfc3969e152584535266): V2 gerçek maçta A06 oynanmadı; ilk aday RED korunuyor. |
 | M31 | Buz Elementali | 4 | TEST BEKLİYOR | A07; eski görsel ve kontrollü hit alıcı kanıtları ayrı adaylarda. |
 | M32 | Keşifçi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M33 | Arbaletçi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M30 V2 · TEST BEKLİYOR, doğal maçta A06 sahaya çıkmadı.** 2026-12-12T06:34:14Z · Ajan 3 [1fe48b3](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1fe48b3cea79d095524ccfc3969e152584535266) `dot/phase28-m21-m30-visual`, `qa/v317-full-audit/phase28-m21-m30/STATE.md`. Exact bb564 → `04e20277eb2e6f196c80c1ecf958479ab07e1bf309362f7fbeedcc3c228c72cb`, inverse byte-eş. 740 Sefer101 doğal 61,974 sn mağlubiyet, 15 oyuncu/8 BOT geçerli hamle, 0 hata. Ateş Elementali özgün destede ama oynanmadı. Zemindeki yeni alev/vuruş görüntüsü ölçülmedi, önceki görsel RED kapanmadı. Yerel 212.320 B kanıt SHA-256 `f6bc1387ddf406353a40e360396f5e5d4b9e47cc66689fae6eceb8cc59b48c16`, Drive yok. Canlı/ortak yok, yama kuyruğa girmedi.
 
 **M01 W2 · REDDEDİLDİ (oyun içine tek poz olarak), yalnız QA.** 2026-12-12T06:33:07Z · Ajan 1 [4b4d5dd](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4b4d5dd7eeb61e9bc24e7cc19f078b57e742ed87) `dot/phase28-m01-m10-visual`, `qa/v317-full-audit/p28-m01-m10-visual/M01-WIND-W2-REVIEW.md`. Exact bb564 önceki gerçek Canvas maskelerine çevrimdışı bindirme: nominal 740 %55,7→42,4, 800 %74,3→63,2; kılıç tutuşu yaklaşık 5,59/5,98 CSS px kayıyor, kalkan tutuşu/poz sürekliliği kanıtsız. Ayak açıklığı tam eşlendiğinde üst bant sınırları bozuldu. Dar siluet referansı korunuyor; yeni HTML/oyun, doğal maç, Drive veya ortak dal değişikliği yok.
 
