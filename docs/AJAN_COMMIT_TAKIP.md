@@ -58,7 +58,7 @@
 | M40 | Mavi Büyücü | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M41 | Ateş Büyücüsü | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M42 | Gece Büyücüsü | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M43 | Işık Şifacısı | 5 | TEST BEKLİYOR | Yanlış efekt alıcısının kaynak yolu bulundu; güncel maç açık. |
+| M43 | Işık Şifacısı | 5 | TEST BEKLİYOR | [3b77372](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3b77372928f6e9cde51224aacf9d7848bd7417e7): 144 sentetik vaka; yeni gerçek savaş açık. |
 | M44 | Nekromancı | 5 | TEST BEKLİYOR | Önceki kontrollü makbuz adayı; doğal görsel kabul ayrı. |
 | M45 | Ruh Çağırıcı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M46 | Zehirci | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | A08; 740 eski zincir geçişi, anatomik el ve 800 ayrı. |
 
 ## Yeni P0 yayın sırası
+
+**M43 Işık Şifacısı · TEST BEKLİYOR, yalnız QA.** 2026-12-12T06:15:48Z Ajan 5 [3b77372](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3b77372928f6e9cde51224aacf9d7848bd7417e7) · `dot/phase28-m41-m50-visual`, `phase28-m43-recipient/{README.md,check.cjs}`. Exact f37c kaynak kesitinde üç geri alınabilir görsel deneme: 144/144 sentetik eş mekanik iz, 96→0 yanlış ışık alıcısı; +18/+6 ve kuyruk/temizleme korunur. Tam aday HTML hash ve yerel tam maç yok; 740/800 etiket, tarayıcı ölçümü değil. Yerel kanıt mevcut; Drive doğrulanmadı, ortak dala girmedi.
 
 **A13 dokuz P0 tabanına ayrı port · TEST BEKLİYOR.** `2026-12-12T06:07:10Z` [f5f3546](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/f5f354628fbe07e5e8e198eb3897a17f340d6775) `a13/port-nine.py`; `2026-12-12T06:08:28Z` [968d0a4](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/968d0a40ad9f37eff71ea235a997996cd413e939) `a13/NINE-P0-HANDOFF-2026-12-12.md`, ikisi de `qa/phase28-independent-integration` (upstream; Dot oyun commit’i değil). Kaynak `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`, aday `bcbaa3a7fb803391a3496b0d7b23d30dcb4526285bfbd466efb79c5a41318ea5`, 87.896.631 B. Rapor: 5 ekleme ile eski atlas ve batch yedeği korunmuş, 400/400 kontrollü 740/800 adım eş, hazırlanmış el ve programlı geçerli kartlarla 740 yerel BOT portal zaferi 33,2 sn. Yeni tam ekran katı A/B, doğal rakip grup, soğuk yükleme, WebGL/fiziksel ve Astra birleşik kabul yok; f37c tam ekran RED'i kapanmadı. Özel Drive ZIP meta: 5.533.496 B, yalnız sahip, SHA-256 `5adf0397d418e73424deecc82029b6a72191773bcddd07c2ce4757ef401b05c7` eş; içeriği bu kontrolde açılmadı. Oyun ortak dalı/ana/canlı/Play değişmedi.
 
