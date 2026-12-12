@@ -2,7 +2,7 @@
 const fs=require('node:fs'),crypto=require('node:crypto'),http=require('node:http');
 const {createSession}=require('./session.cjs');
 const {openJournal}=require('./receipt.cjs');
-const PIN='cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea';
+const PIN='486cf9ae16bc354bc42279d39d8feb5299fabdbf9502aadd58bd989b6635b4c9';
 function factory(env,admin){
  const html=fs.readFileSync(env.AFP_FOUR_HTML);
  if(crypto.createHash('sha256').update(html).digest('hex')!==PIN)throw Error('wrong referee build');
@@ -123,7 +123,10 @@ function factory(env,admin){
      if(closed||!users.includes(uid))return {ok:false};
      ws.fourMatched=true;sockets.add(ws);ws.once('close',()=>sockets.delete(ws));
      ws.send(JSON.stringify({type:'match_found',matchId:id,seed,partySize:4,modeId:'colossus'}));
-     return session.attach(uid,ws);
+     const entry=session.attach(uid,ws);
+     // A successful rejoin starts a new disconnect window, even between ticks.
+     if(entry.ok)offline.delete(entry.seat);
+     return entry;
    }};
  };
  createMatch.saved=savedRooms;

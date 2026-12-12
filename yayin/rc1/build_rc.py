@@ -238,7 +238,7 @@ def syntax_gate(path):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--private', required=True); ap.add_argument('--out', required=True)
-    ap.add_argument('--version-code', type=int, default=324)
+    ap.add_argument('--version-code', type=int, default=325)
     ap.add_argument('--skip', default='', help='virgüllü adım adları, ör. claude_c1c3,dot (A/B için)')
     ap.add_argument('--strict', action='store_true'); ap.add_argument('--keep-stages', action='store_true')
     a = ap.parse_args(); skip = set(filter(None, a.skip.split(',')))
@@ -303,10 +303,18 @@ def main():
         guarded(name, fn)
     # P1 (sprite-sheet hücre önbelleği) GERİ ALINDI, 12.12.2026: tuval zorla boşaltılarak ölçülen gerçek kare maliyetinde yalnız %3–10
     # kazanç (asıl maliyet atlas çözme değil, skin2D filtre/gölge katmanı); ImageBitmap varyantı da piksel-aynı değil. Ayrıntı: RC-DURUM.md.
+    # RC1.3: Dot'un kalan doğrulanmış minyon tarifleri + ödül ekranı hızlandırması (dot_rc13.py; tarif dosyaları blob ile sabit).
+    import dot_rc13
+    # M31/M32/M33: Dot 324 tabanına özel yeni sürümleri doğruladı (phase28-rc12-m31/m32/m33) ama kodu henüz yayımlamadı; eski tarif uygulanmaz.
+    for name in ['m06', 'm11', 'm24', 'm22', 'm28', 'm36', 'm44', 'm47', 'm52', 'm59', 'reward_fast']:
+        guarded('dot_' + name if name.startswith('m') else name, dot_rc13.step(name))
     # P2 (skin2D filtre/gölge katmanını birim sınırına kırpma): kullanıcı onayı 12.12.2026, 3.60.324'ten itibaren resmî adayda.
     import perf_p2
     guarded('perf_p2', perf_p2.apply)
     guarded('astra_compose', lambda d: (node_step('compose', d), 'hakem/istemci ortak çevrim içi motor'))
+    # ChatGPT QA (qa/phase28-cross-agent-collection c2ee12c2): bulut geri yükleme koruması ve teşhis yaşam döngüsü; hakem de içerir.
+    guarded('qa_cloud_restore_guard', dot_rc13.qa_html('cloud_restore_guard'))
+    guarded('qa_audit_lifecycle', dot_rc13.qa_html('audit_lifecycle'))
     # Server referee = online compose output without the Android stamp (Astra convention: referee vs package differ only in meta/title).
     ref = out / 'referee.html'
     if ref.exists(): ref.unlink()
