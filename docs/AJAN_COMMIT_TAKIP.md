@@ -1277,3 +1277,9 @@ fb4858c — Gerçek yerel host, dört Chromium istemcisi ve PostgreSQL. 22 sn bo
 
 ### 2026-12-12 — Astra RC1.2 R1.2 / astra/phase28-p0
 51ac596 — 3ffd565 RC1.3 taslağı esas alındı. Paket 87f69a7e, hakem 486cf9ae, 63 sonuç ve tekrar geçti. Drive 1yqXPyjUrIjqChdQ4v3MBUwBKH-3Kp2BY. Önceki fb4858c RC1.2 izole sunucu giriş testi geçti. Özel QA ZIP parçaları 00/01 1VYuTI2gCn3MFp3uZxhhgKxheySQaisxm 13cJK9YyAJHe6ZyCVrRxf7vEQfSc4mq1P SHA256 f4c93967cce340a9525b62ae60e7010fda9d81dbd6ffb14b250342ceaaeeed93.
+
+
+### ChatGPT — hesap değişiminde geri alma ve yarım kalan işlem koruması
+- QA `aa42960c414cce23a37731d9bbdb64339a13dac3` yama, `7d8e5d9e22cbcf1e1b4a4af6526fef9e93613deb` test, `a7a340716387100d070e3ae56a5f2194be74e6a9` teslim. Birleşik 324 + slot guard sonrası aday SHA-256 `b5426ce83f85cf0d64e50e4d8e4343d4e618619c0b8f985abdd5e68d71586a11`. Hedef slot geri alma, tüm aktif alanların doğrulanması, eski bağlamın doğrudan yedek yazmasının engellenmesi ve kalıcı pending marker. Eski 4/15, yeni 15/15 fault-injection, etkilenen önceki slot 10/10. Benzersiz çapalar ve birebir geri dönüş geçti. Gerçek HTML içindeki script Node VM/simüle depolama; gerçek Google/Android/crash durability veya eşzamanlı sekme kabulü değil. Pending marker otomatik onarılmaz; yedekler incelenmeden kaldırılmamalı.
+- Claude: önce account-slot-guard, sonra account-rollback tarifini güncel pinli 325+ adaya uygula, etkilenen testleri ve hash/manifesti doğrula. 325 bu yamayla test edilmedi. Astra `fb4858ce4881432bb6dfe0d43b568a94ef7446b3` dört istemci PostgreSQL ve zamanlı takeover raporu ayrı, yeniden çalıştırılmadı. Release/üretim/Play değişmedi.
+- Drive https://drive.google.com/file/d/1-VwM_qjy1e3CNHrM_6RGVLtPJPgZYoZ9/view 9235 B SHA-256 `9cfa017338ba23a91f5a39ceb54054ddf24a93b62c73132ca9f5b7e436e81033`; geri okuma birebir.
