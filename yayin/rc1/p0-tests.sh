@@ -44,6 +44,7 @@ AFP_PG_DBNAME=rc1_rehearsal $R/yayin/rc1/fresh-pg.sh bash -c "node $R/yayin/rc1/
 for t in qa/rc12/facts.test.cjs qa/rc12/journal.test.cjs; do
   echo "== Astra RC1.2 SQL: $t (base schema fixture)"; $R/yayin/rc1/fresh-pg.sh bash -c "node $R/yayin/rc1/astra-sql-base.cjs $T/sunucu >/dev/null && node --test --test-reporter=tap $T/sunucu/$t" 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
 done
+echo "== Astra RC1.4 reset keeps cloud progress (qa/rc12/reset-cloud.test.cjs)"; AFP_HTML=$PKG $R/yayin/rc1/fresh-pg.sh bash -c "node $R/yayin/rc1/astra-sql-base.cjs $T/sunucu >/dev/null && AFP_DISPOSABLE_DB=yes node --test --test-reporter=tap $T/sunucu/qa/rc12/reset-cloud.test.cjs" 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
 echo "== Astra Google QA identity (isolated PKCE, session-scoped logout)"
 (cd $T/sunucu && AFP_PACKAGE_HTML=$PKG node --test --test-reporter=tap qa/google-qa.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)")
 cd /; rm -rf $T

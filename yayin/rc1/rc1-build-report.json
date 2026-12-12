@@ -354,23 +354,33 @@
       "note": ""
     },
     {
-      "step": "android_stamp",
+      "step": "qa_reset_cloud_guard",
       "status": "applied",
       "input": "8f67cb95cfc2ba1cebf36a50e655d683fe77e4a89b142547e9a0227820d210f1",
-      "output": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca",
-      "bytes": 92550725,
+      "output": "6dab19e9811c3d056f82c9b33d59c2a73acd60cdb02a869983cbdc8e8fbae722",
+      "bytes": 92551070,
+      "delta": 345,
+      "edits": 6,
+      "note": ""
+    },
+    {
+      "step": "android_stamp",
+      "status": "applied",
+      "input": "6dab19e9811c3d056f82c9b33d59c2a73acd60cdb02a869983cbdc8e8fbae722",
+      "output": "256d9a5709ea529af7c95d904d97996a0ab00a7f81d29d3379d3d83d57fac0b6",
+      "bytes": 92551070,
       "delta": 0,
       "edits": 2,
       "note": "v3.60.326"
     }
   ],
-  "referee_sha256": "8f67cb95cfc2ba1cebf36a50e655d683fe77e4a89b142547e9a0227820d210f1",
-  "referee_bytes": 92550725,
+  "referee_sha256": "6dab19e9811c3d056f82c9b33d59c2a73acd60cdb02a869983cbdc8e8fbae722",
+  "referee_bytes": 92551070,
   "syntax": {
     "scripts": 112,
     "modules_skipped": 0,
     "errors": []
   },
-  "final_sha256": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca",
-  "final_bytes": 92550725
+  "final_sha256": "256d9a5709ea529af7c95d904d97996a0ab00a7f81d29d3379d3d83d57fac0b6",
+  "final_bytes": 92551070
 }
