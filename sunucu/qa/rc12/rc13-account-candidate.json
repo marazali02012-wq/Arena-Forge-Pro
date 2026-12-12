@@ -1,0 +1,10 @@
+{
+  "base": "ffcc4f3",
+  "version": "3.60.325",
+  "status": "Astra QA only",
+  "package_sha256": "f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5",
+  "referee_sha256": "054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36",
+  "account_checks": 25,
+  "real_google_verified": false,
+  "release_approved": false
+}

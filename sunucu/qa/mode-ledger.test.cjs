@@ -2,7 +2,7 @@ const {Client}=require('pg'),fs=require('node:fs'),assert=require('node:assert/s
 require('node:test')('compare nine mode receipts to pinned RC1 reward function, replay and wrong role',async t=>{
  assert.equal(process.env.AFP_DISPOSABLE_DB,'yes');
  const src=fs.readFileSync(process.env.AFP_PACKAGE_HTML,'utf8');
- assert.equal(require('node:crypto').createHash('sha256').update(src).digest('hex'),'50bd17e865f7e82f5f4db4e9ad7aded102eb0970fe8a0856c2598ee1a222da96');
+ assert.equal(require('node:crypto').createHash('sha256').update(src).digest('hex'),'f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5');
  const calc=Function('ledger','mode','won','draw','stage',
   src.slice(src.indexOf('const AF_MODE_REWARD_DEFS_V37858='),src.indexOf('let afpModeRewardContextV37858='))+
   'const af36Run={flags:{captures:{ally:2}}},afpEnsureModeRewardLedgerV37858=()=>ledger;'+
