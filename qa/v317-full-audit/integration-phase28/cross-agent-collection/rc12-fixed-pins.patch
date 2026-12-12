@@ -1,0 +1,89 @@
+--- a/sunucu/duel/referee.cjs
++++ b/sunucu/duel/referee.cjs
+@@ -4,7 +4,7 @@
+ // Derive only the private referee closure. Keep both shipped HTML files intact.
+ function compile(path){
+  const html=readFileSync(path,'utf8');
+- if(createHash('sha256').update(html).digest('hex')!=='cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea')throw Error('wrong referee build');
++ if(createHash('sha256').update(html).digest('hex')!=='d3386f1b5a9b4f5a4bfdc6add8174f59eb342e3c45c2c251d24e3613d98ca406')throw Error('wrong referee build');
+  const a=html.indexOf('window.afpFourSeat=function('),b=html.indexOf('window.AFPOnlineBattleInternal={',a);
+  const src=html.slice(a,b).replace('afpFourSeat=function(referee,matchId,seed,profiles)','afpDuel=function(referee,matchId,seed,profiles,mode)')
+   .replace("api.startOnlineBattle('colossus',","api.startOnlineBattle(mode,")
+--- a/sunucu/qa/mode-ledger.test.cjs
++++ b/sunucu/qa/mode-ledger.test.cjs
+@@ -2,7 +2,7 @@
+ require('node:test')('compare nine mode receipts to pinned RC1 reward function, replay and wrong role',async t=>{
+  assert.equal(process.env.AFP_DISPOSABLE_DB,'yes');
+  const src=fs.readFileSync(process.env.AFP_PACKAGE_HTML,'utf8');
+- assert.equal(require('node:crypto').createHash('sha256').update(src).digest('hex'),'40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e');
++ assert.equal(require('node:crypto').createHash('sha256').update(src).digest('hex'),'a02d7bb962c263f5c4e71d76149d4f9615b18883c9b6456adbfb0552570f409f');
+  const calc=Function('ledger','mode','won','draw','stage',
+   src.slice(src.indexOf('const AF_MODE_REWARD_DEFS_V37858='),src.indexOf('let afpModeRewardContextV37858='))+
+   'const af36Run={flags:{captures:{ally:2}}},afpEnsureModeRewardLedgerV37858=()=>ledger;'+
+--- a/sunucu/rc1/prepare.sh
++++ b/sunucu/rc1/prepare.sh
+@@ -9,7 +9,7 @@
+ [[ "$dest" = /* && ! -e "$dest" ]]
+ [[ "$(git -C "$src" rev-parse HEAD)" = 6be25e5bbb3471ef68896626e134787d7fda77de ]]
+ [[ -z "$(git -C "$src" status --porcelain)" ]]
+-[[ "$(sha256sum "$html"|cut -d' ' -f1)" = cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea ]]
++[[ "$(sha256sum "$html"|cut -d' ' -f1)" = d3386f1b5a9b4f5a4bfdc6add8174f59eb342e3c45c2c251d24e3613d98ca406 ]]
+ mkdir "$dest"
+ git -C "$src" archive HEAD -o "$dest/previous.tar"
+ mkdir "$dest/source"
+--- a/sunucu/rc1/qa-bundle.sh
++++ b/sunucu/rc1/qa-bundle.sh
+@@ -7,7 +7,7 @@
+ ref=${2:?referee HTML}
+ client=${3:?RC1 package HTML}
+ dest=${4:?new private directory}
+-[[ "$(sha256sum "$client"|cut -d' ' -f1)" = 40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e ]]
++[[ "$(sha256sum "$client"|cut -d' ' -f1)" = a02d7bb962c263f5c4e71d76149d4f9615b18883c9b6456adbfb0552570f409f ]]
+ bash sunucu/rc1/prepare.sh "$src" "$ref" "$dest"
+ install -m 600 "$client" "$dest/client.bin"
+ cp sunucu/rc1/{client.cjs,stage-client.cjs,import.cjs,QA.md} "$dest"
+--- a/sunucu/rc1/stage-client.cjs
++++ b/sunucu/rc1/stage-client.cjs
+@@ -5,7 +5,7 @@
+  if(!/^[a-z0-9]{20}$/.test(ref)||ref==='lvjivtnnclaotayncavj'||
+     !/^[a-z][a-z0-9-]{2,62}\.onrender\.com$/.test(host)||host==='arena-forge-online-server.onrender.com'||
+     !/^sb_publishable_[\w-]{24,128}$/.test(key))throw Error('isolated test configuration required');
+- if(createHash('sha256').update(html).digest('hex')!=='40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e')throw Error('wrong RC1 input');
++ if(createHash('sha256').update(html).digest('hex')!=='a02d7bb962c263f5c4e71d76149d4f9615b18883c9b6456adbfb0552570f409f')throw Error('wrong RC1 input');
+  const keys=new Set(html.match(/sb_publishable_[\w-]+/g));
+  if(keys.size!==1||keys.has(key))throw Error('stage key must be distinct');
+  return patch(html).replaceAll('lvjivtnnclaotayncavj',ref)
+--- a/yayin/rc1/native_rc.cjs
++++ b/yayin/rc1/native_rc.cjs
+@@ -4,4 +4,5 @@
+ let code=fs.readFileSync(file,'utf8');const pin='345b71040e8859850ba5beacf18626a6066fb2fdb05974b0d9683eb3571b9393';
+ if(code.split(pin).length!==2)throw Error('pin not found once');
+ const rc=crypto.createHash('sha256').update(fs.readFileSync(html)).digest('hex');
++if(rc!=='a02d7bb962c263f5c4e71d76149d4f9615b18883c9b6456adbfb0552570f409f')throw Error('wrong pinned RC package');
+ code=code.replace(pin,rc);const m=new Module(file,module);m.filename=file;m.paths=Module._nodeModulePaths(path.dirname(file)).concat((process.env.NODE_PATH||'').split(':'));m._compile(code,file);
+--- a/yayin/rc1/p0-tests.sh
++++ b/yayin/rc1/p0-tests.sh
+@@ -5,6 +5,9 @@
+ set -eo pipefail
+ OUT=$(readlink -f "$1"); RSRC=$(readlink -f "$2"); R=$(cd "$(dirname "$0")/../.." && pwd); S=$R/sunucu
+ REF=$OUT/referee.html; PKG=$OUT/index.html
++# Reject unexpected artifacts before running any tests. Never derive expected hashes from input.
++[[ "$(sha256sum "$PKG" | cut -d' ' -f1)" = a02d7bb962c263f5c4e71d76149d4f9615b18883c9b6456adbfb0552570f409f ]]
++[[ "$(sha256sum "$REF" | cut -d' ' -f1)" = d3386f1b5a9b4f5a4bfdc6add8174f59eb342e3c45c2c251d24e3613d98ca406 ]]
+ C5_candidates=("$OUT"/*-c5v2.html); C5=${C5_candidates[0]}; test -f "$C5"
+ echo "== server DB chain (fresh disposable PostgreSQL)"; $R/yayin/rc1/fresh-pg.sh node --test $R/yayin/rc1/server-db-chain.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+ cd $S
+@@ -14,10 +17,9 @@
+ echo "== unit: queue/session/receipt/delivery/gateway/profiles/payout/ranked"; node --test kolosus/queue.test.cjs kolosus/session.test.cjs kolosus/receipt.test.cjs kolosus/delivery.test.cjs kolosus/gateway.test.cjs kolosus/profiles.test.cjs champion/champion-payout-worker.test.cjs qa/ranked.test.cjs 2>&1 | grep -E "^# (tests|pass|fail)"
+ echo "== Kolosus 2v2 native match (4 Chromium clients + referee, RC package HTML)"; AFP_HTML=$PKG node $R/yayin/rc1/native_rc.cjs $S/kolosus/native.test.cjs 2>&1 | tail -12
+ echo "== real server entry point, 4 seats, referee tick, rejoin, bot transition (isolated copy, referee pin = RC)"
+-T=$(mktemp -d); cp -r $S $T/sunucu; H=$(sha256sum $REF | cut -c1-64); P=$(grep -o "const PIN='[0-9a-f]*'" $T/sunucu/kolosus/host.cjs | cut -d"'" -f2)
+-sed -i "s/$P/$H/" $T/sunucu/kolosus/host.cjs
+-# Astra mode-ledger test pins the package it compares; the isolated copy pins the package under test (reward function slice is what is compared).
+-HP=$(sha256sum $PKG | cut -c1-64); PP=$(grep -o -E "digest\('hex'\),'[0-9a-f]{64}'" $T/sunucu/qa/mode-ledger.test.cjs | grep -o -E "[0-9a-f]{64}"); sed -i "s/$PP/$HP/" $T/sunucu/qa/mode-ledger.test.cjs; cd $T/sunucu
++# Test exactly the pinned source. Do not rewrite the host or SQL test hashes.
++T=$(mktemp -d); trap 'rm -rf "$T"' EXIT
++cp -r "$S" "$T/sunucu"; cd "$T/sunucu"
+ RENDER_SRC=$RSRC AFP_PACKAGE_HTML=$PKG AFP_FOUR_HTML=$REF node --test qa/render.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+ echo "== Astra RC1 server: durable referee journal, restart and same-seat return over WebSocket (referee pin = RC)"
+ AFP_FOUR_HTML=$REF node --test kolosus/restart.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
