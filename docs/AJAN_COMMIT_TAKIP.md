@@ -1301,3 +1301,6 @@ a706d72 — c0f1cee üzerinde 4 Chromium istemcisi, hızlandırılmamış yerel 
 
 ### 2026-12-12 — Astra RC1.3 R1.2 / astra/phase28-p0
 7d3f131 — İzole PostgreSQL 17 iki kez yeniden başlatıldı. Ayrı Node süreçlerinde bekleyen ödül ve hesap korundu. 30→50→50 bakiye, 100 kupa, revizyon 1→2→2, aynı makbuz. İlk testte tarih türü karşılaştırması düzeltildi. Drive 18NqpoRiUyaxeCF3xMGtWD294nEOxdHVb
+
+### 2026-12-12 — Astra RC1.3 R1.2 / astra/phase28-p0
+7d3f131 — CLAUDE ENTEGRASYON TESLİMİ. astra/phase28-p0, resmî ffcc4f3 tabanını içeriyor. İki RC1.3 istemcisinin gerçek createHandshake çıktısı yerel sürüm denetiminden geçti (325, v3.60.26, protokol 1, dört koltuk). Bu bir protokol kontrolü. Resmî paket/hakem 50bd17e8/ae90c6c0. Hesap korumalı Astra paketi/hakemi f1fa8c40/05426619 birlikte kullanılmalı, farklı çiftlerin hash kontrolleri uyuşmaz. Tam hashler sunucu/qa/rc12/rc13-account-candidate.json içinde. Astra testleri a706d72 ile aynı oyun kaynaklarında. İki PG yeniden başlatması geçti. AÇIK — Google gerçek kullanıcı girişi, kayıt ve aynı hesapla yeniden giriş. İzole localhost:3000 hazır, tarayıcı otomatik açılamadı, kullanıcı dönüşü alınmadı. Üretim ve Play değişmedi. Özel kanıt Drive 10T9g3d2fOiaV6toOtKz5ACmeVvC9dw7E.
