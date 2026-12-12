@@ -305,8 +305,12 @@ def main():
     # kazanç (asıl maliyet atlas çözme değil, skin2D filtre/gölge katmanı); ImageBitmap varyantı da piksel-aynı değil. Ayrıntı: RC-DURUM.md.
     # RC1.3: Dot'un kalan doğrulanmış minyon tarifleri + ödül ekranı hızlandırması (dot_rc13.py; tarif dosyaları blob ile sabit).
     import dot_rc13
-    # M31/M32/M33: Dot 324 tabanına özel yeni sürümleri doğruladı (phase28-rc12-m31/m32/m33) ama kodu henüz yayımlamadı; eski tarif uygulanmaz.
-    for name in ['m06', 'm11', 'm24', 'm22', 'm28', 'm36', 'm44', 'm47', 'm52', 'm59', 'reward_fast']:
+    # Dot'un 324'e özel (RC1.2) tarifleri: Dot'un aday hash'lerini birebir veren düzenlemeler (dot-rc12/README.md).
+    for name in ['m22', 'm24', 'm31', 'm33', 'm36', 'm44', 'm47', 'm52', 'm54', 'm59']:
+        guarded('dot12_' + name, dot_rc13.rc12(name))
+    # 324 sürümü olmayan eski doğrulanmış tarifler (çapalar değişmeden uygulanır) ve ödül ekranı hızlandırması.
+    # M28/M32: Dot'un 324 sürümü doğrulandı ama kodu yayımlanmadı; eski tarif farklı çıktı verdiği için alınmadı.
+    for name in ['m06', 'm11', 'reward_fast']:
         guarded('dot_' + name if name.startswith('m') else name, dot_rc13.step(name))
     # P2 (skin2D filtre/gölge katmanını birim sınırına kırpma): kullanıcı onayı 12.12.2026, 3.60.324'ten itibaren resmî adayda.
     import perf_p2
