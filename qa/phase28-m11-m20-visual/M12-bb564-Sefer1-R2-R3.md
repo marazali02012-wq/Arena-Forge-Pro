@@ -1,6 +1,6 @@
 # M12 longer defense: R2 failure vs R3 birth/settlement evidence
 
-Unmodified `bb5644046840fb34c8e6b80e56da323f2a600efae54ccd616020b8229d93eef9`, 740×360 offline Chromium, authored Sefer 1, isolated fresh guest with prior turret/tutorial setup disclosed, normal campaign controls and real card input. This entry is QA only; it is not a code patch, visual approval, shared merge, or release.
+Unmodified `bb5644046840fb34c8e6b80e56da323f2a600efae54ccd616020b8229d93eef9`, 740×360 offline Chromium, authored Sefer 1, isolated fresh guest with tutorial skip disclosed, normal campaign controls and real card input. This entry is QA only; it is not a code patch, visual approval, shared merge, or release.
 
 ## R2 — observer failure before first input
 Exact response and ordered 12-card native enemy deck (M12 = `af37_dovus_ustasi_ii`, slot 7), fresh campaign entry, four native anchors bound. The first inventory access from Page.evaluate threw ReferenceError for closure-private elapsed. No accepted player input, inventory, birth, hit, terminal, or reopen followed. Not an engine fault or deployment failure. Chromium closed. Private proof SHA-256 `34cd673f4e7626bbeebb7018948eabbd21a770b81aa5a21df96e68c9082ec3e4`.
