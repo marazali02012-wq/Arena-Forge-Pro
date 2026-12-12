@@ -8,6 +8,74 @@
 
 **Kuyruktan çıkanlar:** Sezon, Kupa Yolu ve Gökyüzü, Sefer ve Yankı üzerine [1284311](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/128431165b4946c68e73b76165e1d6d3981fda77) bağımsız Dot adayında 7/7 birleşik testten geçti.  Sefer ve Yankı, [614c344](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/614c344bb0937d5ad77a66c4d878a809a9b5d7c6) izole ortak adayında birleşti ve tarayıcı testi geçti. Bu, `integration/phase28-cloud-verified` işaretçisinin güncellendiği, Play yayını veya cihaz kabulü anlamına gelmez. Adı verilen ortak dalın kontrol edilen ucu [0a96060](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0a96060e5b0e71154d6b59b8fd9bb3dffce12a8b). Üretim ve canlı sistem ayrı.
 
+## M01–M59 · Tam savaş görsel kabulü
+
+**0/59 tam kabul bu tabloda doğrulandı.** Bu, önceki düzeltmelerin yok sayılması değildir. Ortalama veya 9/10 kalite ölçülmedi. “Reddedildi” eski adayı, “Eksik” bu kabul matrisinde eksik kanıtı, “Test bekliyor” mevcut aday/kanıtın tam doğrulama ihtiyacını belirtir. “Tamamlandı” ancak aynı kesin HTML'de gerçek maç kanıtı, 740×360/800×360, iki takım, üç koridor, bekleme/yürüyüş/isabet/özel/hasar/ölüm-mezar, HUD, önce/sonra görsel ve mekanik regresyonla verilir. Fiziksel cihaz ayrı. [M sıra listesi](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/experiment/v310-m01-kilicli/replica/59-MINYON-ANIMASYON-LISTESI.md); A numaraları ayrı. A13–A16 çizimleri tekrar üretilmez; yalnız koordineli doğrulama. Boyut küçültme iptal; atlas ve yedek silinmez. Astra sunucusu, ortak oyun, ana dal, canlı ve Play korunur.
+
+**Altı ayrı çalışma dalı** (Git QA tabanı `968d0a40ad9f37eff71ea235a997996cd413e939`, çalışan HTML sayılmaz): 1. [M01-M10](https://github.com/marazali02012-wq/Arena-Forge-Pro/tree/dot/phase28-m01-m10-visual) · 2. [M11-M20](https://github.com/marazali02012-wq/Arena-Forge-Pro/tree/dot/phase28-m11-m20-visual) · 3. [M21-M30](https://github.com/marazali02012-wq/Arena-Forge-Pro/tree/dot/phase28-m21-m30-visual) · 4. [M31-M40](https://github.com/marazali02012-wq/Arena-Forge-Pro/tree/dot/phase28-m31-m40-visual) · 5. [M41-M50](https://github.com/marazali02012-wq/Arena-Forge-Pro/tree/dot/phase28-m41-m50-visual) · 6. [M51-M59](https://github.com/marazali02012-wq/Arena-Forge-Pro/tree/dot/phase28-m51-m59-visual). Unpruned bb564, f37c/bffb ve dokuz yama portunun kanıtları karıştırılmaz. Tek tarayıcı sırası; diğer gruplar kaynak, tasarım ve test hazırlığında paralel. Yalnız başarılı, çakışmasız ve çalışma adayında yeniden denenmiş düzeltme entegrasyon kuyruğuna girer.
+
+| Kod | Minyon | Grup | Durum | Kanıt / açık iş |
+|---|---|---:|---|---|
+| M01 | Kılıçlı Asker | 1 | REDDEDİLDİ (önceki aday) | Kılıçlı Asker önceki görsel aday kullanıcı reddi; kılıç/omuz aynı kare tanısı. |
+| M02 | Ağır Zırhlı | 1 | TEST BEKLİYOR | Kalkan ve silahın aynı karede okunması açık. |
+| M03 | Orman Okçusu | 1 | TEST BEKLİYOR | Eski ok yedeği mevcut; birleşik maç kapsamı açık. |
+| M04 | Sıçrayan Koçbaşı | 1 | TEST BEKLİYOR | A05 ile aynı kart; eski ayrı ölüm/ileri hedef kanıtı var. |
+| M05 | Alize Bıçaklı | 1 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M06 | Bulut Dalgıcı | 1 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M07 | Toprak Yarıcı | 1 | TEST BEKLİYOR | A03 ile aynı kart; mevcut görsel/yeraltı düzeltmelerini koru. |
+| M08 | Gölge Suikastçı | 1 | TEST BEKLİYOR | Özel saldırı REC çizimi ve görünürlük açık. |
+| M09 | Cüce Savaşçı | 1 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M10 | Kızıl Düellocu | 1 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M11 | Dövüş Ustası | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M12 | Mızrak Ustası | 2 | TEST BEKLİYOR | Eski exact 589696 kontrollü 24 senaryo; ikinci temas çekilme pozunda. |
+| M13 | Elit Kadın Savaşçı | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M14 | Samuray | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M15 | Ork Savaşçı | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M16 | İskelet Savaşçı | 2 | TEST BEKLİYOR | A13: ayrı dallarda sınırlı doğal ve kontrollü test; yeni çizim ChatGPT ile çakışmaz. |
+| M17 | İskelet Kalkanlı | 2 | REDDEDİLDİ (önceki aday) | A14: eski kalkan kubbesi içinde emilim işareti okunamadı; aday reddedildi. |
+| M18 | Buz Şövalyesi | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M19 | Buz Muhafızı | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M20 | Alev Bekçisi | 2 | TEST BEKLİYOR | Önceki kontrollü dünya sabit efekt kanıtı; doğal test açık. |
+| M21 | Altın Muhafız | 3 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M22 | Ayaz Kalkanlısı | 3 | TEST BEKLİYOR | Önceki kontrollü emilim işareti konum düzeltmesi. |
+| M23 | Kehribar Şövalye | 3 | TEST BEKLİYOR | A04: doğal karşı vuruş henüz gözlenmedi. |
+| M24 | Kutup Kırıcısı | 3 | TEST BEKLİYOR | Önceki kontrollü çatlak konumu ayrımı. |
+| M25 | Ocak Dövücüsü | 3 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M26 | Taş Devi | 3 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M27 | Kristal Golem | 3 | TEST BEKLİYOR | Önce zaman dolması / kalkan kırılması görsel ayrımı. |
+| M28 | Lav Golemi | 3 | TEST BEKLİYOR | Kontrollü sahte lav kaldırma adayı; birleşik maç açık. |
+| M29 | Kök Titanı | 3 | TEST BEKLİYOR | A02; takipçi görünümü ile yerel sonuç ayrı. |
+| M30 | Ateş Elementali | 3 | TEST BEKLİYOR | A06; vuruş–alev dalgası zaman uyumu açık. |
+| M31 | Buz Elementali | 4 | TEST BEKLİYOR | A07; eski görsel ve kontrollü hit alıcı kanıtları ayrı adaylarda. |
+| M32 | Keşifçi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M33 | Arbaletçi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M34 | Mühendis Nişancı | 4 | REDDEDİLDİ (önceki aday) | Önceki efektin ince çizgiye dönüştüğü aday görsel RED. |
+| M35 | Savaş Mühendisi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M36 | Alev Silahçısı | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M37 | El Arabalı Topçu | 4 | TEST BEKLİYOR | Eski 740 doğal maçta özel iniş çizilmedi; güncel adayda yeniden doğrula. |
+| M38 | Donuk Mızrakçı | 4 | TEST BEKLİYOR | A11; yanlış temas/atış izi ayrı. |
+| M39 | Büyücü | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M40 | Mavi Büyücü | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M41 | Ateş Büyücüsü | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M42 | Gece Büyücüsü | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M43 | Işık Şifacısı | 5 | TEST BEKLİYOR | Yanlış efekt alıcısının kaynak yolu bulundu; güncel maç açık. |
+| M44 | Nekromancı | 5 | TEST BEKLİYOR | Önceki kontrollü makbuz adayı; doğal görsel kabul ayrı. |
+| M45 | Ruh Çağırıcı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M46 | Zehirci | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M47 | Orman Ruhu | 5 | TEST BEKLİYOR | A16; kontrollü iyileştirme makbuzu adayı ayrı. |
+| M48 | Gölge Avcı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M49 | Fırtına Bağlayıcı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M50 | Buz Zurnacısı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M51 | Kar Fenercisi | 6 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M52 | Kapı Ustası | 6 | TEST BEKLİYOR | A12; farklı sürümlerde onarım/soğuk yedek/kalkan ayrı kanıt. |
+| M53 | Kırağı Dokuyucusu | 6 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M54 | Kırık Kuklacı | 6 | TEST BEKLİYOR | A09; eski tek maç ipi, tam ortak aday kapsamı açık. |
+| M55 | Kırık Saat Efendisi | 6 | TEST BEKLİYOR | A10; hedef sırası test edilmeli. |
+| M56 | Mantar Davulcusu | 6 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M57 | Sedef Pervane | 6 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M58 | Gece Yırtıcısı | 6 | TEST BEKLİYOR | A01; ayrı 32 kare ve gerçek ısırık kanıtları, tam kabul değil. |
+| M59 | Zincir Kıran | 6 | TEST BEKLİYOR | A08; 740 eski zincir geçişi, anatomik el ve 800 ayrı. |
+
 ## Yeni P0 yayın sırası
 
 **A13 dokuz P0 tabanına ayrı port · TEST BEKLİYOR.** `2026-12-12T06:07:10Z` [f5f3546](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/f5f354628fbe07e5e8e198eb3897a17f340d6775) `a13/port-nine.py`; `2026-12-12T06:08:28Z` [968d0a4](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/968d0a40ad9f37eff71ea235a997996cd413e939) `a13/NINE-P0-HANDOFF-2026-12-12.md`, ikisi de `qa/phase28-independent-integration` (upstream; Dot oyun commit’i değil). Kaynak `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`, aday `bcbaa3a7fb803391a3496b0d7b23d30dcb4526285bfbd466efb79c5a41318ea5`, 87.896.631 B. Rapor: 5 ekleme ile eski atlas ve batch yedeği korunmuş, 400/400 kontrollü 740/800 adım eş, hazırlanmış el ve programlı geçerli kartlarla 740 yerel BOT portal zaferi 33,2 sn. Yeni tam ekran katı A/B, doğal rakip grup, soğuk yükleme, WebGL/fiziksel ve Astra birleşik kabul yok; f37c tam ekran RED'i kapanmadı. Özel Drive ZIP meta: 5.533.496 B, yalnız sahip, SHA-256 `5adf0397d418e73424deecc82029b6a72191773bcddd07c2ce4757ef401b05c7` eş; içeriği bu kontrolde açılmadı. Oyun ortak dalı/ana/canlı/Play değişmedi.
