@@ -16,7 +16,7 @@
 
 | Kod | Minyon | Grup | Durum | Kanıt / açık iş |
 |---|---|---:|---|---|
-| M01 | Kılıçlı Asker | 1 | REDDEDİLDİ | [0a9c3d5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0a9c3d5de190844549c5f4c850d399094022f007): İlk yeni hazırlık pozu örtüşmeyi artırdı. Yeni deneme ve doğal maç açık. |
+| M01 | Kılıçlı Asker | 1 | REDDEDİLDİ | [f977e6e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/f977e6e2e42d861d0e43b2b476d09bcb1e7715ab): stok iskelet daraltması yetersiz; W2 ölçülü çizim/maç açık. |
 | M02 | Ağır Zırhlı | 1 | TEST BEKLİYOR | Kalkan ve silahın aynı karede okunması açık. |
 | M03 | Orman Okçusu | 1 | TEST BEKLİYOR | Eski ok yedeği mevcut; birleşik maç kapsamı açık. |
 | M04 | Sıçrayan Koçbaşı | 1 | TEST BEKLİYOR | A05 ile aynı kart; eski ayrı ölüm/ileri hedef kanıtı var. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M01 mevcut iskelet denemesi RED, QA.** 2026-12-12T06:31:00Z · Ajan 1 [f977e6e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/f977e6e2e42d861d0e43b2b476d09bcb1e7715ab) `dot/phase28-m01-m10-visual`, `qa/v317-full-audit/p28-m01-m10-visual/M01-WIND-RIG-FEASIBILITY.md`. Exact bb564 kayıtlı poz ve yerel stok mesh; gerçek ayak bandı, kılıç/kalkan tutuşu sabit. Hafif daraltma çevrimdışı karşılaştırmada yalnız 1,38/1,75 yüzde puan, bazı zırh üçgenlerinde yarıdan fazla sıkışma; güçlü aday üçgenleri ters çeviriyor. Kalıcı poz veya savaş onayı yok. Ölçülü W2 kılavuzu ayrı ve yerel, Drive/ortak oyun değişmedi.
 
 **M53 Kırağı Dokuyucusu · TEST BEKLİYOR, yerel maçta sahaya çıkış gözlenmedi.** 2026-12-12T06:28:27Z Ajan 6 [ffa2ddc](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ffa2ddcefc4a8c20cb71d523685e4ad907f5e534) `dot/phase28-m51-m59-visual`, `qa/v317-full-audit/integration-phase28/m51-m59/M53-SEFER3-800-NATIVE-REACHABILITY.md`. Exact f37c 800 Sefer3, 56,949 sn doğal mağlubiyet, 15 gerçek oyuncu komutu/7 BOT, 0 hata. Kart özgün rakip destesinde fakat sahada, kök ve halka gözlenmedi; 6/6 kontrollü kaynak bulgusunu onaylamaz/çürütmez. Kaynak değişmedi; yerel kanıt var, Drive yok, entegrasyon yok.
 
