@@ -1,0 +1,376 @@
+{
+  "base": "5c4fc2c48149354f3ed422ecd28ed96e095479a1",
+  "previous": "844acd87d3cf9764cd0a6e821a2f126c83161ae8",
+  "shared": "0a96060e5b0e71154d6b59b8fd9bb3dffce12a8b",
+  "sources": [
+    {
+      "branch": "dot/phase28-android-package-gate",
+      "sha": "4fb143286310f47726e18bd989f34ca43b5004fc",
+      "changed_qa_blobs": 16
+    },
+    {
+      "branch": "dot/phase28-android-performance",
+      "sha": "2bd52b513982d4f7903c15ee4adc0a999e3de99e",
+      "changed_qa_blobs": 12
+    },
+    {
+      "branch": "dot/phase28-art",
+      "sha": "30458af59da6045217ab91ed69ca8b7985ca3990",
+      "changed_qa_blobs": 12
+    },
+    {
+      "branch": "dot/phase28-eight-fix-smoke",
+      "sha": "9635e50d521ba8a1882954d6554a810b56ef8620",
+      "changed_qa_blobs": 17
+    },
+    {
+      "branch": "dot/phase28-m01-motion",
+      "sha": "135f6adff6d8f80a4e8ebbe36f2cf73b42dd6057",
+      "changed_qa_blobs": 20
+    },
+    {
+      "branch": "dot/phase28-m05-alize-qa",
+      "sha": "948db799f0642951ba0c15a41cc9a7f0a5202944",
+      "changed_qa_blobs": 17
+    },
+    {
+      "branch": "dot/phase28-m06-landing",
+      "sha": "323e721afe7c6bc54213770d1c1d5953ca8c46e8",
+      "changed_qa_blobs": 17
+    },
+    {
+      "branch": "dot/phase28-m11-counter-target",
+      "sha": "86d64b217fdff364ca814645cce218b97a0ec7f9",
+      "changed_qa_blobs": 17
+    },
+    {
+      "branch": "dot/phase28-m12-native-qa",
+      "sha": "ebdddfa077d99e52191c44f1ef318d566580ce85",
+      "changed_qa_blobs": 17
+    },
+    {
+      "branch": "dot/phase28-m20-m24-ground",
+      "sha": "0d43c5a6c03cc1b287642ae0bd12093347f372f0",
+      "changed_qa_blobs": 17
+    },
+    {
+      "branch": "dot/phase28-m22-owner-anchor",
+      "sha": "05f1b23f11771e9147029e10adcccab2d1a89ca3",
+      "changed_qa_blobs": 17
+    },
+    {
+      "branch": "dot/phase28-m24-fissure-anchor",
+      "sha": "30be73a28b483d77f7b8817563fe3ae0352c934d",
+      "changed_qa_blobs": 17
+    }
+  ],
+  "imports": [
+    {
+      "path": "qa/v317-full-audit/phase28-android-package-gate/ANDROID-DELIVERY.md",
+      "sha": "f82191afab6209e2a2b0bbc49e2cb1e4f33c8e34"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-android-package-gate/README.md",
+      "sha": "2205c739cb2683418410ff1fe25d0b5ec9495175"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-android-package-gate/STREAM.json",
+      "sha": "b1666839ff7a4ddd33d729f4be724fe1ef87f1f1"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-android-package-gate/gate.py",
+      "sha": "631982de5df0332bdf7ceee9047cf50a65789b80"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-android-package-gate/test_gate.py",
+      "sha": "d313002c6872dc95954b329a2d20027bfa94ab38"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-android-package-gate/verify-stream.py",
+      "sha": "33b424bf80cbafb1feee0ae8ed37d6bf5dbe96b3"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-android-performance/RAPOR.md",
+      "sha": "254c3458dd478e6863944bc711b8e80da3ee6af4"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-android-performance/SONUC.json",
+      "sha": "ca3e299d13cf302d90d0c943ad1cae5aa7fe4240"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-android-performance/TARAYICI.md",
+      "sha": "9a4bf734c2b7253def772f9476149486c1c97921"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-android-performance/echo-fallback/RAPOR.md",
+      "sha": "701d230c7f7266992c5dbdb6352455d02af204e2"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-android-performance/echo-fallback/SONUC.json",
+      "sha": "77374b2cccc36804166b3b0b8f1913e56395940c"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-android-performance/echo-fallback/apply.py",
+      "sha": "4c8c6a9f59695bfc3070169bcb0be098166c33f7"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-android-performance/echo-fallback/test_apply.py",
+      "sha": "dd7307f2c77c74d737bcaf120d170870b54858b3"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-android-performance/echo-fallback/verify.py",
+      "sha": "56b8d1f8a69f27b2f38a657f52c2c06c0f14d4b8"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-android-performance/preflight.py",
+      "sha": "d9eec09e04ba9050a976763731683e86f4c7961e"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-android-performance/probe.py",
+      "sha": "1e4cd0f60fa3b68398c198608d1cfd97326409a5"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-android-performance/summarize.py",
+      "sha": "8f5a5510e95d01d7cfe3fefbd8d91f75e34c3e6b"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-android-performance/test_preflight.py",
+      "sha": "6b49632e676fc6261f298658bacaed312df27f62"
+    },
+    {
+      "path": "qa/v317-full-audit/dot-phase28-art/NATURAL-RESULT.md",
+      "sha": "087dcd307362caa001199d19f569a186842d96df"
+    },
+    {
+      "path": "qa/v317-full-audit/dot-phase28-art/README.md",
+      "sha": "13391bdf661a366f2d0828c857e2d8d1d1a9031d"
+    },
+    {
+      "path": "qa/v317-full-audit/dot-phase28-art/inventory.json",
+      "sha": "605e37f771923cb0d4f11855dfed504f15431338"
+    },
+    {
+      "path": "qa/v317-full-audit/dot-phase28-art/motion-intake.py",
+      "sha": "75f6a3081785553a43e8b26b4faac793f9f6c661"
+    },
+    {
+      "path": "qa/v317-full-audit/dot-phase28-art/natural-a03.js",
+      "sha": "e5fa122deaf87904b569154a10032326ae6b8618"
+    },
+    {
+      "path": "qa/v317-full-audit/dot-phase28-art/natural-a03.py",
+      "sha": "2f86e4170f0f9aa0d7167c8201aa38a27fa2c3b4"
+    },
+    {
+      "path": "qa/v317-full-audit/dot-phase28-art/rig-inventory.py",
+      "sha": "916a12601929634138ee683ab31ca7aaf151ed18"
+    },
+    {
+      "path": "qa/v317-full-audit/dot-phase28-art/summarize-a03.py",
+      "sha": "40a98403b1036be8e6522603fbed2753039c3649"
+    },
+    {
+      "path": "qa/v317-full-audit/dot-phase28-art/visual-batch.py",
+      "sha": "b355f40f7e85ac8c8a08bf46bb850636e171eb0b"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-a11-hurt/a11_hurt.py",
+      "sha": "6ec6fc2dc27a7c6097041122a6aedd2401bd1314"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-m03-legacy/m03_legacy_grip.py",
+      "sha": "1d9c7ab2a5816953c21a9bd6b8d9a099bcc6079c"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-m18-contact/m18_contact_receipt.py",
+      "sha": "d1344746c584ee67a546800942d6d90b4b848d72"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/EIGHT-PATCH-REBUILD.md",
+      "sha": "d725a30ae3ba89937ec79bcdb4d25291b94bcc0e"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/INDEPENDENT-DELIVERY.md",
+      "sha": "626189ddddb2df0924a8412271532db8fa2dde71"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/M01-V3-TRIAL.md",
+      "sha": "72117a708510adcf61f9e30923a1ece8938ae4c7"
+    },
+    {
+      "path": "qa/v317-full-audit/integration-phase28/REWARD-REGRESSION.md",
+      "sha": "5e0dd29c935f88016103acfae272366227601b04"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-eight-fix-smoke/compose-eight.py",
+      "sha": "19fd0b1e7a251b9a6d619b3cae128848be300ca7"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/README.md",
+      "sha": "a4df0d9904816e9b984e719f05009fd734b9bac3"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/RED-v1.json",
+      "sha": "e829248843c0c86ce25a5deb43af0fad74ea6e8c"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/RED-v2.json",
+      "sha": "c3ecd6d994def805995a2e7001b1df7a6b8611c9"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/SILHOUETTE-RESULT.json",
+      "sha": "3d80c1640604fb0d92ca8b79708535d5f04b74db"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/SILHOUETTE.md",
+      "sha": "441e45d80f21802bd2fdc8b56e5ebe14e3850b38"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/V3-REPLAY.json",
+      "sha": "00202578ecc73987cbc28b5ce64420cead7de13f"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/V3-RESULT.json",
+      "sha": "9c0a51dd6a57849a00ddb7579ba3a1058895e506"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/V3.md",
+      "sha": "b1f34a14b45d81f16340211ac1278fd0f16d70a5"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/apply-v3.py",
+      "sha": "b10c6bba5dc4eea489fa61b5facc96bd56fa5e07"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/assess-v3.py",
+      "sha": "4fa4d19f753a11fbae4680b4ea93c3bcda3c777f"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/assess.py",
+      "sha": "58fa01ae037ba4fb6a7c672df966c7c9fbf658c7"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/capture.cjs",
+      "sha": "3d1f0c4734441eb9631c267202576e92d60d583b"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/make-videos.sh",
+      "sha": "5d8c917e26dc1fe05858d0702e03aa7c9031592c"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/p28-motion.py",
+      "sha": "7d096f80794c4bf275cc3b07322c5d5d93911916"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/p28-v1-red.py",
+      "sha": "f28e5f3cf1ddf728151c2852e69c26196dd02251"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/prepare-silhouette.py",
+      "sha": "ad626efe67ea4daa51b8cbd8c27d0c154474952e"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/silhouette-live-assess.py",
+      "sha": "1ea2687723bf1eab9b4ed6d14c70ce9e79a8989b"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/silhouette-offline.py",
+      "sha": "fd7b84d46d4b656ce58300824be778bb017a36cf"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/source-v3-replay.cjs",
+      "sha": "bc3a972f6358954488e506bc99fe120a8949563b"
+    },
+    {
+      "path": "qa/v317-full-audit/p28-m01-motion/transition-unit.cjs",
+      "sha": "3a1572d5a13bbaea372d679dfc6c0c8d5233ab54"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-m05/M05-ALIZE-DOGAL.md",
+      "sha": "9da5887094b595e5f17a5b4d900bbc9e704fc68c"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-m06/m06-confirmed-landing.py",
+      "sha": "7395dd4e9a49bf11d150323a9280a5e279297ddf"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-m11/counter-target.py",
+      "sha": "dde0e713e3dd32c812d5457aad7c4dfa764c7f80"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-m12/M12-MIZRAK-RED.md",
+      "sha": "a8ff9f9cdc4606cccc020a622df87f8ca60252dc"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-m20-m24/ground-anchors.py",
+      "sha": "3b8a9e1f4b4064d5f1818194c8b0ab1c2c4d8358"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-m22/ayaz-owner.py",
+      "sha": "161d06da05260aa16ef56ccd7cee29cf47975cba"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-m24/fissure-anchor.py",
+      "sha": "2649816028688ace6b3c1ba91ee35cb38664e078"
+    }
+  ],
+  "blocked": [
+    {
+      "branch": "dot/phase28-eight-fix-smoke",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-m05-alize-qa",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-m06-landing",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-m11-counter-target",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-m12-native-qa",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-m20-m24-ground",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-m22-owner-anchor",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    },
+    {
+      "branch": "dot/phase28-m24-fissure-anchor",
+      "path": "qa/v317-full-audit/integration-phase28/stage_android.py",
+      "kept": "f3333ac90d75d3fbb03a852c40b8a57fb85bf06a",
+      "proposed": "d9aa19bd08e5fa5310115f5a9ce5351129b7f4a8",
+      "reason": "different existing version"
+    }
+  ],
+  "policy": "QA-only collection. Existing paths never overwritten. Older source patches and rejected trials are references, not activation."
+}

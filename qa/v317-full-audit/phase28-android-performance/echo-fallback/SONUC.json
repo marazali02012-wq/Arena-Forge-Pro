@@ -1,0 +1,231 @@
+{
+  "base_sha256": "d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b",
+  "candidate_sha256": "a23149d8e822ea215cb417c1a367172c2a1a9997b4a986532c854b800307ad6c",
+  "comparisons": [
+    {
+      "width": 740,
+      "stock-modern": {
+        "viewport": [
+          740,
+          360
+        ],
+        "rect": [
+          0,
+          0,
+          740,
+          360
+        ],
+        "button": [
+          286.5625,
+          184.5,
+          93.3125,
+          44
+        ],
+        "corners": 4,
+        "buttonHit": true,
+        "title": "1. DALGA TEMİZLENDİ",
+        "sha256": "e3b95acef660f77e84a642772df6d656e92d959aeef1fa8252edf72b38866d93"
+      },
+      "candidate-modern": {
+        "viewport": [
+          740,
+          360
+        ],
+        "rect": [
+          0,
+          0,
+          740,
+          360
+        ],
+        "button": [
+          286.5625,
+          184.5,
+          93.3125,
+          44
+        ],
+        "corners": 4,
+        "buttonHit": true,
+        "title": "1. DALGA TEMİZLENDİ",
+        "sha256": "e3b95acef660f77e84a642772df6d656e92d959aeef1fa8252edf72b38866d93"
+      },
+      "stock-no-inset": {
+        "viewport": [
+          740,
+          360
+        ],
+        "rect": [
+          0,
+          0,
+          724,
+          141
+        ],
+        "button": [
+          278.5625,
+          75,
+          93.3125,
+          44
+        ],
+        "corners": 1,
+        "buttonHit": true,
+        "title": "1. DALGA TEMİZLENDİ",
+        "sha256": "ef63e8d1da191dabc76d7f76aec0fd3c768fcb14bc931fe80fe0e27db3b9c914"
+      },
+      "candidate-no-inset": {
+        "viewport": [
+          740,
+          360
+        ],
+        "rect": [
+          0,
+          0,
+          740,
+          360
+        ],
+        "button": [
+          286.5625,
+          184.5,
+          93.3125,
+          44
+        ],
+        "corners": 4,
+        "buttonHit": true,
+        "title": "1. DALGA TEMİZLENDİ",
+        "sha256": "e3b95acef660f77e84a642772df6d656e92d959aeef1fa8252edf72b38866d93"
+      }
+    },
+    {
+      "width": 800,
+      "stock-modern": {
+        "viewport": [
+          800,
+          360
+        ],
+        "rect": [
+          0,
+          0,
+          800,
+          360
+        ],
+        "button": [
+          316.5625,
+          184.5,
+          93.3125,
+          44
+        ],
+        "corners": 4,
+        "buttonHit": true,
+        "title": "1. DALGA TEMİZLENDİ",
+        "sha256": "c9b8ddda87b7b5d12eabecb1d74997383339d31939fccafc0a6f021f70c60339"
+      },
+      "candidate-modern": {
+        "viewport": [
+          800,
+          360
+        ],
+        "rect": [
+          0,
+          0,
+          800,
+          360
+        ],
+        "button": [
+          316.5625,
+          184.5,
+          93.3125,
+          44
+        ],
+        "corners": 4,
+        "buttonHit": true,
+        "title": "1. DALGA TEMİZLENDİ",
+        "sha256": "c9b8ddda87b7b5d12eabecb1d74997383339d31939fccafc0a6f021f70c60339"
+      },
+      "stock-no-inset": {
+        "viewport": [
+          800,
+          360
+        ],
+        "rect": [
+          0,
+          0,
+          724,
+          141
+        ],
+        "button": [
+          278.5625,
+          75,
+          93.3125,
+          44
+        ],
+        "corners": 1,
+        "buttonHit": true,
+        "title": "1. DALGA TEMİZLENDİ",
+        "sha256": "ab8d49063c7e4f5108aa570aabbea2bc165517264881b26ccfa8a8f5a8a27d02"
+      },
+      "candidate-no-inset": {
+        "viewport": [
+          800,
+          360
+        ],
+        "rect": [
+          0,
+          0,
+          800,
+          360
+        ],
+        "button": [
+          316.5625,
+          184.5,
+          93.3125,
+          44
+        ],
+        "corners": 4,
+        "buttonHit": true,
+        "title": "1. DALGA TEMİZLENDİ",
+        "sha256": "c9b8ddda87b7b5d12eabecb1d74997383339d31939fccafc0a6f021f70c60339"
+      }
+    }
+  ],
+  "errors": [],
+  "browser": "142.0.7444.59",
+  "natural": {
+    "width": 740,
+    "drags": 7,
+    "seconds": 28.49,
+    "state": {
+      "allyHP": 38894,
+      "enemyHP": 0,
+      "units": 4,
+      "playing": true,
+      "mode": "echo",
+      "wave": "1/4 · İSKELET ORDUSU · TEMİZLENDİ"
+    },
+    "title": "1. DALGA TEMİZLENDİ"
+  },
+  "before_continue": {
+    "allyHP": 38894,
+    "enemyHP": 0,
+    "units": 4,
+    "playing": true,
+    "mode": "echo",
+    "wave": "1/4 · İSKELET ORDUSU · TEMİZLENDİ"
+  },
+  "after_continue": {
+    "allyHP": 38894,
+    "enemyHP": 0,
+    "units": 4,
+    "playing": true,
+    "mode": "echo",
+    "wave": "2/4 · ZEHİRCİLER · BAŞLANGIÇ"
+  },
+  "pass": true,
+  "rgb_diff": {
+    "740": {
+      "candidate-modern": 0,
+      "candidate-no-inset": 0
+    },
+    "800": {
+      "candidate-modern": 0,
+      "candidate-no-inset": 0
+    }
+  }
+}

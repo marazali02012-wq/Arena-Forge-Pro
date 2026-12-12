@@ -1,0 +1,61 @@
+{
+  "scope": "exact new Y kernel on stock measured joints, not re-rendered candidate",
+  "runs": [
+    {
+      "label": "740-lane1",
+      "rawPeak": {
+        "stance": 0.1488515807366645,
+        "toe": 2.8090978078342252,
+        "swing": 6.64554346734881
+      },
+      "fixedPeak": {
+        "stance": 0.1488515807366645,
+        "toe": 2.8090978078342252,
+        "swing": 6.64554346734881
+      },
+      "maxCorrection": 0
+    },
+    {
+      "label": "800-lane1",
+      "rawPeak": {
+        "stance": 1.709426523262212,
+        "toe": 4.046789453973678,
+        "swing": 7.239519152347028
+      },
+      "fixedPeak": {
+        "stance": 0.7883568000028849,
+        "toe": 4.046789453973678,
+        "swing": 7.239519152347028
+      },
+      "maxCorrection": 0.9210697232610983
+    },
+    {
+      "label": "740-lane0-grave",
+      "rawPeak": {
+        "stance": 2.4310141309865916,
+        "toe": 3.4961580355654855,
+        "swing": 6.679282320256628
+      },
+      "fixedPeak": {
+        "stance": 0.7568225280048085,
+        "toe": 3.4961580355654855,
+        "swing": 6.679282320256628
+      },
+      "maxCorrection": 1.674191602985104
+    },
+    {
+      "label": "800-lane2-special",
+      "rawPeak": {
+        "stance": 5.285429277684301,
+        "toe": 3.6499292511048242,
+        "swing": 7.348371252245476
+      },
+      "fixedPeak": {
+        "stance": 0.8198910720006437,
+        "toe": 3.6499292511048242,
+        "swing": 7.348371252245476
+      },
+      "maxCorrection": 4.465538205684311
+    }
+  ]
+}

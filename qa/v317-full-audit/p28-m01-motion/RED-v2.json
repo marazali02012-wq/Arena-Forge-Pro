@@ -1,0 +1,36 @@
+{
+  "800-lane2-special": {
+    "samples": 101,
+    "before": {
+      "stanceCount": 180,
+      "stanceMax": [
+        5.285429277684301,
+        48,
+        3,
+        0
+      ],
+      "stanceMean": 0.06284579646839698,
+      "swingMax": 7.348371252245476,
+      "liftoffMax": 3.6499292511048242,
+      "gripMax": 4.288758201550002e-06,
+      "squadHeadMin": 4.860434216224581
+    },
+    "after": {
+      "stanceCount": 180,
+      "stanceMax": [
+        6.720274488869862e-06,
+        50,
+        1,
+        1
+      ],
+      "stanceMean": 2.5350323256145615e-06,
+      "swingMax": 8.128302111400515,
+      "liftoffMax": 4.1691600875851655,
+      "gripMax": 4.288758201550002e-06,
+      "squadHeadMin": 4.860434216224581
+    },
+    "normalHits": 6,
+    "specialHits": 4,
+    "oneGrave": false
+  }
+}

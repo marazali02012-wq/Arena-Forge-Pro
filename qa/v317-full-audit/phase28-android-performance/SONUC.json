@@ -1,0 +1,238 @@
+{
+  "exact_html_sha256": "d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b",
+  "browser": "142.0.7444.59",
+  "rows": [
+    {
+      "width": 740,
+      "profile": "auto",
+      "boot_ms": 5627.1,
+      "pass": true,
+      "placed_units": 1,
+      "page_errors": 0,
+      "low_power": false,
+      "viewport": [
+        740,
+        360
+      ],
+      "paint_raf": {
+        "n": 101,
+        "p50": 33.29999999999927,
+        "p95": 66.69999999999891,
+        "max": 183.29999999999927
+      },
+      "callback_p95_ms": 66.69999999999891,
+      "draw_errors": 0,
+      "api_calls": {
+        "gl": 0,
+        "canvas": 1111
+      },
+      "renderer": "2d",
+      "gl_error": "software-webgl-canvas",
+      "long_tasks_observed": 0,
+      "legacy_intro": {
+        "stock": {
+          "rect": [
+            0,
+            0,
+            740,
+            360
+          ],
+          "hits": 0
+        },
+        "legacy": {
+          "rect": [
+            0,
+            0,
+            740,
+            368
+          ],
+          "hits": 0
+        },
+        "fallback": {
+          "rect": [
+            0,
+            0,
+            740,
+            360
+          ],
+          "hits": 0
+        }
+      },
+      "legacy_choice_ui_fixture": {
+        "stock": {
+          "rect": [
+            0,
+            0,
+            740,
+            360
+          ],
+          "hits": 4
+        },
+        "legacy": {
+          "rect": [
+            0,
+            0,
+            724,
+            141
+          ],
+          "hits": 1
+        },
+        "fallback": {
+          "rect": [
+            0,
+            0,
+            740,
+            360
+          ],
+          "hits": 4
+        }
+      },
+      "private_frame_sha256": "0098f809ca99322ed88f20a3b458b344db15768d0e683a9b01910706f487f5b6"
+    },
+    {
+      "width": 740,
+      "profile": "low",
+      "boot_ms": 4089,
+      "pass": true,
+      "placed_units": 1,
+      "page_errors": 0,
+      "low_power": true,
+      "viewport": [
+        740,
+        360
+      ],
+      "paint_raf": {
+        "n": 52,
+        "p50": 33.30000000000018,
+        "p95": 33.5,
+        "max": 133.40000000000055
+      },
+      "callback_p95_ms": 16.800000000000182,
+      "draw_errors": 0,
+      "api_calls": {
+        "gl": 0,
+        "canvas": 539
+      },
+      "renderer": "2d",
+      "gl_error": "software-webgl-canvas",
+      "long_tasks_observed": 0,
+      "private_frame_sha256": "a2eff54167e91dfbfc1d430f68826b614ea46dc2e3bff32cc62a914b512f0334"
+    },
+    {
+      "width": 800,
+      "profile": "auto",
+      "boot_ms": 3716.2,
+      "pass": true,
+      "placed_units": 2,
+      "page_errors": 0,
+      "low_power": false,
+      "viewport": [
+        800,
+        360
+      ],
+      "paint_raf": {
+        "n": 101,
+        "p50": 33.29999999999927,
+        "p95": 50.100000000000364,
+        "max": 66.70000000000073
+      },
+      "callback_p95_ms": 50.100000000000364,
+      "draw_errors": 0,
+      "api_calls": {
+        "gl": 0,
+        "canvas": 1318
+      },
+      "renderer": "2d",
+      "gl_error": "software-webgl-canvas",
+      "long_tasks_observed": 0,
+      "legacy_intro": {
+        "stock": {
+          "rect": [
+            0,
+            0,
+            800,
+            360
+          ],
+          "hits": 0
+        },
+        "legacy": {
+          "rect": [
+            0,
+            0,
+            800,
+            368
+          ],
+          "hits": 0
+        },
+        "fallback": {
+          "rect": [
+            0,
+            0,
+            800,
+            360
+          ],
+          "hits": 0
+        }
+      },
+      "legacy_choice_ui_fixture": {
+        "stock": {
+          "rect": [
+            0,
+            0,
+            800,
+            360
+          ],
+          "hits": 4
+        },
+        "legacy": {
+          "rect": [
+            0,
+            0,
+            724,
+            141
+          ],
+          "hits": 1
+        },
+        "fallback": {
+          "rect": [
+            0,
+            0,
+            800,
+            360
+          ],
+          "hits": 4
+        }
+      },
+      "private_frame_sha256": "fc3e060dc21418b78b1c1bf80b0dd306d02d63c8abd882476c7cd8c876a31380"
+    },
+    {
+      "width": 800,
+      "profile": "low",
+      "boot_ms": 4027.4,
+      "pass": true,
+      "placed_units": 3,
+      "page_errors": 0,
+      "low_power": true,
+      "viewport": [
+        800,
+        360
+      ],
+      "paint_raf": {
+        "n": 53,
+        "p50": 33.30000000000109,
+        "p95": 50.100000000000364,
+        "max": 133.19999999999982
+      },
+      "callback_p95_ms": 33.30000000000109,
+      "draw_errors": 0,
+      "api_calls": {
+        "gl": 0,
+        "canvas": 784
+      },
+      "renderer": "2d",
+      "gl_error": "software-webgl-canvas",
+      "long_tasks_observed": 0,
+      "private_frame_sha256": "1facb53f4a6003bfd9e08656483f0a3dab321952b8b1c732a425ba59bf2a0711"
+    }
+  ]
+}

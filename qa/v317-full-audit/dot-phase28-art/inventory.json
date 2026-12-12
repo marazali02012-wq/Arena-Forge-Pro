@@ -1,0 +1,217 @@
+{
+  "source_sha256": "d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b",
+  "atlas": 23,
+  "rig_objects": 35,
+  "union": 58,
+  "neither": [
+    "af37_orman_okcu"
+  ],
+  "A01_A16": {
+    "A01": {
+      "id": "afn_gece_yirticisi",
+      "atlas_frames": 72,
+      "flags": [],
+      "rig": null,
+      "rig_normal": 0,
+      "rig_special": 0,
+      "rig_phase_clips_frames": [],
+      "visual_accepted": false
+    },
+    "A02": {
+      "id": "afn_kok_titani",
+      "atlas_frames": 100,
+      "flags": [],
+      "rig": null,
+      "rig_normal": 0,
+      "rig_special": 0,
+      "rig_phase_clips_frames": [],
+      "visual_accepted": false
+    },
+    "A03": {
+      "id": "afn_toprak_yarici",
+      "atlas_frames": 80,
+      "flags": [],
+      "rig": null,
+      "rig_normal": 0,
+      "rig_special": 0,
+      "rig_phase_clips_frames": [],
+      "visual_accepted": false
+    },
+    "A04": {
+      "id": "afn_kehribar_sovalye",
+      "atlas_frames": 40,
+      "flags": [],
+      "rig": null,
+      "rig_normal": 0,
+      "rig_special": 0,
+      "rig_phase_clips_frames": [],
+      "visual_accepted": false
+    },
+    "A05": {
+      "id": "afn_sicrayan_kocbasi",
+      "atlas_frames": 88,
+      "flags": [],
+      "rig": null,
+      "rig_normal": 0,
+      "rig_special": 0,
+      "rig_phase_clips_frames": [],
+      "visual_accepted": false
+    },
+    "A06": {
+      "id": "af37_ates_elementali",
+      "atlas_frames": 0,
+      "flags": [],
+      "rig": "arms",
+      "rig_normal": 0,
+      "rig_special": 29,
+      "rig_phase_clips_frames": [],
+      "visual_accepted": false
+    },
+    "A07": {
+      "id": "af37_buz_elementali",
+      "atlas_frames": 0,
+      "flags": [],
+      "rig": "arms",
+      "rig_normal": 0,
+      "rig_special": 64,
+      "rig_phase_clips_frames": [],
+      "visual_accepted": false
+    },
+    "A08": {
+      "id": "afn_zincir_kiran",
+      "atlas_frames": 40,
+      "flags": [],
+      "rig": null,
+      "rig_normal": 0,
+      "rig_special": 0,
+      "rig_phase_clips_frames": [],
+      "visual_accepted": false
+    },
+    "A09": {
+      "id": "afn_kirik_kuklaci",
+      "atlas_frames": 40,
+      "flags": [
+        [
+          "embedded",
+          "attack",
+          3,
+          [
+            "POSE_JUMP_REVIEW"
+          ]
+        ],
+        [
+          "embedded",
+          "attack",
+          6,
+          [
+            "POSE_JUMP_REVIEW"
+          ]
+        ]
+      ],
+      "rig": null,
+      "rig_normal": 0,
+      "rig_special": 0,
+      "rig_phase_clips_frames": [],
+      "visual_accepted": false
+    },
+    "A10": {
+      "id": "afn_kirik_saat_efendisi",
+      "atlas_frames": 40,
+      "flags": [
+        [
+          "embedded",
+          "death",
+          3,
+          [
+            "POSE_JUMP_REVIEW"
+          ]
+        ]
+      ],
+      "rig": null,
+      "rig_normal": 0,
+      "rig_special": 0,
+      "rig_phase_clips_frames": [],
+      "visual_accepted": false
+    },
+    "A11": {
+      "id": "afn_donuk_mizrakci",
+      "atlas_frames": 40,
+      "flags": [
+        [
+          "embedded",
+          "attack",
+          6,
+          [
+            "POSE_JUMP_REVIEW"
+          ]
+        ],
+        [
+          "embedded",
+          "death",
+          4,
+          [
+            "POSE_JUMP_REVIEW"
+          ]
+        ]
+      ],
+      "rig": null,
+      "rig_normal": 0,
+      "rig_special": 0,
+      "rig_phase_clips_frames": [],
+      "visual_accepted": false
+    },
+    "A12": {
+      "id": "afn_kapi_ustasi",
+      "atlas_frames": 40,
+      "flags": [],
+      "rig": null,
+      "rig_normal": 0,
+      "rig_special": 0,
+      "rig_phase_clips_frames": [],
+      "visual_accepted": false
+    },
+    "A13": {
+      "id": "af37_iskelet_savasci",
+      "atlas_frames": 0,
+      "flags": [],
+      "rig": "arms",
+      "rig_normal": 14,
+      "rig_special": 0,
+      "rig_phase_clips_frames": [],
+      "visual_accepted": false
+    },
+    "A14": {
+      "id": "af37_iskelet_kalkanli",
+      "atlas_frames": 0,
+      "flags": [],
+      "rig": "arms",
+      "rig_normal": 12,
+      "rig_special": 12,
+      "rig_phase_clips_frames": [],
+      "visual_accepted": false
+    },
+    "A15": {
+      "id": "af37_tas_devi",
+      "atlas_frames": 0,
+      "flags": [],
+      "rig": "arms",
+      "rig_normal": 27,
+      "rig_special": 27,
+      "rig_phase_clips_frames": [],
+      "visual_accepted": false
+    },
+    "A16": {
+      "id": "af37_orman_ruhu",
+      "atlas_frames": 0,
+      "flags": [],
+      "rig": "arms",
+      "rig_normal": 0,
+      "rig_special": 84,
+      "rig_phase_clips_frames": [],
+      "visual_accepted": false
+    }
+  },
+  "A10_distinct_effect": "Altın Nöbet = af37_altin_muhafiz; not Kırık Saat Efendisi",
+  "rig_cache": "existing afBulkAtlasImages per-ID image Map; af318 skin/texture WeakMaps. No churn, hit rate or memory inferred.",
+  "scope": "source and atlas-only; archive/pose data is not all 59 runtime FBX acceptance"
+}
