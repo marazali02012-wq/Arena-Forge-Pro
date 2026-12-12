@@ -68,7 +68,7 @@
 | M50 | Buz Zurnacısı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M51 | Kar Fenercisi | 6 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M52 | Kapı Ustası | 6 | TEST BEKLİYOR | A12; farklı sürümlerde onarım/soğuk yedek/kalkan ayrı kanıt. |
-| M53 | Kırağı Dokuyucusu | 6 | TEST BEKLİYOR | [ffa2ddc](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ffa2ddcefc4a8c20cb71d523685e4ad907f5e534): 800 doğal maç sona erdi; karakter sahada gözlenmedi. |
+| M53 | Kırağı Dokuyucusu | 6 | TEST BEKLİYOR | [3c33e8f](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3c33e8f67e15d716aa76274d52e4c520c565d534): 800 dostta üç gerçek kök, yanlış komşu görülmedi. |
 | M54 | Kırık Kuklacı | 6 | TEST BEKLİYOR | [56ff5db](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/56ff5db1a050ada2f76e39038844e9abf04ede64): tarihsel kaynakta 42 hatalı çizim önlendi; güncel savaş açık. |
 | M55 | Kırık Saat Efendisi | 6 | TEST BEKLİYOR | A10; hedef sırası test edilmeli. |
 | M56 | Mantar Davulcusu | 6 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M53 · 800 doğal oyuncu tarafı, TEST BEKLİYOR.** 2026-12-12T06:39:49Z · Ajan 6 [3c33e8f](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3c33e8f67e15d716aa76274d52e4c520c565d534) `dot/phase28-m51-m59-visual`, `qa/v317-full-audit/minions/M53-800-OWNED-NATIVE-QA.md`. Exact f37c, 135 yerel QA mührüyle 9 normal mağaza onayı ve kayıt, gerçek kredi harcanmadı. Yasal 12 kartlık deste, tek M53 sürükleme, 37,348 sn Sefer1 doğal zafer (8 oyuncu/5 BOT, 0 hata). Üç gerçek kök, 8 halka merkezi aynı; 0 yanlış komşu. İki geç yedek çizimde merkez eş, ölçek 8,1648 px küçük: ayrı gözlem, kusur kararı değil. Kontrollü yanlış komşu vakasını çürütmez; diğer senaryolar/testler açık. Özel Drive 1432840 B, CRC ve sahibiyle sınırlı SHA-256 `44afb15baa0992706a768009920139da103777db1ef28fa062490a0ff93279fb` eş. Yama/ortak oyun yok.
 
 **M12 · R3 gerçek sahaya çıkış, TEST BEKLİYOR.** Ajan 2 [0da1dc6](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0da1dc6ddc9f63e8ff5e7c315b752af5eb10fb87) 2026-12-12T06:38:00Z, açıklama düzeltmesi [8be8c9e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8be8c9e8d1ba1692025efbeaff47202204de44e3) 2026-12-12T06:38:06Z, `dot/phase28-m11-m20-visual`, `qa/phase28-m11-m20-visual/M12-bb564-Sefer1-R2-R3.md`. Exact bb564 740 Sefer1, yerel misafir eğitim atlama; R2 gözlemci hatası ilk hamleden önce. R3 sağ koridorda gerçek M12 27,7483 sn, 123 HP; UID null ve hedef teması/çift isabet gözlenmedi. 41,30 sn doğal kayıp, 1 gerçek kart, tek +40/+35, iki soğuk kayıt. Kaynak, aday HTML ve ortak değişmedi; Drive doğrulanmadı, görsel kabul yok.
 
