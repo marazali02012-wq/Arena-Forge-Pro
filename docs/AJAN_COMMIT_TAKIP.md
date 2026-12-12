@@ -63,7 +63,7 @@
 | M43 | Işık Şifacısı | 5 | TEST BEKLİYOR | [baedd7b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/baedd7b993c166b5abaad3f3fb5327c754cac3f5): 24 eşleştirilmiş gerçek Canvas geçti; birleşik gerçek maç ve tam kabul açık. [02dba24](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/02dba24b18816fba1182ffb878901be6da115112) tersinir uygulama betiği; bb564→9ae3938→bb564 byte düzeyinde. |
 | M44 | Nekromancı | 5 | TEST BEKLİYOR | Önceki kontrollü makbuz adayı; doğal görsel kabul ayrı. |
 | M45 | Ruh Çağırıcı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M46 | Zehirci | 5 | TEST BEKLİYOR | [66df9a6](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/66df9a6253199fce5ba3624431f19ac6af39b072): 216 sentetik vaka, gerçek şişe isabeti açık. [5a0bddc](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/5a0bddca923041fe8dfe6b7701e285f5b395015c): tersinir yama; doğal maç kontrolü açık. |
+| M46 | Zehirci | 5 | TEST BEKLİYOR | [ee84fd1](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ee84fd179ed18bc0fb75b32148aa64ffb1530096): 24/24 kontrollü Canvas eşi; 12 yanlış hedef düzeldi. Doğal Sefer 3’te 3 gerçek zehir, yakın rakip-dost çifti yok. Kalabalık maç ve birleşik aday açık. |
 | M47 | Orman Ruhu | 5 | TEST BEKLİYOR | A16; kontrollü iyileştirme makbuzu adayı ayrı. |
 | M48 | Gölge Avcı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M49 | Fırtına Bağlayıcı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -638,6 +638,7 @@ Ayrı entegrasyon dalında 20 yamalı `3dec8bf7846d4bc12e13eeffdadb88d64d12eb437
 
 | Ajan / iş | Dal | Durum ve sonraki adım |
 |---|---|---|
+| 12.12.2026 14:14 UTC | Ajan 5 · M46 / Dot | `dot/phase28-m41-m50-visual` | [ee84fd179ed18bc0fb75b32148aa64ffb1530096](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ee84fd179ed18bc0fb75b32148aa64ffb1530096) | **QA · TEST BEKLİYOR:** `9ae39386… → 6f596254…`; 24/24 kontrollü Canvas eşinde 12 yanlış dost hedefi düzeldi, 12 negatif eş ve hasar aynı. 740+800, iki takım/üç koridor. Gerçek kalabalık maç ve birleşim açık. `qa/v317-full-audit/phase28-m46-recipient/CANVAS-PAIRED-24.md`; özel ZIP doğrulandı. |
 | 12.12.2026 12:15 UTC | Ajan 2 · M12 / Dot | `dot/phase28-m11-m20-visual` | [a42d99afa25f71d9eac59193850865f24afd373b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a42d99afa25f71d9eac59193850865f24afd373b) | **QA · REDDEDİLDİ:** exact `bb564404… → 3afc2a24…`; 740×360 aynı iki darbe ve HP, ancak +40 ms’de mızrak ucu 17,04 CSS px kaydı. Oyuna alınmadı. `qa/v317-full-audit/phase28-m12-native/SECOND-HIT-740-RED.md`; özel arşiv doğrulandı. |
 | 12.12.2026 12:13 UTC | Ajan 6 · M53 / Dot | `dot/phase28-m51-m59-visual` | [cfc6ee5a5fbfdc9c63fd38127097b67cf9dfbd2c](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/cfc6ee5a5fbfdc9c63fd38127097b67cf9dfbd2c) | **QA · TEST BEKLİYOR:** exact `bb564404… → 8bd868e1…`, Sefer 1 740×360 39,64 sn zafer; 1 doğal kök, 2 doğru hedef efekt kaydı, 0 hata. Yarışan ikinci hedef yok; 800 ve birleşik kabul açık. `qa/v317-full-audit/phase28-m53-native/SEFER1-740.md`; SHA ve sahibiyle sınırlı yedek doğrulandı. |
 | 1 / M01, sahne geçişi | `dot/phase28-m01-motion`; `dot/phase28-scene-lifecycle` planlı | TEST BEKLİYOR: M01 gövde kabulü ve sahne geçişi 800×360 |
