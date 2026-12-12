@@ -61,7 +61,7 @@
 | M43 | Işık Şifacısı | 5 | TEST BEKLİYOR | [3b77372](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3b77372928f6e9cde51224aacf9d7848bd7417e7): 144 sentetik vaka; yeni gerçek savaş açık. |
 | M44 | Nekromancı | 5 | TEST BEKLİYOR | Önceki kontrollü makbuz adayı; doğal görsel kabul ayrı. |
 | M45 | Ruh Çağırıcı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M46 | Zehirci | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M46 | Zehirci | 5 | TEST BEKLİYOR | [66df9a6](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/66df9a6253199fce5ba3624431f19ac6af39b072): 216 sentetik vaka, gerçek şişe isabeti açık. |
 | M47 | Orman Ruhu | 5 | TEST BEKLİYOR | A16; kontrollü iyileştirme makbuzu adayı ayrı. |
 | M48 | Gölge Avcı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M49 | Fırtına Bağlayıcı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M46 ve M43 · TEST BEKLİYOR, Ajan 5.** 2026-12-12T06:19:11Z · [66df9a6](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/66df9a6253199fce5ba3624431f19ac6af39b072) `dot/phase28-m41-m50-visual`: `qa/v317-full-audit/phase28-m46-recipient/README.md`, `qa/v317-full-audit/phase28-m46-recipient/check.cjs`. M46 exact f37c kesitinde 216 sentetik vaka; yanlış şişe efekti alıcısı 120→0, izde mekanik eş, düşük seviye hasar kontrollü/simüle, gerçek maç yok. Tam aday HTML ve Drive yok. Ayrı M43 yerel uyum testi: exact `bb5644046840fb34c8e6b80e56da323f2a600efae54ccd616020b8229d93eef9` → `9ae3938651170def15fc214fa08dd09d7f7a988e780e1ec13195cb3698a71de9` +404 B, 3 tekil değişiklik, exact geri dönüş. Yalnız bellek, tam savaş/Drive yok. Ortak oyun değişmedi; kuyruk yok.
 
 **M12 · TEST BEKLİYOR, yalnız QA.** 2026-12-12T06:18:33Z · Ajan 2 [b344af9](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b344af9e8e92255b2f359674b5784cd36242a486) `dot/phase28-m11-m20-visual`, `qa/phase28-m11-m20-visual/M12-bb564-Sefer1-740.md`. Exact bb564 740×360 doğal Sefer 1: 29,91 sn, 7 geçerli kart, tek +282 kredi/+100 XP/+1 hikâye sayfası, iki aynı soğuk kayıt. M12 özgün rakip destesinde 7. sırada, ancak gözlemci onu kaydetmedi: doğuş veya ikinci isabet kanıtı yok, görsel kabul değil. 24 eski kontrollü test ayrı kaynak. Aday HTML değişmedi, Drive doğrulanmadı, ortak oyun aynı.
 
