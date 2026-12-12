@@ -22,7 +22,7 @@ const probe=fs.readFileSync(__dirname+'/probe.js','utf8')+fs.readFileSync(__dirn
   let cdp=null;if(process.env.PROF){cdp=await p.context().newCDPSession(p);await cdp.send('Profiler.enable');await cdp.send('Profiler.setSamplingInterval',{interval:200});await cdp.send('Profiler.start');}
   const r=await p.evaluate(([n,ms,seed])=>afStall.run(n,ms,seed),[+nUnits,+ms,+seedArg]);
   if(cdp){const {profile}=await cdp.send('Profiler.stop');fs.writeFileSync(process.env.PROF,JSON.stringify(profile));}
-  if(process.env.ABLATE){r.ablate=await p.evaluate((l)=>{if(l)window.__afAblSys=l.split(',');return afAblate()},process.env.ABLSYS||'');console.log(JSON.stringify(r.ablate));}
+  if(process.env.ABLATE){r.ablate=await p.evaluate(([l,sv])=>{if(l)window.__afAblSys=l.split(',');if(sv)window.__afAblSave=sv;return afAblate()},[process.env.ABLSYS||'',process.env.ABLSAVE||'']);for(const k of ['saveBase','saveAbl'])if(r.ablate[k]){fs.writeFileSync(out.replace(/\.json$/,'-'+k+'.png'),Buffer.from(r.ablate[k].split(',')[1],'base64'));delete r.ablate[k];}console.log(JSON.stringify(r.ablate));}
   if(out){await p.screenshot({path:out.replace(/\.json$/,'.png')});fs.writeFileSync(out,JSON.stringify({err,r},null,1));}
   console.log(JSON.stringify({err:err.slice(0,5),summary:r.summary}));
  }finally{await b.close();server.close();}

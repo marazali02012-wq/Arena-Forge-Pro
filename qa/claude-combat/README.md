@@ -94,3 +94,12 @@ Kalan küçük ters derinlik sayısı bilinçli: zıplama/özel poz y'si sırala
   Hedef arama ucuz → **SPATIAL-GRID uygulanmadı**. Tepe kareler: ilk kare 58 ms (ısınma), sonra 30 sn'de 2 kare 19/28 ms.
 - Bellek (40 birim, 128 sn doğal maç, zorunlu GC): 30. sn 135,9 MB → 120. sn 136,7 MB; efekt listeleri sınırlı. Sızıntı yok.
 - PERF-BUDGET/INERTIAL-BLEND/DISTANCE-STRIDE: bu motorda ölçülen ihtiyaç bulunmadı. Android WebView FPS/ısı ölçümü fiziksel cihaz ister (kullanıcı).
+
+## Denenip üretime alınmayan adaylar
+
+- **C4a ability_burst parıltı sınırı:** af285 gövde kapsamı 27013→30300, 34714→36180 px (gürültü içinde). Kazanım yok → geri alındı.
+- **C4b sheetfx kalabalık saydamlığı** (vuruştan sonra %55): sheetfx gövde kapsamı 14049/20872/10186 → 14922/13861/5915 px
+  (toplam −%23, parlatma −%30) ama vuruş anı karelerinde fark yok ve yakın plan görselde Kemik Duvarı kubbesi/altın parıltı
+  belirgin biçimde azalmadı. "Eşit ise üretime alma" kuralıyla geri alındı. Minyona özel 35 yetenek sprite'ı değiştirilmedi.
+- af285 tür bazlı ablation (40 birim, 16 sn): gürültünün belirgin üstünde kalan tek alt efekt `VFX.sheetfx`; altın "+" ve mavi kubbe
+  minyona özel onaylı sprite'lar olduğundan ayrı görsel karar gerektirir (kullanıcı/ilgili minyon sahibi).
