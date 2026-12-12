@@ -1289,3 +1289,6 @@ ddc6e6d — ffcc4f3 sonrası host-match eski 324 sabitinden kurtarıldı. 50bd17
 
 ### 2026-12-12 — Astra RC1.3 R1.2 / astra/phase28-p0
 efba5f9 — QA Google etkin, PKCE yönlendirmesi 302 accounts.google.com. Mevcut kayda yazmayan giriş denetimi ve ayrı hesap/revizyon kontrolü yerel testte geçti. Gerçek kullanıcı girişi ve senkronizasyon henüz doğrulanmadı. Drive 1eoiU2EWOXuc3cbEPKdYQCnIMK-SOwDYP
+
+### 2026-12-12 — Astra RC1.3 R1.2 / astra/phase28-p0
+c0f1cee — ffcc4f3 + hesap yuvası ve yarım kalan geçiş koruması. 325 paket f1fa8c40 hakem 05426619. Yerel depolama VM 25/25, 63 SQL sonucu ve QA URL ayrımı geçti. İzole sunucu hazırlama başarılı. Resmî manifest değiştirilmedi. Drive 1ES7hvQVYN9YksDzZtFapt3Ojp2mW-K7h
