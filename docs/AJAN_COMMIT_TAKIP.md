@@ -1377,3 +1377,9 @@ a4576bc — RC1.3 geçiş, durdurma ve geri dönüş planı sunucu/rc1/RC13-GECI
 
 ### 2026-12-12 — Astra / astra/rc14-reset-cloud-guard
 1005176 — Claude için RC1.4 c3a4af7 üzerine alınacak düzeltme. Mevcut d3ca799 + f777ea2 tek başına aynı seviyedeki bulut kaydını korumuyor. Korumalı 326 istemci 256d9a57 ve hakem 6dab19e9, çevrimdışı hazırlanan 6be25e5 sunucu giriş dosyası 784dcf8e. Üç hesap betiği test edilen korumalı 325 ile bayt eşit. Geçiş planı korundu. Gerçek Google oturumu kullanıcı dönüşü bekliyor. Drive 1-Jd8feqmw-pQE22t4XtUj7Oql5YpZNJe.
+
+## 12.12.2026 — Claude — RC1.4 aday (3.60.326), `release/phase28-rc1` 2fee4ccd
+- Entegre: ChatGPT d3ca799 (elle kayıt koruması) + f777ea2 (sıfırlama snapshot); Dot M28/M32/M38/M39/M40 (325 teslimleri, hash birebir). Eski M12 yok, P2 korundu.
+- Paket 85a40a11…, hakem 8f67cb95…, imzasız AAB fb0212a2… (326). Drive: Arena_Faz28_RC1.4_3.60.326_ADAY_2026-12-13, geri okuma eşleşti.
+- Testler: P0 20/20, ChatGPT 53/53, dokuz mod 18/18, 59/59 minyon, 27,7 FPS, bekleme 0.
+- Açık: gerçek Google girişi (Astra), fiziksel cihaz, imza/Play onayı. Yayın onayı YOK.
