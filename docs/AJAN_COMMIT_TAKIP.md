@@ -54,7 +54,7 @@
 | M34 | Mühendis Nişancı | 4 | REDDEDİLDİ (önceki aday) | Önceki efektin ince çizgiye dönüştüğü aday görsel RED. |
 | M35 | Savaş Mühendisi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M36 | Alev Silahçısı | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M37 | El Arabalı Topçu | 4 | TEST BEKLİYOR | [6b23f6a](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6b23f6a324bef79d636556b1af1e8395e5a3d51f): ileri bırakma sınırı gözlendi, özel iniş hâlâ açık. |
+| M37 | El Arabalı Topçu | 4 | TEST BEKLİYOR | [788ec92](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/788ec92957836f6e5301f6dc9e42f5ad0932fda1): gerçek özel hasar var; eski yer çizimi çalışmadı, aday açık. |
 | M38 | Donuk Mızrakçı | 4 | TEST BEKLİYOR | A11; yanlış temas/atış izi ayrı. |
 | M39 | Büyücü | 4 | TEST BEKLİYOR | [2b672af](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2b672afbf7219b6ad81f0e44bd02f1d9c9ca99c7): 740/800 gerçek temas var; ikinci darbenin ayrı efekti kanıtlanmadı. |
 | M40 | Mavi Büyücü | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -79,6 +79,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M37 · gerçek özel hasar var, eski yer çizicisi çalışmadı; TEST BEKLİYOR.** 2026-12-12T07:08:25Z · Ajan 4 [788ec92](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/788ec92957836f6e5301f6dc9e42f5ad0932fda1) `dot/phase28-m31-m40-visual`, `qa/v317-full-audit/integration-phase28/m37-stock-native/SEFER101-800-IMPACT.md`. Exact bb564 800 çevrimdışı Sefer101 (önceden seçilen test aşaması), 56,4475 sn doğal zafer, 12/7 geçerli kart, 0 hata. Dost M37 komut20/5 enerji, normal 33 HP, 16 uçuş/33 iniş çizimi. Özel temasta 39+37 HP, burst85 37 istek/0 yer çizicisi, bolt82 33/0 ayrı ve korunacak; gerçek kompozit karede toz/yazı var, ayrı yer patlaması seçilmiyor. Tüm özel animasyonun yokluğu değil. Özel Drive 6774301 B CRC ve yalnız sahip SHA-256 `95a77747d52cb933a4d3937030b7c430d5c7dbf31996823b17be4974464b2d6f` eş. M37’ye özgü aday hazırlanıyor; oyun/ortak yok.
 
 **Birleşik 9ae3938 · Solo Kolosus 800 sonuç/ödül regresyonu GEÇTİ.** 2026-12-12T07:06:39Z · Ajan 5 [6dfa7d4](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6dfa7d4aecc63a8308c670fa853035cc54018587) `dot/phase28-m41-m50-visual`, `qa/v317-full-audit/phase28-m43-recipient/SOLO-KOLOSUS-800-COMBINED-REGRESSION.md`. Exact `9ae3938651170def15fc214fa08dd09d7f7a988e780e1ec13195cb3698a71de9` üç wire yüklemesi, inverse bb564; yerel önden test misafiri/aşama kurulumu. 33 sn gerçek doğal evre1 boss zaferi 8 kart ve 28 hasar olayı. Sonuç normal hareketle 0–7 tam sıra, Detay→Dön tekrar oynamıyor; +200 kredi/+100 XP/+1 Titan bir kez, kupa 0, evre2 ve iki soğuk açılış aynı, 0 hata. Özel Drive 3300446 B CRC ve sahip erişimi SHA-256 `79c71bdeff251bee74b753af4750ae278a60eb0ee95c9b619def11a3c18bda8d` eş. Solo, sunucu/2v2/Play/fiziksel veya ortak dal değil.
 
