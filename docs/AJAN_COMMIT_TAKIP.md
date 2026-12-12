@@ -1292,3 +1292,6 @@ efba5f9 — QA Google etkin, PKCE yönlendirmesi 302 accounts.google.com. Mevcut
 
 ### 2026-12-12 — Astra RC1.3 R1.2 / astra/phase28-p0
 c0f1cee — ffcc4f3 + hesap yuvası ve yarım kalan geçiş koruması. 325 paket f1fa8c40 hakem 05426619. Yerel depolama VM 25/25, 63 SQL sonucu ve QA URL ayrımı geçti. İzole sunucu hazırlama başarılı. Resmî manifest değiştirilmedi. Drive 1ES7hvQVYN9YksDzZtFapt3Ojp2mW-K7h
+
+### 2026-12-12 — Astra RC1.3 R1.2 / astra/phase28-p0
+c0f1cee — Özel 325 QA paketi üretildi. ZIP testi geçti. Paylaşım kapalı Drive parçaları 00 1oeE_82RJ7UiQw5czoC8slvARXsepTEPx ve 01 1vNxk5z3c-M5p88xvbwU8B7dRyGHDf-2J. Birleşik SHA256 20ff0291cd1f90223766aaaa3988ec61aff77b1232ebec7e5557763f85e1fcca. QA Supabase RLS açık, doğrudan yazma ve anonim kayıt kapalı. Gerçek hesap kabulü bekliyor.
