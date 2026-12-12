@@ -1,0 +1,41 @@
+--- a/sunucu/kolosus/receipt.cjs
++++ b/sunucu/kolosus/receipt.cjs
+@@ -14,6 +14,13 @@
+  ) STRICT;`);
+  const add=db.prepare('INSERT INTO colossus_results VALUES (?,?,?) ON CONFLICT(match_id) DO NOTHING');
+  const find=db.prepare('SELECT players,winner FROM colossus_results WHERE match_id=?');
++ // Bounded batches rotate past failed receipts; count the whole durable backlog.
++ const batch=db.prepare(`SELECT r.rowid AS receipt_rowid,r.* FROM colossus_results r WHERE r.rowid>? AND r.rowid<=? AND NOT EXISTS
++   (SELECT 1 FROM delivered_results d WHERE d.match_id=r.match_id) ORDER BY r.rowid LIMIT 32`);
++ const countPending=db.prepare(`SELECT count(*) AS n FROM colossus_results r WHERE NOT EXISTS
++   (SELECT 1 FROM delivered_results d WHERE d.match_id=r.match_id)`);
++ const lastRow=db.prepare('SELECT coalesce(max(rowid),0) AS n FROM colossus_results');
++ let cursor=0,upper=0;
+  return {
+    commit(matchId,players,winner){
+      if(typeof matchId!=='string'||!matchId.trim()||players.length!==4||
+@@ -25,10 +32,12 @@
+      return {matchId,winner,applied};
+    },
+    async deliver(client){
+-     const pending=db.prepare(`SELECT * FROM colossus_results r WHERE NOT EXISTS
+-       (SELECT 1 FROM delivered_results d WHERE d.match_id=r.match_id) ORDER BY rowid LIMIT 32`).all();
++     if(cursor===0)upper=lastRow.get().n;
++     let pending=batch.all(cursor,upper);
++     if(!pending.length&&cursor!==0){cursor=0;upper=lastRow.get().n;pending=batch.all(cursor,upper);}
+      let delivered=0;
+      for(const r of pending){
++       cursor=r.receipt_rowid;
+        try{
+          const {data,error}=await client.rpc('afp_four_result',{
+            p_room:r.match_id,p_players:JSON.parse(r.players),p_winner:r.winner});
+@@ -36,7 +45,8 @@
+          delivered+=db.prepare('INSERT OR IGNORE INTO delivered_results VALUES(?,?)').run(r.match_id,Date.now()).changes;
+        }catch{ /* Retry after transport failure without dropping the receipt. */ }
+      }
+-     return {delivered,pending:pending.length-delivered};
++     if(pending.length<32||cursor>=upper)cursor=0;
++     return {delivered,pending:countPending.get().n};
+    },
+    close(){db.close()}
+  };
