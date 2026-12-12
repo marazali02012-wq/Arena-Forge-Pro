@@ -4,6 +4,7 @@ const {Pool}=require('pg');
 const {readFileSync}=require('node:fs');
 test('settlement serializes conflicting accounts and binds the outcome',async t=>{
   const db=new Pool();
+ assert.equal(process.env.AFP_DISPOSABLE_DB,"yes","requires a disposable test database");
   t.after(()=>db.end());
   await db.query('create schema auth; create function auth.uid() returns uuid language sql as $$select null::uuid$$; create role authenticated;');
   await db.query(readFileSync(__dirname+'/01_kupa_otorite.sql','utf8'));

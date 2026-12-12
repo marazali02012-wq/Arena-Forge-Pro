@@ -2,6 +2,7 @@
 const {Pool}=require('pg'),assert=require('node:assert/strict');
 require('node:test')('same-level device race, account switch and wallet revision',async t=>{
  const db=new Pool();t.after(()=>db.end());
+ assert.equal(process.env.AFP_DISPOSABLE_DB,"yes","requires a disposable test database");
  const uid=require('node:crypto').randomUUID();
  await db.query(`alter table player_profiles add column nickname text,add column level int,add column created_at timestamptz;
  create or replace function auth.uid() returns uuid language sql as $$select '${uid}'::uuid$$;`);

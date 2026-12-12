@@ -4,6 +4,7 @@ const {createWallet}=require('./champion-payout-service.cjs');
 const assert=require('node:assert/strict');
 require('node:test')('approved final credits exactly once across concurrent wallet retries',async t=>{
  const db=new Pool();t.after(()=>db.end());
+ assert.equal(process.env.AFP_DISPOSABLE_DB,"yes","requires a disposable test database");
  await db.query(`create role anon;create role service_role;create role afp_wallet_writer;create role afp_kt_payout_writer;
  create table player_profiles(user_id uuid primary key,coins integer,save_data jsonb);
  create table afp_kt_candidate_champion_rewards(reward_id text primary key, account_id uuid,tournament_id uuid,final_match_id uuid);`);
