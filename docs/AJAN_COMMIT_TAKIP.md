@@ -13,6 +13,13 @@
 - Bir gerçek kartla doğal kayıp (+40 kredi/+35 TP, 0 kupa, 0 sayfa; görünen sandık rehber makbuzuyla ayrı). Gerçek **Tekrar Dene** tıklaması yine Aşama 1’i açtı. Dokuz kartlı doğal zafer (+282 kredi/+100 TP, 0 kupa, 1 Hikâye Sayfası ve tek gerçek zafer sandığı). Eski kayıp makbuzu bozulmadı; zafer kutuları eski kayıp tutarlarını taşımadı.
 - İki ayrı Chromium yeniden açılışında eşit 572 kredi, bir Hikâye Sayfası, iki farklı maç kaydı; sıfır sayfa/motor hatası. 740, cihaz ve çevrim içi/Google kapsam dışı. Özel kanıt 1.561.991 B, SHA-256 `3756667e21d506ede05e3a1659402695eb71cc4e468c2d29bd1b028c54b347b0`, CRC ve Drive sahip erişimi doğrulandı. Yayın dalı/oyun kodu değişmedi.
 
+### 13 Aralık 2026 · Dot RC1.4b Sancak mağlubiyeti · QA
+
+- `066c50be` exact istemci `256d9a5709ea529af7c95d904d97996a0ab00a7f81d29d3379d3d83d57fac0b6`: 15 Drive parça ve üç HTTP geri okuması eşit. 740×360 izole Chromium, taze misafir, eğitim ve eşleştirme kuyruğu yalnız testte atlandı; gerçek motor/BOT, gerçek kart, zaman/skor/ödül değiştirilmedi.
+- Bir kabul edilmiş kart, 55 s, ekranda tek doğal mağlubiyet (50–90), +40 kredi/+35 TP, 0 kupa ve 0 Sancak Madalyası, tek maç/makbuz. **Moda Dön** doğru Sancak ekranına döndü, kayıt değişmedi. İki Chromium soğuk açılışında aynı mühürlü bakiye/makbuz, sıfır JS hatası. Sonuçta görünen sandığın türü bu gözlemcide izlenmedi; ikinci maç veya sandık açma testi değildir.
+- İlk denemede sürüklenen kart kabul edilmedi. O ayrı ham kayıtta doğal 0–90, 0 kredi, 0 kupa, 0 madalya; kabul edilmiş kart şartından RED, başarıya katılmadı. İkinci çalışmada sürükleme değil motorun kabul sayacı esas alındı.
+- Özel kanıt 1.387.311 B, SHA-256 `53e84ff40ad169663763549097f0e4d5149c1d74c75d84270297294bea3fdf83`, CRC/Drive sahip erişimi ve terminal/menü görüntüleri kontrol edildi. 800, fiziksel Android ve çevrim içi kabul değil. Oyun kaynağı/yayın değişmedi.
+
 ## Entegrasyon kuyruğu
 
 **Ayrı birleşik test bekleyen aday:** M43 ışık alıcısı · uygulama ve geri alma betiği [02dba24](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/02dba24b18816fba1182ffb878901be6da115112) · [baedd7b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/baedd7b993c166b5abaad3f3fb5327c754cac3f5). Exact kaynak ve ters dönüş doğrulandı; bir sonraki tek oynanabilir adayda çakışma analizi ve gerçek maç regresyonu olmadan birleştirme yok.
