@@ -68,15 +68,17 @@
 | M50 | Buz Zurnacısı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M51 | Kar Fenercisi | 6 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M52 | Kapı Ustası | 6 | TEST BEKLİYOR | A12; farklı sürümlerde onarım/soğuk yedek/kalkan ayrı kanıt. |
-| M53 | Kırağı Dokuyucusu | 6 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
+| M53 | Kırağı Dokuyucusu | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 6/6 yanlış halka alıcısı, gerçek maç açık. |
 | M54 | Kırık Kuklacı | 6 | TEST BEKLİYOR | A09; eski tek maç ipi, tam ortak aday kapsamı açık. |
 | M55 | Kırık Saat Efendisi | 6 | TEST BEKLİYOR | A10; hedef sırası test edilmeli. |
 | M56 | Mantar Davulcusu | 6 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M57 | Sedef Pervane | 6 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M58 | Gece Yırtıcısı | 6 | TEST BEKLİYOR | A01; ayrı 32 kare ve gerçek ısırık kanıtları, tam kabul değil. |
-| M59 | Zincir Kıran | 6 | TEST BEKLİYOR | A08; 740 eski zincir geçişi, anatomik el ve 800 ayrı. |
+| M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M53/M59 · TEST BEKLİYOR, yalnız QA.** 2026-12-12T06:17:45Z · Ajan 6 [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59) `dot/phase28-m51-m59-visual`, `m51-m59/M53-M59-QA-CHECKPOINT.md`. M53 f37c kaynağı, 24 kontrollü vaka: gerçek kök doğru hedefte, halka yakındaki yanlış birime 6/6 bağlanıyor; doğal maç ve yama yok. M59 ayrı 2234 800 yerel deneme, Chromium oyuna girmeden kapandı; zincir/ürün hatası veya OOM olarak sınıflandırılmadı. Aday HTML değişmedi; Drive yok; entegrasyon yok.
 
 **M01, M30 ve M39 · ayrı QA commit’leri; entegrasyon kuyruğuna girmedi.**
 
