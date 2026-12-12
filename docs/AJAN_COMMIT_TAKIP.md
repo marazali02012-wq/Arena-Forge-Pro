@@ -34,7 +34,7 @@
 | M14 | Samuray | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M15 | Ork Savaşçı | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M16 | İskelet Savaşçı | 2 | TEST BEKLİYOR | [1bfeedd](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1bfeedd3d643d2c2515cbd8feacdea5358e94693): dokuz P0 ayrı izole Canvas yedeği eş; WebGL/tam savaş ayrı. |
-| M17 | İskelet Kalkanlı | 2 | REDDEDİLDİ (önceki aday) | A14: eski kalkan kubbesi içinde emilim işareti okunamadı; aday reddedildi. |
+| M17 | İskelet Kalkanlı | 2 | TEST BEKLİYOR | [b937374](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b937374810eebd70f349dcf6d33ab765bba2884d): canlı aday, eski mezar korunuyor; önceki yenilgi ve emilim RED, gerçek savaş açık. |
 | M18 | Buz Şövalyesi | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M19 | Buz Muhafızı | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M20 | Alev Bekçisi | 2 | TEST BEKLİYOR | Önceki kontrollü dünya sabit efekt kanıtı; doğal test açık. |
@@ -70,7 +70,7 @@
 | M50 | Buz Zurnacısı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M51 | Kar Fenercisi | 6 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M52 | Kapı Ustası | 6 | TEST BEKLİYOR | A12; farklı sürümlerde onarım/soğuk yedek/kalkan ayrı kanıt. |
-| M53 | Kırağı Dokuyucusu | 6 | TEST BEKLİYOR | [3c33e8f](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3c33e8f67e15d716aa76274d52e4c520c565d534): 800 dostta üç gerçek kök, yanlış komşu görülmedi. |
+| M53 | Kırağı Dokuyucusu | 6 | TEST BEKLİYOR | [85e77c7](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/85e77c78fad8c09477a3fc1b8c3d64108928873c): 740 doğru-ilk kalabalık ve 800 önceki doğal; yanlış-ilk sahada gözlenmedi. |
 | M54 | Kırık Kuklacı | 6 | TEST BEKLİYOR | [56ff5db](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/56ff5db1a050ada2f76e39038844e9abf04ede64): tarihsel kaynakta 42 hatalı çizim önlendi; güncel savaş açık. |
 | M55 | Kırık Saat Efendisi | 6 | TEST BEKLİYOR | A10; hedef sırası test edilmeli. |
 | M56 | Mantar Davulcusu | 6 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -79,6 +79,10 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M17/A14 İskelet Kalkanlı · ayrı upstream, TEST BEKLİYOR.** `qa/phase28-independent-integration`: [8ba434b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8ba434bd4216ff7df7fdbd203f87b69fde162939) 2026-12-12T06:40:11Z `qa/v317-full-audit/integration-phase28/a14/V1-ASSET-GATE-2026-12-12.md` 15 kesilmiş kaynak poz/18 oynatma karesi, varlık kapısı; 3083580 B, SHA-256 `483aa9dfb65c3844ac30133ac85c81e677049e751337da1efc05754ad4600683` meta ve sahip erişimi doğrulandı. [1a9a517](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1a9a5171b12fdaeec271003ca755aa5a3fb6f483) 2026-12-12T06:47:58Z `qa/v317-full-audit/integration-phase28/a14/V2-REACTION-2026-12-12.md` hasar 8/8 ve rijit yenilgi RED, üretime girmedi; 3210346 B, SHA-256 `0d1032479ec296622a3709a3c3ecf76092c0c9326e01dc1b4044ec0e8271f509` meta ve sahip erişimi doğrulandı. [b937374](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b937374810eebd70f349dcf6d33ab765bba2884d) 2026-12-12T06:52:18Z `qa/v317-full-audit/integration-phase28/a14/LIVE-ONLY-2026-12-12.md` exact ayrı A13 bcbaa3a7→`1340f5724130f0ef2b16fbc560511d09b66d23b9c21997e6f0fa5f45771de04d`, 90.299.075 B; 23 canlı kare, orijinal mezar/kalkan korunmuş; exact geri alma ve Node, gerçek maç/estetik/WebGL yok; 4257676 B, SHA-256 `01b81fa35c3641fa70b79214df3e35881b21c93a88221053f2557011fa85eb51` meta ve sahip erişimi doğrulandı. Özel paketler açılmadı. Dot yeni A14 çizimi üretmedi; ortak/Astra/canlı/Play aynı.
+
+**M53 740 · doğru-ilk kalabalık örneği, TEST BEKLİYOR.** 2026-12-12T06:52:56Z · Ajan 6 [85e77c7](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/85e77c78fad8c09477a3fc1b8c3d64108928873c) `dot/phase28-m51-m59-visual`, `qa/v317-full-audit/minions/M53-740-NATIVE-CROWD-QA.md`. Exact f37c yerel 135 test mührü/9 gerçek mağaza onayı, 1 M53, 30,628 sn Sefer1 doğal zafer, 8 oyuncu/3 BOT, 0 hata. Bir gerçek kök, iki halkada iki uygun aktör fakat köklenen ilk sıradaydı, merkez/ölçek eş. Yanlış-ilk kontrollü bulgu geçersiz sayılmadı ve oyun değişmedi. Özel Drive 1312429 B CRC ve sahibine özel SHA-256 `3182693959f9feef2ebe38517b2faf470ba7fc8f1b4603ba1e21c171f10a5921` eş.
 
 **M43 · 24/24 eşleştirilmiş gerçek Canvas, birleşik teste aday (henüz değil tam görsel kabul).** 2026-12-12T06:51:38Z · Ajan 5 [baedd7b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/baedd7b993c166b5abaad3f3fb5327c754cac3f5) `dot/phase28-m41-m50-visual`, `qa/v317-full-audit/phase28-m43-recipient/MATCHED-NATIVE-CANVAS.md`. Exact bb564 → `9ae3938651170def15fc214fa08dd09d7f7a988e780e1ec13195cb3698a71de9`; 3 edit, inverse byte-eş. 740/800 × 2 takım × 3 koridor × rakip yakın/uzak. 12 yakın senaryoda stok ışığı rakibe çizdi, aday iyileşen alıcıya; 12 uzakta tam raster eş. Gerçek motor iyileşmeleri +18/+6, rakip HP 50 ve atlas geçerli; 12 fark yalnız ölçülen ilgili bölge, 0 hata. Önceki doğal 800 olumlu, 740 doğal yakın rakip kısmi; eşleştirilmiş bu 24 kontrollü, tam maç değildir. İki özel Drive paketi (kanıt 836841 B, tarif 6771 B) CRC ve yalnız sahip SHA-256 `8382d55125a4e3ad2e25683aee03e5576279b1cd01b283f05aef50326118bae3`, `705b461a1adc2a0550c9ecf5c1298464a10a345c3f03e03cebd874e361fc854c` eş. Ortak dal/canlı/Play değişmedi.
 
