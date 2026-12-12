@@ -638,6 +638,7 @@ Ayrı entegrasyon dalında 20 yamalı `3dec8bf7846d4bc12e13eeffdadb88d64d12eb437
 
 | Ajan / iş | Dal | Durum ve sonraki adım |
 |---|---|---|
+| 12.12.2026 12:15 UTC | Ajan 2 · M12 / Dot | `dot/phase28-m11-m20-visual` | [a42d99afa25f71d9eac59193850865f24afd373b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a42d99afa25f71d9eac59193850865f24afd373b) | **QA · REDDEDİLDİ:** exact `bb564404… → 3afc2a24…`; 740×360 aynı iki darbe ve HP, ancak +40 ms’de mızrak ucu 17,04 CSS px kaydı. Oyuna alınmadı. `qa/v317-full-audit/phase28-m12-native/SECOND-HIT-740-RED.md`; özel arşiv doğrulandı. |
 | 12.12.2026 12:13 UTC | Ajan 6 · M53 / Dot | `dot/phase28-m51-m59-visual` | [cfc6ee5a5fbfdc9c63fd38127097b67cf9dfbd2c](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/cfc6ee5a5fbfdc9c63fd38127097b67cf9dfbd2c) | **QA · TEST BEKLİYOR:** exact `bb564404… → 8bd868e1…`, Sefer 1 740×360 39,64 sn zafer; 1 doğal kök, 2 doğru hedef efekt kaydı, 0 hata. Yarışan ikinci hedef yok; 800 ve birleşik kabul açık. `qa/v317-full-audit/phase28-m53-native/SEFER1-740.md`; SHA ve sahibiyle sınırlı yedek doğrulandı. |
 | 1 / M01, sahne geçişi | `dot/phase28-m01-motion`; `dot/phase28-scene-lifecycle` planlı | TEST BEKLİYOR: M01 gövde kabulü ve sahne geçişi 800×360 |
 | 2 / A03–A14, Deste | `dot/phase28-art` | TEST BEKLİYOR: yalnız seçili grup kartı dar adayı; A14 düşük okunurluk RED |
