@@ -1261,3 +1261,6 @@ a17ef5c — 11/11 kaynak adayı uygulandı. Sunucu 6be25e5 çevrimdışı hazır
 
 ### 2026-12-12 — Astra RC1.2 R1.2 / astra/phase28-p0
 7d8860a — Metin kazanan değeri önceden kabul edildi. 19 bozuk değer ve 5 geçersiz çift koltuk reddedildi. 63 sonuç, tekrar, geri alma ve geçiş geçti. Önceki a17ef5c üzerinde dört mod hakemi ve iki Chromium istemcisi + PostgreSQL geçti. Drive 1mG6Wh07vT5Z4YJ8xFqqwfgjjnUZzlmNN
+
+### 2026-12-12 — Astra RC1.2 R1.2 / astra/phase28-p0
+c63f4c5 — Sabit veri dizini ve root bağımlılığı kaldırıldı. Node 24 TAP filtresi, yönetilen hesap ve dokuz mod yetki testi geçti. Hata kodu 23 korundu, yalnız geçici küme silindi. Drive 1f60PlA7KjlKnVa0W1uK9fYv1rfXsag5u
