@@ -16,7 +16,7 @@
 
 | Kod | Minyon | Grup | Durum | Kanıt / açık iş |
 |---|---|---:|---|---|
-| M01 | Kılıçlı Asker | 1 | REDDEDİLDİ (önceki aday) | [6ce59d7](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6ce59d7c14d3cf79e6643be84fc3eb95c1589151): kontrollü Canvas gövde örtüşmesi ölçüldü; düzeltme ve doğal maç açık. |
+| M01 | Kılıçlı Asker | 1 | REDDEDİLDİ | [0a9c3d5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0a9c3d5de190844549c5f4c850d399094022f007): İlk yeni hazırlık pozu örtüşmeyi artırdı. Yeni deneme ve doğal maç açık. |
 | M02 | Ağır Zırhlı | 1 | TEST BEKLİYOR | Kalkan ve silahın aynı karede okunması açık. |
 | M03 | Orman Okçusu | 1 | TEST BEKLİYOR | Eski ok yedeği mevcut; birleşik maç kapsamı açık. |
 | M04 | Sıçrayan Koçbaşı | 1 | TEST BEKLİYOR | A05 ile aynı kart; eski ayrı ölüm/ileri hedef kanıtı var. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M01 W1 REDDEDİLDİ · yalnız QA.** 2026-12-12T06:24:40Z Ajan 1 [0a9c3d5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0a9c3d5de190844549c5f4c850d399094022f007) `dot/phase28-m01-m10-visual`, `qa/v317-full-audit/p28-m01-m10-visual/M01-W1-REJECTED.md`. Yeni tek PNG taslağı eski gerçek bb564 rasterlerine ölçekte ve ayak başlangıcında bindirildi; çevrimdışı kıyasta örtüşme 740 %55,7→59,8, 800 %74,3→84,5; taban açıklığı yaklaşık %70 geniş, tutuş eş değil. Taslak ve önceki atlaslar korundu; yeni oyun HTML, doğal maç, Drive veya üretim değişikliği yok.
 
 **M39 Büyücü · 740 orta doğal BOT, TEST BEKLİYOR.** 2026-12-12T06:24:22Z · Ajan 4 [3073641](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3073641b4e4e438305a73338ff8bfa0965b502b5) `dot/phase28-m31-m40-visual`, `qa/v317-full-audit/integration-phase28/m39-seal-receipt/NATIVE-740.md`. Exact bb564, normal 15,05 sn kuyruk, geçerli Büyücü kartı, doğal zafer. Üç aynı büyünün gecikmeli gerçek isabeti ~133 ms, 10 can + 12,3 kalkan, iki kez 19 can; 169 gözlenen ilgili dağıtım, legacy çizici girişi 0. 12 gerçek kompozit kare, mor halka var; ikinci darbeye özel efekt veya çizici kaynağı kesinleşmedi. 800, rakip/diğer koridorlar, gerçek tam emilim açık. Özel Drive 18095734 B, CRC ve sahibiyle sınırlı SHA-256 `7d55509ce037a2b627cd1da6c59277b0af4f25ff5020c0cece61fa962a63fdb3` eş. Oyun kaynak/ortak/canlı değişmedi.
 
