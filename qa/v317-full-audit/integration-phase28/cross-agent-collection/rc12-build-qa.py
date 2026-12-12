@@ -30,6 +30,7 @@ SOURCES = {
     'sunucu/rc1/stage-client.cjs': ('c3d1e248fc1446bcd02edc6bb424be39909b7341', '8d10815f69a9d772a49cce32f9e0276a3bd1e2ad'),
     'sunucu/qa/mode-ledger.test.cjs': ('35a6c9173916d66cd722d34f5db11ccfc969f31f', '5a7f774ed76feaa8dee3223412374da6cab706bd'),
     'yayin/rc1/native_rc.cjs': ('d90f383c5989083296761b4dd59d30b04590cd4f', '87b39467be8aa64ff07679677dfebd982e6772f4'),
+    'yayin/rc1/build_aab.sh': ('1c23795446d4be01855ab0b72d3032f012e4a9c6', '34ae45265f9e8fdcd189bb47f594eb3da9c85cb4'),
 }
 KIT = {
     'integrate-rc12.cjs': 'b78e5c8b391bb2bcec514e6c280299c8128a6363',
@@ -40,6 +41,7 @@ KIT = {
     'rc12-rejoin-grace.patch': '05c2a10d071e8e8f509e6f0157930f51abb93f0d',
     'rc12-mode-receipt-retry.patch': 'afb47d80f755ebd8dffefce0c0ac1fc4c0f3bd60',
     'rc12-fixed-pins.patch': '2410f21f1cd3a61b11df111ef0a8aa96a8904d57',
+    'rc12-android-build-guard.patch': 'bd92f7d77f1d83be9ecd0182f55b087031641f2c',
 }
 
 
@@ -127,9 +129,10 @@ def main(argv=None):
                 if not dst.exists():
                     dst.parent.mkdir(parents=True, exist_ok=True)
                     shutil.copy2(source/name, dst)
-            patch = HERE/'rc12-fixed-pins.patch'
-            run(['git','apply','--check',patch], cwd=overlay)
-            run(['git','apply',patch], cwd=overlay)
+            for name in ['rc12-fixed-pins.patch', 'rc12-android-build-guard.patch']:
+                patch = HERE/name
+                run(['git','apply','--check',patch], cwd=overlay)
+                run(['git','apply',patch], cwd=overlay)
             for name, (_, pin) in SOURCES.items():
                 file = overlay/name
                 require(blob(file) == pin, 'final source blob mismatch: '+name)
@@ -151,7 +154,7 @@ def main(argv=None):
                 'canonical_build_executed':canonical, 'base_input_verified':True, 'c5_stage_verified':bool(c5),
                 'artifacts':{n:{'sha256':sha(candidate/n),'bytes':(candidate/n).stat().st_size} for n in ['index.html','referee.html','managed-source.bin']},
                 'source_overlay':{n:{'original':v[0],'candidate':v[1]} for n,v in SOURCES.items()},
-                'aab':None, 'android_built':False, 'full_p0_passed':False, 'release_approved':False,
+                'aab':None, 'android_build_guard_verified':True, 'android_built':False, 'full_p0_passed':False, 'release_approved':False,
                 'blocked':['canonical build from private inputs' if not canonical else 'canonical server package integration','real four-client and nine-mode tests','PostgreSQL and real Google login','native visual and physical Android performance','new Android AAB and Bundletool validation'],
                 'warning':'managed-source.bin is not isolated; do not launch. Never upload QA artifact to Play.'
             }
