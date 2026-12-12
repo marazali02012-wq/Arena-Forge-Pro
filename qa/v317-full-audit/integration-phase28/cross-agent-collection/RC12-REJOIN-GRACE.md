@@ -1,0 +1,9 @@
+# RC1.2 Kolosus bot grace reset — independent candidate
+
+Release 3.60.324, 2a8a3767a2113ee4b35483c781817e3f665e5a01. Host source Git blob 9c22ca239cc7259fa53657d9598d9dfb9ff8954b; candidate 5166975ff83b35ff3c7857cad335523a56633bfd. Referee HTML actual SHA-256 cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea.
+
+Root cause: if a seat reconnects and disconnects between frame polls, offline map retains its previous timestamp; bot can play before the new 25-second grace. Clear only the successfully attached seat's offline timestamp. Unchanged 25s grace, 3s bot cooldown, gameplay, reward, database schema and public protocol. A bot command already in flight before reconnection is not addressed here.
+
+Verified against exact RC host/session/room/team/receipt/recovery source in Node 22.16.0 with real temporary SQLite and real referee file hash check. Controlled clock, simulated peers, fake browser referee, fake profile lookup and RPC; NOT a real battle, network or live DB acceptance. Baseline 4/6, fixed 6/6, fixed combined with prior receipt backlog patch 6/6. Cases: fast flap, normal timeout/cooldown, per-seat isolation, invalid and duplicate attach, stale socket/sequence, single SQLite result and room cleanup. Syntax and exact reverse/reapply passed. X10, RED TEAM, KOK NEDEN, FACT CHECK, TEST, REGRESSION-GATE; visual/real browser/Android blocked or untested. Dot minion and other agents' source unchanged.
+
+QA collection branch does not contain release host.cjs. Deliver reversible patch only. In isolated RC worktree check source blob with git hash-object, then git apply --check <patch>; git apply <patch>. Set AFP_FOUR_HTML to exact pinned referee.html and HOST_ROOT to RC worktree; run node --test rejoin-grace.test.cjs. Rollback: git apply -R <patch>. Rerun full fail-closed P0 suite including real four-client battle and disconnect before release. No production changes.
