@@ -41,6 +41,9 @@ done
 echo "== Astra RC1 SQL: signed enrollment + trusted profile publisher (rc1_rehearsal, base schema + production tournament roles + enroll.sql)"
 # import test reads ../../qa fixtures relative to the repository, so it runs from the repository copy (it has no build pin).
 AFP_PG_DBNAME=rc1_rehearsal $R/yayin/rc1/fresh-pg.sh bash -c "node $R/yayin/rc1/astra-sql-base.cjs $S --import >/dev/null && node --test --test-reporter=tap $S/qa/import.test.cjs" 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+for t in qa/rc12/facts.test.cjs qa/rc12/journal.test.cjs; do
+  echo "== Astra RC1.2 SQL: $t (base schema fixture)"; $R/yayin/rc1/fresh-pg.sh bash -c "node $R/yayin/rc1/astra-sql-base.cjs $T/sunucu >/dev/null && node --test --test-reporter=tap $T/sunucu/$t" 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+done
 echo "== Astra Google QA identity (isolated PKCE, session-scoped logout)"
 (cd $T/sunucu && AFP_PACKAGE_HTML=$PKG node --test --test-reporter=tap qa/google-qa.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)")
 cd /; rm -rf $T
