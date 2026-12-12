@@ -20,7 +20,16 @@ async function run(){
  };
  const create=require('../../kolosus/host.cjs').factory({...process.env,AFP_LOCAL_QA:'1',AFP_FOUR_DB:file},service);
  const queue=require('../../kolosus/queue.cjs').createQueue(create);
- const db=new DatabaseSync(file,{readOnly:true});
+ // Timestamp the server-side disconnect and actual journal inserts on the same clock.
+ // Browser notification and timer callbacks may lag well behind a server tick.
+ const db=new DatabaseSync(file);
+ db.exec(`CREATE TABLE bot_times(seat INTEGER, ms INTEGER);
+  CREATE TRIGGER observe_bots AFTER INSERT ON room_inputs
+  WHEN json_array_length(new.input,'$[2]')>0 BEGIN
+   INSERT INTO bot_times SELECT value,round(unixepoch('subsec')*1000)
+   FROM json_each(new.input,'$[2]');
+  END;`);
+ let disconnectedAt;
  const server=require('node:http').createServer((req,res)=>{
   if(req.url!=='/'){res.writeHead(404);return res.end()}
   res.setHeader('Content-Type','text/html; charset=UTF-8');res.end(html);
@@ -30,6 +39,9 @@ async function run(){
  const ws=new WebSocketServer({server});
  ws.on('connection',(socket,req)=>{
   const url=new URL(req.url,'http://'+origin);
+  if(url.pathname==='/2'&&!url.searchParams.has('id')){
+   socket.once('close',()=>{disconnectedAt=Date.now()});
+  }
   queue.route(users[Number(url.pathname.slice(1))],socket,{modeId:'colossus',partySize:4,matchId:url.searchParams.get('id')});
  });
  const browser=await require('playwright').chromium.launch({executablePath:process.env.CHROMIUM,args:['--disable-gpu','--proxy-server=127.0.0.1:9','--disable-dev-shm-usage']});
@@ -63,9 +75,14 @@ async function run(){
   assert((await Promise.all(pages.map(p=>p.evaluate(()=>fourState.seq)))).every(n=>n>0));
   await pages[2].evaluate(()=>f.drop());
   await pages[0].waitForFunction(n=>!fourState.connected[n-1],seat);
-  const bots=()=>db.prepare('select n,input from room_inputs order by n').all().filter(r=>JSON.parse(r.input)[2].includes(seat));
-  await delay(22000);assert.equal(bots().length,0);
-  await delay(8000);assert(bots().length>0);
+  assert(Number.isFinite(disconnectedAt));
+  const bots=()=>db.prepare('select ms from bot_times where seat=? order by ms').all(seat);
+  while(!bots().length&&Date.now()-disconnectedAt<45000)await delay(100);
+  assert(bots().length,'no bot takeover within 45 seconds');
+  const elapsed=bots()[0].ms-disconnectedAt;
+  console.log('first bot journal delay ms',elapsed);
+  assert(elapsed>=25000,'bot took over before the disconnect grace period');
+  await delay(Math.max(0,30000-(Date.now()-disconnectedAt)));
   const revision=await pages[0].evaluate(()=>fourState.revision);
   await connect(2);
   await pages[2].waitForFunction(r=>fourState.revision>r&&fourState.connected[fourState.seat-1],revision);
