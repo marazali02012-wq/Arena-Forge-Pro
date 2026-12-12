@@ -9,7 +9,7 @@ test('four sockets, private hands, reconnect, replay and final verdict',{timeout
   let hp=2,starts=0,uid;
   const actions=[];
   const match=createSession('game01',{
-    start(players){starts++;assert.equal(players.map(p=>p.team).join(''),'ABAB')},
+    start(players){starts++;assert.equal(players.map(p=>p.team).join(''),'AABB')},
     viewFor(seat){return {hp,hand:[seat]}},
     play(seat,c){if(c.cardId!==seat)return false;actions.push([seat,c]);hp--;return true},
     verdict(){return hp===0?{winner:'A'}:null}
@@ -39,5 +39,5 @@ test('four sockets, private hands, reconnect, replay and final verdict',{timeout
   await Promise.all(clients.map(s=>until(s,m=>m.type==='battle_result')));
   clients.forEach(s=>assert.deepEqual(s.state.result,{matchId:'game01',winner:'A'}));
   assert.equal(starts,1);
-  assert.deepEqual(actions,[[2,{cardId:2,lane:1,x:.75,side:'enemy'}],[3,{cardId:3,lane:1,x:.25,side:'ally'}]]);
+  assert.deepEqual(actions,[[2,{cardId:2,lane:1,x:.25,side:'ally'}],[3,{cardId:3,lane:1,x:.75,side:'enemy'}]]);
 });

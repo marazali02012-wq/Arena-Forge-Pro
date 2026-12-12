@@ -1,7 +1,7 @@
 'use strict';
 // id must come from authenticated transport, never a gameplay payload.
 function createFourSeatRoom(){
-  const roster=new Map(), teams=['A','B','A','B']; let phase='lobby', serial=0;
+  const roster=new Map(), teams=['A','A','B','B']; let phase='lobby', serial=0;
   const no=code=>({ok:false,code});
   const ok=p=>({ok:true,seat:p.seat,team:p.team,generation:p.generation,phase});
   const lookup=(id,g)=>{
