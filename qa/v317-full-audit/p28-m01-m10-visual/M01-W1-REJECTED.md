@@ -1,0 +1,7 @@
+# M01 W1 — çevrim dışı görsel RED, oyuna alınmadı
+
+- Stok sabit HTML SHA256: bb5644046840fb34c8e6b80e56da323f2a600efae54ccd616020b8229d93eef9. Gözlem: iki gerçek aynı-kare gövde alfa maskesi, native Canvas 1.5, kontrollü 13.60s özel hazırlık, isabet değil.
+- Tek özel konsept PNG SHA256: 46290753f809275f5fa529c6b42197ef3db957f1b3659c47e21f00fa9528bfa2. Materyal yalnız çevrim dışı hipotez. Hedef ayak orta noktası ve yer basışı sabit, nominal gövde 42.0/45.5 CSS px. Alfa>=128 arka gövde örtülmesi 740: %55.7→%59.8; 800: %74.3→%84.5. Alfa>=64 ve >=224 kontrolleri de kötü; stok görünür boyunda ayrı 740/800 denemesi %59.8/%85.6. Nominal kutu içinde kesilme yok.
+- Ayak açıklığı nominal ~27.0/29.2 CSS px, stok rig referansı ~15.8/17.2 CSS px. Açıklık eşleştirilince boy ~24.7/26.8 px ve karakter küçülüyor; bu bir çözüm değildir. Görünen kılıç tutuşu elle işaret ile stok rig noktası arasında ~5.7/6.1 px; kalkan bileği gizli, test edilmedi. Stok ve konsept farklı eklemlendirme kaynaklarıdır.
+- Renk/kimlik yakın, fakat geniş basış ve hacimli ön omuz hedef örtüşmeyi artırıyor. Tek kareyi Canvas/Android çalışma onayı olarak sayma. Üretilecek daha dar duruş ana gövde boyunu, mevcut ayak/bilek dayanağını, normal/özel gerçek teması ve dünya konumunu değiştirmeden tekrar ölçülmeli.
+- Özel QA özet ZIP SHA256 d7af959173db8cc435d847a358b11c2dfc4eafa62a2aad5cfaaabea535f30394, 141430 B. Özel görüntü, URL veya oynanabilir kaynak bu dokümana eklenmedi. Ortak dal, canlı oyun ve Play değişmedi.
