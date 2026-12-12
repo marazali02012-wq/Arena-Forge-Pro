@@ -3,11 +3,22 @@ const fs=require('node:fs'),crypto=require('node:crypto'),http=require('node:htt
 const {createSession}=require('./session.cjs');
 const {openJournal}=require('./receipt.cjs');
 const PIN='5f9a36b43a3c6e973724239b2df64597505e96863e8f0a096cebb22eb2a7dee6';
-function factory(env){
+function factory(env,admin){
  const html=fs.readFileSync(env.AFP_FOUR_HTML);
  if(crypto.createHash('sha256').update(html).digest('hex')!==PIN)throw Error('wrong referee build');
  if(!env.AFP_FOUR_DB)throw Error('persistent referee database required');
  const journal=openJournal(env.AFP_FOUR_DB);
+ let syncing=false;
+ async function sync(){
+   if(syncing)return;
+   syncing=true;
+   try{
+     const {pending}=await journal.deliver(admin);
+     if(pending)console.warn('[colossus] result sync pending',pending);
+   }catch{console.warn('[colossus] journal unavailable')}
+   finally{syncing=false}
+ }
+ setInterval(sync,15000).unref();void sync();
  const {chromium}=require('playwright');
  const server=http.createServer((req,res)=>{
    if(req.url!=='/'){res.writeHead(404);res.end();return}
@@ -54,7 +65,7 @@ function factory(env){
          if(bots.length)lastBot=now;
          await update(1,null,bots);
        });
-       if(cache.stats.verdict){clearInterval(task);setTimeout(()=>stop(1000),25000)}
+       if(cache.stats.verdict){clearInterval(task);void sync();setTimeout(()=>stop(1000),25000)}
      }catch{stop(1011)}finally{busy=false}
    }
    const session=createSession(id,{

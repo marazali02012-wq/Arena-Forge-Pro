@@ -13,7 +13,7 @@ const four = process.env.AFP_FOUR_HTML ? require('./kolosus/gateway.cjs').gatewa
  authClient,buildId:BUILD_ID,protocol:PROTOCOL_VERSION,ttl:QUEUE_TTL_MS,
  occupied:id=>joiningUsers.has(id)||[...waitingQueues.values()].some(q=>q.some(e=>e.user.id===id))||
  [...activeRooms.values()].some(r=>!['finished','aborted'].includes(r.status)&&r.clients.has(id)),
- createMatch:require('./kolosus/host.cjs').factory(process.env)
+ createMatch:require('./kolosus/host.cjs').factory(process.env,adminClient)
 }) : null;`);
  before("    if (message.type === 'rejoin') { await rejoinRoom",`    if(message.modeId==='colossus'&&message.partySize===4){
       if(!four)throw Error('colossus_unavailable');

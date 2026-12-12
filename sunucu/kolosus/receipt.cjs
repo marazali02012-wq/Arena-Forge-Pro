@@ -8,6 +8,9 @@ function openJournal(path){
    match_id TEXT PRIMARY KEY NOT NULL,
    players TEXT NOT NULL,
    winner TEXT NOT NULL CHECK(winner IN ('A','B','draw'))
+ ) STRICT;
+ CREATE TABLE IF NOT EXISTS delivered_results(
+   match_id TEXT PRIMARY KEY REFERENCES colossus_results(match_id), sent_at INTEGER NOT NULL
  ) STRICT;`);
  const add=db.prepare('INSERT INTO colossus_results VALUES (?,?,?) ON CONFLICT(match_id) DO NOTHING');
  const find=db.prepare('SELECT players,winner FROM colossus_results WHERE match_id=?');
@@ -20,6 +23,20 @@ function openJournal(path){
      const row=find.get(matchId);
      if(row.players!==roster||row.winner!==winner)throw Error('conflicting match receipt');
      return {matchId,winner,applied};
+   },
+   async deliver(client){
+     const pending=db.prepare(`SELECT * FROM colossus_results r WHERE NOT EXISTS
+       (SELECT 1 FROM delivered_results d WHERE d.match_id=r.match_id) ORDER BY rowid LIMIT 32`).all();
+     let delivered=0;
+     for(const r of pending){
+       try{
+         const {data,error}=await client.rpc('afp_four_result',{
+           p_room:r.match_id,p_players:JSON.parse(r.players),p_winner:r.winner});
+         if(error||typeof data!=='boolean')continue;
+         delivered+=db.prepare('INSERT OR IGNORE INTO delivered_results VALUES(?,?)').run(r.match_id,Date.now()).changes;
+       }catch{ /* Retry after transport failure without dropping the receipt. */ }
+     }
+     return {delivered,pending:pending.length-delivered};
    },
    close(){db.close()}
  };
