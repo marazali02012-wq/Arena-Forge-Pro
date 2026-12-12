@@ -37,6 +37,8 @@ QA_HTML = {
     'audit_lifecycle': (QA + 'audit-lifecycle.cjs', '6723c10d34260b3a0b779efd05fb6fd0b0a5a915'),
     'account_slot_guard': (QA + 'account-slot-guard.cjs', '11a6abcc6dc07f13bf89ed14e93c8a44b442cdf3'),
     'account_rollback': (QA + 'account-rollback.cjs', '8c4903b63a2603c292b998b533a7ab52c6527ddb'),
+    'manual_profile_write_guard': (QA + 'manual-profile-write-guard.cjs', '470cd4e90146560607fe336fa2252e0b9fe8a4ff'),
+    'local_reset_snapshot_guard': (QA + 'local-reset-snapshot-guard.cjs', '30384cd28b8e6141b1f003f7e72876dd29e8b96f'),
 }
 
 
@@ -218,4 +220,22 @@ def rc12(name):
         if back != data: raise Conflict(f'{name}: geri dönüş birebir değil')
         if len(out) - len(data) != spec['delta']: raise Conflict(f'{name}: boyut farkı Dot adayından farklı')
         return out, f"{name} Dot RC1.2 Δ{spec['delta']:+d}"
+    return fn
+
+
+RC13 = 'qa/v317-full-audit/integration-phase28/dot-rc13/dot-rc13-edits.json'
+RC13_SHA = '61518d243acac038154df0fb50b6f0ecf25529d989e9dfd8a58107cfec21c087'
+
+
+def rc13(name):
+    """Dot's RC1.3 (325) deliveries; edits derived from Dot's own candidates (see dot-rc13/README.md)."""
+    def fn(data):
+        import json
+        raw = (R / RC13).read_bytes()
+        if hashlib.sha256(raw).hexdigest() != RC13_SHA: raise Conflict('dot-rc13-edits.json değişmiş')
+        spec = json.loads(raw)[name]
+        pairs = [(bytes.fromhex(e['old_hex']), bytes.fromhex(e['new_hex'])) for e in spec['edits']]
+        out = pairs_apply(data, pairs, name)
+        if len(out) - len(data) != spec['delta']: raise Conflict(f'{name}: boyut farkı Dot adayından farklı')
+        return out, f"{name} Dot RC1.3 Δ{spec['delta']:+d}"
     return fn

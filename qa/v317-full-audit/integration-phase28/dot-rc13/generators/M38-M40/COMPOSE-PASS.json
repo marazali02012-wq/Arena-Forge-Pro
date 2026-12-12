@@ -1,0 +1,12 @@
+{
+  "source_sha256": "f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5",
+  "candidate_sha256": "d513e80269cc6f7d9c81c9a987c3fe534aaa4bce5210963ff765b5807cb3ec44",
+  "rollback_sha256": "f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5",
+  "candidate_bytes": 92549295,
+  "delta": 1514,
+  "hunks": 9,
+  "whole_affected_script_syntax_bytes": [
+    42393072
+  ],
+  "scope": "isolated joint composition and JavaScript syntax; no joint runtime or natural-match acceptance"
+}

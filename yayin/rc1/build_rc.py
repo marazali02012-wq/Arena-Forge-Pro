@@ -238,7 +238,7 @@ def syntax_gate(path):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('--private', required=True); ap.add_argument('--out', required=True)
-    ap.add_argument('--version-code', type=int, default=325)
+    ap.add_argument('--version-code', type=int, default=326)
     ap.add_argument('--skip', default='', help='virgüllü adım adları, ör. claude_c1c3,dot (A/B için)')
     ap.add_argument('--strict', action='store_true'); ap.add_argument('--keep-stages', action='store_true')
     a = ap.parse_args(); skip = set(filter(None, a.skip.split(',')))
@@ -321,6 +321,12 @@ def main():
     guarded('qa_audit_lifecycle', dot_rc13.qa_html('audit_lifecycle'))
     guarded('qa_account_slot_guard', dot_rc13.qa_html('account_slot_guard'))
     guarded('qa_account_rollback', dot_rc13.qa_html('account_rollback'))
+    # ChatGPT QA d3ca799 / f777ea2: elle kayıt yükleme/içe aktarma/sıfırlama hesap kilidi ve sıfırlamada eski otomatik yedeğin geri gelmesi.
+    guarded('qa_manual_profile_write_guard', dot_rc13.qa_html('manual_profile_write_guard'))
+    guarded('qa_local_reset_snapshot_guard', dot_rc13.qa_html('local_reset_snapshot_guard'))
+    # Dot RC1.3 (325) teslimleri: M28+M32, M38+M39+M40 (dot-rc13/README.md).
+    guarded('dot13_m28_m32', dot_rc13.rc13('m28_m32'))
+    guarded('dot13_m38_m40', dot_rc13.rc13('m38_m40'))
     # Server referee = online compose output without the Android stamp (Astra convention: referee vs package differ only in meta/title).
     ref = out / 'referee.html'
     if ref.exists(): ref.unlink()

@@ -9,7 +9,7 @@ dest=${3:?new absolute output directory}
 [[ "$dest" = /* && ! -e "$dest" ]]
 [[ "$(git -C "$src" rev-parse HEAD)" = 6be25e5bbb3471ef68896626e134787d7fda77de ]]
 [[ -z "$(git -C "$src" status --porcelain)" ]]
-[[ "$(sha256sum "$html"|cut -d' ' -f1)" = 054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36 ]]
+[[ "$(sha256sum "$html"|cut -d' ' -f1)" = 8f67cb95cfc2ba1cebf36a50e655d683fe77e4a89b142547e9a0227820d210f1 ]]
 mkdir "$dest"
 git -C "$src" archive HEAD -o "$dest/previous.tar"
 mkdir "$dest/source"

@@ -1,0 +1,33 @@
+{
+  "source": "f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5",
+  "candidate": "e365bda2a9a79b13bea08b92afc0a441fcc75fe52f572e22ebacc37d528eb4d0",
+  "bytes": 92548094,
+  "offset": 68373707,
+  "insertBytes": 313,
+  "insertSha256": "bbc284ae78a8a0544eb7e4abbb73dda4f451c8b5fa63cc15c3600e8c6af15638",
+  "oldContextSha256": "1160afe8ab1be18498397661c9e5b1b747e526d24c878d1c57300face073412d",
+  "newContextSha256": "469dc240337e64d8f4f63445de07d02e98d75002e52116f2b047dda51b08fddf",
+  "painterSha256": "bc65d8f3dc0d5c72f258efdf72081314c6b9fda64ed95b28ba1b8e5604fca1f5",
+  "rollbackExact": true,
+  "controls": {
+    "teams": 2,
+    "negativeCases": [
+      "wrong-uid",
+      "wrong-team",
+      "dead",
+      "no-mark",
+      "expiry",
+      "replace-same-target",
+      "wrong-owner",
+      "wrong-card",
+      "out-of-life"
+    ],
+    "preserved": {
+      "m30": 1,
+      "m37": 1,
+      "flight": 0
+    },
+    "stockRings": 0,
+    "candidateRings": 2
+  }
+}

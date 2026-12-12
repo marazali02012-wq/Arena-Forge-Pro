@@ -1,0 +1,1 @@
+Exact RC1.3F: compose-final.py EXACT_HTML verifies isolated joint hash rollback and parses the full touched script. Optional --output is a new local file only. Still needs joint game runtime and affected natural battle; do not treat as a release. Owner-only private recipe, no full HTML in ZIP.

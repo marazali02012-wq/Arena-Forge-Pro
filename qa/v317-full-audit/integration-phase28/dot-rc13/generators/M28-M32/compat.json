@@ -1,0 +1,44 @@
+{
+  "M28": {
+    "rows": [
+      {
+        "source_count": 1,
+        "candidate_count": 0,
+        "offsets": [
+          68321946
+        ]
+      },
+      {
+        "source_count": 1,
+        "candidate_count": 0,
+        "offsets": [
+          68322474
+        ]
+      },
+      {
+        "source_count": 1,
+        "candidate_count": 0,
+        "offsets": [
+          76252375
+        ]
+      }
+    ],
+    "candidate_sha256": "73f8e6949f48237146430fb905ff75ca68b7c5a44b297d16d6f446fbdb5f7b3f",
+    "status": "anchors_only"
+  },
+  "M32": {
+    "rows": [
+      {
+        "source_count": 1,
+        "candidate_count": 0,
+        "offsets": [
+          68373688
+        ]
+      }
+    ],
+    "candidate_sha256": "e365bda2a9a79b13bea08b92afc0a441fcc75fe52f572e22ebacc37d528eb4d0",
+    "status": "anchors_only"
+  },
+  "source": "f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5",
+  "joint_candidate_sha256": "1de35c88e40bb1a2c83d0afcc9a9edf09527f51452a78e1125fc582acd3eec84"
+}

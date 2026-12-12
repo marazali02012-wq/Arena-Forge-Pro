@@ -1,0 +1,35 @@
+{
+  "base": "f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5",
+  "candidate": "73f8e6949f48237146430fb905ff75ca68b7c5a44b297d16d6f446fbdb5f7b3f",
+  "inverse": "f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5",
+  "deltas": [
+    {
+      "offset": 68321946,
+      "old_sha": "d4a91047d5e482e3eac2a225d837f23a07ae909adb1f08653e7d9bcefb83aff1",
+      "new_sha": "38cbd1b47fa2d42e13371d836dff9046468131b54cf522ca1529aef407865746",
+      "old_size": 28,
+      "new_size": 65
+    },
+    {
+      "offset": 68322474,
+      "old_sha": "0c691226904d89bec93381d87a06a135bb0b33a169a53725888552f64aca4cc0",
+      "new_sha": "294aafbf95ec6132f1a3b90797ec2fe6e3e5aba0947e58b7e54f5ae42fcc83d9",
+      "old_size": 87,
+      "new_size": 136
+    },
+    {
+      "offset": 76252375,
+      "old_sha": "68369876adf6222a17222c7d2dd1a8200c71b199dc3b8817c8fbefb4ed7fefed",
+      "new_sha": "b0d76de5eed6ced739d7bbb0b9cea0e5154b981ea26cb0727f3735a9d49734be",
+      "old_size": 77,
+      "new_size": 177
+    }
+  ],
+  "source_VM": {
+    "paired": 96,
+    "removedFalse": 60,
+    "validRetained": 12,
+    "untouchedControls": 24,
+    "scope": "Executed actual source slices with modelled runtime collaborators; no Canvas/Chromium/native match."
+  }
+}
