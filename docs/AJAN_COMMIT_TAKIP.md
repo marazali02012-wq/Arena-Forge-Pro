@@ -54,7 +54,7 @@
 | M36 | Alev Silahçısı | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M37 | El Arabalı Topçu | 4 | TEST BEKLİYOR | Eski 740 doğal maçta özel iniş çizilmedi; güncel adayda yeniden doğrula. |
 | M38 | Donuk Mızrakçı | 4 | TEST BEKLİYOR | A11; yanlış temas/atış izi ayrı. |
-| M39 | Büyücü | 4 | TEST BEKLİYOR | [87a23ca](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/87a23ca63cc5a00b9ff52177a3128fb7775d3a42): 54 kaynak vakası; gerçek ikinci isabet efekti açık. |
+| M39 | Büyücü | 4 | TEST BEKLİYOR | [3073641](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3073641b4e4e438305a73338ff8bfa0965b502b5): 740 orta, üç gerçek temas; ayrı ikinci efekt henüz kanıtlanmadı. |
 | M40 | Mavi Büyücü | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M41 | Ateş Büyücüsü | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M42 | Gece Büyücüsü | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M39 Büyücü · 740 orta doğal BOT, TEST BEKLİYOR.** 2026-12-12T06:24:22Z · Ajan 4 [3073641](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3073641b4e4e438305a73338ff8bfa0965b502b5) `dot/phase28-m31-m40-visual`, `qa/v317-full-audit/integration-phase28/m39-seal-receipt/NATIVE-740.md`. Exact bb564, normal 15,05 sn kuyruk, geçerli Büyücü kartı, doğal zafer. Üç aynı büyünün gecikmeli gerçek isabeti ~133 ms, 10 can + 12,3 kalkan, iki kez 19 can; 169 gözlenen ilgili dağıtım, legacy çizici girişi 0. 12 gerçek kompozit kare, mor halka var; ikinci darbeye özel efekt veya çizici kaynağı kesinleşmedi. 800, rakip/diğer koridorlar, gerçek tam emilim açık. Özel Drive 18095734 B, CRC ve sahibiyle sınırlı SHA-256 `7d55509ce037a2b627cd1da6c59277b0af4f25ff5020c0cece61fa962a63fdb3` eş. Oyun kaynak/ortak/canlı değişmedi.
 
 **M46 ve M43 · TEST BEKLİYOR, Ajan 5.** 2026-12-12T06:19:11Z · [66df9a6](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/66df9a6253199fce5ba3624431f19ac6af39b072) `dot/phase28-m41-m50-visual`: `qa/v317-full-audit/phase28-m46-recipient/README.md`, `qa/v317-full-audit/phase28-m46-recipient/check.cjs`. M46 exact f37c kesitinde 216 sentetik vaka; yanlış şişe efekti alıcısı 120→0, izde mekanik eş, düşük seviye hasar kontrollü/simüle, gerçek maç yok. Tam aday HTML ve Drive yok. Ayrı M43 yerel uyum testi: exact `bb5644046840fb34c8e6b80e56da323f2a600efae54ccd616020b8229d93eef9` → `9ae3938651170def15fc214fa08dd09d7f7a988e780e1ec13195cb3698a71de9` +404 B, 3 tekil değişiklik, exact geri dönüş. Yalnız bellek, tam savaş/Drive yok. Ortak oyun değişmedi; kuyruk yok.
 
