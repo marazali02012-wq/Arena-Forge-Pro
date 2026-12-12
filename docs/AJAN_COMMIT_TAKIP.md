@@ -58,7 +58,7 @@
 | M40 | Mavi Büyücü | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M41 | Ateş Büyücüsü | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M42 | Gece Büyücüsü | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M43 | Işık Şifacısı | 5 | TEST BEKLİYOR | [a7b2801](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a7b2801d18fcd905bcfc99fcaf75b840c3bef218): 800 gerçek maçta yanlış dost konumu; aday maçı açık. |
+| M43 | Işık Şifacısı | 5 | TEST BEKLİYOR | [e5ecbaa](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e5ecbaa658adeedcc881fba896cadb2b8168c138): 800 gerçek aday maçında doğru alıcı; 740/diğer yön/koridorlar açık. |
 | M44 | Nekromancı | 5 | TEST BEKLİYOR | Önceki kontrollü makbuz adayı; doğal görsel kabul ayrı. |
 | M45 | Ruh Çağırıcı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M46 | Zehirci | 5 | TEST BEKLİYOR | [66df9a6](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/66df9a6253199fce5ba3624431f19ac6af39b072): 216 sentetik vaka, gerçek şişe isabeti açık. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M43 Işık Şifacısı · 800 yerel aday olumlu, genel TEST BEKLİYOR.** 2026-12-12T06:35:41Z · Ajan 5 [e5ecbaa](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e5ecbaa658adeedcc881fba896cadb2b8168c138) `dot/phase28-m41-m50-visual`, `qa/v317-full-audit/phase28-m43-recipient/NATIVE-SEFER21-800-CANDIDATE.md`. Exact `9ae3938651170def15fc214fa08dd09d7f7a988e780e1ec13195cb3698a71de9` (taban bb564, exact inverse), 800 Sefer21 doğal 50,135 sn mağlubiyet, 11 oyuncu/7 BOT, 0 hata. UID22 56→74,54 HP; yanındaki rakip eski en-yakın seçim adayı iken çizilen frame4 tam gerçek alıcıda; ayrı gerçek cast de hizalı. 45'er native çizim. Önceki stok aynı-takım RED başka doğal maç, katı eş koşullu A/B değil. 740/diğer takım ve koridorlar/çevrim içi açık; ortak ve entegrasyon kuyruğu aynı. Özel Drive 2090838 B, CRC ve sahibiyle sınırlı SHA-256 `c528576048ef75df47140ec6025dd9283715fc73e9f157ed2e29168f752ae13f` eş.
 
 **M30 V2 · TEST BEKLİYOR, doğal maçta A06 sahaya çıkmadı.** 2026-12-12T06:34:14Z · Ajan 3 [1fe48b3](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1fe48b3cea79d095524ccfc3969e152584535266) `dot/phase28-m21-m30-visual`, `qa/v317-full-audit/phase28-m21-m30/STATE.md`. Exact bb564 → `04e20277eb2e6f196c80c1ecf958479ab07e1bf309362f7fbeedcc3c228c72cb`, inverse byte-eş. 740 Sefer101 doğal 61,974 sn mağlubiyet, 15 oyuncu/8 BOT geçerli hamle, 0 hata. Ateş Elementali özgün destede ama oynanmadı. Zemindeki yeni alev/vuruş görüntüsü ölçülmedi, önceki görsel RED kapanmadı. Yerel 212.320 B kanıt SHA-256 `f6bc1387ddf406353a40e360396f5e5d4b9e47cc66689fae6eceb8cc59b48c16`, Drive yok. Canlı/ortak yok, yama kuyruğa girmedi.
 
