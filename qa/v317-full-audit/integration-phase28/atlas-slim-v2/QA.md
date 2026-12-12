@@ -1,0 +1,12 @@
+# A12 sonrası ikinci atlas küçültme — QA (12.12.2026)
+
+Kullanıcı: HTML eskiden yaklaşık 80 MB idi; yenileriyle değiştirilen eski, kullanılmayan atlaslar silinsin. Yeni animasyon eski hareket görselini biriktirmesin. Hedefe erişilene kadar yalnız doğrulanmış, kullanılmayan varlıklar kaldırılır; aktif kaynaklar körlemesine silinmez.
+
+- Arşiv taban HTML: 87.530.444 bayt. A12: 116.054.468 → ilk temizlik 112.803.977 → ikinci temizlik 100.675.838 bayt. İkinci kazanç 12.128.139, toplam 15.378.630 bayt. 80 MB hedefi açık.
+- Exact girdi SHA256 e3c89f1c24aca5f65c858436955117af2a8785202ca4911253ac8c1954922627; çıktı beb7ac2df43939ecc780b8a24790150f1c5ac0b9069452268e2e099b61fc5440.
+- İkinci aşama: A02 eski walk/attack/hurt ve A06/A07 eski batch normal saldırı atlasları çıkarıldı. İki temizlik toplam 27. Aktif A01/A03 hareket sayfaları, A02 idle/death ve A06/A07 mesh fallback, kart/mezar ve diğer varlıklar korundu.
+- 17 yeni PNG atlası kayıpsız WebP: aynı boyutlar, kaynak RGBA bayt eş, alfa dahil. Pillow 12.3.0 ve libwebp 1.6.0. Ters yama exact. Dosya küçültme kaynak piksel çözünürlüğünü düşürmedi.
+- 12 kontrollü tam dokulu Chromium Canvas A/B senaryosu: 1836/1836 motor adımı ve çizim izleri eş; JS/motor hatası yok. 30 örnek canlı/önizleme/ölüm hash'inden 29 eş. A05 canlı raster hash farklı; ilk qa.py katı assert çıkış kodu 1. Sonradan bütün mekanik kayıtlar bağımsız karşılaştırıldı. Ayrı 17 atlasın tarayıcı decode testi native ve 1/4 boyutta alfa farkı sıfır, alfa>=128 renk kanalı farkı en fazla 2/255; çok düşük alfa kenarında yuvarlama farkı daha yüksek olabilir. Kaynak RGBA 17/17 eş. Bu küçük tarayıcı farkıyla yalnız QA adayı. Cihaz, WebGL, PvP, tüm özel yetenekler, soğuk yükleme, boss fallback ve doğal maç tekrar doğrulaması açık.
+- Kullanım: python slim.py A12-clean.html A12-slim.html report.json. Pillow/libwebp sürümleri, girdi/çıktı hash kontrolü. A13 eklenmedi; sonraki A13 için küçültülmüş taban esas.
+- Özel Drive Faz 28 / 04: Atlas_Kucultme_V2_QA.zip, 12.364.373 bayt, SHA256 5cd4d2d9a9946488dc6f7cea727401d91a32174ad1881e06b0c3b327ce2b3b45. Drive metadata eş. Kurucu, rapor, raster kodu, orijinal başarısız assert logu, yeniden doğrulama, izler ve ekranlar pakette.
+- Her yeni minyonda eski hareket atlası kullanım denetimi, kayıpsız WebP tercih, önce/sonra bayt ölçümü, görsel/mekanik regresyon, geri dönüş arşivi oyun dışında. Çalışan ölüm, portre ve gerekli fallback korunur. Üretim HTML, ana dal, ortak entegrasyon, Play/canlı değiştirilmedi.
