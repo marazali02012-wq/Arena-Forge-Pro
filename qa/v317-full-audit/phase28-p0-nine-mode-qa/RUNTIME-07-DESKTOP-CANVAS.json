@@ -1,0 +1,155 @@
+{
+  "notes": [
+    "The archive contains raw rAF timestamps and runner. Browser rAF is callback cadence, not proof of presented FPS.",
+    "Linux Chrome descendant PSS only. The array labeled browser by the runner is all Chrome descendants sampled; process roles not separately verified. No leak conclusion; one sample, reopened during first-hit test without waiting for terminal.",
+    "First observed change in a portal counter, not a claim about first physical hit or exact frame."
+  ],
+  "proof": {
+    "id": "1_MKcNcptk3gzz3DqXJLuUonh283MNU3L",
+    "sha256": "c388eb76b4de8f336c68231ec69411e0c0753bca1497832e4759b7ee29350bed",
+    "rawResultSha256": "637a77213695c7b1a01c8ab672509e60e4dbe32974a676c4d3cdc10de25ca6f3"
+  },
+  "sha256": "79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73",
+  "width": 740,
+  "errors": [],
+  "scope": "Desktop Chromium on localhost, natural campaign first battle segment; not physical Android, FPS guarantee, or GPU benchmark",
+  "viewport": [
+    740,
+    360
+  ],
+  "browserVersion": "142.0.7444.59",
+  "fixture": "Guest, FTUE disabled, 59 available minions unlocked level 20, deterministic seed; actual story and input; no game-time/headless renderer override",
+  "idleBefore": {
+    "memory": {
+      "heap": {
+        "usedSize": 76512416,
+        "totalSize": 109694976,
+        "embedderHeapUsedSize": 36759768,
+        "backingStorageSize": 178345979
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 10802,
+        "jsEventListeners": 738
+      },
+      "chromeProcessTreePssKiB": {
+        "browser": [
+          39184,
+          18122,
+          20613,
+          8781,
+          562996,
+          8720,
+          32433
+        ]
+      }
+    },
+    "raf": {
+      "pageTimeOriginMs": 6548.7,
+      "intervals": 90,
+      "elapsedMs": 1533.3,
+      "medianMs": 16.7,
+      "p95Ms": 16.7,
+      "maxMs": 50,
+      "over33_4ms": 1
+    }
+  },
+  "firstObservedDamage": {
+    "kind": "portal damage",
+    "hp": [
+      [
+        39819,
+        39819
+      ],
+      [
+        39819,
+        38430
+      ]
+    ],
+    "browserNowMs": 19501.80000000447,
+    "rafCount": 553,
+    "dragsAtObservation": 3
+  },
+  "mainCanvas": {
+    "contexts": {
+      "2d": true
+    },
+    "bitmap": [
+      1110,
+      540
+    ],
+    "client": [
+      740,
+      360
+    ]
+  },
+  "battleRaf": {
+    "pageTimeOriginMs": 9948.6,
+    "intervals": 720,
+    "elapsedMs": 12366.1,
+    "medianMs": 16.7,
+    "p95Ms": 16.8,
+    "maxMs": 50.1,
+    "over33_4ms": 2
+  },
+  "battleMemory": {
+    "heap": {
+      "usedSize": 81345168,
+      "totalSize": 106127360,
+      "embedderHeapUsedSize": 25987904,
+      "backingStorageSize": 168240833
+    },
+    "dom": {
+      "documents": 1,
+      "nodes": 8682,
+      "jsEventListeners": 814
+    },
+    "chromeProcessTreePssKiB": {
+      "browser": [
+        41026,
+        18063,
+        20581,
+        8778,
+        668764,
+        8717,
+        34287
+      ]
+    }
+  },
+  "idleReopened": {
+    "memory": {
+      "heap": {
+        "usedSize": 71341568,
+        "totalSize": 131588096,
+        "embedderHeapUsedSize": 28380784,
+        "backingStorageSize": 179585089
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 8352,
+        "jsEventListeners": 681
+      },
+      "chromeProcessTreePssKiB": {
+        "browser": [
+          40586,
+          18086,
+          20568,
+          8777,
+          666607,
+          8716,
+          32338
+        ]
+      }
+    },
+    "raf": {
+      "pageTimeOriginMs": 5012.566,
+      "intervals": 90,
+      "elapsedMs": 1633.234,
+      "medianMs": 16.7,
+      "p95Ms": 33.3,
+      "maxMs": 50,
+      "over33_4ms": 1
+    }
+  },
+  "status": "PASS"
+}

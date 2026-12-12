@@ -1,0 +1,865 @@
+{
+  "scope": "exact same-frame draw order; geometric mask proxy, no runtime shield candidate",
+  "results": {
+    "740-lane0-grave": {
+      "pairs": 25,
+      "paths": {
+        "skin2D/skin2D": 25
+      },
+      "worst_head": [
+        {
+          "tick": 82,
+          "draw": [
+            1,
+            0
+          ],
+          "frontRank": 1,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            0.1176470588235269,
+            -0.38604651162791803
+          ],
+          "headDistance": 7.499267112948374,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.1383219954648526,
+            "shield": 0.4557823129251701,
+            "shield_only": 0.39909297052154197,
+            "head_or_shield": 0.5374149659863946
+          },
+          "shieldAngle": 18,
+          "boundedShieldOnly": {
+            "head": 0.1383219954648526,
+            "shield": 0.36961451247165533,
+            "shield_only": 0.35147392290249435,
+            "head_or_shield": 0.4897959183673469
+          }
+        },
+        {
+          "tick": 81,
+          "draw": [
+            1,
+            0
+          ],
+          "frontRank": 1,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            0,
+            -0.6930232558139591
+          ],
+          "headDistance": 7.896650842687637,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.10430839002267574,
+            "shield": 0.1383219954648526,
+            "shield_only": 0.1383219954648526,
+            "head_or_shield": 0.24263038548752835
+          },
+          "shieldAngle": 18,
+          "boundedShieldOnly": {
+            "head": 0.10430839002267574,
+            "shield": 0.07029478458049887,
+            "shield_only": 0.07029478458049887,
+            "head_or_shield": 0.1746031746031746
+          }
+        },
+        {
+          "tick": 83,
+          "draw": [
+            1,
+            0
+          ],
+          "frontRank": 1,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            0.2352941176470538,
+            -0.07906976744187699
+          ],
+          "headDistance": 8.998654786822792,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.034013605442176874,
+            "shield": 0.24263038548752835,
+            "shield_only": 0.24036281179138322,
+            "head_or_shield": 0.2743764172335601
+          },
+          "shieldAngle": 18,
+          "boundedShieldOnly": {
+            "head": 0.034013605442176874,
+            "shield": 0.23129251700680273,
+            "shield_only": 0.23129251700680273,
+            "head_or_shield": 0.2653061224489796
+          }
+        },
+        {
+          "tick": 76,
+          "draw": [
+            1,
+            0
+          ],
+          "frontRank": 1,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            -0.15950039597711382,
+            -0.9603333333333324
+          ],
+          "headDistance": 12.880830842417527,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          }
+        },
+        {
+          "tick": 77,
+          "draw": [
+            1,
+            0
+          ],
+          "frontRank": 1,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            -1,
+            -0.826999999999999
+          ],
+          "headDistance": 10.185355943848501,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          }
+        },
+        {
+          "tick": 78,
+          "draw": [
+            1,
+            0
+          ],
+          "frontRank": 1,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            -0.6930232558139591,
+            -0.6936666666666657
+          ],
+          "headDistance": 11.607836733054352,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          }
+        },
+        {
+          "tick": 79,
+          "draw": [
+            1,
+            0
+          ],
+          "frontRank": 1,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            -0.38604651162791803,
+            -0.5603333333333322
+          ],
+          "headDistance": 12.810189263451855,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          }
+        }
+      ],
+      "best_shield_only_gain": [
+        {
+          "tick": 81,
+          "draw": [
+            1,
+            0
+          ],
+          "frontRank": 1,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            0,
+            -0.6930232558139591
+          ],
+          "headDistance": 7.896650842687637,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.10430839002267574,
+            "shield": 0.1383219954648526,
+            "shield_only": 0.1383219954648526,
+            "head_or_shield": 0.24263038548752835
+          },
+          "shieldAngle": 18,
+          "boundedShieldOnly": {
+            "head": 0.10430839002267574,
+            "shield": 0.07029478458049887,
+            "shield_only": 0.07029478458049887,
+            "head_or_shield": 0.1746031746031746
+          }
+        },
+        {
+          "tick": 82,
+          "draw": [
+            1,
+            0
+          ],
+          "frontRank": 1,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            0.1176470588235269,
+            -0.38604651162791803
+          ],
+          "headDistance": 7.499267112948374,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.1383219954648526,
+            "shield": 0.4557823129251701,
+            "shield_only": 0.39909297052154197,
+            "head_or_shield": 0.5374149659863946
+          },
+          "shieldAngle": 18,
+          "boundedShieldOnly": {
+            "head": 0.1383219954648526,
+            "shield": 0.36961451247165533,
+            "shield_only": 0.35147392290249435,
+            "head_or_shield": 0.4897959183673469
+          }
+        },
+        {
+          "tick": 83,
+          "draw": [
+            1,
+            0
+          ],
+          "frontRank": 1,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            0.2352941176470538,
+            -0.07906976744187699
+          ],
+          "headDistance": 8.998654786822792,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.034013605442176874,
+            "shield": 0.24263038548752835,
+            "shield_only": 0.24036281179138322,
+            "head_or_shield": 0.2743764172335601
+          },
+          "shieldAngle": 18,
+          "boundedShieldOnly": {
+            "head": 0.034013605442176874,
+            "shield": 0.23129251700680273,
+            "shield_only": 0.23129251700680273,
+            "head_or_shield": 0.2653061224489796
+          }
+        },
+        {
+          "tick": 76,
+          "draw": [
+            1,
+            0
+          ],
+          "frontRank": 1,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            -0.15950039597711382,
+            -0.9603333333333324
+          ],
+          "headDistance": 12.880830842417527,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          }
+        },
+        {
+          "tick": 77,
+          "draw": [
+            1,
+            0
+          ],
+          "frontRank": 1,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            -1,
+            -0.826999999999999
+          ],
+          "headDistance": 10.185355943848501,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          }
+        }
+      ]
+    },
+    "800-lane2-special": {
+      "pairs": 42,
+      "paths": {
+        "skin2D/skin2D": 42
+      },
+      "worst_head": [
+        {
+          "tick": 90,
+          "draw": [
+            2,
+            3
+          ],
+          "frontRank": 3,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            -0.6930232558139591,
+            -1
+          ],
+          "headDistance": 4.890162902520681,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.4489795918367347,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.4489795918367347
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.4489795918367347,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.4489795918367347
+          }
+        },
+        {
+          "tick": 97,
+          "draw": [
+            2,
+            3
+          ],
+          "frontRank": 3,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            0.4705882352941076,
+            0.08
+          ],
+          "headDistance": 4.826616255931137,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.4489795918367347,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.4489795918367347
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.4489795918367347,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.4489795918367347
+          }
+        },
+        {
+          "tick": 91,
+          "draw": [
+            2,
+            3
+          ],
+          "frontRank": 3,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            -0.38604651162791803,
+            -0.84666666666667
+          ],
+          "headDistance": 4.903497774996718,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.4421768707482993,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.4421768707482993
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.4421768707482993,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.4421768707482993
+          }
+        },
+        {
+          "tick": 92,
+          "draw": [
+            2,
+            3
+          ],
+          "frontRank": 3,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            -0.07906976744187699,
+            -0.6933333333333401
+          ],
+          "headDistance": 5.295956970774391,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.40589569160997735,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.40589569160997735
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.40589569160997735,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.40589569160997735
+          }
+        },
+        {
+          "tick": 98,
+          "draw": [
+            2,
+            3
+          ],
+          "frontRank": 3,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            0.5882352941176345,
+            0.15304347826086787
+          ],
+          "headDistance": 6.267153600018341,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.30839002267573695,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.30839002267573695
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.30839002267573695,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.30839002267573695
+          }
+        },
+        {
+          "tick": 96,
+          "draw": [
+            2,
+            3
+          ],
+          "frontRank": 3,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            0.3529411764705807,
+            -0.08000000000002039
+          ],
+          "headDistance": 6.286047872996054,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.30385487528344673,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.30385487528344673
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.30385487528344673,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.30385487528344673
+          }
+        },
+        {
+          "tick": 99,
+          "draw": [
+            2,
+            3
+          ],
+          "frontRank": 3,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            0.7058823529411614,
+            0.22608695652173572
+          ],
+          "headDistance": 7.279978568763865,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.21315192743764172,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.21315192743764172
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.21315192743764172,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.21315192743764172
+          }
+        }
+      ],
+      "best_shield_only_gain": [
+        {
+          "tick": 70,
+          "draw": [
+            2,
+            3
+          ],
+          "frontRank": 3,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            -0.84666666666667,
+            -0.16774968744161706
+          ],
+          "headDistance": 18.044340944225226,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          }
+        },
+        {
+          "tick": 71,
+          "draw": [
+            2,
+            3
+          ],
+          "frontRank": 3,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            -0.6933333333333401,
+            -1
+          ],
+          "headDistance": 15.268920754737584,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          }
+        },
+        {
+          "tick": 72,
+          "draw": [
+            2,
+            3
+          ],
+          "frontRank": 3,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            -0.5400000000000102,
+            -0.6930232558139591
+          ],
+          "headDistance": 17.25089184998683,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          }
+        },
+        {
+          "tick": 73,
+          "draw": [
+            2,
+            3
+          ],
+          "frontRank": 3,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            -0.38666666666668026,
+            -0.38604651162791803
+          ],
+          "headDistance": 18.203782835186555,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          }
+        },
+        {
+          "tick": 74,
+          "draw": [
+            2,
+            3
+          ],
+          "frontRank": 3,
+          "mode": "2d",
+          "rendered": [
+            "skin2D",
+            "skin2D"
+          ],
+          "tau": [
+            -0.23333333333335038,
+            -0.07906976744187699
+          ],
+          "headDistance": 14.653624582836297,
+          "shieldGrip": [
+            0.0,
+            0.0
+          ],
+          "base": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          },
+          "shieldAngle": 0,
+          "boundedShieldOnly": {
+            "head": 0.0,
+            "shield": 0.0,
+            "shield_only": 0.0,
+            "head_or_shield": 0.0
+          }
+        }
+      ]
+    }
+  }
+}

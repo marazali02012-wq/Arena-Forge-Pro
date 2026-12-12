@@ -1,0 +1,596 @@
+{
+  "purpose": "Pinned cross-agent QA file collection only; no source patches activated or histories falsely marked merged",
+  "base": "5c4fc2c48149354f3ed422ecd28ed96e095479a1",
+  "shared": "0a96060e5b0e71154d6b59b8fd9bb3dffce12a8b",
+  "sources": [
+    {
+      "branch": "dot/phase28-p0-online",
+      "sha": "fdf7d81f4407144f3832fbeaf27ac044717c591e",
+      "ahead": 12,
+      "behind": 263,
+      "merge_base": "6337026eb12f6d9a9464bce14c4f6d1e4b1bbc28",
+      "changed": 12
+    },
+    {
+      "branch": "dot/phase28-p0-nine-mode-qa",
+      "sha": "13e8ad627af6132ec3199097518ede26ce603ffd",
+      "ahead": 12,
+      "behind": 263,
+      "merge_base": "6337026eb12f6d9a9464bce14c4f6d1e4b1bbc28",
+      "changed": 39
+    },
+    {
+      "branch": "dot/phase28-ui-followup-merge",
+      "sha": "128431165b4946c68e73b76165e1d6d3981fda77",
+      "ahead": 3,
+      "behind": 279,
+      "merge_base": "0a96060e5b0e71154d6b59b8fd9bb3dffce12a8b",
+      "changed": 30
+    },
+    {
+      "branch": "dot/phase28-combat",
+      "sha": "dedb76b4d6e097f44e61a7605c6f955ad4e5c954",
+      "ahead": 7,
+      "behind": 279,
+      "merge_base": "0a96060e5b0e71154d6b59b8fd9bb3dffce12a8b",
+      "changed": 12
+    },
+    {
+      "branch": "dot/phase28-systems",
+      "sha": "c83d15551407ba21dbe2e71b6feed1c15160e813",
+      "ahead": 5,
+      "behind": 279,
+      "merge_base": "0a96060e5b0e71154d6b59b8fd9bb3dffce12a8b",
+      "changed": 25
+    },
+    {
+      "branch": "sol/v317-62-a03-art",
+      "sha": "63b974f9b6419be31c986876fac291cb419cdf6a",
+      "ahead": 1,
+      "behind": 366,
+      "merge_base": "92fe53a91281e94d1d0863ad405d27ba1f01f978",
+      "changed": 4
+    },
+    {
+      "branch": "sol/v317-62-a03-motion",
+      "sha": "14d99fe6641ad57d2e725a537be7b66215f5dbb2",
+      "ahead": 3,
+      "behind": 365,
+      "merge_base": "f881ce0fc1d36981524005016a6b61a0a22de2cb",
+      "changed": 4
+    }
+  ],
+  "imports": [
+    {
+      "path": "qa/v317-full-audit/phase28-p0-online/P0-2V2-SINIR.md",
+      "sha": "a1079345d4b5be68a90de7fe05296fd620a0dcc9"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-online/P0-BAGLANTI-SURE-SONU.md",
+      "sha": "7a99fff9bc39dd0e24a29e1c24b1626f5f6e6069"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-online/P0-BERABERLIK-SONUC.md",
+      "sha": "34c0f032e589b97c4efceb38b161a5033b018651"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-online/P0-BOT-SONUC.md",
+      "sha": "b52712a30e5c12e3756fae701bc71c9613718037"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-online/P0-KUPA-SONUC.md",
+      "sha": "97a81ce58a9d417cb437e307ed7b7b00dd0190d2"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-online/P0-SANCAK-SONUC.md",
+      "sha": "a7f8fedea86fe0ea25e928d1956e3756919b057c"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-online/verify_arena_p0.py",
+      "sha": "dcfc17eea0e96debf5a69a1d5ab49f97ad865752"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-online/verify_bot_p0.py",
+      "sha": "d1f8a4673a6c6ca61a7990cb4b978a3a71eb2b55"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-online/verify_colossus_compat.py",
+      "sha": "7d314d282287e04b9756ad2986fbfc1617e5ef14"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-online/verify_draw_p0.py",
+      "sha": "ab33042c22583a9c9933d5481e2a3baacf046f8a"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-online/verify_grace_p0.py",
+      "sha": "bf89cdf6d9c38d879157429a5eb2ff9eb82fd006"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-online/verify_sancak_p0.py",
+      "sha": "7c37f53f0484f5e9b0cbfb75f4c71372a362f7e0"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/MATRIX.md",
+      "sha": "3a3fb7a4ccac6de64bac6657f931d7ea6167ee88"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/README-02.md",
+      "sha": "f98f09b755f0bfa1b60c9f9af53ec31cf2c6d117"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/README-03.md",
+      "sha": "10a50157204b224026ce16f071388c76cc25c34b"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/README-04.md",
+      "sha": "1f4d57e4e1ccde58fd66acb2fa06431e97a67a77"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/README-05.md",
+      "sha": "bb13f8fe538856c1818a375420db186e85c594b0"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/README.md",
+      "sha": "64512bbae9c8019ed058ab48b9ab3dd1dc3214ef"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-02.json",
+      "sha": "b34cd3bc0860af36cd5ad2926f49e6a93c7811d9"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-03.json",
+      "sha": "c3609a1796821dc2267c4166fe12d5fdf5355a1e"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-04.json",
+      "sha": "e27f7edbffe5242576a81e23af406d5ae9fa87ee"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-05.json",
+      "sha": "f0f15a854f237919669f26530fdc88e9d64ff8a1"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-06-DARK-WIN.json",
+      "sha": "7db4e858c7952bb292b8b662e40b60d8c13ac49f"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-07-DESKTOP-CANVAS.json",
+      "sha": "37413b828a3abb956ae21b8b2138b0f36e16947f"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-08-SOLO-KOLOSUS.json",
+      "sha": "875bd27efd11b072531e5cbd87ef682ba8f5422c"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-09-ECHO-740.json",
+      "sha": "63a94e739894a4568fb51dc346a8dc787773af17"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-10-CANVAS-RETENTION.json",
+      "sha": "8a0c95360531853a49be18bde95216e0333cf23c"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-11-FIXED-STAGE-IDLE.json",
+      "sha": "21b6078bcec35e798ebf7d6d4c9f4cdb4d6cb10e"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME-12-GOLGE-WEEKLY.json",
+      "sha": "4d1d65e8eb0a5d7a1d160d3821264cbb06c62d60"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/RUNTIME.json",
+      "sha": "0b50b0b8115dc86c4ef3c4e614a837b2a996e9c6"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/apply_profile_epoch.py",
+      "sha": "3474fe33a3fb089233a3e2011b8c9837cc33e498"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/compose.py",
+      "sha": "ea2e3c3d1695ef83a44834fef4418b1e63981537"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/manifest.json",
+      "sha": "607e66ab0eeb8f54548ebe7aa6c3c3db96f9c7e7"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/merge_season.py",
+      "sha": "6f783454106147faf124104b855c4e9a61d659d2"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/merge_sky.py",
+      "sha": "34e8a0dc2203516b3e4f8dd67693a0ef7f865b2c"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/merge_trophy.py",
+      "sha": "6200c362bf0f6833fa4954dc88036539eaf080af"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/merge_verified.py",
+      "sha": "35543e80347a184853d99c309d8fe6895fb1993d"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/prior_compose.py",
+      "sha": "5bfb7732fda1a0f0e91512c1cdd2302d626906a7"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/checkpoint.py",
+      "sha": "9664ec92861429180fbee1a5c93e12b9f9d7e4e8"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/colossus.py",
+      "sha": "69659dafc242fe3a8ea9e56785f7a4b65099b9f2"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/dark.py",
+      "sha": "85246471187c523f7d1ed0746ecdfe453aa035c9"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/echo-full.py",
+      "sha": "2c816ac5d2d93ead84ca5e2c7f9e9ff1236c01fe"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/echo.py",
+      "sha": "192428a9c61863fd85bb774284e46d13f61aeff3"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/secret.py",
+      "sha": "075d32f965ab719bfb4c5e5f7b4c3c90e86e2e65"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/sefer-740.py",
+      "sha": "2b41430344ec4adf6f2a4bd42b1ee27a3f7e945a"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/sefer-800.py",
+      "sha": "6f6f1f5b07744d5e3293f2983893bb4266cac529"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/sky.py",
+      "sha": "44b0de526ff91a438cb83027e54b53eec3b1f148"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/smoke/tower.py",
+      "sha": "fa1b5ea6c13589e0cf607fd06dccff9167e3a4f8"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/social_session.py",
+      "sha": "e5228cb2d93073ab9409a80503cd8e2b4f672cb2"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/state_epoch.py",
+      "sha": "8fef43ebc9c5ac9249b145dae4f1ea401d87e8a5"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-p0-nine-mode-qa/state_order.py",
+      "sha": "b20ce016dcffca76f2753e0d76be9879eaee7892"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/README.md",
+      "sha": "df5172821bb6eaafac75013138e40531a1fc9e23"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/RUNTIME.json",
+      "sha": "d8e095f93a11b1314e8e18d24e68c9f915585b4d"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/accept.py",
+      "sha": "51a0226085d14e41a93a407e451c576a973f9e04"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/check-tween.cjs",
+      "sha": "819483960b0ca0bfbeb4092e9f3b5ef9a09de22a"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/compose.py",
+      "sha": "2aba9d1e4f0501105da5faf87fff39560f8b6fc1"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/manifest.json",
+      "sha": "50acecb413ef7d617df2e1453ec29f9acfb58767"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/prior_compose.py",
+      "sha": "5bfb7732fda1a0f0e91512c1cdd2302d626906a7"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/run-smoke.sh",
+      "sha": "8cac140cead87d31ee75f3956f3fe6137ff0d682"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/runtime_stream.py",
+      "sha": "9e9c8188b68ea16c6cb2f6a05dc0e8edc8c7a1b7"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/season_patch.py",
+      "sha": "53254d3da0bb7244f809d6adbf58b2d358f70ea4"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/sky_patch.py",
+      "sha": "6d98e965b5b1d6a4b7991f77eac4ef32d1c65758"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/smoke/echo.py",
+      "sha": "49c1c2b798c3986287f0d24216a44921ff1135c2"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/smoke/season.py",
+      "sha": "2a7b458b651898ee8516c9077e43b596639ba65b"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/smoke/sefer-740-settled.py",
+      "sha": "2a0f5eb5d8f72e1fc6df643b06771dd423c1a70e"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/smoke/sefer-740.py",
+      "sha": "37d649aaad2861bf68e8451e7961abb391a741e8"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/smoke/sefer-800.py",
+      "sha": "77ef9bc1b567731d2c5b65516f14967ca57718d6"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/smoke/sky.py",
+      "sha": "dc2a417aea0a3a9c7ecc8c0d253f9efd85d9535d"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/smoke/trophy.py",
+      "sha": "0b0b65b4b60f214f66c087ba5067495a4395303a"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/test_compose.py",
+      "sha": "5fee2ed8911e31735b55039e2dce05f809e7e1b9"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-ui-followup/trophy_patch.py",
+      "sha": "e3ca67d14876e523494ca1217d645c8301d5def8"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-verified-merge/README.md",
+      "sha": "bae3502fb945096598216a7ce88cd3b8f3629663"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-verified-merge/RUNTIME.json",
+      "sha": "39e95e70fa5aad95720e56b0a51e2d858f21290a"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-verified-merge/RUNTIME.md",
+      "sha": "406c0dcdc8a62d9bc9df83565ed39baa3068582c"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-verified-merge/compose.py",
+      "sha": "5bfb7732fda1a0f0e91512c1cdd2302d626906a7"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-verified-merge/result.json",
+      "sha": "4416fa48901355ba6f16847df661c6726d53761c"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-verified-merge/summarize-runtime.py",
+      "sha": "82ba46f76dd37c5dcbe58503218bf7591f7e3d72"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-verified-merge/test_compose.py",
+      "sha": "fc8f32894028f25d41dab20dcc615ebd22564c04"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-verified-merge/verify-echo-stream.py",
+      "sha": "a351c611421ea62c0132cfbbb557269f3b7d9ab6"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-verified-merge/verify-sefer-740-stream.py",
+      "sha": "8dc1abd41df20b61bf45b0f53fa6452ba2d3a0ad"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-verified-merge/verify-sefer-800-stream.py",
+      "sha": "cf5e7548ab889146ac5adfd117af6fde806bdff2"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-combat/README.md",
+      "sha": "bd90fecac1aa9bb00274e8d74eb1aca7f292ec7c"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-combat/g02-m01-stable-slot.py",
+      "sha": "b07bdde8746757bf5995478fdde2700e5c97fe29"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-combat/g05-g07-stocks.py",
+      "sha": "583600fdfccbab7c092f0f23cd06661480ddd8cb"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-combat/g08-stock-mutation.cjs",
+      "sha": "b842f2a7dd24a4457747e26cb22760e4c32e0072"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-combat/m04-launch-forward.cjs",
+      "sha": "7a92836c97f296b1fc3b8f36d8252e88bc552af3"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-combat/m16-son-kemik-cue.py",
+      "sha": "1b7e04e8affdb708205572bdbec3b7cc2c8038a1"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-combat/m20-ember-fixed-world.py",
+      "sha": "c844c2b332c6c3c8078c99240c27e36da9e27cd1"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-combat/m21-shield-grant-fx.py",
+      "sha": "4c8be01923e118f0b768f9ce9c9b20e3f65d3d66"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-combat/p0-middle-slot.cjs",
+      "sha": "2381b7a62188331e79f0b84eca47692ff69b3017"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-combat/probe.js",
+      "sha": "90433a344de4eebbe95c2526c9e990fac3291fc9"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-combat/run.py",
+      "sha": "afaaa57403b28cfc86748c98a4b5401eb122cd90"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-combat/source-gate.py",
+      "sha": "48bf1ca37247ec89e8754146a717fc1c9ab315b2"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/README.md",
+      "sha": "361b7f3c8d6c9f5dd01eaf7ef17bc38c5bb51b28"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/apply.py",
+      "sha": "0e7078d7bb04308e05c4ba72f98f0f575ea4a479"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/m07-tunnel-render-guard.py",
+      "sha": "355e38f7dca563163c4d63703c4e230eb08c9ace"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/m10-duel-mark-render-receipt.py",
+      "sha": "de799a66db86b8f2eda7b91df13a723386a66f3a"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/run-pair.sh",
+      "sha": "93a3d815e3e15c15e708797ebc85ccb1947d2982"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/season-expired/README.md",
+      "sha": "f5d8e1689a68a83a1937a691a858d1c045a8ded6"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/season-expired/apply.py",
+      "sha": "53254d3da0bb7244f809d6adbf58b2d358f70ea4"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/season-expired/summary.json",
+      "sha": "f2271d69bb90fd1eca064ce327b2a4696f1001fa"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/season-expired/verify-native.py",
+      "sha": "5882665185eadc99211a4faab4b1feeb7a4e0f04"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/season-expired/verify.py",
+      "sha": "89bba6a18b70986ed4ec28fe5257524b8635ac2a"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/summarize.py",
+      "sha": "85dc34462c3cc79921aba44ce4cc3fff40d9e3af"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/summary-740.json",
+      "sha": "8bbe8429d094d685bc7f0fadac7f495b41a3889b"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/summary-800.json",
+      "sha": "f8a8d4ffdd8b3855686434e33000e3aac2210d93"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/trophy-receipt/README.md",
+      "sha": "c9934bcb799db8083e847c87217ad44e829a41bb"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/trophy-receipt/apply.py",
+      "sha": "e3ca67d14876e523494ca1217d645c8301d5def8"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/trophy-receipt/pair.json",
+      "sha": "13a7ff89f83ce1826d67796a0ed9ce1ba2df8c14"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/trophy-receipt/summary.json",
+      "sha": "3843c567651380e39e908e20191698c659995d8b"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/trophy-receipt/verify-native.py",
+      "sha": "7ffb25b482371f99f45e738c95d4a64437a3206b"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/trophy-receipt/verify.cjs",
+      "sha": "a6c48693e218933b2f76fa9197bcd2880790f80f"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/trophy-receipt/verify.py",
+      "sha": "779afa37f5af9b848ce29ca0151da9d71b7d000c"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/verify-native-800-observed.py",
+      "sha": "5fe743b33156f3a3c44c0a5d41c0170a3ebac16c"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/verify-native.py",
+      "sha": "df86ee924765d3d60064a42e07cf542b4038e1b5"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/verify-rollover.cjs",
+      "sha": "ec20d719c3186bc5eecbd5802009826ba08b755b"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/verify-source.py",
+      "sha": "c506db17c5dd281e09674bd62d3dd9796b41e186"
+    },
+    {
+      "path": "qa/v317-full-audit/phase28-systems/verify-weekly-ach.cjs",
+      "sha": "7d9a46fe4a0cc353521764c90a116ada98a8a10a"
+    }
+  ],
+  "blocked": [
+    {
+      "branch": "sol/v317-62-a03-art",
+      "path": "qa/v317-full-audit/a03-earth/RAPOR.md",
+      "reason": "non-addition or outside QA",
+      "status": "modified"
+    },
+    {
+      "branch": "sol/v317-62-a03-art",
+      "path": "qa/v317-full-audit/a03-earth/verify.py",
+      "reason": "non-addition or outside QA",
+      "status": "modified"
+    },
+    {
+      "branch": "sol/v317-62-a03-motion",
+      "path": "qa/v317-full-audit/a03-earth/RAPOR.md",
+      "reason": "non-addition or outside QA",
+      "status": "modified"
+    },
+    {
+      "branch": "sol/v317-62-a03-motion",
+      "path": "qa/v317-full-audit/a03-earth/verify.py",
+      "reason": "non-addition or outside QA",
+      "status": "modified"
+    },
+    {
+      "path": "qa/v317-full-audit/a03-earth/art.js",
+      "reason": "different source blobs",
+      "versions": [
+        {
+          "branch": "sol/v317-62-a03-art",
+          "sha": "0847c11678b31eec356a891c04601854e77845e1",
+          "mode": "100644"
+        },
+        {
+          "branch": "sol/v317-62-a03-motion",
+          "sha": "83e5484f94d89e92bd0301c06318bf012e583d5f",
+          "mode": "100644"
+        }
+      ]
+    },
+    {
+      "path": "qa/v317-full-audit/a03-earth/build_art.py",
+      "reason": "different source blobs",
+      "versions": [
+        {
+          "branch": "sol/v317-62-a03-art",
+          "sha": "c0a2294d56fd20fd53578d36b7aed2a27c621026",
+          "mode": "100644"
+        },
+        {
+          "branch": "sol/v317-62-a03-motion",
+          "sha": "ead28e10cd0e3ca8d465d1a0c132623bd8719826",
+          "mode": "100644"
+        }
+      ]
+    }
+  ],
+  "policy": "Preserve current A13 and V3 slim candidate. Rebase actual patches on exact current HTML separately, reject duplicate anchors and re-test each feature. No main/live writes."
+}

@@ -1,0 +1,50 @@
+{
+  "stock": {
+    "sha256": "d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b",
+    "variant": "red",
+    "scope": "Source VM exact settlement and rdClaim, stub local storage/render callback; no browser",
+    "locked": "✗ Kilitli: 1 kupa daha gerekiyor. Hiçbir ödül eklenmedi.",
+    "single": {
+      "text": "✓ KEHRİBAR ŞÖVALYE alındı · +75 kredi hesaba eklendi · kaydedildi",
+      "deltaCredits": 75,
+      "deltaShards": {
+        "afn_kehribar_sovalye": 3
+      }
+    },
+    "batch": {
+      "text": "✓ KEHRİBAR ŞÖVALYE alındı · +325 kredi hesaba eklendi · birlikte işlenen ödül: 3 · kaydedildi",
+      "deltaCredits": 325,
+      "deltaShards": {
+        "afn_kehribar_sovalye": 3,
+        "af37_golge_avcisi": 3
+      }
+    },
+    "alreadyClaimed": "✗ Bu ödül daha önce alındı; ikinci kez alınamaz.",
+    "belowView": "claimed",
+    "failedSave": "✗ Ödül alınamadı; hiçbir kaynak eklenmedi."
+  },
+  "candidate": {
+    "sha256": "e36719358c941e88cff81fcc935f99c752b7fad71a3edf01f7f99858ea2edf90",
+    "variant": "green",
+    "scope": "Source VM exact settlement and rdClaim, stub local storage/render callback; no browser",
+    "locked": "✗ Kilitli: 1 kupa daha gerekiyor. Hiçbir ödül eklenmedi.",
+    "single": {
+      "text": "✓ Kupa Yolu ödülü alındı · +75 kredi hesaba eklendi · Kehribar Şövalye +3 geliştirme parçası · kaydedildi",
+      "deltaCredits": 75,
+      "deltaShards": {
+        "afn_kehribar_sovalye": 3
+      }
+    },
+    "batch": {
+      "text": "✓ Kupa Yolu ödülü alındı · +325 kredi hesaba eklendi · Kehribar Şövalye +3 geliştirme parçası · Gölge Avcı +3 geliştirme parçası · birlikte işlenen ödül: 3 · kaydedildi",
+      "deltaCredits": 325,
+      "deltaShards": {
+        "afn_kehribar_sovalye": 3,
+        "af37_golge_avcisi": 3
+      }
+    },
+    "alreadyClaimed": "✗ Bu ödül daha önce alındı; ikinci kez alınamaz.",
+    "belowView": "claimed",
+    "failedSave": "✗ Ödül alınamadı; hiçbir kaynak eklenmedi."
+  }
+}

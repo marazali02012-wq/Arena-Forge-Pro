@@ -1,0 +1,132 @@
+[
+  {
+    "width": 740,
+    "variant": "red",
+    "status": "PASS",
+    "initial_actions": [
+      [
+        "seasonEv:goal|w1a",
+        "battle",
+        "battle"
+      ],
+      [
+        "seasonEv:goal|w2a",
+        "battle"
+      ],
+      [
+        "battle",
+        "battle",
+        "battle",
+        "battle"
+      ],
+      []
+    ],
+    "page_errors": [],
+    "credit_delta": 350,
+    "chest_delta": 1,
+    "pts_delta": 400,
+    "storage_equal": true,
+    "reload_equal": true,
+    "new_claims": [
+      "w1a",
+      "w2a",
+      "w2x"
+    ]
+  },
+  {
+    "width": 740,
+    "variant": "green",
+    "status": "PASS",
+    "initial_actions": [
+      [
+        "seasonEv:goal|w1a"
+      ],
+      [
+        "seasonEv:goal|w2a"
+      ],
+      [
+        "battle",
+        "battle",
+        "battle",
+        "battle"
+      ],
+      []
+    ],
+    "page_errors": [],
+    "credit_delta": 350,
+    "chest_delta": 1,
+    "pts_delta": 400,
+    "storage_equal": true,
+    "reload_equal": true,
+    "new_claims": [
+      "w1a",
+      "w2a",
+      "w2x"
+    ]
+  },
+  {
+    "width": 800,
+    "variant": "red",
+    "status": "PASS",
+    "initial_actions": [
+      [
+        "seasonEv:goal|w1a",
+        "battle",
+        "battle"
+      ],
+      [
+        "seasonEv:goal|w2a",
+        "battle"
+      ],
+      [
+        "battle",
+        "battle",
+        "battle",
+        "battle"
+      ],
+      []
+    ],
+    "page_errors": [],
+    "credit_delta": 350,
+    "chest_delta": 1,
+    "pts_delta": 400,
+    "storage_equal": true,
+    "reload_equal": true,
+    "new_claims": [
+      "w1a",
+      "w2a",
+      "w2x"
+    ]
+  },
+  {
+    "width": 800,
+    "variant": "green",
+    "status": "PASS",
+    "initial_actions": [
+      [
+        "seasonEv:goal|w1a"
+      ],
+      [
+        "seasonEv:goal|w2a"
+      ],
+      [
+        "battle",
+        "battle",
+        "battle",
+        "battle"
+      ],
+      []
+    ],
+    "page_errors": [],
+    "credit_delta": 350,
+    "chest_delta": 1,
+    "pts_delta": 400,
+    "storage_equal": true,
+    "reload_equal": true,
+    "new_claims": [
+      "w1a",
+      "w2a",
+      "w2x"
+    ]
+  }
+]

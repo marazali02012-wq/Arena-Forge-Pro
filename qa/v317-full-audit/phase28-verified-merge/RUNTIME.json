@@ -1,0 +1,520 @@
+{
+  "combined_sha256": "dc9d0b224eb436cb062794b463ead9ab18cde58fd3bb3b8871e84929d0422d2b",
+  "echo": {
+    "base_sha256": "d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b",
+    "candidate_sha256": "dc9d0b224eb436cb062794b463ead9ab18cde58fd3bb3b8871e84929d0422d2b",
+    "comparisons": [
+      {
+        "width": 740,
+        "stock-modern": {
+          "viewport": [
+            740,
+            360
+          ],
+          "rect": [
+            0,
+            0,
+            740,
+            360
+          ],
+          "button": [
+            286.5625,
+            184.5,
+            93.3125,
+            44
+          ],
+          "corners": 4,
+          "buttonHit": true,
+          "title": "1. DALGA TEMİZLENDİ",
+          "sha256": "354d71206fd2c10fe00e501856866a8c1fecbd64240e701735b5090d7d3ab033"
+        },
+        "candidate-modern": {
+          "viewport": [
+            740,
+            360
+          ],
+          "rect": [
+            0,
+            0,
+            740,
+            360
+          ],
+          "button": [
+            286.5625,
+            184.5,
+            93.3125,
+            44
+          ],
+          "corners": 4,
+          "buttonHit": true,
+          "title": "1. DALGA TEMİZLENDİ",
+          "sha256": "354d71206fd2c10fe00e501856866a8c1fecbd64240e701735b5090d7d3ab033"
+        },
+        "stock-no-inset": {
+          "viewport": [
+            740,
+            360
+          ],
+          "rect": [
+            0,
+            0,
+            724,
+            141
+          ],
+          "button": [
+            278.5625,
+            75,
+            93.3125,
+            44
+          ],
+          "corners": 1,
+          "buttonHit": true,
+          "title": "1. DALGA TEMİZLENDİ",
+          "sha256": "9ed77a41eeac4b694d54165db85d3fe80371974070d3b15d8c03ed1746673160"
+        },
+        "candidate-no-inset": {
+          "viewport": [
+            740,
+            360
+          ],
+          "rect": [
+            0,
+            0,
+            740,
+            360
+          ],
+          "button": [
+            286.5625,
+            184.5,
+            93.3125,
+            44
+          ],
+          "corners": 4,
+          "buttonHit": true,
+          "title": "1. DALGA TEMİZLENDİ",
+          "sha256": "354d71206fd2c10fe00e501856866a8c1fecbd64240e701735b5090d7d3ab033"
+        }
+      },
+      {
+        "width": 800,
+        "stock-modern": {
+          "viewport": [
+            800,
+            360
+          ],
+          "rect": [
+            0,
+            0,
+            800,
+            360
+          ],
+          "button": [
+            316.5625,
+            184.5,
+            93.3125,
+            44
+          ],
+          "corners": 4,
+          "buttonHit": true,
+          "title": "1. DALGA TEMİZLENDİ",
+          "sha256": "64e4d0b02edaa9175fa60acf21f75fa5566083302eb8f61ee767a6160fd6e5e8"
+        },
+        "candidate-modern": {
+          "viewport": [
+            800,
+            360
+          ],
+          "rect": [
+            0,
+            0,
+            800,
+            360
+          ],
+          "button": [
+            316.5625,
+            184.5,
+            93.3125,
+            44
+          ],
+          "corners": 4,
+          "buttonHit": true,
+          "title": "1. DALGA TEMİZLENDİ",
+          "sha256": "64e4d0b02edaa9175fa60acf21f75fa5566083302eb8f61ee767a6160fd6e5e8"
+        },
+        "stock-no-inset": {
+          "viewport": [
+            800,
+            360
+          ],
+          "rect": [
+            0,
+            0,
+            724,
+            141
+          ],
+          "button": [
+            278.5625,
+            75,
+            93.3125,
+            44
+          ],
+          "corners": 1,
+          "buttonHit": true,
+          "title": "1. DALGA TEMİZLENDİ",
+          "sha256": "c4c96834653236a49f1eec2de158bf7ebf967a1a6b771429fa0c49776096a13a"
+        },
+        "candidate-no-inset": {
+          "viewport": [
+            800,
+            360
+          ],
+          "rect": [
+            0,
+            0,
+            800,
+            360
+          ],
+          "button": [
+            316.5625,
+            184.5,
+            93.3125,
+            44
+          ],
+          "corners": 4,
+          "buttonHit": true,
+          "title": "1. DALGA TEMİZLENDİ",
+          "sha256": "64e4d0b02edaa9175fa60acf21f75fa5566083302eb8f61ee767a6160fd6e5e8"
+        }
+      }
+    ],
+    "errors": [],
+    "browser": "142.0.7444.59",
+    "natural": {
+      "width": 800,
+      "drags": 7,
+      "seconds": 26.19,
+      "state": {
+        "allyHP": 39819,
+        "enemyHP": 0,
+        "units": 6,
+        "playing": true,
+        "mode": "echo",
+        "wave": "1/4 · İSKELET ORDUSU · TEMİZLENDİ"
+      },
+      "title": "1. DALGA TEMİZLENDİ"
+    },
+    "before_continue": {
+      "allyHP": 39819,
+      "enemyHP": 0,
+      "units": 6,
+      "playing": true,
+      "mode": "echo",
+      "wave": "1/4 · İSKELET ORDUSU · TEMİZLENDİ"
+    },
+    "after_continue": {
+      "allyHP": 39819,
+      "enemyHP": 0,
+      "units": 6,
+      "playing": true,
+      "mode": "echo",
+      "wave": "2/4 · ZEHİRCİLER · BAŞLANGIÇ"
+    },
+    "pass": true,
+    "zero_pixel_difference": {
+      "740": {
+        "candidate-modern": true,
+        "candidate-no-inset": true
+      },
+      "800": {
+        "candidate-modern": true,
+        "candidate-no-inset": true
+      }
+    }
+  },
+  "sefer": [
+    {
+      "width": 740,
+      "credits": [
+        250,
+        290,
+        290,
+        572,
+        572,
+        572
+      ],
+      "progress": [
+        {
+          "xp": 0,
+          "level": 1,
+          "season": 0
+        },
+        {
+          "xp": 35,
+          "level": 1,
+          "season": 45
+        },
+        {
+          "xp": 35,
+          "level": 1,
+          "season": 45
+        },
+        {
+          "xp": 35,
+          "level": 2,
+          "season": 165
+        },
+        {
+          "xp": 35,
+          "level": 2,
+          "season": 165
+        },
+        {
+          "xp": 35,
+          "level": 2,
+          "season": 165
+        }
+      ],
+      "trophies": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stage": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "reward": {
+        "before_loss": [
+          40,
+          35,
+          45
+        ],
+        "retry_win_actual": [
+          282,
+          100,
+          120
+        ],
+        "retry_win_shown": [
+          282,
+          100,
+          120
+        ],
+        "expected": [
+          282,
+          100,
+          120
+        ]
+      },
+      "natural_results": [
+        "loss",
+        "win"
+      ],
+      "natural_elapsed": [
+        46,
+        26
+      ],
+      "first_result_cards": 1,
+      "first_result_spells": 0,
+      "hero_shards": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2
+      ],
+      "storybook_items": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "ledger_outcomes": [
+        {
+          "wins": 0,
+          "losses": 0
+        },
+        {
+          "wins": 0,
+          "losses": 1
+        },
+        {
+          "wins": 0,
+          "losses": 1
+        },
+        {
+          "wins": 1,
+          "losses": 1
+        },
+        {
+          "wins": 1,
+          "losses": 1
+        },
+        {
+          "wins": 1,
+          "losses": 1
+        }
+      ],
+      "chest_delta": {
+        "loss_actual": 1,
+        "win_actual": 1,
+        "win_shown": 1
+      },
+      "page_errors": 0,
+      "private_frame_sha256": {
+        "loss": "8f8aced8d0525c28bbce9342a48663eb0a2c22685d3dce4863b90fed34743318",
+        "retry": "02396dab1a6635cf48e080536c2b0f7820c81a444f0ce7198c6f78f8eea741eb",
+        "win": "b8978e136ffd1e5352fab6c44092b5570d13a2a8a1d72c37392c86455e472ca9"
+      }
+    },
+    {
+      "width": 800,
+      "credits": [
+        250,
+        290,
+        290,
+        572,
+        572,
+        572
+      ],
+      "progress": [
+        {
+          "xp": 0,
+          "level": 1,
+          "season": 0
+        },
+        {
+          "xp": 35,
+          "level": 1,
+          "season": 45
+        },
+        {
+          "xp": 35,
+          "level": 1,
+          "season": 45
+        },
+        {
+          "xp": 35,
+          "level": 2,
+          "season": 165
+        },
+        {
+          "xp": 35,
+          "level": 2,
+          "season": 165
+        },
+        {
+          "xp": 35,
+          "level": 2,
+          "season": 165
+        }
+      ],
+      "trophies": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "stage": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+      ],
+      "reward": {
+        "before_loss": [
+          40,
+          35,
+          45
+        ],
+        "retry_win_actual": [
+          282,
+          100,
+          120
+        ],
+        "retry_win_shown": [
+          282,
+          100,
+          120
+        ],
+        "expected": [
+          282,
+          100,
+          120
+        ]
+      },
+      "natural_results": [
+        "loss",
+        "win"
+      ],
+      "natural_elapsed": [
+        45,
+        24
+      ],
+      "first_result_cards": 1,
+      "first_result_spells": 0,
+      "hero_shards": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2
+      ],
+      "storybook_items": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "ledger_outcomes": [
+        {
+          "wins": 0,
+          "losses": 0
+        },
+        {
+          "wins": 0,
+          "losses": 1
+        },
+        {
+          "wins": 0,
+          "losses": 1
+        },
+        {
+          "wins": 1,
+          "losses": 1
+        },
+        {
+          "wins": 1,
+          "losses": 1
+        },
+        {
+          "wins": 1,
+          "losses": 1
+        }
+      ],
+      "chest_delta": null,
+      "page_errors": 0,
+      "private_frame_sha256": {
+        "loss": "87c66942ff71372c5e19b833fcc1a77424e64d6ca017d83f4f46473d5750d252",
+        "retry": "f3f15df823ff53e3e14a70c0db7e03737aaa7b1d9166a9996e09453d5ea7c259",
+        "win": "13fa32d6d9ed4764e176a42aad7e50cb0579f86282e70a98e41a33024bb48985"
+      }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "candidate_sha256": "79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73",
+  "scope": "isolated localhost actual guest UI; synthetic prereqs; no live or physical device",
+  "width": 740,
+  "terminal": {
+    "v": "loss",
+    "mode": "duel",
+    "resultMode": "",
+    "kind": "dark",
+    "sec": 49,
+    "gain": {
+      "cups": -10,
+      "credits": 375,
+      "tp": 44,
+      "dust": 0,
+      "levels": 0
+    },
+    "stats": {
+      "deployed": 11,
+      "kills": 6,
+      "damage": 502,
+      "towerDamage": 39820,
+      "portalTaken": 39819,
+      "spells": 0,
+      "lost": 10
+    }
+  },
+  "gate_press": false,
+  "requires": [
+    {
+      "key": "trophies",
+      "label": "Kupa",
+      "cur": 400,
+      "need": 400,
+      "ok": true
+    },
+    {
+      "key": "bestFloor",
+      "label": "Doruk Kulesi en iyi kat",
+      "cur": 5,
+      "need": 5,
+      "ok": true
+    },
+    {
+      "key": "wins",
+      "label": "Toplam zafer",
+      "cur": 5,
+      "need": 5,
+      "ok": true
+    }
+  ],
+  "credit_delta": 375,
+  "mode_token_delta": 0,
+  "cup_delta": -10,
+  "reopens": 2,
+  "status": "PASS",
+  "raw_result_sha256": "d302a38a0e270aeebb704104f74e2558aa264ca0b48f5ecd6b73db616b5711cd"
+}

@@ -1,0 +1,20 @@
+{
+  "base_sha256": "d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b",
+  "sefer_sha256": "c46a15b7dc1571164b363bd5fbb7a45de2f96ced59ca45d32f0965dac6d1d92b",
+  "echo_sha256": "a23149d8e822ea215cb417c1a367172c2a1a9997b4a986532c854b800307ad6c",
+  "combined_sha256": "dc9d0b224eb436cb062794b463ead9ab18cde58fd3bb3b8871e84929d0422d2b",
+  "base_bytes": 87513722,
+  "combined_bytes": 87513790,
+  "anchors": {
+    "sefer": [
+      74207122,
+      74207379
+    ],
+    "echo": [
+      75551367,
+      75551525
+    ]
+  },
+  "forward_byte_equal": true,
+  "reverse_both_orders_byte_equal": true
+}
