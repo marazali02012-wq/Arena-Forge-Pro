@@ -40,6 +40,7 @@ QA_HTML = {
     'manual_profile_write_guard': (QA + 'manual-profile-write-guard.cjs', '470cd4e90146560607fe336fa2252e0b9fe8a4ff'),
     'local_reset_snapshot_guard': (QA + 'local-reset-snapshot-guard.cjs', '30384cd28b8e6141b1f003f7e72876dd29e8b96f'),
     'reset_cloud_guard': (QA + 'reset-cloud-guard.cjs', 'e16ddac8d166108497bd2f3f3de117debc1dae16'),
+    'cloud_restore_write_lock': (QA + 'cloud-restore-write-lock.cjs', 'a9fa388af97a9d42908773d2a5dae53617a8a743'),
 }
 
 
