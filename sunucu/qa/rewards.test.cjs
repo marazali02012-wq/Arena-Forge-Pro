@@ -1,0 +1,25 @@
+const {Pool}=require('pg'),assert=require('node:assert/strict');
+require('node:test')('verified grants: revision conflict, pass, road, chest, shards, replay, team eligibility',async t=>{
+ assert.equal(process.env.AFP_DISPOSABLE_DB,'yes');
+ const db=new Pool();t.after(()=>db.end());
+ const q=(s,args)=>db.query(s,args);
+ await q(require('fs').readFileSync(__dirname+'/../rewards.sql','utf8'));
+ await q(`insert into player_profiles(user_id,coins,level,save_data) values(auth.uid(),30,1,'{"level":1,"credits":30,"seasonPass":{"season":7},"battleChests":[1,2,3,4]}');
+ insert into afp_player_trophies(user_id,trophies) values(auth.uid(),100);`);
+ const grant=(src,key,items,room=null)=>q('insert into afp_reward_grants(user_id,source,source_key,items,room_id) values(auth.uid(),$1,$2,$3,$4)',[src,key,JSON.stringify(items),room]);
+ const claim=async(src,key,rev)=>(await q('select afp_claim_grant($1,$2,$3) r',[src,key,rev])).rows[0].r;
+ const chest={kind:'chest',type:'epic'},cash={kind:'credits',amount:20};
+ await assert.rejects(claim('event','a',1),/entitlement/);
+ await grant('pass','7:free:1',[chest]);await assert.rejects(claim('pass','7:free:1',0),/stale/);
+ const r=await Promise.all(Array.from({length:10},()=>claim('pass','7:free:1',1)));
+ assert.equal(r.filter(x=>x.applied).length,1);assert.equal(new Set(r.map(x=>x.receipt)).size,1);
+ await grant('road','101',[cash]);await assert.rejects(claim('road','101',2),/trophies_required/);
+ await grant('road','100',[cash]);await claim('road','100',2);
+ await grant('event','a',[{kind:'dust',amount:3},{kind:'shard',unit:'archer',amount:7}]);await claim('event','a',3);
+ await grant('chest','b',[chest]);await assert.rejects(claim('chest','b',4),/slots_full/);
+ const room=(await q('select server_room_id from afp_mode_matches limit 1')).rows[0].server_room_id;
+ await grant('team','test',[cash],room);await assert.rejects(claim('team','test',4),/participation/);
+ const data=(await q('select save_data from player_profiles where user_id=auth.uid()')).rows[0].save_data;
+ assert.equal(data.credits,225);assert.equal(data.shards.archer,7);assert.equal(data.relicDust,3);
+ assert.deepEqual(data.seasonPass.claimedFree,[1]);assert.deepEqual(data.trophyRewardsClaimed,[100]);
+});
