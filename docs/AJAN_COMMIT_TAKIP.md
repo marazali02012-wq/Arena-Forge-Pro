@@ -1,5 +1,12 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Dot bağımsız RC1.4b yayın denetimi · QA, oyun yaması değil
+
+- Yankı İstilası: `release/phase28-rc1` `066c50be`; Drive'dan 15/15 parça ve stok istemci SHA-256 `256d9a5709ea529af7c95d904d97996a0ab00a7f81d29d3379d3d83d57fac0b6`, 92.551.070 bayt, bağımsız eşleşti. Fiziksel değil: yalnız yerel Chromium, eğitim atlandı, motor/sonuç değiştirilmedi.
+- 740×360 ve 800×360 doğal mağlubiyet: her maçta bir gerçek kart, 39.819 portal hasarı, tek görünür sonuç, tek mağlubiyet, aşama değişmedi, kupa/kredi/öz/sandık değişmedi. Her iki genişlikte ikişer yeni sayfa açılışında kayıt eşit; tamamlanan koşularda sayfa hatası yok.
+- 800×360 sonuçtaki Moda Dön, Yankı İstilası ekranına ulaştırdı; gerçek Yankıya Gir düğmesi ve Mağlubiyet 1 PNG ve DOM ile görüldü. Eski otomasyon giriş penceresinin düğmesini aradığı için yanlış kırmızı verdi. Ham kayıt saklandı. Ayrı bir denemede Chromium maç sonuçlanmadan çöktü, kök neden doğrulanmadı; fiziksel çökme kanıtı değildir.
+- Yalnız sahip erişimli kanıt: 772.339 bayt, SHA-256 `f67b1b89cf22f8e3d13fbbc1a950af3fab078a1ff7513bcd07b2510041cf955d`, Drive geri okuması eşit. Oyun kaynağı ve yayın dalı değişmedi. Önceki 18 zafer kaydı RC1.4 ilk hash'indedir; dokuz modun RC1.4b bağımsız kabulü veya Play onayı değildir.
+
 ## Entegrasyon kuyruğu
 
 **Ayrı birleşik test bekleyen aday:** M43 ışık alıcısı · uygulama ve geri alma betiği [02dba24](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/02dba24b18816fba1182ffb878901be6da115112) · [baedd7b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/baedd7b993c166b5abaad3f3fb5327c754cac3f5). Exact kaynak ve ters dönüş doğrulandı; bir sonraki tek oynanabilir adayda çakışma analizi ve gerçek maç regresyonu olmadan birleştirme yok.
