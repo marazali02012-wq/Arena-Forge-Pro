@@ -1,0 +1,2386 @@
+{
+"rc_740_ally": {
+"pageErrors": 0,
+"types": 59,
+"rows": [
+{
+"type": "mage",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 127,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_alize_bicakli",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 102,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_ayaz_kalkanlisi",
+"attacks": 11,
+"specials": 3,
+"drawn": true,
+"dealt": 177,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_bulut_dalgici",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 117,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_buz_zurnacisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 46,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_donuk_mizrakci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 216,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_el_arabali_topcu",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 258,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_firtina_baglayici",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 203,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_gece_yirticisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 201,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kapi_ustasi",
+"attacks": 6,
+"specials": 0,
+"drawn": true,
+"dealt": 66,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kar_fenercisi",
+"attacks": 6,
+"specials": 0,
+"drawn": true,
+"dealt": 24,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kehribar_sovalye",
+"attacks": 12,
+"specials": 0,
+"drawn": true,
+"dealt": 249,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kiragi_dokuyucusu",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 94,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kirik_kuklaci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 93,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kirik_saat_efendisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 108,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kok_titani",
+"attacks": 23,
+"specials": 6,
+"drawn": true,
+"dealt": 579,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "afn_kutup_kiricisi",
+"attacks": 13,
+"specials": 3,
+"drawn": true,
+"dealt": 406,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_mantar_davulcusu",
+"attacks": 6,
+"specials": 0,
+"drawn": true,
+"dealt": 36,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_ocak_dovucusu",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 214,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_sedef_pervane",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 137,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_sicrayan_kocbasi",
+"attacks": 11,
+"specials": 3,
+"drawn": true,
+"dealt": 465,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_toprak_yarici",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 579,
+"dead": 3,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "afn_zincir_kiran",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 187,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_kilicli_asker",
+"attacks": 9,
+"specials": 0,
+"drawn": true,
+"dealt": 167,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_orman_okcu",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 213,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_golge_suikastci",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 232,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_mavi_buyucu",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 149,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_isik_sifacisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 55,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_cuce_savasci",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 165,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_agir_zirhli",
+"attacks": 20,
+"specials": 3,
+"drawn": true,
+"dealt": 459,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_kizil_duellocu",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 238,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_kesifci",
+"attacks": 23,
+"specials": 7,
+"drawn": true,
+"dealt": 579,
+"dead": 3,
+"graves": 1,
+"errors": 0
+},
+{
+"type": "af37_ates_buyucusu",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 190,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_nekromanci",
+"attacks": 9,
+"specials": 0,
+"drawn": true,
+"dealt": 181,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_buz_sovalyesi",
+"attacks": 11,
+"specials": 3,
+"drawn": true,
+"dealt": 281,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_alev_muhafizi",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 291,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_golge_buyucusu",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 126,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_muhendis_nisanci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 294,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_dovus_ustasi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 115,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_iskelet_savasci",
+"attacks": 3,
+"specials": 0,
+"drawn": true,
+"dealt": 36,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_iskelet_kalkanli",
+"attacks": 20,
+"specials": 5,
+"drawn": true,
+"dealt": 579,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "af37_ork_savasci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 230,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_kristal_golem",
+"attacks": 19,
+"specials": 6,
+"drawn": true,
+"dealt": 537,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "af37_lav_golemi",
+"attacks": 14,
+"specials": 6,
+"drawn": true,
+"dealt": 579,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "af37_ates_elementali",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 255,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_buz_elementali",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 152,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_orman_ruhu",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 84,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_tas_devi",
+"attacks": 15,
+"specials": 6,
+"drawn": true,
+"dealt": 579,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "af37_ruh_cagirici",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 121,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_zehirci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 138,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_golge_avcisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 90,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_elit_kadin_savasci",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 276,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_buz_muhafizi",
+"attacks": 14,
+"specials": 3,
+"drawn": true,
+"dealt": 287,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_altin_muhafiz",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 262,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_samuray",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 294,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_dovus_ustasi_ii",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 132,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_arbaletci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 224,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_alev_silahcisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 177,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_savas_muhendisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 297,
+"dead": 3,
+"graves": 3,
+"errors": 0
+}
+]
+},
+"rc_800_enemy": {
+"pageErrors": 0,
+"types": 59,
+"rows": [
+{
+"type": "mage",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 165,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_alize_bicakli",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 115,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_ayaz_kalkanlisi",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 258,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_bulut_dalgici",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 156,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_buz_zurnacisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 84,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_donuk_mizrakci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 258,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_el_arabali_topcu",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 300,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_firtina_baglayici",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 237,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_gece_yirticisi",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 138,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kapi_ustasi",
+"attacks": 6,
+"specials": 0,
+"drawn": true,
+"dealt": 108,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kar_fenercisi",
+"attacks": 6,
+"specials": 0,
+"drawn": true,
+"dealt": 66,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kehribar_sovalye",
+"attacks": 11,
+"specials": 1,
+"drawn": true,
+"dealt": 293,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kiragi_dokuyucusu",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 132,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kirik_kuklaci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 126,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kirik_saat_efendisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 153,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kok_titani",
+"attacks": 14,
+"specials": 3,
+"drawn": true,
+"dealt": 579,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "afn_kutup_kiricisi",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 468,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_mantar_davulcusu",
+"attacks": 6,
+"specials": 0,
+"drawn": true,
+"dealt": 78,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_ocak_dovucusu",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 255,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_sedef_pervane",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 189,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_sicrayan_kocbasi",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 579,
+"dead": 2,
+"graves": 2,
+"errors": 0
+},
+{
+"type": "afn_toprak_yarici",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 579,
+"dead": 3,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "afn_zincir_kiran",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 306,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_kilicli_asker",
+"attacks": 8,
+"specials": 0,
+"drawn": true,
+"dealt": 184,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_orman_okcu",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 255,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_golge_suikastci",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 270,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_mavi_buyucu",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 183,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_isik_sifacisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 96,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_cuce_savasci",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 210,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_agir_zirhli",
+"attacks": 19,
+"specials": 3,
+"drawn": true,
+"dealt": 579,
+"dead": 1,
+"graves": 1,
+"errors": 0
+},
+{
+"type": "af37_kizil_duellocu",
+"attacks": 8,
+"specials": 3,
+"drawn": true,
+"dealt": 249,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_kesifci",
+"attacks": 18,
+"specials": 3,
+"drawn": true,
+"dealt": 579,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "af37_ates_buyucusu",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 228,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_nekromanci",
+"attacks": 9,
+"specials": 0,
+"drawn": true,
+"dealt": 216,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_buz_sovalyesi",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 392,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_alev_muhafizi",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 336,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_golge_buyucusu",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 162,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_muhendis_nisanci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 336,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_dovus_ustasi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 156,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_iskelet_savasci",
+"attacks": 3,
+"specials": 0,
+"drawn": true,
+"dealt": 75,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_iskelet_kalkanli",
+"attacks": 15,
+"specials": 3,
+"drawn": true,
+"dealt": 579,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "af37_ork_savasci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 264,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_kristal_golem",
+"attacks": 11,
+"specials": 4,
+"drawn": true,
+"dealt": 579,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "af37_lav_golemi",
+"attacks": 13,
+"specials": 3,
+"drawn": true,
+"dealt": 579,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "af37_ates_elementali",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 294,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_buz_elementali",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 201,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_orman_ruhu",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 135,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_tas_devi",
+"attacks": 13,
+"specials": 5,
+"drawn": true,
+"dealt": 579,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "af37_ruh_cagirici",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 169,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_zehirci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 180,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_golge_avcisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 132,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_elit_kadin_savasci",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 318,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_buz_muhafizi",
+"attacks": 14,
+"specials": 3,
+"drawn": true,
+"dealt": 363,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_altin_muhafiz",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 330,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_samuray",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 336,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_dovus_ustasi_ii",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 246,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_arbaletci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 264,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_alev_silahcisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 207,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_savas_muhendisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 339,
+"dead": 3,
+"graves": 3,
+"errors": 0
+}
+]
+},
+"a15_740_ally": {
+"pageErrors": 0,
+"types": 59,
+"rows": [
+{
+"type": "mage",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 127,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_alize_bicakli",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 108,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_ayaz_kalkanlisi",
+"attacks": 11,
+"specials": 3,
+"drawn": true,
+"dealt": 185,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_bulut_dalgici",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 120,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_buz_zurnacisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 42,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_donuk_mizrakci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 217,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_el_arabali_topcu",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 258,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_firtina_baglayici",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 195,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_gece_yirticisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 201,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kapi_ustasi",
+"attacks": 6,
+"specials": 0,
+"drawn": true,
+"dealt": 74,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kar_fenercisi",
+"attacks": 6,
+"specials": 0,
+"drawn": true,
+"dealt": 24,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kehribar_sovalye",
+"attacks": 12,
+"specials": 0,
+"drawn": true,
+"dealt": 258,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kiragi_dokuyucusu",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 90,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kirik_kuklaci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 84,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kirik_saat_efendisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 102,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kok_titani",
+"attacks": 22,
+"specials": 9,
+"drawn": true,
+"dealt": 579,
+"dead": 3,
+"graves": 1,
+"errors": 0
+},
+{
+"type": "afn_kutup_kiricisi",
+"attacks": 13,
+"specials": 3,
+"drawn": true,
+"dealt": 406,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_mantar_davulcusu",
+"attacks": 6,
+"specials": 0,
+"drawn": true,
+"dealt": 39,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_ocak_dovucusu",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 214,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_sedef_pervane",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 142,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_sicrayan_kocbasi",
+"attacks": 11,
+"specials": 3,
+"drawn": true,
+"dealt": 459,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_toprak_yarici",
+"attacks": 13,
+"specials": 3,
+"drawn": true,
+"dealt": 579,
+"dead": 3,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "afn_zincir_kiran",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 189,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_kilicli_asker",
+"attacks": 9,
+"specials": 0,
+"drawn": true,
+"dealt": 171,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_orman_okcu",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 217,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_golge_suikastci",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 228,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_mavi_buyucu",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 145,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_isik_sifacisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 55,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_cuce_savasci",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 161,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_agir_zirhli",
+"attacks": 19,
+"specials": 3,
+"drawn": true,
+"dealt": 433,
+"dead": 3,
+"graves": 2,
+"errors": 0
+},
+{
+"type": "af37_kizil_duellocu",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 235,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_kesifci",
+"attacks": 27,
+"specials": 6,
+"drawn": true,
+"dealt": 579,
+"dead": 3,
+"graves": 1,
+"errors": 0
+},
+{
+"type": "af37_ates_buyucusu",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 186,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_nekromanci",
+"attacks": 9,
+"specials": 0,
+"drawn": true,
+"dealt": 177,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_buz_sovalyesi",
+"attacks": 11,
+"specials": 3,
+"drawn": true,
+"dealt": 282,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_alev_muhafizi",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 282,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_golge_buyucusu",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 124,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_muhendis_nisanci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 294,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_dovus_ustasi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 117,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_iskelet_savasci",
+"attacks": 3,
+"specials": 0,
+"drawn": true,
+"dealt": 33,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_iskelet_kalkanli",
+"attacks": 20,
+"specials": 5,
+"drawn": true,
+"dealt": 579,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "af37_ork_savasci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 226,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_kristal_golem",
+"attacks": 19,
+"specials": 6,
+"drawn": true,
+"dealt": 537,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "af37_lav_golemi",
+"attacks": 24,
+"specials": 8,
+"drawn": true,
+"dealt": 434,
+"dead": 2,
+"graves": 1,
+"errors": 0
+},
+{
+"type": "af37_ates_elementali",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 264,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_buz_elementali",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 152,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_orman_ruhu",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 88,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_tas_devi",
+"attacks": 16,
+"specials": 6,
+"drawn": true,
+"dealt": 420,
+"dead": 3,
+"graves": 2,
+"errors": 0
+},
+{
+"type": "af37_ruh_cagirici",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 104,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_zehirci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 142,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_golge_avcisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 92,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_elit_kadin_savasci",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 280,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_buz_muhafizi",
+"attacks": 14,
+"specials": 3,
+"drawn": true,
+"dealt": 291,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_altin_muhafiz",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 272,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_samuray",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 294,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_dovus_ustasi_ii",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 132,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_arbaletci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 226,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_alev_silahcisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 169,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_savas_muhendisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 297,
+"dead": 3,
+"graves": 3,
+"errors": 0
+}
+]
+},
+"a15_800_enemy": {
+"pageErrors": 0,
+"types": 59,
+"rows": [
+{
+"type": "mage",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 165,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_alize_bicakli",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 144,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_ayaz_kalkanlisi",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 258,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_bulut_dalgici",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 156,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_buz_zurnacisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 84,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_donuk_mizrakci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 258,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_el_arabali_topcu",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 300,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_firtina_baglayici",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 237,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_gece_yirticisi",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 138,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kapi_ustasi",
+"attacks": 6,
+"specials": 0,
+"drawn": true,
+"dealt": 108,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kar_fenercisi",
+"attacks": 6,
+"specials": 0,
+"drawn": true,
+"dealt": 66,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kehribar_sovalye",
+"attacks": 11,
+"specials": 1,
+"drawn": true,
+"dealt": 293,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kiragi_dokuyucusu",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 132,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kirik_kuklaci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 126,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kirik_saat_efendisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 153,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_kok_titani",
+"attacks": 14,
+"specials": 3,
+"drawn": true,
+"dealt": 579,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "afn_kutup_kiricisi",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 468,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_mantar_davulcusu",
+"attacks": 6,
+"specials": 0,
+"drawn": true,
+"dealt": 78,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_ocak_dovucusu",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 255,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_sedef_pervane",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 189,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_sicrayan_kocbasi",
+"attacks": 10,
+"specials": 3,
+"drawn": true,
+"dealt": 495,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "afn_toprak_yarici",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 579,
+"dead": 3,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "afn_zincir_kiran",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 306,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_kilicli_asker",
+"attacks": 8,
+"specials": 0,
+"drawn": true,
+"dealt": 184,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_orman_okcu",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 255,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_golge_suikastci",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 270,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_mavi_buyucu",
+"attacks": 3,
+"specials": 3,
+"drawn": true,
+"dealt": 183,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_isik_sifacisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 96,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_cuce_savasci",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 210,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_agir_zirhli",
+"attacks": 19,
+"specials": 3,
+"drawn": true,
+"dealt": 579,
+"dead": 1,
+"graves": 1,
+"errors": 0
+},
+{
+"type": "af37_kizil_duellocu",
+"attacks": 8,
+"specials": 3,
+"drawn": true,
+"dealt": 249,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_kesifci",
+"attacks": 18,
+"specials": 3,
+"drawn": true,
+"dealt": 579,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "af37_ates_buyucusu",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 228,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_nekromanci",
+"attacks": 9,
+"specials": 0,
+"drawn": true,
+"dealt": 216,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_buz_sovalyesi",
+"attacks": 13,
+"specials": 3,
+"drawn": true,
+"dealt": 579,
+"dead": 3,
+"graves": 2,
+"errors": 0
+},
+{
+"type": "af37_alev_muhafizi",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 336,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_golge_buyucusu",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 162,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_muhendis_nisanci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 336,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_dovus_ustasi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 156,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_iskelet_savasci",
+"attacks": 3,
+"specials": 0,
+"drawn": true,
+"dealt": 75,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_iskelet_kalkanli",
+"attacks": 15,
+"specials": 3,
+"drawn": true,
+"dealt": 579,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "af37_ork_savasci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 264,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_kristal_golem",
+"attacks": 11,
+"specials": 4,
+"drawn": true,
+"dealt": 579,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "af37_lav_golemi",
+"attacks": 13,
+"specials": 3,
+"drawn": true,
+"dealt": 579,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "af37_ates_elementali",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 294,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_buz_elementali",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 201,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_orman_ruhu",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 135,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_tas_devi",
+"attacks": 13,
+"specials": 5,
+"drawn": true,
+"dealt": 579,
+"dead": 0,
+"graves": 0,
+"errors": 0
+},
+{
+"type": "af37_ruh_cagirici",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 169,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_zehirci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 180,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_golge_avcisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 132,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_elit_kadin_savasci",
+"attacks": 9,
+"specials": 3,
+"drawn": true,
+"dealt": 324,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_buz_muhafizi",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 356,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_altin_muhafiz",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 330,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_samuray",
+"attacks": 12,
+"specials": 3,
+"drawn": true,
+"dealt": 336,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_dovus_ustasi_ii",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 246,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_arbaletci",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 264,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_alev_silahcisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 207,
+"dead": 3,
+"graves": 3,
+"errors": 0
+},
+{
+"type": "af37_savas_muhendisi",
+"attacks": 6,
+"specials": 3,
+"drawn": true,
+"dealt": 339,
+"dead": 3,
+"graves": 3,
+"errors": 0
+}
+]
+}
+}

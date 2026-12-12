@@ -92,3 +92,42 @@ Play Console'daki son kod kullanıcı tarafından doğrulanmalı ve AAB kullanı
 1. Drive'da şu dosyaların paylaşımını geçici olarak "bağlantıya sahip olan herkes görüntüleyebilir" yapmak:
    `Arena_Faz28_Dokuz_P0_Part_01.zip`, `_Part_02.zip`, `_Part_03.zip`, `A15_V2_Yer_Sarsintisi_QA.zip`; **veya**
 2. Bu dosyaları (ya da QA ajanının yerel A15 HTML'ini, 6ec31c85…) 10 MB altı ham parçalara bölüp (`ad.part01`, `ad.part02`…) Drive'a koymak.
+
+---
+
+## 12.12.2026 — A15'ten birleşik aday kuruldu ve P0 testleri tamamlandı
+
+Kaynak: kullanıcının Drive aktarımı `A15_Verified.html.part01–11` (11/11 parça hash eşleşti) → 6ec31c85…, 92.525.172 B.
+`python3 yayin/rc1/build_rc.py --private … --out … --version-code 322` — **0 çakışma, 0 sözdizimi hatası**, birebir tekrarlanabilir.
+
+| Adım | Δ bayt | Not |
+|---|---|---|
+| C5 V2 (QA) | +235 | çıktı QA pinine birebir eşit 2f3cfa64 |
+| Astra P0 istemci | +6504 | patch-cloud + patch-google + Kolosus native |
+| Claude C1+C3 | +567 | C3: sahada boss varken eski (koridor,x) sırası korunur (Solo Kolosus G03 / M01 takası) |
+| Dot M18, M21, M08, M12 | +279/+174/+116/+367 | birebir çapa/segment |
+| Dot M53 (bb564 tarifi) | +453 | 5 eklemenin önce/sonra bağlam hash'leri A15'te M43'ten önce birebir |
+| Dot M43 / M46 | +404 / +425 | segment pinleri + A15 satırına göreli eklemeler; M43+M53+Kök Titanı tek `const t=` zinciri |
+| Dot M30 V2 + M37 | +2500 / +218 | M30 kural 0,1,3,4 birebir; kural 2 + M37 aynı kaldırılmış-efekt döngüsünde tek anlamsal düzenleme |
+| Astra çevrim içi bileşim | +3740 | hakem = bu aşama (5c8771d1…), `sunucu/kolosus/host.cjs` pini buna güncellendi |
+| Android damgası | 0 | v3.60.322 |
+
+Paket HTML `ea85a762…` (92.541.262 B) · hakem `5c8771d1…` · imzasız AAB `e8a9eaa9…` (67.969.893 B, bundletool doğrulandı).
+
+**P0 testleri** (`yayin/rc1/p0-tests.sh`, 41 sn, hepsi geçti): DB zinciri 7/7 · Google PKCE/kayıt 3/3 · dört koltuk el sıkışma/dönüş 1/1 ·
+kesilen 2v2 1/1 · sunucu birim 12/12 · **Kolosus 2v2 gerçek maç** (4 Chromium istemci + hakem, 180,1 sn, 4/4 aynı karar, yeniden bağlanma, hata 0) ·
+**gerçek sunucu giriş noktası** (4 koltuk, hakem tick, kimlikli dönüş, bot devri; yerel kopya, canlı değil).
+
+**Oyun regresyonu:** 9 mod × (800 normal, 740 düşük; WebGL/SwiftShader) = 18/18 doğal bitiş, her modda tek sonuç, hata 0, dış ağ 0;
+ödül/kupa/ilerleme farkları A15 tabanıyla birebir (`evidence/nine-modes.json`). 59 minyon × 2 takım/çözünürlük: 59/59 çizim + saldırı/özel,
+hata 0 (`evidence/m59-smoke.json`, `m59_smoke.cjs`). Görseller ve günlükler herkese açık depoya değil özel Drive'a konuldu.
+
+**Drive yedeği (özel):** https://drive.google.com/drive/folders/1JtJ-hIxaJJkPeMhZsnGPjkw4Ac-OOBxm — HTML 15 parça + AAB 11 parça
+(6,5 MB; bağlayıcı yükleme sınırı ~7 MB), `RC1_Transfer_Manifest.json`, `RC1_Kanit_Gorseller_Loglar.zip`, `rc1-build-report.json`. Örnek geri okuma hash'i eşleşti.
+
+**Açık ve kullanıcıya ait:** fiziksel cihaz; Play Console son kodu + imza + yükleme; canlı Render/Supabase dağıtımı ve üretim DB geçişi (onay gerekli).
+
+**Performans bulgusu (uygulanmadı):** çok tipli kalabalık savaşta yazılımsal Canvas'ta kare çizimi zamanla ~200 ms'ye çıkıyor (A15 tabanında da aynı).
+Ölçülen sıcak noktalar: `afA14Draw` çağrı başına ~11 ms (A14 canlı atlas), ortak `AFNewMinions.draw` ~2 ms. Önerilen düzeltme: büyük atlasları
+yüklemeden sonra kare başına önbelleğe alınmış tuval/ImageBitmap dilimlerine çevirmek (piksel aynı). A14–A16 çizicilerine dokunma yasağı nedeniyle
+ChatGPT/kullanıcı onayı bekliyor. Gerçek cihazda (GPU raster) etkisi ölçülmedi.

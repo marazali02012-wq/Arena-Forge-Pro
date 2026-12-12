@@ -301,6 +301,10 @@ def main():
                      ('dot_m30', dot_a15.m30), ('dot_m30k2_m37', dot_a15.dispatch_m30_m37)]:
         guarded(name, fn)
     guarded('astra_compose', lambda d: (node_step('compose', d), 'hakem/istemci ortak çevrim içi motor'))
+    # Server referee = online compose output without the Android stamp (Astra convention: referee vs package differ only in meta/title).
+    ref = out / 'referee.html'
+    if ref.exists(): ref.unlink()
+    ref.write_bytes(data); report['referee_sha256'] = sha(data); report['referee_bytes'] = len(data)
     # Android version stamp (same markers Astra's qa/android.py rewrites)
     before = data; code = str(a.version_code).encode()
     for marker in (b'<meta name="afp-build" content="v3.60.316" />', b'<title>Arena Forge Pro v3.60.316</title>'):
@@ -312,7 +316,7 @@ def main():
     final.write_bytes(data)
     report['syntax'] = syntax_gate(final); report['final_sha256'] = sha(data); report['final_bytes'] = len(data)
     (out / 'rc1-build-report.json').write_text(json.dumps(report, indent=2, ensure_ascii=False))
-    print(json.dumps({'final': sha(data), 'bytes': len(data), 'syntax_errors': len(report['syntax']['errors']),
+    print(json.dumps({'final': sha(data), 'referee': report['referee_sha256'], 'bytes': len(data), 'syntax_errors': len(report['syntax']['errors']),
                       'conflicts': [s['step'] for s in report['steps'] if s['status'] == 'conflict']}, ensure_ascii=False))
     shutil.rmtree(work, ignore_errors=True)
     if report['syntax']['errors']: raise SystemExit('sözdizimi hatası: ' + json.dumps(report['syntax']['errors'][:3], ensure_ascii=False))

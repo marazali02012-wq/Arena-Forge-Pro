@@ -153,6 +153,8 @@
       "note": "v3.60.322"
     }
   ],
+  "referee_sha256": "5c8771d1205b2e91f98ede40969479f97c62290a862e9efba7fa9e0d850af460",
+  "referee_bytes": 92541262,
   "syntax": {
     "scripts": 112,
     "modules_skipped": 0,
