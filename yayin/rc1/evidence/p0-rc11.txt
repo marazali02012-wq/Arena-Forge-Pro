@@ -1,0 +1,61 @@
+== server DB chain (fresh disposable PostgreSQL)
+# pass 7
+# fail 0
+== Google PKCE + cloud patch on A15+C5V2 input
+# pass 3
+# fail 0
+== four-seat client handshake/rejoin
+# pass 1
+# fail 0
+== interrupted 2v2 command return
+# pass 1
+# fail 0
+== unit: queue/session/receipt/delivery/gateway/profiles/payout/ranked
+# tests 13
+# pass 13
+# fail 0
+== Kolosus 2v2 native match (4 Chromium clients + referee, RC package HTML)
+  played: 4,
+  bossHit: true,
+  rejoined: true,
+    { matchId: 'native01', winner: 'A' },
+    { matchId: 'native01', winner: 'A' },
+    { matchId: 'native01', winner: 'A' },
+    { matchId: 'native01', winner: 'A' }
+  errors: []
+== real server entry point, 4 seats, referee tick, rejoin, bot transition (isolated copy, referee pin = RC)
+# pass 1
+# fail 0
+== Astra RC1 server: durable referee journal, restart and same-seat return over WebSocket (referee pin = RC)
+# pass 1
+# fail 0
+== Astra RC1 SQL: managed progression / nine-mode authorization (fresh disposable PostgreSQL)
+# pass 1
+# fail 0
+== Astra RC1 SQL: migration preflight/rollback/commit (fresh disposable PostgreSQL named rc1_rehearsal, as the test requires)
+# pass 1
+# fail 0
+== Astra RC1 SQL: nine-mode ledger vs RC package reward function, 63 results (base schema = migration files before mode-ledger.sql)
+# pass 1
+# fail 0
+== Astra RC1 duel/client: stage client, receipt adapter, managed client, two-seat referee (RC package/referee)
+# tests 2
+# pass 2
+# fail 0
+# pass 1
+# fail 0
+# pass 1
+# fail 0
+== Astra RC1 duel: two authenticated sockets -> native referee -> PostgreSQL (base schema fixture)
+# pass 1
+# fail 0
+== Astra RC1 SQL: champion/ack.test.cjs (base schema fixture)
+# pass 1
+# fail 0
+== Astra RC1 SQL: duel/finish.test.cjs (base schema fixture)
+ok 1 - native finish rolls back both seats, binds roster, rejects conflicting winner
+# pass 1
+# fail 0
+== Astra RC1 SQL: qa/enroll.test.cjs (base schema fixture)
+# pass 1
+# fail 0

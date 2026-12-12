@@ -241,10 +241,11 @@ def main():
     ap.add_argument('--version-code', type=int, default=322)
     ap.add_argument('--skip', default='', help='virgüllü adım adları, ör. claude_c1c3,dot (A/B için)')
     ap.add_argument('--strict', action='store_true'); ap.add_argument('--keep-stages', action='store_true')
+    ap.add_argument('--with-perf-p2', action='store_true', help='ADAY P2 (skin2D filtre katmanı kırpma); yalnız kullanıcı onayıyla')
     a = ap.parse_args(); skip = set(filter(None, a.skip.split(',')))
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     work = Path(tempfile.mkdtemp(prefix='afp-rc1-'))
-    priv = Private(a.private, work); report = {'version_code': a.version_code, 'skip': sorted(skip), 'steps': []}
+    priv = Private(a.private, work); report = {'version_code': a.version_code, 'skip': sorted(skip), 'perf_p2': bool(a.with_perf_p2), 'steps': []}
     def stage(name, data, before, edits, note='', status='applied'):
         report['steps'].append({'step': name, 'status': status, 'input': sha(before), 'output': sha(data),
                                 'bytes': len(data), 'delta': len(data) - len(before), 'edits': edits, 'note': note})
@@ -296,10 +297,16 @@ def main():
     assert len(c13) == 2, 'patch.py C1/C3 bulunamadı'
     guarded('claude_c1c3', lambda d: pairs_apply(d, c13, 'C1C3'))
     sys.path.insert(0, str(Path(__file__).parent)); import dot_a15
-    for name, fn in [('dot_m18', dot_m18), ('dot_m21', dot_m21), ('dot_m08', dot_m08), ('dot_m12', dot_m12),
+    # M12 çıkarıldı: Dot a42d99af (SECOND-HIT-740-RED) adayı ortak sürüme almadı (ikinci vuruş pozu mızrağı 17 px dikleştiriyor).
+    for name, fn in [('dot_m18', dot_m18), ('dot_m21', dot_m21), ('dot_m08', dot_m08),
                      ('dot_m53', dot_a15.m53), ('dot_m43', dot_a15.m43), ('dot_m46', dot_a15.m46),
                      ('dot_m30', dot_a15.m30), ('dot_m30k2_m37', dot_a15.dispatch_m30_m37)]:
         guarded(name, fn)
+    # P1 (sprite-sheet hücre önbelleği) GERİ ALINDI, 12.12.2026: tuval zorla boşaltılarak ölçülen gerçek kare maliyetinde yalnız %3–10
+    # kazanç (asıl maliyet atlas çözme değil, skin2D filtre/gölge katmanı); ImageBitmap varyantı da piksel-aynı değil. Ayrıntı: RC-DURUM.md.
+    if a.with_perf_p2:  # P2 ADAYI: kullanıcı onayı olmadan yayın derlemesinde kullanılmaz (varsayılan kapalı)
+        import perf_p2
+        guarded('perf_p2', perf_p2.apply)
     guarded('astra_compose', lambda d: (node_step('compose', d), 'hakem/istemci ortak çevrim içi motor'))
     # Server referee = online compose output without the Android stamp (Astra convention: referee vs package differ only in meta/title).
     ref = out / 'referee.html'

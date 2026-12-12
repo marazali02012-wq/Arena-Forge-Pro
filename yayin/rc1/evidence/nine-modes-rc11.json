@@ -1,0 +1,390 @@
+{
+ "rc11-800": [
+  {
+   "mode": "arena",
+   "time": 29.614,
+   "results": 1,
+   "win": true,
+   "why": "",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "trophies": 25,
+     "wins": 1,
+     "credits": 275
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 800,
+   "low": false
+  },
+  {
+   "mode": "boss",
+   "time": 10.126,
+   "results": 1,
+   "win": true,
+   "why": "TAŞ KOLOSUS DEVRİLDİ · PORTAL YIKILDI.",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 200
+    },
+    "campaign": {},
+    "colossus": {
+     "level": 1,
+     "highest": 1,
+     "wins": 1
+    }
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 800,
+   "low": false
+  },
+  {
+   "mode": "campaign",
+   "time": 24.231,
+   "results": 1,
+   "win": true,
+   "why": "",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 282
+    },
+    "campaign": {
+     "level": 2,
+     "highest": 1,
+     "wins": 1
+    },
+    "colossus": {}
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 800,
+   "low": false
+  },
+  {
+   "mode": "dark",
+   "time": 35.483,
+   "results": 1,
+   "win": true,
+   "why": "",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "trophies": 32,
+     "wins": 1,
+     "credits": 550
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 800,
+   "low": false
+  },
+  {
+   "mode": "echo",
+   "time": 117.192,
+   "results": 1,
+   "win": true,
+   "why": "Ayna Celladı’nı yendin.",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "credits": 38
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 800,
+   "low": false
+  },
+  {
+   "mode": "flag",
+   "time": 42.549,
+   "results": 1,
+   "win": true,
+   "why": "SANCAK HÂKİMİYETİ KAZANILDI · 90 puana önce ulaştın.",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 260
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 800,
+   "low": false
+  },
+  {
+   "mode": "secret",
+   "time": 27.527,
+   "results": 1,
+   "win": true,
+   "why": "",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "trophies": 32,
+     "wins": 1,
+     "credits": 550
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 800,
+   "low": false
+  },
+  {
+   "mode": "sky",
+   "time": 23.455,
+   "results": 1,
+   "win": true,
+   "why": "",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 265
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 800,
+   "low": false
+  },
+  {
+   "mode": "tower",
+   "time": 25.231,
+   "results": 1,
+   "win": true,
+   "why": "",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 244,
+     "bestFloor": 1,
+     "towerFloor": 1
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 800,
+   "low": false
+  }
+ ],
+ "rc11-740": [
+  {
+   "mode": "arena",
+   "time": 30.446,
+   "results": 1,
+   "win": true,
+   "why": "",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "trophies": 25,
+     "wins": 1,
+     "credits": 275
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 740,
+   "low": true
+  },
+  {
+   "mode": "boss",
+   "time": 12.326,
+   "results": 1,
+   "win": true,
+   "why": "TAŞ KOLOSUS DEVRİLDİ · PORTAL YIKILDI.",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 200
+    },
+    "campaign": {},
+    "colossus": {
+     "level": 1,
+     "highest": 1,
+     "wins": 1
+    }
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 740,
+   "low": true
+  },
+  {
+   "mode": "campaign",
+   "time": 22.046,
+   "results": 1,
+   "win": true,
+   "why": "",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 282
+    },
+    "campaign": {
+     "level": 2,
+     "highest": 1,
+     "wins": 1
+    },
+    "colossus": {}
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 740,
+   "low": true
+  },
+  {
+   "mode": "dark",
+   "time": 33.022,
+   "results": 1,
+   "win": true,
+   "why": "",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "trophies": 32,
+     "wins": 1,
+     "credits": 550
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 740,
+   "low": true
+  },
+  {
+   "mode": "echo",
+   "time": 118.161,
+   "results": 1,
+   "win": true,
+   "why": "Ayna Celladı’nı yendin.",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "credits": 38
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 740,
+   "low": true
+  },
+  {
+   "mode": "flag",
+   "time": 40.719,
+   "results": 1,
+   "win": true,
+   "why": "SANCAK HÂKİMİYETİ KAZANILDI · 90 puana önce ulaştın.",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 260
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 740,
+   "low": true
+  },
+  {
+   "mode": "secret",
+   "time": 30.547,
+   "results": 1,
+   "win": true,
+   "why": "",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "trophies": 32,
+     "wins": 1,
+     "credits": 550
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 740,
+   "low": true
+  },
+  {
+   "mode": "sky",
+   "time": 26.962,
+   "results": 1,
+   "win": true,
+   "why": "",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 265
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 740,
+   "low": true
+  },
+  {
+   "mode": "tower",
+   "time": 25.625,
+   "results": 1,
+   "win": true,
+   "why": "",
+   "errors": 0,
+   "outgoing": [],
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 244,
+     "bestFloor": 1,
+     "towerFloor": 1
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "width": 740,
+   "low": true
+  }
+ ]
+}

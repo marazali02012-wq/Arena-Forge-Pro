@@ -1,28 +1,52 @@
 {
- "release": "Arena Forge Pro Faz 28 RC1",
- "version_name": "3.60.322",
- "version_code": 322,
+ "release": "Arena Forge Pro Faz 28 RC1.1",
+ "version_name": "3.60.323",
+ "version_code": 323,
  "date": "2026-12-12",
+ "supersedes": {
+  "release": "RC1 3.60.322",
+  "reason": "QA reddi: Dot M12 ikinci vuruş pozu (a42d99af, SECOND-HIT-740-RED) RC1 içindeydi; RC1.1 aynı kurucudan M12 olmadan.",
+  "rc1_package_sha256": "ea85a762c99004a0eb81f98832a963920f4620463b8fb7b8f70fcc4963932783",
+  "rc1_referee_sha256": "5c8771d1205b2e91f98ede40969479f97c62290a862e9efba7fa9e0d850af460",
+  "rc1_aab_sha256": "e8a9eaa9562cbc819e0276e391baa2081b84cdd9a9b9ea9863b12c878c0a4c7f",
+  "rc1_backup_branch": "backup/release-phase28-rc1-549a61a1",
+  "rc1_drive": {
+   "folder": "https://drive.google.com/drive/folders/1JtJ-hIxaJJkPeMhZsnGPjkw4Ac-OOBxm",
+   "transfer_manifest": "RC1_Transfer_Manifest.json",
+   "parts": {
+    "RC1_ArenaForgePro_3.60.322.html": 15,
+    "ArenaForgePro-3.60.322-unsigned.aab": 11
+   },
+   "evidence_zip": {
+    "name": "RC1_Kanit_Gorseller_Loglar.zip",
+    "bytes": 4464364,
+    "sha256": "98d8ad115a83b3cc77b2003f7fd375b017ea081da6c39e353de77e0dec3d2f9f"
+   },
+   "readback": "part15 SHA-256 eşleşti"
+  }
+ },
  "git": {
   "release_branch": "release/phase28-rc1",
   "merged_heads": {
    "qa/phase28-independent-integration": "1861b04956f1927169a4bdc9d0badc6b9e6365b0",
    "claude/modest-davinci-po13mb": "5fd61e5c447479cfaefdfd56492c7ffa25094923",
-   "astra/phase28-p0": "fe6ef2993d7b1c7a59a1e166b4f98d51992995de",
+   "astra/phase28-p0": "b82b6a039fb033511776a52bb434bf13f02d946f",
    "qa/phase28-cross-agent-collection-20261212": "7f14d3eecde7fed3b5f9c00bd7838420f0db8471",
    "dot/phase28-m01-m10-visual": "6b8f8c8419eeaa805d7a4e33f2b0c6f3d10bd16e",
-   "dot/phase28-m11-m20-visual": "2d3898ea0b658d6fb7cc7a74c0a59af239e2604b",
+   "dot/phase28-m11-m20-visual": "a42d99afa25f71d9eac59193850865f24afd373b",
    "dot/phase28-m21-m30-visual": "3ffffa8f9693a50aba2015a2fed44bfee5003051",
    "dot/phase28-m31-m40-visual": "6e1fd2b4fb57cecf18b5a58daa2d733c6de3eeba",
-   "dot/phase28-m41-m50-visual": "f488b7aaafae8a6af1b5bcccc819e08d96dab473",
-   "dot/phase28-m51-m59-visual": "2183011b5e124b3013039241ca7c01f1bcf7b650",
+   "dot/phase28-m41-m50-visual": "ee84fd179ed18bc0fb75b32148aa64ffb1530096",
+   "dot/phase28-m51-m59-visual": "cfc6ee5a5fbfdc9c63fd38127097b67cf9dfbd2c",
    "dot/phase28-combat": "dedb76b4d6e097f44e61a7605c6f955ad4e5c954",
    "dot/phase28-art": "30458af59da6045217ab91ed69ca8b7985ca3990",
    "dot/phase28-m01-motion": "135f6adff6d8f80a4e8ebbe36f2cf73b42dd6057",
-   "integration/phase28-cloud-verified": "0a96060e5b0e71154d6b59b8fd9bb3dffce12a8b",
-   "control/v310-command-center": "31f1c50a82a0561d0ea1bbf1ac326d54e707078e"
+   "integration/phase28-cloud-verified": "0a96060e5b0e71154d6b59b8fd9bb3dffce12a8b"
   },
-  "note": "control/v310-command-center ayrı kayıt soyudur; birleştirilmedi."
+  "read_not_merged": {
+   "control/v310-command-center": "052188d741db558cd78b674cf63f353c38fc871c"
+  },
+  "note": "control/v310-command-center ayrı kayıt soyudur; okundu, birleştirilmedi."
  },
  "base": {
   "A15": {
@@ -33,19 +57,29 @@
  },
  "outputs": {
   "package_html": {
-   "sha256": "ea85a762c99004a0eb81f98832a963920f4620463b8fb7b8f70fcc4963932783",
-   "bytes": 92541262
+   "sha256": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "bytes": 92540895
   },
   "referee_html": {
-   "sha256": "5c8771d1205b2e91f98ede40969479f97c62290a862e9efba7fa9e0d850af460",
-   "bytes": 92541262,
-   "pinned_in": "sunucu/kolosus/host.cjs"
+   "sha256": "6f49499ad13ad37c425cb2dd16b1f13133d843373dc4898cd32d2cab219aa191",
+   "bytes": 92540895,
+   "pinned_in": [
+    "sunucu/kolosus/host.cjs",
+    "sunucu/duel/referee.cjs",
+    "sunucu/rc1/prepare.sh"
+   ]
   },
+  "package_pinned_in": [
+   "sunucu/qa/mode-ledger.test.cjs",
+   "sunucu/rc1/qa-bundle.sh",
+   "sunucu/rc1/stage-client.cjs"
+  ],
   "aab_unsigned": {
-   "sha256": "e8a9eaa9562cbc819e0276e391baa2081b84cdd9a9b9ea9863b12c878c0a4c7f",
-   "bytes": 67969893,
-   "checks": "bundletool 1.18.3 validate, com.arenaforgepro.game, 3.60.322/322, compile/target 36 min 24, imza yok, HTML ve açılış görseli birebir"
-  }
+   "sha256": "7e334c6957279e8b96f25c8a4829f586f3518fefff7d2f477247926eeb8fcfbb",
+   "bytes": 67969901,
+   "checks": "bundletool 1.18.3 validate, com.arenaforgepro.game, 3.60.323/323, compile/target 36 min 24, imza yok, HTML ve açılış görseli birebir"
+  },
+  "reproducible": "iki bağımsız derleme bayt bayt aynı"
  },
  "build_steps": [
   {
@@ -53,145 +87,143 @@
    "status": "applied",
    "input": "6ec31c85fd72f0c58fc0f39496b8579ef410ca75b0a7e36771b471fcfd0b1ac1",
    "output": "6ec31c85fd72f0c58fc0f39496b8579ef410ca75b0a7e36771b471fcfd0b1ac1",
-   "delta": 0
+   "edits": 0
   },
   {
    "step": "c5v2",
    "status": "applied",
    "input": "6ec31c85fd72f0c58fc0f39496b8579ef410ca75b0a7e36771b471fcfd0b1ac1",
    "output": "2f3cfa64dae06fee367372b23ef3abf35dd5bb0bb7e8eb605c6540ffcc7d4b5e",
-   "delta": 235
+   "edits": 1
   },
   {
    "step": "astra_p0",
    "status": "applied",
    "input": "2f3cfa64dae06fee367372b23ef3abf35dd5bb0bb7e8eb605c6540ffcc7d4b5e",
    "output": "1893c2ed8d9d9b4e5d4f24e28a08b141102d96c4fe8654b090bade96abab9007",
-   "delta": 6504
+   "edits": "patch-cloud+patch-google+native"
   },
   {
    "step": "claude_c1c3",
    "status": "applied",
    "input": "1893c2ed8d9d9b4e5d4f24e28a08b141102d96c4fe8654b090bade96abab9007",
    "output": "49d67fc6ba41f7434f12659beacdec66d6ba6a263a7def923fece4775cdca5fd",
-   "delta": 675
+   "edits": 2
   },
   {
    "step": "dot_m18",
    "status": "applied",
    "input": "49d67fc6ba41f7434f12659beacdec66d6ba6a263a7def923fece4775cdca5fd",
    "output": "d1098bfbec3a6af32c42972d9188a9a5a571e15a6c62529b02275d1b30137d8c",
-   "delta": 279
+   "edits": 1
   },
   {
    "step": "dot_m21",
    "status": "applied",
    "input": "d1098bfbec3a6af32c42972d9188a9a5a571e15a6c62529b02275d1b30137d8c",
    "output": "98734baffb46064f8786cb2582be0e3785b1fd696ba4f07420110f289a0d20f5",
-   "delta": 174
+   "edits": 3
   },
   {
    "step": "dot_m08",
    "status": "applied",
    "input": "98734baffb46064f8786cb2582be0e3785b1fd696ba4f07420110f289a0d20f5",
    "output": "5e8eaf7a17001914a843bd2db18bf54fd632f639df04408c6ab620d4105edae2",
-   "delta": 116
-  },
-  {
-   "step": "dot_m12",
-   "status": "applied",
-   "input": "5e8eaf7a17001914a843bd2db18bf54fd632f639df04408c6ab620d4105edae2",
-   "output": "b204054c259c64219cb759bedd825499c166560e108504ba316e64aeb1245928",
-   "delta": 367
+   "edits": 1
   },
   {
    "step": "dot_m53",
    "status": "applied",
-   "input": "b204054c259c64219cb759bedd825499c166560e108504ba316e64aeb1245928",
-   "output": "8a5371de64d6514dd818e633c1a2e60966548dab08f8010f68826fe0c33d5315",
-   "delta": 453
+   "input": "5e8eaf7a17001914a843bd2db18bf54fd632f639df04408c6ab620d4105edae2",
+   "output": "979bb847704d3fb000df8aa7d35f70dcaf11c488330e2a9aea3048fd5de740c5",
+   "edits": 5
   },
   {
    "step": "dot_m43",
    "status": "applied",
-   "input": "8a5371de64d6514dd818e633c1a2e60966548dab08f8010f68826fe0c33d5315",
-   "output": "8575040d7a448d27afd45e810543167660985626d829e4a39ba1a06e4152572a",
-   "delta": 404
+   "input": "979bb847704d3fb000df8aa7d35f70dcaf11c488330e2a9aea3048fd5de740c5",
+   "output": "3f273dd17a47e2ee1fe89ad5583c270dcace1ea05038d9b5cc1f4cb2d9665bb5",
+   "edits": 3
   },
   {
    "step": "dot_m46",
    "status": "applied",
-   "input": "8575040d7a448d27afd45e810543167660985626d829e4a39ba1a06e4152572a",
-   "output": "39594ca7a05bf31234c4d42a8f66148f3affd63a1809a1c132baa464fe16a36c",
-   "delta": 425
+   "input": "3f273dd17a47e2ee1fe89ad5583c270dcace1ea05038d9b5cc1f4cb2d9665bb5",
+   "output": "892d212396774b7e96f22992b0c24377f2d96eb3e6d25fd57e94bd9ceee86a67",
+   "edits": 3
   },
   {
    "step": "dot_m30",
    "status": "applied",
-   "input": "39594ca7a05bf31234c4d42a8f66148f3affd63a1809a1c132baa464fe16a36c",
-   "output": "0398b1a0dc968a1cd76406963ec4f1104cd909836dc8ca8f408db464f7ccc2b8",
-   "delta": 2500
+   "input": "892d212396774b7e96f22992b0c24377f2d96eb3e6d25fd57e94bd9ceee86a67",
+   "output": "938da89366b85a0420041557bcb236adc59ffe4c11ff0c77f812359e80c160d9",
+   "edits": 4
   },
   {
    "step": "dot_m30k2_m37",
    "status": "applied",
-   "input": "0398b1a0dc968a1cd76406963ec4f1104cd909836dc8ca8f408db464f7ccc2b8",
-   "output": "5d2c1af4966af9abaf05e5f6aa444a382a12b2b8ad43ddbd9300142072e3ff38",
-   "delta": 218
+   "input": "938da89366b85a0420041557bcb236adc59ffe4c11ff0c77f812359e80c160d9",
+   "output": "ca2335117c59cfa8da533da7f72e8b7d8321976f80f433f0371da6b203bc60ab",
+   "edits": 1
   },
   {
    "step": "astra_compose",
    "status": "applied",
-   "input": "5d2c1af4966af9abaf05e5f6aa444a382a12b2b8ad43ddbd9300142072e3ff38",
-   "output": "5c8771d1205b2e91f98ede40969479f97c62290a862e9efba7fa9e0d850af460",
-   "delta": 3740
+   "input": "ca2335117c59cfa8da533da7f72e8b7d8321976f80f433f0371da6b203bc60ab",
+   "output": "6f49499ad13ad37c425cb2dd16b1f13133d843373dc4898cd32d2cab219aa191",
+   "edits": "hakem/istemci ortak çevrim içi motor"
   },
   {
    "step": "android_stamp",
    "status": "applied",
-   "input": "5c8771d1205b2e91f98ede40969479f97c62290a862e9efba7fa9e0d850af460",
-   "output": "ea85a762c99004a0eb81f98832a963920f4620463b8fb7b8f70fcc4963932783",
-   "delta": 0
+   "input": "6f49499ad13ad37c425cb2dd16b1f13133d843373dc4898cd32d2cab219aa191",
+   "output": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "edits": 2
   }
  ],
  "excluded": {
   "C2": "RED (güncel A15 kalabalık savaş, QA c2/BATTLE-RED)",
   "C4a/C4b": "RED",
-  "C5_v1": "QA C5 V2 ile değiştirildi (boyutlar arası önbellek hatası)"
+  "C5_v1": "QA C5 V2 ile değiştirildi (boyutlar arası önbellek hatası)",
+  "M12": "RED (QA: Dot a42d99af SECOND-HIT-740-RED); RC1 içindeydi, RC1.1 dışarıda",
+  "P1 sprite-sheet hücre önbelleği": "GERİ ALINDI (gerçek kare maliyetinde yalnız %3–10; ImageBitmap piksel-aynı değil)"
+ },
+ "candidates": {
+  "P2_skin2D_layer_clip": {
+   "status": "ADAY — kullanıcı onayı bekliyor; yayın derlemesinde yok",
+   "flag": "build_rc.py --with-perf-p2",
+   "version": "3.60.324",
+   "package_html_sha256": "40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e",
+   "referee_html_sha256": "cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea",
+   "aab_unsigned_sha256": "668272c5347a957837516224972719818db3fa0660066cf5473741e0b8dafe6f",
+   "perf": "gerçek zamanlı çizilen FPS 7,2–8,3 → 26,7–28,2; gerçek kare maliyeti p50 115,6 → 21,2 ms (60 sn, zorla boşaltma); bellek benzer; hata 0",
+   "pixels": "gölge-yalnız 0 fark; kupa arenası filtresi açık 47–86 px/kare, en çok 2–3/255",
+   "p0": "geçti"
+  }
  },
  "drive_backup": {
-  "folder": "https://drive.google.com/drive/folders/1JtJ-hIxaJJkPeMhZsnGPjkw4Ac-OOBxm",
-  "transfer_manifest": "RC1_Transfer_Manifest.json",
+  "folder": "https://drive.google.com/drive/folders/1Rcj1T_tipBXxw0TfttTnTe_UwNxPuqWo",
+  "manifest": "RC1.1_Transfer_Manifest.json",
   "parts": {
-   "RC1_ArenaForgePro_3.60.322.html": 15,
-   "ArenaForgePro-3.60.322-unsigned.aab": 11
+   "html": 15,
+   "aab": 11
   },
-  "evidence_zip": {
-   "name": "RC1_Kanit_Gorseller_Loglar.zip",
-   "bytes": 4464364,
-   "sha256": "98d8ad115a83b3cc77b2003f7fd375b017ea081da6c39e353de77e0dec3d2f9f"
-  },
-  "readback": "part15 SHA-256 eşleşti"
+  "p2_candidate_folder": "https://drive.google.com/drive/folders/1Hanfu6CeaiWHMXnl79Tr9faEycfU1tkl",
+  "readback": "HTML part15 + P2 AAB part11 hash eşleşti"
  },
  "tests": {
-  "server_db_chain": "7/7 (kupa, cüzdan tek ödeme, profil yarışı, şampiyon ödemesi, Kolosus 4 koltuk atomik sonuç, ödül hakları)",
-  "trophy_b02": "13/13 + makbuz uzlaştırma PASS",
-  "google_pkce_cloud": "3/3",
-  "kolosus_client": "1/1",
-  "interrupted_2v2": "1/1",
-  "server_units": "12/12",
-  "kolosus_2v2_native": "4 Chromium istemci + hakem: 180,1 sn, 4/4 aynı karar A, 4 komut, boss isabeti, koltuk yeniden bağlandı, sayfa hatası 0",
-  "real_server_entry": "1/1 (4 koltuk, hakem tick, kimlikli dönüş, bot devri; yerel, canlı değil)",
-  "nine_modes": "18/18 doğal bitiş (800 normal + 740 düşük, WebGL/SwiftShader), her modda tek sonuç, hata 0, dış ağ 0; ödül/kupa/ilerleme farkları A15 ile birebir",
-  "minions_59": "59/59 her iki takımda (740 dost, 800 rakip) çizim + saldırı/özel yetenek, hata 0; ölen tiplerde mezar kaydı",
-  "natural_match_740": "zafer, hata 0, ters derinlik 809→0"
+  "p0": "p0-tests.sh 17 bölüm geçti (evidence/p0-rc11.txt)",
+  "nine_modes": "18/18, farklar RC1 ve A15 ile birebir (evidence/nine-modes-rc11.json)",
+  "minions_59": "59/59 × 2 (evidence/m59-smoke-rc11.json)",
+  "m30_m37_natural": "740 ve 800 doğal zafer, hata 0 (evidence/m30m37-natural.json)",
+  "performance": "evidence/perf-p1-p2.json",
+  "not_run": "sunucu/qa/import.test.cjs (Astra yerel üretim şeması rolü gerekir; HTML bağımsız)"
  },
  "open": [
-  "Fiziksel Android cihaz testi (kullanıcı)",
-  "Play Console son sürüm kodu doğrulaması ve AAB imzalama/yükleme (kullanıcı onayı)",
-  "Canlı Render/Supabase dağıtımı ve üretim DB geçişi (kullanıcı onayı)",
-  "Performans: çok tipli kalabalık savaşta afA14Draw çağrı başına ~11 ms ve AFNewMinions ~2 ms; A14–A16 çizicilerine dokunma yasağı nedeniyle düzeltme uygulanmadı",
-  "M30 kural 2 ve M37, A15 satırına anlamsal olarak taşındı (bayt-pin yerine); doğal maçta ayrı görsel kabul gerekir",
-  "C1 maç temposunu değiştirir (hasar/menzil/süre değerleri aynı); örn. Bayrak 61,8→41,0 sn"
+  "P2 için kullanıcı onayı",
+  "fiziksel cihaz testi (kullanıcı)",
+  "Play Console son sürüm kodu + imza + yükleme (kullanıcı)",
+  "canlı Render/Supabase dağıtımı ve üretim DB geçişi (onay gerekli)",
+  "Astra özel paketini RC1.1 ile yeniden doğrulamalı (RC1-OPS.md/QA.md metni RC1 diyor)"
  ]
 }

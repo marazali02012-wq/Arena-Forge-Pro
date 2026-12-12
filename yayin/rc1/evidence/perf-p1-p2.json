@@ -1,0 +1,2634 @@
+{
+ "date": "2026-12-12",
+ "environment": {
+  "where": "bulut konteyneri, 4 çekirdek, headless Chromium (yazılımsal Canvas; GL satırları SwiftShader)",
+  "game_frame_cap": "oyun 4 çekirdeği LOW_POWER_DEVICE sayar → 30 FPS tavanı (RENDER_FRAME_MS 33,3)",
+  "viewport": "740×360 CSS, oyun tuvali 1110×540",
+  "crowd": "36 birim başlangıç, 59 oynanabilir türün hepsi, takviyeyle ≤42 canlı, HP×6, portal HP sabit",
+  "caveat": "Android FPS ölçümü değildir; fiziksel cihaz testi kullanıcıya aittir.",
+  "method_note": "drawImage süreleri tek başına yanıltıcı: Chrome tuvali kare sonunda rasterleştirir. Gerçek maliyet için RT_FLUSH=1 her çizimden sonra getImageData(0,0,1,1) ile kaydı zorla boşaltır (draw+flush)."
+ },
+ "p1_atlas_cell_cache": {
+  "status": "GERİ ALINDI",
+  "realtime_uncapped_rc1_vs_p1": {
+   "rc1-30": {
+    "duration": 30,
+    "fps": 98.67,
+    "renderedFps": 7.8,
+    "drawOver33": 234,
+    "drawOver16": 234,
+    "units": 43,
+    "errors": 0,
+    "elapsed": 30,
+    "draw": {
+     "n": 234,
+     "p50": 95.8,
+     "p95": 154.8,
+     "p99": 232.1,
+     "max": 673.2
+    },
+    "interval": {
+     "n": 2959,
+     "p50": 0.4,
+     "p95": 99,
+     "p99": 147.8,
+     "max": 724.2
+    },
+    "tick": {
+     "n": 2960,
+     "p50": 0,
+     "p95": 91.3,
+     "p99": 137.3,
+     "max": 674
+    },
+    "heapMB": {
+     "start": 245,
+     "end": 239.1,
+     "max": 312
+    },
+    "rendererRssMB": {
+     "start": 895,
+     "end": 1181,
+     "max": 1258
+    },
+    "pageErrors": 0
+   },
+   "p1-30": {
+    "duration": 30.07,
+    "fps": 93.22,
+    "renderedFps": 7.78,
+    "drawOver33": 53,
+    "drawOver16": 101,
+    "units": 43,
+    "errors": 0,
+    "elapsed": 30,
+    "draw": {
+     "n": 234,
+     "p50": 10.7,
+     "p95": 93.3,
+     "p99": 236.8,
+     "max": 606.5
+    },
+    "interval": {
+     "n": 2802,
+     "p50": 0.4,
+     "p95": 99.8,
+     "p99": 149.4,
+     "max": 713.4
+    },
+    "tick": {
+     "n": 2803,
+     "p50": 0,
+     "p95": 10.1,
+     "p99": 60.1,
+     "max": 608.3
+    },
+    "heapMB": {
+     "start": 215.1,
+     "end": 291,
+     "max": 294.9
+    },
+    "rendererRssMB": {
+     "start": 910,
+     "end": 1187,
+     "max": 1219
+    },
+    "pageErrors": 0,
+    "p1CellCache": {
+     "bytes": 127648256,
+     "budget": 128000000,
+     "sheets": 50
+    }
+   },
+   "rc1-60": {
+    "duration": 60.02,
+    "fps": 95.95,
+    "renderedFps": 7.51,
+    "drawOver33": 401,
+    "drawOver16": 421,
+    "units": 41,
+    "errors": 0,
+    "elapsed": 60,
+    "draw": {
+     "n": 451,
+     "p50": 93.3,
+     "p95": 160.7,
+     "p99": 225.7,
+     "max": 737.6
+    },
+    "interval": {
+     "n": 5758,
+     "p50": 0.3,
+     "p95": 103.5,
+     "p99": 153.1,
+     "max": 758.7
+    },
+    "tick": {
+     "n": 5759,
+     "p50": 0,
+     "p95": 87.8,
+     "p99": 136.4,
+     "max": 745.1
+    },
+    "heapMB": {
+     "start": 223.6,
+     "end": 225.1,
+     "max": 311.5
+    },
+    "rendererRssMB": {
+     "start": 828,
+     "end": 1259,
+     "max": 1279
+    },
+    "pageErrors": 0
+   },
+   "p1-60": {
+    "duration": 60.1,
+    "fps": 78.02,
+    "renderedFps": 7.09,
+    "drawOver33": 148,
+    "drawOver16": 241,
+    "units": 42,
+    "errors": 0,
+    "elapsed": 60,
+    "draw": {
+     "n": 426,
+     "p50": 26.6,
+     "p95": 81.5,
+     "p99": 169.3,
+     "max": 679.8
+    },
+    "interval": {
+     "n": 4688,
+     "p50": 0.4,
+     "p95": 116.9,
+     "p99": 174.7,
+     "max": 870.6
+    },
+    "tick": {
+     "n": 4689,
+     "p50": 0,
+     "p95": 24.2,
+     "p99": 70.8,
+     "max": 701.3
+    },
+    "heapMB": {
+     "start": 207.8,
+     "end": 231,
+     "max": 237.3
+    },
+    "rendererRssMB": {
+     "start": 886,
+     "end": 1159,
+     "max": 1186
+    },
+    "pageErrors": 0,
+    "p1CellCache": {
+     "bytes": 125745152,
+     "budget": 128000000,
+     "sheets": 48
+    },
+    "diag": {
+     "low": true,
+     "cores": 4,
+     "renderMs": 33.333333333333336
+    }
+   },
+   "rc1-120": {
+    "duration": 120.09,
+    "fps": 94.28,
+    "renderedFps": 7.18,
+    "drawOver33": 817,
+    "drawOver16": 844,
+    "units": 43,
+    "errors": 0,
+    "elapsed": 120,
+    "draw": {
+     "n": 862,
+     "p50": 103.4,
+     "p95": 160.8,
+     "p99": 190.5,
+     "max": 747.8
+    },
+    "interval": {
+     "n": 11321,
+     "p50": 0.4,
+     "p95": 104.5,
+     "p99": 162.9,
+     "max": 784.4
+    },
+    "tick": {
+     "n": 11322,
+     "p50": 0,
+     "p95": 98,
+     "p99": 143.7,
+     "max": 755.2
+    },
+    "heapMB": {
+     "start": 219,
+     "end": 211.6,
+     "max": 301.7
+    },
+    "rendererRssMB": {
+     "start": 878,
+     "end": 1219,
+     "max": 1283
+    },
+    "pageErrors": 0,
+    "diag": {
+     "low": true,
+     "cores": 4,
+     "renderMs": 33.333333333333336
+    }
+   },
+   "p1-120": {
+    "duration": 120.07,
+    "fps": 145.69,
+    "renderedFps": 7.7,
+    "drawOver33": 140,
+    "drawOver16": 296,
+    "units": 42,
+    "errors": 0,
+    "elapsed": 120.1,
+    "draw": {
+     "n": 924,
+     "p50": 6.8,
+     "p95": 69.3,
+     "p99": 134.6,
+     "max": 615.1
+    },
+    "interval": {
+     "n": 17492,
+     "p50": 0.4,
+     "p95": 86.6,
+     "p99": 122.2,
+     "max": 759
+    },
+    "tick": {
+     "n": 17493,
+     "p50": 0,
+     "p95": 6.5,
+     "p99": 31.8,
+     "max": 616.7
+    },
+    "heapMB": {
+     "start": 230.2,
+     "end": 227.8,
+     "max": 280.9
+    },
+    "rendererRssMB": {
+     "start": 911,
+     "end": 1205,
+     "max": 1205
+    },
+    "pageErrors": 0,
+    "p1CellCache": {
+     "bytes": 126784256,
+     "budget": 128000000,
+     "sheets": 47
+    },
+    "diag": {
+     "low": true,
+     "cores": 4,
+     "renderMs": 33.333333333333336
+    }
+   }
+  },
+  "forced_flush_20s": {
+   "rc1": {
+    "duration": 20,
+    "fps": 136.19,
+    "renderedFps": 6.65,
+    "drawOver33": 133,
+    "drawOver16": 133,
+    "units": 43,
+    "errors": 0,
+    "elapsed": 19.9,
+    "draw": {
+     "n": 133,
+     "p50": 104.7,
+     "p95": 166.8,
+     "p99": 542.6,
+     "max": 713
+    },
+    "flush": {
+     "n": 133,
+     "p50": 6.9,
+     "p95": 47.6,
+     "p99": 92.1,
+     "max": 265
+    },
+    "drawPlusFlush": {
+     "n": 133,
+     "p50": 115.3,
+     "p95": 194.3,
+     "p99": 634.7,
+     "max": 713.6
+    },
+    "interval": {
+     "n": 2723,
+     "p50": 0.4,
+     "p95": 17.1,
+     "p99": 141.5,
+     "max": 739.2
+    },
+    "tick": {
+     "n": 2724,
+     "p50": 0,
+     "p95": 5.7,
+     "p99": 146.3,
+     "max": 716.6
+    },
+    "heapMB": {
+     "start": 214.7,
+     "end": 200.2,
+     "max": 239.7
+    },
+    "rendererRssMB": {
+     "start": 866,
+     "end": 1062,
+     "max": 1082
+    },
+    "pageErrors": 0,
+    "diag": {
+     "low": true,
+     "cores": 4,
+     "renderMs": 33.333333333333336
+    }
+   },
+   "p1": {
+    "duration": 20.05,
+    "fps": 97.19,
+    "renderedFps": 7.18,
+    "drawOver33": 22,
+    "drawOver16": 52,
+    "units": 42,
+    "errors": 0,
+    "elapsed": 20,
+    "draw": {
+     "n": 144,
+     "p50": 7.2,
+     "p95": 125.5,
+     "p99": 549.9,
+     "max": 558.2
+    },
+    "flush": {
+     "n": 144,
+     "p50": 94,
+     "p95": 118.5,
+     "p99": 155.8,
+     "max": 231.5
+    },
+    "drawPlusFlush": {
+     "n": 144,
+     "p50": 103.2,
+     "p95": 174.3,
+     "p99": 592.6,
+     "max": 659.6
+    },
+    "interval": {
+     "n": 1948,
+     "p50": 0.4,
+     "p95": 100.3,
+     "p99": 147.6,
+     "max": 716.9
+    },
+    "tick": {
+     "n": 1949,
+     "p50": 0,
+     "p95": 100.9,
+     "p99": 142.9,
+     "max": 660.8
+    },
+    "heapMB": {
+     "start": 219.7,
+     "end": 257,
+     "max": 264.7
+    },
+    "rendererRssMB": {
+     "start": 948,
+     "end": 1138,
+     "max": 1138
+    },
+    "pageErrors": 0,
+    "p1CellCache": {
+     "bytes": 122528256,
+     "budget": 128000000,
+     "sheets": 48
+    },
+    "diag": {
+     "low": true,
+     "cores": 4,
+     "renderMs": 33.333333333333336
+    }
+   }
+  },
+  "swiftshader_gl_20s": {
+   "rc1": {
+    "duration": 20.03,
+    "fps": 9.59,
+    "renderedFps": 6.74,
+    "drawOver33": 135,
+    "drawOver16": 135,
+    "units": 42,
+    "errors": 0,
+    "elapsed": 19.9,
+    "draw": {
+     "n": 135,
+     "p50": 108,
+     "p95": 196.1,
+     "p99": 546.1,
+     "max": 689.5
+    },
+    "interval": {
+     "n": 191,
+     "p50": 100.1,
+     "p95": 200,
+     "p99": 700,
+     "max": 750
+    },
+    "tick": {
+     "n": 192,
+     "p50": 100.6,
+     "p95": 170.6,
+     "p99": 561.3,
+     "max": 690.3
+    },
+    "heapMB": {
+     "start": 224.6,
+     "end": 258.3,
+     "max": 258.3
+    },
+    "rendererRssMB": {
+     "start": 823,
+     "end": 1125,
+     "max": 1125
+    },
+    "pageErrors": 0,
+    "diag": {
+     "low": true,
+     "cores": 4,
+     "renderMs": 33.333333333333336
+    }
+   },
+   "p1": {
+    "duration": 20.02,
+    "fps": 10.39,
+    "renderedFps": 7.39,
+    "drawOver33": 39,
+    "drawOver16": 66,
+    "units": 42,
+    "errors": 0,
+    "elapsed": 20,
+    "draw": {
+     "n": 148,
+     "p50": 12,
+     "p95": 127.6,
+     "p99": 584.7,
+     "max": 607.1
+    },
+    "interval": {
+     "n": 207,
+     "p50": 100,
+     "p95": 166.7,
+     "p99": 516.61,
+     "max": 733.3
+    },
+    "tick": {
+     "n": 208,
+     "p50": 9.8,
+     "p95": 98.9,
+     "p99": 231.1,
+     "max": 608.5
+    },
+    "heapMB": {
+     "start": 211.8,
+     "end": 211.8,
+     "max": 211.8
+    },
+    "rendererRssMB": {
+     "start": 896,
+     "end": 1137,
+     "max": 1137
+    },
+    "pageErrors": 0,
+    "p1CellCache": {
+     "bytes": 122528256,
+     "budget": 128000000,
+     "sheets": 48
+    },
+    "diag": {
+     "low": true,
+     "cores": 4,
+     "renderMs": 33.333333333333336
+    }
+   }
+  },
+  "pixel_imagebitmap_vs_image_software": {
+   "mode": "software",
+   "sheets": 19,
+   "cases": 656,
+   "identical": 128,
+   "maxChannelDiff": 255,
+   "diffPixelRatio": 0.00946893,
+   "pixelsOver8": 343262
+  },
+  "pixel_cause_experiment": {
+   "A13": {
+    "natural": [
+     1024,
+     1024
+    ],
+    "R": [
+     {
+      "sc": 0.3,
+      "q": "low",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 1408,
+       "m": 255,
+       "o": 771,
+       "mean": 22.3
+      },
+      "img_vs_cellBitmap": {
+       "d": 1408,
+       "m": 255,
+       "o": 771,
+       "mean": 22.3
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 1408,
+       "m": 255,
+       "o": 771,
+       "mean": 22.3
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      }
+     },
+     {
+      "sc": 0.3,
+      "q": "high",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 1584,
+       "m": 255,
+       "o": 533,
+       "mean": 23.6
+      },
+      "img_vs_cellBitmap": {
+       "d": 1584,
+       "m": 255,
+       "o": 533,
+       "mean": 23.6
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 1584,
+       "m": 255,
+       "o": 533,
+       "mean": 23.6
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 1,
+       "m": 1,
+       "o": 0,
+       "mean": 1
+      }
+     },
+     {
+      "sc": 0.45,
+      "q": "low",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 3219,
+       "m": 236,
+       "o": 1809,
+       "mean": 23.2
+      },
+      "img_vs_cellBitmap": {
+       "d": 3219,
+       "m": 236,
+       "o": 1809,
+       "mean": 23.2
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 3219,
+       "m": 236,
+       "o": 1809,
+       "mean": 23.2
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      }
+     },
+     {
+      "sc": 0.45,
+      "q": "high",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 3295,
+       "m": 255,
+       "o": 971,
+       "mean": 11.1
+      },
+      "img_vs_cellBitmap": {
+       "d": 3295,
+       "m": 255,
+       "o": 971,
+       "mean": 11.1
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 3295,
+       "m": 255,
+       "o": 971,
+       "mean": 11.1
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 3,
+       "m": 1,
+       "o": 0,
+       "mean": 1
+      }
+     },
+     {
+      "sc": 1,
+      "q": "low",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellBitmap": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      }
+     },
+     {
+      "sc": 1,
+      "q": "high",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 15186,
+       "m": 255,
+       "o": 1861,
+       "mean": 14.1
+      },
+      "img_vs_cellBitmap": {
+       "d": 15186,
+       "m": 255,
+       "o": 1861,
+       "mean": 14.1
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 15186,
+       "m": 255,
+       "o": 1861,
+       "mean": 14.1
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      }
+     }
+    ]
+   },
+   "A14": {
+    "natural": [
+     1536,
+     2304
+    ],
+    "R": [
+     {
+      "sc": 0.3,
+      "q": "low",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 3187,
+       "m": 195,
+       "o": 1343,
+       "mean": 14.4
+      },
+      "img_vs_cellBitmap": {
+       "d": 3187,
+       "m": 195,
+       "o": 1343,
+       "mean": 14.4
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 3187,
+       "m": 195,
+       "o": 1343,
+       "mean": 14.4
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      }
+     },
+     {
+      "sc": 0.3,
+      "q": "high",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 3438,
+       "m": 255,
+       "o": 721,
+       "mean": 12.1
+      },
+      "img_vs_cellBitmap": {
+       "d": 3438,
+       "m": 255,
+       "o": 721,
+       "mean": 12.1
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 3438,
+       "m": 255,
+       "o": 721,
+       "mean": 12.1
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 5,
+       "m": 2,
+       "o": 0,
+       "mean": 1.4
+      }
+     },
+     {
+      "sc": 0.45,
+      "q": "low",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 7173,
+       "m": 206,
+       "o": 3045,
+       "mean": 14.7
+      },
+      "img_vs_cellBitmap": {
+       "d": 7173,
+       "m": 206,
+       "o": 3045,
+       "mean": 14.7
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 7173,
+       "m": 206,
+       "o": 3045,
+       "mean": 14.7
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      }
+     },
+     {
+      "sc": 0.45,
+      "q": "high",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 7221,
+       "m": 255,
+       "o": 1274,
+       "mean": 5.9
+      },
+      "img_vs_cellBitmap": {
+       "d": 7221,
+       "m": 255,
+       "o": 1275,
+       "mean": 5.9
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 7221,
+       "m": 255,
+       "o": 1275,
+       "mean": 5.9
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 13,
+       "m": 2,
+       "o": 0,
+       "mean": 1.2
+      }
+     },
+     {
+      "sc": 1,
+      "q": "low",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellBitmap": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      }
+     },
+     {
+      "sc": 1,
+      "q": "high",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 33191,
+       "m": 22,
+       "o": 393,
+       "mean": 1.9
+      },
+      "img_vs_cellBitmap": {
+       "d": 33196,
+       "m": 22,
+       "o": 393,
+       "mean": 1.9
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 33196,
+       "m": 22,
+       "o": 393,
+       "mean": 1.9
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 55,
+       "m": 2,
+       "o": 0,
+       "mean": 1.1
+      }
+     }
+    ]
+   },
+   "A15": {
+    "natural": [
+     1536,
+     2304
+    ],
+    "R": [
+     {
+      "sc": 0.3,
+      "q": "low",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 3351,
+       "m": 255,
+       "o": 702,
+       "mean": 9.8
+      },
+      "img_vs_cellBitmap": {
+       "d": 3351,
+       "m": 255,
+       "o": 702,
+       "mean": 9.8
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 3351,
+       "m": 255,
+       "o": 702,
+       "mean": 9.8
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      }
+     },
+     {
+      "sc": 0.3,
+      "q": "high",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 3573,
+       "m": 255,
+       "o": 471,
+       "mean": 11.3
+      },
+      "img_vs_cellBitmap": {
+       "d": 3573,
+       "m": 255,
+       "o": 472,
+       "mean": 11.3
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 3573,
+       "m": 255,
+       "o": 472,
+       "mean": 11.3
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 3,
+       "m": 2,
+       "o": 0,
+       "mean": 1.3
+      }
+     },
+     {
+      "sc": 0.45,
+      "q": "low",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 7529,
+       "m": 255,
+       "o": 1701,
+       "mean": 10.7
+      },
+      "img_vs_cellBitmap": {
+       "d": 7529,
+       "m": 255,
+       "o": 1701,
+       "mean": 10.7
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 7529,
+       "m": 255,
+       "o": 1701,
+       "mean": 10.7
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      }
+     },
+     {
+      "sc": 0.45,
+      "q": "high",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 7621,
+       "m": 255,
+       "o": 694,
+       "mean": 4.3
+      },
+      "img_vs_cellBitmap": {
+       "d": 7621,
+       "m": 255,
+       "o": 694,
+       "mean": 4.3
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 7621,
+       "m": 255,
+       "o": 694,
+       "mean": 4.3
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 11,
+       "m": 3,
+       "o": 0,
+       "mean": 1.5
+      }
+     },
+     {
+      "sc": 1,
+      "q": "low",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellBitmap": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      }
+     },
+     {
+      "sc": 1,
+      "q": "high",
+      "img_vs_img": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_fullBitmap": {
+       "d": 36498,
+       "m": 21,
+       "o": 213,
+       "mean": 1.6
+      },
+      "img_vs_cellBitmap": {
+       "d": 36501,
+       "m": 21,
+       "o": 221,
+       "mean": 1.6
+      },
+      "img_vs_cellImage": {
+       "d": 0,
+       "m": 0,
+       "o": 0,
+       "mean": 0
+      },
+      "img_vs_cellCanvas": {
+       "d": 36501,
+       "m": 21,
+       "o": 221,
+       "mean": 1.6
+      },
+      "fullBitmap_vs_cellBitmap": {
+       "d": 28,
+       "m": 8,
+       "o": 0,
+       "mean": 3.8
+      }
+     }
+    ]
+   }
+  }
+ },
+ "frame_cost_breakdown_round_robin_flush": {
+  "L1_rc1": {
+   "frames": 473,
+   "errors": 0,
+   "configs": {
+    "base": {
+     "n": 34,
+     "totalP50": 111.9,
+     "drawP50": 96.4,
+     "flushP50": 7.2,
+     "totalMean": 130.14,
+     "savedVsBaseP50": 0.0,
+     "stubInstalled": true
+    },
+    "drawBackground": {
+     "n": 34,
+     "totalP50": 112.1,
+     "drawP50": 96.3,
+     "flushP50": 6.8,
+     "totalMean": 132.51,
+     "savedVsBaseP50": -0.2,
+     "stubInstalled": true
+    },
+    "drawHero": {
+     "n": 34,
+     "totalP50": 5.2,
+     "drawP50": 1.6,
+     "flushP50": 3.4,
+     "totalMean": 6.69,
+     "savedVsBaseP50": 106.7,
+     "stubInstalled": true
+    },
+    "afA13Draw+afA14Draw+afA15Draw": {
+     "n": 34,
+     "totalP50": 117.2,
+     "drawP50": 44,
+     "flushP50": 85.8,
+     "totalMean": 124.26,
+     "savedVsBaseP50": -5.3,
+     "stubInstalled": true
+    },
+    "afpDrawAtlasUnit": {
+     "n": 34,
+     "totalP50": 110,
+     "drawP50": 91.2,
+     "flushP50": 5.9,
+     "totalMean": 112.96,
+     "savedVsBaseP50": 1.9,
+     "stubInstalled": true
+    },
+    "af285Draw": {
+     "n": 34,
+     "totalP50": 114.6,
+     "drawP50": 97.1,
+     "flushP50": 7.1,
+     "totalMean": 124.81,
+     "savedVsBaseP50": -2.7,
+     "stubInstalled": true
+    },
+    "AFX.draw": {
+     "n": 34,
+     "totalP50": 115.9,
+     "drawP50": 99,
+     "flushP50": 6.6,
+     "totalMean": 122.63,
+     "savedVsBaseP50": -4.0,
+     "stubInstalled": true
+    },
+    "drawParticles": {
+     "n": 34,
+     "totalP50": 109.8,
+     "drawP50": 96.9,
+     "flushP50": 6.4,
+     "totalMean": 117.98,
+     "savedVsBaseP50": 2.1,
+     "stubInstalled": true
+    },
+    "afp295DrawLive+afp295DrawGroundShadows": {
+     "n": 34,
+     "totalP50": 120.1,
+     "drawP50": 105.1,
+     "flushP50": 7.2,
+     "totalMean": 123.03,
+     "savedVsBaseP50": -8.2,
+     "stubInstalled": true
+    },
+    "drawAmbientEffects+af332DrawZones+drawAFPortalAnim": {
+     "n": 34,
+     "totalP50": 110.7,
+     "drawP50": 100.2,
+     "flushP50": 6.5,
+     "totalMean": 114.74,
+     "savedVsBaseP50": 1.2,
+     "stubInstalled": true
+    },
+    "af321DrawTrails+af321DrawProjectiles+drawShots": {
+     "n": 34,
+     "totalP50": 112.6,
+     "drawP50": 97.7,
+     "flushP50": 6.7,
+     "totalMean": 116.21,
+     "savedVsBaseP50": -0.7,
+     "stubInstalled": true
+    },
+    "af327DrawFx+af222DrawProcs+af332DrawFxExtra+afV310SoulLayers+afV310ChainLayer": {
+     "n": 33,
+     "totalP50": 117.9,
+     "drawP50": 99.2,
+     "flushP50": 7.7,
+     "totalMean": 119.4,
+     "savedVsBaseP50": -6.0,
+     "stubInstalled": true
+    },
+    "drawCombatTexts+af310DrawShadowCaptions+af328DrawTeamMarks+afG18DrawDeploymentLabels": {
+     "n": 33,
+     "totalP50": 112.4,
+     "drawP50": 100.8,
+     "flushP50": 6.3,
+     "totalMean": 134.72,
+     "savedVsBaseP50": -0.5,
+     "stubInstalled": true
+    },
+    "drawFallenUnits+af316DrawGraves": {
+     "n": 33,
+     "totalP50": 114.4,
+     "drawP50": 98.5,
+     "flushP50": 7,
+     "totalMean": 121.84,
+     "savedVsBaseP50": -2.5,
+     "stubInstalled": true
+    }
+   }
+  },
+  "L1_p1": {
+   "frames": 500,
+   "errors": 0,
+   "configs": {
+    "base": {
+     "n": 36,
+     "totalP50": 108.9,
+     "drawP50": 8.7,
+     "flushP50": 93.6,
+     "totalMean": 120.23,
+     "savedVsBaseP50": 0.0,
+     "stubInstalled": true
+    },
+    "drawBackground": {
+     "n": 36,
+     "totalP50": 103.4,
+     "drawP50": 8,
+     "flushP50": 94.1,
+     "totalMean": 120.79,
+     "savedVsBaseP50": 5.5,
+     "stubInstalled": true
+    },
+    "drawHero": {
+     "n": 36,
+     "totalP50": 5.2,
+     "drawP50": 1.6,
+     "flushP50": 3.5,
+     "totalMean": 6.65,
+     "savedVsBaseP50": 103.7,
+     "stubInstalled": true
+    },
+    "afA13Draw+afA14Draw+afA15Draw": {
+     "n": 36,
+     "totalP50": 111.9,
+     "drawP50": 11.4,
+     "flushP50": 96.1,
+     "totalMean": 116.95,
+     "savedVsBaseP50": -3.0,
+     "stubInstalled": true
+    },
+    "afpDrawAtlasUnit": {
+     "n": 36,
+     "totalP50": 99.4,
+     "drawP50": 6.3,
+     "flushP50": 91.6,
+     "totalMean": 104.07,
+     "savedVsBaseP50": 9.5,
+     "stubInstalled": true
+    },
+    "af285Draw": {
+     "n": 36,
+     "totalP50": 102,
+     "drawP50": 7,
+     "flushP50": 93.5,
+     "totalMean": 131.03,
+     "savedVsBaseP50": 6.9,
+     "stubInstalled": true
+    },
+    "AFX.draw": {
+     "n": 36,
+     "totalP50": 106.1,
+     "drawP50": 7.1,
+     "flushP50": 93.4,
+     "totalMean": 111.52,
+     "savedVsBaseP50": 2.8,
+     "stubInstalled": true
+    },
+    "drawParticles": {
+     "n": 36,
+     "totalP50": 117.6,
+     "drawP50": 21.3,
+     "flushP50": 93.3,
+     "totalMean": 115.75,
+     "savedVsBaseP50": -8.7,
+     "stubInstalled": true
+    },
+    "afp295DrawLive+afp295DrawGroundShadows": {
+     "n": 36,
+     "totalP50": 113.4,
+     "drawP50": 10.7,
+     "flushP50": 93.4,
+     "totalMean": 114.21,
+     "savedVsBaseP50": -4.5,
+     "stubInstalled": true
+    },
+    "drawAmbientEffects+af332DrawZones+drawAFPortalAnim": {
+     "n": 36,
+     "totalP50": 111.1,
+     "drawP50": 8.3,
+     "flushP50": 93.9,
+     "totalMean": 113.85,
+     "savedVsBaseP50": -2.2,
+     "stubInstalled": true
+    },
+    "af321DrawTrails+af321DrawProjectiles+drawShots": {
+     "n": 35,
+     "totalP50": 100.7,
+     "drawP50": 8.6,
+     "flushP50": 92.4,
+     "totalMean": 107.19,
+     "savedVsBaseP50": 8.2,
+     "stubInstalled": true
+    },
+    "af327DrawFx+af222DrawProcs+af332DrawFxExtra+afV310SoulLayers+afV310ChainLayer": {
+     "n": 35,
+     "totalP50": 100.8,
+     "drawP50": 6.4,
+     "flushP50": 93.7,
+     "totalMean": 106.93,
+     "savedVsBaseP50": 8.1,
+     "stubInstalled": true
+    },
+    "drawCombatTexts+af310DrawShadowCaptions+af328DrawTeamMarks+afG18DrawDeploymentLabels": {
+     "n": 35,
+     "totalP50": 100.6,
+     "drawP50": 5.9,
+     "flushP50": 93.3,
+     "totalMean": 103.33,
+     "savedVsBaseP50": 8.3,
+     "stubInstalled": true
+    },
+    "drawFallenUnits+af316DrawGraves": {
+     "n": 35,
+     "totalP50": 105.7,
+     "drawP50": 8.5,
+     "flushP50": 93.1,
+     "totalMean": 110.57,
+     "savedVsBaseP50": 3.2,
+     "stubInstalled": true
+    }
+   }
+  },
+  "L2_rc1_unit_renderers": {
+   "frames": 585,
+   "errors": 103,
+   "configs": {
+    "base": {
+     "n": 42,
+     "totalP50": 109.1,
+     "drawP50": 98.3,
+     "flushP50": 5.6,
+     "totalMean": 106.77,
+     "savedVsBaseP50": 0.0,
+     "stubInstalled": true
+    },
+    "drawHero": {
+     "n": 42,
+     "totalP50": 4.9,
+     "drawP50": 1.4,
+     "flushP50": 3.3,
+     "totalMean": 6.64,
+     "savedVsBaseP50": 104.2,
+     "stubInstalled": true
+    },
+    "AF321.skin2D": {
+     "n": 42,
+     "totalP50": 9.1,
+     "drawP50": 5.9,
+     "flushP50": 3.5,
+     "totalMean": 26.14,
+     "savedVsBaseP50": 100.0,
+     "stubInstalled": true
+    },
+    "AF321.draw2D": {
+     "n": 42,
+     "totalP50": 108.1,
+     "drawP50": 101.1,
+     "flushP50": 5.3,
+     "totalMean": 116.97,
+     "savedVsBaseP50": 1.0,
+     "stubInstalled": true
+    },
+    "AF321.bowCanvas": {
+     "n": 42,
+     "totalP50": 102.2,
+     "drawP50": 92.1,
+     "flushP50": 5.2,
+     "totalMean": 102.5,
+     "savedVsBaseP50": 6.9,
+     "stubInstalled": true
+    },
+    "afBatchDraw2D": {
+     "n": 42,
+     "totalP50": 110.4,
+     "drawP50": 100.4,
+     "flushP50": 5.1,
+     "totalMean": 108.83,
+     "savedVsBaseP50": -1.3,
+     "stubInstalled": true
+    },
+    "afM01DrawBakedAttack": {
+     "n": 42,
+     "totalP50": 108.8,
+     "drawP50": 92.6,
+     "flushP50": 6.7,
+     "totalMean": 112.42,
+     "savedVsBaseP50": 0.3,
+     "stubInstalled": true
+    },
+    "afTank2DDrawBakedAttack": {
+     "n": 42,
+     "totalP50": 106.8,
+     "drawP50": 91.9,
+     "flushP50": 5.8,
+     "totalMean": 109.55,
+     "savedVsBaseP50": 2.3,
+     "stubInstalled": true
+    },
+    "af320DrawHeroLegacy": {
+     "n": 42,
+     "totalP50": 114.3,
+     "drawP50": 96.5,
+     "flushP50": 7.1,
+     "totalMean": 118.31,
+     "savedVsBaseP50": -5.2,
+     "stubInstalled": true
+    },
+    "afp177DrawHero+afp179DrawHero": {
+     "n": 42,
+     "totalP50": 4.1,
+     "drawP50": 1.1,
+     "flushP50": 2.8,
+     "totalMean": 5.54,
+     "savedVsBaseP50": 105.0,
+     "stubInstalled": true
+    },
+    "afA13Draw+afA14Draw+afA15Draw": {
+     "n": 42,
+     "totalP50": 123,
+     "drawP50": 67.3,
+     "flushP50": 82.1,
+     "totalMean": 121.15,
+     "savedVsBaseP50": -13.9,
+     "stubInstalled": true
+    },
+    "afpDrawAtlasUnit": {
+     "n": 41,
+     "totalP50": 110,
+     "drawP50": 90.5,
+     "flushP50": 3.9,
+     "totalMean": 114.53,
+     "savedVsBaseP50": -0.9,
+     "stubInstalled": true
+    },
+    "AF321.pose": {
+     "n": 41,
+     "totalP50": 103.6,
+     "drawP50": 103.1,
+     "flushP50": 0.4,
+     "totalMean": 101.17,
+     "savedVsBaseP50": 5.5,
+     "stubInstalled": true
+    },
+    "af36DrawBossArtwork": {
+     "n": 41,
+     "totalP50": 97.1,
+     "drawP50": 93,
+     "flushP50": 0.5,
+     "totalMean": 92.39,
+     "savedVsBaseP50": 12.0,
+     "stubInstalled": true
+    }
+   }
+  },
+  "L3_rc1_skin2D_filter_shadow": {
+   "frames": 646,
+   "errors": 0,
+   "configs": {
+    "base": {
+     "n": 130,
+     "totalP50": 125.5,
+     "drawP50": 121.2,
+     "flushP50": 5.6,
+     "totalMean": 136.38,
+     "savedVsBaseP50": 0.0,
+     "stubInstalled": true
+    },
+    "x:noShadow": {
+     "n": 129,
+     "totalP50": 69.4,
+     "drawP50": 62.2,
+     "flushP50": 5.9,
+     "totalMean": 76.39,
+     "savedVsBaseP50": 56.1,
+     "stubInstalled": true
+    },
+    "x:noVibrance": {
+     "n": 129,
+     "totalP50": 40.5,
+     "drawP50": 34.6,
+     "flushP50": 7,
+     "totalMean": 45.88,
+     "savedVsBaseP50": 85.0,
+     "stubInstalled": true
+    },
+    "x:noShadowNoVibrance": {
+     "n": 129,
+     "totalP50": 39.7,
+     "drawP50": 33.3,
+     "flushP50": 7.1,
+     "totalMean": 40.8,
+     "savedVsBaseP50": 85.8,
+     "stubInstalled": true
+    },
+    "AF321.skin2D": {
+     "n": 129,
+     "totalP50": 9.2,
+     "drawP50": 5.6,
+     "flushP50": 3.5,
+     "totalMean": 11.68,
+     "savedVsBaseP50": 116.3,
+     "stubInstalled": true
+    }
+   }
+  },
+  "note": "Bir yapılandırma o karede ilgili çiziciyi devre dışı bırakır (yalnız ölçüm); kaydedilen fark o çizicinin gerçek kare maliyetidir."
+ },
+ "p2_skin2D_layer_clip": {
+  "status": "ADAY — kullanıcı onayı bekliyor; yayın derlemesinde yok (build_rc.py --with-perf-p2)",
+  "forced_flush_30s_rc1_vs_p2": {
+   "rc1": {
+    "duration": 30.17,
+    "fps": 93.54,
+    "renderedFps": 7.72,
+    "drawOver33": 233,
+    "drawOver16": 233,
+    "units": 43,
+    "errors": 0,
+    "elapsed": 30,
+    "draw": {
+     "n": 233,
+     "p50": 94.9,
+     "p95": 149.4,
+     "p99": 254.2,
+     "max": 639.5
+    },
+    "flush": {
+     "n": 233,
+     "p50": 6.4,
+     "p95": 26.4,
+     "p99": 66.9,
+     "max": 252.1
+    },
+    "drawPlusFlush": {
+     "n": 233,
+     "p50": 103.4,
+     "p95": 167,
+     "p99": 464.1,
+     "max": 645.7
+    },
+    "interval": {
+     "n": 2821,
+     "p50": 0.4,
+     "p95": 102.1,
+     "p99": 145.5,
+     "max": 707.8
+    },
+    "tick": {
+     "n": 2822,
+     "p50": 0,
+     "p95": 101.3,
+     "p99": 148.8,
+     "max": 648.4
+    },
+    "heapMB": {
+     "start": 211.6,
+     "end": 247.1,
+     "max": 247.1
+    },
+    "rendererRssMB": {
+     "start": 883,
+     "end": 1141,
+     "max": 1142
+    },
+    "pageErrors": 0,
+    "skin2D": {
+     "vibrance": true,
+     "draws": 1714,
+     "bakes": 906,
+     "mode": "2d"
+    },
+    "diag": {
+     "low": true,
+     "cores": 4,
+     "renderMs": 33.333333333333336
+    }
+   },
+   "p2": {
+    "duration": 30.01,
+    "fps": 448.78,
+    "renderedFps": 26.59,
+    "drawOver33": 47,
+    "drawOver16": 273,
+    "units": 43,
+    "errors": 0,
+    "elapsed": 30,
+    "draw": {
+     "n": 798,
+     "p50": 15.7,
+     "p95": 36.5,
+     "p99": 77,
+     "max": 626.4
+    },
+    "flush": {
+     "n": 798,
+     "p50": 6.4,
+     "p95": 17.6,
+     "p99": 25.5,
+     "max": 240.1
+    },
+    "drawPlusFlush": {
+     "n": 798,
+     "p50": 22.4,
+     "p95": 51.5,
+     "p99": 87.7,
+     "max": 631.8
+    },
+    "interval": {
+     "n": 13468,
+     "p50": 0.4,
+     "p95": 17.5,
+     "p99": 23.9,
+     "max": 625
+    },
+    "tick": {
+     "n": 13469,
+     "p50": 0,
+     "p95": 21.5,
+     "p99": 30.9,
+     "max": 633
+    },
+    "heapMB": {
+     "start": 208.7,
+     "end": 209.6,
+     "max": 278.5
+    },
+    "rendererRssMB": {
+     "start": 871,
+     "end": 1126,
+     "max": 1216
+    },
+    "pageErrors": 0,
+    "skin2D": {
+     "vibrance": true,
+     "draws": 8111,
+     "bakes": 3147,
+     "mode": "2d"
+    },
+    "diag": {
+     "low": true,
+     "cores": 4,
+     "renderMs": 33.333333333333336
+    }
+   }
+  },
+  "realtime_uncapped_rc11_vs_p2": {
+   "rc11-30": {
+    "duration": 30.06,
+    "fps": 135.32,
+    "renderedFps": 7.19,
+    "drawOver33": 216,
+    "drawOver16": 216,
+    "units": 43,
+    "errors": 0,
+    "elapsed": 29.9,
+    "draw": {
+     "n": 216,
+     "p50": 102.7,
+     "p95": 158,
+     "p99": 292.3,
+     "max": 693.5
+    },
+    "interval": {
+     "n": 4066,
+     "p50": 0.4,
+     "p95": 86.3,
+     "p99": 137.1,
+     "max": 764.6
+    },
+    "tick": {
+     "n": 4067,
+     "p50": 0,
+     "p95": 89.3,
+     "p99": 123.9,
+     "max": 695.3
+    },
+    "heapMB": {
+     "start": 206.5,
+     "end": 244.2,
+     "max": 247.3
+    },
+    "rendererRssMB": {
+     "start": 852,
+     "end": 1123,
+     "max": 1123
+    },
+    "pageErrors": 0,
+    "skin2D": {
+     "vibrance": true,
+     "draws": 1759,
+     "bakes": 829,
+     "mode": "2d"
+    },
+    "diag": {
+     "low": true,
+     "cores": 4,
+     "renderMs": 33.333333333333336
+    }
+   },
+   "p2-30": {
+    "duration": 30.01,
+    "fps": 478.2,
+    "renderedFps": 26.66,
+    "drawOver33": 52,
+    "drawOver16": 240,
+    "units": 43,
+    "errors": 0,
+    "elapsed": 30,
+    "draw": {
+     "n": 800,
+     "p50": 15,
+     "p95": 39.4,
+     "p99": 68.6,
+     "max": 619.3
+    },
+    "interval": {
+     "n": 14351,
+     "p50": 0.4,
+     "p95": 17.3,
+     "p99": 22.7,
+     "max": 736.1
+    },
+    "tick": {
+     "n": 14352,
+     "p50": 0,
+     "p95": 14.6,
+     "p99": 21,
+     "max": 620.7
+    },
+    "heapMB": {
+     "start": 214.8,
+     "end": 236.7,
+     "max": 303.6
+    },
+    "rendererRssMB": {
+     "start": 871,
+     "end": 1272,
+     "max": 1281
+    },
+    "pageErrors": 0,
+    "skin2D": {
+     "vibrance": true,
+     "draws": 7554,
+     "bakes": 3172,
+     "mode": "2d"
+    },
+    "diag": {
+     "low": true,
+     "cores": 4,
+     "renderMs": 33.333333333333336
+    }
+   },
+   "rc11-60": {
+    "duration": 60.06,
+    "fps": 133.66,
+    "renderedFps": 7.54,
+    "drawOver33": 420,
+    "drawOver16": 421,
+    "units": 42,
+    "errors": 0,
+    "elapsed": 60,
+    "draw": {
+     "n": 453,
+     "p50": 104.6,
+     "p95": 150,
+     "p99": 186.6,
+     "max": 690.5
+    },
+    "interval": {
+     "n": 8027,
+     "p50": 0.4,
+     "p95": 93.3,
+     "p99": 136.3,
+     "max": 764
+    },
+    "tick": {
+     "n": 8028,
+     "p50": 0,
+     "p95": 88.2,
+     "p99": 127.2,
+     "max": 691.3
+    },
+    "heapMB": {
+     "start": 211,
+     "end": 236.8,
+     "max": 313.4
+    },
+    "rendererRssMB": {
+     "start": 889,
+     "end": 1234,
+     "max": 1275
+    },
+    "pageErrors": 0,
+    "skin2D": {
+     "vibrance": true,
+     "draws": 3616,
+     "bakes": 1769,
+     "mode": "2d"
+    },
+    "diag": {
+     "low": true,
+     "cores": 4,
+     "renderMs": 33.333333333333336
+    }
+   },
+   "p2-60": {
+    "duration": 60.02,
+    "fps": 565.29,
+    "renderedFps": 28.19,
+    "drawOver33": 66,
+    "drawOver16": 826,
+    "units": 43,
+    "errors": 0,
+    "elapsed": 60,
+    "draw": {
+     "n": 1692,
+     "p50": 16.6,
+     "p95": 28.3,
+     "p99": 54.2,
+     "max": 662.4
+    },
+    "interval": {
+     "n": 33925,
+     "p50": 0.4,
+     "p95": 17,
+     "p99": 18.1,
+     "max": 875.1
+    },
+    "tick": {
+     "n": 33926,
+     "p50": 0,
+     "p95": 0.7,
+     "p99": 21.8,
+     "max": 669.9
+    },
+    "heapMB": {
+     "start": 221.3,
+     "end": 225.9,
+     "max": 257
+    },
+    "rendererRssMB": {
+     "start": 817,
+     "end": 1216,
+     "max": 1216
+    },
+    "pageErrors": 0,
+    "skin2D": {
+     "vibrance": true,
+     "draws": 17545,
+     "bakes": 6714,
+     "mode": "2d"
+    },
+    "diag": {
+     "low": true,
+     "cores": 4,
+     "renderMs": 33.333333333333336
+    }
+   },
+   "rc11-120": {
+    "duration": 120.07,
+    "fps": 101.53,
+    "renderedFps": 8.31,
+    "drawOver33": 805,
+    "drawOver16": 862,
+    "units": 43,
+    "errors": 0,
+    "elapsed": 119.9,
+    "draw": {
+     "n": 998,
+     "p50": 91.3,
+     "p95": 136.4,
+     "p99": 174.5,
+     "max": 694
+    },
+    "interval": {
+     "n": 12190,
+     "p50": 0.4,
+     "p95": 97.5,
+     "p99": 137.5,
+     "max": 724.5
+    },
+    "tick": {
+     "n": 12191,
+     "p50": 0,
+     "p95": 88.7,
+     "p99": 124.4,
+     "max": 696.8
+    },
+    "heapMB": {
+     "start": 204.6,
+     "end": 210.3,
+     "max": 323.8
+    },
+    "rendererRssMB": {
+     "start": 840,
+     "end": 1210,
+     "max": 1267
+    },
+    "pageErrors": 0,
+    "skin2D": {
+     "vibrance": true,
+     "draws": 7322,
+     "bakes": 3936,
+     "mode": "2d"
+    },
+    "diag": {
+     "low": true,
+     "cores": 4,
+     "renderMs": 33.333333333333336
+    }
+   },
+   "p2-120": {
+    "duration": 120.02,
+    "fps": 377.98,
+    "renderedFps": 27.88,
+    "drawOver33": 207,
+    "drawOver16": 2045,
+    "units": 43,
+    "errors": 0,
+    "elapsed": 120,
+    "draw": {
+     "n": 3346,
+     "p50": 19.2,
+     "p95": 35.6,
+     "p99": 51.6,
+     "max": 649.3
+    },
+    "interval": {
+     "n": 45366,
+     "p50": 0.4,
+     "p95": 17.7,
+     "p99": 35.2,
+     "max": 774.5
+    },
+    "tick": {
+     "n": 45367,
+     "p50": 0,
+     "p95": 16.7,
+     "p99": 30.1,
+     "max": 650.4
+    },
+    "heapMB": {
+     "start": 207.1,
+     "end": 251.7,
+     "max": 253.6
+    },
+    "rendererRssMB": {
+     "start": 823,
+     "end": 1264,
+     "max": 1269
+    },
+    "pageErrors": 0,
+    "skin2D": {
+     "vibrance": true,
+     "draws": 32349,
+     "bakes": 13302,
+     "mode": "2d"
+    },
+    "diag": {
+     "low": true,
+     "cores": 4,
+     "renderMs": 33.333333333333336
+    }
+   }
+  },
+  "forced_flush_60s_rc11_vs_p2": {
+   "rc11": {
+    "duration": 60.04,
+    "fps": 91.58,
+    "renderedFps": 7.39,
+    "drawOver33": 367,
+    "drawOver16": 387,
+    "units": 42,
+    "errors": 0,
+    "elapsed": 59.9,
+    "draw": {
+     "n": 444,
+     "p50": 98,
+     "p95": 158.7,
+     "p99": 232.1,
+     "max": 668.2
+    },
+    "flush": {
+     "n": 444,
+     "p50": 7,
+     "p95": 101,
+     "p99": 104.9,
+     "max": 274.3
+    },
+    "drawPlusFlush": {
+     "n": 444,
+     "p50": 115.6,
+     "p95": 167.4,
+     "p99": 238.2,
+     "max": 679
+    },
+    "interval": {
+     "n": 5498,
+     "p50": 0.4,
+     "p95": 103.8,
+     "p99": 156.1,
+     "max": 737.1
+    },
+    "tick": {
+     "n": 5499,
+     "p50": 0,
+     "p95": 109.7,
+     "p99": 155.9,
+     "max": 682.1
+    },
+    "heapMB": {
+     "start": 209.5,
+     "end": 223.9,
+     "max": 304
+    },
+    "rendererRssMB": {
+     "start": 834,
+     "end": 1219,
+     "max": 1253
+    },
+    "pageErrors": 0,
+    "skin2D": {
+     "vibrance": true,
+     "draws": 3294,
+     "bakes": 1732,
+     "mode": "2d"
+    },
+    "diag": {
+     "low": true,
+     "cores": 4,
+     "renderMs": 33.333333333333336
+    }
+   },
+   "p2": {
+    "duration": 60.01,
+    "fps": 634.36,
+    "renderedFps": 28.46,
+    "drawOver33": 68,
+    "drawOver16": 896,
+    "units": 43,
+    "errors": 0,
+    "elapsed": 60,
+    "draw": {
+     "n": 1708,
+     "p50": 17.4,
+     "p95": 28.9,
+     "p99": 52.3,
+     "max": 551.2
+    },
+    "flush": {
+     "n": 1708,
+     "p50": 5.2,
+     "p95": 8.8,
+     "p99": 21.1,
+     "max": 242.2
+    },
+    "drawPlusFlush": {
+     "n": 1708,
+     "p50": 21.2,
+     "p95": 39.3,
+     "p99": 62.9,
+     "max": 630.3
+    },
+    "interval": {
+     "n": 38067,
+     "p50": 0.4,
+     "p95": 10,
+     "p99": 17.8,
+     "max": 642.9
+    },
+    "tick": {
+     "n": 38068,
+     "p50": 0,
+     "p95": 0.1,
+     "p99": 25,
+     "max": 633.7
+    },
+    "heapMB": {
+     "start": 205.3,
+     "end": 218.6,
+     "max": 247.9
+    },
+    "rendererRssMB": {
+     "start": 878,
+     "end": 1205,
+     "max": 1214
+    },
+    "pageErrors": 0,
+    "skin2D": {
+     "vibrance": true,
+     "draws": 16318,
+     "bakes": 6798,
+     "mode": "2d"
+    },
+    "diag": {
+     "low": true,
+     "cores": 4,
+     "renderMs": 33.333333333333336
+    }
+   }
+  },
+  "full_frame_pixel_ab": {
+   "740": {
+    "file": "p2t-323.html",
+    "width": 740,
+    "checkpoints": [
+     {
+      "vibrance": true,
+      "W": 1110,
+      "H": 540,
+      "nonTransparent": 599400,
+      "units": 40,
+      "skinDraws": 673,
+      "offVsOn": {
+       "diffPixels": 54,
+       "maxChannelDiff": 2,
+       "over8": 0
+      },
+      "offVsOff": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "onVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "battleSeconds": 4
+     },
+     {
+      "vibrance": false,
+      "W": 1110,
+      "H": 540,
+      "nonTransparent": 599400,
+      "units": 40,
+      "skinDraws": 1073,
+      "offVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "offVsOff": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "onVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "battleSeconds": 4
+     },
+     {
+      "vibrance": true,
+      "W": 1110,
+      "H": 540,
+      "nonTransparent": 599400,
+      "units": 43,
+      "skinDraws": 4292,
+      "offVsOn": {
+       "diffPixels": 47,
+       "maxChannelDiff": 2,
+       "over8": 0
+      },
+      "offVsOff": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "onVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "battleSeconds": 9
+     },
+     {
+      "vibrance": false,
+      "W": 1110,
+      "H": 540,
+      "nonTransparent": 599400,
+      "units": 43,
+      "skinDraws": 4752,
+      "offVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "offVsOff": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "onVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "battleSeconds": 9
+     },
+     {
+      "vibrance": true,
+      "W": 1110,
+      "H": 540,
+      "nonTransparent": 599400,
+      "units": 43,
+      "skinDraws": 10712,
+      "offVsOn": {
+       "diffPixels": 86,
+       "maxChannelDiff": 3,
+       "over8": 0
+      },
+      "offVsOff": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "onVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "battleSeconds": 16
+     },
+     {
+      "vibrance": false,
+      "W": 1110,
+      "H": 540,
+      "nonTransparent": 599400,
+      "units": 43,
+      "skinDraws": 11192,
+      "offVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "offVsOff": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "onVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "battleSeconds": 16
+     }
+    ],
+    "pageErrors": [],
+    "pass": false
+   },
+   "800": {
+    "file": "p2t-323.html",
+    "width": 800,
+    "checkpoints": [
+     {
+      "vibrance": true,
+      "W": 1200,
+      "H": 540,
+      "nonTransparent": 648000,
+      "units": 40,
+      "skinDraws": 744,
+      "offVsOn": {
+       "diffPixels": 75,
+       "maxChannelDiff": 2,
+       "over8": 0
+      },
+      "offVsOff": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "onVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "battleSeconds": 4
+     },
+     {
+      "vibrance": false,
+      "W": 1200,
+      "H": 540,
+      "nonTransparent": 648000,
+      "units": 40,
+      "skinDraws": 1144,
+      "offVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "offVsOff": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "onVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "battleSeconds": 4
+     },
+     {
+      "vibrance": true,
+      "W": 1200,
+      "H": 540,
+      "nonTransparent": 648000,
+      "units": 42,
+      "skinDraws": 4527,
+      "offVsOn": {
+       "diffPixels": 62,
+       "maxChannelDiff": 3,
+       "over8": 0
+      },
+      "offVsOff": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "onVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "battleSeconds": 9
+     },
+     {
+      "vibrance": false,
+      "W": 1200,
+      "H": 540,
+      "nonTransparent": 648000,
+      "units": 42,
+      "skinDraws": 4967,
+      "offVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "offVsOff": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "onVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "battleSeconds": 9
+     },
+     {
+      "vibrance": true,
+      "W": 1200,
+      "H": 540,
+      "nonTransparent": 648000,
+      "units": 43,
+      "skinDraws": 10606,
+      "offVsOn": {
+       "diffPixels": 83,
+       "maxChannelDiff": 2,
+       "over8": 0
+      },
+      "offVsOff": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "onVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "battleSeconds": 16
+     },
+     {
+      "vibrance": false,
+      "W": 1200,
+      "H": 540,
+      "nonTransparent": 648000,
+      "units": 43,
+      "skinDraws": 11086,
+      "offVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "offVsOff": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "onVsOn": {
+       "diffPixels": 0,
+       "maxChannelDiff": 0,
+       "over8": 0
+      },
+      "battleSeconds": 16
+     }
+    ],
+    "pageErrors": [],
+    "pass": false
+   }
+  }
+ }
+}

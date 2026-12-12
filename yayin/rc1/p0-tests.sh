@@ -14,5 +14,26 @@ echo "== unit: queue/session/receipt/delivery/gateway/profiles/payout/ranked"; n
 echo "== Kolosus 2v2 native match (4 Chromium clients + referee, RC package HTML)"; AFP_HTML=$PKG node $R/yayin/rc1/native_rc.cjs $S/kolosus/native.test.cjs 2>&1 | tail -12
 echo "== real server entry point, 4 seats, referee tick, rejoin, bot transition (isolated copy, referee pin = RC)"
 T=$(mktemp -d); cp -r $S $T/sunucu; H=$(sha256sum $REF | cut -c1-64); P=$(grep -o "const PIN='[0-9a-f]*'" $T/sunucu/kolosus/host.cjs | cut -d"'" -f2)
-sed -i "s/$P/$H/" $T/sunucu/kolosus/host.cjs; cd $T/sunucu
-RENDER_SRC=$RSRC AFP_PACKAGE_HTML=$PKG AFP_FOUR_HTML=$REF node --test qa/render.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"; rm -rf $T
+sed -i "s/$P/$H/" $T/sunucu/kolosus/host.cjs
+# Astra mode-ledger test pins the package it compares; the isolated copy pins the package under test (reward function slice is what is compared).
+HP=$(sha256sum $PKG | cut -c1-64); PP=$(grep -o -E "digest\('hex'\),'[0-9a-f]{64}'" $T/sunucu/qa/mode-ledger.test.cjs | grep -o -E "[0-9a-f]{64}"); sed -i "s/$PP/$HP/" $T/sunucu/qa/mode-ledger.test.cjs; cd $T/sunucu
+RENDER_SRC=$RSRC AFP_PACKAGE_HTML=$PKG AFP_FOUR_HTML=$REF node --test qa/render.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+echo "== Astra RC1 server: durable referee journal, restart and same-seat return over WebSocket (referee pin = RC)"
+AFP_FOUR_HTML=$REF node --test kolosus/restart.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+echo "== Astra RC1 SQL: managed progression / nine-mode authorization (fresh disposable PostgreSQL)"
+$R/yayin/rc1/fresh-pg.sh node --test $T/sunucu/qa/authority.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+echo "== Astra RC1 SQL: migration preflight/rollback/commit (fresh disposable PostgreSQL named rc1_rehearsal, as the test requires)"
+AFP_PG_DBNAME=rc1_rehearsal $R/yayin/rc1/fresh-pg.sh node --test $T/sunucu/rc1/migration.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+echo "== Astra RC1 SQL: nine-mode ledger vs RC package reward function, 63 results (base schema = migration files before mode-ledger.sql)"
+AFP_PACKAGE_HTML=$PKG $R/yayin/rc1/fresh-pg.sh bash -c "node $R/yayin/rc1/astra-sql-base.cjs $T/sunucu && node --test $T/sunucu/qa/mode-ledger.test.cjs" 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+echo "== Astra RC1 duel/client: stage client, receipt adapter, managed client, two-seat referee (RC package/referee)"
+AFP_PACKAGE_HTML=$PKG node --test qa/stage-client.test.cjs qa/receipt-client.test.cjs 2>&1 | grep -E "^# (tests|pass|fail)"
+AFP_PACKAGE_HTML=$PKG node --test qa/managed.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+AFP_FOUR_HTML=$REF node --test duel/referee.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+echo "== Astra RC1 duel: two authenticated sockets -> native referee -> PostgreSQL (base schema fixture)"
+AFP_DUEL_HTML=$REF AFP_PACKAGE_HTML=$PKG RENDER_SRC=$RSRC $R/yayin/rc1/fresh-pg.sh bash -c "node $R/yayin/rc1/astra-sql-base.cjs $T/sunucu >/dev/null && node --test $T/sunucu/duel/integration.test.cjs" 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+for t in champion/ack.test.cjs duel/finish.test.cjs qa/enroll.test.cjs; do
+  echo "== Astra RC1 SQL: $t (base schema fixture)"; $R/yayin/rc1/fresh-pg.sh bash -c "node $R/yayin/rc1/astra-sql-base.cjs $T/sunucu >/dev/null && node --test $T/sunucu/$t" 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+done
+# qa/import.test.cjs needs roles from Astra's local production-schema sample (afp_kt_verifier); HTML-independent, not run here.
+cd /; rm -rf $T

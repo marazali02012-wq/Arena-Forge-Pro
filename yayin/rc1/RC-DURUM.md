@@ -131,3 +131,87 @@ hata 0 (`evidence/m59-smoke.json`, `m59_smoke.cjs`). Görseller ve günlükler h
 Ölçülen sıcak noktalar: `afA14Draw` çağrı başına ~11 ms (A14 canlı atlas), ortak `AFNewMinions.draw` ~2 ms. Önerilen düzeltme: büyük atlasları
 yüklemeden sonra kare başına önbelleğe alınmış tuval/ImageBitmap dilimlerine çevirmek (piksel aynı). A14–A16 çizicilerine dokunma yasağı nedeniyle
 ChatGPT/kullanıcı onayı bekliyor. Gerçek cihazda (GPU raster) etkisi ölçülmedi.
+
+> **DÜZELTME (12.12.2026, aşağıdaki RC1.1 bölümü):** Bu bulgu yanlış teşhisti. Ölçülen süreler JS içindeki `drawImage` kayıt süresiydi;
+> Chrome tuvali kare sonunda rasterleştirir ve büyük atlas çizimi kaydı erken boşaltmaya zorladığı için o anki kare maliyeti atlas çağrısına
+> yazılıyordu. Tuval zorla boşaltılarak yapılan ölçümde atlaslar belirleyici değil; asıl maliyet `AF321.skin2D` filtre/gölge katmanı.
+
+---
+
+## 12.12.2026 (2) — RC1.1 (3.60.323): M12 çıkarıldı, P1 geri alındı, P2 aday
+
+**Neden RC1.1:** RC1 (3.60.322) QA'nın reddettiği M12 ikinci vuruş pozunu içeriyordu (Dot `a42d99af`, SECOND-HIT-740-RED: +40 ms'de mızrak ucu 17 CSS px).
+Aynı kurucu M12 olmadan çalıştırıldı. RC1'in yerini RC1.1 alır; RC1 dosyaları silinmedi (eski Drive klasörü ve `backup/release-phase28-rc1-549a61a1`).
+
+Komut: `python3 yayin/rc1/build_rc.py --private … --out … --version-code 323` — 27 sn, **0 çakışma, 0 sözdizimi hatası (112 betik)**, iki derleme bayt bayt aynı.
+Adımlar: a15 → c5v2 → astra_p0 → claude_c1c3 → dot_m18 → dot_m21 → dot_m08 → dot_m53 → dot_m43 → dot_m46 → dot_m30 → dot_m30k2_m37 → astra_compose → android_stamp.
+
+| Çıktı | SHA-256 | Bayt |
+|---|---|---|
+| paket HTML (3.60.323) | `ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3` | 92.540.895 |
+| hakem HTML | `6f49499ad13ad37c425cb2dd16b1f13133d843373dc4898cd32d2cab219aa191` | 92.540.895 |
+| imzasız AAB (bundletool doğrulandı, HTML birebir) | `7e334c6957279e8b96f25c8a4829f586f3518fefff7d2f477247926eeb8fcfbb` | 67.969.901 |
+
+**Pinler RC1.1'e güncellendi** (Astra dosyaları; mantık değişmedi): hakem → `sunucu/kolosus/host.cjs`, `sunucu/duel/referee.cjs`, `sunucu/rc1/prepare.sh`;
+paket → `sunucu/qa/mode-ledger.test.cjs`, `sunucu/rc1/qa-bundle.sh`, `sunucu/rc1/stage-client.cjs`. Ödül işlevi dilimi RC1 ile RC1.1'de bayt bayt aynı.
+Astra'nın `sunucu/rc1/RC1-OPS.md` ve `QA.md` metinleri hâlâ RC1 549a61a / 3.60.322 diyor: Astra özel paketini RC1.1 ile yeniden doğrulamalı.
+
+### Testler (yerel; canlı Render/Supabase/Play'e dokunulmadı)
+
+- **P0** (`p0-tests.sh`, 2 dk 4 sn, 17 bölüm, hepsi geçti): DB zinciri 7/7 · Google PKCE/bulut 3/3 · dört koltuk el sıkışma 1/1 · kesilen 2v2 1/1 ·
+  sunucu birim 13/13 · Kolosus 2v2 doğal maç (4 istemci + hakem, 4/4 aynı karar, yeniden bağlanma, hata 0) · gerçek sunucu girişi 1/1 ·
+  Astra yeni: kalıcı hakem günlüğü + yeniden başlatma 1/1 · yetki 1/1 · geçiş provası 1/1 (`rc1_rehearsal`) · dokuz mod defteri 63 sonuç 1/1 ·
+  QA istemci üretici + makbuz bağdaştırıcı 2/2 · yönetilen istemci 1/1 · iki koltuk düello hakemi 1/1 · düello→PostgreSQL 1/1 ·
+  şampiyon onayı / düello bitişi / eski kayıt devri 3/3. `qa/import.test.cjs` çalıştırılamadı: Astra'nın yerel üretim şeması örneğindeki
+  `afp_kt_verifier` rolünü istiyor (istemci HTML'inden bağımsız). Taban şema eşiği: `astra-sql-base.cjs` (Astra geçiş testinin önsözü + mode-ledger öncesi geçiş dosyaları).
+- **Dokuz mod** × (800 normal, 740 düşük güç) = 18/18 zafer, her modda tek sonuç, hata 0, dış ağ 0; ödül/kupa/ilerleme farkları RC1 **ve** A15 ile birebir (`evidence/nine-modes-rc11.json`).
+- **59 minyon** × (740 müttefik, 800 düşman): 59/59 çizim + saldırı, hata 0 (`evidence/m59-smoke-rc11.json`). Hasar sayıları koşudan koşuya değişiyor
+  (aynı yapının iki koşusu 47/59 türde farklı): test zamanlamaya bağlı, gerileme değil.
+- **M30 / M37 doğal savaş** (`m30m37_natural.cjs`, gerçek deste/el/enerji, doğal düşman yapay zekâsı): 740/tohum 3101 zafer 57,6 sn (M30 12 + M37 4 yakalama),
+  800/tohum 3102 zafer 59,9 sn (M30 16 + M37 4), hata 0. M30 alev dalgası yerde hedefe ilerliyor; A15 ile aynı anlarda tek fark Dot'un yer işareti.
+  M37 halkası merminin iniş noktasında. Görüntüler özel Drive kanıt paketinde (`evidence/m30m37-natural.json` yalnız meta veri).
+
+### Performans: P1 atlas önbelleği GERİ ALINDI, gerçek darboğaz bulundu
+
+Ortam: bulut konteyneri, 4 çekirdek, headless Chromium (oyun 4 çekirdeği düşük güç sayar → 30 FPS tavanı), 36→42 birim, 59 türün hepsi.
+Android FPS ölçümü değildir. Ham sayılar: `evidence/perf-p1-p2.json` (`perf_rt.cjs`; `RT_FLUSH=1` tuvali her karede zorla boşaltır).
+
+- **P1 (A13–A15 + efekt sayfaları hücre önbelleği):** gerçek zamanlı çizilen FPS değişmedi (30/60/120 sn: 7,80→7,78 · 7,51→7,09 · 7,18→7,70).
+  Zorla boşaltılmış gerçek kare maliyeti p50 115,3 → 103,2 ms (yalnız %3–10). ImageBitmap hücreleri piksel-aynı değil (656 durumun 128'i aynı, en çok 255 fark);
+  neden: ImageBitmap tarayıcının tembel görüntü çözme/ölçekleme yolundan farklı örnekleniyor (PNG'den çözülen hücre `Image`'ı birebir, ama kazanç yine küçük).
+  Kullanıcı talimatı gereği başarısız optimizasyon geri alındı; `perf_p1.py` yalnız kayıt için duruyor.
+- **Döküm (her kare bir çizici devre dışı, zorla boşaltma):** birim gövdeleri kapalı 111,9 → 5,2 ms; **`AF321.skin2D` kapalı 125,5 → 9,2 ms**;
+  A13–A15 çizicileri kapalı ≈0 kazanç; yeni minyon atlası (`afpDrawAtlasUnit`) 1–10 ms. skin2D içinde: kupa arenası canlılık filtresi
+  (`ctx.filter='saturate(1.18) contrast(1.025)'`) kapalı **125,5 → 40,5 ms**, takım kontur gölgesi (`shadowBlur=.8`) tek başına kapalı 69,4 ms.
+  Neden: tuval API'si katman sınırı vermediği için her birim için tüm tuval (1110×540) boyunda katman açılıp filtre uygulanıyor.
+
+### P2 ADAYI (yayın değil, kullanıcı onayı bekliyor): skin2D filtre/gölge katmanını birim sınırına kırpma
+
+`perf_p2.py`: `af318SkinDraw` içinde çizimden hemen önce, aynı `save()` kapsamında, birimin önbellek tuvali dikdörtgenine (+8 tuval px + gölge payı)
+`Path2D` kırpması. Filtre, gölge, ölçek, alfa, yumuşatma, poz, önbellek ve mekanik değişmez. Derleme: `--with-perf-p2` (varsayılan kapalı).
+
+| 30/60/120 sn (gerçek zamanlı) | RC1.1 | P2 |
+|---|---|---|
+| çizilen FPS | 7,19 / 7,54 / 8,31 | **26,66 / 28,19 / 27,88** (30 tavanına yakın) |
+| çizim p50 / p95 (120 sn) | 91,3 / 136,4 ms | **19,2 / 35,6 ms** |
+| 33 ms'yi aşan kare (120 sn) | 805/998 | 207/3346 |
+| gerçek kare maliyeti p50 / p95 / p99 (60 sn, zorla boşaltma) | 115,6 / 167,4 / 238,2 ms | **21,2 / 39,3 / 62,9 ms** |
+| JS heap en çok / renderer RSS en çok | 247–324 / 1123–1275 MB | 248–304 / 1214–1281 MB |
+
+Tam kare A/B (aynı duraklatılmış kare, kırpma kapalı/açık, tüm tuval; `pixeq_p2.cjs`; tekrar edilebilirlik 0): gölge-yalnız modda 740 ve 800'de
+6/6 noktada **0 piksel fark**; kupa arenası filtresi açıkken karede **47–86 piksel, en çok 2–3/255** (8'i aşan yok) — birebir değil, gözle ayırt edilemez.
+P2 adayı 3.60.324: paket `40c5bc00…`, hakem `cd15ed93…`, AAB `668272c5…`; P0 takımı geçti. Onay gelirse tek komutla yayın derlemesine girer
+(hakem pini o zaman P2 hakemine güncellenir).
+
+### Bu aşamada kontrol edilen ajan commitleri
+
+Astra `16bb4be9` → `b82b6a03` (kalıcı hakem günlüğü, kapasite, SQL geçiş kiti, iki koltuk düello hakemi, QA istemci üretici; yalnız `sunucu/`) — birleştirildi.
+Dot `a42d99af` (M12 RED), `cfc6ee5a` (M53 Sefer 1 kısmi), `ee84fd17` (M46 24 Canvas eşleşmesi) — yalnız belge, birleştirildi.
+Komut merkezi `7848edaa`, `052188d7` — okundu (kayıt soyu, birleştirilmez). M46/M53 QA'da "TEST BEKLİYOR" (800/birleşik kabul açık), reddedilmedi; RC'de kalıyor.
+
+**Drive (özel):** https://drive.google.com/drive/folders/1Rcj1T_tipBXxw0TfttTnTe_UwNxPuqWo — HTML 15 + AAB 11 parça, `RC1.1_Transfer_Manifest.json`
+(parça hash'leri, Drive kimlikleri, hakem türetme), `RC1.1_Kanit_Gorseller_Loglar.zip`, `rc11-build-report.json`; alt klasör `P2_ADAY_3.60.324_ONAY_BEKLIYOR_yayin_degil`
+(AAB 11 parça). Geri okuma: HTML part15 ve P2 AAB part11 hash'leri eşleşti.
+
+**Açık ve kullanıcıya ait:** P2 onayı; fiziksel cihaz (özellikle kupa arenası kalabalık savaş FPS); Play Console son kodu + imza + yükleme;
+canlı Render/Supabase dağıtımı ve üretim DB geçişi (onay gerekli); Astra'nın özel paketini RC1.1 ile yeniden doğrulaması.
