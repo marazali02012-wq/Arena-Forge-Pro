@@ -21,10 +21,11 @@ test('real Render entry point, local auth fixture, 4 seats, referee tick, authen
  });
  auth.listen(0,'127.0.0.1');await once(auth,'listening');
  const port=23000+Math.floor(Math.random()*9999);
- const child=spawn(process.execPath,[dir+'/server/server.js'],{stdio:['ignore','pipe','inherit'],env:{
+ const launch=()=>spawn(process.execPath,[dir+'/server/server.js'],{stdio:['ignore','pipe','inherit'],env:{
    ...process.env,NODE_PATH:src+'/node_modules:'+process.env.NODE_PATH,PORT:port,
    SUPABASE_URL:'http://127.0.0.1:'+auth.address().port,SUPABASE_SECRET_KEY:'local-only-test-secret',SUPABASE_PUBLISHABLE_KEY:'test',
    AFP_FOUR_DB:dir+'/journal.db',AFP_LOCAL_QA:'1',CHROMIUM:'/usr/bin/chromium'}});
+ let child=launch();
  const sockets=[];
  t.after(()=>{sockets.forEach(s=>s.terminate());child.kill();auth.close();fs.rmSync(dir,{recursive:true,force:true})});
  child.stdout.on('data',()=>{});
@@ -67,5 +68,16 @@ test('real Render entry point, local auth fixture, 4 seats, referee tick, authen
    assert.deepEqual(await capacity(),{capacity:1,reserved:1,blocked:1});
    assert.equal(db.prepare('SELECT count(*) n FROM colossus_results').get().n,0);
    assert.equal(db.prepare('SELECT count(*) n FROM running_rooms').get().n,1);
+   db.exec('DROP TRIGGER unavailable');
  }finally{db.close()}
+ const oldTime=sockets[0].m.state.snapshot.elapsed;
+ const exited=once(child,'exit');child.kill();await exited;
+ ready=false;child=launch();
+ child.stdout.on('data',d=>{if(String(d).includes('listening'))ready=true});
+ await until(()=>ready);
+ const back=await connect(3,id);
+ await until(()=>back.m?.state?.snapshot.elapsed>oldTime,30000);
+ assert.equal(back.m.seat,3);
+ assert.equal(back.m.matchId,id);
+ assert.deepEqual(await capacity(),{capacity:1,reserved:1,blocked:0});
 });

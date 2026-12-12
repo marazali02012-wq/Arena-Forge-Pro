@@ -106,6 +106,7 @@ function factory(env,admin){
          if(saved?.events.length){
            for(const event of saved.events)await update(...JSON.parse(event.input),event.digest);
          }else await update(0);
+         if(saved){delete saved.profiles;delete saved.events}
          clearTimeout(expire);task=setInterval(frame,100);
        }catch(e){stop(1011);throw e}
      },
