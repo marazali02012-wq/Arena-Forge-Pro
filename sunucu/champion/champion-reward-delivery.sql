@@ -1,4 +1,4 @@
--- Install in QA after champion-reward-outbox.sql. Only a trusted payout worker
+-- Install in QA after champion-reward-outbox.sql and wallet.sql. Only a trusted payout worker
 -- that has durably delivered an approved reward may acknowledge its receipt.
 -- The wallet must use reward_id as its idempotency key before calling this RPC.
 BEGIN;
@@ -26,6 +26,10 @@ BEGIN
  IF NOT FOUND OR v_account IS DISTINCT FROM p_account THEN
   RAISE EXCEPTION 'champion_entitlement_required';
  END IF;
+
+ IF NOT EXISTS(SELECT FROM public.afp_champion_credit_receipt
+   WHERE reward_id=p_reward_id AND account_id=p_account AND receipt_id::text=p_receipt_id)
+ THEN RAISE EXCEPTION 'wallet_receipt_required'; END IF;
 
  INSERT INTO public.afp_kt_candidate_champion_deliveries(reward_id,receipt_id)
  VALUES(p_reward_id,p_receipt_id) ON CONFLICT (reward_id) DO NOTHING;
@@ -60,6 +64,7 @@ LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,public AS $$
   'account',q.account_id,'tournamentId',q.tournament_id,'finalMatchId',q.final_match_id)
   ORDER BY q.created_at,q.reward_id),'[]'::jsonb)
  FROM (SELECT r.* FROM public.afp_kt_candidate_champion_rewards r
+  JOIN public.afp_champion_credit_approval a USING(reward_id)
   WHERE NOT EXISTS(SELECT 1 FROM public.afp_kt_candidate_champion_deliveries d WHERE d.reward_id=r.reward_id)
   ORDER BY r.created_at,r.reward_id LIMIT 32) q
 $$;

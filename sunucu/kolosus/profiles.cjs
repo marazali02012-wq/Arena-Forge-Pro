@@ -6,7 +6,7 @@ async function loadProfiles(admin,users,slots){
    .select('user_id,revision,profile,profile_sha256,source').in('user_id',users);
  if(error||!Array.isArray(data))throw Error('profile_lookup_failed');
  if(!data.length)return null; // Existing equal starter loadouts for unranked rooms.
- if(data.length!==4)throw Error('incomplete_combat_roster');
+ if(![2,4].includes(users.length)||data.length!==users.length)throw Error('incomplete_combat_roster');
  return users.map(id=>{
    const row=data.find(r=>r.user_id===id);
    if(!row||row.source!=='server_progression_v1'||!Number.isSafeInteger(row.revision)||row.revision<1||

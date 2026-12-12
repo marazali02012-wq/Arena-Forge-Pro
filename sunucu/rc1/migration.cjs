@@ -2,7 +2,7 @@
 const fs=require('node:fs'),path=require('node:path');
 function migration(action){
  if(!['check','apply'].includes(action))throw Error('expected check or apply');
- const ordered=['01_kupa_otorite.sql','cloud.sql','kolosus/result.sql','rewards.sql','mode-ledger.sql'];
+ const ordered=['01_kupa_otorite.sql','cloud.sql','kolosus/result.sql','rewards.sql','mode-ledger.sql','enroll.sql','duel/finish.sql'];
  const sql=ordered.map(file=>{
    const src=fs.readFileSync(path.join(__dirname,'..',file),'utf8');
    const body=src.replace(/^BEGIN;\s*$/m,'').replace(/^COMMIT;\s*$/m,'');

@@ -31,7 +31,7 @@ require('node:test')('verified final to worker to revisioned profile, no second 
    finally{await c.query('reset role');c.release()}
  }});
  const drain=createChampionPayoutWorker({db:createPayoutDb(login('afp_kt_payout_writer')),wallet:createWallet(login('afp_wallet_writer'))});
- assert.equal((await drain()).failed,1);
+ assert.deepEqual(await drain(),{busy:false,confirmed:0,failed:0});
  await db.query('insert into afp_champion_credit_approval values($1,8)',[reward]);
  assert.equal((await drain()).confirmed,1);
  assert.equal((await drain()).confirmed,0);

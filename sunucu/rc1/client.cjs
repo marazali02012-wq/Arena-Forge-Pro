@@ -1,0 +1,97 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict');
+function bridge(){
+ window.afpManagedMode=function(){
+   const uid=currentUid();
+   return Boolean(uid&&localOwner()===uid&&localStorage.getItem('afpManagedOwner')===uid);
+ };
+ window.afpReadMode=async function(room,mode,store){
+   const uid=currentUid(),seen=lastSeenCloud();
+   if(!window.afpManagedMode()||!seen||!room)return false;
+   for(const ms of [0,500,1500,3000]){
+     if(ms)await new Promise(resolve=>setTimeout(resolve,ms));
+     requireSameUid(uid);
+     const r=await request('/rest/v1/rpc/afp_my_mode_receipt',{method:'POST',body:JSON.stringify({p_room:room})},true);
+     requireSameUid(uid);
+     if(!window.afpManagedMode()||lastSeenCloud()?.revision!==seen.revision)return false;
+     if(!r)continue;
+     if(r.mode!==mode||!r.record||r.revision!==seen.revision+1)return false;
+     if(!store(r.record))return false;
+     rememberCloud(seen.level,seen.coins,r.revision);
+     return true;
+   }
+   return false;
+ };
+}
+function patch(src){
+ function edit(a,b){assert.equal(src.split(a).length,2,a);src=src.replace(a,()=>b)}
+ edit('  async function cloudHead(uid){','('+bridge.toString()+')();\n  async function cloudHead(uid){');
+ edit('nickname,level,coins,save_data,save_revision&','nickname,level,coins,save_data,save_revision,server_managed&');
+ edit('rememberCloud(row.level,row.coins,row.save_revision);',`rememberCloud(row.level,row.coins,row.save_revision);
+    localStorage.setItem('afpManagedOwner',row.server_managed===true?loginUid:'');`);
+ edit('      endGame(v,txt,opts);',`      const managed=window.afpManagedMode?.()&&ctx?.matchId;
+      const room=ctx?.matchId;
+      if(managed){opts.suppressRewards=true;opts.__rewardNote='Sunucu kaydı bekleniyor.';}
+      endGame(v,txt,opts);
+      if(managed&&st==='rewarded'){
+        const ownerProfile=profile;
+        window.afpReadMode(room,modeId,record=>{
+          if(profile!==ownerProfile||playing)return false;
+          const previous=profile.afpModeRewards;
+          profile.afpModeRewards={...previous,[modeId]:record};
+          try{if(saveProfile()===false)throw Error('storage')}
+          catch{profile.afpModeRewards=previous;return false}
+          return true;
+        }).catch(()=>false).then(ok=>{
+          if(profile!==ownerProfile||playing)return;
+          const line=$('rewardLine');
+          if(line)line.textContent=ok?'Mod ödülü sunucu kaydından alındı.':'Bulut kaydını kontrol et.';
+          if(ok)window.__AFPModeRewardPanelRefreshV37858?.();
+        });
+      }`);
+ edit('window.afpFourSeat=function(referee,matchId,seed,profiles){','window.afpFourSeat=function(referee,matchId,seed,profiles,nativeMode){');
+ edit("api.startOnlineBattle('colossus',seed,commander,matchId,referee?1:2);","api.startOnlineBattle(nativeMode||'colossus',seed,commander,matchId,referee?1:2);");
+ edit('       const boss=window.__AFPColossusState;\n       window.fourState=',`       if(nativeMode){
+         if(m.result){
+           finished=true;
+           const winner=m.result.winnerSeat;
+           api.finishAuthoritativeResult(winner===0?'draw':winner===m.seat?'win':'loss','',{state:'rewarded'});
+         }
+         return;
+       }
+       const boss=window.__AFPColossusState;
+       window.fourState=`);
+ edit("  try{c=API.connect(id,{partySize:2,tournamentMatchId:queueOptions.tournamentMatchId});",`  if(window.afpManagedMode?.()&&['arena','dark','secret','flag'].includes(id)&&!window.__AFPFriendSocket?.active?.()){
+   endSession();stopClock();
+   if(window.AFPLocalProfileV165&&!window.AFPLocalProfileV165.isCurrentContext()){
+     setStatus('Hesap değişti. Oyunu yeniden aç.','Oturum','done');return true;
+   }
+   const hello=API.createHandshake(id,{partySize:2});
+   const ws=active=new WebSocket(url);
+   let adapter;
+   ws.onopen=()=>{if(gen===queueGen&&active===ws)ws.send(JSON.stringify({...hello,nativeDuel:1}));else ws.close()};
+   ws.onmessage=e=>{
+     if(gen!==queueGen||active!==ws)return;
+     const m=JSON.parse(e.data);
+     if(m.type==='queue_waiting')return searching();
+     if(m.type==='server_error')return ws.close();
+     if(m.type!=='match_found'||m.modeId!==id||!window.afpManagedMode()||
+        API.createHandshake(id,{partySize:2}).accessToken!==hello.accessToken)return ws.close();
+     try{
+       adapter=window.afpFourSeat(false,m.matchId,m.seed,null,id);
+       adapter.connect(ws);dismissOverlay();
+     }catch{ws.close()}
+   };
+   ws.onclose=()=>{
+     if(active!==ws)return;
+     active=null;
+     if(adapter)adapter.abort();
+     else if(gen===queueGen)setStatus('Hakem bağlantısı kapandı.','Bağlantı','done');
+   };
+   return true;
+  }
+  try{c=API.connect(id,{partySize:2,tournamentMatchId:queueOptions.tournamentMatchId});`);
+ return src;
+}
+module.exports={patch,bridge};
+if(require.main===module)fs.writeFileSync(process.argv[3],patch(fs.readFileSync(process.argv[2],'utf8')),{flag:'wx',mode:0o600});
