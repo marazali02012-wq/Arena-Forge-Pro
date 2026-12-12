@@ -307,6 +307,17 @@ def main():
     import perf_p2
     guarded('perf_p2', perf_p2.apply)
     guarded('astra_compose', lambda d: (node_step('compose', d), 'hakem/istemci ortak çevrim içi motor'))
+    # Reviewed cloud restore and audit changes shared by client and referee.
+    if not skip and a.version_code == 324:
+        before = data
+        edits = json.loads(Path(__file__).with_name('rc12-edits.json').read_text(encoding='utf8'))
+        for old, new in edits:
+            if data.count(old.encode()) != 1:
+                raise SystemExit('RC1.2 edit anchor missing or ambiguous')
+            data = data.replace(old.encode(), new.encode())
+        if sha(data) != 'd3386f1b5a9b4f5a4bfdc6add8174f59eb342e3c45c2c251d24e3613d98ca406':
+            raise SystemExit('RC1.2 referee hash mismatch')
+        stage('rc12_cloud_audit', data, before, len(edits))
     # Server referee = online compose output without the Android stamp (Astra convention: referee vs package differ only in meta/title).
     ref = out / 'referee.html'
     if ref.exists(): ref.unlink()
