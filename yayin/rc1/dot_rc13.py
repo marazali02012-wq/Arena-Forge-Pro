@@ -37,6 +37,9 @@ QA_HTML = {
     'audit_lifecycle': (QA + 'audit-lifecycle.cjs', '6723c10d34260b3a0b779efd05fb6fd0b0a5a915'),
     'account_slot_guard': (QA + 'account-slot-guard.cjs', '11a6abcc6dc07f13bf89ed14e93c8a44b442cdf3'),
     'account_rollback': (QA + 'account-rollback.cjs', '8c4903b63a2603c292b998b533a7ab52c6527ddb'),
+    'manual_profile_write_guard': (QA + 'manual-profile-write-guard.cjs', '470cd4e90146560607fe336fa2252e0b9fe8a4ff'),
+    'local_reset_snapshot_guard': (QA + 'local-reset-snapshot-guard.cjs', '30384cd28b8e6141b1f003f7e72876dd29e8b96f'),
+    'reset_cloud_guard': (QA + 'reset-cloud-guard.cjs', 'e16ddac8d166108497bd2f3f3de117debc1dae16'),
 }
 
 

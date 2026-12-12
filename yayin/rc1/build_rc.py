@@ -321,6 +321,8 @@ def main():
     guarded('qa_audit_lifecycle', dot_rc13.qa_html('audit_lifecycle'))
     guarded('qa_account_slot_guard', dot_rc13.qa_html('account_slot_guard'))
     guarded('qa_account_rollback', dot_rc13.qa_html('account_rollback'))
+    for name in ('manual_profile_write_guard', 'local_reset_snapshot_guard', 'reset_cloud_guard'):
+        guarded('qa_' + name, dot_rc13.qa_html(name))
     # Server referee = online compose output without the Android stamp (Astra convention: referee vs package differ only in meta/title).
     ref = out / 'referee.html'
     if ref.exists(): ref.unlink()

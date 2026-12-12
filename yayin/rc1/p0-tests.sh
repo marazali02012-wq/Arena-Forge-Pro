@@ -6,8 +6,8 @@ set -eo pipefail
 OUT=$(readlink -f "$1"); RSRC=$(readlink -f "$2"); R=$(cd "$(dirname "$0")/../.." && pwd); S=$R/sunucu
 REF=$OUT/referee.html; PKG=$OUT/index.html
 # Reject unexpected artifacts before running any tests. Never derive expected hashes from input.
-[[ "$(sha256sum "$PKG" | cut -d' ' -f1)" = f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5 ]]
-[[ "$(sha256sum "$REF" | cut -d' ' -f1)" = 054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36 ]]
+[[ "$(sha256sum "$PKG" | cut -d' ' -f1)" = 38e2d389d96ce43607bfde95ccaa57e3d610dbc4ba8b80c781bfb56e5fa7bbc2 ]]
+[[ "$(sha256sum "$REF" | cut -d' ' -f1)" = 1fdf434f339a47cef56eeb25e47546e72f3ba49313e5ab3b9ff5613d9ecc4436 ]]
 C5_candidates=("$OUT"/*-c5v2.html); C5=${C5_candidates[0]}; test -f "$C5"
 echo "== server DB chain (fresh disposable PostgreSQL)"; $R/yayin/rc1/fresh-pg.sh node --test --test-reporter=tap $R/yayin/rc1/server-db-chain.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
 cd $S

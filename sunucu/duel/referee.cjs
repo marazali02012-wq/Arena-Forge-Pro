@@ -4,7 +4,7 @@ const {readFileSync}=require('node:fs');
 // Derive only the private referee closure. Keep both shipped HTML files intact.
 function compile(path){
  const html=readFileSync(path,'utf8');
- if(createHash('sha256').update(html).digest('hex')!=='054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36')throw Error('wrong referee build');
+ if(createHash('sha256').update(html).digest('hex')!=='1fdf434f339a47cef56eeb25e47546e72f3ba49313e5ab3b9ff5613d9ecc4436')throw Error('wrong referee build');
  const a=html.indexOf('window.afpFourSeat=function('),b=html.indexOf('window.AFPOnlineBattleInternal={',a);
  const src=html.slice(a,b).replace('afpFourSeat=function(referee,matchId,seed,profiles)','afpDuel=function(referee,matchId,seed,profiles,mode)')
   .replace("api.startOnlineBattle('colossus',","api.startOnlineBattle(mode,")
