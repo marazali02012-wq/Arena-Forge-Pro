@@ -1,0 +1,163 @@
+{
+  "version_code": 322,
+  "skip": [],
+  "steps": [
+    {
+      "step": "a15",
+      "status": "applied",
+      "input": "6ec31c85fd72f0c58fc0f39496b8579ef410ca75b0a7e36771b471fcfd0b1ac1",
+      "output": "6ec31c85fd72f0c58fc0f39496b8579ef410ca75b0a7e36771b471fcfd0b1ac1",
+      "bytes": 92525172,
+      "delta": 0,
+      "edits": 0,
+      "note": "özel girdiden hazır pinli aşama"
+    },
+    {
+      "step": "c5v2",
+      "status": "applied",
+      "input": "6ec31c85fd72f0c58fc0f39496b8579ef410ca75b0a7e36771b471fcfd0b1ac1",
+      "output": "2f3cfa64dae06fee367372b23ef3abf35dd5bb0bb7e8eb605c6540ffcc7d4b5e",
+      "bytes": 92525407,
+      "delta": 235,
+      "edits": 1,
+      "note": "QA düzeltilmiş yan yuva yumuşatma"
+    },
+    {
+      "step": "astra_p0",
+      "status": "applied",
+      "input": "2f3cfa64dae06fee367372b23ef3abf35dd5bb0bb7e8eb605c6540ffcc7d4b5e",
+      "output": "1893c2ed8d9d9b4e5d4f24e28a08b141102d96c4fe8654b090bade96abab9007",
+      "bytes": 92531911,
+      "delta": 6504,
+      "edits": "patch-cloud+patch-google+native",
+      "note": ""
+    },
+    {
+      "step": "claude_c1c3",
+      "status": "applied",
+      "input": "1893c2ed8d9d9b4e5d4f24e28a08b141102d96c4fe8654b090bade96abab9007",
+      "output": "49d67fc6ba41f7434f12659beacdec66d6ba6a263a7def923fece4775cdca5fd",
+      "bytes": 92532586,
+      "delta": 675,
+      "edits": 2,
+      "note": ""
+    },
+    {
+      "step": "dot_m18",
+      "status": "applied",
+      "input": "49d67fc6ba41f7434f12659beacdec66d6ba6a263a7def923fece4775cdca5fd",
+      "output": "d1098bfbec3a6af32c42972d9188a9a5a571e15a6c62529b02275d1b30137d8c",
+      "bytes": 92532865,
+      "delta": 279,
+      "edits": 1,
+      "note": ""
+    },
+    {
+      "step": "dot_m21",
+      "status": "applied",
+      "input": "d1098bfbec3a6af32c42972d9188a9a5a571e15a6c62529b02275d1b30137d8c",
+      "output": "98734baffb46064f8786cb2582be0e3785b1fd696ba4f07420110f289a0d20f5",
+      "bytes": 92533039,
+      "delta": 174,
+      "edits": 3,
+      "note": ""
+    },
+    {
+      "step": "dot_m08",
+      "status": "applied",
+      "input": "98734baffb46064f8786cb2582be0e3785b1fd696ba4f07420110f289a0d20f5",
+      "output": "5e8eaf7a17001914a843bd2db18bf54fd632f639df04408c6ab620d4105edae2",
+      "bytes": 92533155,
+      "delta": 116,
+      "edits": 1,
+      "note": ""
+    },
+    {
+      "step": "dot_m12",
+      "status": "applied",
+      "input": "5e8eaf7a17001914a843bd2db18bf54fd632f639df04408c6ab620d4105edae2",
+      "output": "b204054c259c64219cb759bedd825499c166560e108504ba316e64aeb1245928",
+      "bytes": 92533522,
+      "delta": 367,
+      "edits": 2,
+      "note": ""
+    },
+    {
+      "step": "dot_m53",
+      "status": "applied",
+      "input": "b204054c259c64219cb759bedd825499c166560e108504ba316e64aeb1245928",
+      "output": "8a5371de64d6514dd818e633c1a2e60966548dab08f8010f68826fe0c33d5315",
+      "bytes": 92533975,
+      "delta": 453,
+      "edits": 5,
+      "note": ""
+    },
+    {
+      "step": "dot_m43",
+      "status": "applied",
+      "input": "8a5371de64d6514dd818e633c1a2e60966548dab08f8010f68826fe0c33d5315",
+      "output": "8575040d7a448d27afd45e810543167660985626d829e4a39ba1a06e4152572a",
+      "bytes": 92534379,
+      "delta": 404,
+      "edits": 3,
+      "note": ""
+    },
+    {
+      "step": "dot_m46",
+      "status": "applied",
+      "input": "8575040d7a448d27afd45e810543167660985626d829e4a39ba1a06e4152572a",
+      "output": "39594ca7a05bf31234c4d42a8f66148f3affd63a1809a1c132baa464fe16a36c",
+      "bytes": 92534804,
+      "delta": 425,
+      "edits": 3,
+      "note": ""
+    },
+    {
+      "step": "dot_m30",
+      "status": "applied",
+      "input": "39594ca7a05bf31234c4d42a8f66148f3affd63a1809a1c132baa464fe16a36c",
+      "output": "0398b1a0dc968a1cd76406963ec4f1104cd909836dc8ca8f408db464f7ccc2b8",
+      "bytes": 92537304,
+      "delta": 2500,
+      "edits": 4,
+      "note": ""
+    },
+    {
+      "step": "dot_m30k2_m37",
+      "status": "applied",
+      "input": "0398b1a0dc968a1cd76406963ec4f1104cd909836dc8ca8f408db464f7ccc2b8",
+      "output": "5d2c1af4966af9abaf05e5f6aa444a382a12b2b8ad43ddbd9300142072e3ff38",
+      "bytes": 92537522,
+      "delta": 218,
+      "edits": 1,
+      "note": ""
+    },
+    {
+      "step": "astra_compose",
+      "status": "applied",
+      "input": "5d2c1af4966af9abaf05e5f6aa444a382a12b2b8ad43ddbd9300142072e3ff38",
+      "output": "5c8771d1205b2e91f98ede40969479f97c62290a862e9efba7fa9e0d850af460",
+      "bytes": 92541262,
+      "delta": 3740,
+      "edits": "hakem/istemci ortak çevrim içi motor",
+      "note": ""
+    },
+    {
+      "step": "android_stamp",
+      "status": "applied",
+      "input": "5c8771d1205b2e91f98ede40969479f97c62290a862e9efba7fa9e0d850af460",
+      "output": "ea85a762c99004a0eb81f98832a963920f4620463b8fb7b8f70fcc4963932783",
+      "bytes": 92541262,
+      "delta": 0,
+      "edits": 2,
+      "note": "v3.60.322"
+    }
+  ],
+  "syntax": {
+    "scripts": 112,
+    "modules_skipped": 0,
+    "errors": []
+  },
+  "final_sha256": "ea85a762c99004a0eb81f98832a963920f4620463b8fb7b8f70fcc4963932783",
+  "final_bytes": 92541262
+}

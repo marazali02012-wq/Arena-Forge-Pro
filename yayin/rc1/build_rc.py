@@ -19,6 +19,7 @@ yalnız dış taban kapısı atlanır; her çapa/segment kendi içerik doğrulam
 geri dönüş) uygulanır. Uymayan yama UYGULANMAZ ve rapora "conflict" yazılır (--strict ile kurulum durur).
 """
 import argparse, ast, hashlib, importlib.util, json, os, re, shutil, subprocess, sys, tempfile, zipfile
+sys.dont_write_bytecode = True  # Dot/QA betiklerini içe aktarırken depoya __pycache__ yazma
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -283,7 +284,8 @@ def main():
         if name in skip or name.split('_')[0] in skip: stage(name, data, data, 0, 'atlandı', 'skipped'); return
         before = data
         try: nd, edits = fn(data, *args)
-        except Conflict as e:
+        except Exception as e:
+            if type(e).__name__ != 'Conflict': raise
             stage(name, data, before, 0, str(e), 'conflict')
             if a.strict: raise SystemExit(f'--strict: {e}')
             return
@@ -293,10 +295,10 @@ def main():
     c13 = [(o.encode('utf-8'), n.encode('utf-8')) for pid, _, o, n in cc.PATCHES if pid in ('C1', 'C3')]
     assert len(c13) == 2, 'patch.py C1/C3 bulunamadı'
     guarded('claude_c1c3', lambda d: pairs_apply(d, c13, 'C1C3'))
-    for name, fn in [('dot_m18', dot_m18), ('dot_m21', dot_m21), ('dot_m08', dot_m08), ('dot_m12', dot_m12), ('dot_m30', dot_m30),
-                     ('dot_m43', lambda d: dot_sites(d, QA / 'v317-full-audit/phase28-m43-recipient/m43_delta.py', 'M43')),
-                     ('dot_m46', lambda d: dot_sites(d, QA / 'v317-full-audit/phase28-m46-recipient/m46_delta.py', 'M46')),
-                     ('dot_m53', lambda d: dot_m53(d, code_regions(d))), ('dot_m37', lambda d: dot_m37(d, code_regions(d)))]:
+    sys.path.insert(0, str(Path(__file__).parent)); import dot_a15
+    for name, fn in [('dot_m18', dot_m18), ('dot_m21', dot_m21), ('dot_m08', dot_m08), ('dot_m12', dot_m12),
+                     ('dot_m53', dot_a15.m53), ('dot_m43', dot_a15.m43), ('dot_m46', dot_a15.m46),
+                     ('dot_m30', dot_a15.m30), ('dot_m30k2_m37', dot_a15.dispatch_m30_m37)]:
         guarded(name, fn)
     guarded('astra_compose', lambda d: (node_step('compose', d), 'hakem/istemci ortak çevrim içi motor'))
     # Android version stamp (same markers Astra's qa/android.py rewrites)

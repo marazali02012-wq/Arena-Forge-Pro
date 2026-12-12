@@ -28,14 +28,13 @@ P('C1', 'menzilde bekleme kilidi',
 # içinde yalnız x'e göreydi; oysa yan yuva / kalabalık geçişi / portal yuvası birimleri
 # dikeyde kaydırıyor (af304LaneDY). Ressam sırası artık zemin ayak y'sine göre
 # (koridor merkezi + aynı yan ofset, zıplama/poz hariç, 1 px kova), eşitlikte eski x sırası.
-# Yalnız çizim; konum, çarpışma, hedef, hasar değişmez.
+# Sahada boss varken (Solo Kolosus G03 katman sırası ve M01 komşu takası x-sırasına dayanır) eski
+# (koridor, x) sıralaması birebir korunur. Yalnız çizim; konum, çarpışma, hedef, hasar değişmez.
 P('C3', 'kalabalık derinlik sırası',
   "const af320Order=units.slice().sort((a,b)=>((a.lane|0)-(b.lane|0))||(a.x-b.x));",
-  "const af320Order=units.slice();/*CLAUDE-C3*/for(const u of af320Order){let gy=0;try{const px=(u._vis&&u._vis.px)||H*.12;gy=laneY(u.lane,laneX(u.x))+af304LaneDY((u._afSkeletonCloneSide||0)*px*.15+af34034MeleeFlankOffset(u,px));}catch(_){gy=0;}u._c3Y=Number.isFinite(gy)?Math.round(gy):0;}"
-  "af320Order.sort((a,b)=>((a.lane|0)-(b.lane|0))||(a._c3Y-b._c3Y)||(a.x-b.x));")
-
-
-
+  "const af320Order=units.slice();/*CLAUDE-C3*/const c3Boss=units.some(u=>u&&u.hp>0&&(u.isBoss||u.enemyType==='boss'||u._af205Boss));"
+  "if(!c3Boss)for(const u of af320Order){let gy=0;try{const px=(u._vis&&u._vis.px)||H*.12;gy=laneY(u.lane,laneX(u.x))+af304LaneDY((u._afSkeletonCloneSide||0)*px*.15+af34034MeleeFlankOffset(u,px));}catch(_){gy=0;}u._c3Y=Number.isFinite(gy)?Math.round(gy):0;}"
+  "af320Order.sort((a,b)=>((a.lane|0)-(b.lane|0))||(c3Boss?0:(a._c3Y-b._c3Y))||(a.x-b.x));")
 
 def main():
     a = sys.argv[1:]
