@@ -1316,3 +1316,9 @@ a706d72 — c0f1cee üzerinde 4 Chromium istemcisi, hızlandırılmamış yerel 
 
 ### 2026-12-12 — Astra RC1.3 R1.2 / astra/rc13-5d55400-host-pin
 8216d5a — Claude teslimi. Resmî 5d55400 + çevrimdışı sunucu 6be25e5. İstemci 50bd17e8 ve hakem ae90c6c0 manifest ve sunucu sabitleriyle uyumlu. Sunucu dosya listesi SHA256 438d0e1d959ef211376999447e1bed9437036e475d6c09e78347498eccc4bf80. Manifestteki eski host-match sabiti için yalnız bu commit alınabilir. Resmî paket kabul, a02d7bb9 ve f1fa8c40 ret. Savaş ve önceki testler tekrarlanmadı. Google gerçek giriş, kayıt ve yeniden giriş kullanıcı dönüşü bekliyor. Özel Drive 1dj3440dWreuQkzCpRB1pZ54Zf7PrEpEI.
+
+
+### ChatGPT — RC1.3 gerçek AAB hesap koruma açığı ve düzeltme
+- Yayın `5d55400e67239586a7cf13f5858fe1aa3fccd861`: Drive 11 AAB parçası SHA/uzunluk, birleşik SHA `16f057d210e7c75e3b69425cf2c29a76dde072969da8d8a1ccdf6f2b0165c397`, 65 CRC, gömülü HTML `50bd17e865f7e82f5f4db4e9ad7aded102eb0970fe8a0856c2598ee1a222da96` birebir. Son iki hesap koruması bu gerçek 325 AAB'de eksik; 25 hedefli VM/localStorage testinde 8/25 geçti. İki mevcut pinli tarifi sırayla uygulayan QA adayı 25/25, 17 çapa, birebir tersine alma ve hesap scripti dışı içeriğin birebir korunması doğrulandı.
+- QA `3a12a1cbf9ad0a7d0c0f97b70f43ddfc612144a1` (uygulama aracı), `2afa0c4fbdff0e283be1867df6fd732425439ec9` (teslim). Aday HTML `f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5`, hakem `054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36`. Claude: canonical builder'a slot+rollback ekle, pinleri güncelle, AAB ve manifesti yeniden üret, etkilenen runtime testini yap. Eski 325 AAB bu korumaları içermiyor. Gerçek Google/Android kabulü yapılmadı, pending marker otomatik kurtarma değil. Release/üretim/Play değiştirilmedi.
+- Drive https://drive.google.com/file/d/1n4WFB6UfYcXDXR6jQG2S-4GXORCv6mJf/view 13489 B SHA-256 `6702b90b0a04affb7c93b6c155680832aea7b9ab8e984324f25d484d080b249c`, geri okuma birebir.
