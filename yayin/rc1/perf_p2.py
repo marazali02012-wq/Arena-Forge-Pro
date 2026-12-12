@@ -1,6 +1,6 @@
-"""RC P2 ADAYI — iskelet-derili birim çiziminde filtre/gölge katmanını birimin kendi sınırına kırpma (yalnız çizim performansı).
+"""RC P2 — iskelet-derili birim çiziminde filtre/gölge katmanını birimin kendi sınırına kırpma (yalnız çizim performansı).
 
-DURUM: ADAY. Kullanıcı onayı olmadan yayın derlemesine girmez (build_rc.py --with-perf-p2 ile isteğe bağlı).
+DURUM: ONAYLANDI (kullanıcı, 12.12.2026). 3.60.324'ten itibaren build_rc.py her derlemede uygular.
 
 Kök neden (ölçüldü, 12.12.2026, gerçek zamanlı 36 birim / 59 tip, tuval zorla boşaltılarak):
 `AF321.skin2D` (af318SkinDraw) kupa arenasında her birimi `ctx.filter='saturate(1.18) contrast(1.025)'` (afArenaTintFilter)

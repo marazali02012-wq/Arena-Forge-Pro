@@ -1,7 +1,7 @@
 {
-  "version_code": 323,
+  "version_code": 324,
   "skip": [],
-  "perf_p2": false,
+  "perf_p2": true,
   "steps": [
     {
       "step": "a15",
@@ -124,11 +124,21 @@
       "note": ""
     },
     {
-      "step": "astra_compose",
+      "step": "perf_p2",
       "status": "applied",
       "input": "ca2335117c59cfa8da533da7f72e8b7d8321976f80f433f0371da6b203bc60ab",
-      "output": "6f49499ad13ad37c425cb2dd16b1f13133d843373dc4898cd32d2cab219aa191",
-      "bytes": 92540895,
+      "output": "dce0beb4578f9a4e5a21ff36049da5a88bcffd14ad03499c966be2e651203a5c",
+      "bytes": 92537637,
+      "delta": 482,
+      "edits": 1,
+      "note": ""
+    },
+    {
+      "step": "astra_compose",
+      "status": "applied",
+      "input": "dce0beb4578f9a4e5a21ff36049da5a88bcffd14ad03499c966be2e651203a5c",
+      "output": "cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea",
+      "bytes": 92541377,
       "delta": 3740,
       "edits": "hakem/istemci ortak çevrim içi motor",
       "note": ""
@@ -136,21 +146,21 @@
     {
       "step": "android_stamp",
       "status": "applied",
-      "input": "6f49499ad13ad37c425cb2dd16b1f13133d843373dc4898cd32d2cab219aa191",
-      "output": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
-      "bytes": 92540895,
+      "input": "cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea",
+      "output": "40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e",
+      "bytes": 92541377,
       "delta": 0,
       "edits": 2,
-      "note": "v3.60.323"
+      "note": "v3.60.324"
     }
   ],
-  "referee_sha256": "6f49499ad13ad37c425cb2dd16b1f13133d843373dc4898cd32d2cab219aa191",
-  "referee_bytes": 92540895,
+  "referee_sha256": "cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea",
+  "referee_bytes": 92541377,
   "syntax": {
     "scripts": 112,
     "modules_skipped": 0,
     "errors": []
   },
-  "final_sha256": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
-  "final_bytes": 92540895
+  "final_sha256": "40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e",
+  "final_bytes": 92541377
 }

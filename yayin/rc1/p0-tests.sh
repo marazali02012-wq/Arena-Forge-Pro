@@ -35,5 +35,9 @@ AFP_DUEL_HTML=$REF AFP_PACKAGE_HTML=$PKG RENDER_SRC=$RSRC $R/yayin/rc1/fresh-pg.
 for t in champion/ack.test.cjs duel/finish.test.cjs qa/enroll.test.cjs; do
   echo "== Astra RC1 SQL: $t (base schema fixture)"; $R/yayin/rc1/fresh-pg.sh bash -c "node $R/yayin/rc1/astra-sql-base.cjs $T/sunucu >/dev/null && node --test $T/sunucu/$t" 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
 done
-# qa/import.test.cjs needs roles from Astra's local production-schema sample (afp_kt_verifier); HTML-independent, not run here.
+echo "== Astra RC1 SQL: signed enrollment + trusted profile publisher (rc1_rehearsal, base schema + production tournament roles + enroll.sql)"
+# import test reads ../../qa fixtures relative to the repository, so it runs from the repository copy (it has no build pin).
+AFP_PG_DBNAME=rc1_rehearsal $R/yayin/rc1/fresh-pg.sh bash -c "node $R/yayin/rc1/astra-sql-base.cjs $S --import >/dev/null && node --test $S/qa/import.test.cjs" 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+echo "== Astra Google QA identity (isolated PKCE, session-scoped logout)"
+(cd $T/sunucu && AFP_PACKAGE_HTML=$PKG node --test qa/google-qa.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)")
 cd /; rm -rf $T

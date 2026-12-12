@@ -215,3 +215,34 @@ Komut merkezi `7848edaa`, `052188d7` — okundu (kayıt soyu, birleştirilmez). 
 
 **Açık ve kullanıcıya ait:** P2 onayı; fiziksel cihaz (özellikle kupa arenası kalabalık savaş FPS); Play Console son kodu + imza + yükleme;
 canlı Render/Supabase dağıtımı ve üretim DB geçişi (onay gerekli); Astra'nın özel paketini RC1.1 ile yeniden doğrulaması.
+
+---
+
+## 12.12.2026 (3) — RC1.2 (3.60.324) RESMÎ ADAY: P2 onaylandı
+
+Kullanıcı P2'yi onayladı. `build_rc.py` artık P2'yi her derlemede uygular (bayrak kaldırıldı); M12 ve P1 geri getirilmedi.
+RC1.1 yedeği: dal `backup/release-phase28-rc11-e4112ced` + Drive klasörü `Arena_Faz28_RC1.1_3.60.323_2026-12-12` (silinmedi).
+
+| Çıktı | SHA-256 | Bayt |
+|---|---|---|
+| paket HTML (3.60.324) | `40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e` | 92.541.377 |
+| hakem HTML | `cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea` | 92.541.377 |
+| imzasız AAB | `668272c5347a957837516224972719818db3fa0660066cf5473741e0b8dafe6f` | 67.969.916 |
+
+Derleme 0 çakışma / 0 sözdizimi hatası; iki derleme ve onay öncesi aday çıktısı bayt bayt aynı.
+Hakem pini: `sunucu/kolosus/host.cjs`, `sunucu/duel/referee.cjs`, `sunucu/rc1/prepare.sh`; istemci pini: `sunucu/qa/mode-ledger.test.cjs`,
+`sunucu/rc1/qa-bundle.sh`, `sunucu/rc1/stage-client.cjs`. Depoda eski RC1/RC1.1 pini kalmadı.
+
+**Astra:** `e37cb76b` (izole Supabase QA şema kurucusu `sunucu/rc1/qa-schema.cjs`) birleştirildi; yeni pin içermiyor.
+**Import testi çözüldü:** `qa/import.test.cjs` üretimde zaten var olan Kolosus turnuva rollerini (`afp_kt_verifier`, `afp_kt_recovery`) ve
+`enroll.sql`'i ön koşul alıyor; `astra-sql-base.cjs --import` bunları geçici veritabanında kurar. Test depo kopyasından koşar (göreli `qa/` fikstürleri).
+
+**P0** (`p0-tests.sh`, 2 dk, **18 bölüm, 0 hata**): önceki 17 bölüm + imzalı eski kayıt devri (import) + Google QA kimliği.
+**Dokuz mod** × (800, 740 düşük güç) 18/18 zafer; ödül/kupa/ilerleme farkları RC1.1 ve A15 ile birebir (`evidence/nine-modes-rc12.json`).
+**59 minyon** × (740 müttefik, 800 düşman) 59/59 çizim + saldırı, hata 0 (`evidence/m59-smoke-rc12.json`).
+
+**Drive (özel):** https://drive.google.com/drive/folders/1A8ZfXmmwH0EYl-m632S-owLIYAr_Mo_n — HTML 15 + AAB 11 parça, `RC1.2_Transfer_Manifest.json`,
+`rc12-build-report.json`, `RC1.2_Kanit_Loglar.zip`. Geri okuma: HTML part15 hash eşleşti.
+
+**Açık ve kullanıcıya ait:** fiziksel cihaz; Play Console son kodu + imza + yükleme; canlı Render/Supabase dağıtımı ve üretim DB geçişi (onay gerekli);
+Astra'nın özel paketini 3.60.324 hash'leriyle yeniden doğrulaması.

@@ -1,36 +1,47 @@
 {
- "release": "Arena Forge Pro Faz 28 RC1.1",
- "version_name": "3.60.323",
- "version_code": 323,
+ "release": "Arena Forge Pro Faz 28 RC1.2 (resmî aday)",
+ "version_name": "3.60.324",
+ "version_code": 324,
  "date": "2026-12-12",
  "supersedes": {
-  "release": "RC1 3.60.322",
-  "reason": "QA reddi: Dot M12 ikinci vuruş pozu (a42d99af, SECOND-HIT-740-RED) RC1 içindeydi; RC1.1 aynı kurucudan M12 olmadan.",
-  "rc1_package_sha256": "ea85a762c99004a0eb81f98832a963920f4620463b8fb7b8f70fcc4963932783",
-  "rc1_referee_sha256": "5c8771d1205b2e91f98ede40969479f97c62290a862e9efba7fa9e0d850af460",
-  "rc1_aab_sha256": "e8a9eaa9562cbc819e0276e391baa2081b84cdd9a9b9ea9863b12c878c0a4c7f",
-  "rc1_backup_branch": "backup/release-phase28-rc1-549a61a1",
-  "rc1_drive": {
-   "folder": "https://drive.google.com/drive/folders/1JtJ-hIxaJJkPeMhZsnGPjkw4Ac-OOBxm",
-   "transfer_manifest": "RC1_Transfer_Manifest.json",
-   "parts": {
-    "RC1_ArenaForgePro_3.60.322.html": 15,
-    "ArenaForgePro-3.60.322-unsigned.aab": 11
-   },
-   "evidence_zip": {
-    "name": "RC1_Kanit_Gorseller_Loglar.zip",
-    "bytes": 4464364,
-    "sha256": "98d8ad115a83b3cc77b2003f7fd375b017ea081da6c39e353de77e0dec3d2f9f"
-   },
-   "readback": "part15 SHA-256 eşleşti"
-  }
+  "previous": {
+   "release": "RC1.1 3.60.323",
+   "package_html_sha256": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "referee_html_sha256": "6f49499ad13ad37c425cb2dd16b1f13133d843373dc4898cd32d2cab219aa191",
+   "aab_unsigned_sha256": "7e334c6957279e8b96f25c8a4829f586f3518fefff7d2f477247926eeb8fcfbb",
+   "backup_branch": "backup/release-phase28-rc11-e4112ced",
+   "drive": "https://drive.google.com/drive/folders/1Rcj1T_tipBXxw0TfttTnTe_UwNxPuqWo"
+  },
+  "older": {
+   "release": "RC1 3.60.322",
+   "reason": "QA reddi: Dot M12 ikinci vuruş pozu (a42d99af, SECOND-HIT-740-RED) RC1 içindeydi; RC1.1 aynı kurucudan M12 olmadan.",
+   "rc1_package_sha256": "ea85a762c99004a0eb81f98832a963920f4620463b8fb7b8f70fcc4963932783",
+   "rc1_referee_sha256": "5c8771d1205b2e91f98ede40969479f97c62290a862e9efba7fa9e0d850af460",
+   "rc1_aab_sha256": "e8a9eaa9562cbc819e0276e391baa2081b84cdd9a9b9ea9863b12c878c0a4c7f",
+   "rc1_backup_branch": "backup/release-phase28-rc1-549a61a1",
+   "rc1_drive": {
+    "folder": "https://drive.google.com/drive/folders/1JtJ-hIxaJJkPeMhZsnGPjkw4Ac-OOBxm",
+    "transfer_manifest": "RC1_Transfer_Manifest.json",
+    "parts": {
+     "RC1_ArenaForgePro_3.60.322.html": 15,
+     "ArenaForgePro-3.60.322-unsigned.aab": 11
+    },
+    "evidence_zip": {
+     "name": "RC1_Kanit_Gorseller_Loglar.zip",
+     "bytes": 4464364,
+     "sha256": "98d8ad115a83b3cc77b2003f7fd375b017ea081da6c39e353de77e0dec3d2f9f"
+    },
+    "readback": "part15 SHA-256 eşleşti"
+   }
+  },
+  "reason": "Kullanıcı P2 performans optimizasyonunu onayladı (12.12.2026); RC1.1 + P2."
  },
  "git": {
   "release_branch": "release/phase28-rc1",
   "merged_heads": {
    "qa/phase28-independent-integration": "1861b04956f1927169a4bdc9d0badc6b9e6365b0",
    "claude/modest-davinci-po13mb": "5fd61e5c447479cfaefdfd56492c7ffa25094923",
-   "astra/phase28-p0": "b82b6a039fb033511776a52bb434bf13f02d946f",
+   "astra/phase28-p0": "e37cb76b30e7405ff8fb322a7c353a09726ff9bb",
    "qa/phase28-cross-agent-collection-20261212": "7f14d3eecde7fed3b5f9c00bd7838420f0db8471",
    "dot/phase28-m01-m10-visual": "6b8f8c8419eeaa805d7a4e33f2b0c6f3d10bd16e",
    "dot/phase28-m11-m20-visual": "a42d99afa25f71d9eac59193850865f24afd373b",
@@ -57,12 +68,12 @@
  },
  "outputs": {
   "package_html": {
-   "sha256": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
-   "bytes": 92540895
+   "sha256": "40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e",
+   "bytes": 92541377
   },
   "referee_html": {
-   "sha256": "6f49499ad13ad37c425cb2dd16b1f13133d843373dc4898cd32d2cab219aa191",
-   "bytes": 92540895,
+   "sha256": "cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea",
+   "bytes": 92541377,
    "pinned_in": [
     "sunucu/kolosus/host.cjs",
     "sunucu/duel/referee.cjs",
@@ -75,11 +86,11 @@
    "sunucu/rc1/stage-client.cjs"
   ],
   "aab_unsigned": {
-   "sha256": "7e334c6957279e8b96f25c8a4829f586f3518fefff7d2f477247926eeb8fcfbb",
-   "bytes": 67969901,
-   "checks": "bundletool 1.18.3 validate, com.arenaforgepro.game, 3.60.323/323, compile/target 36 min 24, imza yok, HTML ve açılış görseli birebir"
+   "sha256": "668272c5347a957837516224972719818db3fa0660066cf5473741e0b8dafe6f",
+   "bytes": 67969916,
+   "checks": "bundletool 1.18.3 validate, com.arenaforgepro.game, 3.60.324/324, compile/target 36 min 24, imza yok, HTML ve açılış görseli birebir"
   },
-  "reproducible": "iki bağımsız derleme bayt bayt aynı"
+  "reproducible": "iki bağımsız derleme bayt bayt aynı; onay öncesi aday çıktısıyla da aynı"
  },
  "build_steps": [
   {
@@ -167,17 +178,24 @@
    "edits": 1
   },
   {
-   "step": "astra_compose",
+   "step": "perf_p2",
    "status": "applied",
    "input": "ca2335117c59cfa8da533da7f72e8b7d8321976f80f433f0371da6b203bc60ab",
-   "output": "6f49499ad13ad37c425cb2dd16b1f13133d843373dc4898cd32d2cab219aa191",
+   "output": "dce0beb4578f9a4e5a21ff36049da5a88bcffd14ad03499c966be2e651203a5c",
+   "edits": 1
+  },
+  {
+   "step": "astra_compose",
+   "status": "applied",
+   "input": "dce0beb4578f9a4e5a21ff36049da5a88bcffd14ad03499c966be2e651203a5c",
+   "output": "cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea",
    "edits": "hakem/istemci ortak çevrim içi motor"
   },
   {
    "step": "android_stamp",
    "status": "applied",
-   "input": "6f49499ad13ad37c425cb2dd16b1f13133d843373dc4898cd32d2cab219aa191",
-   "output": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+   "input": "cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea",
+   "output": "40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e",
    "edits": 2
   }
  ],
@@ -188,42 +206,33 @@
   "M12": "RED (QA: Dot a42d99af SECOND-HIT-740-RED); RC1 içindeydi, RC1.1 dışarıda",
   "P1 sprite-sheet hücre önbelleği": "GERİ ALINDI (gerçek kare maliyetinde yalnız %3–10; ImageBitmap piksel-aynı değil)"
  },
- "candidates": {
-  "P2_skin2D_layer_clip": {
-   "status": "ADAY — kullanıcı onayı bekliyor; yayın derlemesinde yok",
-   "flag": "build_rc.py --with-perf-p2",
-   "version": "3.60.324",
-   "package_html_sha256": "40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e",
-   "referee_html_sha256": "cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea",
-   "aab_unsigned_sha256": "668272c5347a957837516224972719818db3fa0660066cf5473741e0b8dafe6f",
-   "perf": "gerçek zamanlı çizilen FPS 7,2–8,3 → 26,7–28,2; gerçek kare maliyeti p50 115,6 → 21,2 ms (60 sn, zorla boşaltma); bellek benzer; hata 0",
-   "pixels": "gölge-yalnız 0 fark; kupa arenası filtresi açık 47–86 px/kare, en çok 2–3/255",
-   "p0": "geçti"
-  }
- },
  "drive_backup": {
-  "folder": "https://drive.google.com/drive/folders/1Rcj1T_tipBXxw0TfttTnTe_UwNxPuqWo",
-  "manifest": "RC1.1_Transfer_Manifest.json",
+  "folder": "https://drive.google.com/drive/folders/1A8ZfXmmwH0EYl-m632S-owLIYAr_Mo_n",
+  "manifest": "RC1.2_Transfer_Manifest.json",
   "parts": {
    "html": 15,
    "aab": 11
-  },
-  "p2_candidate_folder": "https://drive.google.com/drive/folders/1Hanfu6CeaiWHMXnl79Tr9faEycfU1tkl",
-  "readback": "HTML part15 + P2 AAB part11 hash eşleşti"
+  }
  },
  "tests": {
-  "p0": "p0-tests.sh 17 bölüm geçti (evidence/p0-rc11.txt)",
-  "nine_modes": "18/18, farklar RC1 ve A15 ile birebir (evidence/nine-modes-rc11.json)",
-  "minions_59": "59/59 × 2 (evidence/m59-smoke-rc11.json)",
-  "m30_m37_natural": "740 ve 800 doğal zafer, hata 0 (evidence/m30m37-natural.json)",
-  "performance": "evidence/perf-p1-p2.json",
-  "not_run": "sunucu/qa/import.test.cjs (Astra yerel üretim şeması rolü gerekir; HTML bağımsız)"
+  "p0": "p0-tests.sh 18 bölüm geçti, import testi dahil (evidence/p0-rc12.txt)",
+  "nine_modes": "18/18, farklar RC1.1 ve A15 ile birebir (evidence/nine-modes-rc12.json)",
+  "minions_59": "59/59 × 2 (evidence/m59-smoke-rc12.json)",
+  "performance": "evidence/perf-p1-p2.json (P2 ölçümleri onay öncesi aynı bayt yapı üzerinde)",
+  "m30_m37_natural": "evidence/m30m37-natural.json (RC1.1; P2 yalnız katman kırpması)"
  },
  "open": [
-  "P2 için kullanıcı onayı",
   "fiziksel cihaz testi (kullanıcı)",
   "Play Console son sürüm kodu + imza + yükleme (kullanıcı)",
   "canlı Render/Supabase dağıtımı ve üretim DB geçişi (onay gerekli)",
-  "Astra özel paketini RC1.1 ile yeniden doğrulamalı (RC1-OPS.md/QA.md metni RC1 diyor)"
- ]
+  "Astra özel paketini 3.60.324 hakem/istemci hash’leriyle yeniden doğrulamalı"
+ ],
+ "included_optimizations": {
+  "P2_skin2D_layer_clip": {
+   "approved": "kullanıcı, 12.12.2026",
+   "perf": "gerçek zamanlı çizilen FPS 7,2–8,3 → 26,7–28,2; gerçek kare maliyeti p50 115,6 → 21,2 ms",
+   "pixels": "gölge-yalnız 0 fark; kupa arenası filtresi açık 47–86 px/kare, en çok 2–3/255",
+   "evidence": "evidence/perf-p1-p2.json"
+  }
+ }
 }

@@ -5,7 +5,7 @@ function build(html,{AFP_STAGE_REF:ref,AFP_STAGE_RENDER:host,AFP_STAGE_PUBLISHAB
  if(!/^[a-z0-9]{20}$/.test(ref)||ref==='lvjivtnnclaotayncavj'||
     !/^[a-z][a-z0-9-]{2,62}\.onrender\.com$/.test(host)||host==='arena-forge-online-server.onrender.com'||
     !/^sb_publishable_[\w-]{24,128}$/.test(key))throw Error('isolated test configuration required');
- if(createHash('sha256').update(html).digest('hex')!=='ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3')throw Error('wrong RC1 input');
+ if(createHash('sha256').update(html).digest('hex')!=='40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e')throw Error('wrong RC1 input');
  const keys=new Set(html.match(/sb_publishable_[\w-]+/g));
  if(keys.size!==1||keys.has(key))throw Error('stage key must be distinct');
  return patch(html).replaceAll('lvjivtnnclaotayncavj',ref)
