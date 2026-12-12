@@ -1,0 +1,24 @@
+# M21–M30 görsel denetim | QA, kabul bekliyor
+
+Resmî sıra: experiment/v310-m01-kilicli dalındaki replica/59-MINYON-ANIMASYON-LISTESI.md. Sonraki doğal test tabanı bb5644046840fb34c8e6b80e56da323f2a600efae54ccd616020b8229d93eef9. 79f, ece3, f37c ve diğer adayların sonuçları bu HTML'nin doğal maç sonucu değildir. Aşağıdaki 10 birimden hiçbiri 740/800 × iki takım × üç koridor ve bütün hareketler şartıyla onaylanmadı.
+
+| Birim | Kanıt ve açık iş |
+| --- | --- |
+| M21 Altın Muhafız | Önceki kontrollü alıcı kaybı düzeltmesi ayrı adayda; bb564 Sefer101 stok rakip destesinde var. Tam savaşta hedefe bağlı gerçek koruma, alıcı kaybı ve hareketler açık. |
+| M22 Ayaz Kalkanlısı | 05f1b23 eski kontrollü Canvas: 16 çift, 1.056 motor adımı, sekiz yanlış çizim→0. Sahip referansı doğrulanmış 3a0e kaynak atasında mevcut. Doğal kırılma/kısmi emilim/komşu ve süre dolumu matrisi açık; eski yama yeniden uygulanmadı. |
+| M23 Kehribar Şövalye | A04 eski ece3/800 rakip orta koridor normal temas ve hasar çizimi görüldü; bu maçta koruma/karşı darbe tetiklenmedi. Önce güvenli aynı şeritte alıcı ve saldıran yaklaşımı, sonra gerçek yönlendirme ve karşı temas ölçülmeli. f37c kontrollü yürüyüş, özel kabul değildir. |
+| M24 Kutup Kırıcısı | 30be73a eski kontrollü Canvas: 72 çift, 408 yanlış sabitleme→0. Dünya çapa koşulu doğrulanmış 3a0e atasında var. Güncel tam maçta hareketli komşu ve çatlak/hasar aynı zaman kaydı açık. |
+| M25 Ocak Dövücüsü | Özel harekette 25→29 geçişi eski arşiv ve kaynakta da var. Doğal gerçek temas karesi olmadan yeni regresyon veya çizim onarımı sayılmadı. |
+| M26 Taş Devi | Eski kaynakta temas, elin en alçak pozundan önce. Poz yeniden eşlemesi yere temas rasterini kanıtlamadı; doğal el ve zemin karesi açık. |
+| M27 Kristal Golem | Kaynakta süre bitişi ve gerçek kırılma aynı kapanış karesini kullanıyor; patlama/hasar ayrı. Ayrı iki doğal savaş karesi ve okunurluk açık. |
+| M28 Lav Golemi | 77ec7c3 eski Canvas: 12 çift, 996 mekanik adım, hayalet havuz boyaları 488→0, 244 geçerli kaldı. Cast/havuz eşleme işareti 3a0e atasında mevcut; kapağı zorlamadan doğal havuz/doğru hedef adımları açık. |
+| M29 Kök Titanı | Eski kaynak denemesinde ölen hedef sonrası ikinci görünümde eski efekt kalabiliyordu; canlı veya iki gerçek istemci onayı değil. Yeni atlasın 740/800 sıcak rasteri bu sonucu doğrulamaz. |
+| M30 Ateş Elementali | Eski ece3 Sefer23 740 rakip orta: gerçek özel hasar 15/13, kare 14, yanma ve ölüm/mezar; normal ham PNG ve hasar alma pozu açık. bb564 Sefer101 stok rakip destesinde, Sefer103 koşusunda 42,77 sn'de çıkıp 44,415 sn'deki sonuçtan önce özel harekete yetişmedi. |
+
+## M30 / A06: ilerleyen alev çizimi
+
+Kök neden: 3a0e1b150a166fd39b2d395ad2244480c2a2ff431bc8a94b723c862875e5ed6c kaynağında gerçek özel hareket ileri hedefli alev olayı üretiyor, ancak v2.97 çizim temizliği o özel çiziciyi boş işleve çeviriyor. A07 buz istisnası bunu açmıyor. Doğrulanmış A10–A12 arşiv eklemeleri ve dokuz değişiklik reçetesi kaynak bağlantısını destekliyor; bu tur bb564 HTML'si tekrar kurulmadığından tam çıktı SHA iddiası yok.
+
+Yerel, tersine çevrilebilir örnek sadece M30'un mevcut alev çizicisine izin veriyor; başka temizleme ve mekaniklere dokunmuyor. Kaynaktan alınmış gerçek olay/çizim/temizlik bloklarıyla Node VM: 24 karşılaştırma (740/800×iki yön×üç koridor×normal/hafif), stock 0→istisna 144 ileri konum örneği; hasar/yanma/itme sahte test alıcısında eş, başka karta yanlış efekt yok, mevcut istisnalar korunuyor. Bu kaynak testi; Canvas pikseli, doğal savaş veya nihai görsel onay değil. Önceden reddedilen zayıf alev görseli RED olarak kalır. Herhangi bir oyun dosyası bu dalla değiştirilmedi.
+
+Sonraki kapı: tek oturumda exact bb564 ileri/geri SHA ve önce/sonra çizim ölçüsü, alevin gerçek isabetle okunurluğu ve tekrarsızlığı; aynı hakiki hasar/yanma/itme zamanı; sonra Sefer101 stok rakiple doğal sonuç ve kareler. Körlemesine eski efekti devreye alma. Başarısızsa istisnayı kaldır.
