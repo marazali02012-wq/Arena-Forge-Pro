@@ -1,0 +1,58 @@
+{
+  "status": "QA_ONLY_NOT_RELEASE",
+  "baseCommit": "2a8a3767a2113ee4b35483c781817e3f665e5a01",
+  "original": "40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e",
+  "combined": "a02d7bb962c263f5c4e71d76149d4f9615b18883c9b6456adbfb0552570f409f",
+  "referee": "d3386f1b5a9b4f5a4bfdc6add8174f59eb342e3c45c2c251d24e3613d98ca406",
+  "managedSource": "5d66431f7245ee5706a2fd40ed39f45e4ae6b9a83a418702c24ae0058011799d",
+  "bytes": 92542407,
+  "delta": 1030,
+  "bothOrdersEqual": true,
+  "exactReverse": true,
+  "secondBuildIdentical": true,
+  "syntax": {
+    "package": 112,
+    "referee": 112,
+    "managed": 112
+  },
+  "sourceOverlay": {
+    "yayin/rc1/p0-tests.sh": "073d31b06184ecae838b11f633881210e324eb53",
+    "sunucu/kolosus/receipt.cjs": "d9b571b6463a5dbf8f17a8ebe60358aa62091955",
+    "sunucu/kolosus/host.cjs": "8fecbbd679f627c29c2267ba1763a0eb0002a6c8",
+    "sunucu/rc1/client.cjs": "337b7dea9b98adfa7f0e896b0a237f9263b1b49d"
+  },
+  "tests": {
+    "gate": 7,
+    "receipt": 6,
+    "rejoin": 6,
+    "cloud": 8,
+    "mode": 17,
+    "audit": 7,
+    "total": 51,
+    "fail": 0
+  },
+  "pendingPins": [
+    "sunucu/duel/referee.cjs",
+    "sunucu/rc1/prepare.sh",
+    "sunucu/rc1/stage-client.cjs",
+    "sunucu/rc1/qa-bundle.sh",
+    "sunucu/qa/mode-ledger.test.cjs",
+    "canonical build and manifest"
+  ],
+  "android": {
+    "originalSHA256": "668272c5347a957837516224972719818db3fa0660066cf5473741e0b8dafe6f",
+    "bytes": 67969916,
+    "entries": 65,
+    "crcAllOK": true,
+    "embeddedOriginalHTMLMatches": true,
+    "newAabBuilt": false,
+    "bundletoolValidation": false
+  },
+  "delivery": {
+    "drive": "https://drive.google.com/file/d/16lB_QPVorvG5-quJCFJGXZmI0z9ESTnL/view",
+    "bytes": 25210,
+    "sha256": "1ec5e3a58fab43206695e8c7017c6afd55a60cbcac6709704380bff14ab3b524",
+    "readbackIdentical": true,
+    "runnerBlob": "b78e5c8b391bb2bcec514e6c280299c8128a6363"
+  }
+}
