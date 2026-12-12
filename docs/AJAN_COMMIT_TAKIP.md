@@ -29,7 +29,7 @@
 | M09 | Cüce Savaşçı | 1 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M10 | Kızıl Düellocu | 1 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M11 | Dövüş Ustası | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M12 | Mızrak Ustası | 2 | TEST BEKLİYOR | [4702ec9](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4702ec98cd15544abc73ed80ba7f6013c836395e): 740 sağ iki gerçek temas farklı hedefte; görsel kabul yok. [2d3898e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2d3898ea0b658d6fb7cc7a74c0a59af239e2604b): kaynak yaması 36/36; güncel tam savaş görseli bekliyor. |
+| M12 | Mızrak Ustası | 2 | REDDEDİLDİ (mevcut aday) | [a42d99a](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a42d99afa25f71d9eac59193850865f24afd373b): 740×360 kontrollü Canvas'ta iki isabet ve hasar aynı, ama ikinci temas sonrası mızrak ucu 17,04 CSS px sıçradı. `3afc2a24…` birleştirilmeyecek; görsel sorun açık. |
 | M13 | Elit Kadın Savaşçı | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M14 | Samuray | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M15 | Ork Savaşçı | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
