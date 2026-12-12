@@ -50,10 +50,14 @@ class BuildQA(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         m = json.loads((self.out/'qa-build-manifest.json').read_text())
         self.assertEqual(m['status'],'QA_ONLY_NOT_RELEASE')
-        for flag in ['canonical_build_executed','android_built','full_p0_passed','release_approved','c5_stage_verified']:
+        for flag in ['canonical_build_executed','android_built','full_p0_passed','release_approved']:
             self.assertIs(m[flag],False)
+        self.assertIs(m['c5_stage_verified'],True)
+        self.assertEqual(sha(self.out/'01-c5v2.html'),'2f3cfa64dae06fee367372b23ef3abf35dd5bb0bb7e8eb605c6540ffcc7d4b5e')
         self.assertIsNone(m['aab'])
-        self.assertEqual(len(m['source_overlay']),10)
+        self.assertEqual(len(m['source_overlay']),11)
+        self.assertIs(m['android_build_guard_verified'],True)
+        self.assertEqual(m['source_overlay']['yayin/rc1/build_aab.sh']['candidate'],'34ae45265f9e8fdcd189bb47f594eb3da9c85cb4')
         self.assertEqual(sha(self.out/'index.html'),'a02d7bb962c263f5c4e71d76149d4f9615b18883c9b6456adbfb0552570f409f')
         self.assertEqual(sha(self.out/'referee.html'),'d3386f1b5a9b4f5a4bfdc6add8174f59eb342e3c45c2c251d24e3613d98ca406')
         for n,v in m['source_overlay'].items():
@@ -104,6 +108,18 @@ class BuildQA(unittest.TestCase):
         shutil.copytree(KIT,d,ignore=shutil.ignore_patterns('__pycache__'))
         (d/'rc12-fixed-pins.patch').write_text('bad')
         self.reject(self.run_build(kit=d),'kit blob mismatch: rc12-fixed-pins.patch')
+
+    def test_wrong_android_source_rejected(self):
+        d = self.root/'source'
+        shutil.copytree(SOURCE,d)
+        (d/'yayin/rc1/build_aab.sh').write_text('bad')
+        self.reject(self.run_build(source=d),'original source blob mismatch: yayin/rc1/build_aab.sh')
+
+    def test_tampered_android_patch_rejected(self):
+        d = self.root/'kit'
+        shutil.copytree(KIT,d,ignore=shutil.ignore_patterns('__pycache__'))
+        (d/'rc12-android-build-guard.patch').write_text('bad')
+        self.reject(self.run_build(kit=d),'kit blob mismatch: rc12-android-build-guard.patch')
 
 if __name__=='__main__':
     unittest.main(verbosity=2)
