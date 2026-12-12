@@ -1,4 +1,4 @@
--- Install in QA after champion-reward-outbox.sql. Only a trusted payout worker
+-- Install in QA after champion-reward-outbox.sql and wallet.sql. Only a trusted payout worker
 -- that has durably delivered an approved reward may acknowledge its receipt.
 -- The wallet must use reward_id as its idempotency key before calling this RPC.
 BEGIN;
@@ -64,6 +64,7 @@ LANGUAGE sql STABLE SECURITY DEFINER SET search_path=pg_catalog,public AS $$
   'account',q.account_id,'tournamentId',q.tournament_id,'finalMatchId',q.final_match_id)
   ORDER BY q.created_at,q.reward_id),'[]'::jsonb)
  FROM (SELECT r.* FROM public.afp_kt_candidate_champion_rewards r
+  JOIN public.afp_champion_credit_approval a USING(reward_id)
   WHERE NOT EXISTS(SELECT 1 FROM public.afp_kt_candidate_champion_deliveries d WHERE d.reward_id=r.reward_id)
   ORDER BY r.created_at,r.reward_id LIMIT 32) q
 $$;
