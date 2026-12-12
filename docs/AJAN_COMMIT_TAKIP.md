@@ -1313,3 +1313,6 @@ a706d72 — c0f1cee üzerinde 4 Chromium istemcisi, hızlandırılmamış yerel 
 - Dışarıda: M28/M32 (Dot 324 kodu yayımlanmadı). Astra `sunucu/qa/rc12/` kayıtları a02d7bb9 QA paketine sabitli — RC1.3 hash'leriyle yeniden doğrulanmalı.
 - Test: P0 20 bölüm geçti; dokuz mod 740/800 18/18 (ödül/kupa farkı değişmedi); 59/59 minyon × 2; 30/60/120 sn kalabalık 27,1/28,6/29,4 FPS, kare p50 21,4 ms; kalabalıkta bekleme 0 ve derinlik ters sırası 0. Fiziksel cihaz, Play ve canlı sunucu değişmedi/test edilmedi.
 - Drive (özel): https://drive.google.com/drive/folders/1siuwBjGFrGa3AfIt0dSmFrIh9QLxFEgm — 26 parça + manifest; geri okuma eşleşti.
+
+### 2026-12-12 — Astra RC1.3 R1.2 / astra/rc13-5d55400-host-pin
+8216d5a — Claude teslimi. Resmî 5d55400 + çevrimdışı sunucu 6be25e5. İstemci 50bd17e8 ve hakem ae90c6c0 manifest ve sunucu sabitleriyle uyumlu. Sunucu dosya listesi SHA256 438d0e1d959ef211376999447e1bed9437036e475d6c09e78347498eccc4bf80. Manifestteki eski host-match sabiti için yalnız bu commit alınabilir. Resmî paket kabul, a02d7bb9 ve f1fa8c40 ret. Savaş ve önceki testler tekrarlanmadı. Google gerçek giriş, kayıt ve yeniden giriş kullanıcı dönüşü bekliyor. Özel Drive 1dj3440dWreuQkzCpRB1pZ54Zf7PrEpEI.
