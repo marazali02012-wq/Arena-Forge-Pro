@@ -6,6 +6,7 @@ const {teamCommand}=require('./team.cjs');
 // Engine owns hand validation, combat, targeting, boss and final verdict.
 function createSession(matchId, engine) {
   const room=createFourSeatRoom(), peers=new Map(), sequences=new Map();
+  let chain=Promise.resolve();
   let started=false, result=null, revision=0;
   function publish(){
     revision++;
@@ -34,30 +35,34 @@ function createSession(matchId, engine) {
       if(room.disconnect(id,generation).ok)publish();
     });
     socket.on('message',raw=>{
-      if(result||raw.length>4096||!room.checkConnection(id,generation).ok)return;
-      let msg;
-      try{msg=JSON.parse(raw)}catch{return}
-      if(msg?.matchId!==matchId)return;
-      if(!started && msg.type==='ready'){
-        if(room.ready(id,generation).phase==='started'){
-          engine.start(room.snapshot().players);
-          started=true;
+      chain=chain.then(async()=>{
+        if(result||raw.length>4096||!room.checkConnection(id,generation).ok)return;
+        let msg;
+        try{msg=JSON.parse(raw)}catch{return}
+        if(msg?.matchId!==matchId)return;
+        if(!started && msg.type==='ready'){
+          if(room.ready(id,generation).phase==='started'){
+            engine.start(room.snapshot().players);
+            started=true;
+          }
+          publish();
+          return;
         }
-        publish();
-        return;
-      }
-      if(!started||msg.type!=='play'||msg.seq!==(sequences.get(id)||0)+1)return;
-      const {cardId,lane,x}=msg;
-      if(!Number.isInteger(lane)||lane<0||lane>2||!Number.isFinite(x)||x<0||x>1||
-         !(Number.isSafeInteger(cardId)||typeof cardId==='string'))return;
-      if(engine.play(seat,teamCommand(team,{cardId,lane,x}))){
-        sequences.set(id,msg.seq);
-        refresh();
-      }
+        if(!started||msg.type!=='play'||msg.seq!==(sequences.get(id)||0)+1)return;
+        const {cardId,lane,x}=msg;
+        if(!Number.isInteger(lane)||lane<0||lane>2||!Number.isFinite(x)||x<0||x>1||
+           !(Number.isSafeInteger(cardId)||typeof cardId==='string'))return;
+        if(await engine.play(seat,teamCommand(team,{cardId,lane,x}))){
+          sequences.set(id,msg.seq);
+          refresh();
+        }else if(socket.readyState===1){
+          socket.send(JSON.stringify({type:'play_rejected',matchId,seq:msg.seq}));
+        }
+      }).catch(()=>socket.close(1011));
     });
     publish();
     return entry;
   }
-  return {attach,refresh};
+  return {attach,refresh,idle:()=>chain};
 }
 module.exports={createSession};
