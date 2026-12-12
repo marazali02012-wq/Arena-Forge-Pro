@@ -188,3 +188,27 @@ def qa_html(name):
         pairs = [(a.encode('utf-8'), b.encode('utf-8')) for a, b in edits]
         return pairs_apply(data, pairs, name), len(pairs)
     return fn
+
+
+RC12_SHA = '4508b7b65b1ee69aa26ca0256080ee037f035aa5c35571011454d954aebe4063'
+RC12 = 'qa/v317-full-audit/integration-phase28/dot-rc12/dot-rc12-edits.json'
+
+
+def rc12(name):
+    """Dot's own RC1.2 (324) edits, each proven to reproduce Dot's recorded candidate on 40c5bc00 (see dot-rc12/README.md)."""
+    def fn(data):
+        import json
+        raw = (R / RC12).read_bytes()
+        if hashlib.sha256(raw).hexdigest() != RC12_SHA: raise Conflict('dot-rc12-edits.json değişmiş')
+        spec = json.loads(raw)[name]; out = data
+        for e in spec['edits']:
+            a, b, c = bytes.fromhex(e['old_hex']), bytes.fromhex(e['new_hex']), e['count']
+            if out.count(a) != c or out.count(b) != 0: raise Conflict(f'{name}: çapa {out.count(a)}/{c}')
+            out = out.replace(a, b)
+        back = out
+        for e in reversed(spec['edits']):
+            back = back.replace(bytes.fromhex(e['new_hex']), bytes.fromhex(e['old_hex']))
+        if back != data: raise Conflict(f'{name}: geri dönüş birebir değil')
+        if len(out) - len(data) != spec['delta']: raise Conflict(f'{name}: boyut farkı Dot adayından farklı')
+        return out, f"{name} Dot RC1.2 Δ{spec['delta']:+d}"
+    return fn

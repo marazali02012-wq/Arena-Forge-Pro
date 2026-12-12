@@ -6,8 +6,8 @@ set -eo pipefail
 OUT=$(readlink -f "$1"); RSRC=$(readlink -f "$2"); R=$(cd "$(dirname "$0")/../.." && pwd); S=$R/sunucu
 REF=$OUT/referee.html; PKG=$OUT/index.html
 # Reject unexpected artifacts before running any tests. Never derive expected hashes from input.
-[[ "$(sha256sum "$PKG" | cut -d' ' -f1)" = 87f69a7ed0c5801b55a96cc740739ed382b659bacf892e4f8b8cbc8a8679c726 ]]
-[[ "$(sha256sum "$REF" | cut -d' ' -f1)" = 486cf9ae16bc354bc42279d39d8feb5299fabdbf9502aadd58bd989b6635b4c9 ]]
+[[ "$(sha256sum "$PKG" | cut -d' ' -f1)" = 50bd17e865f7e82f5f4db4e9ad7aded102eb0970fe8a0856c2598ee1a222da96 ]]
+[[ "$(sha256sum "$REF" | cut -d' ' -f1)" = ae90c6c0da13a1b18db2371b7a9a9f71c96b32f2c7ec3e6ec81e4c1baa60e3e6 ]]
 C5_candidates=("$OUT"/*-c5v2.html); C5=${C5_candidates[0]}; test -f "$C5"
 echo "== server DB chain (fresh disposable PostgreSQL)"; $R/yayin/rc1/fresh-pg.sh node --test --test-reporter=tap $R/yayin/rc1/server-db-chain.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
 cd $S
@@ -41,6 +41,9 @@ done
 echo "== Astra RC1 SQL: signed enrollment + trusted profile publisher (rc1_rehearsal, base schema + production tournament roles + enroll.sql)"
 # import test reads ../../qa fixtures relative to the repository, so it runs from the repository copy (it has no build pin).
 AFP_PG_DBNAME=rc1_rehearsal $R/yayin/rc1/fresh-pg.sh bash -c "node $R/yayin/rc1/astra-sql-base.cjs $S --import >/dev/null && node --test --test-reporter=tap $S/qa/import.test.cjs" 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+for t in qa/rc12/facts.test.cjs qa/rc12/journal.test.cjs; do
+  echo "== Astra RC1.2 SQL: $t (base schema fixture)"; $R/yayin/rc1/fresh-pg.sh bash -c "node $R/yayin/rc1/astra-sql-base.cjs $T/sunucu >/dev/null && node --test --test-reporter=tap $T/sunucu/$t" 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+done
 echo "== Astra Google QA identity (isolated PKCE, session-scoped logout)"
 (cd $T/sunucu && AFP_PACKAGE_HTML=$PKG node --test --test-reporter=tap qa/google-qa.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)")
 cd /; rm -rf $T

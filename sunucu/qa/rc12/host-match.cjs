@@ -1,13 +1,13 @@
 // Local integration only. Run as a standalone process after server-db-chain.
 const fs=require('node:fs'),assert=require('node:assert/strict'),{once}=require('node:events');
-const {randomUUID,createHash}=require('node:crypto'),{DatabaseSync}=require('node:sqlite');
+const {randomUUID}=require('node:crypto'),{DatabaseSync}=require('node:sqlite');
 const {setTimeout:delay}=require('node:timers/promises');
 const {WebSocketServer}=require('ws');
 async function run(){
  assert.equal(process.env.AFP_DISPOSABLE_DB,'yes');
  assert(process.env.PGHOST.startsWith('/tmp/'));
  const html=fs.readFileSync(process.env.AFP_PACKAGE_HTML);
- assert.equal(createHash('sha256').update(html).digest('hex'),'87f69a7ed0c5801b55a96cc740739ed382b659bacf892e4f8b8cbc8a8679c726');
+ require('../../rc1/stage-client.cjs').assertPackage(html);
  const pg=new(require('pg').Client)();await pg.connect();
  const users=Array.from({length:4},()=>randomUUID());
  const dir=fs.mkdtempSync('/tmp/rc12-'),file=dir+'/host.db';
