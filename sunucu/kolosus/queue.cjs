@@ -39,6 +39,6 @@ function createQueue(createMatch){
    }
    return true;
  }
- return {route};
+ return {route,has:id=>active.has(id)||waiting.has(id)};
 }
 module.exports={createQueue};
