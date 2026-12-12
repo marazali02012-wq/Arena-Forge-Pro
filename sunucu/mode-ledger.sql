@@ -22,6 +22,9 @@ BEGIN
     OR m.mode_id IS NULL OR m.mode_id NOT IN ('arena','colossus','boss','tower','campaign','sky','flag','secret','dark')
  THEN RAISE EXCEPTION 'verified_native_result_required'; END IF;
  SELECT count(*) INTO seats FROM public.afp_mode_match_players WHERE match_id=m.id;
+ IF jsonb_typeof(facts->'winnerSeat') IS DISTINCT FROM 'number'
+ OR (seats=2 AND m.mode_id NOT IN ('arena','secret','dark','flag'))
+ THEN RAISE EXCEPTION 'invalid_native_roster'; END IF;
  winner:=(facts->>'winnerSeat')::int;
  IF seats NOT BETWEEN 1 AND 2 OR winner IS NULL OR winner NOT BETWEEN 0 AND 2
  OR EXISTS(SELECT FROM public.afp_mode_match_players WHERE match_id=m.id AND seat NOT BETWEEN 1 AND seats)
@@ -32,6 +35,11 @@ BEGIN
    seats:=seats-1;
    IF EXISTS(SELECT FROM public.afp_mode_receipts WHERE room=p_room AND account=p.user_id) THEN CONTINUE; END IF;
    IF NOT p.server_managed THEN RAISE EXCEPTION 'managed_profile_required'; END IF;
+   IF jsonb_typeof(facts->'stage') IS DISTINCT FROM 'object'
+   OR jsonb_typeof(facts#>ARRAY['stage',p.seat::text]) IS DISTINCT FROM 'number'
+   OR (m.mode_id='flag' AND (jsonb_typeof(facts->'captures') IS DISTINCT FROM 'object'
+      OR jsonb_typeof(facts#>ARRAY['captures',p.seat::text]) IS DISTINCT FROM 'number'))
+   THEN RAISE EXCEPTION 'missing_mode_facts'; END IF;
    stage:=(facts#>>ARRAY['stage',p.seat::text])::int;
    captures:=(facts#>>ARRAY['captures',p.seat::text])::int;
    IF stage IS NULL OR stage<0 OR (m.mode_id='flag' AND (captures IS NULL OR captures<0))
