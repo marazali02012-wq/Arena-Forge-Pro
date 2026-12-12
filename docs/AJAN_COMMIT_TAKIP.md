@@ -27,7 +27,7 @@
 | M09 | Cüce Savaşçı | 1 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M10 | Kızıl Düellocu | 1 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M11 | Dövüş Ustası | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M12 | Mızrak Ustası | 2 | TEST BEKLİYOR | Eski exact 589696 kontrollü 24 senaryo; ikinci temas çekilme pozunda. |
+| M12 | Mızrak Ustası | 2 | TEST BEKLİYOR | [b344af9](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b344af9e8e92255b2f359674b5784cd36242a486): Sefer maçı bitti; M12 çift teması gözlenmedi. |
 | M13 | Elit Kadın Savaşçı | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M14 | Samuray | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M15 | Ork Savaşçı | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M12 · TEST BEKLİYOR, yalnız QA.** 2026-12-12T06:18:33Z · Ajan 2 [b344af9](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b344af9e8e92255b2f359674b5784cd36242a486) `dot/phase28-m11-m20-visual`, `qa/phase28-m11-m20-visual/M12-bb564-Sefer1-740.md`. Exact bb564 740×360 doğal Sefer 1: 29,91 sn, 7 geçerli kart, tek +282 kredi/+100 XP/+1 hikâye sayfası, iki aynı soğuk kayıt. M12 özgün rakip destesinde 7. sırada, ancak gözlemci onu kaydetmedi: doğuş veya ikinci isabet kanıtı yok, görsel kabul değil. 24 eski kontrollü test ayrı kaynak. Aday HTML değişmedi, Drive doğrulanmadı, ortak oyun aynı.
 
 **M53/M59 · TEST BEKLİYOR, yalnız QA.** 2026-12-12T06:17:45Z · Ajan 6 [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59) `dot/phase28-m51-m59-visual`, `m51-m59/M53-M59-QA-CHECKPOINT.md`. M53 f37c kaynağı, 24 kontrollü vaka: gerçek kök doğru hedefte, halka yakındaki yanlış birime 6/6 bağlanıyor; doğal maç ve yama yok. M59 ayrı 2234 800 yerel deneme, Chromium oyuna girmeden kapandı; zincir/ürün hatası veya OOM olarak sınıflandırılmadı. Aday HTML değişmedi; Drive yok; entegrasyon yok.
 
