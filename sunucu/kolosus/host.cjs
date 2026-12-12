@@ -7,6 +7,7 @@ function factory(env,admin){
  const html=fs.readFileSync(env.AFP_FOUR_HTML);
  if(crypto.createHash('sha256').update(html).digest('hex')!==PIN)throw Error('wrong referee build');
  if(!env.AFP_FOUR_DB)throw Error('persistent referee database required');
+ const slots=require('./profiles.cjs').gearSlots(html);
  const journal=openJournal(env.AFP_FOUR_DB);
  let syncing=false;
  async function sync(){
@@ -71,7 +72,7 @@ function factory(env,admin){
    const session=createSession(id,{
      async start(){
        try{
-         const profiles=await require('./profiles.cjs').loadProfiles(admin,users);
+         const profiles=await require('./profiles.cjs').loadProfiles(admin,users,slots);
          browser=await chromium.launch({executablePath:env.CHROMIUM,chromiumSandbox:env.AFP_LOCAL_QA!=='1',
           args:['--disable-gpu','--proxy-server=127.0.0.1:9','--disable-dev-shm-usage']});
          if(closed){await browser.close();throw Error('room closed')}
