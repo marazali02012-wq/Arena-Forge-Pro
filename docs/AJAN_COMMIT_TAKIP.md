@@ -16,7 +16,7 @@
 
 | Kod | Minyon | Grup | Durum | Kanıt / açık iş |
 |---|---|---:|---|---|
-| M01 | Kılıçlı Asker | 1 | REDDEDİLDİ | [f977e6e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/f977e6e2e42d861d0e43b2b476d09bcb1e7715ab): stok iskelet daraltması yetersiz; W2 ölçülü çizim/maç açık. |
+| M01 | Kılıçlı Asker | 1 | REDDEDİLDİ | [4b4d5dd](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4b4d5dd7eeb61e9bc24e7cc19f078b57e742ed87): W2 örtüşmeyi azalttı; tutuş ve süreklilik kabulü geçmedi. |
 | M02 | Ağır Zırhlı | 1 | TEST BEKLİYOR | Kalkan ve silahın aynı karede okunması açık. |
 | M03 | Orman Okçusu | 1 | TEST BEKLİYOR | Eski ok yedeği mevcut; birleşik maç kapsamı açık. |
 | M04 | Sıçrayan Koçbaşı | 1 | TEST BEKLİYOR | A05 ile aynı kart; eski ayrı ölüm/ileri hedef kanıtı var. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M01 W2 · REDDEDİLDİ (oyun içine tek poz olarak), yalnız QA.** 2026-12-12T06:33:07Z · Ajan 1 [4b4d5dd](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4b4d5dd7eeb61e9bc24e7cc19f078b57e742ed87) `dot/phase28-m01-m10-visual`, `qa/v317-full-audit/p28-m01-m10-visual/M01-WIND-W2-REVIEW.md`. Exact bb564 önceki gerçek Canvas maskelerine çevrimdışı bindirme: nominal 740 %55,7→42,4, 800 %74,3→63,2; kılıç tutuşu yaklaşık 5,59/5,98 CSS px kayıyor, kalkan tutuşu/poz sürekliliği kanıtsız. Ayak açıklığı tam eşlendiğinde üst bant sınırları bozuldu. Dar siluet referansı korunuyor; yeni HTML/oyun, doğal maç, Drive veya ortak dal değişikliği yok.
 
 **M43 Işık Şifacısı · stokta gerçek yanlış dost konumu, TEST BEKLİYOR.** 2026-12-12T06:31:55Z · Ajan 5 [a7b2801](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a7b2801d18fcd905bcfc99fcaf75b840c3bef218) `dot/phase28-m41-m50-visual`, `qa/v317-full-audit/phase28-m43-recipient/NATIVE-SEFER21-800.md`. Exact bb564 800×360 Sefer21 doğal 69,063 sn zafer, 18 gerçek kart/10 BOT, 0 hata. UID22 51→68,46 HP; frame4 ışığı UID16 koordinatına 3,52 CSS px uzaklıkla çizildi. Rakip yanlış bağlanma görülmedi; görüntü küçük kırpım, aynı kare tam savaş resmi/A-B değil. Aday 9ae3938 henüz koşmadı, ortak oyuna alınmadı. Özel Drive 577962 B, CRC ve sahibiyle sınırlı SHA-256 `816402b67d1d13f09db99d1e72a37c9d01f340cfa77695666bf82dec3687d601` eş.
 
