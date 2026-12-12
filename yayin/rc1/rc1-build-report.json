@@ -1,5 +1,5 @@
 {
-  "version_code": 325,
+  "version_code": 326,
   "skip": [],
   "perf_p2": true,
   "steps": [
@@ -314,23 +314,63 @@
       "note": ""
     },
     {
-      "step": "android_stamp",
+      "step": "qa_manual_profile_write_guard",
       "status": "applied",
       "input": "054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36",
-      "output": "f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5",
-      "bytes": 92547781,
+      "output": "34e0c71309077a995f288f8edad4d34b66366768cfede0509b567dce49b0645d",
+      "bytes": 92548652,
+      "delta": 871,
+      "edits": 7,
+      "note": ""
+    },
+    {
+      "step": "qa_local_reset_snapshot_guard",
+      "status": "applied",
+      "input": "34e0c71309077a995f288f8edad4d34b66366768cfede0509b567dce49b0645d",
+      "output": "fd95c7bee23344fa51b2803889df93d505beb433dde22cbdb138f33a4076a448",
+      "bytes": 92548712,
+      "delta": 60,
+      "edits": 1,
+      "note": ""
+    },
+    {
+      "step": "dot13_m28_m32",
+      "status": "applied",
+      "input": "fd95c7bee23344fa51b2803889df93d505beb433dde22cbdb138f33a4076a448",
+      "output": "4912261d8a98f63040357faeac5f7932cb20c7b83154606e1cad8f4c57ef2171",
+      "bytes": 92549211,
+      "delta": 499,
+      "edits": "m28_m32 Dot RC1.3 Δ+499",
+      "note": ""
+    },
+    {
+      "step": "dot13_m38_m40",
+      "status": "applied",
+      "input": "4912261d8a98f63040357faeac5f7932cb20c7b83154606e1cad8f4c57ef2171",
+      "output": "8f67cb95cfc2ba1cebf36a50e655d683fe77e4a89b142547e9a0227820d210f1",
+      "bytes": 92550725,
+      "delta": 1514,
+      "edits": "m38_m40 Dot RC1.3 Δ+1514",
+      "note": ""
+    },
+    {
+      "step": "android_stamp",
+      "status": "applied",
+      "input": "8f67cb95cfc2ba1cebf36a50e655d683fe77e4a89b142547e9a0227820d210f1",
+      "output": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca",
+      "bytes": 92550725,
       "delta": 0,
       "edits": 2,
-      "note": "v3.60.325"
+      "note": "v3.60.326"
     }
   ],
-  "referee_sha256": "054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36",
-  "referee_bytes": 92547781,
+  "referee_sha256": "8f67cb95cfc2ba1cebf36a50e655d683fe77e4a89b142547e9a0227820d210f1",
+  "referee_bytes": 92550725,
   "syntax": {
     "scripts": 112,
     "modules_skipped": 0,
     "errors": []
   },
-  "final_sha256": "f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5",
-  "final_bytes": 92547781
+  "final_sha256": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca",
+  "final_bytes": 92550725
 }

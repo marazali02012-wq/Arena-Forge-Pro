@@ -1,0 +1,282 @@
+{
+ "rc14-800": [
+  {
+   "mode": "arena",
+   "time": 28.495,
+   "win": true,
+   "delta": {
+    "profile": {
+     "trophies": 25,
+     "wins": 1,
+     "credits": 275
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  },
+  {
+   "mode": "boss",
+   "time": 15.391,
+   "win": true,
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 200
+    },
+    "campaign": {},
+    "colossus": {
+     "level": 1,
+     "highest": 1,
+     "wins": 1
+    }
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  },
+  {
+   "mode": "campaign",
+   "time": 31.976,
+   "win": true,
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 282
+    },
+    "campaign": {
+     "level": 2,
+     "highest": 1,
+     "wins": 1
+    },
+    "colossus": {}
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  },
+  {
+   "mode": "dark",
+   "time": 45.594,
+   "win": true,
+   "delta": {
+    "profile": {
+     "trophies": 32,
+     "wins": 1,
+     "credits": 550
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  },
+  {
+   "mode": "echo",
+   "time": 115.863,
+   "win": true,
+   "delta": {
+    "profile": {
+     "credits": 38
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  },
+  {
+   "mode": "flag",
+   "time": 36.036,
+   "win": true,
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 260
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  },
+  {
+   "mode": "secret",
+   "time": 32.456,
+   "win": true,
+   "delta": {
+    "profile": {
+     "trophies": 32,
+     "wins": 1,
+     "credits": 550
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  },
+  {
+   "mode": "sky",
+   "time": 27.905,
+   "win": true,
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 265
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  },
+  {
+   "mode": "tower",
+   "time": 28.107,
+   "win": true,
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 244,
+     "bestFloor": 1,
+     "towerFloor": 1
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  }
+ ],
+ "rc14-740": [
+  {
+   "mode": "arena",
+   "time": 26.564,
+   "win": true,
+   "delta": {
+    "profile": {
+     "trophies": 25,
+     "wins": 1,
+     "credits": 275
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  },
+  {
+   "mode": "boss",
+   "time": 12.329,
+   "win": true,
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 200
+    },
+    "campaign": {},
+    "colossus": {
+     "level": 1,
+     "highest": 1,
+     "wins": 1
+    }
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  },
+  {
+   "mode": "campaign",
+   "time": 25.643,
+   "win": true,
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 282
+    },
+    "campaign": {
+     "level": 2,
+     "highest": 1,
+     "wins": 1
+    },
+    "colossus": {}
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  },
+  {
+   "mode": "dark",
+   "time": 27.881,
+   "win": true,
+   "delta": {
+    "profile": {
+     "trophies": 32,
+     "wins": 1,
+     "credits": 550
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  },
+  {
+   "mode": "echo",
+   "time": 115.389,
+   "win": true,
+   "delta": {
+    "profile": {
+     "credits": 38
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  },
+  {
+   "mode": "flag",
+   "time": 39.79,
+   "win": true,
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 260
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  },
+  {
+   "mode": "secret",
+   "time": 29.2,
+   "win": true,
+   "delta": {
+    "profile": {
+     "trophies": 32,
+     "wins": 1,
+     "credits": 550
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  },
+  {
+   "mode": "sky",
+   "time": 28.251,
+   "win": true,
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 265
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  },
+  {
+   "mode": "tower",
+   "time": 30.098,
+   "win": true,
+   "delta": {
+    "profile": {
+     "wins": 1,
+     "credits": 244,
+     "bestFloor": 1,
+     "towerFloor": 1
+    },
+    "campaign": {},
+    "colossus": {}
+   },
+   "sha": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca"
+  }
+ ]
+}

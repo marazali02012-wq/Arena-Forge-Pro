@@ -285,3 +285,15 @@ kalabalıkta bekleme 0 ve derinlik 0. Savaş/çizim kodu değişmediği için 59
 Drive: https://drive.google.com/drive/folders/1nTVUAKGwpQX6Ax0Lyq_ebdcfqdRK_xxg (26 parça + manifest; geri okuma eşleşti).
 Taslak 50bd17e8 AAB'si aynı sürüm kodunu taşır; yüklenmemeli.
 **Yayın kapısı açık:** gerçek Google hesabıyla giriş testi Astra'dan teslim alınmadı; fiziksel cihaz; imza ve Play (kullanıcı onayı).
+
+---
+
+## 12.12.2026 (5) — RC1.4 (3.60.326) aday
+Eklenenler: ChatGPT d3ca799 elle kayıt yükleme/içe aktarma/sıfırlama hesap kilidi, f777ea2 onaylı sıfırlamada otomatik snapshot temizliği
+(her iki adım ChatGPT'nin hash'lerini birebir verdi: 0ad5a012…, 5671984e…); Dot M28+M32 ve M38+M39+M40 325 teslimleri (Dot araçları
+1de35c88… ve d513e802… adaylarını birebir verdi; `dot-rc13/`). Eski M12 kullanılmadı. İçerik değiştiği için sürüm kodu 326.
+Paket `85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca`, hakem `8f67cb95cfc2ba1cebf36a50e655d683fe77e4a89b142547e9a0227820d210f1`,
+imzasız AAB `fb0212a26efa05a8f5cdd6f61455710bf599aace64246660a381066c7eb49c86` (65 giriş, gömülü HTML eşit); iki derleme bayt bayt aynı.
+Etkilenen testler: P0 20/20; ChatGPT 53/53; dokuz mod 18/18 (farklar değişmedi); 59/59 minyon × 2; 60 sn kalabalık 27,7 FPS, p50 17,4 ms, RSS ≤1,24 GB;
+kalabalıkta bekleme 0, derinlik 0. Drive: https://drive.google.com/drive/folders/1lgfCMIAMf4VLNBLP_6YvC3bMBNCdwwg4 (26 parça + manifest, geri okuma eşleşti).
+**Yayın onayı yok:** gerçek Google girişi ve fiziksel cihaz doğrulanmadı; imza ve Play kullanıcı onayında.
