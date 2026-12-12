@@ -3,10 +3,8 @@ const {WebSocketServer}=require('ws'),assert=require('node:assert/strict');
 const {createSession}=require('./session.cjs');
 const {once}=require('node:events');
 const crypto=require('node:crypto');
-const patch=require('../patch-cloud.cjs');
-const src=fs.readFileSync(process.env.AFP_HTML,'utf8');
-assert.equal(crypto.createHash('sha256').update(src).digest('hex'),'79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73');
-const html=Buffer.from(patch(src).replace('window.AFPOnlineBattleInternal={',()=>fs.readFileSync(__dirname+'/native.js','utf8')+'\nwindow.AFPOnlineBattleInternal={'));
+const html=fs.readFileSync(process.env.AFP_HTML);
+assert.equal(crypto.createHash('sha256').update(html).digest('hex'),'345b71040e8859850ba5beacf18626a6066fb2fdb05974b0d9683eb3571b9393');
 const server=http.createServer((req,res)=>{
  if(req.url!=='/'){res.writeHead(404);res.end();return}
  res.setHeader('Content-Type','text/html; charset=UTF-8');res.end(html);
@@ -39,7 +37,8 @@ async function main(){
  await update(0);
  const engine={start(){started=true},viewFor:i=>cache.views[i-1],verdict:()=>cache.stats.verdict,
   async play(i,cmd){await update(0,[i,cmd]);return cache.ok}};
- const session=createSession(matchId,engine);
+ const journal=require('./receipt.cjs').openJournal(':memory:');
+ const session=createSession(matchId,engine,journal);
  const ids=new Map(clients.map((_,i)=>[crypto.randomUUID(),'test'+i]));
  const urls=[...ids.keys()].map(k=>'ws://'+origin+'/ws?t='+k);
  ws.on('connection',(socket,req)=>{
@@ -90,6 +89,8 @@ async function main(){
  assert.equal(played.size,4);assert(bossHit&&rejoined&&cache.stats.damage&&cache.stats.targets);
  assert(rows[0].result&&rows.every(r=>r.result.winner===cache.stats.verdict.winner));
  assert.equal(errors.length,0);
+ assert.equal(journal.commit(matchId,[...ids.values()],cache.stats.verdict.winner).applied,false);
+ journal.close();
  }finally{await browser.close();ws.close()}
 }
 main().catch(e=>{console.error(e);process.exitCode=1}).finally(()=>server.close());

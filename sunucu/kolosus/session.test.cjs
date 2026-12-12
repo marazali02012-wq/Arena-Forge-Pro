@@ -8,12 +8,14 @@ test('four sockets, private hands, reconnect, replay and final verdict',{timeout
   await once(server,'listening');
   let hp=2,starts=0,uid;
   const actions=[];
+  const journal=require('./receipt.cjs').openJournal(':memory:');
+  t.after(()=>journal.close());
   const match=createSession('game01',{
     start(players){starts++;assert.equal(players.map(p=>p.team).join(''),'AABB')},
     viewFor(seat){return {hp,hand:[seat]}},
     play(seat,c){if(c.cardId!==seat)return false;actions.push([seat,c]);hp--;return true},
     verdict(){return hp===0?{winner:'A'}:null}
-  });
+  },journal);
   server.on('connection',s=>{if(!match.attach(uid,s).ok)s.close()});
   async function connect(id){
     uid=id;

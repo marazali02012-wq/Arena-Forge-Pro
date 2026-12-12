@@ -4,7 +4,7 @@ const {teamCommand}=require('./team.cjs');
 
 // One match per instance. The authenticated router supplies identity and match.
 // Engine owns hand validation, combat, targeting, boss and final verdict.
-function createSession(matchId, engine) {
+function createSession(matchId, engine, journal) {
   const room=createFourSeatRoom(), peers=new Map(), sequences=new Map();
   let chain=Promise.resolve();
   let started=false, result=null, revision=0;
@@ -21,8 +21,10 @@ function createSession(matchId, engine) {
   function refresh(){
     if(!started||result)return;
     const verdict=engine.verdict();
-    if(verdict && ['A','B','draw'].includes(verdict.winner))
+    if(verdict && ['A','B','draw'].includes(verdict.winner)){
+      journal.commit(matchId,[...peers.keys()],verdict.winner);
       result=Object.freeze({matchId,winner:verdict.winner});
+    }
     publish();
   }
   function attach(id,socket){
