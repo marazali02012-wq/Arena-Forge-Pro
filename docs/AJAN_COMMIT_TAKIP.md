@@ -68,7 +68,7 @@
 | M50 | Buz Zurnacısı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M51 | Kar Fenercisi | 6 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M52 | Kapı Ustası | 6 | TEST BEKLİYOR | A12; farklı sürümlerde onarım/soğuk yedek/kalkan ayrı kanıt. |
-| M53 | Kırağı Dokuyucusu | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 6/6 yanlış halka alıcısı, gerçek maç açık. |
+| M53 | Kırağı Dokuyucusu | 6 | TEST BEKLİYOR | [ffa2ddc](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ffa2ddcefc4a8c20cb71d523685e4ad907f5e534): 800 doğal maç sona erdi; karakter sahada gözlenmedi. |
 | M54 | Kırık Kuklacı | 6 | TEST BEKLİYOR | [56ff5db](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/56ff5db1a050ada2f76e39038844e9abf04ede64): tarihsel kaynakta 42 hatalı çizim önlendi; güncel savaş açık. |
 | M55 | Kırık Saat Efendisi | 6 | TEST BEKLİYOR | A10; hedef sırası test edilmeli. |
 | M56 | Mantar Davulcusu | 6 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M53 Kırağı Dokuyucusu · TEST BEKLİYOR, yerel maçta sahaya çıkış gözlenmedi.** 2026-12-12T06:28:27Z Ajan 6 [ffa2ddc](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ffa2ddcefc4a8c20cb71d523685e4ad907f5e534) `dot/phase28-m51-m59-visual`, `qa/v317-full-audit/integration-phase28/m51-m59/M53-SEFER3-800-NATIVE-REACHABILITY.md`. Exact f37c 800 Sefer3, 56,949 sn doğal mağlubiyet, 15 gerçek oyuncu komutu/7 BOT, 0 hata. Kart özgün rakip destesinde fakat sahada, kök ve halka gözlenmedi; 6/6 kontrollü kaynak bulgusunu onaylamaz/çürütmez. Kaynak değişmedi; yerel kanıt var, Drive yok, entegrasyon yok.
 
 **M30 Ateş Elementali · doğal 740 önce/sonra, aday görsel REDDEDİLDİ.** 2026-12-12T06:26:48Z · Ajan 3 [7a188e0](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7a188e0b392c3802268887e477006613a97efd22) `dot/phase28-m21-m30-visual`, `qa/v317-full-audit/phase28-m21-m30/STATE.md`. Exact bb564 stok → `abd9eb6d7a26c620d6073cce0ecf8577498ee50b48a5fe18a88d93fafb5d51f1`, inverse eş. Sefer101 iki bağımsız gerçek maç, farklı rakip/koridor; eşleştirilmiş A/B değil. Stokta iki gerçek temas ve 0/10 dalga çizim bölgesi farkı. Adayda iki gerçek temas ve 10/10 görünür, ileri dalga. Portal önünde soluk alev perdesi silueti örtüyor; hedefe net darbe işareti yok. Tam görsel RED, mekanik kural değişimi veya entegrasyon yok. Özel Drive 12304022 B, CRC ve sahibiyle sınırlı SHA-256 `32e3470a0cdfc8902a3a76ebc06c1213c205e496ff13b7fe024e04188b2edf2b` eş. 800/fiziksel/diğer koridorlar açık.
 
