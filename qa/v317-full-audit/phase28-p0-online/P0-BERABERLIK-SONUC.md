@@ -1,0 +1,8 @@
+# P0 Kupa Savaşı: doğal süre sonu ve beraberlik
+- Kaynak: 6337026eb12f6d9a9464bce14c4f6d1e4b1bbc28, değişmemiş dokuz yamalı HTML SHA256 79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73.
+- İzole 740×360 ve 800×360 Chromium; yerel gerçek WebSocket ile normal oyun eşleşme adaptörü iki istemciyi aynı odaya aldı, koltuk 1/2; bot değil. Sahte hesaplar ve sahte kupa saklama RPC'si. İki istemci bilinçli olarak kart oynamadı. Saate, portallara, kazanana ya da bitişe müdahale edilmedi.
+- Her iki sayaç 03:00'dan başladı, 179.993 sn örneğinde iki tarafta da UZ 00:30; 32/32 uzatma örneğinde iki istemci de UZ gösterdi. 209.92 sn'de süre kendiliğinden bitti: iki ekranda BERABERLİK; iki kayıtta D, kupa farkı 0. 2095/2095 ortak ağ anlık durumu aynı (tek otorite; iki ayrı simülasyon iddiası değil).
+- Her istemci tam bir battle_result ve bir trophy_update aldı; mock toplam bir RPC çağrısı işledi. Kupa 100→100, yerel normal maç kredisi 250→465 ve galibiyet/mağlubiyet 0/0 her iki tarafta. İki yenilemede 4/4 kontrolde aynı bakiyeler ve aynı odaya ait her profilde tek makbuz korundu. Tarayıcı çıkış 0, sayfa hatası 0.
+- Tekrar: kanıt ZIP'indeki run_draw_local.sh ve verify_draw_p0.py; mevcut kontrollü /tmp/p28-modes/server fixture'ı (candidate.js SHA256 6bcada581d0643832da9baee62bd5eabd19d635daf9576f8753b4cb1b47ba23a) ve sabit HTML gerektirir. Bu yalnızca QA kaydı; ürün HTML ve sunucu değişmedi, rollback gerekmez. Canlı sunucu, fiziksel cihaz, gerçek hesap, gerçek kupa veritabanı ve 2v2 kapsam dışı.
+
+[Özel QA kanıtı](https://drive.google.com/file/d/12HlCRzZpFWKnai0wQ4EH7bxO9y2mkMuk/view?usp=drivesdk) · SHA256 `d38ee839fe77d42aa3af799900aa374912bc4b2b4645d566f82a8cbc62c369de`.

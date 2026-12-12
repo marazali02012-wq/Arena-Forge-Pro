@@ -1,0 +1,13 @@
+# Faz 28 dokuz yamalı aday · P0 yerel çevrim içi Kupa Savaşı
+Entegrasyon başı `6337026eb12f6d9a9464bce14c4f6d1e4b1bbc28`; immutable HTML SHA-256 `79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73`. Önceki bağımsız d47d… koşuları bu adayın kabulüne sayılmadı. Oyun HTML'si gerçek byte akışıyla sunuldu, içine gözlem kodu eklenmedi. Yerel mock sunucu 3.60.106 SHA-256 `6bcada581d0643832da9baee62bd5eabd19d635daf9576f8753b4cb1b47ba23a`; yalnız loopback, sentetik kimlik ve kayıt/kupa adaptörü. Canlı erişim, gerçek hesaplar, Play veya gerçek kupa servisi yok.
+
+- 740×360 ve 800×360 bağımsız tarayıcılar, mevcut oyun kuyruğu, aynı yerel oda ve farklı koltuk; bot yok. 2. koltuğun kendi yerel soketi kontrollü kapatıldı; aynı oda ve 2. koltuk **0,437 sn** içinde geri geldi. Maç sürerken doğal kart sürükleme iki tarafta devam etti.
+- **42,67 sn** doğal portal sonucu. Her iki istemcide aynı kazanan koltuk 1, koltuk 2 kayıp; tek maç kaydı. Sentetik kupa makbuzu 100→125 ve 100→80; mock sunucu kayıt sayacı tek çağrıda kaldı. Tarayıcı sayfa hatası 0. İki yeniden açılışın her birinde vaka profillerinin kredi/kupa, zafer/kayıp ve tek maç kimliği yeniden okundu, değişmedi (yeniden açılış sonrası ana ekranın son görsel durumu denetlenmedi).
+- NETCODE-SYNC/DESYNC-FINGERPRINT: Gönderilen otorite anlık durumu ve takipçinin aldığı aynı istemci sequence karşılaştırıldı. Normalize edilen alanlar oyun saati, her iki portal HP dizileri ve sıralı birim kimliği/takım/tür/koridor/x/HP. Eş sequence numaralı snapshot **386/386**, kopuş sonrası **305/305**; ilk ayrışma yok. 82–83 takipçide gözlenmedi; bu iki kayıt kıyasa dahil edilmedi. Bu tel aktarım eşliği, iki ayrı motorun bağımsız simülasyonu veya yönlendiricinin güvenlik doğrulaması değildir.
+- Görsel kanıtta oyun, bir zafer ve bir kayıp ekranı gözle denetlendi. Sonuç PNG'leri sayı animasyonu tamamlanmadan yakalandı; kesin kupa/ödül değerleri makbuz ve yeniden açılışlardan. Bu ekranın animasyon sonu görünümü ayrıca kapsam dışıdır.
+
+Yalnız bu 1v1 yerel P0 akışı bu adayda doğrulandı. Gerçek 2v2 Kolosus, gerçek kupa servisi, canlı eşleşme, bağlantı kaybının diğer süreleri, fiziksel Android ve tüm modlar açık. Yerel fixture yalnız 2 koltuk destekler. Ürün oyunu değişmedi, geri alma veya ortak dala taşıma yok.
+
+Tekrar: `bash run_local.sh KANIT_DIZINI` (mevcut loopback bootstrap, gerçek servis yapılandırması olmadan). Cihaz/port ve dosya yolu denetim ortamına aittir; başka makinede yalnız yalıtılmış eşdeğerleri kullan.
+
+Özel ZIP SHA-256 `b2f51904eab8444de8c75404b4b17976d01efb6c3ac00b375c150f7cac178bcd`; 2.774.031 bayt, CRC ve yalnız sahip izinli Drive geri okuması eş. Oyun HTML'si ve özel kareler Git dışındadır.

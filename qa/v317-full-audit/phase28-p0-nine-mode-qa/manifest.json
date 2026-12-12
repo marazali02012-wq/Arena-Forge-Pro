@@ -1,0 +1,81 @@
+{
+  "source_head": "6337026eb12f6d9a9464bce14c4f6d1e4b1bbc28",
+  "stock_sha256": "d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b",
+  "initial_group": {
+    "base_sha256": "d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b",
+    "sefer_sha256": "c46a15b7dc1571164b363bd5fbb7a45de2f96ced59ca45d32f0965dac6d1d92b",
+    "echo_sha256": "a23149d8e822ea215cb417c1a367172c2a1a9997b4a986532c854b800307ad6c",
+    "combined_sha256": "dc9d0b224eb436cb062794b463ead9ab18cde58fd3bb3b8871e84929d0422d2b",
+    "base_bytes": 87513722,
+    "combined_bytes": 87513790,
+    "anchors": {
+      "sefer": [
+        74207122,
+        74207379
+      ],
+      "echo": [
+        75551367,
+        75551525
+      ]
+    },
+    "forward_byte_equal": true,
+    "reverse_both_orders_byte_equal": true
+  },
+  "remote_blobs": {
+    "merge_verified.py": "35543e80347a184853d99c309d8fe6895fb1993d",
+    "merge_season.py": "6f783454106147faf124104b855c4e9a61d659d2",
+    "merge_trophy.py": "6200c362bf0f6833fa4954dc88036539eaf080af",
+    "merge_sky.py": "34e8a0dc2203516b3e4f8dd67693a0ef7f865b2c",
+    "social_session.py": "e5228cb2d93073ab9409a80503cd8e2b4f672cb2",
+    "state_epoch.py": "8fef43ebc9c5ac9249b145dae4f1ea401d87e8a5",
+    "state_order.py": "b20ce016dcffca76f2753e0d76be9879eaee7892",
+    "apply_profile_epoch.py": "3474fe33a3fb089233a3e2011b8c9837cc33e498"
+  },
+  "pipeline": [
+    {
+      "step": "social affinity",
+      "input": "dc9d0b224eb436cb062794b463ead9ab18cde58fd3bb3b8871e84929d0422d2b",
+      "output": "49cb102bdf54401edf74e495e39fdfa1fc11974a0c4c46a76e7f7106e3cd05d8",
+      "bytes": 87513981
+    },
+    {
+      "step": "social order",
+      "input": "49cb102bdf54401edf74e495e39fdfa1fc11974a0c4c46a76e7f7106e3cd05d8",
+      "output": "8cc8070c4065e198e492dcf17657def738ba401f03b364e5927b1a51eb02ed2d",
+      "bytes": 87514120
+    },
+    {
+      "step": "social epoch",
+      "input": "8cc8070c4065e198e492dcf17657def738ba401f03b364e5927b1a51eb02ed2d",
+      "output": "625f535337d0f1d8333c67cf84d10f56255aa2759da3d28ae516462bbaf355ef",
+      "bytes": 87514334
+    },
+    {
+      "step": "season",
+      "input": "625f535337d0f1d8333c67cf84d10f56255aa2759da3d28ae516462bbaf355ef",
+      "output": "89507989b769c4db99bd11be206c0c9abda8280c741b7b50319f7fe1d7c8fa96",
+      "bytes": 87514584
+    },
+    {
+      "step": "trophy",
+      "input": "89507989b769c4db99bd11be206c0c9abda8280c741b7b50319f7fe1d7c8fa96",
+      "output": "8ff3d4ea273195258c4238b75d9dda661435432ddf3fb1822ae4605611aaed3e",
+      "bytes": 87515089
+    },
+    {
+      "step": "sky",
+      "input": "8ff3d4ea273195258c4238b75d9dda661435432ddf3fb1822ae4605611aaed3e",
+      "output": "a0ebe7da927b7ad358116b6f4578a3f4b0cf4da50bdd8539b38d85d53eca352d",
+      "bytes": 87515549
+    },
+    {
+      "step": "profile epoch",
+      "input": "a0ebe7da927b7ad358116b6f4578a3f4b0cf4da50bdd8539b38d85d53eca352d",
+      "output": "79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73",
+      "bytes": 87515930
+    }
+  ],
+  "final_sha256": "79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73",
+  "bytes": 87515930,
+  "reversible_each_stage": true
+}

@@ -1,0 +1,246 @@
+[
+  {
+    "width": 740,
+    "variant": "red",
+    "target": 25,
+    "status": "PASS",
+    "rejected": "✗ Ödül alınamadı; hiçbir kaynak eklenmedi.",
+    "receipt": "✓ KEHRİBAR ŞÖVALYE alındı · +75 kredi hesaba eklendi · kaydedildi",
+    "layout": {
+      "x": 256,
+      "y": 210.25,
+      "right": 585,
+      "bottom": 251.53125,
+      "font": "10.5px",
+      "overflow": false
+    },
+    "errors": [],
+    "write_delta": 1,
+    "credit_delta": 75,
+    "shard_delta": {
+      "amber": 3,
+      "shadow": 0
+    },
+    "saved_claims": [
+      25
+    ],
+    "saved_shard_claims": [
+      25
+    ]
+  },
+  {
+    "width": 740,
+    "variant": "red",
+    "target": 250,
+    "status": "PASS",
+    "rejected": null,
+    "receipt": "✓ KEHRİBAR ŞÖVALYE alındı · +325 kredi hesaba eklendi · birlikte işlenen ödül: 3 · kaydedildi",
+    "layout": {
+      "x": 256,
+      "y": 210.25,
+      "right": 585,
+      "bottom": 251.53125,
+      "font": "10.5px",
+      "overflow": false
+    },
+    "errors": [],
+    "write_delta": 1,
+    "credit_delta": 325,
+    "shard_delta": {
+      "amber": 3,
+      "shadow": 3
+    },
+    "saved_claims": [
+      25,
+      100,
+      250
+    ],
+    "saved_shard_claims": [
+      25,
+      100
+    ]
+  },
+  {
+    "width": 740,
+    "variant": "green",
+    "target": 25,
+    "status": "PASS",
+    "rejected": "✗ Ödül alınamadı; hiçbir kaynak eklenmedi.",
+    "receipt": "✓ Kupa Yolu ödülü alındı · +75 kredi hesaba eklendi · Kehribar Şövalye +3 geliştirme parçası · kaydedildi",
+    "layout": {
+      "x": 256,
+      "y": 210.25,
+      "right": 585,
+      "bottom": 251.53125,
+      "font": "10.5px",
+      "overflow": false
+    },
+    "errors": [],
+    "write_delta": 1,
+    "credit_delta": 75,
+    "shard_delta": {
+      "amber": 3,
+      "shadow": 0
+    },
+    "saved_claims": [
+      25
+    ],
+    "saved_shard_claims": [
+      25
+    ]
+  },
+  {
+    "width": 740,
+    "variant": "green",
+    "target": 250,
+    "status": "PASS",
+    "rejected": null,
+    "receipt": "✓ Kupa Yolu ödülü alındı · +325 kredi hesaba eklendi · Kehribar Şövalye +3 geliştirme parçası · Gölge Avcı +3 geliştirme parçası · birlikte işlenen ödül: 3 · kaydedildi",
+    "layout": {
+      "x": 256,
+      "y": 203.4375,
+      "right": 585,
+      "bottom": 258.359375,
+      "font": "10.5px",
+      "overflow": false
+    },
+    "errors": [],
+    "write_delta": 1,
+    "credit_delta": 325,
+    "shard_delta": {
+      "amber": 3,
+      "shadow": 3
+    },
+    "saved_claims": [
+      25,
+      100,
+      250
+    ],
+    "saved_shard_claims": [
+      25,
+      100
+    ]
+  },
+  {
+    "width": 800,
+    "variant": "red",
+    "target": 25,
+    "status": "PASS",
+    "rejected": "✗ Ödül alınamadı; hiçbir kaynak eklenmedi.",
+    "receipt": "✓ KEHRİBAR ŞÖVALYE alındı · +75 kredi hesaba eklendi · kaydedildi",
+    "layout": {
+      "x": 286,
+      "y": 210.25,
+      "right": 615,
+      "bottom": 251.53125,
+      "font": "10.5px",
+      "overflow": false
+    },
+    "errors": [],
+    "write_delta": 1,
+    "credit_delta": 75,
+    "shard_delta": {
+      "amber": 3,
+      "shadow": 0
+    },
+    "saved_claims": [
+      25
+    ],
+    "saved_shard_claims": [
+      25
+    ]
+  },
+  {
+    "width": 800,
+    "variant": "red",
+    "target": 250,
+    "status": "PASS",
+    "rejected": null,
+    "receipt": "✓ KEHRİBAR ŞÖVALYE alındı · +325 kredi hesaba eklendi · birlikte işlenen ödül: 3 · kaydedildi",
+    "layout": {
+      "x": 286,
+      "y": 210.25,
+      "right": 615,
+      "bottom": 251.53125,
+      "font": "10.5px",
+      "overflow": false
+    },
+    "errors": [],
+    "write_delta": 1,
+    "credit_delta": 325,
+    "shard_delta": {
+      "amber": 3,
+      "shadow": 3
+    },
+    "saved_claims": [
+      25,
+      100,
+      250
+    ],
+    "saved_shard_claims": [
+      25,
+      100
+    ]
+  },
+  {
+    "width": 800,
+    "variant": "green",
+    "target": 25,
+    "status": "PASS",
+    "rejected": "✗ Ödül alınamadı; hiçbir kaynak eklenmedi.",
+    "receipt": "✓ Kupa Yolu ödülü alındı · +75 kredi hesaba eklendi · Kehribar Şövalye +3 geliştirme parçası · kaydedildi",
+    "layout": {
+      "x": 286,
+      "y": 210.25,
+      "right": 615,
+      "bottom": 251.53125,
+      "font": "10.5px",
+      "overflow": false
+    },
+    "errors": [],
+    "write_delta": 1,
+    "credit_delta": 75,
+    "shard_delta": {
+      "amber": 3,
+      "shadow": 0
+    },
+    "saved_claims": [
+      25
+    ],
+    "saved_shard_claims": [
+      25
+    ]
+  },
+  {
+    "width": 800,
+    "variant": "green",
+    "target": 250,
+    "status": "PASS",
+    "rejected": null,
+    "receipt": "✓ Kupa Yolu ödülü alındı · +325 kredi hesaba eklendi · Kehribar Şövalye +3 geliştirme parçası · Gölge Avcı +3 geliştirme parçası · birlikte işlenen ödül: 3 · kaydedildi",
+    "layout": {
+      "x": 286,
+      "y": 203.4375,
+      "right": 615,
+      "bottom": 258.359375,
+      "font": "10.5px",
+      "overflow": false
+    },
+    "errors": [],
+    "write_delta": 1,
+    "credit_delta": 325,
+    "shard_delta": {
+      "amber": 3,
+      "shadow": 3
+    },
+    "saved_claims": [
+      25,
+      100,
+      250
+    ],
+    "saved_shard_claims": [
+      25,
+      100
+    ]
+  }
+]

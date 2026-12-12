@@ -1,0 +1,1156 @@
+{
+  "method": "Canvas callback intervals, not presented FPS. Cold lobby then same lobby boundary with one-page native progression; incomparable stage assets, no long idle/forced GC; role-level PSS unavailable. No physical Android, leak, or release approval claim.",
+  "proof": {
+    "id": "17Gixjn5EwzLfPbs0t9L7sWeHaLx70M9S",
+    "sha256": "5c481985548ce0ff72a1030b39553172c60a6743d1e1aeddd6f73ca857af62cb",
+    "rawResultSha256": "6d2588d8a6fac1fb6cbff1dcd71d562d6f2bf718cf5d5ba27665f56b1f187dea"
+  },
+  "sha256": "79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73",
+  "width": 740,
+  "errors": [],
+  "scope": "Same-page stock solo Kolosus, normal terminal/return; desktop only. Same mode, different stages/asset and match differences. No GC forcing, no match-clock/win mutation, not leak proof.",
+  "fixture": "Fresh guest; 59 active minions unlocked and level 20 (disclosed advanced loadout); deterministic seed; normal drags.",
+  "browserVersion": "142.0.7444.59",
+  "target": 10,
+  "matches": [
+    {
+      "index": 1,
+      "stageBefore": {
+        "stage": 1,
+        "active": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 0,
+        "receipts": 0
+      },
+      "phase": "returned-idle",
+      "stageActive": {
+        "stage": 1,
+        "active": 1,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 0,
+        "receipts": 0
+      },
+      "firstHit": {
+        "kind": "portal",
+        "fromHp": [
+          39819,
+          39819
+        ],
+        "toHp": [
+          39819,
+          36856
+        ],
+        "unit": null,
+        "wallSeconds": 5.03,
+        "drags": 2
+      },
+      "combatRaf": {
+        "pageTimeOriginMs": 12800.8,
+        "intervals": 120,
+        "elapsedMs": 2166.5,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 166.7,
+        "over33_4ms": 1
+      },
+      "terminal": [
+        {
+          "v": "win",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 18,
+          "gain": {
+            "cups": 0,
+            "credits": 200,
+            "tp": 100,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 5,
+            "kills": 1,
+            "damage": 336,
+            "towerDamage": 0,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 2
+          }
+        }
+      ],
+      "drags": 5,
+      "seconds": 18.55,
+      "terminalStage": {
+        "stage": 2,
+        "active": 0,
+        "wins": 1,
+        "losses": 0,
+        "tokens": 1,
+        "receipts": 1
+      },
+      "lobbyRaf": {
+        "pageTimeOriginMs": 27100.2,
+        "intervals": 60,
+        "elapsedMs": 1016.6,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maxMs": 33.3,
+        "over33_4ms": 0
+      },
+      "lobbyMemory": {
+        "heap": {
+          "usedSize": 72454528,
+          "totalSize": 110833664,
+          "embedderHeapUsedSize": 21205784,
+          "backingStorageSize": 160126424
+        },
+        "dom": {
+          "documents": 1,
+          "nodes": 9146,
+          "jsEventListeners": 799
+        },
+        "chromeAggregatePssKiB": 800940,
+        "chromePssSampleCount": 7
+      },
+      "afterStage": {
+        "stage": 2,
+        "active": 0,
+        "wins": 1,
+        "losses": 0,
+        "tokens": 1,
+        "receipts": 1
+      }
+    },
+    {
+      "index": 2,
+      "stageBefore": {
+        "stage": 2,
+        "active": 0,
+        "wins": 1,
+        "losses": 0,
+        "tokens": 1,
+        "receipts": 1
+      },
+      "phase": "returned-idle",
+      "stageActive": {
+        "stage": 2,
+        "active": 2,
+        "wins": 1,
+        "losses": 0,
+        "tokens": 1,
+        "receipts": 1
+      },
+      "firstHit": {
+        "kind": "portal",
+        "fromHp": [
+          39819,
+          39819
+        ],
+        "toHp": [
+          39819,
+          37735
+        ],
+        "unit": null,
+        "wallSeconds": 3.91,
+        "drags": 1
+      },
+      "combatRaf": {
+        "pageTimeOriginMs": 32200,
+        "intervals": 120,
+        "elapsedMs": 2033.2,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 33.4,
+        "over33_4ms": 0
+      },
+      "terminal": [
+        {
+          "v": "win",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 12,
+          "gain": {
+            "cups": 0,
+            "credits": 100,
+            "tp": 100,
+            "dust": 0,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 4,
+            "kills": 1,
+            "damage": 447,
+            "towerDamage": 0,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 1
+          }
+        }
+      ],
+      "drags": 4,
+      "seconds": 12.28,
+      "terminalStage": {
+        "stage": 3,
+        "active": 0,
+        "wins": 2,
+        "losses": 0,
+        "tokens": 2,
+        "receipts": 2
+      },
+      "lobbyRaf": {
+        "pageTimeOriginMs": 42216.2,
+        "intervals": 60,
+        "elapsedMs": 1000,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "lobbyMemory": {
+        "heap": {
+          "usedSize": 75897000,
+          "totalSize": 112427008,
+          "embedderHeapUsedSize": 32997856,
+          "backingStorageSize": 164146377
+        },
+        "dom": {
+          "documents": 1,
+          "nodes": 11569,
+          "jsEventListeners": 836
+        },
+        "chromeAggregatePssKiB": 829352,
+        "chromePssSampleCount": 7
+      },
+      "afterStage": {
+        "stage": 3,
+        "active": 0,
+        "wins": 2,
+        "losses": 0,
+        "tokens": 2,
+        "receipts": 2
+      }
+    },
+    {
+      "index": 3,
+      "stageBefore": {
+        "stage": 3,
+        "active": 0,
+        "wins": 2,
+        "losses": 0,
+        "tokens": 2,
+        "receipts": 2
+      },
+      "phase": "returned-idle",
+      "stageActive": {
+        "stage": 3,
+        "active": 3,
+        "wins": 2,
+        "losses": 0,
+        "tokens": 2,
+        "receipts": 2
+      },
+      "firstHit": {
+        "kind": "portal",
+        "fromHp": [
+          39819,
+          39819
+        ],
+        "toHp": [
+          39819,
+          38578
+        ],
+        "unit": null,
+        "wallSeconds": 4.89,
+        "drags": 2
+      },
+      "combatRaf": {
+        "pageTimeOriginMs": 48266,
+        "intervals": 120,
+        "elapsedMs": 2049.9,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maxMs": 33.3,
+        "over33_4ms": 0
+      },
+      "terminal": [
+        {
+          "v": "win",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 20,
+          "gain": {
+            "cups": 0,
+            "credits": 250,
+            "tp": 100,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 5,
+            "kills": 0,
+            "damage": 348,
+            "towerDamage": 3610,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 5
+          }
+        }
+      ],
+      "drags": 5,
+      "seconds": 19.97,
+      "terminalStage": {
+        "stage": 4,
+        "active": 0,
+        "wins": 3,
+        "losses": 0,
+        "tokens": 3,
+        "receipts": 3
+      },
+      "lobbyRaf": {
+        "pageTimeOriginMs": 65132,
+        "intervals": 60,
+        "elapsedMs": 1000,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "lobbyMemory": {
+        "heap": {
+          "usedSize": 72575452,
+          "totalSize": 112091136,
+          "embedderHeapUsedSize": 20981072,
+          "backingStorageSize": 162915353
+        },
+        "dom": {
+          "documents": 1,
+          "nodes": 9516,
+          "jsEventListeners": 821
+        },
+        "chromeAggregatePssKiB": 859287,
+        "chromePssSampleCount": 7
+      },
+      "afterStage": {
+        "stage": 4,
+        "active": 0,
+        "wins": 3,
+        "losses": 0,
+        "tokens": 3,
+        "receipts": 3
+      }
+    },
+    {
+      "index": 4,
+      "stageBefore": {
+        "stage": 4,
+        "active": 0,
+        "wins": 3,
+        "losses": 0,
+        "tokens": 3,
+        "receipts": 3
+      },
+      "phase": "returned-idle",
+      "stageActive": {
+        "stage": 4,
+        "active": 4,
+        "wins": 3,
+        "losses": 0,
+        "tokens": 3,
+        "receipts": 3
+      },
+      "firstHit": {
+        "kind": "portal",
+        "fromHp": [
+          39819,
+          39819
+        ],
+        "toHp": [
+          39819,
+          37834
+        ],
+        "unit": null,
+        "wallSeconds": 3.99,
+        "drags": 2
+      },
+      "combatRaf": {
+        "pageTimeOriginMs": 70298.4,
+        "intervals": 120,
+        "elapsedMs": 2200,
+        "medianMs": 16.7,
+        "p95Ms": 33.3,
+        "maxMs": 50.1,
+        "over33_4ms": 2
+      },
+      "terminal": [
+        {
+          "v": "win",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 11,
+          "gain": {
+            "cups": 0,
+            "credits": 100,
+            "tp": 100,
+            "dust": 0,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 3,
+            "kills": 1,
+            "damage": 361,
+            "towerDamage": 0,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 2
+          }
+        }
+      ],
+      "drags": 3,
+      "seconds": 11.4,
+      "terminalStage": {
+        "stage": 5,
+        "active": 0,
+        "wins": 4,
+        "losses": 0,
+        "tokens": 4,
+        "receipts": 4
+      },
+      "lobbyRaf": {
+        "pageTimeOriginMs": 78314.7,
+        "intervals": 60,
+        "elapsedMs": 1000,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "lobbyMemory": {
+        "heap": {
+          "usedSize": 75016512,
+          "totalSize": 114364416,
+          "embedderHeapUsedSize": 29715840,
+          "backingStorageSize": 165600716
+        },
+        "dom": {
+          "documents": 1,
+          "nodes": 11912,
+          "jsEventListeners": 849
+        },
+        "chromeAggregatePssKiB": 879221,
+        "chromePssSampleCount": 7
+      },
+      "afterStage": {
+        "stage": 5,
+        "active": 0,
+        "wins": 4,
+        "losses": 0,
+        "tokens": 4,
+        "receipts": 4
+      }
+    },
+    {
+      "index": 5,
+      "stageBefore": {
+        "stage": 5,
+        "active": 0,
+        "wins": 4,
+        "losses": 0,
+        "tokens": 4,
+        "receipts": 4
+      },
+      "phase": "returned-idle",
+      "stageActive": {
+        "stage": 5,
+        "active": 5,
+        "wins": 4,
+        "losses": 0,
+        "tokens": 4,
+        "receipts": 4
+      },
+      "firstHit": {
+        "kind": "portal",
+        "fromHp": [
+          39819,
+          39819
+        ],
+        "toHp": [
+          39819,
+          36042
+        ],
+        "unit": null,
+        "wallSeconds": 3.71,
+        "drags": 2
+      },
+      "combatRaf": {
+        "pageTimeOriginMs": 83197.9,
+        "intervals": 120,
+        "elapsedMs": 1999.9,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "terminal": [
+        {
+          "v": "win",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 19,
+          "gain": {
+            "cups": 0,
+            "credits": 100,
+            "tp": 100,
+            "dust": 0,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 4,
+            "kills": 2,
+            "damage": 442,
+            "towerDamage": 0,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 4
+          }
+        }
+      ],
+      "drags": 4,
+      "seconds": 19.06,
+      "terminalStage": {
+        "stage": 6,
+        "active": 0,
+        "wins": 5,
+        "losses": 0,
+        "tokens": 8,
+        "receipts": 5
+      },
+      "lobbyRaf": {
+        "pageTimeOriginMs": 99130.6,
+        "intervals": 60,
+        "elapsedMs": 1016.6,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 33.3,
+        "over33_4ms": 0
+      },
+      "lobbyMemory": {
+        "heap": {
+          "usedSize": 73186724,
+          "totalSize": 113139712,
+          "embedderHeapUsedSize": 21642040,
+          "backingStorageSize": 163837937
+        },
+        "dom": {
+          "documents": 1,
+          "nodes": 9867,
+          "jsEventListeners": 830
+        },
+        "chromeAggregatePssKiB": 893160,
+        "chromePssSampleCount": 7
+      },
+      "afterStage": {
+        "stage": 6,
+        "active": 0,
+        "wins": 5,
+        "losses": 0,
+        "tokens": 8,
+        "receipts": 5
+      }
+    },
+    {
+      "index": 6,
+      "stageBefore": {
+        "stage": 6,
+        "active": 0,
+        "wins": 5,
+        "losses": 0,
+        "tokens": 8,
+        "receipts": 5
+      },
+      "phase": "returned-idle",
+      "stageActive": {
+        "stage": 6,
+        "active": 6,
+        "wins": 5,
+        "losses": 0,
+        "tokens": 8,
+        "receipts": 5
+      },
+      "firstHit": {
+        "kind": "portal",
+        "fromHp": [
+          39819,
+          39819
+        ],
+        "toHp": [
+          39819,
+          38657
+        ],
+        "unit": null,
+        "wallSeconds": 6.97,
+        "drags": 3
+      },
+      "combatRaf": {
+        "pageTimeOriginMs": 107280.3,
+        "intervals": 120,
+        "elapsedMs": 1999.9,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "terminal": [
+        {
+          "v": "win",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 16,
+          "gain": {
+            "cups": 0,
+            "credits": 300,
+            "tp": 100,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 5,
+            "kills": 1,
+            "damage": 408,
+            "towerDamage": 0,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 3
+          }
+        }
+      ],
+      "drags": 5,
+      "seconds": 16.14,
+      "terminalStage": {
+        "stage": 7,
+        "active": 0,
+        "wins": 6,
+        "losses": 0,
+        "tokens": 9,
+        "receipts": 6
+      },
+      "lobbyRaf": {
+        "pageTimeOriginMs": 117313.3,
+        "intervals": 60,
+        "elapsedMs": 999.9,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "lobbyMemory": {
+        "heap": {
+          "usedSize": 72197792,
+          "totalSize": 112922624,
+          "embedderHeapUsedSize": 21437848,
+          "backingStorageSize": 163992805
+        },
+        "dom": {
+          "documents": 1,
+          "nodes": 10035,
+          "jsEventListeners": 827
+        },
+        "chromeAggregatePssKiB": 912156,
+        "chromePssSampleCount": 7
+      },
+      "afterStage": {
+        "stage": 7,
+        "active": 0,
+        "wins": 6,
+        "losses": 0,
+        "tokens": 9,
+        "receipts": 6
+      }
+    },
+    {
+      "index": 7,
+      "stageBefore": {
+        "stage": 7,
+        "active": 0,
+        "wins": 6,
+        "losses": 0,
+        "tokens": 9,
+        "receipts": 6
+      },
+      "phase": "returned-idle",
+      "stageActive": {
+        "stage": 7,
+        "active": 7,
+        "wins": 6,
+        "losses": 0,
+        "tokens": 9,
+        "receipts": 6
+      },
+      "firstHit": {
+        "kind": "portal",
+        "fromHp": [
+          39819,
+          39819
+        ],
+        "toHp": [
+          39819,
+          38684
+        ],
+        "unit": null,
+        "wallSeconds": 4.83,
+        "drags": 2
+      },
+      "combatRaf": {
+        "pageTimeOriginMs": 123329.6,
+        "intervals": 120,
+        "elapsedMs": 2000,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "terminal": [
+        {
+          "v": "win",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 22,
+          "gain": {
+            "cups": 0,
+            "credits": 100,
+            "tp": 100,
+            "dust": 0,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 4,
+            "kills": 2,
+            "damage": 562,
+            "towerDamage": 0,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 5
+          }
+        }
+      ],
+      "drags": 5,
+      "seconds": 22.99,
+      "terminalStage": {
+        "stage": 8,
+        "active": 0,
+        "wins": 7,
+        "losses": 0,
+        "tokens": 10,
+        "receipts": 7
+      },
+      "lobbyRaf": {
+        "pageTimeOriginMs": 141928.9,
+        "intervals": 60,
+        "elapsedMs": 999.9,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "lobbyMemory": {
+        "heap": {
+          "usedSize": 74216028,
+          "totalSize": 113360896,
+          "embedderHeapUsedSize": 29886872,
+          "backingStorageSize": 166679281
+        },
+        "dom": {
+          "documents": 1,
+          "nodes": 12404,
+          "jsEventListeners": 853
+        },
+        "chromeAggregatePssKiB": 924365,
+        "chromePssSampleCount": 7
+      },
+      "afterStage": {
+        "stage": 8,
+        "active": 0,
+        "wins": 7,
+        "losses": 0,
+        "tokens": 10,
+        "receipts": 7
+      }
+    },
+    {
+      "index": 8,
+      "stageBefore": {
+        "stage": 8,
+        "active": 0,
+        "wins": 7,
+        "losses": 0,
+        "tokens": 10,
+        "receipts": 7
+      },
+      "phase": "returned-idle",
+      "stageActive": {
+        "stage": 8,
+        "active": 8,
+        "wins": 7,
+        "losses": 0,
+        "tokens": 10,
+        "receipts": 7
+      },
+      "firstHit": {
+        "kind": "portal",
+        "fromHp": [
+          39819,
+          39819
+        ],
+        "toHp": [
+          39819,
+          38707
+        ],
+        "unit": null,
+        "wallSeconds": 4.97,
+        "drags": 2
+      },
+      "combatRaf": {
+        "pageTimeOriginMs": 148095.3,
+        "intervals": 120,
+        "elapsedMs": 2033.3,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maxMs": 33.4,
+        "over33_4ms": 0
+      },
+      "terminal": [
+        {
+          "v": "win",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 20,
+          "gain": {
+            "cups": 0,
+            "credits": 100,
+            "tp": 100,
+            "dust": 0,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 5,
+            "kills": 2,
+            "damage": 540,
+            "towerDamage": 0,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 5
+          }
+        }
+      ],
+      "drags": 5,
+      "seconds": 20.14,
+      "terminalStage": {
+        "stage": 9,
+        "active": 0,
+        "wins": 8,
+        "losses": 0,
+        "tokens": 11,
+        "receipts": 8
+      },
+      "lobbyRaf": {
+        "pageTimeOriginMs": 164977.9,
+        "intervals": 60,
+        "elapsedMs": 1000.1,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "lobbyMemory": {
+        "heap": {
+          "usedSize": 72129900,
+          "totalSize": 112660480,
+          "embedderHeapUsedSize": 21882096,
+          "backingStorageSize": 163962970
+        },
+        "dom": {
+          "documents": 1,
+          "nodes": 10358,
+          "jsEventListeners": 824
+        },
+        "chromeAggregatePssKiB": 909153,
+        "chromePssSampleCount": 7
+      },
+      "afterStage": {
+        "stage": 9,
+        "active": 0,
+        "wins": 8,
+        "losses": 0,
+        "tokens": 11,
+        "receipts": 8
+      }
+    },
+    {
+      "index": 9,
+      "stageBefore": {
+        "stage": 9,
+        "active": 0,
+        "wins": 8,
+        "losses": 0,
+        "tokens": 11,
+        "receipts": 8
+      },
+      "phase": "returned-idle",
+      "stageActive": {
+        "stage": 9,
+        "active": 9,
+        "wins": 8,
+        "losses": 0,
+        "tokens": 11,
+        "receipts": 8
+      },
+      "firstHit": {
+        "kind": "portal",
+        "fromHp": [
+          39819,
+          39819
+        ],
+        "toHp": [
+          39819,
+          37343
+        ],
+        "unit": null,
+        "wallSeconds": 7.38,
+        "drags": 3
+      },
+      "combatRaf": {
+        "pageTimeOriginMs": 173560.9,
+        "intervals": 120,
+        "elapsedMs": 2000,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "terminal": [
+        {
+          "v": "win",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 14,
+          "gain": {
+            "cups": 0,
+            "credits": 100,
+            "tp": 100,
+            "dust": 0,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 4,
+            "kills": 1,
+            "damage": 409,
+            "towerDamage": 0,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 2
+          }
+        }
+      ],
+      "drags": 4,
+      "seconds": 14.53,
+      "terminalStage": {
+        "stage": 10,
+        "active": 0,
+        "wins": 9,
+        "losses": 0,
+        "tokens": 12,
+        "receipts": 9
+      },
+      "lobbyRaf": {
+        "pageTimeOriginMs": 182410.6,
+        "intervals": 60,
+        "elapsedMs": 1016.6,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maxMs": 33.3,
+        "over33_4ms": 0
+      },
+      "lobbyMemory": {
+        "heap": {
+          "usedSize": 72231816,
+          "totalSize": 112922624,
+          "embedderHeapUsedSize": 22012104,
+          "backingStorageSize": 163819676
+        },
+        "dom": {
+          "documents": 1,
+          "nodes": 10525,
+          "jsEventListeners": 827
+        },
+        "chromeAggregatePssKiB": 919125,
+        "chromePssSampleCount": 7
+      },
+      "afterStage": {
+        "stage": 10,
+        "active": 0,
+        "wins": 9,
+        "losses": 0,
+        "tokens": 12,
+        "receipts": 9
+      }
+    },
+    {
+      "index": 10,
+      "stageBefore": {
+        "stage": 10,
+        "active": 0,
+        "wins": 9,
+        "losses": 0,
+        "tokens": 12,
+        "receipts": 9
+      },
+      "phase": "returned-idle",
+      "stageActive": {
+        "stage": 10,
+        "active": 10,
+        "wins": 9,
+        "losses": 0,
+        "tokens": 12,
+        "receipts": 9
+      },
+      "firstHit": {
+        "kind": "portal",
+        "fromHp": [
+          39819,
+          39819
+        ],
+        "toHp": [
+          39819,
+          38753
+        ],
+        "unit": null,
+        "wallSeconds": 4.6,
+        "drags": 2
+      },
+      "combatRaf": {
+        "pageTimeOriginMs": 188210.4,
+        "intervals": 120,
+        "elapsedMs": 1999.9,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "terminal": [
+        {
+          "v": "win",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 17,
+          "gain": {
+            "cups": 0,
+            "credits": 350,
+            "tp": 100,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 4,
+            "kills": 1,
+            "damage": 411,
+            "towerDamage": 0,
+            "portalTaken": 0,
+            "spells": 0,
+            "lost": 4
+          }
+        }
+      ],
+      "drags": 4,
+      "seconds": 18.04,
+      "terminalStage": {
+        "stage": 11,
+        "active": 0,
+        "wins": 10,
+        "losses": 0,
+        "tokens": 16,
+        "receipts": 10
+      },
+      "lobbyRaf": {
+        "pageTimeOriginMs": 202393.232,
+        "intervals": 60,
+        "elapsedMs": 999.868,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "lobbyMemory": {
+        "heap": {
+          "usedSize": 72469932,
+          "totalSize": 112922624,
+          "embedderHeapUsedSize": 22468936,
+          "backingStorageSize": 163798441
+        },
+        "dom": {
+          "documents": 1,
+          "nodes": 10715,
+          "jsEventListeners": 827
+        },
+        "chromeAggregatePssKiB": 922229,
+        "chromePssSampleCount": 7
+      },
+      "afterStage": {
+        "stage": 11,
+        "active": 0,
+        "wins": 10,
+        "losses": 0,
+        "tokens": 16,
+        "receipts": 10
+      }
+    }
+  ],
+  "passed": 10,
+  "status": "PASS",
+  "boot": {
+    "lobby": {
+      "stage": 1,
+      "active": 0,
+      "wins": 0,
+      "losses": 0,
+      "tokens": 0,
+      "receipts": 0
+    },
+    "raf": {
+      "pageTimeOriginMs": 6467.6,
+      "intervals": 60,
+      "elapsedMs": 1016.7,
+      "medianMs": 16.7,
+      "p95Ms": 16.8,
+      "maxMs": 33.3,
+      "over33_4ms": 0
+    },
+    "memory": {
+      "heap": {
+        "usedSize": 71403176,
+        "totalSize": 109662208,
+        "embedderHeapUsedSize": 24722752,
+        "backingStorageSize": 294524795
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 8550,
+        "jsEventListeners": 695
+      },
+      "chromeAggregatePssKiB": 686881,
+      "chromePssSampleCount": 7
+    }
+  },
+  "mainCanvas": {
+    "2d": true
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "candidate_sha256": "79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73",
+  "scope": "local Chromium natural Tower floor 1 match; not physical Android or live",
+  "width": 740,
+  "status": "PASS",
+  "engine_terminal": {
+    "v": "win",
+    "mode": "tower",
+    "resultMode": "",
+    "kind": "tower",
+    "sec": 27,
+    "gain": {
+      "cups": 0,
+      "credits": 244,
+      "tp": 100,
+      "dust": 0,
+      "levels": 1
+    },
+    "stats": {
+      "deployed": 6,
+      "kills": 2,
+      "damage": 136,
+      "towerDamage": 39819,
+      "portalTaken": 13608,
+      "spells": 0,
+      "lost": 0
+    }
+  },
+  "card_drags": 6,
+  "credits": 244,
+  "tower_token_delta": 1,
+  "trophy_delta": 0,
+  "floor": [
+    1,
+    2
+  ],
+  "reopens": 2,
+  "reopen_equal": true,
+  "raw_result_sha256": "4fa8f9269cbb67d49d06c4eb05f1285662cb191b144bfa078991340200ccc7bf"
+}

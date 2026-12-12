@@ -1,0 +1,1367 @@
+{
+  "method": "One exact desktop Canvas session. PSS from /proc and browser CDP PID role join; two descendants unclassified and included in aggregate. GPU role is not proof of WebGL/hardware acceleration. 20/45/70s no-GC natural idle samples after first and last result; separate post-sequence GC diagnostic. No monotonic PSS buildup observed in this run; no proof that later stages, longer spans, or physical Android are leak-free.",
+  "proof": {
+    "id": "1lmPmKT_WtVAj1y7dONKUawXeyNboUxn9",
+    "sha256": "28870c722255bed69c044233dc71de3673913ee2d265268094847ba28bcf0ce0",
+    "rawResultSha256": "9cda5de2fd481903f78f357d433554555a708f1e08f7ecc6790237cc4bbefda2"
+  },
+  "sha256": "79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73",
+  "width": 740,
+  "errors": [],
+  "scope": "Same-page stage-1 solo Kolosus active natural losses; desktop only; no match clock/mechanics/result override. Natural idle/GC diagnostic strictly separated.",
+  "fixture": "Fresh guest default progression and default card levels, FTUE disabled; deterministic seed; two early defensive card drags per match.",
+  "browserVersion": "142.0.7444.59",
+  "target": 5,
+  "matches": [
+    {
+      "index": 1,
+      "stageBefore": {
+        "stage": 1,
+        "active": 0,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 0,
+        "receipts": 0
+      },
+      "phase": "returned-idle",
+      "stageActive": {
+        "stage": 1,
+        "active": 1,
+        "wins": 0,
+        "losses": 0,
+        "tokens": 0,
+        "receipts": 0
+      },
+      "firstHit": {
+        "kind": "portal",
+        "fromHp": [
+          39819,
+          39819
+        ],
+        "toHp": [
+          39819,
+          37923
+        ],
+        "unit": null,
+        "wallSeconds": 5.12,
+        "drags": 2
+      },
+      "combatRaf": {
+        "pageTimeOriginMs": 13158.5,
+        "intervals": 120,
+        "elapsedMs": 2183.2,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maxMs": 166.6,
+        "over33_4ms": 1
+      },
+      "terminal": [
+        {
+          "v": "loss",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 49,
+          "gain": {
+            "cups": 0,
+            "credits": 40,
+            "tp": 35,
+            "dust": 0,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 2,
+            "kills": 0,
+            "damage": 111,
+            "towerDamage": 5184,
+            "portalTaken": 39819,
+            "spells": 0,
+            "lost": 3
+          }
+        }
+      ],
+      "drags": 2,
+      "seconds": 49.03,
+      "terminalStage": {
+        "stage": 1,
+        "active": 0,
+        "wins": 0,
+        "losses": 1,
+        "tokens": 0,
+        "receipts": 1
+      },
+      "lobbyRaf": {
+        "pageTimeOriginMs": 58006.7,
+        "intervals": 60,
+        "elapsedMs": 1016.7,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maxMs": 33.3,
+        "over33_4ms": 0
+      },
+      "lobbyMemory": {
+        "heap": {
+          "usedSize": 72852560,
+          "totalSize": 111112192,
+          "embedderHeapUsedSize": 21299888,
+          "backingStorageSize": 158476797
+        },
+        "dom": {
+          "documents": 1,
+          "nodes": 9126,
+          "jsEventListeners": 801
+        },
+        "chromeAggregatePssKiB": 803790,
+        "chromePssSampleCount": 7,
+        "samples": [
+          {
+            "pid": 22,
+            "role": "browser",
+            "source": "CDP PID",
+            "pssKiB": 39754
+          },
+          {
+            "pid": 24,
+            "role": "unclassified",
+            "source": "unclassified",
+            "pssKiB": 8841
+          },
+          {
+            "pid": 25,
+            "role": "unclassified",
+            "source": "unclassified",
+            "pssKiB": 9037
+          },
+          {
+            "pid": 40,
+            "role": "GPU",
+            "source": "CDP PID",
+            "pssKiB": 62824
+          },
+          {
+            "pid": 43,
+            "role": "network.mojom.NetworkService",
+            "source": "CDP PID",
+            "pssKiB": 21007
+          },
+          {
+            "pid": 64,
+            "role": "renderer",
+            "source": "CDP PID",
+            "pssKiB": 644675
+          },
+          {
+            "pid": 92,
+            "role": "audio.mojom.AudioService",
+            "source": "CDP PID",
+            "pssKiB": 17652
+          }
+        ]
+      },
+      "afterStage": {
+        "stage": 1,
+        "active": 0,
+        "wins": 0,
+        "losses": 1,
+        "tokens": 0,
+        "receipts": 1
+      },
+      "naturalIdle": [
+        {
+          "seconds": 20.01,
+          "memory": {
+            "heap": {
+              "usedSize": 72450544,
+              "totalSize": 75460608,
+              "embedderHeapUsedSize": 21291024,
+              "backingStorageSize": 158477291
+            },
+            "dom": {
+              "documents": 1,
+              "nodes": 9454,
+              "jsEventListeners": 801
+            },
+            "chromeAggregatePssKiB": 726364,
+            "chromePssSampleCount": 7,
+            "samples": [
+              {
+                "pid": 22,
+                "role": "browser",
+                "source": "CDP PID",
+                "pssKiB": 38992
+              },
+              {
+                "pid": 24,
+                "role": "unclassified",
+                "source": "unclassified",
+                "pssKiB": 8831
+              },
+              {
+                "pid": 25,
+                "role": "unclassified",
+                "source": "unclassified",
+                "pssKiB": 9030
+              },
+              {
+                "pid": 40,
+                "role": "GPU",
+                "source": "CDP PID",
+                "pssKiB": 60170
+              },
+              {
+                "pid": 43,
+                "role": "network.mojom.NetworkService",
+                "source": "CDP PID",
+                "pssKiB": 20896
+              },
+              {
+                "pid": 64,
+                "role": "renderer",
+                "source": "CDP PID",
+                "pssKiB": 570845
+              },
+              {
+                "pid": 92,
+                "role": "audio.mojom.AudioService",
+                "source": "CDP PID",
+                "pssKiB": 17600
+              }
+            ]
+          }
+        },
+        {
+          "seconds": 45.01,
+          "memory": {
+            "heap": {
+              "usedSize": 72480676,
+              "totalSize": 74412032,
+              "embedderHeapUsedSize": 23987416,
+              "backingStorageSize": 158694860
+            },
+            "dom": {
+              "documents": 1,
+              "nodes": 10349,
+              "jsEventListeners": 801
+            },
+            "chromeAggregatePssKiB": 737382,
+            "chromePssSampleCount": 7,
+            "samples": [
+              {
+                "pid": 22,
+                "role": "browser",
+                "source": "CDP PID",
+                "pssKiB": 38873
+              },
+              {
+                "pid": 24,
+                "role": "unclassified",
+                "source": "unclassified",
+                "pssKiB": 8807
+              },
+              {
+                "pid": 25,
+                "role": "unclassified",
+                "source": "unclassified",
+                "pssKiB": 9007
+              },
+              {
+                "pid": 40,
+                "role": "GPU",
+                "source": "CDP PID",
+                "pssKiB": 60288
+              },
+              {
+                "pid": 43,
+                "role": "network.mojom.NetworkService",
+                "source": "CDP PID",
+                "pssKiB": 20850
+              },
+              {
+                "pid": 64,
+                "role": "renderer",
+                "source": "CDP PID",
+                "pssKiB": 581994
+              },
+              {
+                "pid": 92,
+                "role": "audio.mojom.AudioService",
+                "source": "CDP PID",
+                "pssKiB": 17563
+              }
+            ]
+          }
+        },
+        {
+          "seconds": 70.03,
+          "memory": {
+            "heap": {
+              "usedSize": 72514172,
+              "totalSize": 74412032,
+              "embedderHeapUsedSize": 26320176,
+              "backingStorageSize": 158696225
+            },
+            "dom": {
+              "documents": 1,
+              "nodes": 11255,
+              "jsEventListeners": 801
+            },
+            "chromeAggregatePssKiB": 734036,
+            "chromePssSampleCount": 7,
+            "samples": [
+              {
+                "pid": 22,
+                "role": "browser",
+                "source": "CDP PID",
+                "pssKiB": 38836
+              },
+              {
+                "pid": 24,
+                "role": "unclassified",
+                "source": "unclassified",
+                "pssKiB": 8804
+              },
+              {
+                "pid": 25,
+                "role": "unclassified",
+                "source": "unclassified",
+                "pssKiB": 9005
+              },
+              {
+                "pid": 40,
+                "role": "GPU",
+                "source": "CDP PID",
+                "pssKiB": 60412
+              },
+              {
+                "pid": 43,
+                "role": "network.mojom.NetworkService",
+                "source": "CDP PID",
+                "pssKiB": 20794
+              },
+              {
+                "pid": 64,
+                "role": "renderer",
+                "source": "CDP PID",
+                "pssKiB": 578631
+              },
+              {
+                "pid": 92,
+                "role": "audio.mojom.AudioService",
+                "source": "CDP PID",
+                "pssKiB": 17554
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "stageBefore": {
+        "stage": 1,
+        "active": 0,
+        "wins": 0,
+        "losses": 1,
+        "tokens": 0,
+        "receipts": 1
+      },
+      "phase": "returned-idle",
+      "stageActive": {
+        "stage": 1,
+        "active": 1,
+        "wins": 0,
+        "losses": 1,
+        "tokens": 0,
+        "receipts": 1
+      },
+      "firstHit": {
+        "kind": "portal",
+        "fromHp": [
+          39819,
+          39819
+        ],
+        "toHp": [
+          39819,
+          37923
+        ],
+        "unit": null,
+        "wallSeconds": 5.8,
+        "drags": 2
+      },
+      "combatRaf": {
+        "pageTimeOriginMs": 135087,
+        "intervals": 120,
+        "elapsedMs": 2033.2,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 33.4,
+        "over33_4ms": 0
+      },
+      "terminal": [
+        {
+          "v": "loss",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 50,
+          "gain": {
+            "cups": 0,
+            "credits": 40,
+            "tp": 35,
+            "dust": 0,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 2,
+            "kills": 1,
+            "damage": 126,
+            "towerDamage": 11571,
+            "portalTaken": 39819,
+            "spells": 0,
+            "lost": 2
+          }
+        }
+      ],
+      "drags": 2,
+      "seconds": 49.78,
+      "terminalStage": {
+        "stage": 1,
+        "active": 0,
+        "wins": 0,
+        "losses": 2,
+        "tokens": 0,
+        "receipts": 2
+      },
+      "lobbyRaf": {
+        "pageTimeOriginMs": 179885.2,
+        "intervals": 60,
+        "elapsedMs": 1000,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "lobbyMemory": {
+        "heap": {
+          "usedSize": 73417576,
+          "totalSize": 80187392,
+          "embedderHeapUsedSize": 23411608,
+          "backingStorageSize": 169804070
+        },
+        "dom": {
+          "documents": 1,
+          "nodes": 9405,
+          "jsEventListeners": 817
+        },
+        "chromeAggregatePssKiB": 768626,
+        "chromePssSampleCount": 7,
+        "samples": [
+          {
+            "pid": 22,
+            "role": "browser",
+            "source": "CDP PID",
+            "pssKiB": 37363
+          },
+          {
+            "pid": 24,
+            "role": "unclassified",
+            "source": "unclassified",
+            "pssKiB": 8547
+          },
+          {
+            "pid": 25,
+            "role": "unclassified",
+            "source": "unclassified",
+            "pssKiB": 8729
+          },
+          {
+            "pid": 40,
+            "role": "GPU",
+            "source": "CDP PID",
+            "pssKiB": 63437
+          },
+          {
+            "pid": 43,
+            "role": "network.mojom.NetworkService",
+            "source": "CDP PID",
+            "pssKiB": 20139
+          },
+          {
+            "pid": 64,
+            "role": "renderer",
+            "source": "CDP PID",
+            "pssKiB": 613284
+          },
+          {
+            "pid": 92,
+            "role": "audio.mojom.AudioService",
+            "source": "CDP PID",
+            "pssKiB": 17127
+          }
+        ]
+      },
+      "afterStage": {
+        "stage": 1,
+        "active": 0,
+        "wins": 0,
+        "losses": 2,
+        "tokens": 0,
+        "receipts": 2
+      }
+    },
+    {
+      "index": 3,
+      "stageBefore": {
+        "stage": 1,
+        "active": 0,
+        "wins": 0,
+        "losses": 2,
+        "tokens": 0,
+        "receipts": 2
+      },
+      "phase": "returned-idle",
+      "stageActive": {
+        "stage": 1,
+        "active": 1,
+        "wins": 0,
+        "losses": 2,
+        "tokens": 0,
+        "receipts": 2
+      },
+      "firstHit": {
+        "kind": "portal",
+        "fromHp": [
+          39819,
+          39819
+        ],
+        "toHp": [
+          39819,
+          38278
+        ],
+        "unit": null,
+        "wallSeconds": 7.91,
+        "drags": 2
+      },
+      "combatRaf": {
+        "pageTimeOriginMs": 188984.9,
+        "intervals": 120,
+        "elapsedMs": 1999.8,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "terminal": [
+        {
+          "v": "loss",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 50,
+          "gain": {
+            "cups": 0,
+            "credits": 140,
+            "tp": 35,
+            "dust": 0,
+            "levels": 1
+          },
+          "stats": {
+            "deployed": 2,
+            "kills": 0,
+            "damage": 144,
+            "towerDamage": 740,
+            "portalTaken": 39819,
+            "spells": 0,
+            "lost": 3
+          }
+        }
+      ],
+      "drags": 2,
+      "seconds": 50.35,
+      "terminalStage": {
+        "stage": 1,
+        "active": 0,
+        "wins": 0,
+        "losses": 3,
+        "tokens": 0,
+        "receipts": 3
+      },
+      "lobbyRaf": {
+        "pageTimeOriginMs": 232199.8,
+        "intervals": 60,
+        "elapsedMs": 999.9,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "lobbyMemory": {
+        "heap": {
+          "usedSize": 75397272,
+          "totalSize": 86466560,
+          "embedderHeapUsedSize": 30194392,
+          "backingStorageSize": 163072840
+        },
+        "dom": {
+          "documents": 1,
+          "nodes": 11680,
+          "jsEventListeners": 842
+        },
+        "chromeAggregatePssKiB": 776286,
+        "chromePssSampleCount": 7,
+        "samples": [
+          {
+            "pid": 22,
+            "role": "browser",
+            "source": "CDP PID",
+            "pssKiB": 37065
+          },
+          {
+            "pid": 24,
+            "role": "unclassified",
+            "source": "unclassified",
+            "pssKiB": 8438
+          },
+          {
+            "pid": 25,
+            "role": "unclassified",
+            "source": "unclassified",
+            "pssKiB": 8619
+          },
+          {
+            "pid": 40,
+            "role": "GPU",
+            "source": "CDP PID",
+            "pssKiB": 64097
+          },
+          {
+            "pid": 43,
+            "role": "network.mojom.NetworkService",
+            "source": "CDP PID",
+            "pssKiB": 19865
+          },
+          {
+            "pid": 64,
+            "role": "renderer",
+            "source": "CDP PID",
+            "pssKiB": 621261
+          },
+          {
+            "pid": 92,
+            "role": "audio.mojom.AudioService",
+            "source": "CDP PID",
+            "pssKiB": 16941
+          }
+        ]
+      },
+      "afterStage": {
+        "stage": 1,
+        "active": 0,
+        "wins": 0,
+        "losses": 3,
+        "tokens": 0,
+        "receipts": 3
+      }
+    },
+    {
+      "index": 4,
+      "stageBefore": {
+        "stage": 1,
+        "active": 0,
+        "wins": 0,
+        "losses": 3,
+        "tokens": 0,
+        "receipts": 3
+      },
+      "phase": "returned-idle",
+      "stageActive": {
+        "stage": 1,
+        "active": 1,
+        "wins": 0,
+        "losses": 3,
+        "tokens": 0,
+        "receipts": 3
+      },
+      "firstHit": {
+        "kind": "portal",
+        "fromHp": [
+          39819,
+          39819
+        ],
+        "toHp": [
+          39819,
+          37923
+        ],
+        "unit": null,
+        "wallSeconds": 5.91,
+        "drags": 2
+      },
+      "combatRaf": {
+        "pageTimeOriginMs": 239266.1,
+        "intervals": 120,
+        "elapsedMs": 2033.3,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 33.3,
+        "over33_4ms": 0
+      },
+      "terminal": [
+        {
+          "v": "loss",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 49,
+          "gain": {
+            "cups": 0,
+            "credits": 40,
+            "tp": 35,
+            "dust": 0,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 2,
+            "kills": 0,
+            "damage": 63,
+            "towerDamage": 2220,
+            "portalTaken": 39819,
+            "spells": 0,
+            "lost": 3
+          }
+        }
+      ],
+      "drags": 2,
+      "seconds": 49.06,
+      "terminalStage": {
+        "stage": 1,
+        "active": 0,
+        "wins": 0,
+        "losses": 4,
+        "tokens": 0,
+        "receipts": 4
+      },
+      "lobbyRaf": {
+        "pageTimeOriginMs": 283231,
+        "intervals": 60,
+        "elapsedMs": 1000.1,
+        "medianMs": 16.7,
+        "p95Ms": 16.8,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "lobbyMemory": {
+        "heap": {
+          "usedSize": 75992464,
+          "totalSize": 86990848,
+          "embedderHeapUsedSize": 33558968,
+          "backingStorageSize": 163072875
+        },
+        "dom": {
+          "documents": 1,
+          "nodes": 11871,
+          "jsEventListeners": 844
+        },
+        "chromeAggregatePssKiB": 775743,
+        "chromePssSampleCount": 7,
+        "samples": [
+          {
+            "pid": 22,
+            "role": "browser",
+            "source": "CDP PID",
+            "pssKiB": 36124
+          },
+          {
+            "pid": 24,
+            "role": "unclassified",
+            "source": "unclassified",
+            "pssKiB": 8275
+          },
+          {
+            "pid": 25,
+            "role": "unclassified",
+            "source": "unclassified",
+            "pssKiB": 8453
+          },
+          {
+            "pid": 40,
+            "role": "GPU",
+            "source": "CDP PID",
+            "pssKiB": 62489
+          },
+          {
+            "pid": 43,
+            "role": "network.mojom.NetworkService",
+            "source": "CDP PID",
+            "pssKiB": 19521
+          },
+          {
+            "pid": 64,
+            "role": "renderer",
+            "source": "CDP PID",
+            "pssKiB": 624204
+          },
+          {
+            "pid": 92,
+            "role": "audio.mojom.AudioService",
+            "source": "CDP PID",
+            "pssKiB": 16677
+          }
+        ]
+      },
+      "afterStage": {
+        "stage": 1,
+        "active": 0,
+        "wins": 0,
+        "losses": 4,
+        "tokens": 0,
+        "receipts": 4
+      }
+    },
+    {
+      "index": 5,
+      "stageBefore": {
+        "stage": 1,
+        "active": 0,
+        "wins": 0,
+        "losses": 4,
+        "tokens": 0,
+        "receipts": 4
+      },
+      "phase": "returned-idle",
+      "stageActive": {
+        "stage": 1,
+        "active": 1,
+        "wins": 0,
+        "losses": 4,
+        "tokens": 0,
+        "receipts": 4
+      },
+      "firstHit": {
+        "kind": "portal",
+        "fromHp": [
+          39819,
+          39819
+        ],
+        "toHp": [
+          39819,
+          38397
+        ],
+        "unit": null,
+        "wallSeconds": 6.28,
+        "drags": 2
+      },
+      "combatRaf": {
+        "pageTimeOriginMs": 290714.1,
+        "intervals": 120,
+        "elapsedMs": 1999.9,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "terminal": [
+        {
+          "v": "loss",
+          "mode": "boss",
+          "resultMode": "colossus",
+          "kind": "boss",
+          "sec": 49,
+          "gain": {
+            "cups": 0,
+            "credits": 40,
+            "tp": 35,
+            "dust": 0,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 2,
+            "kills": 0,
+            "damage": 59,
+            "towerDamage": 2775,
+            "portalTaken": 39819,
+            "spells": 0,
+            "lost": 5
+          }
+        }
+      ],
+      "drags": 2,
+      "seconds": 49.49,
+      "terminalStage": {
+        "stage": 1,
+        "active": 0,
+        "wins": 0,
+        "losses": 5,
+        "tokens": 0,
+        "receipts": 5
+      },
+      "lobbyRaf": {
+        "pageTimeOriginMs": 334745.6,
+        "intervals": 60,
+        "elapsedMs": 1000,
+        "medianMs": 16.7,
+        "p95Ms": 16.7,
+        "maxMs": 16.8,
+        "over33_4ms": 0
+      },
+      "lobbyMemory": {
+        "heap": {
+          "usedSize": 73821496,
+          "totalSize": 86552576,
+          "embedderHeapUsedSize": 21749424,
+          "backingStorageSize": 160914738
+        },
+        "dom": {
+          "documents": 1,
+          "nodes": 9821,
+          "jsEventListeners": 820
+        },
+        "chromeAggregatePssKiB": 778098,
+        "chromePssSampleCount": 7,
+        "samples": [
+          {
+            "pid": 22,
+            "role": "browser",
+            "source": "CDP PID",
+            "pssKiB": 35998
+          },
+          {
+            "pid": 24,
+            "role": "unclassified",
+            "source": "unclassified",
+            "pssKiB": 8181
+          },
+          {
+            "pid": 25,
+            "role": "unclassified",
+            "source": "unclassified",
+            "pssKiB": 8361
+          },
+          {
+            "pid": 40,
+            "role": "GPU",
+            "source": "CDP PID",
+            "pssKiB": 63145
+          },
+          {
+            "pid": 43,
+            "role": "network.mojom.NetworkService",
+            "source": "CDP PID",
+            "pssKiB": 19412
+          },
+          {
+            "pid": 64,
+            "role": "renderer",
+            "source": "CDP PID",
+            "pssKiB": 626492
+          },
+          {
+            "pid": 92,
+            "role": "audio.mojom.AudioService",
+            "source": "CDP PID",
+            "pssKiB": 16509
+          }
+        ]
+      },
+      "afterStage": {
+        "stage": 1,
+        "active": 0,
+        "wins": 0,
+        "losses": 5,
+        "tokens": 0,
+        "receipts": 5
+      },
+      "naturalIdle": [
+        {
+          "seconds": 20.01,
+          "memory": {
+            "heap": {
+              "usedSize": 75220436,
+              "totalSize": 86552576,
+              "embedderHeapUsedSize": 24199016,
+              "backingStorageSize": 161132092
+            },
+            "dom": {
+              "documents": 1,
+              "nodes": 10546,
+              "jsEventListeners": 820
+            },
+            "chromeAggregatePssKiB": 766586,
+            "chromePssSampleCount": 7,
+            "samples": [
+              {
+                "pid": 22,
+                "role": "browser",
+                "source": "CDP PID",
+                "pssKiB": 35657
+              },
+              {
+                "pid": 24,
+                "role": "unclassified",
+                "source": "unclassified",
+                "pssKiB": 8163
+              },
+              {
+                "pid": 25,
+                "role": "unclassified",
+                "source": "unclassified",
+                "pssKiB": 8342
+              },
+              {
+                "pid": 40,
+                "role": "GPU",
+                "source": "CDP PID",
+                "pssKiB": 60058
+              },
+              {
+                "pid": 43,
+                "role": "network.mojom.NetworkService",
+                "source": "CDP PID",
+                "pssKiB": 19352
+              },
+              {
+                "pid": 64,
+                "role": "renderer",
+                "source": "CDP PID",
+                "pssKiB": 618555
+              },
+              {
+                "pid": 92,
+                "role": "audio.mojom.AudioService",
+                "source": "CDP PID",
+                "pssKiB": 16459
+              }
+            ]
+          }
+        },
+        {
+          "seconds": 45.01,
+          "memory": {
+            "heap": {
+              "usedSize": 76932384,
+              "totalSize": 86552576,
+              "embedderHeapUsedSize": 26445920,
+              "backingStorageSize": 161133457
+            },
+            "dom": {
+              "documents": 1,
+              "nodes": 11442,
+              "jsEventListeners": 820
+            },
+            "chromeAggregatePssKiB": 741959,
+            "chromePssSampleCount": 7,
+            "samples": [
+              {
+                "pid": 22,
+                "role": "browser",
+                "source": "CDP PID",
+                "pssKiB": 35199
+              },
+              {
+                "pid": 24,
+                "role": "unclassified",
+                "source": "unclassified",
+                "pssKiB": 8089
+              },
+              {
+                "pid": 25,
+                "role": "unclassified",
+                "source": "unclassified",
+                "pssKiB": 8258
+              },
+              {
+                "pid": 40,
+                "role": "GPU",
+                "source": "CDP PID",
+                "pssKiB": 59759
+              },
+              {
+                "pid": 43,
+                "role": "network.mojom.NetworkService",
+                "source": "CDP PID",
+                "pssKiB": 19096
+              },
+              {
+                "pid": 64,
+                "role": "renderer",
+                "source": "CDP PID",
+                "pssKiB": 595267
+              },
+              {
+                "pid": 92,
+                "role": "audio.mojom.AudioService",
+                "source": "CDP PID",
+                "pssKiB": 16291
+              }
+            ]
+          }
+        },
+        {
+          "seconds": 70.01,
+          "memory": {
+            "heap": {
+              "usedSize": 78631584,
+              "totalSize": 87601152,
+              "embedderHeapUsedSize": 29561416,
+              "backingStorageSize": 161134781
+            },
+            "dom": {
+              "documents": 1,
+              "nodes": 12347,
+              "jsEventListeners": 820
+            },
+            "chromeAggregatePssKiB": 746503,
+            "chromePssSampleCount": 7,
+            "samples": [
+              {
+                "pid": 22,
+                "role": "browser",
+                "source": "CDP PID",
+                "pssKiB": 35203
+              },
+              {
+                "pid": 24,
+                "role": "unclassified",
+                "source": "unclassified",
+                "pssKiB": 8089
+              },
+              {
+                "pid": 25,
+                "role": "unclassified",
+                "source": "unclassified",
+                "pssKiB": 8258
+              },
+              {
+                "pid": 40,
+                "role": "GPU",
+                "source": "CDP PID",
+                "pssKiB": 59903
+              },
+              {
+                "pid": 43,
+                "role": "network.mojom.NetworkService",
+                "source": "CDP PID",
+                "pssKiB": 19096
+              },
+              {
+                "pid": 64,
+                "role": "renderer",
+                "source": "CDP PID",
+                "pssKiB": 599663
+              },
+              {
+                "pid": 92,
+                "role": "audio.mojom.AudioService",
+                "source": "CDP PID",
+                "pssKiB": 16291
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "passed": 5,
+  "status": "PASS",
+  "boot": {
+    "lobby": {
+      "stage": 1,
+      "active": 0,
+      "wins": 0,
+      "losses": 0,
+      "tokens": 0,
+      "receipts": 0
+    },
+    "raf": {
+      "pageTimeOriginMs": 6725.4,
+      "intervals": 60,
+      "elapsedMs": 1016.7,
+      "medianMs": 16.7,
+      "p95Ms": 16.8,
+      "maxMs": 33.3,
+      "over33_4ms": 0
+    },
+    "memory": {
+      "heap": {
+        "usedSize": 71443316,
+        "totalSize": 104157184,
+        "embedderHeapUsedSize": 24942864,
+        "backingStorageSize": 252465503
+      },
+      "dom": {
+        "documents": 2,
+        "nodes": 8557,
+        "jsEventListeners": 695
+      },
+      "chromeAggregatePssKiB": 684159,
+      "chromePssSampleCount": 7,
+      "samples": [
+        {
+          "pid": 22,
+          "role": "browser",
+          "source": "CDP PID",
+          "pssKiB": 39595
+        },
+        {
+          "pid": 24,
+          "role": "unclassified",
+          "source": "unclassified",
+          "pssKiB": 8852
+        },
+        {
+          "pid": 25,
+          "role": "unclassified",
+          "source": "unclassified",
+          "pssKiB": 9045
+        },
+        {
+          "pid": 40,
+          "role": "GPU",
+          "source": "CDP PID",
+          "pssKiB": 32431
+        },
+        {
+          "pid": 43,
+          "role": "network.mojom.NetworkService",
+          "source": "CDP PID",
+          "pssKiB": 21074
+        },
+        {
+          "pid": 64,
+          "role": "renderer",
+          "source": "CDP PID",
+          "pssKiB": 555495
+        },
+        {
+          "pid": 92,
+          "role": "audio.mojom.AudioService",
+          "source": "CDP PID",
+          "pssKiB": 17667
+        }
+      ]
+    }
+  },
+  "mainCanvas": {
+    "2d": true
+  },
+  "separateDiagnosticGc": {
+    "before": {
+      "heap": {
+        "usedSize": 78636136,
+        "totalSize": 87601152,
+        "embedderHeapUsedSize": 29561416,
+        "backingStorageSize": 161134781
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 12347,
+        "jsEventListeners": 820
+      },
+      "chromeAggregatePssKiB": 746527,
+      "chromePssSampleCount": 7,
+      "samples": [
+        {
+          "pid": 22,
+          "role": "browser",
+          "source": "CDP PID",
+          "pssKiB": 35203
+        },
+        {
+          "pid": 24,
+          "role": "unclassified",
+          "source": "unclassified",
+          "pssKiB": 8089
+        },
+        {
+          "pid": 25,
+          "role": "unclassified",
+          "source": "unclassified",
+          "pssKiB": 8258
+        },
+        {
+          "pid": 40,
+          "role": "GPU",
+          "source": "CDP PID",
+          "pssKiB": 59903
+        },
+        {
+          "pid": 43,
+          "role": "network.mojom.NetworkService",
+          "source": "CDP PID",
+          "pssKiB": 19096
+        },
+        {
+          "pid": 64,
+          "role": "renderer",
+          "source": "CDP PID",
+          "pssKiB": 599687
+        },
+        {
+          "pid": 92,
+          "role": "audio.mojom.AudioService",
+          "source": "CDP PID",
+          "pssKiB": 16291
+        }
+      ]
+    },
+    "operation": "CDP HeapProfiler.collectGarbage, after all natural samples",
+    "after": {
+      "heap": {
+        "usedSize": 72770356,
+        "totalSize": 74756096,
+        "embedderHeapUsedSize": 20731312,
+        "backingStorageSize": 159421238
+      },
+      "dom": {
+        "documents": 1,
+        "nodes": 9805,
+        "jsEventListeners": 820
+      },
+      "chromeAggregatePssKiB": 703543,
+      "chromePssSampleCount": 7,
+      "samples": [
+        {
+          "pid": 22,
+          "role": "browser",
+          "source": "CDP PID",
+          "pssKiB": 35191
+        },
+        {
+          "pid": 24,
+          "role": "unclassified",
+          "source": "unclassified",
+          "pssKiB": 8089
+        },
+        {
+          "pid": 25,
+          "role": "unclassified",
+          "source": "unclassified",
+          "pssKiB": 8258
+        },
+        {
+          "pid": 40,
+          "role": "GPU",
+          "source": "CDP PID",
+          "pssKiB": 59763
+        },
+        {
+          "pid": 43,
+          "role": "network.mojom.NetworkService",
+          "source": "CDP PID",
+          "pssKiB": 19096
+        },
+        {
+          "pid": 64,
+          "role": "renderer",
+          "source": "CDP PID",
+          "pssKiB": 556855
+        },
+        {
+          "pid": 92,
+          "role": "audio.mojom.AudioService",
+          "source": "CDP PID",
+          "pssKiB": 16291
+        }
+      ]
+    }
+  }
+}

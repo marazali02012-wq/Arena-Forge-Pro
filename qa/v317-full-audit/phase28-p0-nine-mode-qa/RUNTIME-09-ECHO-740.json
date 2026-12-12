@@ -1,0 +1,130 @@
+{
+  "scope": "Exact Phase28, desktop Chromium 740×360, offline natural first-stage four-wave Echo, fixture level20/seed317; engine runs normally; no live or Android claim. Complements 800 at 74ea83f.",
+  "proof": {
+    "id": "11-vH46lwmStnGXunkZ0CJM-UOsVNkc3u",
+    "sha256": "0e87ecbb999b6aa48c7abd1e5e7de00922ebc6212d0c315f693528ab23b79fe4",
+    "rawResultSha256": "3ef292d4ad91fc1f386ae72cd9c39ccf4be0837bfd2cbead679020b86cd34242"
+  },
+  "sha256": "79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73",
+  "fixture_card_level": 20,
+  "rows": [
+    {
+      "width": 740,
+      "before": {
+        "e": {
+          "stage": 1,
+          "wins": 0,
+          "losses": 0,
+          "dust": 0,
+          "best": 0
+        },
+        "coins": 250,
+        "settled": false,
+        "cups": 0,
+        "chests": 0
+      },
+      "after": {
+        "e": {
+          "stage": 2,
+          "wins": 1,
+          "losses": 0,
+          "dust": 2,
+          "best": 69
+        },
+        "coins": 288,
+        "settled": true,
+        "cups": 0,
+        "chests": 0
+      },
+      "reopen": [
+        {
+          "e": {
+            "stage": 2,
+            "wins": 1,
+            "losses": 0,
+            "dust": 2,
+            "best": 69
+          },
+          "coins": 288,
+          "settled": true,
+          "cups": 0,
+          "chests": 0
+        },
+        {
+          "e": {
+            "stage": 2,
+            "wins": 1,
+            "losses": 0,
+            "dust": 2,
+            "best": 69
+          },
+          "coins": 288,
+          "settled": true,
+          "cups": 0,
+          "chests": 0
+        }
+      ],
+      "results": [
+        {
+          "v": "win",
+          "mode": "echo",
+          "resultMode": "",
+          "kind": "echo",
+          "sec": 136,
+          "gain": {
+            "cups": 0,
+            "credits": 38,
+            "tp": 0,
+            "dust": 0,
+            "levels": 0
+          },
+          "stats": {
+            "deployed": 35,
+            "kills": 69,
+            "damage": 3010,
+            "towerDamage": 0,
+            "portalTaken": 16660,
+            "spells": 0,
+            "lost": 3
+          }
+        }
+      ],
+      "errors": [],
+      "drags": 36,
+      "waves": [
+        {
+          "label": "1. DALGA TEMİZLENDİ",
+          "hp_before": 39819,
+          "units_before": 3,
+          "hp_after": 39819,
+          "units_after": 3
+        },
+        {
+          "label": "2. DALGA TEMİZLENDİ",
+          "hp_before": 23159,
+          "units_before": 4,
+          "hp_after": 23159,
+          "units_after": 4
+        },
+        {
+          "label": "3. DALGA TEMİZLENDİ",
+          "hp_before": 23159,
+          "units_before": 3,
+          "hp_after": 23159,
+          "units_after": 3
+        }
+      ],
+      "last_battle": {
+        "playing": false,
+        "enemyHP": 0,
+        "allyHP": 23159,
+        "lanes": [
+          100.6,
+          150.5,
+          200.4
+        ]
+      }
+    }
+  ],
+  "status": "PASS"
+}
