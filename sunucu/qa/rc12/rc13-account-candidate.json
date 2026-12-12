@@ -1,10 +1,18 @@
 {
-  "base": "ffcc4f3",
+  "base": "0994046d329baa2f7fc1700b9155242adbe82290",
   "version": "3.60.325",
-  "status": "Astra QA only",
+  "status": "RC1.3 final source aligned, Google verification pending",
   "package_sha256": "f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5",
   "referee_sha256": "054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36",
   "account_checks": 25,
   "real_google_verified": false,
-  "release_approved": false
+  "release_approved": false,
+  "qa_source_base": "ffcc4f3",
+  "server_source_equivalent": "7d3f131",
+  "online_base": "6be25e5bbb3471ef68896626e134787d7fda77de",
+  "battle_log": "rc13-host-match.log",
+  "historical_rc12_logs": [
+    "four.log",
+    "host-match.log"
+  ]
 }
