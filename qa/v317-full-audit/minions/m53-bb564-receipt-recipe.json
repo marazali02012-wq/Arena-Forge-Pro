@@ -1,0 +1,45 @@
+{
+  "base_sha256": "bb5644046840fb34c8e6b80e56da323f2a600efae54ccd616020b8229d93eef9",
+  "base_bytes": 116057809,
+  "candidate_bytes": 116058262,
+  "candidate_sha256": "8bd868e1816ac304b9d5c2406c5f766fc69ca1f95127a3414569bd47e12dbafb",
+  "context_bytes": 48,
+  "edits": [
+    {
+      "offset": 91554527,
+      "before_context_sha256": "2dacaa24722c840e75b18b687ceb001b362a5bc32a4a3db9104cf4a286339433",
+      "after_context_sha256": "d2574b8fad24221bb87aab41daae553006e6c997895fb8de30cded48f662f198",
+      "insert": "const afM53PostImpactOwners=new WeakMap();\n"
+    },
+    {
+      "offset": 91555018,
+      "before_context_sha256": "32cd0039c4ea45e1bdc4abd84b35b871c4433d5bbfaae001f8c07093a9025438",
+      "after_context_sha256": "e7eca4bbd7b4b6ea1908ddceee53dcbd31839556b14237fd69664a42a410496e",
+      "insert": "  const m53Owner=f.card==='afn_kiragi_dokuyucusu'&&name==='fx_storm_bind'?afM53PostImpactOwners.get(f):null;\n  if(m53Owner&&(!units.includes(m53Owner.target)||m53Owner.target.hp<=0||m53Owner.target.lane!==f.lane||m53Owner.target._af264RootUntil!==m53Owner.until||m53Owner.until<=elapsed))return;\n"
+    },
+    {
+      "offset": 91555028,
+      "before_context_sha256": "836b81ebd45e2ec8a5079bdf837922277ec447414c1bbb601450888e758d190f",
+      "after_context_sha256": "fb99d7e3919ce2607147669ed478285e2f9ba303490938a3c989a8443b05934d",
+      "insert": "m53Owner?m53Owner.target:"
+    },
+    {
+      "offset": 91852109,
+      "before_context_sha256": "655565e8a7a989ef19f92e07f9a093a69c2a91f331e9572d833068c388310e21",
+      "after_context_sha256": "ae7101d517cdaf4698044459235ab914f3bbb523aa362927dad2fe007de235ea",
+      "insert": "const m53Fx="
+    },
+    {
+      "offset": 91852166,
+      "before_context_sha256": "8fa8f9f2dbd468156a73acf7486eb6ca4af537ce22e28426f985ad78a9635b29",
+      "after_context_sha256": "c9af9c5788d61036dcb0142173e7f04c0af78df4ef63e68fd38a3cd8d15448f5",
+      "insert": "if(m53Fx)afM53PostImpactOwners.set(m53Fx,{target:t,until:t._af264RootUntil});"
+    }
+  ],
+  "verification": {
+    "tested_applicator_commit": "c27ccdf4a2232da7f24f2db60c28d577416a5490",
+    "apply": "Use the published applicator's patch(raw, recipe, revert=False) function with this companion dictionary; its direct CLI targets f37c.",
+    "rollback": "Pass revert=True for the pinned candidate; verified byte-identical to bb564.",
+    "scope": "Authenticated unpruned bb564 + M53 only. All bytes outside the five insertions match. No M43 stacking, unpruned runtime or Canvas acceptance, or integration."
+  }
+}
