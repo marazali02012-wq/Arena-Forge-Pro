@@ -1,0 +1,51 @@
+const test=require('node:test'),assert=require('node:assert/strict'),{once}=require('node:events');
+const http=require('node:http'),fs=require('node:fs'),os=require('node:os'),path=require('node:path');
+const {spawn}=require('node:child_process'),{WebSocket}=require('ws');
+const delay=ms=>new Promise(r=>setTimeout(r,ms));
+test('real Render entry point, local auth fixture, 4 seats, referee tick, authenticated rejoin and bot transition',{timeout:85000},async t=>{
+ const dir=fs.mkdtempSync(path.join(os.tmpdir(),'afp-host-'));
+ const src=process.env.RENDER_SRC;
+ require('../stage-server.cjs')(src,dir+'/server');
+ const auth=http.createServer((req,res)=>{
+   const user=req.headers.authorization?.split(' ').pop();
+   res.setHeader('content-type','application/json');
+   res.end(JSON.stringify(req.url==='/auth/v1/user'?{id:user,is_anonymous:false}:[]));
+ });
+ auth.listen(0,'127.0.0.1');await once(auth,'listening');
+ const port=23000+Math.floor(Math.random()*9999);
+ const child=spawn(process.execPath,[dir+'/server/server.js'],{stdio:['ignore','pipe','inherit'],env:{
+   ...process.env,NODE_PATH:src+'/node_modules:'+process.env.NODE_PATH,PORT:port,
+   SUPABASE_URL:'http://127.0.0.1:'+auth.address().port,SUPABASE_SECRET_KEY:'local-only-test-secret',SUPABASE_PUBLISHABLE_KEY:'test',
+   AFP_FOUR_DB:dir+'/journal.db',AFP_LOCAL_QA:'1',CHROMIUM:'/usr/bin/chromium'}});
+ const sockets=[];
+ t.after(()=>{sockets.forEach(s=>s.terminate());child.kill();auth.close();fs.rmSync(dir,{recursive:true,force:true})});
+ child.stdout.on('data',()=>{});
+ async function until(fn,limit=20000){
+   const end=Date.now()+limit;
+   while(!fn()){assert.equal(child.exitCode,null);if(Date.now()>end)throw Error('timeout '+fn);await delay(50)}
+ }
+ let ready=false;child.stdout.on('data',d=>{if(String(d).includes('listening'))ready=true});
+ await until(()=>ready);
+ const connect=async(i,matchId)=>{
+   const ws=new WebSocket('ws://127.0.0.1:'+port+'/ws');sockets.push(ws);
+   ws.on('message',buf=>{
+     const m=JSON.parse(buf);
+     if(m.type==='server_error')throw Error(m.code);
+     if(m.type==='lobby'&&!m.roster.players[m.seat-1].ready)ws.send(JSON.stringify({type:'ready',matchId:m.matchId}));
+     ws.m=m;
+   });
+   await once(ws,'open');
+   ws.send(JSON.stringify({modeId:'colossus',partySize:4,type:matchId?'rejoin':'hello',matchId,protocolVersion:1,buildId:'v3.60.26',clientVersionCode:316,accessToken:'test-account-'+i}));
+   return ws;
+ };
+ for(let i=1;i<=4;i++){const s=await connect(i);await until(()=>s.m)}
+ await until(()=>sockets.every(s=>s.m?.state?.snapshot.elapsed>0));
+ assert.deepEqual(sockets.map(s=>s.m.seat),[1,2,3,4]);
+ const third=sockets[2],id=third.m.matchId;
+ third.close();await until(()=>!sockets[0].m.roster.players[2].connected);
+ const returned=await connect(3,id);await until(()=>returned.m?.state);assert.equal(returned.m.seat,3);
+ returned.close();await until(()=>sockets[0].m.state.snapshot.units.length>0,45000);
+ // Seat 1 receives a pre-mirrored board. Seat 4 sees canonical team B.
+ await until(()=>sockets[3].m.state.snapshot.units.some(u=>u.team==='enemy'));
+ assert(sockets[0].m.state.snapshot.units.some(u=>u.team==='ally'));
+});

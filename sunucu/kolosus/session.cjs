@@ -44,7 +44,7 @@ function createSession(matchId, engine, journal) {
         if(msg?.matchId!==matchId)return;
         if(!started && msg.type==='ready'){
           if(room.ready(id,generation).phase==='started'){
-            engine.start(room.snapshot().players);
+            await engine.start(room.snapshot().players);
             started=true;
           }
           publish();
@@ -65,6 +65,6 @@ function createSession(matchId, engine, journal) {
     publish();
     return entry;
   }
-  return {attach,refresh,idle:()=>chain};
+  return {attach,refresh,idle:()=>chain,step(fn){chain=chain.then(async()=>{if(started&&!result){await fn(room.snapshot());refresh()}});return chain}};
 }
 module.exports={createSession};
