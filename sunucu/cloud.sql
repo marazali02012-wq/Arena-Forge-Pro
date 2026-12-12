@@ -1,6 +1,6 @@
 -- Apply together with revision-aware clients. Requires player_profiles.user_id unique.
 BEGIN;
-ALTER TABLE public.player_profiles ADD COLUMN save_revision bigint NOT NULL DEFAULT 1;
+ALTER TABLE public.player_profiles ADD COLUMN server_managed boolean NOT NULL DEFAULT false, ADD COLUMN save_revision bigint NOT NULL DEFAULT 1;
 CREATE FUNCTION public.afp_bump_save_revision() RETURNS trigger
 LANGUAGE plpgsql SET search_path=pg_catalog AS $$
 BEGIN
@@ -27,6 +27,16 @@ BEGIN
    VALUES(uid,left(p_row->>'nickname',40),(p_row->>'level')::int,(p_row->>'coins')::int,p_row->'save_data',now())
    ON CONFLICT(user_id) DO NOTHING RETURNING save_revision INTO rev;
  ELSE
+   -- Enrollment requires a trusted import. Never promote a client upload.
+   -- Lock before comparing so concurrent payouts cannot be overwritten.
+   PERFORM 1 FROM public.player_profiles WHERE user_id=uid AND save_revision=p_expected FOR UPDATE;
+   IF FOUND AND EXISTS (
+     SELECT FROM public.player_profiles WHERE user_id=uid AND server_managed AND (
+       coins IS DISTINCT FROM (p_row->>'coins')::int OR level IS DISTINCT FROM (p_row->>'level')::int OR
+       (save_data - ARRAY['preparedDeckTypes','equippedByHero','settings','nickname']) IS DISTINCT FROM
+       ((p_row->'save_data') - ARRAY['preparedDeckTypes','equippedByHero','settings','nickname'])
+     )
+   ) THEN RAISE EXCEPTION 'server_progression_required'; END IF;
    UPDATE public.player_profiles SET nickname=left(p_row->>'nickname',40),
      level=(p_row->>'level')::int,coins=(p_row->>'coins')::int,save_data=p_row->'save_data'
    WHERE user_id=uid AND save_revision=p_expected AND level<=(p_row->>'level')::int
