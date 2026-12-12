@@ -21,7 +21,7 @@ const four = process.env.AFP_FOUR_HTML ? require('./kolosus/gateway.cjs').gatewa
     }`);
  before('  if (joiningUsers.has(user.id))', "  if(four?.has(user.id))throw Error('account_already_in_queue_or_match');");
  before('      if (Buffer.byteLength(raw) > MAX_MESSAGE_BYTES)',"      if(ws.fourSeat)return;");
- before('      ok: true, service:',"      colossusFourSeat:Boolean(four),");
+ before('      ok: true, service:',"      colossusFourSeat:Boolean(four),colossusCapacity:four?.status(),");
  before('    if (state.final) room.finalSnapshotSeq = clientSeq;',`
     if(state.final){
       const hp=x=>Array.isArray(x)&&x.length===3&&x.every(n=>Number.isFinite(n)&&n>=0);

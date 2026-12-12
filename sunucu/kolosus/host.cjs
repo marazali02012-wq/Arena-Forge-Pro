@@ -31,16 +31,22 @@ function factory(env,admin){
    res.setHeader('Content-Type','text/html; charset=utf-8');res.end(html);
  });
  server.listen(0,'127.0.0.1');server.unref();
- let count=0;
+ let count=0,blocked=0;
  function createMatch(id,users,release,saved){
    if(count>=max)throw Error('referee_capacity');
    count++;
    const seed=saved?.seed??crypto.randomInt(1,2147483647),sockets=new Set(),offline=new Map();
-   let browser,page,cache,task,closed=false,busy=false,lastBot=0;
+   let durable=Boolean(saved),browser,page,cache,task,closed=false,busy=false,lastBot=0;
    const expire=setTimeout(()=>stop(1011),60000);
    function stop(code){
      if(closed)return;
-     closed=true;clearTimeout(expire);clearInterval(task);release();count--;
+     closed=true;clearTimeout(expire);clearInterval(task);
+     // Keep the four accounts reserved until an unresolved journal can be
+     // recovered. Releasing them would allow two matches for one account.
+     if(durable){
+       blocked++;
+       console.error('[colossus] durable room requires recovery',id);
+     }else{release();count--}
      for(const ws of sockets)ws.close(code);
      if(browser)void browser.close().catch(()=>{});
    }
@@ -95,7 +101,8 @@ function factory(env,admin){
          },seed);
          await page.goto('http://127.0.0.1:'+server.address().port+'/');
          await page.evaluate(([id,seed,profiles])=>{window.referee=afpFourSeat(true,id,seed,profiles);referee.start()},[id,seed,profiles]);
-         if(!saved)log.begin(id,{users,profiles,seed});
+         if(closed)throw Error('room closed');
+         if(!saved){log.begin(id,{users,profiles,seed});durable=true}
          if(saved?.events.length){
            for(const event of saved.events)await update(...JSON.parse(event.input),event.digest);
          }else await update(0);
@@ -107,7 +114,7 @@ function factory(env,admin){
        catch(e){stop(1011);throw e}
      },
      viewFor:i=>cache.views[i-1],verdict:()=>cache.stats.verdict
-   },{commit(...args){journal.commit(...args);log.clean()}});
+   },{commit(...args){journal.commit(...args);durable=false;log.clean()}});
    if(saved)session.restore(users,saved.events).catch(e=>{
      console.error('[colossus] recovery failed',id,e.message);stop(1011);
    });
@@ -119,6 +126,7 @@ function factory(env,admin){
    }};
  };
  createMatch.saved=savedRooms;
+ createMatch.status=()=>({capacity:max,reserved:count,blocked});
  return createMatch;
 }
 module.exports={factory};
