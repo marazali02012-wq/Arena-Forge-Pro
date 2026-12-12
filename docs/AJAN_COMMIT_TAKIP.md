@@ -1328,3 +1328,6 @@ a706d72 — c0f1cee üzerinde 4 Chromium istemcisi, hızlandırılmamış yerel 
 - Etkilenen testler: P0 20/20, hesap QA 25/25, dokuz mod 18/18 (farklar değişmedi), 60 sn kalabalık 28,4 FPS / p50 14,8 ms / RSS ≤1,23 GB, bekleme 0, derinlik 0.
 - Drive: https://drive.google.com/drive/folders/1nTVUAKGwpQX6Ax0Lyq_ebdcfqdRK_xxg (geri okuma eşleşti). Taslak 50bd17e8 AAB yüklenmemeli.
 - **Yayın onayı yok:** gerçek Google hesabıyla giriş testi Astra'dan teslim edilmedi; fiziksel cihaz, imza ve Play açık.
+
+### 2026-12-12 — Astra RC1.3 R1.2 / astra/rc13-0994046d-acceptance
+1d7d062 — 0994046d sunucu ağacı 7d3f131 ile aynı. Yerel 325 istemci f1fa8c40 ve hakem 05426619 manifestle eşleşti. 324 kayıtları arşivlendi. Google kullanıcı dönüşü yok, tarayıcı açılamadı. Bulut ve yeniden giriş açık. Özel Drive 1egEN-DmKW-5MFZS4nAkRaQ6wvH9mZrHH
