@@ -99,7 +99,11 @@ begin
   if uid is null then raise exception 'oturum yok' using errcode = '28000'; end if;
   insert into public.afp_player_trophies(user_id) values (uid) on conflict (user_id) do nothing;
   select * into r from public.afp_player_trophies where user_id = uid for update;
-  if not r.seeded then
+  -- A delayed first login must not replace a settled balance, including zero after a loss.
+  if not r.seeded and (r.trophies <> 0 or r.wins+r.losses+r.draws > 0 or
+     exists (select 1 from public.afp_trophy_ledger where user_id=uid)) then
+    update public.afp_player_trophies set seeded=true where user_id=uid returning * into r;
+  elsif not r.seeded then
     update public.afp_player_trophies
        set trophies = least(greatest(coalesce(p_claimed,0),0), cap), seeded = true, updated_at = now()
      where user_id = uid returning * into r;
