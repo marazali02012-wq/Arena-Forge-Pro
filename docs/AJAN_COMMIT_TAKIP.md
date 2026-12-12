@@ -34,7 +34,7 @@
 | M14 | Samuray | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M15 | Ork Savaşçı | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M16 | İskelet Savaşçı | 2 | TEST BEKLİYOR | [1bfeedd](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1bfeedd3d643d2c2515cbd8feacdea5358e94693): dokuz P0 ayrı izole Canvas yedeği eş; WebGL/tam savaş ayrı. |
-| M17 | İskelet Kalkanlı | 2 | TEST BEKLİYOR | [b937374](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b937374810eebd70f349dcf6d33ab765bba2884d): canlı aday, eski mezar korunuyor; önceki yenilgi ve emilim RED, gerçek savaş açık. |
+| M17 | İskelet Kalkanlı | 2 | TEST BEKLİYOR | [3d6d4dd](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3d6d4ddb83feb016f71d9c49cff30e9ee96e012d): ayrı adayda 9 üye; yoğun efekt örtüşüyor, kabul yok. |
 | M18 | Buz Şövalyesi | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M19 | Buz Muhafızı | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M20 | Alev Bekçisi | 2 | TEST BEKLİYOR | Önceki kontrollü dünya sabit efekt kanıtı; doğal test açık. |
@@ -54,7 +54,7 @@
 | M34 | Mühendis Nişancı | 4 | REDDEDİLDİ (önceki aday) | Önceki efektin ince çizgiye dönüştüğü aday görsel RED. |
 | M35 | Savaş Mühendisi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M36 | Alev Silahçısı | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M37 | El Arabalı Topçu | 4 | TEST BEKLİYOR | [788ec92](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/788ec92957836f6e5301f6dc9e42f5ad0932fda1): gerçek özel hasar var; eski yer çizimi çalışmadı, aday açık. |
+| M37 | El Arabalı Topçu | 4 | TEST BEKLİYOR | [4fad39d](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4fad39d0d98b70d6a118644d3dd19e0ed1e39f57): yalıtık aday yer efektini geri verdi, doğal aday sahnesi açık. |
 | M38 | Donuk Mızrakçı | 4 | TEST BEKLİYOR | A11; yanlış temas/atış izi ayrı. |
 | M39 | Büyücü | 4 | TEST BEKLİYOR | [2b672af](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2b672afbf7219b6ad81f0e44bd02f1d9c9ca99c7): 740/800 gerçek temas var; ikinci darbenin ayrı efekti kanıtlanmadı. |
 | M40 | Mavi Büyücü | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -79,6 +79,12 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M37 · gerçek yalıtılmış Canvas farkı, TEST BEKLİYOR.** 2026-12-12T07:11:07Z · Ajan 4 [4fad39d](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4fad39d0d98b70d6a118644d3dd19e0ed1e39f57) `qa/v317-full-audit/integration-phase28/m37-stock-native/PAINTER-DETACHED-AB.md`. Exact bb564 → `9e2be5da6cf5d95153d388dbc7adbaad1adf41a627d2daef4d11c5deb3312b38`, +88 B, exact ters. Yalıtık gerçek Chromium Canvas 12/12 740/800×2 takım×3 koridor, 0→3704–3709 piksel; 24/24 diğer kart/generic bolt RGBA eş, normal çizici byte-eş. Önceki gerçek teması kontrollü geometriyle çizdi, tam sahne okunurluğu ve aday doğal maç açık. Özel Drive 79040 B SHA `106d1c3a1b584871e247c2a41205c5758f0fe74219f585159b75809ee7d253aa` yalnız sahip, CRC yerel. Ortak oyun değişmedi.
+
+**Birleşik M43 · yazılımsal WebGL koruması GEÇTİ.** 2026-12-12T07:10:13Z · Ajan 5 [78c0cfc](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/78c0cfcdebf9cd79602f5a06e6351a5d9eb5b00e) `qa/v317-full-audit/phase28-m43-recipient/WEBGL-LOSS-COMBINED-REGRESSION.md`. Exact 9ae3938 + tersine çevrilen QA izleyici, yazılımsal SwiftShader 21/21 her boyutta; gerçek context kaybı ilk karede üç iskelet Canvas, A06 sürekli, toparlanınca GL pikselleri döndü. Cihaz/default başlangıç/doğal maç/FPS değil. Özel Drive 8973672 B SHA `5d0e4d6cec75647b7d69ef601a9826ad2fa7d12961a57e177011f3f0986db11a` yalnız sahip, yerel CRC. Ortak/canlı/Play aynı.
+
+**M17/A14 · ayrı upstream test, TEST BEKLİYOR.** [1ae34a7](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1ae34a7de7668a14b74568261956742c4cb8380e) 2026-12-12T06:58:09Z `qa/v317-full-audit/integration-phase28/a14/CANVAS-COMBAT-QA-2026-12-12.md` exact 1340f572 kontrollü 353 mekanik adım, gerçek normal, Kemik Duvarı, hasar ve eski mezar. [3d6d4dd](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3d6d4ddb83feb016f71d9c49cff30e9ee96e012d) 2026-12-12T07:02:40Z `qa/v317-full-audit/integration-phase28/a14/NATURAL-MATCH-QA-2026-12-12.md` aynı exact 740 yerel BOT doğal sonuç, hazırlanmış 12 kart/el ve gerçek programlı komut, 39,6 sn kayıp, bir A14 ile gerçek 3+3+3 oluşum. Yoğun altın efekt örtüşüyor, 8,5/10 verilmedi; rakip, WebGL, Astra birleşimi açık. Özel Drive metaları 25406815 B `f011e258704414bff226f9b10ec2e2917640e96d11a03034442fa5db88fe7ab3` / 5641368 B `2afc5838ca19de05730b7d224675ab6115c6fbd590441e97df0ff27338853ed3` sahip erişimi eş, ZIP açılmadı. Dot yeniden çizmedi. Ortak ve canlı değişmedi.
 
 **M37 · gerçek özel hasar var, eski yer çizicisi çalışmadı; TEST BEKLİYOR.** 2026-12-12T07:08:25Z · Ajan 4 [788ec92](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/788ec92957836f6e5301f6dc9e42f5ad0932fda1) `dot/phase28-m31-m40-visual`, `qa/v317-full-audit/integration-phase28/m37-stock-native/SEFER101-800-IMPACT.md`. Exact bb564 800 çevrimdışı Sefer101 (önceden seçilen test aşaması), 56,4475 sn doğal zafer, 12/7 geçerli kart, 0 hata. Dost M37 komut20/5 enerji, normal 33 HP, 16 uçuş/33 iniş çizimi. Özel temasta 39+37 HP, burst85 37 istek/0 yer çizicisi, bolt82 33/0 ayrı ve korunacak; gerçek kompozit karede toz/yazı var, ayrı yer patlaması seçilmiyor. Tüm özel animasyonun yokluğu değil. Özel Drive 6774301 B CRC ve yalnız sahip SHA-256 `95a77747d52cb933a4d3937030b7c430d5c7dbf31996823b17be4974464b2d6f` eş. M37’ye özgü aday hazırlanıyor; oyun/ortak yok.
 
