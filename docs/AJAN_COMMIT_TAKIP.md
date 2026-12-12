@@ -1154,3 +1154,9 @@ Kupa Yolu 800×360 QA kanıt ZIP'i: 310.576 B; özel Drive kopyası SHA-256 `cf2
 - HTML 15/15 ve AAB 11/11 parça hash eşleşti; birleşik HTML/AAB ve hakem SHA-256 eşleşti, AAB ZIP CRC ve gömülü HTML doğrulandı. Bundletool, gerçek Android ve canlı doğrulama yapılmadı.
 - 740/800 tarayıcı denemesi yönetici politikası nedeniyle engellendi; gerçek savaş, dört istemci, dokuz mod ve görsel kabul açık. Üretim/Play değişmedi.
 - Özel Drive yedeği: https://drive.google.com/file/d/1P7bhzyzmEDJvn5o_qM0xhpYKdTvjDjPx/view (ZIP SHA-256 `2c8a0e0e723dbb2d4d0196eb471463a5b2c01b13867f7a43e45342d73c26745f`).
+
+
+### 2026-12-12 — ChatGPT bağımsız RC1.2 Kolosus makbuz kuyruğu
+- QA dalı `qa/phase28-cross-agent-collection-20261212`, yama [dc34fc1](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/dc34fc15b13347dfcc27f133b1275994fbe6db47), test [add1391](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/add1391598c2f2cb88dbff2c9905fea2de0e1c1e), teslim [0dc72fa](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0dc72fab0a8944ac880359bf99f1b61cb95faafc).
+- 32 başarısız eski makbuz daha sonraki sonuçları bloke edebiliyor; bekleyen toplamı hatalı. Sınırlı çevrim ve gerçek toplam sayımı: orijinal blob 4d0fc4bcf2a9a96fcde9b0238d578252f7486e2d, aday d9b571b6463a5dbf8f17a8ebe60358aa62091955. Gerçek geçici SQLite + simüle RPC; önce 2/5, sonra 5/5; mevcut test ile 6/6. Exact geri dönüş ve tekrar uygulama geçti.
+- Özel Drive yedeği: https://drive.google.com/file/d/1qpgATyhoHzPJS8Rv7wHXKqQSa81k6K4j/view SHA-256 `3092fc6be98f00dd6513c9d91cdfcdefdc0a6e02ee82ae7e2aa41cdf6151079f`; yeniden indirme birebir. RC entegrasyonu, tam P0 ve gerçek istemci/canlı Supabase testi BEKLİYOR. Üretim ve Play değişmedi.
