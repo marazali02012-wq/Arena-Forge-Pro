@@ -22,9 +22,20 @@ const four = process.env.AFP_FOUR_HTML ? require('./kolosus/gateway.cjs').gatewa
  before('  if (joiningUsers.has(user.id))', "  if(four?.has(user.id))throw Error('account_already_in_queue_or_match');");
  before('      if (Buffer.byteLength(raw) > MAX_MESSAGE_BYTES)',"      if(ws.fourSeat)return;");
  before('      ok: true, service:',"      colossusFourSeat:Boolean(four),");
+ before('    if (state.final) room.finalSnapshotSeq = clientSeq;',`
+    if(state.final){
+      const hp=x=>Array.isArray(x)&&x.length===3&&x.every(n=>Number.isFinite(n)&&n>=0);
+      if(!hp(state.allyPortalHp)||!hp(state.enemyPortalHp)||!Number.isFinite(state.elapsed))throw Error('invalid_terminal_snapshot');
+      room.terminal=state.final;
+    }`);
+ before("  const r = String(reason || '');",`  const problem=require('./ranked.cjs').checkTerminal(room,winnerSeat,reason);
+  if(problem)return problem;`);
+ before("  if (error || !data || data.ok !== true) {",`  if(data?.ok===true&&!require('./ranked.cjs').validReceipt(data,winnerId,loserId,isDraw))
+    return {ok:false,reason:'invalid_trophy_receipt'};`);
  if(fs.existsSync(dest))throw Error('new directory required');
  fs.mkdirSync(dest);
  for(const f of fs.readdirSync(src))if(/\.(js|cjs|json)$/.test(f)&&f!=='server.js')fs.copyFileSync(path.join(src,f),path.join(dest,f));
+ fs.copyFileSync(path.join(__dirname,'ranked.cjs'),path.join(dest,'ranked.cjs'));
  fs.cpSync(path.join(__dirname,'kolosus'),path.join(dest,'kolosus'),{recursive:true});
  fs.writeFileSync(path.join(dest,'server.js'),s);
 }
