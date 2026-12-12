@@ -2,7 +2,7 @@
 const fs=require('node:fs'),crypto=require('node:crypto'),http=require('node:http');
 const {createSession}=require('./session.cjs');
 const {openJournal}=require('./receipt.cjs');
-const PIN='5f9a36b43a3c6e973724239b2df64597505e96863e8f0a096cebb22eb2a7dee6';
+const PIN='096c68912e04c5d7eda73f8532f030cee5dc5860bd7247df75cd273eaa3e9fb8';
 function factory(env,admin){
  const html=fs.readFileSync(env.AFP_FOUR_HTML);
  if(crypto.createHash('sha256').update(html).digest('hex')!==PIN)throw Error('wrong referee build');

@@ -6,7 +6,7 @@ source, project, code, *verify = sys.argv[1:]
 root=Path(project)
 assert code.isdecimal() and 316<int(code)<=2100000000
 raw=Path(source).read_bytes()
-assert sha256(raw).hexdigest()=='5f9a36b43a3c6e973724239b2df64597505e96863e8f0a096cebb22eb2a7dee6'
+assert sha256(raw).hexdigest()=='096c68912e04c5d7eda73f8532f030cee5dc5860bd7247df75cd273eaa3e9fb8'
 for marker in (b'<meta name="afp-build" content="v3.60.316" />',b'<title>Arena Forge Pro v3.60.316</title>'):
     assert raw.count(marker)==1
     raw=raw.replace(marker,marker.replace(b'316',code.encode()))

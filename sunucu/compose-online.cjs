@@ -3,6 +3,7 @@ const hash=s=>crypto.createHash('sha256').update(s).digest('hex');
 function compose(s){
  assert.equal(hash(s),'345b71040e8859850ba5beacf18626a6066fb2fdb05974b0d9683eb3571b9393');
  const edit=(a,b)=>{assert.equal(s.split(a).length,2,a);s=s.replace(a,()=>b)};
+ edit("const commander=api.commanderSnapshot();","const commander=api.commanderSnapshot();if(!referee&&commander)delete commander.userId; // template only, accounts are assigned by the authenticated server");
  const anchor='window.AFPModeNetworkV1=Object.freeze({';
  edit(anchor,fs.readFileSync(__dirname+'/kolosus/client.js','utf8')+'\n'+anchor);
  edit("if(partySize!==2)throw new Error('Bu sürümde", "if(partySize!==2&&!(partySize===4&&modeId==='colossus'))throw new Error('Bu sürümde");

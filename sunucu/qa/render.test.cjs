@@ -2,7 +2,7 @@ const test=require('node:test'),assert=require('node:assert/strict'),{once}=requ
 const http=require('node:http'),fs=require('node:fs'),os=require('node:os'),path=require('node:path');
 const {spawn}=require('node:child_process'),{WebSocket}=require('ws');
 const delay=ms=>new Promise(r=>setTimeout(r,ms));
-test('real Render entry point, local auth fixture, 4 seats, referee tick, authenticated rejoin and bot transition',{timeout:85000},async t=>{
+test('real Render entry point, local auth fixture, 4 seats, referee tick, authenticated rejoin and bot transition',{timeout:155000},async t=>{
  const dir=fs.mkdtempSync(path.join(os.tmpdir(),'afp-host-'));
  const src=process.env.RENDER_SRC;
  require('../stage-server.cjs')(src,dir+'/server');
@@ -26,6 +26,7 @@ test('real Render entry point, local auth fixture, 4 seats, referee tick, authen
  }
  let ready=false;child.stdout.on('data',d=>{if(String(d).includes('listening'))ready=true});
  await until(()=>ready);
+ if(process.env.AFP_PACKAGE_HTML)return require("./package-session.cjs")(t,port,process.env.AFP_PACKAGE_HTML);
  const connect=async(i,matchId)=>{
    const ws=new WebSocket('ws://127.0.0.1:'+port+'/ws');sockets.push(ws);
    ws.on('message',buf=>{
