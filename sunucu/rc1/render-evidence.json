@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-12",
+  "platform": "Render free Frankfurt",
+  "deployment": "dep-dceloe7f3r2c73d4j20g",
+  "service": "afp-rc1-relay-qa",
+  "server": "6be25e5bbb3471ef68896626e134787d7fda77de",
+  "harness": "bb6533db55b6ad822f6f1ae54a3cb4524bad8a1f",
+  "scope": "WebSocket matchmaking, battle setup and card relay only. No WAN, Chromium simulation, Google or database load.",
+  "firstRun": "150ms open-loop: 8 passed, 32 timed out, cause unresolved. First service suspended.",
+  "method": "20 batches per wave. Wait for delivery, then pause 300ms. Durations measured from batch start.",
+  "status": "passed",
+  "auth": "fixture",
+  "database": "fixture",
+  "transport": "loopback WebSocket",
+  "waves": [
+    {
+      "clients": 8,
+      "rooms": 4,
+      "received": 160,
+      "errors": 0,
+      "startP95ms": 386.36,
+      "batchP95ms": 1.86,
+      "batchP99ms": 2.14,
+      "rssMiB": 62,
+      "loopP99ms": 11.26
+    },
+    {
+      "clients": 32,
+      "rooms": 16,
+      "received": 640,
+      "errors": 0,
+      "startP95ms": 668.64,
+      "batchP95ms": 6.14,
+      "batchP99ms": 88.16,
+      "rssMiB": 65,
+      "loopP99ms": 12.99
+    },
+    {
+      "clients": 64,
+      "rooms": 32,
+      "received": 1280,
+      "errors": 0,
+      "startP95ms": 788.6,
+      "batchP95ms": 6.52,
+      "batchP99ms": 9.56,
+      "rssMiB": 67,
+      "loopP99ms": 13.5
+    }
+  ]
+}
