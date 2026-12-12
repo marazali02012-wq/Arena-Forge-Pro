@@ -9,9 +9,10 @@ function stage(src,dest){
    s=s.replace(anchor,()=>code+'\n'+anchor);
  }
  before('async function handleMessage(ws, message) {',`
+const nativeDuel=process.env.AFP_DUEL_HTML?require('./duel/host.cjs').factory(process.env,adminClient):null;
 const four = process.env.AFP_FOUR_HTML ? require('./kolosus/gateway.cjs').gateway({
  authClient,buildId:BUILD_ID,protocol:PROTOCOL_VERSION,ttl:QUEUE_TTL_MS,
- occupied:id=>joiningUsers.has(id)||[...waitingQueues.values()].some(q=>q.some(e=>e.user.id===id))||
+ occupied:id=>nativeDuel?.has(id)||joiningUsers.has(id)||[...waitingQueues.values()].some(q=>q.some(e=>e.user.id===id))||
  [...activeRooms.values()].some(r=>!['finished','aborted'].includes(r.status)&&r.clients.has(id)),
  createMatch:require('./kolosus/host.cjs').factory(process.env,adminClient)
 }) : null;`);
@@ -19,7 +20,12 @@ const four = process.env.AFP_FOUR_HTML ? require('./kolosus/gateway.cjs').gatewa
       if(!four)throw Error('colossus_unavailable');
       return four.join(ws,message);
     }`);
- before('  if (joiningUsers.has(user.id))', "  if(four?.has(user.id))throw Error('account_already_in_queue_or_match');");
+ before("  const recordId = await persistRoom(modeId, roomId, players);","  if(players[0].ws.nativeDuel)return nativeDuel.start(modeId,players);");
+ before("  if (!ws.userId) {","  if(ws.duelInput)return ws.duelInput(message);");
+ before('  if (joiningUsers.has(user.id))', `  ws.nativeDuel=hello.nativeDuel===1;
+  if(ws.nativeDuel&&(!nativeDuel||user.isGuest||partySize!==2))throw Error('native_duel_unavailable');`);
+ s=s.replace("const key = queueKey(modeId, partySize, hello.buildId);","const key = queueKey(modeId, partySize, hello.buildId)+(ws.nativeDuel?':native':'');");
+ before('  if (joiningUsers.has(user.id))', "  if(nativeDuel?.has(user.id)||four?.has(user.id))throw Error('account_already_in_queue_or_match');");
  before('      if (Buffer.byteLength(raw) > MAX_MESSAGE_BYTES)',"      if(ws.fourSeat)return;");
  before('      ok: true, service:',"      colossusFourSeat:Boolean(four),colossusCapacity:four?.status(),");
  before('    if (state.final) room.finalSnapshotSeq = clientSeq;',`
@@ -45,6 +51,7 @@ const four = process.env.AFP_FOUR_HTML ? require('./kolosus/gateway.cjs').gatewa
  lock.packages[''].engines=pkg.engines;
  for(const [file,data] of [['package.json',pkg],['package-lock.json',lock]])
    fs.writeFileSync(path.join(dest,file),JSON.stringify(data,null,2)+'\n');
+ fs.cpSync(path.join(__dirname,'duel'),path.join(dest,'duel'),{recursive:true});
  fs.copyFileSync(path.join(__dirname,'ranked.cjs'),path.join(dest,'ranked.cjs'));
  fs.cpSync(path.join(__dirname,'kolosus'),path.join(dest,'kolosus'),{recursive:true});
  fs.writeFileSync(path.join(dest,'server.js'),s);
