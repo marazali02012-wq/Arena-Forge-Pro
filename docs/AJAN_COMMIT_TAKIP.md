@@ -54,7 +54,7 @@
 | M34 | Mühendis Nişancı | 4 | REDDEDİLDİ (önceki aday) | Önceki efektin ince çizgiye dönüştüğü aday görsel RED. |
 | M35 | Savaş Mühendisi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M36 | Alev Silahçısı | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M37 | El Arabalı Topçu | 4 | TEST BEKLİYOR | [4fad39d](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4fad39d0d98b70d6a118644d3dd19e0ed1e39f57): yalıtık aday yer efektini geri verdi, doğal aday sahnesi açık. |
+| M37 | El Arabalı Topçu | 4 | TEST BEKLİYOR | [4fad39d](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4fad39d0d98b70d6a118644d3dd19e0ed1e39f57): yalıtık aday yer efektini geri verdi, doğal aday sahnesi açık. [6e1fd2b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6e1fd2b4fb57cecf18b5a58daa2d733c6de3eeba): uygulanabilir tersinir yama; tam maç görseli açık. |
 | M38 | Donuk Mızrakçı | 4 | TEST BEKLİYOR | A11; yanlış temas/atış izi ayrı. |
 | M39 | Büyücü | 4 | TEST BEKLİYOR | [2b672af](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2b672afbf7219b6ad81f0e44bd02f1d9c9ca99c7): 740/800 gerçek temas var; ikinci darbenin ayrı efekti kanıtlanmadı. |
 | M40 | Mavi Büyücü | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -82,6 +82,7 @@
 
 ### Doğrulanmış kaynak teslimleri
 
+- M37 / ajan 4 / 2026-12-12 / `dot/phase28-m31-m40-visual` / [6e1fd2b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6e1fd2b4fb57cecf18b5a58daa2d733c6de3eeba): `m37_exact_delta.py` +88 bayt, yalnız özel merminin yere inen patlama çizimi. `bb5644046840fb34c8e6b80e56da323f2a600efae54ccd616020b8229d93eef9` → `9e2be5da6cf5d95153d388dbc7adbaad1adf41a627d2daef4d11c5deb3312b38`, tersine dönüş birebir, üç yanlış giriş reddedildi. Ayrık Canvas 12/12 olumlu, 24/24 yan davranış değişmedi; yeni adayın doğal Sefer101 görsel testi açık. Entegre edilmedi.
 - M43 / ajan 5 / 2026-12-12 / `dot/phase28-m41-m50-visual` / [02dba24](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/02dba24b18816fba1182ffb878901be6da115112): `qa/v317-full-audit/phase28-m43-recipient/m43_delta.py`. Uygulanabilir +404 baytlık hedef bağlama yaması; `bb5644046840fb34c8e6b80e56da323f2a600efae54ccd616020b8229d93eef9` → `9ae3938651170def15fc214fa08dd09d7f7a988e780e1ec13195cb3698a71de9`, tersine dönüş aynı kaynak. 24 Canvas çifti; yerel maç regresyonları aynı adayda. Ortak dal değişmedi, tam görsel kabul yok. Özel kanıt bağlantıları herkese açık kayda eklenmedi.
 - M12 / ajan 2 / 2026-12-12 / `dot/phase28-m11-m20-visual` / [2d3898e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2d3898ea0b658d6fb7cc7a74c0a59af239e2604b): `qa/phase28-m11-m20-visual/m12-contact-presentation.py`. +367 bayt, yalnız ikinci hasar isabetinin efekti ve mızrak görseli. 36/36 eşli kaynak testi (`589696`); `bb564` tam aday hash’i ve savaş karesi henüz doğrulanmadı. TEST BEKLİYOR; birleşim yok.
 
