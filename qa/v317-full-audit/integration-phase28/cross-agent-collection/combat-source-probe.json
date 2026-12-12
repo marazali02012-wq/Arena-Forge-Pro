@@ -1,0 +1,31 @@
+{
+  "hash": "40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e",
+  "catalogCards": 59,
+  "ordinaryMeleeCards": 37,
+  "widths": [
+    740,
+    800
+  ],
+  "height": 360,
+  "count": 24216,
+  "groups": {
+    "ordinary melee approach": {
+      "pass": 16428,
+      "fail": 0
+    },
+    "friendly spacing without bypass": {
+      "pass": 708,
+      "fail": 0
+    },
+    "special target guard": {
+      "pass": 6372,
+      "fail": 0
+    },
+    "basic attack windup target switch": {
+      "pass": 708,
+      "fail": 0
+    }
+  },
+  "failures": [],
+  "scope": "isolated source functions; stationary target, controlled fixtures, no browser, animation, full battle, network or FPS"
+}
