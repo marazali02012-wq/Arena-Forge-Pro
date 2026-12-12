@@ -12,6 +12,8 @@
 
 ### 12 Aralık 2026 · Nihai RC1.3 / 325 minyon devri
 
+- **M38 Donuk Mızrakçı · TEST BEKLİYOR (gerçek savaş).** Nihai 325 `f1fa8c40…`, izole aday `1f5d511545d0da079f0fbb63c6f6f394e704c4e44614920bd02924c3a69fe954`, geri alma birebir. Gerçek #32 atlası ile 132 kontrollü Skia karşılaştırmasında 60 sahte efekt kalktı, 24 yalnız ikinci hedef isabeti doğru anda çizildi, 48 birincil isabet korundu. İlk dar kadraj testinde eski efekt kadraj dışıydı; düzeltilen kadraj test değişikliğidir. Tam maç değil. Yalnız sahip erişimli yama/kanıt 17.370 bayt, SHA-256 `51710fcc470f993ffd9fc723c5c3dd88508c60302f93e086f52266c00c438a79`.
+
 - **M32 ve M39 · TEST BEKLİYOR (gerçek savaş).** Nihai 325 `f1fa8c40…`. İzole gerçek Skia çizimi: M32 72 karşılaştırma (12 doğru hedef halkası, 60 olumsuz durumda çizim yok). M39 168 karşılaştırma (96 isabette geçerli işaret, 72 isabetsiz durumda çizim yok); aday `1f20c054b46f1dac1a53adce3e491e01c4c5009a34c6766017f97d1284702b20`, geri alma birebir. Yalnız sahip erişimli tarif/kanıt arşivi 20.355 bayt, SHA-256 `1592f93e14950471cb876c97eb9db831ff2657a2f80cd4ee9355979cbaf136ad`. Tam maç ve resmî entegrasyon yok.
 
 - **M10 Kızıl Düellocu · TEST BEKLİYOR (gerçek savaş).** Nihai 325 `f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5`, izole aday `c8435e7fc6e5a9a0b32679ce8d48123edf45cfbe4b0f828d78a34271f6dc8ac3`; geri alma birebir. Gerçek efekt atlası ve izole Node Skia Canvas ile 740/800, iki takım ve üç koridor: 120 karşılaştırma, 72 sahte efekt kalktı, 48 geçerli isabet bit düzeyinde aynı kaldı. Doğal maç/fiziksel test değil. Ayrı kaynak tarifi ve sonuç yalnız sahip erişimli Drive’da; ZIP 15.486 bayt, SHA-256 `c92d64754da29866d5f0523fd4c5d23cb378f1e5fc6cfa41fbb1f2a9bbdc9471`.
