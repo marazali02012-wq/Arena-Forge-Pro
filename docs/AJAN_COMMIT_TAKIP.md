@@ -58,7 +58,7 @@
 | M40 | Mavi Büyücü | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M41 | Ateş Büyücüsü | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M42 | Gece Büyücüsü | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M43 | Işık Şifacısı | 5 | TEST BEKLİYOR | [3b77372](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3b77372928f6e9cde51224aacf9d7848bd7417e7): 144 sentetik vaka; yeni gerçek savaş açık. |
+| M43 | Işık Şifacısı | 5 | TEST BEKLİYOR | [a7b2801](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a7b2801d18fcd905bcfc99fcaf75b840c3bef218): 800 gerçek maçta yanlış dost konumu; aday maçı açık. |
 | M44 | Nekromancı | 5 | TEST BEKLİYOR | Önceki kontrollü makbuz adayı; doğal görsel kabul ayrı. |
 | M45 | Ruh Çağırıcı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M46 | Zehirci | 5 | TEST BEKLİYOR | [66df9a6](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/66df9a6253199fce5ba3624431f19ac6af39b072): 216 sentetik vaka, gerçek şişe isabeti açık. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M43 Işık Şifacısı · stokta gerçek yanlış dost konumu, TEST BEKLİYOR.** 2026-12-12T06:31:55Z · Ajan 5 [a7b2801](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a7b2801d18fcd905bcfc99fcaf75b840c3bef218) `dot/phase28-m41-m50-visual`, `qa/v317-full-audit/phase28-m43-recipient/NATIVE-SEFER21-800.md`. Exact bb564 800×360 Sefer21 doğal 69,063 sn zafer, 18 gerçek kart/10 BOT, 0 hata. UID22 51→68,46 HP; frame4 ışığı UID16 koordinatına 3,52 CSS px uzaklıkla çizildi. Rakip yanlış bağlanma görülmedi; görüntü küçük kırpım, aynı kare tam savaş resmi/A-B değil. Aday 9ae3938 henüz koşmadı, ortak oyuna alınmadı. Özel Drive 577962 B, CRC ve sahibiyle sınırlı SHA-256 `816402b67d1d13f09db99d1e72a37c9d01f340cfa77695666bf82dec3687d601` eş.
 
 **M01 mevcut iskelet denemesi RED, QA.** 2026-12-12T06:31:00Z · Ajan 1 [f977e6e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/f977e6e2e42d861d0e43b2b476d09bcb1e7715ab) `dot/phase28-m01-m10-visual`, `qa/v317-full-audit/p28-m01-m10-visual/M01-WIND-RIG-FEASIBILITY.md`. Exact bb564 kayıtlı poz ve yerel stok mesh; gerçek ayak bandı, kılıç/kalkan tutuşu sabit. Hafif daraltma çevrimdışı karşılaştırmada yalnız 1,38/1,75 yüzde puan, bazı zırh üçgenlerinde yarıdan fazla sıkışma; güçlü aday üçgenleri ters çeviriyor. Kalıcı poz veya savaş onayı yok. Ölçülü W2 kılavuzu ayrı ve yerel, Drive/ortak oyun değişmedi.
 
