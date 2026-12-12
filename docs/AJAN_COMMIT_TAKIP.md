@@ -58,7 +58,7 @@
 | M40 | Mavi Büyücü | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M41 | Ateş Büyücüsü | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M42 | Gece Büyücüsü | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M43 | Işık Şifacısı | 5 | TEST BEKLİYOR | [e5ecbaa](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e5ecbaa658adeedcc881fba896cadb2b8168c138): 800 gerçek aday maçında doğru alıcı; 740/diğer yön/koridorlar açık. |
+| M43 | Işık Şifacısı | 5 | TEST BEKLİYOR | [04c70fe](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/04c70fe9cd3b4bd363fe3fa3259b2650125ccaba): 740 dostta doğru alıcı; yakın rakip vakası 740’ta oluşmadı. |
 | M44 | Nekromancı | 5 | TEST BEKLİYOR | Önceki kontrollü makbuz adayı; doğal görsel kabul ayrı. |
 | M45 | Ruh Çağırıcı | 5 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M46 | Zehirci | 5 | TEST BEKLİYOR | [66df9a6](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/66df9a6253199fce5ba3624431f19ac6af39b072): 216 sentetik vaka, gerçek şişe isabeti açık. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M43 · 740 dost orta gerçek maç kısmi, TEST BEKLİYOR.** 2026-12-12T06:41:05Z · Ajan 5 [04c70fe](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/04c70fe9cd3b4bd363fe3fa3259b2650125ccaba) `dot/phase28-m41-m50-visual`, `qa/v317-full-audit/phase28-m43-recipient/NATIVE-SEFER21-740-ALLY.md`. Exact `9ae3938651170def15fc214fa08dd09d7f7a988e780e1ec13195cb3698a71de9`, 740 Sefer21 doğal 51,666 sn kayıp, 13 geçerli komut/7 BOT, iki oyuncu M43 kartı, 0 hata. Üç gerçek iyileşme (40→50,08; 12→16,14; 12→31,8) ve 46/46/45 çizim; ölçülen frame4 doğru merkez/ölçek. Eski hatayı tetikleyen yakın rakip gözlenmedi; 800'ün olumlu rakip vakası ayrı. Özel Drive 353236 B, CRC ve sahibiyle sınırlı SHA-256 `0cd609c135071ee6c579dbed01fbbb318172c5cf2f5c08ca4dc569dd440c56bd` eş. Ortak sürüm/oyun değişmedi; nihai kabul ve kuyruk yok.
 
 **M53 · 800 doğal oyuncu tarafı, TEST BEKLİYOR.** 2026-12-12T06:39:49Z · Ajan 6 [3c33e8f](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3c33e8f67e15d716aa76274d52e4c520c565d534) `dot/phase28-m51-m59-visual`, `qa/v317-full-audit/minions/M53-800-OWNED-NATIVE-QA.md`. Exact f37c, 135 yerel QA mührüyle 9 normal mağaza onayı ve kayıt, gerçek kredi harcanmadı. Yasal 12 kartlık deste, tek M53 sürükleme, 37,348 sn Sefer1 doğal zafer (8 oyuncu/5 BOT, 0 hata). Üç gerçek kök, 8 halka merkezi aynı; 0 yanlış komşu. İki geç yedek çizimde merkez eş, ölçek 8,1648 px küçük: ayrı gözlem, kusur kararı değil. Kontrollü yanlış komşu vakasını çürütmez; diğer senaryolar/testler açık. Özel Drive 1432840 B, CRC ve sahibiyle sınırlı SHA-256 `44afb15baa0992706a768009920139da103777db1ef28fa062490a0ff93279fb` eş. Yama/ortak oyun yok.
 
