@@ -1,0 +1,44 @@
+[
+  {
+    "script": "original.sh",
+    "scenario": "none",
+    "exit": 0,
+    "expected": 0
+  },
+  {
+    "script": "original.sh",
+    "scenario": "first",
+    "exit": 0,
+    "expected": 0
+  },
+  {
+    "script": "original.sh",
+    "scenario": "native",
+    "exit": 0,
+    "expected": 0
+  },
+  {
+    "script": "p0-tests.sh",
+    "scenario": "none",
+    "exit": 0,
+    "expected": 0
+  },
+  {
+    "script": "p0-tests.sh",
+    "scenario": "first",
+    "exit": 1,
+    "expected": 1
+  },
+  {
+    "script": "p0-tests.sh",
+    "scenario": "native",
+    "exit": 1,
+    "expected": 1
+  },
+  {
+    "script": "p0-tests.sh",
+    "scenario": "missing_c5",
+    "exit": 1,
+    "expected": "nonzero"
+  }
+]
