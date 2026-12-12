@@ -77,3 +77,18 @@ Android SDK platform 36 + build-tools 36.0.0, Gradle 8.13 / AGP 8.13.2, JDK 21: 
 `validate` geçti, imzasız, paket com.arenaforgepro.game, min/target 24/36. Bu kuru deneme depodaki eski genel HTML ile yapıldı.
 Play'deki son sürüm kodu kayıtlarda yok (Astra: "bilinmiyor"; yerel aday 321). RC için **322** önerilir; yüklemeden önce
 Play Console'daki son kod kullanıcı tarafından doğrulanmalı ve AAB kullanıcının yükleme anahtarıyla imzalanmalıdır.
+
+## Açık birleştirme notları (gerçek HTML ile yapılacak)
+
+- M53 (`m53-bb564-receipt-recipe.json`, 374c41f) ile M43 aynı hedef-bağlama çizim bölgesine dokunuyor; Dot ortak aday yapmadı.
+  Kurucu ikincisini `conflict` olarak raporlayacak; iki sahip kimliğini tek koşullu zincirde koruyan birleşik düzenleme yazılacak.
+- C3: A15'teki ek `af320Order` tüketicileri (af316DepthCuts, Solo Kolosus komşu M01/boss takası, GL flush) gerçek kodda denetlenecek;
+  v310'da tek tüketici `af320PrepareHudOffsets` ve o kendi kalıcı önceliğiyle sıralıyor.
+- C1 savaş fırsatını değiştirir: hakem HTML'i aynı kurucudan çıktığı için istemci/hakem eşliği korunur; çevrim içi 4 koltuk testi
+  (`kolosus/native.test.cjs`) RC HTML ile koşulacak.
+
+## Kullanıcıdan gereken (yalnız biri yeterli)
+
+1. Drive'da şu dosyaların paylaşımını geçici olarak "bağlantıya sahip olan herkes görüntüleyebilir" yapmak:
+   `Arena_Faz28_Dokuz_P0_Part_01.zip`, `_Part_02.zip`, `_Part_03.zip`, `A15_V2_Yer_Sarsintisi_QA.zip`; **veya**
+2. Bu dosyaları (ya da QA ajanının yerel A15 HTML'ini, 6ec31c85…) 10 MB altı ham parçalara bölüp (`ad.part01`, `ad.part02`…) Drive'a koymak.
