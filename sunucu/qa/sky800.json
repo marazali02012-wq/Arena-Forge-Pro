@@ -1,0 +1,96 @@
+{
+  "sha256": "345b71040e8859850ba5beacf18626a6066fb2fdb05974b0d9683eb3571b9393",
+  "kind": "local Chromium solo Sky Islands natural mode result",
+  "width": 800,
+  "seconds": 35.63,
+  "drags": 8,
+  "before": {
+    "level": 1,
+    "highest": 0,
+    "skyHistory": [],
+    "credits": 250,
+    "cups": 0,
+    "battles": 0,
+    "tokens": 0,
+    "wins": 0,
+    "losses": 0,
+    "draws": 0,
+    "receipts": []
+  },
+  "after": {
+    "level": 2,
+    "highest": 1,
+    "skyHistory": [
+      {
+        "level": 1,
+        "result": "win"
+      }
+    ],
+    "credits": 515,
+    "cups": 0,
+    "battles": 1,
+    "tokens": 2,
+    "wins": 1,
+    "losses": 0,
+    "draws": 0,
+    "receipts": [
+      {
+        "stage": 1,
+        "result": "win",
+        "tokens": 2
+      }
+    ]
+  },
+  "errors": [],
+  "reopened": [
+    {
+      "level": 2,
+      "highest": 1,
+      "skyHistory": [
+        {
+          "level": 1,
+          "result": "win"
+        }
+      ],
+      "credits": 515,
+      "cups": 0,
+      "battles": 1,
+      "tokens": 2,
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "receipts": [
+        {
+          "stage": 1,
+          "result": "win",
+          "tokens": 2
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "highest": 1,
+      "skyHistory": [
+        {
+          "level": 1,
+          "result": "win"
+        }
+      ],
+      "credits": 515,
+      "cups": 0,
+      "battles": 1,
+      "tokens": 2,
+      "wins": 1,
+      "losses": 0,
+      "draws": 0,
+      "receipts": [
+        {
+          "stage": 1,
+          "result": "win",
+          "tokens": 2
+        }
+      ]
+    }
+  ],
+  "status": "PASS"
+}
