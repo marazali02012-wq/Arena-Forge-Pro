@@ -54,7 +54,7 @@
 | M34 | Mühendis Nişancı | 4 | REDDEDİLDİ (önceki aday) | Önceki efektin ince çizgiye dönüştüğü aday görsel RED. |
 | M35 | Savaş Mühendisi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M36 | Alev Silahçısı | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M37 | El Arabalı Topçu | 4 | TEST BEKLİYOR | [ca71b4b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ca71b4bf65c3011c7007f6edba7b51779e65a030): gerçek eldeydi, 4 enerjiye kadar hazır olmadı; iniş ölçülmedi. |
+| M37 | El Arabalı Topçu | 4 | TEST BEKLİYOR | [b197639](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b197639196cd7a523e3264de9dceed0abe7ab437): 5 enerji ve yürüyüş gerçek; normal atış/özel iniş açık. |
 | M38 | Donuk Mızrakçı | 4 | TEST BEKLİYOR | A11; yanlış temas/atış izi ayrı. |
 | M39 | Büyücü | 4 | TEST BEKLİYOR | [2b672af](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2b672afbf7219b6ad81f0e44bd02f1d9c9ca99c7): 740/800 gerçek temas var; ikinci darbenin ayrı efekti kanıtlanmadı. |
 | M40 | Mavi Büyücü | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -79,6 +79,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M37 R3 · 5 enerji, gerçek kart ve yürüyüş doğrulandı; TEST BEKLİYOR.** 2026-12-12T06:59:11Z · Ajan 4 [b197639](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b197639196cd7a523e3264de9dceed0abe7ab437) `dot/phase28-m31-m40-visual`, `qa/v317-full-audit/integration-phase28/m37-stock-native/NATIVE-740-R3-COST-PLAY.md`. Exact bb564 740 Arena BOT, gerçek kart tablosu/etkin maliyet/ARIA 5; 37,534 sn doğal 5 ve hazır, 37,7675 gerçek drag komut15, maliyet 5, çekiş 7→8. Orta koridor gerçek M37, 149 gövde çizimi, x .38381→.50957, doğal zafer 40,3506 sn, 0 hata. Sahaya çıktıktan sonra yalnız 2,5831 sn; normal top/özel iniş/etki ölçülmedi. Özel Drive 3278883 B CRC ve sahibiyle sınırlı SHA-256 `c1ed204baec28b3244134e3ac0ad73625e06ca49883f9e1c683b0871fd84c5ab` eş. Oyun/ortak dal değişmedi.
 
 **M43 birleşik aday · M43 dışı Arena 800 regresyonu GEÇTİ, yayın kabulü değil.** 2026-12-12T06:57:21Z · Ajan 5 [0ec5916](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0ec591663b9c8b6465a2c209aaa95df446f58d8a) `dot/phase28-m41-m50-visual`, `qa/v317-full-audit/phase28-m43-recipient/ARENA-800-COMBINED-REGRESSION.md`. Exact `9ae3938651170def15fc214fa08dd09d7f7a988e780e1ec13195cb3698a71de9` üç HTTP yüklemesi SHA eş; geri dönüş bb564. Yerel doğal BOT 14,996 sn kuyruk, gerçek Orman Okçusu, 40,781 sn portal mağlubiyeti, −10 alt sınır 0, +40 kredi bir kez, maç/ödül iki soğuk açılışta tek, 0 hata. 82 gözlemde M43 gövde/özel yok. Fiziksel, canlı, diğer modlar ve ortak dal ayrı. Özel Drive 1929016 B CRC ve sahibiyle sınırlı SHA-256 `6e8b79b8ffe8fd8e7cff728f866ed947ab7b4285ec5aa4986aeb1858cd9c2b87` eş.
 
