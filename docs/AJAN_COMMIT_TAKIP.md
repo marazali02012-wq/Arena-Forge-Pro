@@ -69,7 +69,7 @@
 | M51 | Kar Fenercisi | 6 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M52 | Kapı Ustası | 6 | TEST BEKLİYOR | A12; farklı sürümlerde onarım/soğuk yedek/kalkan ayrı kanıt. |
 | M53 | Kırağı Dokuyucusu | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 6/6 yanlış halka alıcısı, gerçek maç açık. |
-| M54 | Kırık Kuklacı | 6 | TEST BEKLİYOR | A09; eski tek maç ipi, tam ortak aday kapsamı açık. |
+| M54 | Kırık Kuklacı | 6 | TEST BEKLİYOR | [56ff5db](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/56ff5db1a050ada2f76e39038844e9abf04ede64): tarihsel kaynakta 42 hatalı çizim önlendi; güncel savaş açık. |
 | M55 | Kırık Saat Efendisi | 6 | TEST BEKLİYOR | A10; hedef sırası test edilmeli. |
 | M56 | Mantar Davulcusu | 6 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M57 | Sedef Pervane | 6 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M54 Kırık Kuklacı · TEST BEKLİYOR, yalnız QA.** 2026-12-12T06:25:35Z Ajan 6 [56ff5db](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/56ff5db1a050ada2f76e39038844e9abf04ede64) `dot/phase28-m51-m59-visual`, `qa/v317-full-audit/integration-phase28/m51-m59/M54-CORD-SOURCE-QA.md`. Exact tarihsel 3a0e kontrollü kaynak, yutulan hedefin eski ipi bir kare kalıyor. 60 çift vakada mekanik eş; aktif çiziciye özel uygunlukla 42 geçersiz çizim görülmedi, altı geçerli son hareket/bitiriş korundu. Sonlanan işaret ayrı tutuldu. Güncel ortak/HTML yaması, gerçek maç veya Drive yok; entegrasyon yok.
 
 **M01 W1 REDDEDİLDİ · yalnız QA.** 2026-12-12T06:24:40Z Ajan 1 [0a9c3d5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0a9c3d5de190844549c5f4c850d399094022f007) `dot/phase28-m01-m10-visual`, `qa/v317-full-audit/p28-m01-m10-visual/M01-W1-REJECTED.md`. Yeni tek PNG taslağı eski gerçek bb564 rasterlerine ölçekte ve ayak başlangıcında bindirildi; çevrimdışı kıyasta örtüşme 740 %55,7→59,8, 800 %74,3→84,5; taban açıklığı yaklaşık %70 geniş, tutuş eş değil. Taslak ve önceki atlaslar korundu; yeni oyun HTML, doğal maç, Drive veya üretim değişikliği yok.
 
