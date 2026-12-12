@@ -45,7 +45,7 @@
 | M27 | Kristal Golem | 3 | TEST BEKLİYOR | Önce zaman dolması / kalkan kırılması görsel ayrımı. |
 | M28 | Lav Golemi | 3 | TEST BEKLİYOR | Kontrollü sahte lav kaldırma adayı; birleşik maç açık. |
 | M29 | Kök Titanı | 3 | TEST BEKLİYOR | A02; takipçi görünümü ile yerel sonuç ayrı. |
-| M30 | Ateş Elementali | 3 | TEST BEKLİYOR | [1fe48b3](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1fe48b3cea79d095524ccfc3969e152584535266): V2 gerçek maçta A06 oynanmadı; ilk aday RED korunuyor. |
+| M30 | Ateş Elementali | 3 | TEST BEKLİYOR | [71cc594](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/71cc5949aca6973c699064ae41b74467b43db15d): yerde alev görünür, üç gerçek temas; darbe kalabalıkta silik. |
 | M31 | Buz Elementali | 4 | TEST BEKLİYOR | A07; eski görsel ve kontrollü hit alıcı kanıtları ayrı adaylarda. |
 | M32 | Keşifçi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M33 | Arbaletçi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M30 V2 · gerçek temas ve yerde alev, görsel TEST BEKLİYOR.** 2026-12-12T06:43:13Z · Ajan 3 [71cc594](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/71cc5949aca6973c699064ae41b74467b43db15d) `dot/phase28-m21-m30-visual`, `qa/v317-full-audit/phase28-m21-m30/STATE.md`. Exact `04e20277eb2e6f196c80c1ecf958479ab07e1bf309362f7fbeedcc3c228c72cb`, inverse bb564, doğal 740×360 Sefer23 alt koridor 65,172 sn kayıp, 17 oyuncu/10 BOT, 0 hata. İki gerçek özel saldırı, üç gerçek hedef −16'şar HP, iki ayrı ilerleyen iz ve 3 doğru konumlu darbe çizimi. Eski yüksek perde yok; kalabalık/portal önünde darbe işareti görsel olarak ayrışmıyor. 800 ve diğer yön/koridorlar açık. Özel Drive 10499094 B, CRC ve sahibiyle sınırlı SHA-256 `0160823e10eae057b3f565e81d1670520c32759019a5e9471a429316b3c876ac` eş. Ortak oyun/entegrasyon değişmedi.
 
 **M43 · 740 dost orta gerçek maç kısmi, TEST BEKLİYOR.** 2026-12-12T06:41:05Z · Ajan 5 [04c70fe](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/04c70fe9cd3b4bd363fe3fa3259b2650125ccaba) `dot/phase28-m41-m50-visual`, `qa/v317-full-audit/phase28-m43-recipient/NATIVE-SEFER21-740-ALLY.md`. Exact `9ae3938651170def15fc214fa08dd09d7f7a988e780e1ec13195cb3698a71de9`, 740 Sefer21 doğal 51,666 sn kayıp, 13 geçerli komut/7 BOT, iki oyuncu M43 kartı, 0 hata. Üç gerçek iyileşme (40→50,08; 12→16,14; 12→31,8) ve 46/46/45 çizim; ölçülen frame4 doğru merkez/ölçek. Eski hatayı tetikleyen yakın rakip gözlenmedi; 800'ün olumlu rakip vakası ayrı. Özel Drive 353236 B, CRC ve sahibiyle sınırlı SHA-256 `0cd609c135071ee6c579dbed01fbbb318172c5cf2f5c08ca4dc569dd440c56bd` eş. Ortak sürüm/oyun değişmedi; nihai kabul ve kuyruk yok.
 
