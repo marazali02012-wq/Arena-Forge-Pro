@@ -30,6 +30,9 @@ BEGIN
  IF g.room_id IS NOT NULL AND NOT EXISTS (
    SELECT FROM public.afp_mode_matches m JOIN public.afp_mode_match_players s ON s.match_id=m.id
    WHERE m.server_room_id=g.room_id AND m.verified AND m.status='finished' AND s.user_id=uid
+   AND m.mode_id IN ('colossus','boss','tower','campaign','arena','sky','secret','flag','dark')
+   AND (m.result_json->>'kind' IS DISTINCT FROM 'four_seat' OR
+        (m.mode_id='colossus' AND m.result_json->'ranked'='true'::jsonb AND s.seat BETWEEN 1 AND 4))
    AND (p_source<>'team' OR (m.mode_id='colossus' AND m.result_json->>'kind'='four_seat'
      AND m.result_json->>'ranked'='true' AND s.seat BETWEEN 1 AND 4
      AND m.result_json->>'winner'=CASE WHEN s.seat<=2 THEN 'A' ELSE 'B' END))

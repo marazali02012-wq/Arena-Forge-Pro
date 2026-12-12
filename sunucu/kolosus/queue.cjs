@@ -4,6 +4,13 @@ const {randomUUID}=require('node:crypto');
 // The ordinary queue owns every other mode and party size.
 function createQueue(createMatch){
  const waiting=new Map(),active=new Map();
+ for(const saved of createMatch.saved||[]){
+   const {id,users}=saved;
+   if(users.length!==4||new Set(users).size!==4||users.some(uid=>active.has(uid)))throw Error('invalid saved roster');
+   const release=()=>{for(const uid of users)if(active.get(uid)?.id===id)active.delete(uid)};
+   const session=createMatch(id,users,release,saved);
+   for(const uid of users)active.set(uid,{id,session});
+ }
  function route(userId,socket,request){
    if(request.modeId!=='colossus'||request.partySize!==4)return false;
    if(typeof userId!=='string'||!userId.trim()||userId!==userId.trim()||userId.length>128){

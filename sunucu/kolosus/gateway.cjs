@@ -18,6 +18,6 @@ function gateway({authClient,buildId,protocol,occupied,createMatch,ttl=60000}){
    timer.unref();
    ws.once('close',()=>clearTimeout(timer));
  }
- return {join,has:queue.has};
+ return {join,has:queue.has,status:createMatch.status};
 }
 module.exports={gateway};

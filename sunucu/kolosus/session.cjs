@@ -65,6 +65,24 @@ function createSession(matchId, engine, journal) {
     publish();
     return entry;
   }
-  return {attach,refresh,idle:()=>chain,step(fn){chain=chain.then(async()=>{if(started&&!result){await fn(room.snapshot());refresh()}});return chain}};
+  function restore(users,events){
+    revision=Date.now();
+    for(const id of users){
+      const entry=room.join(id);
+      peers.set(id,{...entry,socket:{readyState:3}});
+      room.ready(id,entry.generation);
+    }
+    for(const [id,p] of peers)room.disconnect(id,p.generation);
+    for(const event of events){
+      const [,play]=JSON.parse(event.input);
+      if(play){
+        const id=users[play[0]-1];
+        sequences.set(id,(sequences.get(id)||0)+1);
+      }
+    }
+    chain=engine.start().then(()=>{started=true;refresh()});
+    return chain;
+  }
+  return {attach,refresh,restore,idle:()=>chain,step(fn){chain=chain.then(async()=>{if(started&&!result){await fn(room.snapshot());refresh()}});return chain}};
 }
 module.exports={createSession};

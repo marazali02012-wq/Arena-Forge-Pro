@@ -21,10 +21,11 @@ test('real Render entry point, local auth fixture, 4 seats, referee tick, authen
  });
  auth.listen(0,'127.0.0.1');await once(auth,'listening');
  const port=23000+Math.floor(Math.random()*9999);
- const child=spawn(process.execPath,[dir+'/server/server.js'],{stdio:['ignore','pipe','inherit'],env:{
+ const launch=()=>spawn(process.execPath,[dir+'/server/server.js'],{stdio:['ignore','pipe','inherit'],env:{
    ...process.env,NODE_PATH:src+'/node_modules:'+process.env.NODE_PATH,PORT:port,
    SUPABASE_URL:'http://127.0.0.1:'+auth.address().port,SUPABASE_SECRET_KEY:'local-only-test-secret',SUPABASE_PUBLISHABLE_KEY:'test',
    AFP_FOUR_DB:dir+'/journal.db',AFP_LOCAL_QA:'1',CHROMIUM:'/usr/bin/chromium'}});
+ let child=launch();
  const sockets=[];
  t.after(()=>{sockets.forEach(s=>s.terminate());child.kill();auth.close();fs.rmSync(dir,{recursive:true,force:true})});
  child.stdout.on('data',()=>{});
@@ -50,6 +51,8 @@ test('real Render entry point, local auth fixture, 4 seats, referee tick, authen
  for(let i=1;i<=4;i++){const s=await connect(i);await until(()=>s.m)}
  await until(()=>sockets.every(s=>s.m?.state?.snapshot.elapsed>0));
  assert.deepEqual(sockets.map(s=>s.m.seat),[1,2,3,4]);
+ const capacity=async()=> (await (await fetch('http://127.0.0.1:'+port+'/health')).json()).colossusCapacity;
+ assert.deepEqual(await capacity(),{capacity:1,reserved:1,blocked:0});
  const third=sockets[2],id=third.m.matchId;
  third.close();await until(()=>!sockets[0].m.roster.players[2].connected);
  const returned=await connect(3,id);await until(()=>returned.m?.state);assert.equal(returned.m.seat,3);
@@ -57,4 +60,24 @@ test('real Render entry point, local auth fixture, 4 seats, referee tick, authen
  // Seat 1 receives a pre-mirrored board. Seat 4 sees canonical team B.
  await until(()=>sockets[3].m.state.snapshot.units.some(u=>u.team==='enemy'));
  assert(sockets[0].m.state.snapshot.units.some(u=>u.team==='ally'));
+ // Simulate a persistent disk rejecting the next frame.
+ const db=new (require('node:sqlite').DatabaseSync)(dir+'/journal.db');
+ try{
+   db.exec("CREATE TRIGGER unavailable BEFORE INSERT ON room_inputs BEGIN SELECT raise(ABORT,'disk unavailable'); END;");
+   await until(()=>sockets[0].readyState===3);
+   assert.deepEqual(await capacity(),{capacity:1,reserved:1,blocked:1});
+   assert.equal(db.prepare('SELECT count(*) n FROM colossus_results').get().n,0);
+   assert.equal(db.prepare('SELECT count(*) n FROM running_rooms').get().n,1);
+   db.exec('DROP TRIGGER unavailable');
+ }finally{db.close()}
+ const oldTime=sockets[0].m.state.snapshot.elapsed;
+ const exited=once(child,'exit');child.kill();await exited;
+ ready=false;child=launch();
+ child.stdout.on('data',d=>{if(String(d).includes('listening'))ready=true});
+ await until(()=>ready);
+ const back=await connect(3,id);
+ await until(()=>back.m?.state?.snapshot.elapsed>oldTime,30000);
+ assert.equal(back.m.seat,3);
+ assert.equal(back.m.matchId,id);
+ assert.deepEqual(await capacity(),{capacity:1,reserved:1,blocked:0});
 });
