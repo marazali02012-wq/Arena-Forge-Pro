@@ -54,7 +54,7 @@
 | M34 | Mühendis Nişancı | 4 | REDDEDİLDİ (önceki aday) | Önceki efektin ince çizgiye dönüştüğü aday görsel RED. |
 | M35 | Savaş Mühendisi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M36 | Alev Silahçısı | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M37 | El Arabalı Topçu | 4 | TEST BEKLİYOR | [8e59cd7](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8e59cd7d480994b3fb70a7c736b1cdd19a7b9749): 740 maç tamam, kart oynanmadı; iniş efekti ölçülmedi. |
+| M37 | El Arabalı Topçu | 4 | TEST BEKLİYOR | [ca71b4b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ca71b4bf65c3011c7007f6edba7b51779e65a030): gerçek eldeydi, 4 enerjiye kadar hazır olmadı; iniş ölçülmedi. |
 | M38 | Donuk Mızrakçı | 4 | TEST BEKLİYOR | A11; yanlış temas/atış izi ayrı. |
 | M39 | Büyücü | 4 | TEST BEKLİYOR | [2b672af](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2b672afbf7219b6ad81f0e44bd02f1d9c9ca99c7): 740/800 gerçek temas var; ikinci darbenin ayrı efekti kanıtlanmadı. |
 | M40 | Mavi Büyücü | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -79,6 +79,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M37 R2 · kart gerçekten elde, oynanmadı; TEST BEKLİYOR.** 2026-12-12T06:55:05Z · Ajan 4 [ca71b4b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ca71b4bf65c3011c7007f6edba7b51779e65a030) `dot/phase28-m31-m40-visual`, `qa/v317-full-audit/integration-phase28/m37-stock-native/NATIVE-740-R2-HAND.md`. Exact bb564 740 Arena 40,2819 sn doğal zafer, 14,71 sn kuyruk, 8 başka geçerli kart, 0 hata. M37 17,9829 sn elde, 2 enerji; 39 okuma, 12 saniye tutma sonunda 4 ve hâlâ hazır değil. Canlı gösterilen gerçek maliyet ölçülmedi; sonraki test doğal uygunluk sınırını bekleyecek. İniş/özel efekt/kusur iddiası yok; yerel 311.507 B CRC kanıt, Drive yok. Oyun/ortak değişmedi.
 
 **M17/A14 İskelet Kalkanlı · ayrı upstream, TEST BEKLİYOR.** `qa/phase28-independent-integration`: [8ba434b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8ba434bd4216ff7df7fdbd203f87b69fde162939) 2026-12-12T06:40:11Z `qa/v317-full-audit/integration-phase28/a14/V1-ASSET-GATE-2026-12-12.md` 15 kesilmiş kaynak poz/18 oynatma karesi, varlık kapısı; 3083580 B, SHA-256 `483aa9dfb65c3844ac30133ac85c81e677049e751337da1efc05754ad4600683` meta ve sahip erişimi doğrulandı. [1a9a517](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1a9a5171b12fdaeec271003ca755aa5a3fb6f483) 2026-12-12T06:47:58Z `qa/v317-full-audit/integration-phase28/a14/V2-REACTION-2026-12-12.md` hasar 8/8 ve rijit yenilgi RED, üretime girmedi; 3210346 B, SHA-256 `0d1032479ec296622a3709a3c3ecf76092c0c9326e01dc1b4044ec0e8271f509` meta ve sahip erişimi doğrulandı. [b937374](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b937374810eebd70f349dcf6d33ab765bba2884d) 2026-12-12T06:52:18Z `qa/v317-full-audit/integration-phase28/a14/LIVE-ONLY-2026-12-12.md` exact ayrı A13 bcbaa3a7→`1340f5724130f0ef2b16fbc560511d09b66d23b9c21997e6f0fa5f45771de04d`, 90.299.075 B; 23 canlı kare, orijinal mezar/kalkan korunmuş; exact geri alma ve Node, gerçek maç/estetik/WebGL yok; 4257676 B, SHA-256 `01b81fa35c3641fa70b79214df3e35881b21c93a88221053f2557011fa85eb51` meta ve sahip erişimi doğrulandı. Özel paketler açılmadı. Dot yeni A14 çizimi üretmedi; ortak/Astra/canlı/Play aynı.
 
