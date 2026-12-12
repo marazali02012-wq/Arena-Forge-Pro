@@ -1,0 +1,96 @@
+'use strict';
+const fs=require('node:fs'),crypto=require('node:crypto'),http=require('node:http');
+const {createSession}=require('./session.cjs');
+const {openJournal}=require('./receipt.cjs');
+const PIN='3bfe19833296499819f5057551fcde50c48cc0dfc334bfd8da416dd43ebb16ea';
+function factory(env,admin){
+ const html=fs.readFileSync(env.AFP_FOUR_HTML);
+ if(crypto.createHash('sha256').update(html).digest('hex')!==PIN)throw Error('wrong referee build');
+ if(!env.AFP_FOUR_DB)throw Error('persistent referee database required');
+ const journal=openJournal(env.AFP_FOUR_DB);
+ let syncing=false;
+ async function sync(){
+   if(syncing)return;
+   syncing=true;
+   try{
+     const {pending}=await journal.deliver(admin);
+     if(pending)console.warn('[colossus] result sync pending',pending);
+   }catch{console.warn('[colossus] journal unavailable')}
+   finally{syncing=false}
+ }
+ setInterval(sync,15000).unref();void sync();
+ const {chromium}=require('playwright');
+ const server=http.createServer((req,res)=>{
+   if(req.url!=='/'){res.writeHead(404);res.end();return}
+   res.setHeader('Content-Type','text/html; charset=utf-8');res.end(html);
+ });
+ server.listen(0,'127.0.0.1');server.unref();
+ let count=0;
+ return function createMatch(id,users,release){
+   if(count>=Number(env.AFP_FOUR_MAX||1))throw Error('referee_capacity');
+   count++;
+   const seed=crypto.randomInt(1,2147483647),sockets=new Set(),offline=new Map();
+   let browser,page,cache,task,closed=false,busy=false,lastBot=0;
+   const expire=setTimeout(()=>stop(1011),60000);
+   function stop(code){
+     if(closed)return;
+     closed=true;clearTimeout(expire);clearInterval(task);release();count--;
+     for(const ws of sockets)ws.close(code);
+     if(browser)void browser.close().catch(()=>{});
+   }
+   async function update(steps,play,bots=[]){
+     cache=await page.evaluate(([steps,play,bots])=>{
+       const f=window.referee;
+       const accepted=play?f.play(...play):false;
+       for(const seat of bots){
+         const v=f.viewFor(seat),left=seat<=2;
+         for(const cardId of v.own.hand){
+           if(f.play(seat,{cardId,lane:Math.floor(v.snapshot.elapsed/3)%3,side:left?'ally':'enemy',x:left?.35:.65}))break;
+         }
+       }
+       return {accepted,stats:f.advance(steps),views:[1,2,3,4].map(i=>f.viewFor(i))};
+     },[steps,play,bots]);
+   }
+   async function frame(){
+     if(busy||closed)return;
+     busy=true;
+     try{
+       await session.step(async roster=>{
+         const now=Date.now(),bots=[];
+         for(const p of roster.players){
+           if(p.connected)offline.delete(p.seat);
+           else if(!offline.has(p.seat))offline.set(p.seat,now);
+           else if(now-offline.get(p.seat)>=25000&&now-lastBot>=3000)bots.push(p.seat);
+         }
+         if(bots.length)lastBot=now;
+         await update(1,null,bots);
+       });
+       if(cache.stats.verdict){clearInterval(task);void sync();setTimeout(()=>stop(1000),25000)}
+     }catch{stop(1011)}finally{busy=false}
+   }
+   const session=createSession(id,{
+     async start(){
+       try{
+         const profiles=await require('./profiles.cjs').loadProfiles(admin,users);
+         browser=await chromium.launch({executablePath:env.CHROMIUM,chromiumSandbox:env.AFP_LOCAL_QA!=='1',
+          args:['--disable-gpu','--proxy-server=127.0.0.1:9','--disable-dev-shm-usage']});
+         if(closed){await browser.close();throw Error('room closed')}
+         page=await browser.newPage({viewport:{width:740,height:360}});
+         await page.addInitScript(()=>localStorage.setItem('afpFtueOffV1','1'));
+         await page.goto('http://127.0.0.1:'+server.address().port+'/');
+         await page.evaluate(([id,seed,profiles])=>{window.referee=afpFourSeat(true,id,seed,profiles);referee.start()},[id,seed,profiles]);
+         await update(0);clearTimeout(expire);task=setInterval(frame,100);
+       }catch(e){stop(1011);throw e}
+     },
+     async play(i,cmd){await update(0,[i,cmd]);return cache.accepted},
+     viewFor:i=>cache.views[i-1],verdict:()=>cache.stats.verdict
+   },journal);
+   return {attach(uid,ws){
+     if(closed||!users.includes(uid))return {ok:false};
+     ws.fourMatched=true;sockets.add(ws);ws.once('close',()=>sockets.delete(ws));
+     ws.send(JSON.stringify({type:'match_found',matchId:id,seed,partySize:4,modeId:'colossus'}));
+     return session.attach(uid,ws);
+   }};
+ };
+}
+module.exports={factory};

@@ -1,0 +1,70 @@
+'use strict';
+const {createFourSeatRoom}=require('./room.cjs');
+const {teamCommand}=require('./team.cjs');
+
+// One match per instance. The authenticated router supplies identity and match.
+// Engine owns hand validation, combat, targeting, boss and final verdict.
+function createSession(matchId, engine, journal) {
+  const room=createFourSeatRoom(), peers=new Map(), sequences=new Map();
+  let chain=Promise.resolve();
+  let started=false, result=null, revision=0;
+  function publish(){
+    revision++;
+    const roster=room.snapshot();
+    for(const [id,{socket,seat,team}] of peers){
+      if(socket.readyState!==1) continue;
+      socket.send(JSON.stringify({type:result?'battle_result':started?'battle_state':'lobby',
+        matchId,revision,seat,team,roster,lastSeq:sequences.get(id)||0,
+        state:started?engine.viewFor(seat):null,result}));
+    }
+  }
+  function refresh(){
+    if(!started||result)return;
+    const verdict=engine.verdict();
+    if(verdict && ['A','B','draw'].includes(verdict.winner)){
+      journal.commit(matchId,[...peers.keys()],verdict.winner);
+      result=Object.freeze({matchId,winner:verdict.winner});
+    }
+    publish();
+  }
+  function attach(id,socket){
+    const old=peers.get(id);
+    const entry=old?room.reconnect(id,old.generation):room.join(id);
+    if(!entry.ok)return entry;
+    const {seat,team,generation}=entry;
+    peers.set(id,{socket,seat,team,generation});
+    socket.once('close',()=>{
+      if(room.disconnect(id,generation).ok)publish();
+    });
+    socket.on('message',raw=>{
+      chain=chain.then(async()=>{
+        if(result||raw.length>4096||!room.checkConnection(id,generation).ok)return;
+        let msg;
+        try{msg=JSON.parse(raw)}catch{return}
+        if(msg?.matchId!==matchId)return;
+        if(!started && msg.type==='ready'){
+          if(room.ready(id,generation).phase==='started'){
+            await engine.start(room.snapshot().players);
+            started=true;
+          }
+          publish();
+          return;
+        }
+        if(!started||msg.type!=='play'||msg.seq!==(sequences.get(id)||0)+1)return;
+        const {cardId,lane,x}=msg;
+        if(!Number.isInteger(lane)||lane<0||lane>2||!Number.isFinite(x)||x<0||x>1||
+           !(Number.isSafeInteger(cardId)||typeof cardId==='string'))return;
+        if(await engine.play(seat,teamCommand(team,{cardId,lane,x}))){
+          sequences.set(id,msg.seq);
+          refresh();
+        }else if(socket.readyState===1){
+          socket.send(JSON.stringify({type:'play_rejected',matchId,seq:msg.seq}));
+        }
+      }).catch(()=>socket.close(1011));
+    });
+    publish();
+    return entry;
+  }
+  return {attach,refresh,idle:()=>chain,step(fn){chain=chain.then(async()=>{if(started&&!result){await fn(room.snapshot());refresh()}});return chain}};
+}
+module.exports={createSession};

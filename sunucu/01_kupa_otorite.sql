@@ -99,7 +99,11 @@ begin
   if uid is null then raise exception 'oturum yok' using errcode = '28000'; end if;
   insert into public.afp_player_trophies(user_id) values (uid) on conflict (user_id) do nothing;
   select * into r from public.afp_player_trophies where user_id = uid for update;
-  if not r.seeded then
+  -- A delayed first login must not replace a settled balance, including zero after a loss.
+  if not r.seeded and (r.trophies <> 0 or r.wins+r.losses+r.draws > 0 or
+     exists (select 1 from public.afp_trophy_ledger where user_id=uid)) then
+    update public.afp_player_trophies set seeded=true where user_id=uid returning * into r;
+  elsif not r.seeded then
     update public.afp_player_trophies
        set trophies = least(greatest(coalesce(p_claimed,0),0), cap), seeded = true, updated_at = now()
      where user_id = uid returning * into r;
@@ -150,10 +154,10 @@ declare
   gain integer; loss integer; wgain integer; day_sum integer; pairs integer;
   w_after integer; l_after integer; prior jsonb;
 begin
-  if p_match_id is null or length(p_match_id) < 6 or p_winner is null or p_loser is null or p_winner = p_loser then
+  if p_draw is null or p_match_id is null or p_match_id ~ '(^[[:space:]]|[[:space:]]$|^seed:)' or length(p_match_id) < 6 or p_winner is null or p_loser is null or p_winner = p_loser then
     return jsonb_build_object('ok', false, 'reason', 'gecersiz_istek');
   end if;
-  -- Serialize all claims for the same match, even when player pairs differ.
+  -- Serialize all claims for the same match, even when player pairs differ (namespaced lock key).
   perform pg_advisory_xact_lock(hashtextextended('afp:trophy:match:' || p_match_id, 0));
   -- idempotent: aynı maç ikinci kez işlenmez
   select jsonb_build_object('ok', true, 'applied', false, 'duplicate', true,
@@ -162,8 +166,9 @@ begin
     into prior
     from public.afp_trophy_ledger w join public.afp_trophy_ledger l on l.match_id = w.match_id
    where w.match_id = p_match_id and w.user_id = p_winner and l.user_id = p_loser
-     and ((coalesce(p_draw,false) and w.outcome = 'draw' and l.outcome = 'draw')
-       or (not coalesce(p_draw,false) and w.outcome = 'win' and l.outcome = 'loss'));
+     and w.opponent_id = l.user_id and l.opponent_id = w.user_id
+     and w.outcome = case when p_draw then 'draw' else 'win' end
+     and l.outcome = case when p_draw then 'draw' else 'loss' end;
   if prior is not null then return prior; end if;
   if exists (select 1 from public.afp_trophy_ledger where match_id = p_match_id) then
     return jsonb_build_object('ok', false, 'reason', 'maç_taraflari_uyusmuyor');
@@ -173,8 +178,8 @@ begin
     return jsonb_build_object('ok', false, 'reason', 'sure_gecersiz');
   end if;
   -- satırları sabit sırayla kilitle (kilitlenme önleme)
+  insert into public.afp_player_trophies(user_id) values (least(p_winner,p_loser)), (greatest(p_winner,p_loser)) on conflict (user_id) do nothing;
   first_id := least(p_winner, p_loser); second_id := greatest(p_winner, p_loser);
-  insert into public.afp_player_trophies(user_id) values (first_id), (second_id) on conflict (user_id) do nothing;
   perform 1 from public.afp_player_trophies where user_id = first_id for update;
   perform 1 from public.afp_player_trophies where user_id = second_id for update;
   select * into wr from public.afp_player_trophies where user_id = p_winner;
