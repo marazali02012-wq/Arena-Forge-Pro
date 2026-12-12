@@ -1,0 +1,95 @@
+{
+  "stock": "bb5644046840fb34c8e6b80e56da323f2a600efae54ccd616020b8229d93eef9",
+  "candidate": "04e20277eb2e6f196c80c1ecf958479ab07e1bf309362f7fbeedcc3c228c72cb",
+  "changes": [
+    {
+      "col": 0,
+      "before": {
+        "size": 33,
+        "sha256": "18ac62a334cef83e5d0989864049de6d8548ec23df871863f4d57734299fc3bf"
+      },
+      "after": {
+        "size": 2306,
+        "sha256": "20d3a1289ba306eea41a2762c2d63e6fbf0920e77d6b3d2ec051211d97daa0f9"
+      },
+      "insertions": [
+        {
+          "offset": 0,
+          "authored": "/* M30 only: grounded trail on cast; small stock cinder impact only on real receipt. */\nconst afM30GroundContacts=[];\nfunction afM30GroundVisual(f,x,name,frame,h,alpha,flip,sx){\n  if(!Number.isFinite(x)||!Number.isInteger(f.lane)||f.lane<0||f.lane>2)return false;\n  const p=af285At(f.lane,x);\n  const top=f.lane>0?(p.y+af285At(f.lane-1,x).y)/2:0;\n  const bottom=f.lane<2?(p.y+af285At(f.lane+1,x).y)/2:H;\n  if(!(bottom>top))return false;\n  ctx.save();\n  try{\n    ctx.beginPath();ctx.rect(0,top,W,bottom-top);ctx.clip();\n    const drawH=Math.min(Math.max(9,p.px*h),Math.max(9,(bottom-top)*.61),32);\n    return af285FxFrame(name,frame,p.x,p.y,drawH,alpha,flip,sx);\n  }finally{ctx.restore();}\n}\nfunction afM30GroundTravel(f,p){\n  const dir=f.team==='ally'?1:f.team==='enemy'?-1:0;\n  if(f.card!=='af37_ates_elementali'||!dir||!Number.isFinite(f.x0)||!Number.isFinite(f.x1)||!(p>=0&&p<=1)||dir*(f.x1-f.x0)<=0)return;\n  const x0=Math.max(.015,Math.min(.985,f.x0)),x1=Math.max(.015,Math.min(.985,f.x1));\n  const q=af285Ease(Math.min(1,p*1.35)),x=x0+(x1-x0)*q;\n  const frame=2+Math.min(9,Math.floor(p*10));\n  const alpha=.84*Math.min(1,.3+p*8)*Math.min(1,(1-p)*3.2);\n  if(alpha>0)afM30GroundVisual(f,x,'fx_302_forge',frame,.81,alpha,dir<0,1.35);\n}\nfunction afM30GroundNote(u,v,b){\n  if(u.heroType!=='af37_ates_elementali'||u._afBattleGhost||v._afBattleGhost||!Number.isFinite(b.x)||b.lane!==u.lane||v.team===u.team)return;\n  const dot=v.dots?.burn;\n  const realHp=v.hp<b.hp, realShield=b.shield>0&&Math.max(0,v.absorb||0)<b.shield;\n  const realBurn=dot&&dot.source===u&&dot.key===u.heroType&&dot.until>elapsed&&(dot!==b.dot||dot.until>b.dotUntil);\n  if(!(realHp||realShield||realBurn))return;\n  if(afM30GroundContacts.length>=16)afM30GroundContacts.shift();\n  afM30GroundContacts.push({uid:v.uid,at:elapsed,lane:b.lane,x:b.x,team:u.team});\n}\nfunction afM30GroundDraw(){\n  for(let i=afM30GroundContacts.length-1;i>=0;i--){\n    const q=afM30GroundContacts[i],age=elapsed-q.at;\n    if(!(age>=0&&age<.28)){afM30GroundContacts.splice(i,1);continue;}\n    // A historical contact stays fixed to actual impact ground, not a nearby actor.\n    const p=age/.28,frame=2+Math.min(7,Math.floor(p*8));\n    afM30GroundVisual(q,q.x,'fx_earth_burst',frame,.66,.86*(1-p),q.team==='enemy',.90);\n  }\n}\n\n"
+        }
+      ]
+    },
+    {
+      "col": 0,
+      "before": {
+        "size": 116,
+        "sha256": "6777ccdc61edecdff43b4a68d5572fc11e89c721fa36f408eb6eee5886180393"
+      },
+      "after": {
+        "size": 295,
+        "sha256": "87005f73abf7e217428133d1e6327809b7574438ebfb602fb4b867814fec2d59"
+      },
+      "insertions": [
+        {
+          "offset": 28,
+          "authored": "\n      const dot=v.dots?.burn,b={hp:v.hp,shield:(v.absorbUntil||0)>elapsed?(v.absorb||0):0,dot,dotUntil:dot?.until||0,lane:v.lane,x:v.x};\n      "
+        },
+        {
+          "offset": 115,
+          "authored": "\n      afM30GroundNote(u,v,b);\n    "
+        }
+      ]
+    },
+    {
+      "col": 623,
+      "before": {
+        "size": 176,
+        "sha256": "54a97fca84963b0f503965c4623badc924ce83d66630a19631cedb61baefa2d6"
+      },
+      "after": {
+        "size": 211,
+        "sha256": "61e32a4bd186f0071eb55bb8abaa93b69d1e7154bbd5626e32a8a2fa85ac29fe"
+      },
+      "insertions": [
+        {
+          "offset": 174,
+          "authored": "k===\"flame_wall\"?afM30GroundTravel:"
+        }
+      ]
+    },
+    {
+      "col": 95,
+      "before": {
+        "size": 40,
+        "sha256": "dd495b0656cbe58ca6dd2aff78933942b7b5492a5cfdb2b85b4cff1142bbfdd6"
+      },
+      "after": {
+        "size": 56,
+        "sha256": "d92caa98303c885a5cc385a9c8d2342b0faf21be9979dc5552a1e37ba0e66209"
+      },
+      "insertions": [
+        {
+          "offset": 38,
+          "authored": ",afM30GroundDraw"
+        }
+      ]
+    },
+    {
+      "col": 0,
+      "before": {
+        "size": 43,
+        "sha256": "46c9de3f1f5f5617ed112e198e41de828e507a14786ca900b3e4f18f16e74cd5"
+      },
+      "after": {
+        "size": 75,
+        "sha256": "8e52eafcaa04c9fed960574ce258821f8388a4f244fa7c8736a76ef9173d35c5"
+      },
+      "insertions": [
+        {
+          "offset": 20,
+          "authored": "  afM30GroundContacts.length=0;\n"
+        }
+      ]
+    }
+  ]
+}
