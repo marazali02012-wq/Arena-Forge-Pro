@@ -19,6 +19,17 @@ P('C1', 'menzilde bekleme kilidi',
   "&&Math.abs(target.x-u.x)-meleeSlotGap*.98<=.003&&af378D(u,target)<=strikeRange+1e-6)blockedMeleePass=false;"
   "/*CLAUDE-C1*/if(blockedMeleePass&&af378D(u,target)<=strikeRange+1e-6&&((+u._afCrowdWait||0)>=.5||Math.abs(target.x-u.x)-meleeSlotGap*.98<=.003||u._afC1Rel===target)){blockedMeleePass=false;u._afC1Rel=target;}else if(!blockedMeleePass&&u._afC1Rel&&u._afC1Rel!==target)u._afC1Rel=null;")
 
+# C2 — Kalabalık savaşta isabet efektleri (özellikle altın heavy_impact: gövdenin 1,2 katı,
+# opak 'source-over'; punch_shock: altın halka, 'lighter') aynı göğüs noktasına üst üste
+# basılıp minyonları kapatıyordu. Efekt yine gerçek hasar olayında (dealt>0) doğar.
+# Aynı noktada (0,6 gövde) taze iki isabet efekti varsa yenisi atlanır; bir tane varsa
+# %62 saydamlık ve 0,85 boyutla çizilir (heavy_impact 1,2 yerine 1,0). Seyrek savaşta birebir aynı.
+P('C2', 'kalabalık isabet efekti yoğunluğu',
+  "emit(key,cx,cy,px*(key==='heavy_impact'?1.20:1),{minor:true,flip:u.x>target.x,alpha:.86});",
+  "/*CLAUDE-C2*/let c2n=0;for(const e of active)if(e.hitFx&&elapsed-e.start<e.duration*.7&&Math.abs(e.x-cx)<px*.6&&Math.abs(e.y-cy)<px*.6)c2n++;"
+  "if(c2n>=2)return;"
+  "emit(key,cx,cy,px*(key==='heavy_impact'?(c2n?1:1.20):1)*(c2n?.85:1),{minor:true,flip:u.x>target.x,alpha:.86*(c2n?.62:1),hitFx:true});")
+
 def main():
     a = sys.argv[1:]
     revert = '--revert' in a

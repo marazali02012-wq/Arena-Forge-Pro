@@ -29,3 +29,24 @@ aynı hedef için kilit tutulur (vur-dur titremesi olmaz). Menzil, hasar, periyo
 
 Normal can (seed 77, doğal maç sonu): JS/tick/draw hata 0; kalan kayıtlar yalnız portal kilidi.
 tick p95 6,1→5,5–6,4 ms, draw p95 değişim yok (ölçüm gürültüsü içinde). Fiziksel cihaz testi kullanıcıya ait.
+
+## C2 — Kalabalıkta minyonları kapatan altın isabet parlamaları
+
+**Kök neden:** `AFX.hit` her gerçek hasarda (`dealt>0`) hedefin göğüs noktasına gövde boyunda isabet sprite'ı basıyor.
+`heavy_impact` (altın yıldız + yer halkası) gövdenin 1,2 katı ve **opak** `source-over`; `punch_shock` altın halka `lighter`.
+Hedef başına 0,10 sn kapısı var ama farklı hedefler aynı noktada üst üste olduğundan kalabalıkta altın yığın oluşuyordu.
+
+**Düzeltme:** Aynı noktada (±0,6 gövde) taze (ömrünün <%70'i) iki isabet efekti varsa yenisi atlanır; bir tane varsa
+%62 saydamlık, 0,85 boyut (heavy_impact 1,2→1,0). Seyrek savaşta (çakışma yok) birebir eski görünüm. Hasar/olay bağlantısı aynı.
+Yeni efekt eklenmedi, reddedilen efekt geri gelmedi.
+
+Ölçüm (`ablate.js`: aynı karede AFX.draw açık/kapalı, saat/rasgele dondurulmuş; 36 birim, seed 5, ağır/kalkanlı roster, 740×360 @2x).
+Kıyas aynı savaş akışı için **C1 ↔ C1+C2**:
+
+| Sim sn | Gövde üzerinde AFX piksel farkı | Gövdeyi parlatan piksel |
+|---|---|---|
+| 6 | 8066 → 4419 | 4288 → 922 |
+| 9 | 7136 → 3899 | 3657 → 1294 |
+| 12 | 9249 → 6812 | 5149 → 3081 |
+
+Gürültü tabanı (aynı durumun art arda iki çizimi) 170–2550 px. Görsel: `evidence/C2-once-sonra-12s.png` (üst önce, alt sonra).
