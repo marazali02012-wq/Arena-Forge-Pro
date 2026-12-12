@@ -133,3 +133,6 @@ yeniden seçildiğinde (+1→−1 vb.) çizim y'si tek karede ~13 px atlıyordu.
 
 Kalan eşik üstü sayım büyük ölçüde yumuşatmanın kendi ilk adımları (30 Hz çizimde ≈6 px). JS/draw hata 0.
 Sınırlama: hareketin video ile kare kare insan denetimi bu oturumda yapılmadı; sayısal ölçümdür.
+Kare şeridi: `evidence/C5-yuva-degisimi-kare-seridi.png` (üst C3, alt C5; yuva tarafı değişen ilk birimden sonraki 9 çizim).
+RNG ayrışması nedeniyle iki sürüm farklı birimi yakaladı (Kızıl Şövalye −2→+2 / Ork Güreşçi −2→+1); birebir A/B değildir,
+görsel kabul iddiası yok — fiziksel cihazda hareket denetimi kullanıcıya ait.
