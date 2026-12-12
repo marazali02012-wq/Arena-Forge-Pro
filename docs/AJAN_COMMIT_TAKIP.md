@@ -45,7 +45,7 @@
 | M27 | Kristal Golem | 3 | TEST BEKLİYOR | Önce zaman dolması / kalkan kırılması görsel ayrımı. |
 | M28 | Lav Golemi | 3 | TEST BEKLİYOR | Kontrollü sahte lav kaldırma adayı; birleşik maç açık. |
 | M29 | Kök Titanı | 3 | TEST BEKLİYOR | A02; takipçi görünümü ile yerel sonuç ayrı. |
-| M30 | Ateş Elementali | 3 | TEST BEKLİYOR | [9ed20b4](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/9ed20b4bf888ec70b79643c2a2d03d9e85d0c209): 24 kaynak vakası; gerçek alev görseli açık. |
+| M30 | Ateş Elementali | 3 | REDDEDİLDİ (ilk dalga adayı) | [7a188e0](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7a188e0b392c3802268887e477006613a97efd22): gerçek maçta dalga göründü fakat hedefi örttü. |
 | M31 | Buz Elementali | 4 | TEST BEKLİYOR | A07; eski görsel ve kontrollü hit alıcı kanıtları ayrı adaylarda. |
 | M32 | Keşifçi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M33 | Arbaletçi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M30 Ateş Elementali · doğal 740 önce/sonra, aday görsel REDDEDİLDİ.** 2026-12-12T06:26:48Z · Ajan 3 [7a188e0](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7a188e0b392c3802268887e477006613a97efd22) `dot/phase28-m21-m30-visual`, `qa/v317-full-audit/phase28-m21-m30/STATE.md`. Exact bb564 stok → `abd9eb6d7a26c620d6073cce0ecf8577498ee50b48a5fe18a88d93fafb5d51f1`, inverse eş. Sefer101 iki bağımsız gerçek maç, farklı rakip/koridor; eşleştirilmiş A/B değil. Stokta iki gerçek temas ve 0/10 dalga çizim bölgesi farkı. Adayda iki gerçek temas ve 10/10 görünür, ileri dalga. Portal önünde soluk alev perdesi silueti örtüyor; hedefe net darbe işareti yok. Tam görsel RED, mekanik kural değişimi veya entegrasyon yok. Özel Drive 12304022 B, CRC ve sahibiyle sınırlı SHA-256 `32e3470a0cdfc8902a3a76ebc06c1213c205e496ff13b7fe024e04188b2edf2b` eş. 800/fiziksel/diğer koridorlar açık.
 
 **M54 Kırık Kuklacı · TEST BEKLİYOR, yalnız QA.** 2026-12-12T06:25:35Z Ajan 6 [56ff5db](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/56ff5db1a050ada2f76e39038844e9abf04ede64) `dot/phase28-m51-m59-visual`, `qa/v317-full-audit/integration-phase28/m51-m59/M54-CORD-SOURCE-QA.md`. Exact tarihsel 3a0e kontrollü kaynak, yutulan hedefin eski ipi bir kare kalıyor. 60 çift vakada mekanik eş; aktif çiziciye özel uygunlukla 42 geçersiz çizim görülmedi, altı geçerli son hareket/bitiriş korundu. Sonlanan işaret ayrı tutuldu. Güncel ortak/HTML yaması, gerçek maç veya Drive yok; entegrasyon yok.
 
