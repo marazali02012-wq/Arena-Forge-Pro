@@ -1298,3 +1298,6 @@ c0f1cee — Özel 325 QA paketi üretildi. ZIP testi geçti. Paylaşım kapalı 
 
 ### 2026-12-12 — Astra RC1.3 R1.2 / astra/phase28-p0
 a706d72 — c0f1cee üzerinde 4 Chromium istemcisi, hızlandırılmamış yerel sunucu. Bildirim gecikmesine duyarlı ölçüm kaldırıldı. İlk bot kaydı 25105 ms, koltuk 3 geri döndü. 4/4 B ve PostgreSQL kadrosu eşleşti. Drive 1jT9gjn8CP4oP-l1kRCHHhHDNCV7Q45rE
+
+### 2026-12-12 — Astra RC1.3 R1.2 / astra/phase28-p0
+7d3f131 — İzole PostgreSQL 17 iki kez yeniden başlatıldı. Ayrı Node süreçlerinde bekleyen ödül ve hesap korundu. 30→50→50 bakiye, 100 kupa, revizyon 1→2→2, aynı makbuz. İlk testte tarih türü karşılaştırması düzeltildi. Drive 18NqpoRiUyaxeCF3xMGtWD294nEOxdHVb
