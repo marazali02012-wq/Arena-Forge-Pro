@@ -48,7 +48,7 @@
 | M28 | Lav Golemi | 3 | TEST BEKLİYOR | Kontrollü sahte lav kaldırma adayı; birleşik maç açık. |
 | M29 | Kök Titanı | 3 | TEST BEKLİYOR | A02; takipçi görünümü ile yerel sonuç ayrı. |
 | M30 | Ateş Elementali | 3 | TEST BEKLİYOR | [71cc594](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/71cc5949aca6973c699064ae41b74467b43db15d): yerde alev görünür, üç gerçek temas; darbe kalabalıkta silik. |
-| M31 | Buz Elementali | 4 | TEST BEKLİYOR | A07; eski görsel ve kontrollü hit alıcı kanıtları ayrı adaylarda. |
+| M31 | Buz Elementali | 4 | TEST BEKLİYOR | [3aff3f6](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3aff3f67b774c27ddf96b6e8b30bc05aca348365): A07 740 doğal orta temas/ileri dalga birleşik adayda korundu, kapsam açık. |
 | M32 | Keşifçi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M33 | Arbaletçi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M34 | Mühendis Nişancı | 4 | REDDEDİLDİ (önceki aday) | Önceki efektin ince çizgiye dönüştüğü aday görsel RED. |
@@ -79,6 +79,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M31/A07 · M43 birleşik adayda 740 doğal efekt regresyonu GEÇTİ, genel görsel kabul değil.** 2026-12-12T07:01:51Z · Ajan 5 [3aff3f6](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3aff3f67b774c27ddf96b6e8b30bc05aca348365) `dot/phase28-m41-m50-visual`, `qa/v317-full-audit/phase28-m43-recipient/A07-740-COMBINED-REGRESSION.md`. Exact `9ae3938651170def15fc214fa08dd09d7f7a988e780e1ec13195cb3698a71de9` doğrulandı, izleyici geri dönüş exact. 740 Sefer3, yerel Kupa Yolu 2300 eşiği/aşama seçimi test kurulumu; gerçek claim/deck/UI ve savaş. 70,009 sn doğal savunma zaferi, 16/9 hamle, tek Sefer sonucu ve aşama 4. Orta dost A07 gerçek temas42,576 sn, hedef UID21 54→43 HP, 31 ileri/0 geri çizim, 0 hata. Diğer koridorlar, exact 800/fiziksel ayrı. Özel Drive 1576207 B CRC ve yalnız sahip SHA-256 `880572e916c4af2c35f1aaf7d59c388deb889b7dab1ea6ef362fe4ed87ebaac3` eş. Ortak/canlı/Play yok.
 
 **M37 R3 · 5 enerji, gerçek kart ve yürüyüş doğrulandı; TEST BEKLİYOR.** 2026-12-12T06:59:11Z · Ajan 4 [b197639](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b197639196cd7a523e3264de9dceed0abe7ab437) `dot/phase28-m31-m40-visual`, `qa/v317-full-audit/integration-phase28/m37-stock-native/NATIVE-740-R3-COST-PLAY.md`. Exact bb564 740 Arena BOT, gerçek kart tablosu/etkin maliyet/ARIA 5; 37,534 sn doğal 5 ve hazır, 37,7675 gerçek drag komut15, maliyet 5, çekiş 7→8. Orta koridor gerçek M37, 149 gövde çizimi, x .38381→.50957, doğal zafer 40,3506 sn, 0 hata. Sahaya çıktıktan sonra yalnız 2,5831 sn; normal top/özel iniş/etki ölçülmedi. Özel Drive 3278883 B CRC ve sahibiyle sınırlı SHA-256 `c1ed204baec28b3244134e3ac0ad73625e06ca49883f9e1c683b0871fd84c5ab` eş. Oyun/ortak dal değişmedi.
 
