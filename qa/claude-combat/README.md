@@ -69,3 +69,28 @@ ve eşit derinlikte her zaman sağdaki taraf üste geliyordu.
 draw p95 6,0→6,6 ms ve 5,9→6,3 ms (sıralama anahtarı maliyeti, gürültü düzeyinde). JS/draw hata 0.
 Görsel: `evidence/C3-once-sonra-11s.png`. Not: tohumlu testte çizim de aynı Math.random dizisini tükettiği için sıra değişimi
 sonraki rastgele sayıları kaydırır; savaş mantığına bağımlılık yok.
+
+## Test düzeltmesi ve özel yetenekli yeniden doğrulama
+
+Sentetik kurulum ilk sürümde perf aracından kopyalanan `_af285R:Infinity` ile özel yetenekleri kapatıyordu; C1–C3 tabloları
+**yalnız normal saldırıyı** kapsar. Kurulum düzeltildi (özel yetenekler doğal `def.first` zamanıyla açılır) ve yeniden ölçüldü:
+
+| HTML · seed (36 birim, 60 sn) | Bekleme birim/kare | Ters derinlik | saldırı | tick/draw p95 ms |
+|---|---|---|---|---|
+| v310 taban · 11 | 15 / 1996 | 45851 | 1772 | 7,1 / 7,3 |
+| v310 taban · 222 | 8 / 783 | 46062 | 1786 | 6,5 / 6,4 |
+| C1+C2+C3 · 11 | 1 / 24 (wind-up içinde, gerçek bekleme değil) | 31 | 1824 | 6,0 / 6,3 |
+| C1+C2+C3 · 222 | 0 / 0 | 44 | 1790 | 7,5 / 7,5 |
+
+Kalan küçük ters derinlik sayısı bilinçli: zıplama/özel poz y'si sıralamaya katılmaz (havadaki birim zemindeki derinliğini korur).
+18 özel yetenekli tipte (48 birim, 45 sn) hepsi döküm yaptı; Nekromancı/Işık Şifacısı uzun "hazır" süresi koşullu yetenek (ceset/yaralı dost) gereği.
+
+## Ölçülen ama değiştirilmeyenler (rehber: kazanım yoksa değişiklik yok)
+
+- `attack()` false dönüp bekleme süresini boşa harcama: 0 vaka.
+- Menzilli mermi hedef uçuşta ölünce boşa gitme: normal canda 8/183 (%4) — tasarım, dokunulmadı.
+- Tek karelik savaş↔yürüyüş titremesi: 636 geçişte 0. Yürüyüş döngüsü zaten gerçek yer değiştirmeye bağlı (v3.09).
+- CPU profili (40 birim, 20 sn): baskın sıcak nokta yok; drawImage %5,8, diğer JS fonksiyonları <%2.
+  Hedef arama ucuz → **SPATIAL-GRID uygulanmadı**. Tepe kareler: ilk kare 58 ms (ısınma), sonra 30 sn'de 2 kare 19/28 ms.
+- Bellek (40 birim, 128 sn doğal maç, zorunlu GC): 30. sn 135,9 MB → 120. sn 136,7 MB; efekt listeleri sınırlı. Sızıntı yok.
+- PERF-BUDGET/INERTIAL-BLEND/DISTANCE-STRIDE: bu motorda ölçülen ihtiyaç bulunmadı. Android WebView FPS/ısı ölçümü fiziksel cihaz ister (kullanıcı).

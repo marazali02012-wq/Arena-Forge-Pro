@@ -9,7 +9,7 @@ const probe=fs.readFileSync(__dirname+'/probe.js','utf8')+fs.readFileSync(__dirn
  const served=src.replace(marker,probe+marker);
  const server=createServer((q,r)=>{r.setHeader('Content-Type','text/html; charset=utf-8');r.end(served);});
  await new Promise(r=>server.listen(0,'127.0.0.1',r));
- const b=await chromium.launch({args:['--no-sandbox','--disable-dev-shm-usage','--disable-webgl','--disable-gpu']});
+ const b=await chromium.launch({args:['--js-flags=--expose-gc','--enable-precise-memory-info','--no-sandbox','--disable-dev-shm-usage','--disable-webgl','--disable-gpu']});
  try{
   const p=await b.newPage({viewport:{width:+vw,height:360},deviceScaleFactor:+(process.env.DSF||1)}),err=[];
   p.on('pageerror',e=>err.push(String(e)));p.on('console',m=>{if(m.type()==='error')err.push('console:'+m.text().slice(0,300))});
@@ -19,7 +19,9 @@ const probe=fs.readFileSync(__dirname+'/probe.js','utf8')+fs.readFileSync(__dirn
   await p.goto('http://127.0.0.1:'+server.address().port+'/',{waitUntil:'domcontentloaded',timeout:120000});
   await p.waitForFunction(()=>window.afp309BootReady&&window.afStall,null,{timeout:120000});
   const btn=p.locator('button[data-act="guest"]').first();await btn.waitFor({state:'visible'});await btn.click();await btn.waitFor({state:'hidden'});
+  let cdp=null;if(process.env.PROF){cdp=await p.context().newCDPSession(p);await cdp.send('Profiler.enable');await cdp.send('Profiler.setSamplingInterval',{interval:200});await cdp.send('Profiler.start');}
   const r=await p.evaluate(([n,ms,seed])=>afStall.run(n,ms,seed),[+nUnits,+ms,+seedArg]);
+  if(cdp){const {profile}=await cdp.send('Profiler.stop');fs.writeFileSync(process.env.PROF,JSON.stringify(profile));}
   if(process.env.ABLATE){r.ablate=await p.evaluate((l)=>{if(l)window.__afAblSys=l.split(',');return afAblate()},process.env.ABLSYS||'');console.log(JSON.stringify(r.ablate));}
   if(out){await p.screenshot({path:out.replace(/\.json$/,'.png')});fs.writeFileSync(out,JSON.stringify({err,r},null,1));}
   console.log(JSON.stringify({err:err.slice(0,5),summary:r.summary}));
