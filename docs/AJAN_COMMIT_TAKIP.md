@@ -27,7 +27,7 @@
 | M09 | Cüce Savaşçı | 1 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M10 | Kızıl Düellocu | 1 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M11 | Dövüş Ustası | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M12 | Mızrak Ustası | 2 | TEST BEKLİYOR | [8be8c9e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8be8c9e8d1ba1692025efbeaff47202204de44e3): 740 sağda gerçekten çıktı; çift temas gözlenmedi. |
+| M12 | Mızrak Ustası | 2 | TEST BEKLİYOR | [4702ec9](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4702ec98cd15544abc73ed80ba7f6013c836395e): 740 sağ iki gerçek temas farklı hedefte; görsel kabul yok. |
 | M13 | Elit Kadın Savaşçı | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M14 | Samuray | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M15 | Ork Savaşçı | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M12 R4 · gerçek iki temas, TEST BEKLİYOR.** 2026-12-12T06:46:22Z · Ajan 2 [4702ec9](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4702ec98cd15544abc73ed80ba7f6013c836395e) `dot/phase28-m11-m20-visual`, `qa/phase28-m11-m20-visual/M12-bb564-Sefer1-R4.md`. Exact bb564 740 sağ, 43 gerçek el okuması, 3 geçerli kullanıcı kartı, ilk temas İskelet Savaşçı son −5 HP; 150 ms sonra farklı Cüce Savaşçı −13 HP ve REC geri çekilme fazı. Aynı hedef veya kesin kimlik/raster kanıtı değil; gözlemci eksik `src` alanında temas sonrası durdu, sonuç yok. Yerel ham SHA `164dc8919f664d7df0a2d38ff013060c309409b3066167114a18584cbb0ae74a`, Drive yok. Oyun/ortak değişmedi.
 
 **M39 800 · dört gerçek temas, TEST BEKLİYOR.** 2026-12-12T06:45:24Z · Ajan 4 [2b672af](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2b672afbf7219b6ad81f0e44bd02f1d9c9ca99c7) `dot/phase28-m31-m40-visual`, `qa/v317-full-audit/integration-phase28/m39-seal-receipt/NATIVE-800-ATTRIBUTION.md`. Exact bb564, 800 Arena yerel BOT zafer, gerçek 15,12 sn kuyruk, orta tek Büyücü. Dört gecikmeli (~133 ms) isabet −5 ölümcül/−23/−19/−22 HP. 205 dağıtım ve 12 gerçek kompozit pencere; 10 yakın aday, 2 aday yok, olay+kare+koridor açısından 0 kesin boya bağı. Mor halka var; ikinci darbeye özel işaret ve kaynağı açık. Özel Drive 19423588 B, CRC ve sahibiyle sınırlı SHA-256 `6c06de1866fff4e94f738cb0eacbc4cfcd36cd8f2a98899ac459d11c84470f55` eş. Ortak oyun/entegrasyon değişmedi.
 
