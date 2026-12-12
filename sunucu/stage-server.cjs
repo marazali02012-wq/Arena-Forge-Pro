@@ -35,6 +35,16 @@ const four = process.env.AFP_FOUR_HTML ? require('./kolosus/gateway.cjs').gatewa
  if(fs.existsSync(dest))throw Error('new directory required');
  fs.mkdirSync(dest);
  for(const f of fs.readdirSync(src))if(/\.(js|cjs|json)$/.test(f)&&f!=='server.js')fs.copyFileSync(path.join(src,f),path.join(dest,f));
+ const pkg=JSON.parse(fs.readFileSync(path.join(dest,'package.json')));
+ const lock=JSON.parse(fs.readFileSync(path.join(dest,'package-lock.json')));
+ const delta=require('./referee-deps.json');
+ Object.assign(lock.packages,delta);
+ pkg.dependencies.playwright=delta['node_modules/playwright'].version;
+ pkg.engines.node='>=22.13.0';
+ lock.packages[''].dependencies=pkg.dependencies;
+ lock.packages[''].engines=pkg.engines;
+ for(const [file,data] of [['package.json',pkg],['package-lock.json',lock]])
+   fs.writeFileSync(path.join(dest,file),JSON.stringify(data,null,2)+'\n');
  fs.copyFileSync(path.join(__dirname,'ranked.cjs'),path.join(dest,'ranked.cjs'));
  fs.cpSync(path.join(__dirname,'kolosus'),path.join(dest,'kolosus'),{recursive:true});
  fs.writeFileSync(path.join(dest,'server.js'),s);
