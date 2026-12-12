@@ -297,3 +297,12 @@ imzasız AAB `fb0212a26efa05a8f5cdd6f61455710bf599aace64246660a381066c7eb49c86` 
 Etkilenen testler: P0 20/20; ChatGPT 53/53; dokuz mod 18/18 (farklar değişmedi); 59/59 minyon × 2; 60 sn kalabalık 27,7 FPS, p50 17,4 ms, RSS ≤1,24 GB;
 kalabalıkta bekleme 0, derinlik 0. Drive: https://drive.google.com/drive/folders/1lgfCMIAMf4VLNBLP_6YvC3bMBNCdwwg4 (26 parça + manifest, geri okuma eşleşti).
 **Yayın onayı yok:** gerçek Google girişi ve fiziksel cihaz doğrulanmadı; imza ve Play kullanıcı onayında.
+
+## 12.12.2026 (6) — RC1.4b (3.60.326) Astra bulut kayıt koruması
+Astra 1005176 birleştirildi (`qa_reset_cloud_guard`): yerel sıfırlama otomatik bulut eşitlemesini durdurur; buluttan geri yükleme veya onaylı yedekleme yeniden açar.
+Derleme Astra'nın sabitlerini birebir verdi: paket `256d9a5709ea529af7c95d904d97996a0ab00a7f81d29d3379d3d83d57fac0b6`, hakem `6dab19e9811c3d056f82c9b33d59c2a73acd60cdb02a869983cbdc8e8fbae722`;
+imzasız AAB `e6564996d900d0499716ebcc5ed03a568be24876eb45fa52e3a7cae60fa63449` (gömülü HTML eşit).
+Kök neden kanıtı: reset-cloud testi düzeltmesiz 85a40a11… üzerinde bulut kaydını 9999 → 250 krediye eziyor (2/2 başarısız); yeni pakette 0 yazma, bulut korunuyor (2/2 geçti).
+Etkilenen testler: P0 21/21 (reset-cloud eklendi), ChatGPT hesap korumaları 61/61. Dokuz mod/minyon/performans tekrarlanmadı (oyun koduna dokunulmadı).
+Drive: https://drive.google.com/drive/folders/1bb7P-cMeL1pC1IeodAnnmbw55sjEUtKM (26 parça + manifest, geri okuma eşleşti). Önceki RC1.4 yedeği silinmedi.
+**Yayın onayı yok:** gerçek Google girişi ve fiziksel cihaz doğrulanmadı.

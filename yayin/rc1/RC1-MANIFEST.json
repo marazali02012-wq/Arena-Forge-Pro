@@ -1,60 +1,70 @@
 {
- "release": "Arena Forge Pro Faz 28 RC1.4 (aday)",
+ "release": "Arena Forge Pro Faz 28 RC1.4b (aday)",
  "version_name": "3.60.326",
  "version_code": 326,
  "date": "2026-12-12",
  "supersedes": {
   "previous": {
-   "release": "RC1.3 nihai 3.60.325",
-   "package_html_sha256": "f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5",
-   "referee_html_sha256": "054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36",
-   "aab_unsigned_sha256": "ca616e38d7f8ead50a9fc291e7f2feb9acecfced5d98d669bef6a0c233969bd6",
-   "drive": "https://drive.google.com/drive/folders/1nTVUAKGwpQX6Ax0Lyq_ebdcfqdRK_xxg"
+   "release": "RC1.4 ilk 3.60.326",
+   "package_html_sha256": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca",
+   "referee_html_sha256": "8f67cb95cfc2ba1cebf36a50e655d683fe77e4a89b142547e9a0227820d210f1",
+   "aab_unsigned_sha256": "fb0212a26efa05a8f5cdd6f61455710bf599aace64246660a381066c7eb49c86",
+   "drive": "https://drive.google.com/drive/folders/1lgfCMIAMf4VLNBLP_6YvC3bMBNCdwwg4"
   },
   "older": {
    "previous": {
-    "release": "RC1.2 3.60.324",
-    "package_html_sha256": "40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e",
-    "referee_html_sha256": "cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea",
-    "aab_unsigned_sha256": "668272c5347a957837516224972719818db3fa0660066cf5473741e0b8dafe6f",
-    "drive": "https://drive.google.com/drive/folders/1A8ZfXmmwH0EYl-m632S-owLIYAr_Mo_n"
+    "release": "RC1.3 nihai 3.60.325",
+    "package_html_sha256": "f1fa8c4006581d935d6a198e6a17c32cb737d44a9908788c74eae742a7f5c0f5",
+    "referee_html_sha256": "054266195f8c9fe2c5ddad47a5fb082dc8b0f9be459631a831be7d543dd64b36",
+    "aab_unsigned_sha256": "ca616e38d7f8ead50a9fc291e7f2feb9acecfced5d98d669bef6a0c233969bd6",
+    "drive": "https://drive.google.com/drive/folders/1nTVUAKGwpQX6Ax0Lyq_ebdcfqdRK_xxg"
    },
    "older": {
     "previous": {
-     "release": "RC1.1 3.60.323",
-     "package_html_sha256": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
-     "referee_html_sha256": "6f49499ad13ad37c425cb2dd16b1f13133d843373dc4898cd32d2cab219aa191",
-     "aab_unsigned_sha256": "7e334c6957279e8b96f25c8a4829f586f3518fefff7d2f477247926eeb8fcfbb",
-     "backup_branch": "backup/release-phase28-rc11-e4112ced",
-     "drive": "https://drive.google.com/drive/folders/1Rcj1T_tipBXxw0TfttTnTe_UwNxPuqWo"
+     "release": "RC1.2 3.60.324",
+     "package_html_sha256": "40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e",
+     "referee_html_sha256": "cd15ed9371d2beffd7a7f0077c87b099e0590051a244d6e96ac1ba21592d59ea",
+     "aab_unsigned_sha256": "668272c5347a957837516224972719818db3fa0660066cf5473741e0b8dafe6f",
+     "drive": "https://drive.google.com/drive/folders/1A8ZfXmmwH0EYl-m632S-owLIYAr_Mo_n"
     },
     "older": {
-     "release": "RC1 3.60.322",
-     "reason": "QA reddi: Dot M12 ikinci vuruş pozu (a42d99af, SECOND-HIT-740-RED) RC1 içindeydi; RC1.1 aynı kurucudan M12 olmadan.",
-     "rc1_package_sha256": "ea85a762c99004a0eb81f98832a963920f4620463b8fb7b8f70fcc4963932783",
-     "rc1_referee_sha256": "5c8771d1205b2e91f98ede40969479f97c62290a862e9efba7fa9e0d850af460",
-     "rc1_aab_sha256": "e8a9eaa9562cbc819e0276e391baa2081b84cdd9a9b9ea9863b12c878c0a4c7f",
-     "rc1_backup_branch": "backup/release-phase28-rc1-549a61a1",
-     "rc1_drive": {
-      "folder": "https://drive.google.com/drive/folders/1JtJ-hIxaJJkPeMhZsnGPjkw4Ac-OOBxm",
-      "transfer_manifest": "RC1_Transfer_Manifest.json",
-      "parts": {
-       "RC1_ArenaForgePro_3.60.322.html": 15,
-       "ArenaForgePro-3.60.322-unsigned.aab": 11
-      },
-      "evidence_zip": {
-       "name": "RC1_Kanit_Gorseller_Loglar.zip",
-       "bytes": 4464364,
-       "sha256": "98d8ad115a83b3cc77b2003f7fd375b017ea081da6c39e353de77e0dec3d2f9f"
-      },
-      "readback": "part15 SHA-256 eşleşti"
-     }
+     "previous": {
+      "release": "RC1.1 3.60.323",
+      "package_html_sha256": "ff1fc4daf01ce1fd2d3113a09136f9c40809bbbe5b88454f987a3e50ce383ea3",
+      "referee_html_sha256": "6f49499ad13ad37c425cb2dd16b1f13133d843373dc4898cd32d2cab219aa191",
+      "aab_unsigned_sha256": "7e334c6957279e8b96f25c8a4829f586f3518fefff7d2f477247926eeb8fcfbb",
+      "backup_branch": "backup/release-phase28-rc11-e4112ced",
+      "drive": "https://drive.google.com/drive/folders/1Rcj1T_tipBXxw0TfttTnTe_UwNxPuqWo"
+     },
+     "older": {
+      "release": "RC1 3.60.322",
+      "reason": "QA reddi: Dot M12 ikinci vuruş pozu (a42d99af, SECOND-HIT-740-RED) RC1 içindeydi; RC1.1 aynı kurucudan M12 olmadan.",
+      "rc1_package_sha256": "ea85a762c99004a0eb81f98832a963920f4620463b8fb7b8f70fcc4963932783",
+      "rc1_referee_sha256": "5c8771d1205b2e91f98ede40969479f97c62290a862e9efba7fa9e0d850af460",
+      "rc1_aab_sha256": "e8a9eaa9562cbc819e0276e391baa2081b84cdd9a9b9ea9863b12c878c0a4c7f",
+      "rc1_backup_branch": "backup/release-phase28-rc1-549a61a1",
+      "rc1_drive": {
+       "folder": "https://drive.google.com/drive/folders/1JtJ-hIxaJJkPeMhZsnGPjkw4Ac-OOBxm",
+       "transfer_manifest": "RC1_Transfer_Manifest.json",
+       "parts": {
+        "RC1_ArenaForgePro_3.60.322.html": 15,
+        "ArenaForgePro-3.60.322-unsigned.aab": 11
+       },
+       "evidence_zip": {
+        "name": "RC1_Kanit_Gorseller_Loglar.zip",
+        "bytes": 4464364,
+        "sha256": "98d8ad115a83b3cc77b2003f7fd375b017ea081da6c39e353de77e0dec3d2f9f"
+       },
+       "readback": "part15 SHA-256 eşleşti"
+      }
+     },
+     "reason": "Kullanıcı P2 performans optimizasyonunu onayladı (12.12.2026); RC1.1 + P2."
     },
-    "reason": "Kullanıcı P2 performans optimizasyonunu onayladı (12.12.2026); RC1.1 + P2."
+    "reason": "Dot 324 minyon tarifleri, ödül ekranı hızlandırması ve ChatGPT QA (c2ee12c2) düzeltmeleri birleştirildi."
    },
-   "reason": "Dot 324 minyon tarifleri, ödül ekranı hızlandırması ve ChatGPT QA (c2ee12c2) düzeltmeleri birleştirildi."
+   "reason": "ChatGPT elle kayıt/sıfırlama korumaları ve Dot M28/M32/M38/M39/M40 325 teslimleri."
   },
-  "reason": "ChatGPT elle kayıt/sıfırlama korumaları ve Dot M28/M32/M38/M39/M40 325 teslimleri."
+  "reason": "Astra 1005176: sıfırlama sonrası aynı seviyedeki bulut ilerlemesi korunur."
  },
  "git": {
   "release_branch": "release/phase28-rc1",
@@ -103,12 +113,12 @@
  },
  "outputs": {
   "package_html": {
-   "sha256": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca",
-   "bytes": 92550725
+   "sha256": "256d9a5709ea529af7c95d904d97996a0ab00a7f81d29d3379d3d83d57fac0b6",
+   "bytes": 92551070
   },
   "referee_html": {
-   "sha256": "8f67cb95cfc2ba1cebf36a50e655d683fe77e4a89b142547e9a0227820d210f1",
-   "bytes": 92550725,
+   "sha256": "6dab19e9811c3d056f82c9b33d59c2a73acd60cdb02a869983cbdc8e8fbae722",
+   "bytes": 92551070,
    "pinned_in": [
     "sunucu/kolosus/host.cjs",
     "sunucu/duel/referee.cjs",
@@ -123,8 +133,8 @@
    "yayin/rc1/p0-tests.sh"
   ],
   "aab_unsigned": {
-   "sha256": "fb0212a26efa05a8f5cdd6f61455710bf599aace64246660a381066c7eb49c86",
-   "bytes": 67973296,
+   "sha256": "e6564996d900d0499716ebcc5ed03a568be24876eb45fa52e3a7cae60fa63449",
+   "bytes": 67973407,
    "entries": 65,
    "checks": "bundletool validate, 3.60.326/326, gömülü HTML = paket HTML, imza yok"
   },
@@ -377,10 +387,17 @@
    "edits": "m38_m40 Dot RC1.3 Δ+1514"
   },
   {
-   "step": "android_stamp",
+   "step": "qa_reset_cloud_guard",
    "status": "applied",
    "input": "8f67cb95cfc2ba1cebf36a50e655d683fe77e4a89b142547e9a0227820d210f1",
-   "output": "85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca",
+   "output": "6dab19e9811c3d056f82c9b33d59c2a73acd60cdb02a869983cbdc8e8fbae722",
+   "edits": 6
+  },
+  {
+   "step": "android_stamp",
+   "status": "applied",
+   "input": "6dab19e9811c3d056f82c9b33d59c2a73acd60cdb02a869983cbdc8e8fbae722",
+   "output": "256d9a5709ea529af7c95d904d97996a0ab00a7f81d29d3379d3d83d57fac0b6",
    "edits": 2
   }
  ],
@@ -393,8 +410,8 @@
   "ChatGPT rc12-fixed-pins / Android guard (QA sabitli)": "QA HTML a02d7bb9’a sabitli; koruma genel biçimde build_aab.sh ve p0-tests.sh’e alındı"
  },
  "drive_backup": {
-  "folder": "https://drive.google.com/drive/folders/1lgfCMIAMf4VLNBLP_6YvC3bMBNCdwwg4",
-  "manifest": "RC1.4_Transfer_Manifest.json",
+  "folder": "https://drive.google.com/drive/folders/1bb7P-cMeL1pC1IeodAnnmbw55sjEUtKM",
+  "manifest": "RC1.4b_Transfer_Manifest.json",
   "parts": {
    "html": 15,
    "aab": 11
@@ -402,12 +419,14 @@
   "readback": "AAB part11 + HTML part15 eşleşti"
  },
  "tests": {
-  "p0": "20 bölüm geçti (evidence/p0-rc14.txt)",
-  "chatgpt_qa": "elle kayıt 21/21, sıfırlama 7/7, hesap yuvası 10/10, geri alma 15/15",
+  "p0": "21 bölüm geçti (evidence/p0-rc14b.txt)",
+  "chatgpt_qa": "elle kayıt 21/21, sıfırlama 7/7, hesap yuvası 10/10, geri alma 15/15, bulut geri yükleme 8/8",
   "nine_modes": "18/18, farklar değişmedi (evidence/nine-modes-rc14.json)",
   "minions_59": "59/59 × 2 (evidence/m59-smoke-rc14.json)",
   "performance": "60 sn kalabalık 27,7 FPS, çizim p50 17,4 ms, RSS ≤1,24 GB, hata 0",
-  "combat_stall": "kalabalık 32 birim: bekleme 0, derinlik 0"
+  "combat_stall": "kalabalık 32 birim: bekleme 0, derinlik 0",
+  "reset_cloud": "2/2 geçti; düzeltmesiz 85a40a11… üzerinde 2/2 başarısız (bulut 9999→250 krediye eziliyordu)",
+  "not_rerun": "dokuz mod, 59 minyon, performans: değişiklik yalnız hesap/bulut betiğinde, oyun koduna dokunmuyor; RC1.4 ilk sonuçları geçerli"
  },
  "open": [
   "gerçek Google hesabıyla giriş (Astra’dan teslim yok) — yayın onayı verilmez",
@@ -464,7 +483,8 @@
     "M40"
    ],
    "proof": "qa/v317-full-audit/integration-phase28/dot-rc13/ (Dot adayları 1de35c88…, d513e802… birebir)"
-  }
+  },
+  "astra_1005176": "reset-cloud-guard: sıfırlama otomatik bulut eşitlemesini durdurur; buluttan geri yükleme veya onaylı yedekleme yeniden açar"
  },
  "draft_superseded": {
   "package_html_sha256": "50bd17e865f7e82f5f4db4e9ad7aded102eb0970fe8a0856c2598ee1a222da96",
