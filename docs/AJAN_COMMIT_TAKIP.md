@@ -52,7 +52,7 @@
 | M34 | Mühendis Nişancı | 4 | REDDEDİLDİ (önceki aday) | Önceki efektin ince çizgiye dönüştüğü aday görsel RED. |
 | M35 | Savaş Mühendisi | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M36 | Alev Silahçısı | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M37 | El Arabalı Topçu | 4 | TEST BEKLİYOR | Eski 740 doğal maçta özel iniş çizilmedi; güncel adayda yeniden doğrula. |
+| M37 | El Arabalı Topçu | 4 | TEST BEKLİYOR | [8e59cd7](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8e59cd7d480994b3fb70a7c736b1cdd19a7b9749): 740 maç tamam, kart oynanmadı; iniş efekti ölçülmedi. |
 | M38 | Donuk Mızrakçı | 4 | TEST BEKLİYOR | A11; yanlış temas/atış izi ayrı. |
 | M39 | Büyücü | 4 | TEST BEKLİYOR | [2b672af](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2b672afbf7219b6ad81f0e44bd02f1d9c9ca99c7): 740/800 gerçek temas var; ikinci darbenin ayrı efekti kanıtlanmadı. |
 | M40 | Mavi Büyücü | 4 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M37 El Arabalı Topçu · güncel stokta gözlenmedi, TEST BEKLİYOR.** 2026-12-12T06:50:30Z · Ajan 4 [8e59cd7](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8e59cd7d480994b3fb70a7c736b1cdd19a7b9749) `dot/phase28-m31-m40-visual`, `qa/v317-full-audit/integration-phase28/m37-stock-native/NATIVE-740-NO-WITNESS.md`. Exact bb564 740 Arena yerel BOT, 15,262 sn kuyruk, geçerli destede sahipli Sv1 M37; 12 geçerli başka kart, 52,684 sn doğal zafer, 0 hata. M37 oynanmadı; elde/enerji kaydı eksik, iniş veya özel efekt sonucu yok. Önceki farklı kaynak RED taşınmadı. Yerel CRC'li 311.383 B kanıt, Drive yok, ortak/oyun değişmedi.
 
 **M01 · aynı yetenekte üç gerçek kare, kontrollü QA, TEST BEKLİYOR.** 2026-12-12T06:48:21Z · Ajan 1 [3cabd65](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3cabd65f923c04a58e9f2b23c705f4c94fdb5be2) `dot/phase28-m01-m10-visual`, `qa/v317-full-audit/p28-m01-m10-visual/M01-NATIVE-PRIMARY-CYCLE.md`. Exact bb564 740/800; arka asker aynı cast hazırlık 12,92, birincil gerçek temas 13,24 (33→25 HP), toparlanma 13,28. K1/K2 ekran pozu bir önceki 40 ms bake, K3 güncel. Öndeki örtüşme/W2 örneği farklı aktör ve 14,08 birincil temas 0; arka kılıç ankrajı öne aktarılmadı. Özel Drive 1586513 B, CRC ve sahibiyle sınırlı SHA-256 `3b9524c447694b1a31fadd34c3ff206c5290e6123b86a3e90e075b06ad917be3` eş. Yeni çizim/yama/doğal tam maç/entegrasyon yok; W1/W2 RED korunuyor.
 
