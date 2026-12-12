@@ -63,6 +63,9 @@ function patch(src){
        window.fourState=`);
  edit("  try{c=API.connect(id,{partySize:2,tournamentMatchId:queueOptions.tournamentMatchId});",`  if(window.afpManagedMode?.()&&['arena','dark','secret','flag'].includes(id)&&!window.__AFPFriendSocket?.active?.()){
    endSession();stopClock();
+   if(window.AFPLocalProfileV165&&!window.AFPLocalProfileV165.isCurrentContext()){
+     setStatus('Hesap değişti. Oyunu yeniden aç.','Oturum','done');return true;
+   }
    const hello=API.createHandshake(id,{partySize:2});
    const ws=active=new WebSocket(url);
    let adapter;

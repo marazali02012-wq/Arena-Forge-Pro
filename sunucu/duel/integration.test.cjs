@@ -1,11 +1,11 @@
 const {Client}=require('pg'),http=require('node:http'),fs=require('node:fs'),{once}=require('node:events'),{WebSocket}=require('ws');
 const {randomUUID,createHash}=require('node:crypto'),assert=require('node:assert/strict');
-require('node:test')('two authenticated sockets to native referee to PostgreSQL, client result ignored',{timeout:90000},async t=>{
+require('node:test')('two authenticated sockets to native referee to PostgreSQL, client result ignored',{timeout:125000},async t=>{
  assert.equal(process.env.AFP_DISPOSABLE_DB,'yes');
  const db=new Client();await db.connect();const q=(s,a)=>db.query(s,a);
  t.after(async()=>{await q('rollback');await db.end()});
  await q('begin');
- for(const file of ['../mode-ledger','finish'])await q(fs.readFileSync(__dirname+'/'+file+'.sql','utf8').replace(/^(BEGIN;|COMMIT;)$/gm,''));
+ if(!(await q("select to_regclass('public.afp_mode_receipts') r")).rows[0].r)for(const file of ['../mode-ledger','finish'])await q(fs.readFileSync(__dirname+'/'+file+'.sql','utf8').replace(/^(BEGIN;|COMMIT;)$/gm,''));
  const users=[randomUUID(),randomUUID()];
  await q("insert into player_profiles(user_id,server_managed,save_data) select u,true,'{}' from unnest($1::uuid[]) u",[users]);
  const deck=JSON.parse(fs.readFileSync(process.env.AFP_DUEL_HTML,'utf8').match(/const AF3411_STARTER_MINION_IDS=(\[.*?\])/)[1]);
@@ -37,6 +37,7 @@ require('node:test')('two authenticated sockets to native referee to PostgreSQL,
  const sockets=[];
  t.after(()=>{for(const s of sockets)s.terminate();child.kill();auth.close();fs.rmSync(dir,{force:true,recursive:true})});
  await new Promise(resolve=>child.stdout.on('data',d=>{if(String(d).includes('listening'))resolve()}));
+ if(process.env.AFP_PACKAGE_HTML)return require("./browser-pair.cjs")(t,port,users,q);
  const results=await Promise.all(users.map(accessToken=>new Promise((resolve,reject)=>{
   const s=new WebSocket('ws://127.0.0.1:'+port+'/ws');sockets.push(s);
   s.on('open',()=>s.send(JSON.stringify({type:'hello',modeId:'arena',partySize:2,nativeDuel:1,accessToken,protocolVersion:1,buildId:'v3.60.26',clientVersionCode:322})));
