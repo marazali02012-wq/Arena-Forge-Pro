@@ -1,0 +1,21 @@
+--- a/sunucu/rc1/client.cjs
++++ b/sunucu/rc1/client.cjs
+@@ -11,7 +11,17 @@
+    for(const ms of [0,500,1500,3000]){
+      if(ms)await new Promise(resolve=>setTimeout(resolve,ms));
+      requireSameUid(uid);
+-     const r=await request('/rest/v1/rpc/afp_my_mode_receipt',{method:'POST',body:JSON.stringify({p_room:room})},true);
++     if(!window.afpManagedMode()||lastSeenCloud()?.revision!==seen.revision)return false;
++     let r;
++     try{
++       r=await request('/rest/v1/rpc/afp_my_mode_receipt',{method:'POST',body:JSON.stringify({p_room:room})},true);
++     }catch(err){
++       // Read-only receipt RPC: retry within the existing finite schedule.
++       requireSameUid(uid);
++       if(!window.afpManagedMode()||lastSeenCloud()?.revision!==seen.revision)return false;
++       if(ms===3000)throw err;
++       continue;
++     }
+      requireSameUid(uid);
+      if(!window.afpManagedMode()||lastSeenCloud()?.revision!==seen.revision)return false;
+      if(!r)continue;
