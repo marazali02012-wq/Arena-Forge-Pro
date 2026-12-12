@@ -6,8 +6,8 @@ set -eo pipefail
 OUT=$(readlink -f "$1"); RSRC=$(readlink -f "$2"); R=$(cd "$(dirname "$0")/../.." && pwd); S=$R/sunucu
 REF=$OUT/referee.html; PKG=$OUT/index.html
 # Reject unexpected artifacts before running any tests. Never derive expected hashes from input.
-[[ "$(sha256sum "$PKG" | cut -d' ' -f1)" = 256d9a5709ea529af7c95d904d97996a0ab00a7f81d29d3379d3d83d57fac0b6 ]]
-[[ "$(sha256sum "$REF" | cut -d' ' -f1)" = 6dab19e9811c3d056f82c9b33d59c2a73acd60cdb02a869983cbdc8e8fbae722 ]]
+[[ "$(sha256sum "$PKG" | cut -d' ' -f1)" = 4ec104aea13cd1e57f8cf4c000ba8c603ec1ba2229614176c1503f07f3cea7cf ]]
+[[ "$(sha256sum "$REF" | cut -d' ' -f1)" = 28ac4dfabf1c9acd49a7668b23bd305f43258ddf6cc59b2e25db2aaaedf2b0de ]]
 C5_candidates=("$OUT"/*-c5v2.html); C5=${C5_candidates[0]}; test -f "$C5"
 echo "== server DB chain (fresh disposable PostgreSQL)"; $R/yayin/rc1/fresh-pg.sh node --test --test-reporter=tap $R/yayin/rc1/server-db-chain.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
 cd $S
@@ -45,6 +45,8 @@ for t in qa/rc12/facts.test.cjs qa/rc12/journal.test.cjs; do
   echo "== Astra RC1.2 SQL: $t (base schema fixture)"; $R/yayin/rc1/fresh-pg.sh bash -c "node $R/yayin/rc1/astra-sql-base.cjs $T/sunucu >/dev/null && node --test --test-reporter=tap $T/sunucu/$t" 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
 done
 echo "== Astra RC1.4 reset keeps cloud progress (qa/rc12/reset-cloud.test.cjs)"; AFP_HTML=$PKG $R/yayin/rc1/fresh-pg.sh bash -c "node $R/yayin/rc1/astra-sql-base.cjs $T/sunucu >/dev/null && AFP_DISPOSABLE_DB=yes node --test --test-reporter=tap $T/sunucu/qa/rc12/reset-cloud.test.cjs" 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+echo "== ChatGPT RC restore/write race (exact package HTML)"
+AFP_HTML=$PKG node --test --test-reporter=tap "$R/qa/v317-full-audit/integration-phase28/cross-agent-collection/cloud-restore-write-lock.test.cjs" 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
 echo "== Astra Google QA identity (isolated PKCE, session-scoped logout)"
 (cd $T/sunucu && AFP_PACKAGE_HTML=$PKG node --test --test-reporter=tap qa/google-qa.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)")
 cd /; rm -rf $T
