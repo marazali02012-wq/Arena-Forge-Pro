@@ -49,3 +49,31 @@ R1/R1.1/R1.2 rehberi (SHA-256 0f139496…, değişmedi), AJAN_COMMIT_TAKIP.md (9
 Depo herkese açık; ajanlar özel HTML/atlas/AAB'yi bilinçli olarak yalnız özel Drive'da tutuyor (bu dal da HTML içermez).
 Kök kaynak dokuz-yama HTML 79f029f5… (87.515.930 B) üç ZIP parçası (21,3/21,8/20,3 MB) ve A15 V2 atlası (057c1edc…, 19,3 MB ZIP içinde)
 Drive bağlayıcısının 10 MB indirme sınırını aşıyor. A13 atlas+manifest, A14 atlas ve birleştirme talimatı indirildi ve kurucu hash kapılarıyla doğrulandı.
+
+## Tek komutluk kurucu: `yayin/rc1/build_rc.py`
+
+`python3 yayin/rc1/build_rc.py --private ÖZEL_GİRDİ --out ÖZEL_ÇIKTI --version-code 322 [--keep-stages] [--skip dot,claude_c1c3] [--strict]`
+
+| Adım | Kaynak | Uygulama |
+|---|---|---|
+| nine | Drive dokuz-yama 3 parça (`nine-manifest.json` hash'leri) | birebir 79f029f5 |
+| a13 → a14 → a15 | `integration-phase28/a13,a14,a15` kurucuları + Drive atlasları | kendi birebir taban kapıları; çıktılar bcbaa3a7 → 1340f572 → 6ec31c85 |
+| c5v2 | QA `c5/build-v2.py` | birebir taban 6ec31c85 → 2f3cfa64 |
+| astra_p0 | `sunucu/patch-cloud`, `patch-google`, `kolosus/native.js` | Astra'nın düzenlemeleri; yalnız dış taban kapısı atlanır (`astra_anchor.cjs`) |
+| claude_c1c3 | `qa/claude-combat/patch.py` C1+C3 | çapa benzersiz + birebir geri dönüş |
+| dot_m18, m21, m12 | Dot betiklerindeki birebir metin çiftleri | çapa benzersiz + geri dönüş |
+| dot_m08, m30, m43, m46 | Dot'un satır başı segment hash'i ile konumlama | segment çıktısı Dot pinine birebir eşit olmalı |
+| dot_m53, m37 | 48 bayt bağlam / 86 bayt aralık SHA-256 taraması (JS bölgesi) | ekleme sonrası aralık pini |
+| astra_compose | `sunucu/compose-online.cjs` düzenlemeleri | hakem ve istemci aynı motor (C1 dahil) |
+| android_stamp | meta/başlık `v3.60.316` → `v3.60.<kod>` | Astra `qa/android.py` ile aynı işaretler |
+
+Uymayan yama uygulanmaz, raporda `conflict` olarak listelenir. Son kapı: tüm satır içi betikler `vm.Script` ile ayrıştırılır.
+Duman testi (gerçek HTML yokken, v310-source üzerinde): adaptörler hatasız; M18/M08/C1+C3 ve Astra P0 adımları v310'da bile uygulanabildi,
+diğerleri beklenen şekilde `conflict`; sözdizimi kapısı 111 betik / 0 hata; JS bölgesi taraması <2 sn.
+
+## Android araç zinciri (doğrulandı, yayın değil)
+
+Android SDK platform 36 + build-tools 36.0.0, Gradle 8.13 / AGP 8.13.2, JDK 21: `bundleRelease` başarılı, bundletool 1.18.3
+`validate` geçti, imzasız, paket com.arenaforgepro.game, min/target 24/36. Bu kuru deneme depodaki eski genel HTML ile yapıldı.
+Play'deki son sürüm kodu kayıtlarda yok (Astra: "bilinmiyor"; yerel aday 321). RC için **322** önerilir; yüklemeden önce
+Play Console'daki son kod kullanıcı tarafından doğrulanmalı ve AAB kullanıcının yükleme anahtarıyla imzalanmalıdır.

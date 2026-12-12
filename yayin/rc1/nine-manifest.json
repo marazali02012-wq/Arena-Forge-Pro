@@ -1,0 +1,41 @@
+{
+  "kind": "Arena Forge Pro Faz 28 private PC/browser HTML candidate",
+  "html_sha256": "79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73",
+  "html_bytes": 87515930,
+  "rollback_html_sha256": "d47d0712bc03cea9b444bca08b0cf5f73362c9354a095b83a5c0df52d84bb39b",
+  "candidate_git": "6337026eb12f6d9a9464bce14c4f6d1e4b1bbc28",
+  "parts": [
+    {
+      "part": 1,
+      "zip": "Arena_Faz28_Dokuz_P0_Part_01.zip",
+      "member": "phase28-part-01.bin",
+      "zip_bytes": 21316008,
+      "zip_sha256": "29e0ccbfd87784bf2f7b9803eab20ac4d0832d332e7d1fe86f97653113169f08",
+      "raw_bytes": 29250000,
+      "raw_sha256": "90d6f07a396f9e2bd9d4f9e5b6b81f4ac186ec75b3c72f5dce06148405271fb7"
+    },
+    {
+      "part": 2,
+      "zip": "Arena_Faz28_Dokuz_P0_Part_02.zip",
+      "member": "phase28-part-02.bin",
+      "zip_bytes": 21805098,
+      "zip_sha256": "802653d35d492e43bc227618ede5deddcfa824658ae38ee18228c2e4ab25f946",
+      "raw_bytes": 29250000,
+      "raw_sha256": "54403f83ff7b3c949a184048273363e45cddfce67278d65d4f474c53ee1156d8"
+    },
+    {
+      "part": 3,
+      "zip": "Arena_Faz28_Dokuz_P0_Part_03.zip",
+      "member": "phase28-part-03.bin",
+      "zip_bytes": 20348094,
+      "zip_sha256": "de0dab8fef0caf1b389ea88716211009d0e29cc0c743659b4d1524289a30c8c4",
+      "raw_bytes": 29015930,
+      "raw_sha256": "4fd87f6bd52625c955b40fc2accdf52fb42fafe50305c977b034f3ae3e4b0043"
+    }
+  ],
+  "verified": {
+    "reassembled_html_sha256": "79f029f565ecaa8003cb22eedad205d3660765b777c1d5c57626faabf07ddd73",
+    "reassembled_html_bytes": 87515930,
+    "all_parts_sha_and_crc_verified": true
+  }
+}
