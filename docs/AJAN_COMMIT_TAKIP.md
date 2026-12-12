@@ -1374,3 +1374,6 @@ a4576bc — RC1.3 geçiş, durdurma ve geri dönüş planı sunucu/rc1/RC13-GECI
 
 ### 2026-12-12 — Astra / astra/rc13-reset-cloud-guard
 611dc2a — 0994046d + d3ca799 ve f777ea2 sonrasında seviye 1 sıfırlama, otomatik kayıtta 9999 krediyi 250 yaptı. VM + izole PostgreSQL düzeltme sonrası 0 POST, 9999 kredi ve revizyon 1. 28 yerel kontrol ve manuel onay geçti. Google oturumu açık engel. 325 deneme çıktısı yayın paketi değildir. Drive 1wAVIFJnrBQSV8g4P-aOThAMLdrhdZFVw.
+
+### 2026-12-12 — Astra / astra/rc14-reset-cloud-guard
+1005176 — Claude için RC1.4 c3a4af7 üzerine alınacak düzeltme. Mevcut d3ca799 + f777ea2 tek başına aynı seviyedeki bulut kaydını korumuyor. Korumalı 326 istemci 256d9a57 ve hakem 6dab19e9, çevrimdışı hazırlanan 6be25e5 sunucu giriş dosyası 784dcf8e. Üç hesap betiği test edilen korumalı 325 ile bayt eşit. Geçiş planı korundu. Gerçek Google oturumu kullanıcı dönüşü bekliyor. Drive 1-Jd8feqmw-pQE22t4XtUj7Oql5YpZNJe.
