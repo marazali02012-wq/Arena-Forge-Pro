@@ -11,7 +11,7 @@ async function check(key,request=fetch){
  if(!settings.ok||!(await settings.json()).external?.google)throw Error('Google provider disabled');
  const verifier=nonce(),challenge=createHash('sha256').update(verifier).digest('base64url');
  const url=api+'/authorize?'+new URLSearchParams({provider:'google',redirect_to:callback,code_challenge:challenge,code_challenge_method:'s256'});
- async function finish(code){
+ async function finish(code,verify){
   const res=await request(api+'/token?grant_type=pkce',{method:'POST',headers:{...headers,'Content-Type':'application/json'},body:JSON.stringify({auth_code:code,code_verifier:verifier})});
   if(!res.ok)throw Error('PKCE failed');
   const session=await res.json();
@@ -22,6 +22,7 @@ async function check(key,request=fetch){
    const user=await response.json();
    if(!response.ok||!user.id||user.id!==session.user?.id||user.is_anonymous||user.app_metadata?.provider!=='google'||
      !user.identities?.some(i=>i.provider==='google'))throw Error('Google identity not verified');
+   if(verify)await verify(user.id,auth);
   }finally{
    const logout=await request(api+'/logout?scope=local',{method:'POST',headers:auth});
    if(!logout.ok)throw Error('local logout failed');
