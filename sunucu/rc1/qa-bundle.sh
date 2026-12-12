@@ -7,7 +7,7 @@ src=${1:?online service checkout}
 ref=${2:?referee HTML}
 client=${3:?RC1 package HTML}
 dest=${4:?new private directory}
-[[ "$(sha256sum "$client"|cut -d' ' -f1)" = 85a40a1154c94154c136b3017fd94b4f15344e5120c49cfb9dbec418d0de54ca ]]
+[[ "$(sha256sum "$client"|cut -d' ' -f1)" = 256d9a5709ea529af7c95d904d97996a0ab00a7f81d29d3379d3d83d57fac0b6 ]]
 bash sunucu/rc1/prepare.sh "$src" "$ref" "$dest"
 install -m 600 "$client" "$dest/client.bin"
 cp sunucu/rc1/{client.cjs,stage-client.cjs,import.cjs,QA.md} "$dest"

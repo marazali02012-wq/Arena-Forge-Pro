@@ -327,6 +327,7 @@ def main():
     # Dot RC1.3 (325) teslimleri: M28+M32, M38+M39+M40 (dot-rc13/README.md).
     guarded('dot13_m28_m32', dot_rc13.rc13('m28_m32'))
     guarded('dot13_m38_m40', dot_rc13.rc13('m38_m40'))
+    guarded('qa_reset_cloud_guard', dot_rc13.qa_html('reset_cloud_guard'))
     # Server referee = online compose output without the Android stamp (Astra convention: referee vs package differ only in meta/title).
     ref = out / 'referee.html'
     if ref.exists(): ref.unlink()
