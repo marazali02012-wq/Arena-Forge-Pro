@@ -163,3 +163,13 @@ Kare: `evidence/C1-C5-webgl-swiftshader-15s.png`. Görünen büyük turuncu "Zı
 Çıktı: v310-source + C1,C2,C3,C5 → SHA-256 `066297fdbb9313c42d7eb4941e8697b2fae6703c6340f6c17e0f0683cda3f693`; `--revert` ile birebir
 `a7b255b9…` geri gelir. Ana dal, canlı sunucu, Play, Astra sunucusu, A14–A16 çizimleri ve mezar taşları değiştirilmedi;
 bu dal yalnız `qa/claude-combat/` ekler (oyun HTML'i git'te değiştirilmedi).
+
+## 12.12.2026 RC1 güncellemesi — güncel A15 tabanına uyum
+
+- **C2 RED (güncel A15):** QA `c2/BATTLE-RED-2026-12-12.md` — mevcut AFX sınırlarıyla (heavy .65/diğer .56, alpha .42, 3/6 üst sınır)
+  ölçülebilir kazanç yok. `patch.py`'den çıkarıldı; doğrudan kullanılmaz.
+- **C4a/C4b RED:** zaten üretime alınmamıştı.
+- **C5 v1 → QA C5 V2:** v1'in aynı-`elapsed` önbelleği farklı `px` çağrılarında (gövde/derinlik/mezar) aynı piksel ofsetini döndürüyordu
+  (QA `c5/C5-SOURCE-QA`: 20/50 px → 4,4/4,4; doğrusu 4,4/6,48). V2 piksel yerine üç mantıksal katsayıyı WeakMap'te yumuşatır.
+  `patch.py`'den çıkarıldı; yayın adayı `integration-phase28/c5/build-v2.py` kullanır.
+- `patch.py` artık yalnız **C1** ve **C3** içerir (A15'te çapaları birer kez — QA ön kontrolü). İçe aktarılabilir (`__main__` koruması).
