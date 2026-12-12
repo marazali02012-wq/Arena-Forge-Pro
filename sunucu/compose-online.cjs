@@ -13,6 +13,34 @@ function compose(s){
  edit("if(act==='colossus-start'){","if(act==='colossus-four'){await window.afpJoinFour(status,close);return;}if(act==='colossus-start'){");
  edit("if(e.target.closest('.afpce-close')){close();return;}","if(e.target.closest('.afpce-close')){window.afpCancelFour?.();close();return;}");
  edit('let fourSocket=null;','let fourSocket=null;window.afpCancelFour=()=>{if(fourSocket){fourSocket.cancelled=true;fourSocket.close();fourSocket=null}};');
+ edit('window.afpFourSeat=function(referee,matchId,seed){','window.afpFourSeat=function(referee,matchId,seed,profiles){');
+ edit('return {gold,energyCap,goldClock,energyLockTimer,hand:battleHandSlots,','return {cards:battleCardMap,account:profile,gold,energyCap,goldClock,energyLockTimer,hand:battleHandSlots,');
+ edit('function load(s){\n   ({gold,energyCap','function load(s){\n   battleCardMap=s.cards;profile=s.account;\n   ({gold,energyCap');
+ edit('const seats=[null,read()];\n for(let i=2;i<=4;i++){buildBattleDeck();seats[i]=read()}',`const seats=[null],base=profile;
+ for(let i=1;i<=4;i++){
+   const p=profiles?.[i-1];
+   if(p){
+     const deck=p.preparedDeckTypes;
+     profile={...base,...p};
+     if(!afDeckCopiesValid(deck)||deck.some(k=>!PREP_HERO_TYPES.includes(k)||!isUnlocked(k)))throw Error('invalid_loadout');
+     preparedDeckTypes=deck.slice();
+   }
+   if(p||i>1)buildBattleDeck();
+   if(p&&p.preparedDeckTypes.some((k,j)=>battleCardMap[j+1]?.type!==k))throw Error('deck_substitution');
+   seats[i]=read();
+ }`);
+ edit('const r=api.applyRemoteCommandRaw({type:',"context.opponentDeck=Object.values(battleCardMap).map(c=>c.type);const r=api.applyRemoteCommandRaw({type:");
+ edit('own:{hand:s.hand,gold:s.gold,cap:s.energyCap}',"own:{hand:s.hand,gold:s.gold,cap:s.energyCap,cards:Object.fromEntries(s.hand.map(id=>[id,s.cards[id]]))}");
+ edit('battleHandSlots=own.hand;', 'battleHandSlots=own.hand;battleCardMap=own.cards;');
+ edit('let socket,seq=0,finished=false;',`let socket,seq=0,finished=false;
+   const previousSend=AFP_LocalMatchAdapter.send,previousEnd=endGame;
+   endGame=function(...args){
+     if(window.__AFPOnlineContext===context){
+       finished=true;AFP_LocalMatchAdapter.send=previousSend;endGame=previousEnd;
+       if(socket){socket.cancelled=true;socket.close()}
+     }
+     return previousEnd.apply(this,args);
+   };`);
  return s;
 }
 module.exports=compose;

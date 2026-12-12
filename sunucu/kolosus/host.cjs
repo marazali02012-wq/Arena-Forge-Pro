@@ -2,7 +2,7 @@
 const fs=require('node:fs'),crypto=require('node:crypto'),http=require('node:http');
 const {createSession}=require('./session.cjs');
 const {openJournal}=require('./receipt.cjs');
-const PIN='096c68912e04c5d7eda73f8532f030cee5dc5860bd7247df75cd273eaa3e9fb8';
+const PIN='3bfe19833296499819f5057551fcde50c48cc0dfc334bfd8da416dd43ebb16ea';
 function factory(env,admin){
  const html=fs.readFileSync(env.AFP_FOUR_HTML);
  if(crypto.createHash('sha256').update(html).digest('hex')!==PIN)throw Error('wrong referee build');
@@ -71,13 +71,14 @@ function factory(env,admin){
    const session=createSession(id,{
      async start(){
        try{
+         const profiles=await require('./profiles.cjs').loadProfiles(admin,users);
          browser=await chromium.launch({executablePath:env.CHROMIUM,chromiumSandbox:env.AFP_LOCAL_QA!=='1',
           args:['--disable-gpu','--proxy-server=127.0.0.1:9','--disable-dev-shm-usage']});
          if(closed){await browser.close();throw Error('room closed')}
          page=await browser.newPage({viewport:{width:740,height:360}});
          await page.addInitScript(()=>localStorage.setItem('afpFtueOffV1','1'));
          await page.goto('http://127.0.0.1:'+server.address().port+'/');
-         await page.evaluate(([id,seed])=>{window.referee=afpFourSeat(true,id,seed);referee.start()},[id,seed]);
+         await page.evaluate(([id,seed,profiles])=>{window.referee=afpFourSeat(true,id,seed,profiles);referee.start()},[id,seed,profiles]);
          await update(0);clearTimeout(expire);task=setInterval(frame,100);
        }catch(e){stop(1011);throw e}
      },

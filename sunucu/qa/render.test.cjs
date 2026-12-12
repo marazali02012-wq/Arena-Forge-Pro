@@ -7,6 +7,14 @@ test('real Render entry point, local auth fixture, 4 seats, referee tick, authen
  const src=process.env.RENDER_SRC;
  require('../stage-server.cjs')(src,dir+'/server');
  const auth=http.createServer((req,res)=>{
+   if(req.url.startsWith('/rest/v1/afp_server_combat_profiles')&&process.env.AFP_PACKAGE_HTML){
+     const deck=JSON.parse(fs.readFileSync(process.env.AFP_PACKAGE_HTML,'utf8').match(/const AF3411_STARTER_MINION_IDS=(\[.*?\])/)[1]);
+     const rows=[0,1,2,3].map(i=>{
+       const profile=JSON.stringify({preparedDeckTypes:deck.slice(i).concat(deck.slice(0,i)),heroLevels:{},unlocked:Object.fromEntries(deck.map(k=>[k,true]))});
+       return {user_id:'qa-account-'+i,revision:1,source:'server_progression_v1',profile,profile_sha256:require('node:crypto').createHash('sha256').update(profile).digest('hex')};
+     });
+     res.setHeader('content-type','application/json');res.end(JSON.stringify(rows));return;
+   }
    const user=req.headers.authorization?.split(' ').pop();
    res.setHeader('content-type','application/json');
    res.end(JSON.stringify(req.url==='/auth/v1/user'?{id:user,is_anonymous:false}:[]));
