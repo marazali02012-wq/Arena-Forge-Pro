@@ -1146,3 +1146,11 @@ Ayrı entegrasyon dalında 20 yamalı `3dec8bf7846d4bc12e13eeffdadb88d64d12eb437
 - Dosyalar: `qa/v317-full-audit/p28-m01-motion/README.md`, `qa/v317-full-audit/p28-m01-motion/RED-v1.json`, `qa/v317-full-audit/p28-m01-motion/assess.py`, `qa/v317-full-audit/p28-m01-motion/capture.cjs`, `qa/v317-full-audit/p28-m01-motion/make-videos.sh`, `qa/v317-full-audit/p28-m01-motion/p28-motion.py`, `qa/v317-full-audit/p28-m01-motion/p28-v1-red.py`.
 
 Kupa Yolu 800×360 QA kanıt ZIP'i: 310.576 B; özel Drive kopyası SHA-256 `cf277706af99136a6e2aea26500c7290ce6f12cc1f41a5ae7f863d53b5760b73`, sahip erişimi ve içerik özeti doğrulandı.
+
+
+### 2026-12-12 — ChatGPT bağımsız RC1.2 P0 kapısı denetimi
+- Resmî taban: `2a8a3767a2113ee4b35483c781817e3f665e5a01` (3.60.324). QA: `qa/phase28-cross-agent-collection-20261212`, teslim `60af3179a625a64492e4cac626c5b7440d59b80e`.
+- P0 kapısında `set -e` ile grep/tail boru hattı test hatasını maskeleyebiliyor. Geri alınabilir yama `cdc0872f3361916f49c470cb4240cb3502d3e019`; izole shell regresyonu 7/7 beklenen sonuç, eski iki yanlış yeşil yeniden üretildi. Release entegrasyonu ve tam P0 tekrar testi BEKLİYOR; oyun maçı kabulü değildir.
+- HTML 15/15 ve AAB 11/11 parça hash eşleşti; birleşik HTML/AAB ve hakem SHA-256 eşleşti, AAB ZIP CRC ve gömülü HTML doğrulandı. Bundletool, gerçek Android ve canlı doğrulama yapılmadı.
+- 740/800 tarayıcı denemesi yönetici politikası nedeniyle engellendi; gerçek savaş, dört istemci, dokuz mod ve görsel kabul açık. Üretim/Play değişmedi.
+- Özel Drive yedeği: https://drive.google.com/file/d/1P7bhzyzmEDJvn5o_qM0xhpYKdTvjDjPx/view (ZIP SHA-256 `2c8a0e0e723dbb2d4d0196eb471463a5b2c01b13867f7a43e45342d73c26745f`).
