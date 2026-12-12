@@ -16,7 +16,7 @@
 
 | Kod | Minyon | Grup | Durum | Kanıt / açık iş |
 |---|---|---:|---|---|
-| M01 | Kılıçlı Asker | 1 | REDDEDİLDİ | [4b4d5dd](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4b4d5dd7eeb61e9bc24e7cc19f078b57e742ed87): W2 örtüşmeyi azalttı; tutuş ve süreklilik kabulü geçmedi. |
+| M01 | Kılıçlı Asker | 1 | REDDEDİLDİ (W1/W2) | [3cabd65](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3cabd65f923c04a58e9f2b23c705f4c94fdb5be2): iki ekranda arka askerin gerçek üçlü döngüsü; ön poz/maç açık. |
 | M02 | Ağır Zırhlı | 1 | TEST BEKLİYOR | Kalkan ve silahın aynı karede okunması açık. |
 | M03 | Orman Okçusu | 1 | TEST BEKLİYOR | Eski ok yedeği mevcut; birleşik maç kapsamı açık. |
 | M04 | Sıçrayan Koçbaşı | 1 | TEST BEKLİYOR | A05 ile aynı kart; eski ayrı ölüm/ileri hedef kanıtı var. |
@@ -77,6 +77,8 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M01 · aynı yetenekte üç gerçek kare, kontrollü QA, TEST BEKLİYOR.** 2026-12-12T06:48:21Z · Ajan 1 [3cabd65](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3cabd65f923c04a58e9f2b23c705f4c94fdb5be2) `dot/phase28-m01-m10-visual`, `qa/v317-full-audit/p28-m01-m10-visual/M01-NATIVE-PRIMARY-CYCLE.md`. Exact bb564 740/800; arka asker aynı cast hazırlık 12,92, birincil gerçek temas 13,24 (33→25 HP), toparlanma 13,28. K1/K2 ekran pozu bir önceki 40 ms bake, K3 güncel. Öndeki örtüşme/W2 örneği farklı aktör ve 14,08 birincil temas 0; arka kılıç ankrajı öne aktarılmadı. Özel Drive 1586513 B, CRC ve sahibiyle sınırlı SHA-256 `3b9524c447694b1a31fadd34c3ff206c5290e6123b86a3e90e075b06ad917be3` eş. Yeni çizim/yama/doğal tam maç/entegrasyon yok; W1/W2 RED korunuyor.
 
 **M12 R4 · gerçek iki temas, TEST BEKLİYOR.** 2026-12-12T06:46:22Z · Ajan 2 [4702ec9](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4702ec98cd15544abc73ed80ba7f6013c836395e) `dot/phase28-m11-m20-visual`, `qa/phase28-m11-m20-visual/M12-bb564-Sefer1-R4.md`. Exact bb564 740 sağ, 43 gerçek el okuması, 3 geçerli kullanıcı kartı, ilk temas İskelet Savaşçı son −5 HP; 150 ms sonra farklı Cüce Savaşçı −13 HP ve REC geri çekilme fazı. Aynı hedef veya kesin kimlik/raster kanıtı değil; gözlemci eksik `src` alanında temas sonrası durdu, sonuç yok. Yerel ham SHA `164dc8919f664d7df0a2d38ff013060c309409b3066167114a18584cbb0ae74a`, Drive yok. Oyun/ortak değişmedi.
 
