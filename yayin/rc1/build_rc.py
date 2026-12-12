@@ -319,6 +319,8 @@ def main():
     # ChatGPT QA (qa/phase28-cross-agent-collection c2ee12c2): bulut geri yükleme koruması ve teşhis yaşam döngüsü; hakem de içerir.
     guarded('qa_cloud_restore_guard', dot_rc13.qa_html('cloud_restore_guard'))
     guarded('qa_audit_lifecycle', dot_rc13.qa_html('audit_lifecycle'))
+    guarded('qa_account_slot_guard', dot_rc13.qa_html('account_slot_guard'))
+    guarded('qa_account_rollback', dot_rc13.qa_html('account_rollback'))
     # Server referee = online compose output without the Android stamp (Astra convention: referee vs package differ only in meta/title).
     ref = out / 'referee.html'
     if ref.exists(): ref.unlink()

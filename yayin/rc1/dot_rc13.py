@@ -32,7 +32,12 @@ RECIPES = {  # name: (path, git blob, mode)
     'reward_fast': ('qa/phase28-reward-ui-fast/apply.py', 'addd11c461d089fc87d23986e6b211113c657690', 'adapted'),
 }
 QA = 'qa/v317-full-audit/integration-phase28/cross-agent-collection/'
-QA_HTML = {'cloud_restore_guard': (QA + 'cloud-restore-guard.cjs', None), 'audit_lifecycle': (QA + 'audit-lifecycle.cjs', None)}
+QA_HTML = {
+    'cloud_restore_guard': (QA + 'cloud-restore-guard.cjs', 'd646c582d3a046b12ef23f2872469215dd536ac9'),
+    'audit_lifecycle': (QA + 'audit-lifecycle.cjs', '6723c10d34260b3a0b779efd05fb6fd0b0a5a915'),
+    'account_slot_guard': (QA + 'account-slot-guard.cjs', '11a6abcc6dc07f13bf89ed14e93c8a44b442cdf3'),
+    'account_rollback': (QA + 'account-rollback.cjs', '8c4903b63a2603c292b998b533a7ab52c6527ddb'),
+}
 
 
 def blob(b): return hashlib.sha1(b'blob %d\0' % len(b) + b).hexdigest()
@@ -180,7 +185,9 @@ def step(name):
 def qa_html(name):
     """ChatGPT QA HTML edits (cloud restore guard, diagnostic lifecycle): exact edit list read from the pinned QA file, applied by anchor."""
     def fn(data):
-        p = R / QA_HTML[name][0]; src = p.read_text('utf-8')
+        p = R / QA_HTML[name][0]
+        if blob(p.read_bytes()) != QA_HTML[name][1]:
+            raise RuntimeError(f'{name}: QA source hash mismatch')
         import json, subprocess
         js = ("const fs=require('fs'),vm=require('vm');const m={exports:{}};vm.runInNewContext(fs.readFileSync(process.argv[1],'utf8')+"
               "'\\nmodule.exports.edits=edits;',{require,module:m});process.stdout.write(JSON.stringify(m.exports.edits));")
