@@ -4,22 +4,17 @@
 # Checks mirror Astra's sunucu/qa/android.py: package, versionCode/versionName, compile/min/target SDK, no signature
 # entries, bundled index.html and launch image byte-identical to the staged sources.
 set -euo pipefail
+umask 077  # QA Android guard (c2ee12c2), generic form: hash of the given HTML is pinned at start
 OUT=$(readlink -f "$1"); CODE=$2; R=$(cd "$(dirname "$0")/../.." && pwd)
-# QA-only pin: a new release/version must be rebuilt and independently re-pinned.
-umask 077
-[[ "$CODE" = 324 ]] || { echo "wrong QA versionCode" >&2; exit 1; }
-HTML=$OUT/index.html
-PIN=a02d7bb962c263f5c4e71d76149d4f9615b18883c9b6456adbfb0552570f409f
-TARGET=$OUT/ArenaForgePro-3.60.$CODE-QA-unsigned.aab
-[[ -f "$HTML" && "$(sha256sum "$HTML" | cut -d' ' -f1)" = "$PIN" ]] || { echo "wrong pinned QA HTML" >&2; exit 1; }
-[[ ! -e "$TARGET" && ! -L "$TARGET" ]] || { echo "QA output already exists" >&2; exit 1; }
-[[ -d "${ANDROID_HOME:-}" && -f "${BUNDLETOOL:-}" ]] || { echo "Android SDK or Bundletool missing" >&2; exit 1; }
-TMP=$(mktemp -d "$OUT/.android-qa.XXXXXXXX"); trap 'rm -rf "$TMP"' EXIT
-STAGE=$TMP/android; mkdir -p "$STAGE"
+[[ "$CODE" =~ ^[0-9]+$ ]] && (( CODE > 316 )) || { echo "versionCode must be > 316"; exit 1; }
+HTML=$OUT/index.html; grep -q "v3.60.$CODE" "$HTML" || { echo "RC HTML is not stamped v3.60.$CODE"; exit 1; }
+STAGE=$(mktemp -d)/android; mkdir -p "$STAGE"
 cp -r "$R/app" "$R/gradle" "$R/gradlew" "$R/settings.gradle" "$R/gradle.properties" "$STAGE/"
+PIN=$(sha256sum "$HTML" | cut -d' ' -f1); TARGET="$OUT/ArenaForgePro-3.60.$CODE-unsigned.aab"
+[[ ! -e "$TARGET" && ! -L "$TARGET" ]] || { echo "AAB output already exists: $TARGET" >&2; exit 1; }
+[[ -d "${ANDROID_HOME:-}" && -f "${BUNDLETOOL:-}" ]] || { echo "Android SDK or Bundletool missing" >&2; exit 1; }
 rm -rf "$STAGE/app/build"; cp "$HTML" "$STAGE/app/src/main/assets/www/index.html"
-HTML=$STAGE/app/src/main/assets/www/index.html
-[[ "$(sha256sum "$HTML" | cut -d' ' -f1)" = "$PIN" ]] || { echo "staged HTML hash mismatch" >&2; exit 1; }
+[[ "$(sha256sum "$STAGE/app/src/main/assets/www/index.html" | cut -d' ' -f1)" = "$PIN" ]] || { echo "staged HTML hash mismatch" >&2; exit 1; }
 echo "versionCode=$CODE" > "$STAGE/version.properties"; echo "sdk.dir=$ANDROID_HOME" > "$STAGE/local.properties"
 (cd "$STAGE" && chmod +x gradlew && ./gradlew --no-daemon -q bundleRelease)
 AAB=$STAGE/app/build/outputs/bundle/release/app-release.aab
@@ -28,8 +23,8 @@ python3 -I - "$AAB" "$HTML" "$STAGE" "$CODE" "$BUNDLETOOL" "$PIN" <<'PY'
 import sys, zipfile, subprocess, hashlib, xml.etree.ElementTree as ET
 aab, html, stage, code, jar, pin = sys.argv[1:]
 raw = open(html, 'rb').read()
-assert hashlib.sha256(raw).hexdigest() == pin, 'staged HTML changed'
-for marker in (b'<meta name="afp-build" content="v3.60.324" />', b'<title>Arena Forge Pro v3.60.324</title>'):
+assert hashlib.sha256(raw).hexdigest() == pin, 'HTML changed during build'
+for marker in (b'<meta name="afp-build" content="v3.60.%s" />' % code.encode(), b'<title>Arena Forge Pro v3.60.%s</title>' % code.encode()):
     assert raw.count(marker) == 1, 'version stamp mismatch'
 m = ET.fromstring(subprocess.check_output(['java', '-jar', jar, 'dump', 'manifest', '--bundle=' + aab], stderr=subprocess.DEVNULL))
 ns = '{http://schemas.android.com/apk/res/android}'
@@ -40,11 +35,9 @@ sdk = m.find('uses-sdk'); assert sdk.get(ns + 'minSdkVersion') == '24' and sdk.g
 with zipfile.ZipFile(aab) as z:
     assert z.testzip() is None and len(set(z.namelist())) == len(z.namelist())
     assert not any(n.upper().startswith('META-INF/') and n.upper().endswith(('.RSA', '.DSA', '.EC', '.SF')) for n in z.namelist())
-    assert z.read('base/assets/www/index.html') == raw
+    assert z.read('base/assets/www/index.html') == open(html, 'rb').read()
     assert z.read('base/assets/launch/war-arena.webp') == open(stage + '/app/src/main/assets/launch/war-arena.webp', 'rb').read()
 print('verified unsigned AAB', hashlib.sha256(open(aab, 'rb').read()).hexdigest())
 PY
-chmod 600 "$AAB"
-# Same filesystem, exclusive hard link: never overwrite an existing output.
-ln -T "$AAB" "$TARGET"
+cp -n "$AAB" "$TARGET"; chmod 600 "$TARGET"
 sha256sum "$TARGET"

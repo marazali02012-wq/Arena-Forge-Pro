@@ -1,0 +1,8 @@
+# RC1.2 diagnostic lifecycle candidate
+Release 3.60.324 / 2a8a3767a2113ee4b35483c781817e3f665e5a01. Original private HTML SHA-256 40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e. Candidate 7ceb811f5030478b1d492f598000191387221e5703b47380fd6f9469d9ddcf09.
+
+Root cause: afp296Audit.next persists across matches even though elapsed resets; seen Set retains UID/reason across all matches, suppressing issues when IDs are reused or not assigned. Fix resets timing and diagnostic maps at af330StartMatch, uses weak unit-object keys with per-unit reason sets, preserves existing 200-entry history. No gameplay, P2, balance, rendering, atlas, or network changes. Three unique anchors, exact reverse restored original SHA-256, affected full script syntax passed (1/1).
+
+Node 22.16.0, actual source functions extracted into VM with synthetic units, simulated clock and dependencies. Original 2/7, candidate 7/7, no skips. 10,000 synthetic reports preserve latest 200 and weak-keyed deduplication. This is not a measured GC, RAM, FPS, native Canvas, long full battle, or physical Android test; actual performance and visual acceptance remain open. Browser blocked in earlier audit. No release/live/Play write. No new Dot commits on the six checked minion branches at start of this audit.
+
+Apply: node audit-lifecycle.cjs apply index.html candidate.html; AFP_HTML=candidate.html node --test audit-lifecycle.test.cjs. Reverse: node audit-lifecycle.cjs reverse candidate.html restored.html. Preserve exact input pin; integrate the three edits into canonical build, regenerate pins and AAB and run full P0 plus real battle diagnostics before publication. No private HTML in ZIP or GitHub.

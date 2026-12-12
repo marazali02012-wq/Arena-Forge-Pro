@@ -1,0 +1,14 @@
+--- a/sunucu/kolosus/host.cjs
++++ b/sunucu/kolosus/host.cjs
+@@ -123,7 +123,10 @@
+      if(closed||!users.includes(uid))return {ok:false};
+      ws.fourMatched=true;sockets.add(ws);ws.once('close',()=>sockets.delete(ws));
+      ws.send(JSON.stringify({type:'match_found',matchId:id,seed,partySize:4,modeId:'colossus'}));
+-     return session.attach(uid,ws);
++     const entry=session.attach(uid,ws);
++     // A successful rejoin starts a new disconnect window, even between ticks.
++     if(entry.ok)offline.delete(entry.seat);
++     return entry;
+    }};
+  };
+  createMatch.saved=savedRooms;

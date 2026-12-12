@@ -1,0 +1,9 @@
+# RC1.2 cloud restore guard — independent candidate
+
+Release 3.60.324 @ 2a8a3767a2113ee4b35483c781817e3f665e5a01. Exact private input SHA-256 40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e. Candidate 01bcdecfc1b31b7302e3f53cbcc0522881e973dd8ef6066a5fa234d92189c3df. Three unique string anchors; no other HTML changes.
+
+Root cause: cloudHead treated malformed responses as no saved profile; restoreCloud validated general profile shape and owner but did not require positive safe revision and integer level/coins matching save_data. Inconsistent rows could overwrite local progress. Fix rejects these before confirmation and any local write. Existing account ownership and backup behavior preserved. Matches numeric consistency expected by cloud.sql; legacy inconsistent rows must be reconciled, not silently converted.
+
+Node 22.16.0 VM: actual cloudHead, restoreCloud and inspectProfileRecord extracted from pinned HTML; mocked request, storage, UI and reload. Baseline 4/8, candidate 8/8, no skips. Exact reversal and affected full script syntax verified. Not a browser, real Google account, PostgreSQL, trophy settlement, live payment or Android acceptance. SQL audit not completed: PostgreSQL unavailable. No live service was contacted.
+
+Integration: node cloud-restore-guard.cjs apply index.html guarded.html; AFP_HTML=guarded.html node --test cloud-restore-guard.test.cjs. Reverse: node cloud-restore-guard.cjs reverse guarded.html restored.html. The script accepts only the exact RC1.2 base; if a newer candidate exists, re-audit the anchors and retest rather than removing the pin. Carry the three changes into the canonical build, regenerate referee and AAB with all hash pins and manifest, retest stage adapter and full P0 suite before release. No production/Play write. Private HTML not committed or in this ZIP.

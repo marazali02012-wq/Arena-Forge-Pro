@@ -1,0 +1,15 @@
+--- a/yayin/rc1/p0-tests.sh
++++ b/yayin/rc1/p0-tests.sh
+@@ -2,9 +2,10 @@
+ # RC1 P0 release tests (local only; never touches live Render/Supabase/Play).
+ # usage: yayin/rc1/p0-tests.sh RC_OUT_DIR ONLINE_SERVER_SRC_WITH_NODE_MODULES
+ # NODE_PATH must provide ws and pg (and playwright); CHROMIUM must point to a Chromium binary.
+-set -e
++set -eo pipefail
+ OUT=$(readlink -f "$1"); RSRC=$(readlink -f "$2"); R=$(cd "$(dirname "$0")/../.." && pwd); S=$R/sunucu
+-REF=$OUT/referee.html; PKG=$OUT/index.html; C5=$(ls $OUT/*-c5v2.html | head -1)
++REF=$OUT/referee.html; PKG=$OUT/index.html
++C5_candidates=("$OUT"/*-c5v2.html); C5=${C5_candidates[0]}; test -f "$C5"
+ echo "== server DB chain (fresh disposable PostgreSQL)"; $R/yayin/rc1/fresh-pg.sh node --test $R/yayin/rc1/server-db-chain.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+ cd $S
+ echo "== Google PKCE + cloud patch on A15+C5V2 input"; AFP_HTML=$C5 node --test google.test.cjs patch-cloud.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"

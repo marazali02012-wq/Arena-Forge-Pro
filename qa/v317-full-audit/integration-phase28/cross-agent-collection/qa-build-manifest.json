@@ -1,0 +1,76 @@
+{
+  "status": "QA_ONLY_NOT_RELEASE",
+  "base_commit": "2a8a3767a2113ee4b35483c781817e3f665e5a01",
+  "version": "3.60.324",
+  "canonical_build_executed": false,
+  "base_input_verified": true,
+  "c5_stage_verified": false,
+  "artifacts": {
+    "index.html": {
+      "sha256": "a02d7bb962c263f5c4e71d76149d4f9615b18883c9b6456adbfb0552570f409f",
+      "bytes": 92542407
+    },
+    "referee.html": {
+      "sha256": "d3386f1b5a9b4f5a4bfdc6add8174f59eb342e3c45c2c251d24e3613d98ca406",
+      "bytes": 92542407
+    },
+    "managed-source.bin": {
+      "sha256": "5d66431f7245ee5706a2fd40ed39f45e4ae6b9a83a418702c24ae0058011799d",
+      "bytes": 92546348
+    }
+  },
+  "source_overlay": {
+    "yayin/rc1/p0-tests.sh": {
+      "original": "5d869bb9fc489b71e7e19caf04d149f8ab249fa5",
+      "candidate": "7e91068368de9cb463d30735693f3f149a8cbe60"
+    },
+    "sunucu/kolosus/receipt.cjs": {
+      "original": "4d0fc4bcf2a9a96fcde9b0238d578252f7486e2d",
+      "candidate": "d9b571b6463a5dbf8f17a8ebe60358aa62091955"
+    },
+    "sunucu/kolosus/host.cjs": {
+      "original": "9c22ca239cc7259fa53657d9598d9dfb9ff8954b",
+      "candidate": "8fecbbd679f627c29c2267ba1763a0eb0002a6c8"
+    },
+    "sunucu/rc1/client.cjs": {
+      "original": "749d724355bb53ce4ff7d57bb646296f48ea69a0",
+      "candidate": "337b7dea9b98adfa7f0e896b0a237f9263b1b49d"
+    },
+    "sunucu/duel/referee.cjs": {
+      "original": "5a437f76e099d18cb2aa06ae919b17b929c8b68b",
+      "candidate": "c560392423708a9b3eaa55c731339165a7fe6c69"
+    },
+    "sunucu/rc1/prepare.sh": {
+      "original": "ec6b0a00fac1007c0c6ff885f4c449a1543c3cc3",
+      "candidate": "32ffbf91e2defa69dec7a3698caead9e3d0d5331"
+    },
+    "sunucu/rc1/qa-bundle.sh": {
+      "original": "c31a92e02000a1e0165c4ff8f896cc780337cf61",
+      "candidate": "b31fc1c07ba0316c4ac2b74469fb50da2b583623"
+    },
+    "sunucu/rc1/stage-client.cjs": {
+      "original": "c3d1e248fc1446bcd02edc6bb424be39909b7341",
+      "candidate": "8d10815f69a9d772a49cce32f9e0276a3bd1e2ad"
+    },
+    "sunucu/qa/mode-ledger.test.cjs": {
+      "original": "35a6c9173916d66cd722d34f5db11ccfc969f31f",
+      "candidate": "5a7f774ed76feaa8dee3223412374da6cab706bd"
+    },
+    "yayin/rc1/native_rc.cjs": {
+      "original": "d90f383c5989083296761b4dd59d30b04590cd4f",
+      "candidate": "87b39467be8aa64ff07679677dfebd982e6772f4"
+    }
+  },
+  "aab": null,
+  "android_built": false,
+  "full_p0_passed": false,
+  "release_approved": false,
+  "blocked": [
+    "canonical build from private inputs",
+    "real four-client and nine-mode tests",
+    "PostgreSQL and real Google login",
+    "native visual and physical Android performance",
+    "new Android AAB and Bundletool validation"
+  ],
+  "warning": "managed-source.bin is not isolated; do not launch. Never upload QA artifact to Play."
+}

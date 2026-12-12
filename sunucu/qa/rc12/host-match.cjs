@@ -7,7 +7,7 @@ async function run(){
  assert.equal(process.env.AFP_DISPOSABLE_DB,'yes');
  assert(process.env.PGHOST.startsWith('/tmp/'));
  const html=fs.readFileSync(process.env.AFP_PACKAGE_HTML);
- assert.equal(createHash('sha256').update(html).digest('hex'),'a02d7bb962c263f5c4e71d76149d4f9615b18883c9b6456adbfb0552570f409f');
+ assert.equal(createHash('sha256').update(html).digest('hex'),'87f69a7ed0c5801b55a96cc740739ed382b659bacf892e4f8b8cbc8a8679c726');
  const pg=new(require('pg').Client)();await pg.connect();
  const users=Array.from({length:4},()=>randomUUID());
  const dir=fs.mkdtempSync('/tmp/rc12-'),file=dir+'/host.db';

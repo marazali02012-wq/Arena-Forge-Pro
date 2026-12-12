@@ -1,0 +1,9 @@
+# RC1.2 mode receipt read retry — independent QA candidate
+
+Base release/phase28-rc1 @ 2a8a3767a2113ee4b35483c781817e3f665e5a01. Source client.cjs Git blob 749d724355bb53ce4ff7d57bb646296f48ea69a0; candidate 337b7dea9b98adfa7f0e896b0a237f9263b1b49d. Private HTML SHA-256 40c5bc0017bde06d0f73fe704282cc500dd4f326236685a88f81dd2e55e6888e verified.
+
+Root cause: afpReadMode has four polling attempts but any thrown read error terminates the entire loop. The read-only receipt RPC can fail transiently after the server records a reward. Retry inside existing finite 0/500/1500/3000ms schedule; fail closed before retry if account, ownership or revision changes. Last error still propagates. No additional reward writes or altered amounts. No automatic reconciliation of revision gaps, which still requires a cloud restore. This patch targets the RC staged managed-client adapter, not every local mode path.
+
+Node 22.16.0, exact source bridge in VM, simulated RPC, storage and clock. Baseline 4/17 pass, 13 fail; candidate 17/17, no skips. Nine mode IDs share same reader; eight additional cases include exhausted errors, account change, revision change, owner change, wrong mode/revision, storage refusal, absent receipt, concurrent receipt reads. Patch applies and reverses byte-exact, source syntax passes. Stage builder on exact RC HTML succeeds; output differs only in bridge source, both affected full scripts parse. No real battle, PostgreSQL, live accounts, Android or actual network test. Existing server ledger not modified.
+
+Apply in clean release worktree after verifying original source blob: git apply --check rc12-mode-receipt-retry.patch; git apply rc12-mode-receipt-retry.patch; CLIENT_SOURCE="$PWD/sunucu/rc1/client.cjs" node --test mode-receipt-retry.test.cjs. Reverse with git apply -R. Full managed-client integration and real nine-mode/online validation remain mandatory. Preserve Dot and prior patches; no release or production changes.
