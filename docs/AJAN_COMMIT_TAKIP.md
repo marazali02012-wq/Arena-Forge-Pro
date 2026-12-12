@@ -27,11 +27,11 @@
 | M09 | Cüce Savaşçı | 1 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M10 | Kızıl Düellocu | 1 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M11 | Dövüş Ustası | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M12 | Mızrak Ustası | 2 | TEST BEKLİYOR | [b344af9](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b344af9e8e92255b2f359674b5784cd36242a486): Sefer maçı bitti; M12 çift teması gözlenmedi. |
+| M12 | Mızrak Ustası | 2 | TEST BEKLİYOR | [8be8c9e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8be8c9e8d1ba1692025efbeaff47202204de44e3): 740 sağda gerçekten çıktı; çift temas gözlenmedi. |
 | M13 | Elit Kadın Savaşçı | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M14 | Samuray | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M15 | Ork Savaşçı | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
-| M16 | İskelet Savaşçı | 2 | TEST BEKLİYOR | A13: ayrı dallarda sınırlı doğal ve kontrollü test; yeni çizim ChatGPT ile çakışmaz. |
+| M16 | İskelet Savaşçı | 2 | TEST BEKLİYOR | [1bfeedd](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1bfeedd3d643d2c2515cbd8feacdea5358e94693): dokuz P0 ayrı izole Canvas yedeği eş; WebGL/tam savaş ayrı. |
 | M17 | İskelet Kalkanlı | 2 | REDDEDİLDİ (önceki aday) | A14: eski kalkan kubbesi içinde emilim işareti okunamadı; aday reddedildi. |
 | M18 | Buz Şövalyesi | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
 | M19 | Buz Muhafızı | 2 | EKSİK | Son ortak adayda bu kabul matrisi doğrulanmadı. |
@@ -77,6 +77,10 @@
 | M59 | Zincir Kıran | 6 | TEST BEKLİYOR | [adce861](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/adce8616624ca7ff7340f3d3c6f25e460ef8da59): 800'de tarayıcı açılış engeli; zincir sonucu yok. |
 
 ## Yeni P0 yayın sırası
+
+**M12 · R3 gerçek sahaya çıkış, TEST BEKLİYOR.** Ajan 2 [0da1dc6](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0da1dc6ddc9f63e8ff5e7c315b752af5eb10fb87) 2026-12-12T06:38:00Z, açıklama düzeltmesi [8be8c9e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8be8c9e8d1ba1692025efbeaff47202204de44e3) 2026-12-12T06:38:06Z, `dot/phase28-m11-m20-visual`, `qa/phase28-m11-m20-visual/M12-bb564-Sefer1-R2-R3.md`. Exact bb564 740 Sefer1, yerel misafir eğitim atlama; R2 gözlemci hatası ilk hamleden önce. R3 sağ koridorda gerçek M12 27,7483 sn, 123 HP; UID null ve hedef teması/çift isabet gözlenmedi. 41,30 sn doğal kayıp, 1 gerçek kart, tek +40/+35, iki soğuk kayıt. Kaynak, aday HTML ve ortak değişmedi; Drive doğrulanmadı, görsel kabul yok.
+
+**M16/A13 · dokuz P0 ayrı upstream Canvas kanıtı, TEST BEKLİYOR.** [14ea53d](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/14ea53de5ed208469e39603fbf04751564e6d271) 2026-12-12T06:17:45Z, `qa/v317-full-audit/integration-phase28/a13/NINE-P0-FALLBACK-QA-2026-12-12.md`: bozuk WebP ile eski görsel geldi, ilk A/B raster eş değildi. [1bfeedd](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1bfeedd3d643d2c2515cbd8feacdea5358e94693) 2026-12-12T06:22:35Z, `qa/v317-full-audit/integration-phase28/a13/NINE-P0-PIXEL-GATE-2026-12-12.md`: exact `bcbaa3a7fb803391a3496b0d7b23d30dcb4526285bfbd466efb79c5a41318ea5` gerçek Chromium izole çizici koşulu reset/same snapshot ile 740 müttefik üst/800 rakip alt A/A, B/B ve A/B eş. Birlikte koşul düzeltmesi; tek başına fark nedeni izole değil. Bu doğal tam maç/tam ekran değil; WebGL bağlamı ortamda kurulamadı, Astra ve ortak oyun değişmedi. Sahibiyle sınırlı Drive meta 79897 B, SHA-256 `9dad21e86e415a6df7d170de8675d4dfeb4404525febe107692be1da8fee40d7` eş; bu kontrolde ZIP açılmadı. İlk protokol: Sahibiyle sınırlı Drive meta 3123643 B, SHA-256 `23fad991fc2cb31df5ac1a0666aa9e27489d06d103945dc7c2f996054c6819b1` eş; bu kontrolde ZIP açılmadı. Açık eski RED'ler başka hash'e taşınmadı.
 
 **M43 Işık Şifacısı · 800 yerel aday olumlu, genel TEST BEKLİYOR.** 2026-12-12T06:35:41Z · Ajan 5 [e5ecbaa](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e5ecbaa658adeedcc881fba896cadb2b8168c138) `dot/phase28-m41-m50-visual`, `qa/v317-full-audit/phase28-m43-recipient/NATIVE-SEFER21-800-CANDIDATE.md`. Exact `9ae3938651170def15fc214fa08dd09d7f7a988e780e1ec13195cb3698a71de9` (taban bb564, exact inverse), 800 Sefer21 doğal 50,135 sn mağlubiyet, 11 oyuncu/7 BOT, 0 hata. UID22 56→74,54 HP; yanındaki rakip eski en-yakın seçim adayı iken çizilen frame4 tam gerçek alıcıda; ayrı gerçek cast de hizalı. 45'er native çizim. Önceki stok aynı-takım RED başka doğal maç, katı eş koşullu A/B değil. 740/diğer takım ve koridorlar/çevrim içi açık; ortak ve entegrasyon kuyruğu aynı. Özel Drive 2090838 B, CRC ve sahibiyle sınırlı SHA-256 `c528576048ef75df47140ec6025dd9283715fc73e9f157ed2e29168f752ae13f` eş.
 
