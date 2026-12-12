@@ -1420,3 +1420,9 @@ a4576bc — RC1.3 geçiş, durdurma ve geri dönüş planı sunucu/rc1/RC13-GECI
 - Kod değişmedi; gerçek hata bulunmadı. Araçlar ve tablo: `qa/phase28-claude-audit/README.md`. Kanıt (özel): Drive RC1.4b klasörü, Claude_Faz28_Sistem_Denetimi_RC1.4b_kanit.zip.
 - Sandık 3/3, Pass/Kupa Yolu, etkinlik ödülü geçti. Dokuz mod × (800, 740 düşük, 740 seviye 1) yerleşik afp296 denetimi 0 sorun. 59 tür görünmez birim 0 (Kül Mandası yutması kasıtlı). 6 ardışık maç sızıntı yok (heap 70,5 MB sabit), çizim belleği sınırlı. A15→326 kayıt geçişi kayıpsız.
 - ChatGPT d989d05 geri yükleme yarışı yaması ChatGPT'nin nihai entegrasyonuna bırakıldı (çakışan derleme yapılmadı). Açık: fiziksel düşük Android, gerçek Google girişi, imza/Play.
+
+
+### ChatGPT — RC1.4b AAB bağımsız geri okuma + restore guard entegrasyon hazırlığı
+- Claude 00dc4c6c ve takip 6dbf9de1 doğrulandı; oyun kodu değişmedi, testleri tekrarlanmadı. Resmî 066c50be korunuyor. Drive RC1.4b AAB 11/11 parça hash, 67973407 B e6564996…, 65 CRC PASS, gömülü HTML 256d9a57… birebir; gömülü HTML 15/15 dilim hash eşit. İmza yok; bundletool tekrar çalıştırılmadı.
+- Gerçek RC1.4b HTML üzerinde a9fa388a blob'lu tarif 5 benzersiz çapa, ters dönüş birebir. Aday 4ec104ae… ve hakem 28ac4dfa… önceki QA ile aynı. 116 script bloktan yalnız 2 bulut scripti değişti, Node syntax PASS; diğer baytlar aynı.
+- Ayrı entegrasyon dalı qa/phase28-rc14b-restore-integration, HEAD e8c5506d31e66a4e9f35429c92951a27c0b360df, 066c50be tabanı +13 commit. Tarif/test exact blob, canonical builder, 8 pin dosyası ve P0 restore test kapısı hazır. Bu dalda eski RC1.4b manifesti AAB henüz üretilmediği için korunuyor ve QA-RESTORE-INTEGRATION.md ile açıkça yayın dışı. Tam canonical build/P0 ve Gradle AAB çalıştırılmadı (bu ortamda Android SDK/Gradle/bundletool yok); yeni AAB/Drive yedeği yok. Önceden gönderilmiş POST yarışı Astra alanında açık. Gerçek Google ve fiziksel Android açık. Canlı/Play/release değişmedi.
