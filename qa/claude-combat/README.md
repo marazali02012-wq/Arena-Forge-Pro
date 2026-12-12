@@ -50,3 +50,22 @@ Kıyas aynı savaş akışı için **C1 ↔ C1+C2**:
 | 12 | 9249 → 6812 | 5149 → 3081 |
 
 Gürültü tabanı (aynı durumun art arda iki çizimi) 170–2550 px. Görsel: `evidence/C2-once-sonra-12s.png` (üst önce, alt sonra).
+
+## C3 — Kalabalıkta öndeki minyon arkadakinin altında kalıyordu
+
+**Kök neden:** `draw()` birimleri `lane, x` ile sıralıyor. Yan yuva (`_afMeleeFlankSide`), kalabalık geçişi
+(`_afCrowdPassSide`) ve portal yuvası birimleri ekranda dikey kaydırıyor (`af304LaneDY`), fakat sıralama bunu görmüyordu.
+Sonuç: aynı koridorda çakışan çiftlerin ~%43'ünde ekranda önde (aşağıda) duran birim, arkadakinin altına çiziliyordu
+ve eşit derinlikte her zaman sağdaki taraf üste geliyordu.
+
+**Düzeltme:** Koridor içinde anahtar = zemin ayak y'si (koridor merkezi + çizicinin kullandığı aynı yan ofset; zıplama/poz hariç,
+1 px), eşitlikte eski x sırası. Yalnız çizim sırası; `units` dizisi, konum, çarpışma, hedef ve hasar değişmez.
+
+| Seed (36 birim, 30 sn) | Ters derinlikli çakışan çift (kare toplamı) | Sonra |
+|---|---|---|
+| 11 | 22355 / 51545 çift | 0 / 46256 |
+| 5 | 20176 / 49088 çift | 0 / 49331 |
+
+draw p95 6,0→6,6 ms ve 5,9→6,3 ms (sıralama anahtarı maliyeti, gürültü düzeyinde). JS/draw hata 0.
+Görsel: `evidence/C3-once-sonra-11s.png`. Not: tohumlu testte çizim de aynı Math.random dizisini tükettiği için sıra değişimi
+sonraki rastgele sayıları kaydırır; savaş mantığına bağımlılık yok.

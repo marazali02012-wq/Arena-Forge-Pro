@@ -30,6 +30,16 @@ P('C2', 'kalabalık isabet efekti yoğunluğu',
   "if(c2n>=2)return;"
   "emit(key,cx,cy,px*(key==='heavy_impact'?(c2n?1:1.20):1)*(c2n?.85:1),{minor:true,flip:u.x>target.x,alpha:.86*(c2n?.62:1),hitFx:true});")
 
+# C3 — Kalabalıkta öndeki minyon arkadakinin altında kalıyordu. Çizim sırası koridor
+# içinde yalnız x'e göreydi; oysa yan yuva / kalabalık geçişi / portal yuvası birimleri
+# dikeyde kaydırıyor (af304LaneDY). Ressam sırası artık zemin ayak y'sine göre
+# (koridor merkezi + aynı yan ofset, zıplama/poz hariç, 1 px kova), eşitlikte eski x sırası.
+# Yalnız çizim; konum, çarpışma, hedef, hasar değişmez.
+P('C3', 'kalabalık derinlik sırası',
+  "const af320Order=units.slice().sort((a,b)=>((a.lane|0)-(b.lane|0))||(a.x-b.x));",
+  "const af320Order=units.slice();/*CLAUDE-C3*/for(const u of af320Order){let gy=0;try{const px=(u._vis&&u._vis.px)||H*.12;gy=laneY(u.lane,laneX(u.x))+af304LaneDY((u._afSkeletonCloneSide||0)*px*.15+af34034MeleeFlankOffset(u,px));}catch(_){gy=0;}u._c3Y=Number.isFinite(gy)?Math.round(gy):0;}"
+  "af320Order.sort((a,b)=>((a.lane|0)-(b.lane|0))||(a._c3Y-b._c3Y)||(a.x-b.x));")
+
 def main():
     a = sys.argv[1:]
     revert = '--revert' in a
