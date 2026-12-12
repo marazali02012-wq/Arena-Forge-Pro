@@ -1,0 +1,89 @@
+0 {
+  damage: 21,
+  targets: 262,
+  elapsed: 4.000000000000002,
+  verdict: null,
+  hp: 60.39999999999877
+} 4
+5 {
+  damage: 124,
+  targets: 1429,
+  elapsed: 24.00000000000007,
+  verdict: null,
+  hp: 647.1999999999954
+} 4
+10 {
+  damage: 192,
+  targets: 2305,
+  elapsed: 44.000000000000355,
+  verdict: null,
+  hp: 571.5999999999973
+} 4
+15 {
+  damage: 192,
+  targets: 2305,
+  elapsed: 64.00000000000064,
+  verdict: null,
+  hp: 571.5999999999973
+} 4
+20 {
+  damage: 192,
+  targets: 2305,
+  elapsed: 83.9999999999995,
+  verdict: null,
+  hp: 571.5999999999973
+} 4
+25 {
+  damage: 192,
+  targets: 2305,
+  elapsed: 103.99999999999837,
+  verdict: null,
+  hp: 571.5999999999973
+} 4
+30 {
+  damage: 192,
+  targets: 2305,
+  elapsed: 123.99999999999723,
+  verdict: null,
+  hp: 571.5999999999973
+} 4
+35 {
+  damage: 192,
+  targets: 2305,
+  elapsed: 143.9999999999961,
+  verdict: null,
+  hp: 571.5999999999973
+} 4
+40 {
+  damage: 192,
+  targets: 2305,
+  elapsed: 163.99999999999497,
+  verdict: null,
+  hp: 571.5999999999973
+} 4
+45 {
+  damage: 192,
+  targets: 2305,
+  elapsed: 180.09999999999405,
+  verdict: { winner: 'A' },
+  hp: 571.5999999999973
+} 4
+{
+  stats: {
+    damage: 192,
+    targets: 2305,
+    elapsed: 180.09999999999405,
+    verdict: { winner: 'A' },
+    hp: 571.5999999999973
+  },
+  played: 4,
+  bossHit: true,
+  rejoined: true,
+  results: [
+    { matchId: 'native01', winner: 'A' },
+    { matchId: 'native01', winner: 'A' },
+    { matchId: 'native01', winner: 'A' },
+    { matchId: 'native01', winner: 'A' }
+  ],
+  errors: []
+}
