@@ -1,0 +1,29 @@
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),test=require('node:test'),assert=require('node:assert/strict');
+const html=fs.readFileSync(process.env.AFP_HTML,'utf8');
+function cut(a,b){assert.equal(html.split(a).length,2,a);let i=html.indexOf(a),j=html.indexOf(b,i+a.length);assert.ok(j>i,b);return html.slice(i,j);}
+const engine=cut('function inspectProfileRecord(o){','function afpNormalizeSeasonPass(')+cut('function saveProfile(){','/* v3.60.181: Premium track')+cut('function afpCanManualProfileWrite(){','let battlePaused=');
+const restore=cut('  async function restoreCloud(skipConfirm){','  async function logout(){');
+const backup=cut('  async function backupCloud(skipOwnerPrompt){','  /* v3.60.128: yeni cihazda');
+const auto=cut('<script id="AFP_CLOUD_AUTOSYNC_ALL_MODES_V1">','</script>').replace(/^.*?>/,'');
+const KEY='arenaForgeProProfileV19',SESS='afpSupabaseSessionV1',OWNER='afpProfileCloudOwnerV1',AUTO='afpCloudAutoSyncV1',SEEN='afpCloudLastSeenV1';
+const p=n=>({level:1,credits:n,xp:0,wins:0,battles:0,trophies:0,unlocked:{archer:true},heroLevels:{archer:1}});
+function deferred(){let resolve;let promise=new Promise(r=>resolve=r);return {resolve,promise};}
+function setup({accepted=true,failKey=null,delayHead=false}={}){
+ let cloud={user_id:'alice',level:1,coins:9999,save_data:p(9999),save_revision:7},posts=0,reloads=0,uid='alice';const timers=[];const pending=deferred();let fail=failKey;
+ const session={access_token:'fixture',user:{id:'alice'}};
+ const data=new Map([[KEY,JSON.stringify(p(250))],[SESS,JSON.stringify(session)],[OWNER,'alice'],[AUTO,'1'],[SEEN,JSON.stringify({uid:'alice',level:1,coins:9999,revision:7})]]);
+ const storage={getItem:k=>data.get(k)??null,setItem(k,v){if(k===fail)throw new Error('fixture quota');data.set(k,String(v));},removeItem:k=>data.delete(k)};
+ const c={localStorage:storage,profile:p(250),formation:[],session,PROFILE_KEY:KEY,document:{getElementById:()=>null},setStatus(){},afp182EnforcePremiumLocks(){},af363Seal(){},af363Snapshot(){},af274Toast(){},console:{warn(){},error(){}},confirm:()=>accepted,requireSession(){},requireSameUid(id){if(id!==uid)throw Error('changed UID')},localOwner:()=>data.get(OWNER),keepSourceSnapshot(){},markLocalOwner(id){storage.setItem(OWNER,id)},rememberCloud(level,coins,revision){storage.setItem(SEEN,JSON.stringify({uid,level,coins,revision}))},location:{reload(){reloads++}},setTimeout(fn,ms){timers.push({fn,ms});return timers.length},clearTimeout(){},addEventListener(){},confirmPriorAccountBackup:()=>true,cloudHead:async()=>({level:cloud.level,coins:cloud.coins,save_revision:cloud.save_revision}),lastSeenCloud:()=>JSON.parse(data.get(SEEN)),currentProfile(){if(c.saveProfile()===false)throw Error('locked');return JSON.parse(data.get(KEY));},request:async(url,opts)=>{if(opts.method==='GET')return [JSON.parse(JSON.stringify(cloud))];return post(opts)},fetch:async(url,opts)=>{if(opts.method==='POST')return response(post(opts));if(delayHead)await pending.promise;return response([{level:cloud.level,coins:cloud.coins,save_revision:cloud.save_revision}]);}};
+ function post(opts){const {p_row,p_expected}=JSON.parse(opts.body);assert.equal(p_expected,cloud.save_revision);posts++;cloud={...p_row,save_revision:cloud.save_revision+1};return cloud.save_revision;}
+ function response(value){return {ok:true,status:200,json:async()=>value};}
+ c.window=c;vm.createContext(c);vm.runInContext('let af3259ProfileWriteLocked=false;\n'+engine+restore+backup,c);vm.runInContext(auto,c);
+ return {c,data,cloud:()=>cloud,posts:()=>posts,reloads:()=>reloads,local:()=>JSON.parse(data.get(KEY)),lock:()=>vm.runInContext('af3259ProfileWriteLocked',c),pending,clearFailure:()=>{fail=null},timers};
+}
+test('accepted restore blocks stale in-memory save before reload and cloud write',async()=>{const b=setup();await b.c.restoreCloud();assert.equal(b.local().credits,9999);const saved=b.c.saveProfile();await b.c.AFPCloudAutoSyncV1.syncNow();assert.equal(b.local().credits,9999);assert.equal(b.cloud().coins,9999);assert.equal(b.posts(),0);assert.equal(saved,false);assert.ok(b.timers.some(t=>t.ms===500));});
+test('in-flight auto-sync head cannot post captured stale profile after restore',async()=>{const b=setup({delayHead:true});const running=b.c.AFPCloudAutoSyncV1.syncNow();await b.c.restoreCloud();b.pending.resolve();await running;assert.equal(b.posts(),0);assert.equal(b.cloud().coins,9999);});
+test('cancelled restore leaves local saving enabled',async()=>{const b=setup({accepted:false});await b.c.restoreCloud();assert.equal(b.lock(),false);assert.equal(b.c.saveProfile(),true);assert.equal(b.local().credits,250);assert.equal(b.posts(),0);});
+test('quota error before profile replacement releases only acquired lock',async()=>{const b=setup({failKey:'arenaForgeProfileBackup'});await assert.rejects(b.c.restoreCloud(),/quota/);assert.equal(b.local().credits,250);assert.equal(b.lock(),false);b.clearFailure();assert.equal(b.c.saveProfile(),true);});
+test('metadata failure after replacement blocks stale writes',async()=>{const b=setup({failKey:OWNER});await assert.rejects(b.c.restoreCloud(),/quota/);assert.equal(b.local().credits,9999);assert.equal(b.c.saveProfile(),false);assert.equal(b.local().credits,9999);await b.c.AFPCloudAutoSyncV1.syncNow();assert.equal(b.posts(),0);});
+test('manual backup waiting on its cloud head cannot send old profile after accepted restore',async()=>{const b=setup();const hold=deferred();b.c.cloudHead=()=>hold.promise;const running=b.c.backupCloud();await b.c.restoreCloud();hold.resolve({level:1,coins:9999,save_revision:7});await assert.rejects(running,/korumada/);assert.equal(b.posts(),0);assert.equal(b.cloud().coins,9999);});
+test('a second restore cannot clear existing write lock',async()=>{const b=setup();await b.c.restoreCloud();await assert.rejects(b.c.restoreCloud(),/korumada/);assert.equal(b.lock(),true);assert.equal(b.local().credits,9999);});
