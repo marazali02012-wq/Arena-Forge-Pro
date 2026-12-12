@@ -13,7 +13,7 @@ const probe=fs.readFileSync(__dirname+'/probe.js','utf8')+fs.readFileSync(__dirn
  try{
   const p=await b.newPage({viewport:{width:+vw,height:360},deviceScaleFactor:+(process.env.DSF||1)}),err=[];
   p.on('pageerror',e=>err.push(String(e)));p.on('console',m=>{if(m.type()==='error')err.push('console:'+m.text().slice(0,300))});
-  await p.addInitScript(([m,ro])=>{window.__afHpMul=m;if(ro)window.__afRoster=ro.split(',');localStorage.setItem('afpFtueOffV1','1');localStorage.setItem('arenaForgeProSettingsV274',JSON.stringify({lowGraphics:false,sound:false,music:false}));},[+(process.env.HPMUL||6),process.env.ROSTER||'']);
+  await p.addInitScript(([m,ro,nat])=>{window.__afHpMul=m;window.__afNatural=nat;if(ro)window.__afRoster=ro.split(',');localStorage.setItem('afpFtueOffV1','1');localStorage.setItem('arenaForgeProSettingsV274',JSON.stringify({lowGraphics:false,sound:false,music:false}));},[+(process.env.HPMUL||6),process.env.ROSTER||'',!!process.env.NAT]);
   await p.route(/https?:\/\/(?!127\.0\.0\.1)/,r=>r.abort());
   if(p.routeWebSocket)await p.routeWebSocket(/.*/,w=>w.close());
   await p.goto('http://127.0.0.1:'+server.address().port+'/',{waitUntil:'domcontentloaded',timeout:120000});

@@ -8,12 +8,12 @@ window.afStall=(()=>{
    stop();
    const meta=window.__AF37Meta||{};let roster=Object.keys(meta).filter(k=>{try{return heroStats(k)}catch(_){return false}});
    if(window.__afRoster)roster=window.__afRoster;
-   units=[];af323Shots=[];af323Resolved=[];af285ResetBattleEffects();
-   let uid=500;
+   const NAT=!!window.__afNatural;if(!NAT){units=[];af323Shots=[];af323Resolved=[];af285ResetBattleEffects();}
+   let uid=500,plays=0,playRej=0,playClock=0;
    const mk=(i,team,lane,x)=>{const type=roster[(i*7+(team==='enemy'?3:0))%roster.length],s=heroStats(type),dir=team==='ally'?1:-1;
      const u={uid:uid++,team,lane,x,hp:s.hp*(window.__afHpMul||6),maxHp:s.hp*(window.__afHpMul||6),atk:s.atk,power:s.power,speed:dir*s.speed,mass:s.mass,cd:.3+(i%4)*.07,attackPeriod:s.period,phase:i*.11,heroType:type,level:s.level,isRoster:true,isHero:false,facingDir:dir,dots:{}};
      units.push(u);try{af264Start(u)}catch(_){};return u;};
-   for(let i=0;i<n;i++){const team=i%2?'enemy':'ally',lane=Math.floor(i/2)%3,depth=Math.floor(i/6);mk(i,team,lane,team==='ally'?.18+depth*.03:.82-depth*.03);}
+   if(!NAT)for(let i=0;i<n;i++){const team=i%2?'enemy':'ally',lane=Math.floor(i/2)%3,depth=Math.floor(i/6);mk(i,team,lane,team==='ally'?.18+depth*.03:.82-depth*.03);}
    const oldAttack=attack;let attacks=0;
    let atkFalse=0;const falseBy={};attack=function(u,t){const hp0=t&&t.hp;const r=oldAttack.apply(this,arguments);if(r===false){atkFalse++;const k=(u.heroType||u.enemyType)+(af378InLoop?'|loop':'');falseBy[k]=(falseBy[k]||0)+1;}else{u.__lastAtk=elapsed;u.__atkN=(u.__atkN||0)+1;}attacks++;return r};
    const stalls=new Map(),drawT=[],tickT=[];const oldTick=tick,oldDraw=draw;
@@ -35,7 +35,8 @@ window.afStall=(()=>{
          if(((a&1)===(d&1))&&((b&1)!==(a&1)||(c&1)!==(a&1))&&!(((b&1)!==(a&1))&&((c&1)!==(a&1))&&false)){if((b&1)!==(a&1)&&(c&1)===(a&1)){flick++;const k=u.heroType||u.enemyType;flickBy[k]=(flickBy[k]||0)+1;}}
          if((a&2)===(c&2)&&(b&2)!==(a&2))moveFlick++;}}for(const sh of af323Resolved){if(seenShot.has(sh))continue;seenShot.add(sh);if(sh.kind==='shell'||sh.tower)continue;shotsRes++;if(sh.fizzled)shotsFizz++;}
      // keep a crowd flowing
-     if(elapsed-spawnClock>1.6&&units.filter(u=>u.hp>0).length<n+6){spawnClock=elapsed;for(let k=0;k<2;k++){const team=k?'enemy':'ally';mk(i2++,team,i2%3,team==='ally'?.12:.88);}}
+     if(NAT&&elapsed-playClock>.5){playClock=elapsed;const ids=battleHandSlots.filter(id=>battleCardMap[id]&&af334CardCost(battleCardMap[id].type,'ally')<=gold);if(ids.length){const cnt=[0,1,2].map(l=>units.filter(e=>e.team==='enemy'&&e.hp>0&&e.lane===l).length-units.filter(e=>e.team==='ally'&&e.hp>0&&e.lane===l).length*.5);const lane=cnt.indexOf(Math.max(...cnt));const r=af330Command({type:'playCard',side:'ally',cardId:ids[Math.floor(Math.random()*ids.length)],lane,x:.16});if(r&&r.ok===false)playRej++;else plays++;}}
+     if(!NAT&&elapsed-spawnClock>1.6&&units.filter(u=>u.hp>0).length<n+6){spawnClock=elapsed;for(let k=0;k<2;k++){const team=k?'enemy':'ally';mk(i2++,team,i2%3,team==='ally'?.12:.88);}}
      for(const u of units){
        if(u.hp<=0||u.isBarrier||(u.stunUntil||0)>elapsed)continue;
        const r=unitAttackRange(u);let best=null,bd=1;
@@ -57,7 +58,7 @@ window.afStall=(()=>{
    const end=()=>{stop();tick=oldTick;draw=oldDraw;attack=oldAttack;drawHero=oldDH;
      const st=a=>{const v=a.slice().sort((x,y)=>x-y),at=p=>+(v[Math.min(v.length-1,Math.floor(v.length*p))]||0).toFixed(2);return{n:v.length,p50:at(.5),p95:at(.95),max:at(1)}};
      const list=[...stalls.values()].sort((a,b)=>b.frames-a.frames);
-     resolve({summary:{elapsed:+elapsed.toFixed(2),attacks,units:units.length,live:units.filter(u=>u.hp>0).length,stallUnits:list.length,stallFrames:list.reduce((s,x)=>s+x.frames,0),depthInv:inv,special:Object.entries(sp).map(([k,r])=>[k,r.units.size,r.casts,+r.fight.toFixed(1),+r.readyFight.toFixed(1)]).sort((a,b)=>b[4]-a[4]),trans:window.__trans||0,flick,moveFlick,flickBy:Object.entries(flickBy).sort((a,b)=>b[1]-a[1]).slice(0,8),mem,spikes,shotsRes,shotsFizz,atkFalse,falseBy:Object.entries(falseBy).sort((a,b)=>b[1]-a[1]).slice(0,8),depthInvFrames:invFrames,pairs:pairsChecked,tick:st(tickT),draw:st(drawT),errors:window.__arenaForgeTickErrors||0,drawErrors:window.__afDrawErrors||0},stalls:list.slice(0,40)});};
+     resolve({summary:{elapsed:+elapsed.toFixed(2),attacks,units:units.length,live:units.filter(u=>u.hp>0).length,stallUnits:list.length,stallFrames:list.reduce((s,x)=>s+x.frames,0),depthInv:inv,plays,playRej,result:{playing,enemyHP:typeof enemyHP!=='undefined'?[...enemyHP]:null,allyTowerHP:typeof allyTowerHP!=='undefined'?[...allyTowerHP]:null},special:Object.entries(sp).map(([k,r])=>[k,r.units.size,r.casts,+r.fight.toFixed(1),+r.readyFight.toFixed(1)]).sort((a,b)=>b[4]-a[4]),trans:window.__trans||0,flick,moveFlick,flickBy:Object.entries(flickBy).sort((a,b)=>b[1]-a[1]).slice(0,8),mem,spikes,shotsRes,shotsFizz,atkFalse,falseBy:Object.entries(falseBy).sort((a,b)=>b[1]-a[1]).slice(0,8),depthInvFrames:invFrames,pairs:pairsChecked,tick:st(tickT),draw:st(drawT),errors:window.__arenaForgeTickErrors||0,drawErrors:window.__afDrawErrors||0},stalls:list.slice(0,40)});};
    loop(0);
  })};
 })();

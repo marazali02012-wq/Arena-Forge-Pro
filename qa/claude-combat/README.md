@@ -103,3 +103,16 @@ Kalan küçük ters derinlik sayısı bilinçli: zıplama/özel poz y'si sırala
   belirgin biçimde azalmadı. "Eşit ise üretime alma" kuralıyla geri alındı. Minyona özel 35 yetenek sprite'ı değiştirilmedi.
 - af285 tür bazlı ablation (40 birim, 16 sn): gürültünün belirgin üstünde kalan tek alt efekt `VFX.sheetfx`; altın "+" ve mavi kubbe
   minyona özel onaylı sprite'lar olduğundan ayrı görsel karar gerektirir (kullanıcı/ilgili minyon sahibi).
+
+## Doğal maç regresyonu (C1+C2+C3, `NAT=1`)
+
+Gerçek misafir destesi/eli, gerçek `af330Command playCard` (enerji yettikçe en baskılı koridora, x=.16), rakip doğal yapay zekâ,
+maç sonuna kadar. `NAT=1 node stall.cjs HTML OUT.json 0 150000 21 740|800`.
+
+| Ekran | Süre | Sonuç | Kart | Red | JS/tick/draw hata | Ters derinlik | tick/draw p95 |
+|---|---|---|---|---|---|---|---|
+| 740×360 | 46,1 sn | zafer (rakip 3 portal 0) | 11 | 0 | 0/0/0 | 0 | 4,7 / 4,6 ms |
+| 800×360 | 43,9 sn | zafer | 11 | 0 | 0/0/0 | 9 | 4,1 / 4,4 ms |
+
+Kalan bekleme kayıtlarının tamamı `_afPortalLock=1` (portala vuran birim sonradan doğan rakibe dönmez — v3.60.303 kullanıcı kuralı).
+Son kareler: `evidence/C1-C3-dogal-740-son.png`, `evidence/C1-C3-dogal-800-son.png`. Bu bot oynanışıdır; insan oyunu/denge ölçümü değildir.
