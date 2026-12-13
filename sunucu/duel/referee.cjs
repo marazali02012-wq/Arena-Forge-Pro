@@ -44,6 +44,13 @@ async function openDuel(browser,html,{mode,seed,id,profiles}){
     if(!Number.isSafeInteger(n)||n<1||n>200)throw Error('invalid step');
     return run(()=>page.evaluate(n=>duel.advance(n),n));
    },
+   // Server-side bot for a seat whose player has been offline past the grace window (same rule as Kolosus).
+   bot(seat){
+    if(seat!==1&&seat!==2)throw Error('invalid seat');
+    return run(()=>page.evaluate(i=>{const v=duel.viewFor(i),left=i===1;
+     for(const cardId of v.own.hand)if(duel.play(i,{cardId,lane:Math.floor(v.snapshot.elapsed/3)%3,side:left?'ally':'enemy',x:left?.35:.65}))return true;
+     return false},seat));
+   },
    view(seat){
     if(seat!==1&&seat!==2)throw Error('invalid seat');
     return run(()=>page.evaluate(i=>duel.viewFor(i),seat));

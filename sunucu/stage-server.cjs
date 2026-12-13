@@ -24,7 +24,17 @@ four = process.env.AFP_FOUR_HTML||process.env.AFP_FOUR_PACK ? require('./kolosus
 }`);
  before("server.listen(PORT, '0.0.0.0', () => {", 'restoreFour().then(()=>{');
  before('function shutdown() {',"}).catch(()=>{console.error('journal startup failed');process.exit(1)});");
- before("    if (message.type === 'rejoin') { await rejoinRoom",`    if(message.modeId==='colossus'&&message.partySize===4){
+ before("    if (message.type === 'rejoin') { await rejoinRoom",`    if(message.type==='rejoin'&&message.nativeDuel===1){
+      if(!nativeDuel)throw Error('native_duel_unavailable');
+      if(message.buildId!==BUILD_ID||message.protocolVersion!==PROTOCOL_VERSION)throw Error('client_update_required');
+      if(typeof message.accessToken!=='string'||message.accessToken.length>8192||message.accessToken.startsWith('guest:'))throw Error('account_required');
+      let auth;try{auth=await authClient.auth.getUser(message.accessToken)}catch{throw Error('auth_unavailable')}
+      const u=auth?.data?.user;
+      if(auth?.error||!u?.id||u.is_anonymous)throw Error('account_required');
+      ws.userId=u.id;
+      return nativeDuel.rejoin(ws,u.id,message.matchId);
+    }
+    if(message.modeId==='colossus'&&message.partySize===4){
       if(!four)throw Error('colossus_unavailable');
       return four.join(ws,message);
     }`);
