@@ -2269,3 +2269,9 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 - [11d9145b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/11d9145b) `backup-encrypt.sh` / `backup-verify.sh`: sahibin açık anahtarına şifreleme (OpenPGP/age; gizli anahtar reddi). Kuru prova Pro2 ef1d3db `yedek/` ile: 5/5 dosya aynı, anahtarsız ve bozuk arşiv reddi, çözülen dosyalardan geri yükleme auth 3/3 public 12/12. Gerçek arşiv sahibin açık anahtarını bekliyor (OpenKeychain önerisi). Anahtar hiçbir repoda veya sohbette yok.
 - Denetim (`RC15-YEDEK-SIFRELEME.md`): kişisel veri yalnız Pro2 `claude/gifted-franklin-reqx21` a3bf16c/ef1d3db `yedek/`; içinde 2 geçerli e-posta onay jetonu var. Herkese açık repoda (10 207 nesne, 181 dal) gizli anahtar, şifre özeti veya jeton yok.
 - Pro2 salt-okunur: hiçbir yazma veya geçmiş değişikliği yapılmadı. Silme, geçmiş yeniden yazımı, GitHub önbellek temizliği ve jeton yenilemesi karar sahibinde.
+
+
+### 13 Aralık 2026 · Claude Duet çoklu 1v1 birleşmesi ve 327-M kupa engeli
+- [34cdd815](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/34cdd815) Duet 6bacdcb7 (38041e35 çoklu 1v1 + sıra, 9b2eee20 59 minyon hakem taraması) çakışmasız birleşti. Günlük imzası/tablo adları aynı: readiness ve atomik geri alma pinleri geçerli. Testler: migration, journal-migration, atomic-pg, atomic-rollback 8/8, one-payout, 1v1 recovery 11/11 VM + 11/11 Chromium, tam P0 çıkış 0.
+- ChatGPT 4cb26cec doğrulandı: yerel 1v1 yolunda `afp_trophy_settle` hiç çağrılmıyor (host, finish.sql, journal.sql). 327-M yönetilen Arena 1v1 kupa vermez → 327-M yayına uygun değil, düzeltme Duet/hakem tarafında. Kayıt: `RC15-NIHAI-PAKET.md`.
+- ChatGPT 1v1 host korumaları ve yeni QA (stage-overlay, verify-managed-aab) Duet kaynağına uygulandıkça alınacak. Duet dosyalarına dokunulmadı. Canlı yok.
