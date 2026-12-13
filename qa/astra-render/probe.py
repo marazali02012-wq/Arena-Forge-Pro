@@ -11,6 +11,11 @@ assert source.count(anchor)==1
 source = source.replace(anchor,(root/'probe.js').read_bytes()+anchor)
 source = source.replace(b'return sprite || (state', b'u.trace=[state,frame];return sprite || (state')
 source = source.replace(b"glCanvas=document.createElement('canvas');",b"window.testGL=glCanvas=document.createElement('canvas');")
+if "gait" in sys.argv[3:]:
+    source=source.replace(anchor,(root/'gait.js').read_bytes()+anchor)
+    marker=b"ctx.drawImage(e.canvas,e.x0,e.y0);"
+    assert source.count(marker)==1
+    source=source.replace(marker,(root/'measure.js').read_bytes()+marker)
 if "shader" in sys.argv[3:]:
     # QA only. Production still rejects software GL.
     source=source.replace(b"if(software){diag.gl=false;",b"if(false){diag.gl=false;")
@@ -33,6 +38,29 @@ with sync_playwright() as pw:
     ev("Array.from(document.querySelectorAll('*')).find(e=>e.shadowRoot?.querySelector('[data-act=guest]'))?.shadowRoot.querySelector('[data-act=guest]').click()")
     p.wait_for_timeout(1200)
     print('home',ev('lab.status()'))
+    if "gait" in sys.argv[3:]:
+        ev("window.__afSeed=97;window.__AF321_FIXED_DPR=true;lab.start();lab.mode('2d')")
+        ev("gait.init(['af37_kilicli_asker','af37_orman_okcu','af37_agir_zirhli'])")
+        p.wait_for_timeout(500)
+        r=ev("gait.run()")
+        (out/'walk.png').write_bytes(base64.b64decode(r.pop('png')))
+        (out/'walk.json').write_text(json.dumps(r))
+        print('walk',ev('lab.status()'))
+        if 'sheet' in sys.argv:
+            types=ev('gait.types()')
+            rows=[]
+            for i in range(0,len(types),3):
+                group=types[i:i+3]
+                ev("t=>gait.init(t)",group)
+                p.wait_for_timeout(280)
+                ev('lab.redraw()')
+                r=ev('t=>gait.capture(t)',group)
+                rows+=r['rows']
+                (out/f"group{i:02}.png").write_bytes(base64.b64decode(r['png']))
+            (out/'units.json').write_text(json.dumps(rows))
+            print(len(rows),[x for x in rows if not x[1]],ev('lab.status()'))
+        print(errors)
+        sys.exit(0)
     if "screens" in sys.argv[3:]:
         def screen(key):
             p.screenshot(path=str(out/(key+'.png')),scale='css',timeout=8000)
