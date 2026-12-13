@@ -2036,3 +2036,11 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 ### ChatGPT — M11 devralma ve yumuşak sopa adayı (13.12.2026)
 - Claude 9af738c4 tabanından ayrı `qa/phase28-m59-m11` dalı. FX/Swing/M10/Claude zinciri tam yeniden üretildi; 8b4465add249cdb6dd7f98554e9d1491fbb6fce31636f64c5de0bdbe307603b1 birebir. Drive silme/yükleme yok.
 - 85c157f9 ara aday RED (tek başına alınmaz), 0a1ce8ab yumuşak bilek + sopa alanı, kesin aday 0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db. `qa/m59-sweep/m11_smooth.py` girişte exact 8b4465ad. Rapor 06bbf00d465361e81ae98f03c16e5a10b68d6f9c. İki yön 101'er izole pose, 5ms WP açı adımı 100.98/106.96→5.16/5.16°, M21 örnek kareleri aynı. 740/800 gerçek kontrollü motor 160/160 eşit, 42 özel etkin adım/genişlik, 0 page/tick hatası. Özel görsel/ölüm/cihaz kabulü açık; M13 dokunulmadı. Kanıt 9385386 B CRC temiz SHA b682dd9ef4cd6cd8930d775637b64741af78a1fda28c5f5057d8380462fe7907 yerel, Drive dolu. APK/AAB, canlı/Play yok.
+
+
+### 13 Aralık 2026 · ChatGPT RC1.5 kurtarma dağıtım kapısı · QA
+
+- QA commit [bd7d058c](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/bd7d058cd135c8c82658cc30558818657dcc87d2) uzak dalda doğrulandı. Yeni `sunucu/rc1/rc15-recovery-readonly-preflight.sql` yalnız katalog/yetki okur; mevcut 17 koşula ek 7 ayrı kurtarma koşulu. Canlı 0/7; QA 1/7 (yalnız düello sonuç RPC yetkisi). Her iki DB'de dört koltuk PostgreSQL günlük tablosu/RPC yok; iki koltuk kalıcı kurtarma açık. Pozitif günlük kurulum senaryosu bu oturumda çalıştırılmadı.
+- Mevcut temel kapı yeniden çalıştırıldı: canlı 2/17, QA 17/17. Canlı eski profil INSERT/UPDATE yetkileri mevcut; RLS kendi satır politikaları var, diğer oyuncuya erişim kanıtı yok. Canlıya DDL/DML veya Render dağıtımı yapılmadı.
+- Resmî dal 066c50be (326), Claude aday fdedc185 (327), özel kaynak teslimi be7f31ef. Duet d29cb9f5: VM 4 eşzamanlı maç 245 MiB yerel RSS, nativeDuel VM bağlantı adayı var; Chromium adım özeti eşdeğerliği ve gerçek Render cgroup açık. Dot 50f2697f terminal teslimi düzeltmesi mevcut; tam süreç kurtarma değil. Astra 4d5e0f0d 2v2 günlük adayı korunuyor.
+- Tam geri yüklenebilir üretim yedeği, eski istemci uyumluluğu, 1v1 yeniden bağlanma ve süreç kurtarma, imzalı AAB ve fiziksel cihaz kabulü açık. HAZIR DEĞİL. Yeni APK veya AAB üretilmedi; ana dal, canlı ve Play değişmedi.
