@@ -319,18 +319,8 @@ public final class GameActivity extends Activity {
 
         @JavascriptInterface
         public boolean openExternal(String url) {
-            final Uri uri;
-            try {
-                uri = Uri.parse(url);
-            } catch (Exception e) {
-                return false;
-            }
-            if (uri == null || !"https".equals(uri.getScheme()) || !AUTH_HOST.equals(uri.getHost())
-                    || !AUTH_PATH.equals(uri.getPath()) || !"google".equals(uri.getQueryParameter("provider"))) {
-                return false;
-            }
-            String back = uri.getQueryParameter("redirect_to");
-            if (back == null || !back.startsWith(authRedirectUri() + "?")) return false;
+            if (!GoogleRequest.accepts(url, "https://" + AUTH_HOST + AUTH_PATH, authRedirectUri())) return false;
+            final Uri uri = Uri.parse(url);
             runOnUiThread(() -> openSecureBrowser(uri));
             return true;
         }
@@ -357,7 +347,12 @@ public final class GameActivity extends Activity {
 
     private void captureAuthCallback(Intent intent) {
         Uri data = intent == null ? null : intent.getData();
-        if (data == null || !getPackageName().equals(data.getScheme()) || !"auth-callback".equals(data.getHost())) return;
+        if (data == null || !data.toString().startsWith(authRedirectUri() + "?")
+                || data.getFragment() != null || data.getQueryParameters("afp_tx").size() != 1
+                || data.getQueryParameters("afp_google").size() != 1
+                || !"1".equals(data.getQueryParameter("afp_google"))
+                || !data.getQueryParameter("afp_tx").matches("[A-Za-z0-9_-]{27}")
+                || data.getQueryParameters("code").size() > 1) return;
         pendingAuthCallback = data.toString();
         intent.setData(null);
         if (pageReady) deliverAuthCallback(0);
