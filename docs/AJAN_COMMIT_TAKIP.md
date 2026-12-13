@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Dot P0 / Gökyüzü Adaları 740 zafer · QA, oyun yaması değil
+
+- Taban `57ac2d82ec2647957aeb4e80477fa2936ea7de0c`, istemci SHA-256 `bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b`, 740×360 yerel Chromium. Ajan 4. Temiz misafir (yalnız eğitim bayrağı), normal ana üs/mod/Ada1 tıklamaları; sonuç, bakiye ve ilerleme ayarlanmadı.
+- Doğal zafer 38,36 oyun sn/10 kart/portal 24649–0. +265 kredi (100 taban +65 Ada1 +100 Sv2), +100 TP, +2 Gök Kristali, 0 kupa, bir başlangıç rehber sandığı. Gerçek Devam ile Ada2, iki sayaç da 1 zafer/0 mağlubiyet.
+- İki soğuk Chromium süreci aynı mühürlü 515 kredi/2 kristal/Ada2/tek maç kaydı; 3 HTTP tam kaynak, 0 hata, bağımsız denetim PASS. Ham SHA `b943d5608f851d82f85fb85b7dc174777e7589274293ffbfca07798431559973`, sahibi erişimli 323908 B ZIP `257a798f74b33001c2fd5a4c977f7ef5fcc2380a85a98a38a69abb75d256d0d9`, CRC/SHA ve ekranlar denetlendi. Ada5/Android/online açık; kaynak/ortak/yayın değişmedi.
+
 ### 13 Aralık 2026 · Dot P0 / Karanlık Geçit 800 · QA, oyun yaması değil
 
 - Taban `57ac2d82ec2647957aeb4e80477fa2936ea7de0c`; istemci SHA-256 `bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b`. Ajan 4, izole 800×360 Chromium. Başlangıçta kilitli; test misafirine sadece erişim şartı (400 kupa, en iyi Kat 5, 5 geçmiş zafer) ve eğitim bayrağı verildi. Kilit açma ve maç mevcut arayüzden.
