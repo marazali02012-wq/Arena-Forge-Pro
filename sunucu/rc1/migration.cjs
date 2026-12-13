@@ -3,7 +3,10 @@ const fs=require('node:fs'),path=require('node:path');
 function migration(action){
  if(!['check','apply'].includes(action))throw Error('expected check or apply');
  // v309 leaderboard re-applied after 01: production already runs it (excludes banned players); 01 alone would regress it.
- const ordered=['01_kupa_otorite.sql','supabase/v309_trophy_leaderboard.sql','cloud.sql','kolosus/result.sql','rewards.sql','mode-ledger.sql','enroll.sql','duel/finish.sql'];
+ const ordered=['01_kupa_otorite.sql','supabase/v309_trophy_leaderboard.sql','cloud.sql','kolosus/result.sql','rewards.sql','mode-ledger.sql','enroll.sql','duel/finish.sql',
+  // PostgreSQL match journals (1v1 after afp_native_finish, 2v2 after afp_four_result). Read as the files stand,
+  // so a later journal schema (e.g. multi-room) is picked up; journal-readiness.sql and rollback-journals.sql re-check it.
+  'duel/journal.sql','kolosus/pg327.sql'];
  const sql=ordered.map(file=>{
    const src=fs.readFileSync(path.join(__dirname,'..',file),'utf8');
    const body=src.replace(/^BEGIN;\s*$/m,'').replace(/^COMMIT;\s*$/m,'');
@@ -37,6 +40,25 @@ function migration(action){
  OR NOT has_function_privilege('service_role','public.afp_four_result(uuid,uuid[],text)','EXECUTE')
  THEN RAISE EXCEPTION 'rc1_privilege_or_profile_mismatch'; END IF;
  END $gate$;
+ -- Journals: present, RLS on, no application-role access, RPC callable by service_role only, empty.
+ DO $journal$
+ DECLARE k text; rel oid; fn oid; n bigint;
+ BEGIN
+ FOREACH k IN ARRAY ARRAY['duel','four'] LOOP
+  rel:=to_regclass(format('public.afp_running_%s',k));
+  SELECT min(p.oid) INTO fn FROM pg_proc p WHERE p.pronamespace='public'::regnamespace AND p.proname='afp_journal_'||k;
+  IF rel IS NULL OR fn IS NULL OR NOT (SELECT relrowsecurity FROM pg_class WHERE oid=rel)
+  OR EXISTS(SELECT FROM pg_proc p WHERE p.pronamespace='public'::regnamespace AND p.proname='afp_journal_'||k
+     AND (NOT p.prosecdef OR NOT coalesce('search_path=pg_catalog'=ANY(p.proconfig),false)
+      OR has_function_privilege('anon',p.oid,'EXECUTE') OR has_function_privilege('authenticated',p.oid,'EXECUTE')
+      OR NOT has_function_privilege('service_role',p.oid,'EXECUTE')))
+  OR has_table_privilege('anon',rel,'SELECT,INSERT,UPDATE,DELETE,TRUNCATE')
+  OR has_table_privilege('authenticated',rel,'SELECT,INSERT,UPDATE,DELETE,TRUNCATE')
+  THEN RAISE EXCEPTION 'rc1_journal_mismatch: %',k; END IF;
+  EXECUTE format('SELECT count(*) FROM %s',rel::regclass) INTO n;
+  IF n<>0 THEN RAISE EXCEPTION 'rc1_journal_not_empty: %',k; END IF;
+ END LOOP;
+ END $journal$;
  ${action==='apply'?'COMMIT':'ROLLBACK'};\n`;
 }
 module.exports=migration;
