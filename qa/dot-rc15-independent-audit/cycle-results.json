@@ -1,0 +1,180 @@
+[
+  {
+    "wave": 1,
+    "opened": {
+      "rss": 228.02,
+      "heap": 110.01,
+      "hwm": 231.47
+    },
+    "terminal": {
+      "rss": 351.52,
+      "heap": 172.7,
+      "hwm": 352.22
+    },
+    "after": {
+      "rss": 347.32,
+      "heap": 39.63,
+      "hwm": 351.52
+    },
+    "out": [
+      {
+        "m": "arena",
+        "elapsed": 49.90000000000044,
+        "verdict": {
+          "winnerSeat": 2,
+          "captures": {
+            "1": 0,
+            "2": 0
+          }
+        },
+        "seq": [
+          0,
+          11,
+          12,
+          0,
+          0
+        ],
+        "digest": "c5825ba38eaa3c2150cbb66a4a8c7b10c1c627443e6597cbec6c4e513ff0b50c"
+      },
+      {
+        "m": "arena",
+        "elapsed": 64.90000000000059,
+        "verdict": {
+          "winnerSeat": 1,
+          "captures": {
+            "1": 0,
+            "2": 0
+          }
+        },
+        "seq": [
+          0,
+          15,
+          15,
+          0,
+          0
+        ],
+        "digest": "24c6ac1e52e2558a6b19e260ff3e23d7cc2dc0b3796743f1bef848459c747184"
+      },
+      {
+        "m": "four",
+        "elapsed": 27.700000000000124,
+        "verdict": {
+          "winner": "A"
+        },
+        "seq": [
+          0,
+          6,
+          7,
+          6,
+          6
+        ],
+        "digest": "665fef74b5c64462e9bd51c8e5dde10c5cced0552334afec296a2963586af575"
+      },
+      {
+        "m": "four",
+        "elapsed": 45.10000000000037,
+        "verdict": {
+          "winner": "B"
+        },
+        "seq": [
+          0,
+          11,
+          10,
+          11,
+          11
+        ],
+        "digest": "856892e60b7fd4f9a417eb475d471296819355b2bd848da0e1ae39fb39f5532e"
+      }
+    ]
+  },
+  {
+    "wave": 2,
+    "opened": {
+      "rss": 355.77,
+      "heap": 121.97,
+      "hwm": 359.45
+    },
+    "terminal": {
+      "rss": 347.21,
+      "heap": 160.74,
+      "hwm": 359.45
+    },
+    "after": {
+      "rss": 346.21,
+      "heap": 39.6,
+      "hwm": 359.45
+    }
+  },
+  {
+    "wave": 3,
+    "opened": {
+      "rss": 354.59,
+      "heap": 122.22,
+      "hwm": 359.45
+    },
+    "terminal": {
+      "rss": 347.87,
+      "heap": 159.54,
+      "hwm": 359.45
+    },
+    "after": {
+      "rss": 347.1,
+      "heap": 39.72,
+      "hwm": 359.45
+    }
+  },
+  {
+    "wave": 4,
+    "opened": {
+      "rss": 355.55,
+      "heap": 122.23,
+      "hwm": 359.45
+    },
+    "terminal": {
+      "rss": 347.88,
+      "heap": 160.86,
+      "hwm": 359.45
+    },
+    "after": {
+      "rss": 346.9,
+      "heap": 39.73,
+      "hwm": 359.45
+    }
+  },
+  {
+    "wave": 5,
+    "opened": {
+      "rss": 355.1,
+      "heap": 122.14,
+      "hwm": 359.45
+    },
+    "terminal": {
+      "rss": 348.06,
+      "heap": 160.53,
+      "hwm": 359.45
+    },
+    "after": {
+      "rss": 347.18,
+      "heap": 39.76,
+      "hwm": 359.45
+    }
+  },
+  {
+    "wave": 6,
+    "opened": {
+      "rss": 355.38,
+      "heap": 122.18,
+      "hwm": 359.45
+    },
+    "terminal": {
+      "rss": 348.27,
+      "heap": 157.42,
+      "hwm": 359.45
+    },
+    "after": {
+      "rss": 347.09,
+      "heap": 38.44,
+      "hwm": 359.45
+    }
+  }
+]
