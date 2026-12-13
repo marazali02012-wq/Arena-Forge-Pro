@@ -1,5 +1,12 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · P0 / RC1.5 bağımsız Android derleme kapısı · QA
+
+- Taban Claude [`fdedc185`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fdedc1852e84f3309d9be76a915d9c1a35ca99af); Android proje dosyaları Git blob SHA ile eşleşti, istemci `94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da`. JDK 21 / Gradle 8.13 / AGP 8.13.2 / SDK36. Resmî Maven bağımlılıkları sistem güven deposuyla doğrulandı; TLS atlanmadı. `assembleDebug`, `bundleRelease` ve release lint tamamlandı.
+- İmzasız AAB 89.800.102 B, SHA-256 `5959f781336551ae6c52371c8075a33b886902ae841a4b9c4c1ead2ae56e38a0`; Claude’un AAB kaydı ile bayt düzeyinde aynı. Bundletool 1.18.1, manifest `com.arenaforgepro.game`, 327 / 3.60.327, min24/target36/compile36; imza girdisi yok.
+- Bağımsız debug test APK 92.097.182 B, SHA-256 `9250ef56af84bdf5c7a66f53ed501314d4499cf87b55dbff985139a2c29b4af0`, tek v2 sertifika `8c1100800c6665e58349fe884a1c6d37937e9f8b74771e9a02203a8da440cb1a`. Claude’un debug APK baytlarıyla aynı değil. Ayrı `com.arenaforgepro.game.v327test` 327 / 3.60.327-test, min24/target36, zipalign geçti. Kaynak başlatıcı etiketi “Arena Forge Pro V311 Test” olarak eski kaldı; gerçek sürüm 327. Diğer imzalı bir v327test üzerine yükseltme doğrulanmadı.
+- İki pakette gömülü HTML ve açılış görseli kaynakla birebir, ZIP CRC geçti. Dosyalar özel çalışma alanında; Drive/Library'de indirilebilir yedek yok, kota değişikliği doğrulanmadı. Fiziksel Android, Google girişi ve canlı maç yok. Ana, ortak QA, üretim ve Play değişmedi; yalnız QA kaydı.
+
 ### 13 Aralık 2026 · P0 / RC1.5 bağımsız kaynak ve Kupa 740 · QA
 
 - Claude [`fdedc185`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fdedc1852e84f3309d9be76a915d9c1a35ca99af) adayında Swing `0372e5c3` üzerinden sürümlü tarifleri bağımsız çalıştırdık: istemci `94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da`, hakem `35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b`, ikisi de 121.567.343 B. Bağımsız APK/AAB bayt doğrulaması yok; özel indirme bulunmadı.
