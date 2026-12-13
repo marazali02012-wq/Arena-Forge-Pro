@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · P0 / Swing Doruk 740 · QA, oyun yaması değil
+
+- Swing APK `baf157d2b85fc8374bc3f4ad24c2620e7e40d06c7501a23a6a36108601155d96` içinde exact HTML `0372e5c31ea098215d5a94f1963cf17b1b5b2959a478cc018cef35391796c361`. 740×360, yerel Chromium, temiz misafir, yalnız eğitim bayrağı; gerçek tıklamalar, normal oyun.
+- Doruk Kat1 doğal mağlubiyet 38,66 oyun sn/1 kart, +40 kredi/+35 TP. Tekrar Dene: doğal zafer 45,21 oyun sn/12 kart, portal 39819–0, +244 kredi/+100 TP/+1 Kule Mührü/+1 sandık/0 kupa. Devam Kat2; iki soğuk süreç aynı mühürlü 534 kredi/1 mühür/2 makbuz. Üç exact HTTP doğrulaması, sıfır sayfa/tick hatası.
+- Ham SHA `f0583a2f5913e48aa36f1fb51f47674644407d4ba61627b12da431d39dd8fe43`; özel 366991 B kanıt ZIP SHA `4af81105fbed1bf77da05b112a03e290bea95edc5fee91755f6a40fce2b0aa97`, CRC ve görsel denetim geçti. Kat5, fiziksel APK ve canlı kapsam dışı.
+
 ### 13 Aralık 2026 · P0 / C55 hız adayı APK geri yükleme · QA
 
 - [Aday kaydı b63e198](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b63e198) ile uyumlu, özel yedekten birebir yeniden üretildi. Boyut 92.048.570 B; APK SHA-256 `8e3d50e7347304b5bc52d40818898e8efffd853c86221a1823d8c5b12b547e8e`; iç HTML SHA-256 `6acc19b7581eca8bb580b20321a59a27cfeab4b001b4399658c71bddfd7026a3` ve bağımsız yeniden üretilen kaynakla bayt eşitliği.
