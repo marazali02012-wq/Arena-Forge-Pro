@@ -5,7 +5,7 @@ const {Client}=require('pg'),http=require('node:http'),fs=require('node:fs'),{on
 const {randomUUID,createHash}=require('node:crypto'),assert=require('node:assert/strict'),{test}=require('node:test');
 const {spawn}=require('node:child_process');
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-let db,q,deck,profile,settlements=0,authPort;
+let db,q,deck,profile,settlements=0,authPort,failFinish=false;
 test.before(async()=>{
  assert.equal(process.env.AFP_DISPOSABLE_DB,'yes');
  db=new Client();await db.connect();q=(s,a)=>db.query(s,a);
@@ -26,7 +26,10 @@ test.before(async()=>{
    else if(/^\/rest\/v1\/rpc\/(afp_native_finish|afp_journal_duel)$/.test(url)){
     let body='';for await(const chunk of req)body+=chunk;
     const name=url.split('/').pop(),args=JSON.parse(body),keys=Object.keys(args);
-    if(name==='afp_native_finish'||(name==='afp_journal_duel'&&args.p_op==='finish'))settlements++;
+    const finish=name==='afp_native_finish'||(name==='afp_journal_duel'&&args.p_op==='finish');
+    // Lost settlement: the call never reaches PostgreSQL (crash or network loss on the final step).
+    if(finish&&failFinish){res.statusCode=503;res.end(JSON.stringify({message:'lost'}));return}
+    if(finish)settlements++;
     data=(await q(`select public.${name}(${keys.map((k,i)=>k+'=>$'+(i+1)).join(',')}) a`,keys.map(k=>args[k]))).rows[0].a;
    }else data=[];
    res.end(JSON.stringify(data));
@@ -212,4 +215,37 @@ test('tampered journal: replay mismatch cancels without result and frees both ac
  await until(()=>C.found.length&&D.found.length);
  C.ws.close();D.ws.close();
  assert.match(s.log,/recovery cancelled/);
+});
+
+test('final step: a lost settlement keeps the journal, the restart settles it exactly once',{timeout:180000},async t=>{
+ const dir=stageServer(t),[a,b]=await accounts(2),before=settlements;
+ t.after(()=>{failFinish=false});
+ failFinish=true;
+ let s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres'});
+ const A=player(s.port,a),B=player(s.port,b);
+ const [ra,rb]=await Promise.all([A.result,B.result]);
+ // The verdict was reached but never paid: no result is shown and nothing is settled.
+ assert.equal(ra,null);assert.equal(rb,null);
+ const [row]=await running(),matchId=row.room;
+ assert.equal(settlements,before);
+ assert.equal((await q('select 1 from afp_mode_matches where server_room_id=$1',[matchId])).rowCount,0);
+ // Both accounts stay held: a new queue attempt is refused instead of starting a second match.
+ const held=player(s.port,a);await held.result;
+ assert.equal(held.found.length,0);
+ s.kill('SIGKILL');
+ failFinish=false;
+ s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres'});
+ await until(async()=>(await running()).length===0,60000);
+ assert.equal(settlements-before,1);
+ assert.deepEqual(await receipts(matchId),[a,b].sort());
+ assert.equal((await q('select count(*)::int n from afp_mode_matches where server_room_id=$1',[matchId])).rows[0].n,1);
+ // A second restart finds nothing left to settle.
+ s.kill('SIGKILL');
+ s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres'});
+ await sleep(500);
+ assert.equal(settlements-before,1);
+ const C=player(s.port,a),D=player(s.port,b);
+ await until(()=>C.found.length&&D.found.length);
+ C.ws.close();D.ws.close();
+ console.log('[final-step]',{matchId,journalSeq:row.seq,rssMiB:mem(s.pid)});
 });

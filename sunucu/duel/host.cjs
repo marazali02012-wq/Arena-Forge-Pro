@@ -25,12 +25,13 @@ function factory(env,admin){
   let browser,game,task,busy=false,closed=false,settling=false,durable=false,ready=false,revision=0,lastBot=-BOT_GAP;
   occupied=true;users.forEach(u=>reserved.add(u));
   const send=(i,msg)=>{const ws=peers[i];if(ws?.readyState===1)ws.send(JSON.stringify({...msg,matchId:id,seat:i+1}))};
-  async function stop(){
+  async function stop(keep=false){
    if(closed)return;
    closed=true;clearInterval(task);
    for(const ws of peers)if(ws?.readyState===1)ws.close();
    if(browser)void browser.close().catch(()=>{});
    current=null;
+   if(durable&&keep){blocked++;console.error('[duel] terminal journal retained for recovery',id);return}
    if(durable){
     // Unsettled journal: cancel without result. If that fails, keep both accounts reserved until a restart recovers it.
     try{await journal.abort(id);durable=false}
@@ -74,25 +75,7 @@ function factory(env,admin){
    revision++;
    return {verdict:out.verdict,views,hash};
   }
-  async function tick(){
-   if(closed||busy||settling)return;
-   busy=true;
-   try{
-    const applied=[],now=Date.now();
-    for(const i of [0,1]){
-     const cmd=pending[i];pending[i]=null;
-     const c=cmd&&await play(i,cmd);
-     if(c)applied.push([i+1,c]);
-    }
-    const bots=[0,1].filter(i=>!peers[i]&&away[i]&&now-away[i]>=grace);
-    if(bots.length&&revision-lastBot>=BOT_GAP){
-     lastBot=revision;
-     for(const i of bots){const c=await bot(i);if(c)applied.push([i+1,c])}
-    }
-    const r=await advance(applied);
-    if(journal)await journal.step(id,applied.length?applied:null,r.hash);
-    if(closed)return;
-    if(r.verdict){
+  async function settle(r){
      // A peer closing after the referee verdict cannot cancel delivery to its partner.
      settling=true;clearInterval(task);
      const captures=[r.verdict.captures[1],r.verdict.captures[2]];
@@ -113,8 +96,27 @@ function factory(env,admin){
       catch{/* A failed per-seat send must not hide the other seat's result. */}
      }
      void stop();
-     return;
+  }
+  async function tick(){
+   if(closed||busy||settling)return;
+   busy=true;
+   try{
+    const applied=[],now=Date.now();
+    for(const i of [0,1]){
+     const cmd=pending[i];pending[i]=null;
+     const c=cmd&&await play(i,cmd);
+     if(c)applied.push([i+1,c]);
     }
+    const bots=[0,1].filter(i=>!peers[i]&&away[i]&&now-away[i]>=grace);
+    if(bots.length&&revision-lastBot>=BOT_GAP){
+     lastBot=revision;
+     for(const i of bots){const c=await bot(i);if(c)applied.push([i+1,c])}
+    }
+    const r=await advance(applied);
+    if(r.verdict)settling=true;
+    if(journal)await journal.step(id,applied.length?applied:null,r.hash);
+    if(closed)return;
+    if(r.verdict){await settle(r);return}
     for(const i of [0,1]){
      const peer=peers[i];
      if(!peer)continue;
@@ -124,7 +126,7 @@ function factory(env,admin){
     }
    }catch(e){
     console.error('[duel] match stopped',id,e.message);
-    void stop();
+    void stop(settling);
    }finally{busy=false}
   }
   current={id,mode,users,attach};
@@ -147,7 +149,7 @@ function factory(env,admin){
       r=await advance();
      }
      if(saved.events.length&&r.hash!==saved.digest)throw Error('duel_replay_mismatch');
-     if(r?.verdict)throw Error('duel_replay_finished');
+     if(r?.verdict){settling=true;await settle(r);return}
     }else if(journal){
      await journal.open(id,{mode,seed,users,profiles,stage});
      durable=true;
@@ -156,7 +158,7 @@ function factory(env,admin){
     ready=true;
     for(const i of [0,1])send(i,{type:'match_found',seed,modeId:mode});
     task=setInterval(()=>{void tick()},100);
-   }catch(e){void stop();throw e}
+   }catch(e){void stop(settling);throw e}
   })();
  }
  async function start(mode,players){

@@ -13,13 +13,14 @@
 - Her hakem adımı: kabul edilen komutlar ve durum özeti (sha256) önce günlüğe yazılır, sonra oyunculara gönderilir.
 - Yeniden başlatmada günlük tekrar oynatılır, son özet eşleşmezse maç sonuçsuz iptal edilir ve iki hesap serbest kalır.
 - `finish` aynı işlemde `afp_native_finish` çağırır ve satırı siler. Oda başına tek sonuç (ON CONFLICT); aynı karar tekrar gelirse 0 makbuz, farklı karar reddedilir. Çift kupa, çift ödül, çift zafer yok.
+- Son adım (ChatGPT `1fa9e693`/`2bb2bdb4` bulgusu, `host.cjs` içine alındı): karar adımı günlüğe yazıldıktan sonra ödeme kaybolursa veya sunucu çökerse günlük silinmez, iki hesap tutulur; yeniden başlatmada tekrar oynatılan karar özet eşleşirse bir kez ödenir. Eski sürüm bu durumda maçı sonuçsuz iptal ediyordu.
 - Değişken yoksa günlük kapalıdır; dönüş penceresi ve bot yine çalışır, yalnız sunucu yeniden başlarsa maç kaybolur (eski davranış).
 
 ## İstemci (`rc1/client.cjs`)
 Soket kapanınca 25 sn boyunca 0,9 sn arayla aynı maça döner. Sonuç gelmişse veya sunucu reddederse eski davranışla biter. Yeni APK/AAB gerekir.
 
 ## Testler (yerel, tarayıcısız hakem, geçici PostgreSQL 16, sahnelenmiş server.js 7c123500)
-`recovery.test.cjs` 6/6: pencere içinde dönüş, terk ve bot, yabancı ve ikinci oturum reddi + çift sonuç reddi, yeniden başlatma ve iki oyuncunun dönüşü, yeniden başlatma ve kimsenin dönmemesi, bozuk günlükte güvenli iptal.
+`recovery.test.cjs` 7/7: pencere içinde dönüş, terk ve bot, yabancı ve ikinci oturum reddi + çift sonuç reddi, yeniden başlatma ve iki oyuncunun dönüşü, yeniden başlatma ve kimsenin dönmemesi, bozuk günlükte güvenli iptal, son adımda kaybolan ödemenin yeniden başlatmada tek kez yapılması (eski host'ta kırmızı).
 `integration.test.cjs` soket, onay anında kopma, yamalı 327 istemcisiyle VM çifti ve `AFP_PAIR_DROP=1` ile istemcinin kendiliğinden dönüşü geçti.
 Tepe RSS sunucu süreci 162–213 MiB. Chromium istemcili `qa/managed.test.cjs` çalıştırılamadı (Chromium yok). Telefon testi yapılmadı.
 
