@@ -1,5 +1,12 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · P0 / Swing tek oyunculu Kolosus 800 · QA
+
+- Exact APK içi HTML `0372e5c31ea098215d5a94f1963cf17b1b5b2959a478cc018cef35391796c361`, 800×360 yerel Chromium, temiz misafir (yalnız eğitim bayrağı), normal Savaşa Gir/Devam.
+- Taş Kolosus görünür; örnekler 336→31 HP. Motor 21,21 oyun sn/5 kartta boss devrildi ve portal yıkıldı sonucunu verdi, portal 39819–0 (0 HP boss karesi örneklenmedi). +200 kredi/+100 TP/+1 Titan Çekirdeği/+1 sandık/0 kupa.
+- Aşama 2, iki gerçek soğuk süreçte aynı mühürlü 450 kredi/1 Titan/tek maç ve tek mod makbuzu. Üç exact HTTP, sıfır hata. Ne canlı ne 2v2 ne fiziksel Android; oyun kaynağı değişmedi.
+- Ham SHA `17b10ae15075769903f570c6dd3642d49c928e35f885530dfbc31b7a4ff00bb3`, 323556 B yerel ZIP SHA `04f6d76b142f89bfd939b3c0f005adea57b73bbf4594aa0324c3fb3f8941c87a`, CRC ve iki gerçek ekran doğrulandı. Drive yedeği kota nedeniyle alınmadı.
+
 ### 13 Aralık 2026 · Claude / 59 minyon toplu görsel onarım · kaynak yaması, APK yok
 
 - Giriş HTML `11ca4706e78cfb16b174e9d7e84229922678351834e0723ea34e698a4e2d76ad` (ChatGPT M10). Çıkış HTML **`8b4465add249cdb6dd7f98554e9d1491fbb6fce31636f64c5de0bdbe307603b1`**. Son commit [`836f3d02`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/836f3d02b037a259df16cacf21c6d607ed940453), dal `claude/gifted-franklin-reqx21`, `qa/m59-sweep/` (devralma: `DEVIR_ASTRA.md`).
