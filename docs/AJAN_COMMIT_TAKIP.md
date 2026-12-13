@@ -1,5 +1,13 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Claude / RC1.5 yayın engelleri: Supabase, teslim, Duet entegrasyonu
+
+- Dal `claude/gifted-franklin-reqx21` son commit `b654be0b`. Duet `duet/rc15-development` (d29cb9f5) birleştirildi (9f9f8a3c); birleşik dalda P0 23 bölüm yeniden geçti.
+- Supabase canlı yalnız okundu: RC1 migration'ları yok; `player_profiles` doğrudan yazmaya açık (cloud.sql kapatır); `afp_kt_*` rolleri canlıda yok. `01_kupa_otorite.sql` canlı v309 sıralamasını eskiye çeviriyordu → migration.cjs v309'u yeniden uygular (1f7c7198). Canlı nesnelerin birebir kopyasında check/apply/rollback provası geçti; `sunucu/rc1/rollback.sql` kataloğu birebir geri getiriyor. Rapor: `sunucu/rc1/RC15-SUPABASE-DENETIM.md`. Canlıya yazılmadı.
+- Teslim: Drive dolu; GitHub sürümü bu oturumda yasak. Özel `Arena-Forge-Pro2` deposu, dal `claude/gifted-franklin-reqx21` `teslim/` (be7f31ef): test APK 273bb21b…, imzasız AAB 5959f781… (GitHub'dan geri okuma hash eşleşti), kaynak HTML 25 MB parçalar.
+- Duet tarayıcısız hakem: aynı saat/RNG ile VM=VM ve Chromium=Chromium deterministik; VM↔Chromium adım 1'de ayrışıyor (ortak Math.random çizim yollarında farklı tüketiliyor, kurallar aynı). `qa/render.test` VM hakemle geçti. Maç ve yeniden oynatma aynı motorla olmalı; `AFP_CLOCK=sim` onay ister (`sunucu/headless/EQUIV-CLAUDE.md`).
+- Telefon kontrol listesi `yayin/rc1/TELEFON-TESTI-327.md`. Açık: fiziksel C55 ve Google girişi (kullanıcı), canlı Supabase/Render geçişi (onay), Sentry bağlayıcısı yok, M12/M13. Yayın kararı HAZIR DEĞİL.
+
 ### 13 Aralık 2026 · RC1.5 stok Doruk 800 · QA
 
 - [Dot `1f0511d7`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1f0511d79ec239c29f07ebc3f58df5da816d354a), `dot/phase28-rc15-independent-audit`, `qa/dot-rc15-independent-audit/DORUK-800.md`. Stok SHA 94a8747f: doğal Kat 1 kayıp → gerçek tekrar → zafer → 2 süreç açılışı. 534 kredi, 1 mühür, 2 maç kaydı, Kat 2; çift ödeme yok. Yerel CRC/SHA kanıtı; Drive yüklemesi yok; QA, oyun yaması veya Android kabulü değil.
