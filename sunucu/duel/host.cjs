@@ -5,6 +5,11 @@ const {randomInt,randomUUID,createHash}=require('node:crypto');
 // Same disconnect rule as Kolosus 2v2: after 25 s away a bot plays that seat (one card at most every 3 s),
 // a returning player takes the seat back, and the match is always settled by the referee.
 const GRACE_MS=25000,BOT_GAP=30; // 30 referee steps = 3 s of match time
+// Concurrent duels per process (AFP_DUEL_MAX). Measured under the Render Free 512 MiB limit: sunucu/qa/SOAK.md.
+const DEFAULT_MAX=3;
+// CPU guard: while the event loop runs late by more than half a referee step (p95 over the last 5 s window),
+// no new duel starts even below AFP_DUEL_MAX; players stay queued. Running matches are never stopped for it.
+const LAG_MS=50,LAG_WINDOW_MS=5000;
 // AFP_REFEREE_ENGINE=vm runs the packed referee in a Node VM (sunucu/headless); default stays Chromium.
 function engine(env){
  if(env.AFP_REFEREE_ENGINE!=='vm')return {html:compile(env.AFP_DUEL_HTML),chromium:()=>require('playwright').chromium};
@@ -18,36 +23,61 @@ function factory(env,admin){
  const ref=engine(env),html=ref.html,slots=gearSlots(html),reserved=new Set();
  // Shorter windows only in isolated local QA.
  const grace=env.AFP_LOCAL_QA==='1'&&env.AFP_DUEL_GRACE_MS?Number(env.AFP_DUEL_GRACE_MS):GRACE_MS;
- let occupied=false,current=null,journal=null,blocked=0;
+ const capacity=Number(env.AFP_DUEL_MAX??DEFAULT_MAX);
+ if(!Number.isSafeInteger(capacity)||capacity<1||capacity>16)throw Error('invalid duel capacity');
+ // used: slots held by starting, running and retained (unsettled) matches. Each match owns its own state.
+ const matches=new Map();
+ let used=0,journal=null,blocked=0,onFree=null,lagMs=0;
+ const lagLimit=env.AFP_LOCAL_QA==='1'&&env.AFP_DUEL_LAG_MS?Number(env.AFP_DUEL_LAG_MS):LAG_MS;
+ const loop=require('node:perf_hooks').monitorEventLoopDelay({resolution:10});loop.enable();
+ const lagTimer=setInterval(()=>{
+  const was=lagMs;lagMs=loop.percentile(95)/1e6;loop.reset();
+  if(was>lagLimit&&lagMs<=lagLimit&&onFree)setImmediate(onFree);
+ },LAG_WINDOW_MS);lagTimer.unref();
+ const free=()=>used<capacity&&(used===0||lagMs<=lagLimit);
+ function freed(){used--;if(onFree)setImmediate(onFree)}
  function run(setup,sockets,saved){
   const {id,mode,seed,users,profiles,stage}=setup;
   const seq=[0,0],pending=[null,null],peers=[null,null],away=[0,0];
-  let browser,game,task,busy=false,closed=false,settling=false,durable=false,ready=false,revision=0,lastBot=-BOT_GAP;
-  occupied=true;users.forEach(u=>reserved.add(u));
-  const send=(i,msg)=>{const ws=peers[i];if(ws?.readyState===1)ws.send(JSON.stringify({...msg,matchId:id,seat:i+1}))};
+  let browser,game,task,busy=false,closed=false,settling=false,durable=!!saved,ready=false,opening=false,cancelOpening=false,revision=0,lastBot=-BOT_GAP;
+  users.forEach(u=>reserved.add(u));
+  function disconnect(i,ws){
+   if(peers[i]!==ws)return;
+   peers[i]=null;away[i]=Date.now();
+   try{if(ws.readyState===1)ws.close()}catch{}
+  }
+  const send=(i,msg)=>{const ws=peers[i];if(!ws)return;
+   if(ws.readyState!==1){disconnect(i,ws);return}
+   try{ws.send(JSON.stringify({...msg,matchId:id,seat:i+1}))}catch{disconnect(i,ws)}
+  };
   async function stop(keep=false){
    if(closed)return;
    closed=true;clearInterval(task);
-   for(const ws of peers)if(ws?.readyState===1)ws.close();
+   for(const ws of peers)try{if(ws?.readyState===1)ws.close()}catch{}
    if(browser)void browser.close().catch(()=>{});
-   current=null;
-   if(durable&&keep){blocked++;console.error('[duel] terminal journal retained for recovery',id);return}
+   matches.delete(id);
+   // A retained journal keeps both accounts reserved until a restart recovers it, but its referee is closed,
+   // so its slot goes back to the queue.
+   if(durable&&keep){blocked++;console.error('[duel] durable journal retained for recovery',id);freed();return}
    if(durable){
     // Unsettled journal: cancel without result. If that fails, keep both accounts reserved until a restart recovers it.
     try{await journal.abort(id);durable=false}
-    catch{blocked++;console.error('[duel] journal abort failed, accounts stay reserved',id);return}
+    catch{blocked++;console.error('[duel] journal abort failed, accounts stay reserved',id);freed();return}
    }
-   occupied=false;users.forEach(u=>reserved.delete(u));
+   users.forEach(u=>reserved.delete(u));freed();
   }
   function attach(i,ws){
    const old=peers[i];
    peers[i]=ws;away[i]=0;
-   if(old&&old!==ws&&old.readyState===1)old.close();
+   if(old&&old!==ws&&old.readyState===1)try{old.close()}catch{}
    ws.once('close',()=>{
     if(peers[i]!==ws||settling||closed)return;
     peers[i]=null;
     // A fresh match that never reached the board is cancelled, as before.
-    if(!ready&&!saved)return void stop();
+    if(!ready&&!saved){
+     if(opening){cancelOpening=true;return}
+     return void stop();
+    }
     away[i]=Date.now();
    });
    ws.duelInput=m=>{
@@ -100,6 +130,7 @@ function factory(env,admin){
   async function tick(){
    if(closed||busy||settling)return;
    busy=true;
+   let journalWriteUncertain=false;
    try{
     const applied=[],now=Date.now();
     for(const i of [0,1]){
@@ -114,22 +145,27 @@ function factory(env,admin){
     }
     const r=await advance(applied);
     if(r.verdict)settling=true;
-    if(journal)await journal.step(id,applied.length?applied:null,r.hash);
+    if(journal){
+     journalWriteUncertain=true;
+     await journal.step(id,applied.length?applied:null,r.hash);
+     journalWriteUncertain=false;
+    }
     if(closed)return;
     if(r.verdict){await settle(r);return}
     for(const i of [0,1]){
      const peer=peers[i];
      if(!peer)continue;
      // A slow peer is treated as away, not as a reason to end the match.
-     if(peer.bufferedAmount>1024*1024){peer.close();continue}
+     if(peer.bufferedAmount>1024*1024){disconnect(i,peer);continue}
      send(i,{type:'battle_state',revision,lastSeq:seq[i],state:r.views[i],result:null});
     }
    }catch(e){
     console.error('[duel] match stopped',id,e.message);
-    void stop(settling);
+    // An unexpected game/transport failure must not delete the last durable checkpoint.
+    void stop(durable||settling||journalWriteUncertain);
    }finally{busy=false}
   }
-  current={id,mode,users,attach};
+  matches.set(id,{id,mode,users,attach});
   sockets.forEach((ws,i)=>ws&&attach(i,ws));
   if(saved){const t=Date.now();away[0]=away[1]=t}
   return (async()=>{
@@ -151,22 +187,25 @@ function factory(env,admin){
      if(saved.events.length&&r.hash!==saved.digest)throw Error('duel_replay_mismatch');
      if(r?.verdict){settling=true;await settle(r);return}
     }else if(journal){
+     opening=true;durable=true;
      await journal.open(id,{mode,seed,users,profiles,stage});
-     durable=true;
+     opening=false;
+     if(cancelOpening){await stop();return}
     }
     if(closed)return;
     ready=true;
     for(const i of [0,1])send(i,{type:'match_found',seed,modeId:mode});
     task=setInterval(()=>{void tick()},100);
-   }catch(e){void stop(settling);throw e}
+   }catch(e){void stop(settling||(opening&&!e.definite)||!!saved);throw e}
   })();
  }
  async function start(mode,players){
-  if(occupied||players.length!==2||players.some(p=>!p.ws.nativeDuel||p.user.isGuest))throw Error('duel_unavailable');
+  if(!free()||players.length!==2||players.some(p=>!p.ws.nativeDuel||p.user.isGuest))throw Error('duel_unavailable');
   const users=players.map(p=>p.user.id),sockets=players.map(p=>p.ws);
   if(new Set(users).size!==2)throw Error('duplicate_account');
-  occupied=true;users.forEach(u=>reserved.add(u));
-  const release=()=>{occupied=false;users.forEach(u=>reserved.delete(u))};
+  if(users.some(u=>reserved.has(u)))throw Error('account_busy');
+  used++;users.forEach(u=>reserved.add(u));
+  const release=()=>{users.forEach(u=>reserved.delete(u));freed()};
   let profiles;
   try{
    // Close before the board exists cancels the match, as before.
@@ -187,18 +226,23 @@ function factory(env,admin){
  }
  // A returning player of the running match takes back its seat. Anything else is refused.
  function rejoin(uid,ws,matchId,mode){
-  const i=current?.users.indexOf(uid);
-  if(!current||current.id!==matchId||current.mode!==mode||i<0)throw Error('duel_match_not_found');
-  current.attach(i,ws);
+  const m=matches.get(matchId),i=m?m.users.indexOf(uid):-1;
+  if(!m||m.mode!==mode||i<0)throw Error('duel_match_not_found');
+  m.attach(i,ws);
  }
  async function restore(j){
   journal=j;
-  const [saved]=await j.load();
-  if(!saved)return null;
-  console.warn('[duel] recovering',saved.id,'steps',saved.events.length);
-  run(saved,[null,null],saved).catch(e=>console.error('[duel] recovery cancelled',saved.id,e.message));
-  return saved.id;
+  const rows=await j.load();
+  // Every journaled duel is replayed, even past the capacity: each one is owed a result.
+  for(const saved of rows){
+   console.warn('[duel] recovering',saved.id,'steps',saved.events.length);
+   used++;
+   run(saved,[null,null],saved).catch(e=>console.error('[duel] recovery cancelled',saved.id,e.message));
+  }
+  return rows.map(r=>r.id);
  }
- return {start,rejoin,restore,has:id=>reserved.has(id),status:()=>({occupied,blocked,match:current?.id??null})};
+ return {start,rejoin,restore,has:id=>reserved.has(id),free,
+  set onFree(fn){onFree=fn},
+  status:()=>({capacity,used,running:matches.size,blocked,lagMs:+lagMs.toFixed(1),matches:[...matches.keys()]})};
 }
 module.exports={factory};

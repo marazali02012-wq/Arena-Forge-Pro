@@ -17,7 +17,7 @@ BEGIN
    RETURN coalesce((SELECT jsonb_agg(to_jsonb(t)) FROM public.afp_running_four t),'[]'::jsonb);
  END IF;
  IF p_op='open' THEN
-   IF p_hash IS DISTINCT FROM '35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b'
+   IF p_hash IS NULL OR p_hash !~ '^35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b(:vm-sim)?(:rng2)?$'
       OR p_seq IS DISTINCT FROM 0 OR octet_length(p_data)>850000
       OR jsonb_array_length(p_data::jsonb->'users') IS DISTINCT FROM 4
       OR (SELECT count(DISTINCT u::uuid) FROM jsonb_array_elements_text(p_data::jsonb->'users') u)<>4

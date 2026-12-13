@@ -8,8 +8,34 @@ function stage(src,dest){
    if(s.split(anchor).length!==2)throw Error('anchor '+anchor);
    s=s.replace(anchor,()=>code+'\n'+anchor);
  }
+ function swap(anchor,code){
+   if(s.split(anchor).length!==2)throw Error('anchor '+anchor);
+   s=s.replace(anchor,()=>code);
+ }
  before('async function handleMessage(ws, message) {',`
 const nativeDuel=process.env.AFP_DUEL_HTML||process.env.AFP_DUEL_PACK?require('./duel/host.cjs').factory(process.env,adminClient):null;
+// Full 1v1 capacity keeps players in the ordinary queue (queue_waiting, same 60 s expiry); a freed slot pairs
+// the longest-waiting compatible players. A match is never started past AFP_DUEL_MAX, and nobody is dropped for it.
+function drainNativeDuels(){
+ for(const [key,queue] of [...waitingQueues]){
+  if(!key.endsWith(':native'))continue;
+  for(let i=0;i<queue.length&&nativeDuel.free();){
+   const first=queue[i],rest=queue.slice(i+1);
+   if(first.ws.readyState!==WebSocket.OPEN){i++;continue}
+   const c=selectClosestOpponent(rest.map(e=>e.ws.readyState===WebSocket.OPEN?e:null),first.trophies);
+   if(c===-1){i++;continue}
+   const rival=rest[c];
+   queue.splice(i+1+c,1);queue.splice(i,1);
+   queueBySocket.delete(first.ws);queueBySocket.delete(rival.ws);
+   const players=[first,rival];
+   createMatchedRoom(first.ws.modeId,players).catch(error=>{
+    for(const player of players){send(player.ws,'server_error',{code:'MATCH_PERSISTENCE_FAILED',message:error.message});if(player.ws.readyState===WebSocket.OPEN)player.ws.close(1011,'match persistence failed')}
+   });
+  }
+  if(queue.length)waitingQueues.set(key,queue);else waitingQueues.delete(key);
+ }
+}
+if(nativeDuel)nativeDuel.onFree=drainNativeDuels;
 let four=null;
 async function restoreFour(){
 if(nativeDuel&&process.env.AFP_DUEL_JOURNAL==='postgres')await nativeDuel.restore(require('./duel/journal.cjs').duelJournal(adminClient));
@@ -33,7 +59,8 @@ four = process.env.AFP_FOUR_HTML||process.env.AFP_FOUR_PACK ? require('./kolosus
  before("  if (!ws.userId) {","  if(ws.duelInput)return ws.duelInput(message);");
  before('  if (joiningUsers.has(user.id))', `  ws.nativeDuel=hello.nativeDuel===1;
   if(ws.nativeDuel&&(!nativeDuel||user.isGuest||partySize!==2))throw Error('native_duel_unavailable');`);
- s=s.replace("const key = queueKey(modeId, partySize, hello.buildId);","const key = queueKey(modeId, partySize, hello.buildId)+(ws.nativeDuel?':native':'');");
+ swap("const candidate = selectClosestOpponent(queue, trophies);","const candidate = ws.nativeDuel&&!nativeDuel.free()?-1:selectClosestOpponent(queue, trophies);");
+ swap("const key = queueKey(modeId, partySize, hello.buildId);","const key = queueKey(modeId, partySize, hello.buildId)+(ws.nativeDuel?':native':'');");
  // 1v1 return: only the account of the running duel, same mode and match id, takes back its own seat.
  before('  if (joiningUsers.has(user.id))', `  if(ws.nativeDuel&&typeof hello.rejoinMatchId==='string'&&nativeDuel?.has(user.id)){
     if(ws.readyState!==WebSocket.OPEN)throw Error('socket_closed_before_queue');
@@ -41,8 +68,19 @@ four = process.env.AFP_FOUR_HTML||process.env.AFP_FOUR_PACK ? require('./kolosus
     return nativeDuel.rejoin(user.id,ws,hello.rejoinMatchId,modeId);
   }`);
  before('  if (joiningUsers.has(user.id))', "  if(nativeDuel?.has(user.id)||four?.has(user.id))throw Error('account_already_in_queue_or_match');");
+ // A player waiting only for a free 1v1 slot is not expired: the 60 s queue clock restarts while every slot is busy.
+ swap("const queueExpiry = setInterval(() => {\n  const now = Date.now();",`const queueExpiry = setInterval(() => {
+  const now = Date.now();
+  if(nativeDuel?.free())drainNativeDuels();
+  if(nativeDuel&&!nativeDuel.free())for(const [key,queue] of waitingQueues){
+    if(!key.endsWith(':native'))continue;
+    for(const entry of queue)if(entry.ws.readyState===WebSocket.OPEN){
+      entry.joinedAt=now;
+      send(entry.ws,'queue_waiting',{modeId:entry.ws.modeId,queueSize:queue.length,partySize:2,distinctUsers:queue.length,queueTimeoutMs:QUEUE_TTL_MS,capacityWait:true});
+    }
+  }`);
  before('      if (Buffer.byteLength(raw) > MAX_MESSAGE_BYTES)',"      if(ws.fourSeat)return;");
- before('      ok: true, service:',"      colossusFourSeat:Boolean(four),colossusCapacity:four?.status(),");
+ before('      ok: true, service:',"      colossusFourSeat:Boolean(four),colossusCapacity:four?.status(),duelCapacity:nativeDuel?(({matches,...x})=>x)(nativeDuel.status()):null,");
  before('    if (state.final) room.finalSnapshotSeq = clientSeq;',`
     if(state.final){
       const hp=x=>Array.isArray(x)&&x.length===3&&x.every(n=>Number.isFinite(n)&&n>=0);

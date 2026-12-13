@@ -1,10 +1,11 @@
--- Optional single-host 1v1 journal (AFP_DUEL_JOURNAL=postgres), after duel/finish.sql. No application role access.
--- One running native duel at a time, as duel/host.cjs allows. Settlement stays in afp_native_finish
--- (one result per room, ON CONFLICT), so a replayed or repeated finish cannot pay twice.
+-- 1v1 journal (AFP_DUEL_JOURNAL=postgres), after duel/finish.sql. No application role access.
+-- One row per running native duel; duel/host.cjs runs up to AFP_DUEL_MAX of them. An account is in one
+-- running duel at most. Settlement stays in afp_native_finish (one result per room, ON CONFLICT), so a
+-- replayed or repeated finish cannot pay twice.
 BEGIN;
 CREATE TABLE public.afp_running_duel (
- slot boolean PRIMARY KEY DEFAULT true CHECK(slot),
- room uuid NOT NULL UNIQUE, pin text NOT NULL, setup text NOT NULL,
+ room uuid PRIMARY KEY, pin text NOT NULL, setup text NOT NULL,
+ users uuid[] NOT NULL CHECK(cardinality(users)=2),
  seq integer NOT NULL DEFAULT 0 CHECK(seq BETWEEN 0 AND 36000),
  digest text, commands jsonb NOT NULL DEFAULT '{}'::jsonb
 );
@@ -13,10 +14,10 @@ REVOKE ALL ON public.afp_running_duel FROM PUBLIC, anon, authenticated, service_
 
 CREATE FUNCTION public.afp_journal_duel(p_op text, p_room uuid, p_seq integer, p_data text, p_hash text)
 RETURNS jsonb LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog AS $$
-DECLARE r public.afp_running_duel; s jsonb; f jsonb; users uuid[]; n int;
+DECLARE r public.afp_running_duel; s jsonb; f jsonb; v_users uuid[]; n int;
 BEGIN
  IF p_op='load' THEN
-   RETURN coalesce((SELECT jsonb_agg(to_jsonb(t)) FROM public.afp_running_duel t),'[]'::jsonb);
+   RETURN coalesce((SELECT jsonb_agg(to_jsonb(t) ORDER BY t.room) FROM public.afp_running_duel t),'[]'::jsonb);
  END IF;
  IF p_op='open' THEN
    s:=p_data::jsonb;
@@ -29,7 +30,12 @@ BEGIN
       OR jsonb_array_length(s->'stage') IS DISTINCT FROM 2
       OR EXISTS (SELECT FROM public.afp_mode_matches WHERE server_room_id=p_room::text)
    THEN RAISE EXCEPTION 'invalid_room'; END IF;
-   INSERT INTO public.afp_running_duel(room,pin,setup) VALUES(p_room,p_hash,p_data);
+   v_users:=ARRAY(SELECT jsonb_array_elements_text(s->'users')::uuid);
+   -- Serialize opens: the account check and the row cap see every committed open.
+   LOCK TABLE public.afp_running_duel IN SHARE ROW EXCLUSIVE MODE;
+   IF EXISTS (SELECT FROM public.afp_running_duel t WHERE t.users && v_users) THEN RAISE EXCEPTION 'account_busy'; END IF;
+   IF (SELECT count(*) FROM public.afp_running_duel)>=64 THEN RAISE EXCEPTION 'journal_full'; END IF;
+   INSERT INTO public.afp_running_duel(room,pin,setup,users) VALUES(p_room,p_hash,p_data,v_users);
    RETURN '0'::jsonb;
  END IF;
  IF p_op='abort' THEN
@@ -53,8 +59,8 @@ BEGIN
  END IF;
  IF p_op='finish' AND r.seq>0 AND r.digest=p_hash THEN
    s:=r.setup::jsonb;f:=p_data::jsonb;
-   users:=ARRAY(SELECT jsonb_array_elements_text(s->'users')::uuid);
-   n:=public.afp_native_finish(p_room,s->>'mode',users,(f->>'winner')::int,
+   v_users:=ARRAY(SELECT jsonb_array_elements_text(s->'users')::uuid);
+   n:=public.afp_native_finish(p_room,s->>'mode',v_users,(f->>'winner')::int,
      ARRAY(SELECT jsonb_array_elements_text(s->'stage')::int),
      ARRAY[(f->'captures'->>0)::int,(f->'captures'->>1)::int]);
    DELETE FROM public.afp_running_duel WHERE room=p_room;
