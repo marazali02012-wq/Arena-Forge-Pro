@@ -1,5 +1,9 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Duet 59 minyon VM hakem taraması · QA
+
+- [`9b2eee20`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/9b2eee20148d58037a1904523d04925c51ed5d1f), `duet/rc15-development` takip [`6bacdcb7`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6bacdcb78cd6bc962adc0e8ba0d96c119ad7f04f). `sunucu/qa/{M59_HAKEM.md,m59-referee.cjs}`, exact hakem35ebb6a9/VM RNG2 seed7. Arena/Gizli/Karanlık/Sancak × 59 × iki koltuk: 472/472 kart kabulü ve birim çıkışı, terminal ve VM tekrar hash'i raporlu. Yeniden bağımsız çalıştırılmadı; tam özel yetenek/Chromium/2v2/native UI/Android kabulü değil. Özel paket depoda değil, oyun değişikliği yok; QA kaydı.
+
 ### 13 Aralık 2026 · Duet çoklu maç ve kapasitede bekleme · yerel QA
 
 - [`38041e35`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/38041e3501fd326f10e3c0b0e2153bb4d66e5e27), `duet/rc15-development` takip [`3318d85e`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3318d85ebc8bae6e94f762403879361f567ca48c). 1v1 birden çok ayrı oda/günlük; dolu 1v1/2v2 kuyrukta kalır; p95 gecikme koruması yalnız yeni 1v1'i bekletir. ChatGPT kurtarma ve PG motor kimliği korumaları dahil. Dosyalar: `sunucu/duel/{host,journal,recovery.test}.cjs`, `journal.sql`, `stage-server.cjs`, `kolosus/{queue,gateway,pg327}.cjs`, PG SQL/testleri ve `qa/SOAK.md`. Kaynak istemci/hakem paketi değişmedi.
