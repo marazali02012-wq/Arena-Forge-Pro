@@ -1,5 +1,9 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · RC1.5 geri dönüş işlemi · teknik engel
+
+- [Dot `249216cb`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/249216cbc5cad53a2a53d2411d9a9409bdfa2062) `dot/phase28-rc15-independent-audit/qa/dot-rc15-independent-audit/ROLLBACK-ATOMICITY.md`: Claude `2a332e7d` kaynağında günlük geri dönüşü ayrı COMMIT; mevcut prova referans özeti ilk adım sonrasında. Sonraki veri koruma reddi önceki silmeyi geri alamaz. Bağımsız salt kaynak incelemesi, veritabanı çalıştırılmadı. İzole tek işlem/ön referans/ret halinde iki sistemin korunması kabulü açık. Yama/Drive/canlı yok.
+
 ### 13 Aralık 2026 · ChatGPT / PostgreSQL günlükleri yayın geçişi denetimi · QA
 
 - Duet [cb9db32e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/cb9db32ef1ae951509fc6c2cadfc3e0cf66a338e): bir 1v1 + bir 2v2 birlikte 40 tur/80 maç, 360,5 MiB süreç tepe RSS, GC sonrası eğim 0,05 MiB/tur raporlu. Hızlandırılmış zamanlayıcı, gerçek Render cgroup değil; ikinci eşzamanlı 1v1 reddediliyor, kullanıcı çoklu maç ve güvenli kapasite kuyruğu istedi. Duet çoklu maç çalışması korunmalı.
