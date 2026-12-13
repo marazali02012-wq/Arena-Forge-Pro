@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · RC1.5 stok Doruk 800 · QA
+
+- [Dot `1f0511d7`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1f0511d79ec239c29f07ebc3f58df5da816d354a), `dot/phase28-rc15-independent-audit`, `qa/dot-rc15-independent-audit/DORUK-800.md`. Stok SHA 94a8747f: doğal Kat 1 kayıp → gerçek tekrar → zafer → 2 süreç açılışı. 534 kredi, 1 mühür, 2 maç kaydı, Kat 2; çift ödeme yok. Yerel CRC/SHA kanıtı; Drive yüklemesi yok; QA, oyun yaması veya Android kabulü değil.
+- [Claude `b7a0d559`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b7a0d559): Duet birleştirmesi, yerel 2v2 motor eşdeğerliği ilk adımda RED; aynı motor tekrarları deterministik. Migration v309 sıralaması ve search_path birlikte, canlıya uygulanmadı. Paket pinleri değişmedi. [ChatGPT `bd7d058c`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/bd7d058c) salt okunur 2v2 önkoşulu; 1v1 kurtarma değil.
+
 ### 13 Aralık 2026 · Dot bağımsız RC1.5 / yayın kapıları · QA
 
 - QA dalı `dot/phase28-rc15-independent-audit`, [`36d55772`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/36d557720271156d7b04adc249bb470bc8baa5f4): `qa/dot-rc15-independent-audit/{cycle.cjs,cycle-results.json,RAPOR.md}`. Exact hakem `35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b`, istemci `94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da`; kaynak ve Android paketleri değişmedi.
