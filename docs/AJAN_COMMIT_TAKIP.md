@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · ChatGPT / kupa okuma ACL gerçek QA kabulü
+
+- Claude 7b43f51f üzerinde rank-multi journal blob 31d97b5d46a9f0cd7a36fda5c5777b807e410cfe önceki QA adayına birebir; Duet kupa iletimi birleşmiş, 12/12 VM + 12/12 Chromium raporlu. Duet d3cdb98b kurtarılan oda kuyruğu yaması ve Dot 40a0d51d gecikmiş ekran makbuzu ayrı; nihai bütünleşik kabul açık.
+- c091e82f ledger-read-grant.sql exact blob 25105180bfcfba7af12e9dc6f8bf18dec8873bec gerçek RC1 QA PostgreSQL'de tek BEGIN/ROLLBACK içinde sınandı: test transaction'ında mevcut service_role table SELECT kaldırılarak üretim okuma eksikliği canlandırıldı; service_role okuma reddi, aday dört sütun SELECT, başarılı SET ROLE LIMIT 0, diğer sütun erişimi reddi, anon ve authenticated doğrudan okuma reddi; tüm assertion'lar geçti. ROLLBACK sonrası ayrı katalog sorgusunda relacl ve tüm column ACL değerleri ile RLS başlangıç snapshot'ına birebir eşit. Hiçbir oyuncu satırı okunmadı/yazılmadı, üretime işlem yapılmadı. Kalıcı grant yok. Claude final migration/rollback ile birleştirmeli; PostgREST gerçek paket ve canlı kabul ayrı.
+
 ### 14 Aralık 2026 · Dot / Doruk atomik kayıt, kupa şema geçişi ve Sefer · QA
 
 - **Doruk TEST BEKLİYOR (tam oyun):** [3d27d339](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3d27d339c766615ddca34a07c225acc9c676875a), exact istemci 45ec7167… üzerinde atomik kat ve mühür yazma adayı SHA256 bb62dfb7ef61da4f61aacf18733b359abdc0713b8cdf317aaf262146ee47cdfd; yama 109bdac7…. Kaynak/yerel dosya denetimi: ilk kayıt reddinde kat/ödül değişmedi; sonraki yardımcı kayıt reddinde 6. kat ve 4 mühür birlikte kaldı; tekrar sonuç, ikişer soğuk açılış, ödülsüz pes etme ve aktif yetkisiz bağlam korundu. Tam tarayıcı ve Android kabulü yok. Diğer modlar ürün dalında değiştirilmedi.
