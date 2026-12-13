@@ -1,5 +1,9 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Duet RNG2 Sancak 1v1 gerçek Chromium · QA
+
+- [Dot `12d24213`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/12d24213918b9c1a581dfd6c8cbb9c94d204b6ab) `dot/phase28-rc15-independent-audit`, exact hakem35ebb6a9, Duet678dc0d5. 23/23 sabit hamle ve 528 mekanik gözlem eş; gerçek bayrak hedefi (2–1), 90,2–47,1 ve 52,7 sn aynı. İlk tam snapshot farkı mezar konumu; tam durum/Render/üretim kabulü değil. Ham yerel kanıt özel, kaynak değişikliği yok.
+
 ### 13 Aralık 2026 · RC1.5 Auth verisi dahil izolasyonlu prova · Claude
 
 - [`8f83af1a`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8f83af1a07ae828d5e34fabbbbc0c41ebcf7201c) Auth users/identities/schema_migrations ve public kopyası: raporlu yerel PostgreSQL 3/3 Auth + 12/12 public hash ve 5/5 bağlı hesap; 9/9 ayrı kontrollü doğrulama. Canlıya yazılmadı. Storage/Edge/Google OAuth ayarı dışarıda; oturum anahtarları bilinçli olarak yok. Özel ham veriye bu denetimde erişilmedi; bu, tam proje geri yükleme veya gerçek giriş kabulü değil.
