@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Stok 327 Sancak 800 ve yeni 1v1 kurtarma takibi · QA
+
+- [Dot `748231d2`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/748231d216dc182752fb3438e1c87de8a0b12bff) `dot/phase28-rc15-independent-audit`: exact 94a8747f Sancak 800 doğal mağlubiyet/tekrar/zafer, 53–90 → 90–22, iki soğuk açılış aynı 550 kredi/2 madalya/2 kayıt; çift ödül yok. Özel yerel kanıt, Drive yüklemesi yok; QA, kaynak/Android kabulü değil.
+- [Duet `d3c1d6c4`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d3c1d6c4) yerel PG isteğe bağlı 1v1, karar öncesi süreç dönüşü, tek yazım/iki makbuz, **yamalı istemci**. Sonuç teslimi ve terminal kayıtla ödeme arasındaki kesinti ayrı açık; stok 327 paket değişmedi. [Claude `3dc7b31f`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3dc7b31f) 2v2 SQLite motor sabitleme, eşdeğerlik onarımı değil. [ChatGPT `b9e573a4`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b9e573a4) rollback özet koruması, tam yedek/geri yükleme veya canlı doğrulama değil.
+
 ### 13 Aralık 2026 · Exact 327 sabit hamle Kolosus 2v2 · RED
 
 - [Dot `093b7e0d`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/093b7e0dfec1a184b5f14c16323a0577bf75fe34), `dot/phase28-rc15-independent-audit`, `qa/dot-rc15-independent-audit/KOLOSUS-FIXED-TAPE.md`. Referee 35ebb6a9, aynı 40 geçerli hamle/aynı saat, Chrome 40 VM 30 kabul. İlk ret öncesi 9,5 sn birim/hedef, 10,1 sn boss HP, 35,7 sn portal HP ayrıştı. İki taraf A dedi ama mekanik eşdeğerlik RED. Yerel QA, canlı/Drive/yama yok.
