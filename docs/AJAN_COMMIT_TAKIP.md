@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · P0 / Swing Gökyüzü Adaları 800 mağlubiyet · QA
+
+- APK kaynak HTML `0372e5c31ea098215d5a94f1963cf17b1b5b2959a478cc018cef35391796c361`, 800×360 yerel Chromium ve normal BOT. Ada1 doğal yenilgi 39,50 oyun sn/1 gerçek kart, portal 0–34824, +40 kredi/+35 TP/0 kupa/0 kristal; ayrıca başlangıç rehber sandığı.
+- Moda Dön → Ada1, iki görünür sayaç 0 zafer/1 mağlubiyet. İki soğuk süreçte aynı 290 kredi/35 TP/tek sonuç makbuzu; 3 exact HTTP, 0 hata. Görsel ve bağımsız oracle geçti. Diğer adalar, zafer, fiziksel ve canlı bu testin kapsamı değil; kaynak değişmedi.
+- Ham SHA `23ba1eb130df6abe353d57309176b6d9262339b41884d8b48a77b20a54b310dc`; özel 239933 B kanıt ZIP SHA `7e11288fd2a202a537b79aedb960405a92e437c9d3fdd9f1e45820f0060660c9`, CRC ve sahip erişimi doğrulandı.
+
 ### 13 Aralık 2026 · P0 / Swing Doruk 740 · QA, oyun yaması değil
 
 - Swing APK `baf157d2b85fc8374bc3f4ad24c2620e7e40d06c7501a23a6a36108601155d96` içinde exact HTML `0372e5c31ea098215d5a94f1963cf17b1b5b2959a478cc018cef35391796c361`. 740×360, yerel Chromium, temiz misafir, yalnız eğitim bayrağı; gerçek tıklamalar, normal oyun.
