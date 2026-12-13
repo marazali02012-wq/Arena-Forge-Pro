@@ -14,6 +14,7 @@ module.exports=async function pair(t,port,users,q){
  t.after(()=>{for(const [kind,id] of timers)kind==='i'?clearInterval(id):clearTimeout(id)});
  const clients=await Promise.all(users.map(async uid=>{
   const win=createEnvironment({autoQuery:true});
+  const opened=[];
   const errors=[];
   Object.assign(win,{
    setTimeout:(f,ms,...a)=>{const id=setTimeout(()=>{try{typeof f==='function'&&f(...a)}catch(e){errors.push(e.message)}},ms);timers.add(['t',id]);return id},
@@ -21,7 +22,7 @@ module.exports=async function pair(t,port,users,q){
    setInterval:(f,ms,...a)=>{const id=setInterval(()=>{try{f(...a)}catch(e){errors.push(e.message)}},ms);timers.add(['i',id]);return id},
    clearInterval:id=>clearInterval(id),
    performance:{now:()=>performance.now(),mark(){},measure(){},getEntriesByName:()=>[],timeOrigin:performance.timeOrigin},
-   WebSocket,
+   WebSocket:class extends WebSocket{constructor(...a){super(...a);opened.push(this)}},
    fetch:async(input,init={})=>{
     const url=String(input?.url??input),method=(init.method||'GET').toUpperCase();
     if(url.endsWith('/rpc/afp_my_mode_receipt')&&method==='POST'){
@@ -47,9 +48,18 @@ module.exports=async function pair(t,port,users,q){
   if(!run('AFPLocalProfileV165.isCurrentContext()'))throw Error('stale local account');
   if(!run('afpManagedMode()'))throw Error('missing managed account');
   run(`(()=>{const start=window.afpFourSeat;window.afpFourSeat=(...args)=>{const adapter=start(...args);setInterval(()=>adapter.play(1),200);return adapter}})()`);
-  return {win,run,errors};
+  return {win,run,errors,opened};
  }));
  for(const c of clients)c.run("AFPModeQueueV2.startModeQueue('arena','duel')");
+ // AFP_PAIR_DROP=1: cut the first client's socket mid-match; the client must return on its own.
+ if(process.env.AFP_PAIR_DROP==='1'){
+  const c=clients[0];
+  await new Promise((resolve,reject)=>{const end=Date.now()+60000;const t=setInterval(()=>{
+   const ws=c.opened.at(-1);
+   if(c.opened.length&&ws.readyState===1&&c.run('window.__AFPOnlineContext?.matchId')){clearInterval(t);setTimeout(()=>{ws.terminate();resolve()},300)}
+   else if(Date.now()>end){clearInterval(t);reject(Error('no match to drop'))}
+  },20)});
+ }
  const done=c=>JSON.parse(c.win.localStorage.getItem('afpCloudLastSeenV1')).revision===2;
  const until=Date.now()+90000;
  while(!clients.every(done)&&Date.now()<until)await new Promise(r=>setTimeout(r,200));
@@ -58,8 +68,9 @@ module.exports=async function pair(t,port,users,q){
   throw Error('VM clients did not reach revision 2');
  }
  for(const c of clients)assert.equal(JSON.parse(c.win.localStorage.getItem('afpCloudLastSeenV1')).revision,2);
+ if(process.env.AFP_PAIR_DROP==='1')assert(clients[0].opened.length>=2,'client did not reconnect');
  assert.equal((await q('select * from afp_mode_receipts')).rowCount,2);
 
- if(process.env.AFP_PAIR_LOG)for(const c of clients)console.log("[pair]",JSON.stringify({errors:c.errors.length,first:c.errors.slice(0,3),seen:JSON.parse(c.win.localStorage.getItem("afpCloudLastSeenV1"))}));
+ if(process.env.AFP_PAIR_LOG)for(const c of clients)console.log("[pair]",JSON.stringify({sockets:c.opened.length,errors:c.errors.length,first:c.errors.slice(0,3),distinct:[...new Set(c.errors)],seen:JSON.parse(c.win.localStorage.getItem("afpCloudLastSeenV1"))}));
  return clients.map(c=>c.errors);
 };

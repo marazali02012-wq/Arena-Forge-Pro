@@ -12,6 +12,7 @@ function stage(src,dest){
 const nativeDuel=process.env.AFP_DUEL_HTML||process.env.AFP_DUEL_PACK?require('./duel/host.cjs').factory(process.env,adminClient):null;
 let four=null;
 async function restoreFour(){
+if(nativeDuel&&process.env.AFP_DUEL_JOURNAL==='postgres')await nativeDuel.restore(require('./duel/journal.cjs').duelJournal(adminClient));
 const pg=process.env.AFP_JOURNAL==='postgres'?
  await require('./kolosus/pg327.cjs').postgresJournal(adminClient):null;
 if(pg&&(!(process.env.AFP_FOUR_HTML||process.env.AFP_FOUR_PACK)||process.env.AFP_FOUR_DB))throw Error('ambiguous_journal_config');
@@ -33,6 +34,12 @@ four = process.env.AFP_FOUR_HTML||process.env.AFP_FOUR_PACK ? require('./kolosus
  before('  if (joiningUsers.has(user.id))', `  ws.nativeDuel=hello.nativeDuel===1;
   if(ws.nativeDuel&&(!nativeDuel||user.isGuest||partySize!==2))throw Error('native_duel_unavailable');`);
  s=s.replace("const key = queueKey(modeId, partySize, hello.buildId);","const key = queueKey(modeId, partySize, hello.buildId)+(ws.nativeDuel?':native':'');");
+ // 1v1 return: only the account of the running duel, same mode and match id, takes back its own seat.
+ before('  if (joiningUsers.has(user.id))', `  if(ws.nativeDuel&&typeof hello.rejoinMatchId==='string'&&nativeDuel?.has(user.id)){
+    if(ws.readyState!==WebSocket.OPEN)throw Error('socket_closed_before_queue');
+    ws.userId=user.id;ws.modeId=modeId;ws.buildId=hello.buildId;ws.partySize=partySize;ws.isAlive=true;
+    return nativeDuel.rejoin(user.id,ws,hello.rejoinMatchId,modeId);
+  }`);
  before('  if (joiningUsers.has(user.id))', "  if(nativeDuel?.has(user.id)||four?.has(user.id))throw Error('account_already_in_queue_or_match');");
  before('      if (Buffer.byteLength(raw) > MAX_MESSAGE_BYTES)',"      if(ws.fourSeat)return;");
  before('      ok: true, service:',"      colossusFourSeat:Boolean(four),colossusCapacity:four?.status(),");
