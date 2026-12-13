@@ -137,7 +137,7 @@ function factory(env,admin){
     if(closed)return;
     browser=await ref.chromium().launch({executablePath:env.CHROMIUM,chromiumSandbox:env.AFP_LOCAL_QA!=='1',args:['--disable-gpu']});
     if(closed){await browser.close();return}
-    game=await openDuel(browser,html,{mode,id,seed,profiles});
+    game=await openDuel(browser,html,{mode,id,seed,profiles,init:require('../headless/rng-split.cjs').initFor(env)});
     if(closed)return;
     if(saved){
      durable=true;

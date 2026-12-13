@@ -17,7 +17,7 @@ function compile(path){
  return html.slice(0,a)+src+html.slice(b);
 }
 // The authenticated host owns seat, time and seed. Never evaluate a supplied snapshot.
-async function openDuel(browser,html,{mode,seed,id,profiles}){
+async function openDuel(browser,html,{mode,seed,id,profiles,init}){
  if(!['arena','secret','dark','flag'].includes(mode)||!Number.isSafeInteger(seed)||!id)throw Error('invalid duel');
  const page=await browser.newPage({viewport:{width:740,height:360},serviceWorkers:'block'});
  try{
@@ -29,10 +29,8 @@ async function openDuel(browser,html,{mode,seed,id,profiles}){
   server.unref();
   const url='http://127.0.0.1:'+server.address().port+'/';
   await page.route('**/*',r=>r.request().url()===url?r.continue():r.abort());
-  await page.addInitScript(seed=>{
-    localStorage.setItem('afpFtueOffV1','1');
-    Math.random=()=>((seed=Math.imul(1664525,seed)+1013904223>>>0)/4294967296);
-  },seed);
+  // Same randomness and clock rule in Chromium and the VM (headless/rng-split.cjs).
+  await page.addInitScript(init??require('../headless/rng-split.cjs').refereeInit,seed);
   try{await page.goto(url)}finally{server.close()}
   await page.evaluate(args=>{window.duel=afpDuel(true,...args);duel.start()},[id,seed,profiles,mode]);
   const seq=[0,0,0];

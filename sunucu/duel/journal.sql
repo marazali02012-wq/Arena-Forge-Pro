@@ -20,7 +20,8 @@ BEGIN
  END IF;
  IF p_op='open' THEN
    s:=p_data::jsonb;
-   IF p_hash IS DISTINCT FROM '35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b'
+   -- Referee pin plus engine suffixes (':vm-sim', ':rng2'); replay checks the exact value.
+   IF p_hash IS NULL OR p_hash !~ '^35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b(:[a-z0-9-]{1,16}){0,4}$'
       OR p_seq IS DISTINCT FROM 0 OR octet_length(p_data)>850000
       OR s->>'mode' NOT IN ('arena','secret','dark','flag')
       OR jsonb_array_length(s->'users') IS DISTINCT FROM 2
