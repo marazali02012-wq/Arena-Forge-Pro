@@ -1,5 +1,12 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Claude / RC1.5 (3.60.327) entegrasyon adayı · yayın kararı HAZIR DEĞİL
+
+- Dal `claude/gifted-franklin-reqx21`, son commit [`fdedc185`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fdedc185) (entegrasyon `59c2a587`). Taban release 066c50be + ChatGPT `qa/phase28-m59-m11` 06bbf00d (M11 sopa adayı görsel kontrolle kabul). Tek komut `yayin/rc1/rebuild-rc15.sh`: FL3 a210e0a4 → QA326 → C55 → FX → Swing → M10 → M59 → M11 → damga 327.
+- Paket `94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da`, hakem `35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b`, imzasız AAB `5959f781336551ae6c52371c8075a33b886902ae841a4b9c4c1ead2ae56e38a0` (bundletool doğrulandı, iki derleme aynı), test APK `273bb21b…` (`…v327test`, debug anahtarı). Sunucu/test pinleri güncellendi.
+- Testler: P0 23 bölüm 0 hata (Kolosus 2v2 4 istemci + hakem dahil), hesap/bulut korumaları 81/81, dokuz mod 800/740 zafer 18/18 + mağlubiyet 18/18 (taban ile ödül/defter eşit), Gökyüzü sayaçları tutarlı, 59/59 minyon iki genişlik, 60 sn kalabalık 29,79 FPS. Dört test düzeneği QA326 manuel bulut çitiyle hizalandı (ürün hatası değil).
+- Supabase salt okunur: üretimde RC1 sunucu migrationları yok; paket yalnız üretim Supabase/Render'ı gösteriyor. Açık: fiziksel C55, gerçek Google girişi, üretim geçişi (onay), gerçek 4 oyunculu 2v2/canlı 1v1, M12 ikinci darbe, M13 balta, M07 yüksek çözünürlük, Play son kodu/imza. Drive dolu: HTML/AAB/APK yedeği yüklenmedi. Play/canlı/üretim DB değişmedi.
+
 ### 13 Aralık 2026 · P0 / Swing tek oyunculu Kolosus 800 · QA
 
 - Exact APK içi HTML `0372e5c31ea098215d5a94f1963cf17b1b5b2959a478cc018cef35391796c361`, 800×360 yerel Chromium, temiz misafir (yalnız eğitim bayrağı), normal Savaşa Gir/Devam.
