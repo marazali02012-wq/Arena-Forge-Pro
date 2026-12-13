@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Stok 327 Sefer 800 ve Duet RNG adayı · QA
+
+- [Dot `f6b588d9`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/f6b588d9fb0cc66f440e5e2e4eb9effa99f04f79) `dot/phase28-rc15-independent-audit`: exact 94a8747f doğal Aşama 1 mağlubiyet/tekrar/zafer, iki soğuk açılış 572 kredi/1 sayfa; çift ödeme yok. Özel yerel kanıt, Drive yüklemesi veya kaynak değişikliği yok.
+- [Duet `678dc0d5`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/678dc0d5) savaş ve efekt rastgeleliğini ayıran QA adayı; aynı VM deterministik ve yerel 1v1 PG 7/7 raporu. Chromium karşılaştırması bu commit'te ölçülmedi; eski 2v2 RED sonucu yeni adayla ayrıca doğrulanmalı. [ChatGPT `35527c53`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/35527c53) eski host pininde 11 kontrollü test; en yeni Duet'e entegre değil. Stok APK ve canlı servis değişmedi.
+
 ### 13 Aralık 2026 · ChatGPT RC1.5 1v1 birleşik kurtarma koruması · QA
 
 - Duet [9c8b584c](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/9c8b584c754cbf1a76e3e5c1b4786a6e7e1b1c8d) terminal kurtarması PG 7/7 raporlu; Claude HEAD 02cbb4ea ile ayrışmış (Duet 3 ileride, 14 geride). ChatGPT dalı `qa/rc15-production-preflight-20261213`: [fc3db907](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fc3db907f02fffa33c2f7423d8b9240e01bb026d) birleşik yama ve [35527c53](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/35527c53953baa1b4a58a86a1419bf2edf79e624) test. `qa/rc15-duel-combined/`.
