@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-13",
+  "status": "QA_ONLY",
+  "playPublished": false,
+  "releaseReady": false,
+  "branch": "qa/phase28-rc14b-restore-integration",
+  "source": "6fd11400fe28acbc2da50063cd879f42891d2791",
+  "baseline": "57b324229efb0a53b8f4732cc83de3f57e592fc3",
+  "applicationId": "com.arenaforgepro.game",
+  "versionName": "3.60.326",
+  "versionCode": 326,
+  "unsignedBundle": {
+    "file": "ArenaForgePro-3.60.326-unsigned.aab",
+    "bytes": 89749378,
+    "sha256": "9e65941023e61283346498299c55f488c2c73cb719810a5d19a2c52eeee373d5"
+  },
+  "client": {
+    "file": "index.html",
+    "bytes": 121501966,
+    "sha256": "bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b"
+  },
+  "referee": {
+    "file": "referee.html",
+    "bytes": 121501966,
+    "sha256": "5c193801a154a9def389f9224a9ac2f95e8a85ba7502f6f0f0cf376009b9795f"
+  },
+  "refereeArchive": {
+    "file": "referee326.zip",
+    "bytes": 91148531,
+    "sha256": "42d0df225cf6aec747971655ce960b7d2afcf1aa8cff199bc653604b2117f1ea"
+  },
+  "protocolVersion": 1,
+  "buildId": "v3.60.26",
+  "build": [
+    "bash yayin/rc1/rebuild-qa326.sh PRIVATE_FL3_HTML NEW_PRIVATE_DIR",
+    "bash yayin/rc1/build_aab.sh NEW_PRIVATE_DIR 326"
+  ],
+  "environment": "JDK 17, Gradle 8.13, SDK 36, build tools 36.0.0, bundletool 1.18.3",
+  "checks": [
+    "Bundletool validate and manifest, ZIP CRC, no signature, exact embedded HTML and launch image",
+    "Disk-backed Chromium with fixture session, guest 100 to 80, Alice 0, guest 80, replay 80",
+    "Web and Android PKCE late responses with mocked provider, JVM URL validation",
+    "Local Chromium four players, boss damage, rejoin, all report A, duplicate receipt suppressed",
+    "Two-room restart and eight recovered seats passed in isolation after timeout during concurrent QA",
+    "Arena two-seat referee rejected client verdict and duplicate play",
+    "PostgreSQL 19 isolated duel and four-seat atomic settlement, conflicting and duplicate requests",
+    "Managed adapter tested with staging patch and simulated receipt only"
+  ],
+  "blockers": [
+    "Physical Android crash recovery, memory and frame time",
+    "Real Google login and account switch",
+    "End-to-end authenticated production-equivalent server test and deployment",
+    "Private Drive upload awaiting explicit approval",
+    "Separate definitive specification not located"
+  ],
+  "driveBackup": null,
+  "rollback": "Revert affected QA commit only. No production changes. Keep original private FL3 and RC1.4b backups."
+}
