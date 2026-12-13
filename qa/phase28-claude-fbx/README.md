@@ -26,3 +26,20 @@ Yalnız çizim: birim x, hız, hedef, hasar, saldırı zamanı, kayıt, P2, meza
 | Kılıçlı Asker (rig, kontrol) | değişmedi | değişmedi |
 Diğer 9 türde kare kilidi %0–5 → %23–69. Kalabalık 24 birim 20 sn 740/800: hata 0, derinlik 0, saldırı 405→407/404→408. Doğal maç 31,5 sn hata 0. Görsel: dünya sabit ayak şeritleri ve savaş karesi özel Drive'da.
 Açık: fiziksel cihaz, A04–A15 atlasları (sahipleriyle), rig 2D yedeği.
+
+## FL2 (FL1'in üst kümesi) — A04–A12 atlasları ve gövde sıçraması
+Çıktı `e2a4f9d9…` (`python3 apply2.py <taban> <çıktı>`, 9 çapa). Kullanıcı onayıyla A atlaslarına uygulandı.
+- Gruplama (oyun içi yürüme kareleri gözle ve ölçümle): gerçek adım atan A04 Kehribar (8), A08 Zincir, A09 Kuklacı, A11 Donuk, A12 Kapı (4 kare) → FL2. Bacakları neredeyse sabit A06/A07 Elementaller, A13/A14 İskeletler, A15 Taş Devi → sanatta adım yok, kilit yalnız durup sıçratır; değiştirilmedi (gerçek çözüm daha çok kareli yürüyüş atlası). A05 Koçbaşı (24 kare, toynaklar birleşik) ölçülemedi, değiştirilmedi.
+- A atlas adımı mevcut uzunluğun ~1/3–2/3'ü (Donuk 1,37 → 0,43 gövde boyu): bacaklar artık doğal tempoda dönüyor.
+- Gövde sıçraması: λ=1 kilit, yetişme 120 ms üstel (FL1: 50 ms). Azami sarsıntı FL1'de 6–8 px → 2,4–6,6 px; kare kilidi %22–69.
+- Saldırı: Fırtına (uzak) hazırlık → salım → mermi varışında isabet; Donuk (yakın) hazırlıkta mızrak geri, isabet karesinde ileri. Zamanlama zaten doğru, değiştirilmedi.
+- 33 rig: AF321 IK + mesafeyle faz + basan ayak (GL'de kilitli); KinemIQ CC0 klipleri M01'de kullanılıyor (yürüyüş/bekleme/kılıç/darbe). Diğer rig türlerine aktarım bu turda yok.
+
+| Tür | kare kilidi | medyan kayma | azami sarsıntı |
+|---|---|---|---|
+| Kehribar Şövalye (A04) | %4 → %33 | 0,96 → 0,48 | 4,4 px |
+| Zincir Kıran (A08) | %0 → %32 | 0,97 → 0,77 | 3,3 px |
+| Kırık Kuklacı (A09) | %1 → %34 | 1,01 → 0,40 | 4,0 px |
+| Donuk Mızrakçı (A11) | %2 → %22 | 1,06 → 0,53 | 2,4 px |
+| Kapı Ustası (A12) | %1 → %31 | 1,06 → 0,43 | 4,4 px |
+FL1 türleri τ=120 ms ile korunur (kilit %28–56). Kalabalık 740/800 ve doğal maç: hata 0, derinlik 0, saldırı ve takılma tabanla eşit.
