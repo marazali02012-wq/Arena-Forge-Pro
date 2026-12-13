@@ -31,6 +31,8 @@ echo "== Astra RC1 SQL: migration preflight/rollback/commit (fresh disposable Po
 AFP_PG_DBNAME=rc1_rehearsal $R/yayin/rc1/fresh-pg.sh node --test --test-reporter=tap $T/sunucu/rc1/migration.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
 echo "== Claude RC1.5 SQL: final migration with 1v1/2v2 PostgreSQL journals, ChatGPT readiness gate, running-match refusal, guarded rollback, re-apply"
 AFP_PG_DBNAME=rc1_rehearsal $R/yayin/rc1/fresh-pg.sh node --test --test-reporter=tap $T/sunucu/rc1/journal-migration.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+echo "== Claude RC1.5 SQL: one payout per player per match (12 parallel 1v1/2v2 finishes, journal replay race, one grant per room)"
+AFP_PG_DBNAME=rc1_rehearsal $R/yayin/rc1/fresh-pg.sh node --test --test-reporter=tap $T/sunucu/qa/one-payout.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
 echo "== Astra RC1 SQL: nine-mode ledger vs RC package reward function, 63 results (base schema = migration files before mode-ledger.sql)"
 AFP_PACKAGE_HTML=$PKG $R/yayin/rc1/fresh-pg.sh bash -c "node $R/yayin/rc1/astra-sql-base.cjs $T/sunucu && node --test --test-reporter=tap $T/sunucu/qa/mode-ledger.test.cjs" 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
 echo "== Astra RC1 duel/client: stage client, receipt adapter, managed client, two-seat referee (RC package/referee)"
