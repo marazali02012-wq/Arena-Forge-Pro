@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · Dot / 327-M bağımsız yayın denetimi · QA
+
+- [112f8b12](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/112f8b12fbd5c472292b341f0480e777eecbd78d), `dot/phase28-rc15-independent-audit`, `qa/dot-rc15-independent-audit/327M-KUPA-VE-YAYIN-KAPISI.md`. Exact birleşik sunucu [75541780](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/755417805d7c02c1cfac647c1af8e23d91c5fae1); exact yönetilen HTML SHA 45ec71673cc407a41471b8bfd779b8dd51b8bfda900ca08f298fc48c10ad0ad8. 1v1 kupa yaması 89c2a6e6 ve 7bf4ec90 normal işlev alt kümesi: gerçek geçici PG17.12, 12 sentetik oda, iki +25/−20, beraberlik 0/0, çift ödeme yok, atomik geri alma ve bir başarılı tekrar. SQL aday SHA 56a09ea8…; kaynak testleri 9/9. Ayrı aday, yükseltme/istemci kupası/yayın kabulü değil.
+- 75541780 ayrı yerel 1v1: iki kaynak istemci VM/WS, yeniden bağlanma aynı koltuk, 19+19 hamle, doğal 75,9 sn, bir sonuç ve +2/0 Arena jetonu, kupa mesajı yok. Kolosus aynı tohum kesintisiz/PG'den devam 440 eş ölçüm, dört koltuk ve A tek sonuç. Mod ödüllerinde üç VM denetimi; tam dokuz doğal maç kabulü değil. 327-M AAB/APK bağımsız dosya doğrulaması yok; imza pini stok. Yeni Drive paketi veya canlı/Play değişikliği yok.
+
 ### 14 Aralık 2026 · ChatGPT / birleştirilmiş çoklu 1v1 kupa kabulü · QA
 
 - Claude [75541780](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/755417805d7c02c1cfac647c1af8e23d91c5fae1): Duet 38041e35 çoklu maç birleşik, 1v1 kurtarma 11/11 VM ve Chromium, migration/atomik/tek ödeme/P0 raporlu başarılı; native Arena kupası yokluğu doğrulanmış yayın engeli. Dot [75abe8ef](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/75abe8efb33f88c1d8b5099a55e466ae7825600f) aynı adayda 4 gerçek yerel WS, geçici PG17, VM 2v2 restart → doğru koltuklar → tek terminal sonuç → boş günlük kanıtı; gerçek Render/telefon/Chromium kurtarma değil. Duet adlandırılmış dal HEAD 6bacdcb7; Claude'daki birleşik 38041e35 kaynak esas alındı.
