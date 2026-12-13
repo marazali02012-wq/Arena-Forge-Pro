@@ -1,5 +1,19 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Astra 327 · Ücretsiz canlı geçiş provası
+
+- Önceki 2155dc6c ve b9eda4ea GitHub'da doğrulandı. Yeni [4d5e0f0d ölçüm ve kanıtlar](https://github.com/marazali02012-wq/Arena-Forge-Pro/tree/4d5e0f0d/sunucu/qa/free327). Komut merkezi 0756b665 güncellemesi dahil.
+- Tam 327 tek maç yerel PSS tepe 1v1 1560,7 ve 2v2 1579,7 MiB. En düşük deneysel Headless Shell 561,0 ve 601,9 MiB. 512 MiB aşımı ve durum özeti ayrışması nedeniyle deney yayınlanmadı.
+- İzole PostgreSQL Kolosus kurtarma, eşzamanlı tek sonuç, yetki, ters sırada 4 koltuk dönüşü, SQLite regresyonu geçti. 1v1 kurtarma açık. Eski testteki yönetilen istemci yaması 327 paketi içinde yok.
+- 16 korumalı yedek kaydı ve profil eşleşti. Bağımsız tam geri yükleme yok. Play anahtarı yok. APK ve AAB değişmedi. Canlı migration, Render dağıtımı, ödeme veya Play yayını yapılmadı.
+
+### 13 Aralık 2026 · P0 / RC1.5 bağımsız Android derleme kapısı · QA
+
+- Taban Claude [`fdedc185`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fdedc1852e84f3309d9be76a915d9c1a35ca99af); Android proje dosyaları Git blob SHA ile eşleşti, istemci `94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da`. JDK 21 / Gradle 8.13 / AGP 8.13.2 / SDK36. Resmî Maven bağımlılıkları sistem güven deposuyla doğrulandı; TLS atlanmadı. `assembleDebug`, `bundleRelease` ve release lint tamamlandı.
+- İmzasız AAB 89.800.102 B, SHA-256 `5959f781336551ae6c52371c8075a33b886902ae841a4b9c4c1ead2ae56e38a0`; Claude’un AAB kaydı ile bayt düzeyinde aynı. Bundletool 1.18.1, manifest `com.arenaforgepro.game`, 327 / 3.60.327, min24/target36/compile36; imza girdisi yok.
+- Bağımsız debug test APK 92.097.182 B, SHA-256 `9250ef56af84bdf5c7a66f53ed501314d4499cf87b55dbff985139a2c29b4af0`, tek v2 sertifika `8c1100800c6665e58349fe884a1c6d37937e9f8b74771e9a02203a8da440cb1a`. Claude’un debug APK baytlarıyla aynı değil. Ayrı `com.arenaforgepro.game.v327test` 327 / 3.60.327-test, min24/target36, zipalign geçti. Kaynak başlatıcı etiketi “Arena Forge Pro V311 Test” olarak eski kaldı; gerçek sürüm 327. Diğer imzalı bir v327test üzerine yükseltme doğrulanmadı.
+- İki pakette gömülü HTML ve açılış görseli kaynakla birebir, ZIP CRC geçti. Dosyalar özel çalışma alanında; Drive/Library'de indirilebilir yedek yok, kota değişikliği doğrulanmadı. Fiziksel Android, Google girişi ve canlı maç yok. Ana, ortak QA, üretim ve Play değişmedi; yalnız QA kaydı.
+
 ### 13 Aralık 2026 · Astra RC1.5 327 · Canlı geçiş durduruldu
 
 - Claude fdedc185, ChatGPT ed356e65 (yalnız katalog kontrolü), kontrol f176d7de, Dot 50f2697 host eşit. AGENTS ve R1.2 0f139496, aktif liste tarandı. Ayrı kesin şartname bulunamadı. Minyon ve istemci değişmedi.
