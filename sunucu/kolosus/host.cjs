@@ -14,7 +14,8 @@ function factory(env,admin,pg){
  const slots=require('./profiles.cjs').gearSlots(html);
  const journal=pg||openJournal(env.AFP_FOUR_DB);
  // A room is recovered only by the engine that started it (VM sim clock vs Chromium differ in RNG use; user rule 13.12.2026).
- const log=pg||require('./recovery.cjs').recovery(env.AFP_FOUR_DB,pack?PIN+':vm-sim':PIN);
+ const rng=require('../headless/rng-split.cjs');
+ const log=pg||require('./recovery.cjs').recovery(env.AFP_FOUR_DB,rng.engineId(PIN,env,!!pack));
  const max=Number(env.AFP_FOUR_MAX??1);
  if((pg&&max!==1)||!Number.isSafeInteger(max)||max<1)throw Error('invalid referee capacity');
  const savedRooms=log.rooms();
@@ -102,11 +103,8 @@ function factory(env,admin,pg){
           args:['--disable-gpu','--proxy-server=127.0.0.1:9','--disable-dev-shm-usage']});
          if(closed){await browser.close();throw Error('room closed')}
          page=await browser.newPage({viewport:{width:740,height:360}});
-         await page.addInitScript(seed=>{
-           localStorage.setItem('afpFtueOffV1','1');
-           let state=seed;
-           Math.random=()=>((state=Math.imul(1664525,state)+1013904223>>>0)/4294967296);
-         },seed);
+         // Same randomness and clock rule in Chromium and the VM (headless/rng-split.cjs).
+         await page.addInitScript(rng.initFor(env),seed);
          await page.goto(server?'http://127.0.0.1:'+server.address().port+'/':'about:blank');
          await page.evaluate(([id,seed,profiles])=>{window.referee=afpFourSeat(true,id,seed,profiles);referee.start()},[id,seed,profiles]);
          if(closed)throw Error('room closed');

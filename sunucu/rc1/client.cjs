@@ -76,28 +76,44 @@ function patch(src){
    if(window.AFPLocalProfileV165&&!window.AFPLocalProfileV165.isCurrentContext()){
      setStatus('Hesap değişti. Oyunu yeniden aç.','Oturum','done');return true;
    }
-   const hello=API.createHandshake(id,{partySize:2});
-   const ws=active=new WebSocket(url);
-   let adapter;
-   ws.onopen=()=>{if(gen===queueGen&&active===ws)ws.send(JSON.stringify({...hello,nativeDuel:1}));else ws.close()};
-   ws.onmessage=e=>{
+   // Same return window as Kolosus 2v2: the server bot plays after 25 s, a returning player takes the seat back.
+   let adapter,matchId=null,deadline=0;
+   const open=()=>{
+    const hello=API.createHandshake(id,{partySize:2});
+    const ws=active=new WebSocket(url);
+    let done=false;
+    ws.onopen=()=>{if(gen===queueGen&&active===ws)ws.send(JSON.stringify(matchId?{...hello,nativeDuel:1,rejoinMatchId:matchId}:{...hello,nativeDuel:1}));else ws.close()};
+    ws.addEventListener('message',e=>{
+     if(active!==ws)return;
+     const m=JSON.parse(e.data);
+     if(m.type==='battle_state')deadline=0;
+     if(m.type==='battle_result')done=true;
+    });
+    ws.onmessage=e=>{
      if(gen!==queueGen||active!==ws)return;
      const m=JSON.parse(e.data);
      if(m.type==='queue_waiting')return searching();
-     if(m.type==='server_error')return ws.close();
-     if(m.type!=='match_found'||m.modeId!==id||!window.afpManagedMode()||
+     if(m.type==='server_error'){done=true;return ws.close()}
+     if(m.type!=='match_found'||m.modeId!==id||(matchId&&m.matchId!==matchId)||!window.afpManagedMode()||
         API.createHandshake(id,{partySize:2}).accessToken!==hello.accessToken)return ws.close();
      try{
-       adapter=window.afpFourSeat(false,m.matchId,m.seed,null,id);
-       adapter.connect(ws);dismissOverlay();
+       matchId=m.matchId;
+       if(!adapter){adapter=window.afpFourSeat(false,m.matchId,m.seed,null,id);dismissOverlay()}
+       adapter.connect(ws);
      }catch{ws.close()}
-   };
-   ws.onclose=()=>{
+    };
+    ws.onclose=()=>{
      if(active!==ws)return;
      active=null;
+     if(adapter&&!done&&gen===queueGen){
+       deadline||=Date.now()+25000;
+       if(Date.now()<deadline){setTimeout(()=>{if(gen===queueGen&&!active)open()},900);return}
+     }
      if(adapter)adapter.abort();
      else if(gen===queueGen)setStatus('Hakem bağlantısı kapandı.','Bağlantı','done');
+    };
    };
+   open();
    return true;
   }
   try{c=API.connect(id,{partySize:2,tournamentMatchId:queueOptions.tournamentMatchId});`);

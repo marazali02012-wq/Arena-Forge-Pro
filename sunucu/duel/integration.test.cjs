@@ -37,7 +37,7 @@ require('node:test')('two authenticated sockets to native referee to PostgreSQL,
  require('../stage-server.cjs')(src,dir+'/server');
  // Accelerate only the isolated host timer. Simulation still uses native 100 ms steps.
  const file=dir+'/server/duel/host.cjs';
- fs.writeFileSync(file,fs.readFileSync(file,'utf8').replace('},100);','},1);'));
+ fs.writeFileSync(file,fs.readFileSync(file,'utf8').replace('},100);',process.env.AFP_PAIR_DROP==='1'?'},20);':'},1);'));
  const port=26000+Math.floor(Math.random()*3000);
  const child=require('node:child_process').spawn(process.execPath,[dir+'/server/server.js'],{stdio:['ignore','pipe','inherit'],env:{
   ...process.env,AFP_FOUR_DB:dir+'/four.sqlite',PORT:port,NODE_PATH:src+'/node_modules:'+process.env.NODE_PATH,AFP_LOCAL_QA:'1',CHROMIUM:'/usr/bin/chromium',

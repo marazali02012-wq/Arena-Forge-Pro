@@ -1,0 +1,251 @@
+'use strict';
+// 1v1 return, bot takeover and PostgreSQL restart recovery against the staged server.js,
+// a disposable PostgreSQL and the selected referee engine (AFP_REFEREE_ENGINE=vm for the headless one).
+const {Client}=require('pg'),http=require('node:http'),fs=require('node:fs'),{once}=require('node:events'),{WebSocket}=require('ws');
+const {randomUUID,createHash}=require('node:crypto'),assert=require('node:assert/strict'),{test}=require('node:test');
+const {spawn}=require('node:child_process');
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+let db,q,deck,profile,settlements=0,authPort,failFinish=false;
+test.before(async()=>{
+ assert.equal(process.env.AFP_DISPOSABLE_DB,'yes');
+ db=new Client();await db.connect();q=(s,a)=>db.query(s,a);
+ if(!(await q("select to_regclass('public.afp_mode_receipts') r")).rows[0].r)
+  for(const file of ['../mode-ledger','finish'])await q(fs.readFileSync(__dirname+'/'+file+'.sql','utf8'));
+ if(!(await q("select to_regclass('public.afp_running_duel') r")).rows[0].r)await q(fs.readFileSync(__dirname+'/journal.sql','utf8'));
+ deck=JSON.parse(fs.readFileSync(process.env.AFP_DUEL_HTML,'utf8').match(/const AF3411_STARTER_MINION_IDS=(\[.*?\])/)[1]);
+ profile=JSON.stringify({preparedDeckTypes:deck,unlocked:Object.fromEntries(deck.map(k=>[k,true]))});
+ const auth=http.createServer(async(req,res)=>{
+  const user=req.headers.authorization?.split(' ').pop(),url=decodeURIComponent(req.url);
+  const ids=(url.match(/user_id=in\.\(([^)]*)\)/)?.[1]??'').split(',').map(s=>s.replace(/"/g,'')).filter(Boolean);
+  res.setHeader('Content-Type','application/json');
+  let data;
+  try{
+   if(url==='/auth/v1/user')data={id:user,is_anonymous:false};
+   else if(url.startsWith('/rest/v1/afp_server_combat_profiles'))data=ids.map(user_id=>({user_id,revision:1,profile,source:'server_progression_v1',profile_sha256:createHash('sha256').update(profile).digest('hex')}));
+   else if(url.startsWith('/rest/v1/player_profiles'))data=ids.map(user_id=>({user_id,server_managed:true}));
+   else if(/^\/rest\/v1\/rpc\/(afp_native_finish|afp_journal_duel)$/.test(url)){
+    let body='';for await(const chunk of req)body+=chunk;
+    const name=url.split('/').pop(),args=JSON.parse(body),keys=Object.keys(args);
+    const finish=name==='afp_native_finish'||(name==='afp_journal_duel'&&args.p_op==='finish');
+    // Lost settlement: the call never reaches PostgreSQL (crash or network loss on the final step).
+    if(finish&&failFinish){res.statusCode=503;res.end(JSON.stringify({message:'lost'}));return}
+    if(finish)settlements++;
+    data=(await q(`select public.${name}(${keys.map((k,i)=>k+'=>$'+(i+1)).join(',')}) a`,keys.map(k=>args[k]))).rows[0].a;
+   }else data=[];
+   res.end(JSON.stringify(data));
+  }catch(e){res.statusCode=400;res.end(JSON.stringify({message:e.message}))}
+ });
+ auth.listen(0,'127.0.0.1');await once(auth,'listening');authPort=auth.address().port;auth.unref();
+});
+test.after(()=>db.end());
+async function accounts(n){
+ const users=Array.from({length:n},()=>randomUUID());
+ await q("insert into player_profiles(user_id,server_managed,save_data) select u,true,'{}' from unnest($1::uuid[]) u",[users]);
+ return users;
+}
+function stageServer(t){
+ t.after(()=>q('delete from afp_running_duel'));
+ const dir=fs.mkdtempSync('/tmp/afp-duel-rec-');
+ require('../stage-server.cjs')(process.env.RENDER_SRC,dir+'/server');
+ // Isolated timer only: 10 ms per referee step keeps a match a few seconds long.
+ const file=dir+'/server/duel/host.cjs';
+ fs.writeFileSync(file,fs.readFileSync(file,'utf8').replace('},100);','},10);'));
+ t.after(()=>fs.rmSync(dir,{force:true,recursive:true}));
+ return dir;
+}
+async function boot(t,dir,env={}){
+ const port=26000+Math.floor(Math.random()*3000),src=process.env.RENDER_SRC;
+ const child=spawn(process.execPath,[dir+'/server/server.js'],{stdio:['ignore','pipe','pipe'],env:{
+  ...process.env,AFP_FOUR_DB:dir+'/four.sqlite',PORT:port,NODE_PATH:src+'/node_modules:'+process.env.NODE_PATH,AFP_LOCAL_QA:'1',
+  CHROMIUM:'/usr/bin/chromium',SUPABASE_URL:'http://127.0.0.1:'+authPort,SUPABASE_SECRET_KEY:'local-only',SUPABASE_PUBLISHABLE_KEY:'test',
+  AFP_DUEL_GRACE_MS:'2000',...env}});
+ child.log='';child.stderr.on('data',d=>child.log+=d);
+ t.after(()=>child.kill('SIGKILL'));
+ await new Promise((resolve,reject)=>{
+  child.once('exit',c=>reject(Error('server exited '+c+'\n'+child.log.slice(-2000))));
+  child.stdout.on('data',d=>{if(String(d).includes('listening'))resolve()});
+ });
+ child.removeAllListeners('exit');
+ child.port=port;
+ return child;
+}
+// A scripted 327-style client: plays its first card on every tenth revision.
+function player(port,uid,{rejoin,quiet=false,onState}={}){
+ const p={uid,states:[],found:[],errors:[],sent:0};
+ const ws=p.ws=new WebSocket('ws://127.0.0.1:'+port+'/ws');
+ p.result=new Promise((resolve,reject)=>{
+  ws.on('error',()=>{});
+  ws.on('open',()=>ws.send(JSON.stringify({type:'hello',modeId:'arena',partySize:2,nativeDuel:1,accessToken:uid,protocolVersion:1,
+   buildId:'v3.60.26',clientVersionCode:327,...(rejoin?{rejoinMatchId:rejoin}:{})})));
+  ws.on('close',()=>resolve(null));
+  ws.on('message',buf=>{
+   const m=JSON.parse(buf);
+   if(m.type==='server_error'){p.errors.push(m.code??m.message??'error');resolve(null)}
+   if(m.type==='queue_waiting')p.waiting=true;
+   if(m.type==='match_found')p.found.push(m);
+   if(m.type==='battle_state'){
+    p.states.push({revision:m.revision,lastSeq:m.lastSeq,matchId:m.matchId});
+    onState?.(m,p);
+    if(!quiet&&ws.readyState===1&&m.revision%10===1){
+     p.sent++;
+     ws.send(JSON.stringify({matchId:m.matchId,type:'play',seq:m.lastSeq+1,cardId:m.state.own.hand[Math.floor(m.revision/10)%4],lane:1,x:.35}));
+    }
+   }
+   if(m.type==='battle_result')resolve(m);
+  });
+ });
+ return p;
+}
+const receipts=room=>q('select account from afp_mode_receipts where room=$1',[room]).then(r=>r.rows.map(x=>x.account).sort());
+const running=()=>q('select room,seq,commands from afp_running_duel').then(r=>r.rows);
+async function until(fn,ms=60000){const end=Date.now()+ms;while(Date.now()<end){const v=await fn();if(v)return v;await sleep(25)}throw Error('timeout')}
+const mem=pid=>+fs.readFileSync('/proc/'+pid+'/status','utf8').match(/VmHWM:\s+(\d+)/)[1]/1024;
+
+test('return before 25 s: the player takes the seat back, one settlement',{timeout:120000},async t=>{
+ const s=await boot(t,stageServer(t)),[a,b]=await accounts(2),before=settlements;
+ let left=false,back;
+ const A=player(s.port,a,{onState:(m,p)=>{if(!left&&m.revision>=40){left=true;p.leftAt={revision:m.revision,lastSeq:m.lastSeq,sent:p.sent};p.ws.close()}}});
+ const B=player(s.port,b);
+ await until(()=>left);
+ assert.equal(await A.result,null);
+ await sleep(400);
+ back=player(s.port,a,{rejoin:A.found[0].matchId});
+ const [ra,rb]=await Promise.all([back.result,B.result]);
+ assert.equal(back.found[0].matchId,A.found[0].matchId);
+ assert(back.states[0].revision>A.leftAt.revision);
+ assert(ra&&rb);assert.deepEqual(ra.result,rb.result);
+ // No bot move for the returning seat: its sequence never runs ahead of what the player sent.
+ assert(ra.lastSeq<=A.sent+back.sent);
+ assert.equal(settlements-before,1);
+ assert.deepEqual(await receipts(ra.matchId),[a,b].sort());
+ console.log('[return]',{leftAt:A.leftAt,rejoinRevision:back.states[0].revision,final:ra.revision,winner:ra.result.winnerSeat,rssMiB:mem(s.pid)});
+});
+
+test('abandon: bot plays after the window, the leaver is still settled',{timeout:120000},async t=>{
+ const s=await boot(t,stageServer(t),{AFP_DUEL_JOURNAL:'postgres'}),[a,b]=await accounts(2),before=settlements;
+ let left=false,botMoves=0;
+ const A=player(s.port,a,{quiet:true,onState:(m,p)=>{if(!left&&m.revision>=5){left=true;p.ws.close()}}});
+ const B=player(s.port,b);
+ const watch=setInterval(async()=>{
+  for(const r of await running())botMoves=Math.max(botMoves,Object.values(r.commands).flat().filter(([seat])=>seat===1).length);
+ },100);
+ const rb=await B.result;clearInterval(watch);
+ assert(rb);
+ assert(botMoves>0,'bot never played the empty seat');
+ assert.equal(settlements-before,1);
+ assert.deepEqual(await receipts(rb.matchId),[a,b].sort());
+ assert.equal((await running()).length,0);
+ console.log('[abandon]',{botMoves,final:rb.revision,winner:rb.result.winnerSeat,rssMiB:mem(s.pid)});
+});
+
+test('intruders and second sessions are refused while a duel runs',{timeout:120000},async t=>{
+ const s=await boot(t,stageServer(t)),[a,b,c]=await accounts(3);
+ let checked=false;
+ const A=player(s.port,a),B=player(s.port,b,{onState:async(m)=>{
+  if(checked||m.revision<10)return;checked=true;
+  const second=player(s.port,a);await second.result;
+  const wrong=player(s.port,a,{rejoin:randomUUID()});await wrong.result;
+  const stranger=player(s.port,c,{rejoin:m.matchId});
+  await until(()=>stranger.waiting||stranger.errors.length||stranger.found.length,5000);
+  stranger.ws.close();
+  checked={second:second.errors,wrong:wrong.errors,strangerFound:stranger.found.length};
+ }});
+ const [ra,rb]=await Promise.all([A.result,B.result]);
+ await until(()=>typeof checked==='object');
+ assert(ra&&rb);assert.deepEqual(ra.result,rb.result);
+ assert.equal(checked.second.length,1);assert.equal(checked.wrong.length,1);assert.equal(checked.strangerFound,0);
+ // A repeated settlement call cannot pay twice; a different verdict is refused.
+ const facts=await q('select result_json from afp_mode_matches where server_room_id=$1',[ra.matchId]);
+ const w=facts.rows[0].result_json.winnerSeat;
+ assert.equal((await q('select afp_native_finish($1,$2,$3,$4,$5,$6) n',[ra.matchId,'arena',[a,b],w,[1,1],[0,0]])).rows[0].n,0);
+ await assert.rejects(q('select afp_native_finish($1,$2,$3,$4,$5,$6) n',[ra.matchId,'arena',[a,b],w===1?2:1,[1,1],[0,0]]));
+ assert.deepEqual(await receipts(ra.matchId),[a,b].sort());
+ console.log('[refused]',checked);
+});
+
+test('server restart: PostgreSQL replay, both players return, one settlement',{timeout:180000},async t=>{
+ const dir=stageServer(t),[a,b]=await accounts(2),before=settlements;
+ let s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres'}),killedAt=0,matchId,rss;
+ const A=player(s.port,a),B=player(s.port,b,{onState:m=>{if(!killedAt&&m.revision>=60){killedAt=m.revision;matchId=m.matchId;rss=mem(s.pid);s.kill('SIGKILL')}}});
+ await Promise.all([A.result,B.result]);
+ const [row]=await running();
+ assert.equal(row.room,matchId);assert(row.seq>=killedAt);
+ assert.equal(settlements,before);
+ s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres'});
+ const A2=player(s.port,a,{rejoin:matchId}),B2=player(s.port,b,{rejoin:matchId});
+ const [ra,rb]=await Promise.all([A2.result,B2.result]);
+ assert(ra&&rb);assert.deepEqual(ra.result,rb.result);
+ assert.equal(A2.found[0].matchId,matchId);
+ assert(A2.states[0].revision>=row.seq);
+ assert.equal(settlements-before,1);
+ assert.deepEqual(await receipts(matchId),[a,b].sort());
+ assert.equal((await running()).length,0);
+ console.log('[restart]',{killedAt,journalSeq:row.seq,resumeRevision:A2.states[0].revision,final:ra.revision,winner:ra.result.winnerSeat,rssBeforeKillMiB:rss,rssAfterMiB:mem(s.pid)});
+});
+
+test('restart with nobody returning: bots finish and both accounts are settled',{timeout:180000},async t=>{
+ const dir=stageServer(t),[a,b]=await accounts(2),before=settlements;
+ let s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres'}),matchId;
+ const A=player(s.port,a),B=player(s.port,b,{onState:m=>{if(!matchId&&m.revision>=30){matchId=m.matchId;s.kill('SIGKILL')}}});
+ await Promise.all([A.result,B.result]);
+ s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres'});
+ const room=await until(async()=>(await q('select 1 from afp_mode_matches where server_room_id=$1',[matchId])).rowCount,120000);
+ assert(room);
+ assert.equal(settlements-before,1);
+ assert.deepEqual(await receipts(matchId),[a,b].sort());
+ assert.equal((await running()).length,0);
+ // Both accounts are free again.
+ const C=player(s.port,a),D=player(s.port,b);
+ await until(()=>C.found.length&&D.found.length);
+ C.ws.close();D.ws.close();
+ console.log('[restart-abandon]',{matchId,rssMiB:mem(s.pid)});
+});
+
+test('tampered journal: replay mismatch cancels without result and frees both accounts',{timeout:180000},async t=>{
+ const dir=stageServer(t),[a,b]=await accounts(2),before=settlements;
+ let s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres'}),matchId;
+ const A=player(s.port,a),B=player(s.port,b,{onState:m=>{if(!matchId&&m.revision>=30){matchId=m.matchId;s.kill('SIGKILL')}}});
+ await Promise.all([A.result,B.result]);
+ await q("update afp_running_duel set digest=repeat('0',64)");
+ s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres'});
+ await until(async()=>(await running()).length===0,60000);
+ assert.equal((await q('select 1 from afp_mode_matches where server_room_id=$1',[matchId])).rowCount,0);
+ assert.equal(settlements,before);
+ const C=player(s.port,a),D=player(s.port,b);
+ await until(()=>C.found.length&&D.found.length);
+ C.ws.close();D.ws.close();
+ assert.match(s.log,/recovery cancelled/);
+});
+
+test('final step: a lost settlement keeps the journal, the restart settles it exactly once',{timeout:180000},async t=>{
+ const dir=stageServer(t),[a,b]=await accounts(2),before=settlements;
+ t.after(()=>{failFinish=false});
+ failFinish=true;
+ let s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres'});
+ const A=player(s.port,a),B=player(s.port,b);
+ const [ra,rb]=await Promise.all([A.result,B.result]);
+ // The verdict was reached but never paid: no result is shown and nothing is settled.
+ assert.equal(ra,null);assert.equal(rb,null);
+ const [row]=await running(),matchId=row.room;
+ assert.equal(settlements,before);
+ assert.equal((await q('select 1 from afp_mode_matches where server_room_id=$1',[matchId])).rowCount,0);
+ // Both accounts stay held: a new queue attempt is refused instead of starting a second match.
+ const held=player(s.port,a);await held.result;
+ assert.equal(held.found.length,0);
+ s.kill('SIGKILL');
+ failFinish=false;
+ s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres'});
+ await until(async()=>(await running()).length===0,60000);
+ assert.equal(settlements-before,1);
+ assert.deepEqual(await receipts(matchId),[a,b].sort());
+ assert.equal((await q('select count(*)::int n from afp_mode_matches where server_room_id=$1',[matchId])).rows[0].n,1);
+ // A second restart finds nothing left to settle.
+ s.kill('SIGKILL');
+ s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres'});
+ await sleep(500);
+ assert.equal(settlements-before,1);
+ const C=player(s.port,a),D=player(s.port,b);
+ await until(()=>C.found.length&&D.found.length);
+ C.ws.close();D.ws.close();
+ console.log('[final-step]',{matchId,journalSeq:row.seq,rssMiB:mem(s.pid)});
+});
