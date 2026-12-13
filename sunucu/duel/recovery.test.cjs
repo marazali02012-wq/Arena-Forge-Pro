@@ -31,6 +31,9 @@ test.before(async()=>{
     if(finish&&failFinish){res.statusCode=503;res.end(JSON.stringify({message:'lost'}));return}
     if(finish)settlements++;
     data=(await q(`select public.${name}(${keys.map((k,i)=>k+'=>$'+(i+1)).join(',')}) a`,keys.map(k=>args[k]))).rows[0].a;
+   }else if(url.startsWith('/rest/v1/afp_trophy_ledger?')){
+    const room=url.match(/match_id=eq\.([0-9a-f-]{36})/)?.[1];
+    data=(await q('select user_id,delta,trophies_after from afp_trophy_ledger where match_id=$1',[room])).rows;
    }else data=[];
    res.end(JSON.stringify(data));
   }catch(e){res.statusCode=400;res.end(JSON.stringify({message:e.message}))}
@@ -350,4 +353,33 @@ test('CPU guard: while the event loop runs late, a new pair waits even below AFP
  assert.notEqual(next[0].found[0].matchId,first[0].found[0].matchId);
  assert.equal(settlements-before,2);
  console.log('[cpu-guard]',{firstMs:Date.now()-first[0].foundAt});
+});
+
+// Needs the trophy settlement inside the journal finish (QA candidate qa/rc15-rank-payout/rank-multi-patch.cjs,
+// path in AFP_RANK_PATCH). The test swaps it into this disposable database only and puts journal.sql back after.
+test('arena trophies: each seat receives its own ledger receipt in battle_result, once',{timeout:180000,skip:!process.env.AFP_RANK_PATCH},async t=>{
+ const sql=require(process.env.AFP_RANK_PATCH).patch(fs.readFileSync(__dirname+'/journal.sql','utf8'));
+ const swap=async text=>{await q('BEGIN; DROP FUNCTION public.afp_journal_duel(text,uuid,integer,text,text); DROP TABLE public.afp_running_duel; COMMIT;');await q(text)};
+ await q('delete from afp_running_duel');await swap(sql);
+ const min=(await q("select value from afp_trophy_config where key='min_duration_s'")).rows[0].value;
+ // A test match lasts a few seconds of wall time; the 45 s floor is the production value and is put back after.
+ await q("update afp_trophy_config set value=1 where key='min_duration_s'");
+ t.after(async()=>{await q("update afp_trophy_config set value=$1 where key='min_duration_s'",[min]);await q('delete from afp_running_duel');await swap(fs.readFileSync(__dirname+'/journal.sql','utf8'))});
+ const s=await boot(t,stageServer(t),{AFP_DUEL_JOURNAL:'postgres'}),[a,b]=await accounts(2);
+ await q('insert into afp_player_trophies(user_id,trophies) select u,100 from unnest($1::uuid[]) u',[[a,b]]);
+ const [ra,rb]=await Promise.all([player(s.port,a).result,player(s.port,b).result]);
+ assert(ra&&rb);assert.deepEqual(ra.result,rb.result);
+ const room=ra.matchId,w=ra.result.winnerSeat;
+ const ledger=(await q('select user_id,outcome,delta,trophies_after from afp_trophy_ledger where match_id=$1',[room])).rows;
+ assert.equal(ledger.length,2);
+ for(const [r,uid] of [[ra,a],[rb,b]]){
+  const row=ledger.find(x=>x.user_id===uid);
+  assert.deepEqual(r.trophy,{roomId:room,matchId:room,authoritative:true,ok:true,applied:true,duplicate:false,delta:row.delta,after:row.trophies_after});
+  if(w)assert.equal(row.outcome,r.seat===w?'win':'loss');
+ }
+ if(w){const win=w===ra.seat?ra:rb,lose=w===ra.seat?rb:ra;assert.deepEqual([win.trophy.delta,win.trophy.after,lose.trophy.delta,lose.trophy.after],[25,125,-20,80])}
+ const balance=(await q('select user_id,trophies from afp_player_trophies where user_id=any($1)',[[a,b]])).rows;
+ for(const r of balance)assert.equal(r.trophies,ledger.find(x=>x.user_id===r.user_id).trophies_after);
+ assert.deepEqual(await receipts(room),[a,b].sort());
+ console.log('[trophy]',{winner:w,ledger:ledger.map(x=>[x.outcome,x.delta,x.trophies_after])});
 });

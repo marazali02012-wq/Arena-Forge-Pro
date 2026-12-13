@@ -33,6 +33,13 @@ Soket kapanınca 25 sn boyunca 0,9 sn arayla aynı maça döner. Sonuç gelmişs
 `integration.test.cjs` soket, onay anında kopma, yamalı 327 istemcisiyle VM çifti ve `AFP_PAIR_DROP=1` ile istemcinin kendiliğinden dönüşü geçti.
 Tepe RSS sunucu süreci 162–213 MiB. Chromium istemcili `qa/managed.test.cjs` çalıştırılamadı (Chromium yok). Telefon testi yapılmadı.
 
+## Kupa iletimi (arena 1v1)
+- Sunucu, maç kapanınca `afp_trophy_ledger` satırlarını maç kimliğiyle okur ve her koltuğa kendi satırını `battle_result.trophy` olarak yollar: `{roomId, matchId, authoritative, ok, applied, duplicate, delta, after}` (eski aktarıcı sunucunun biçimi). Satır yoksa veya okuma başarısızsa kupa alanı gönderilmez; maç sonucu ve ödül akışı aynen sürer.
+- Defter satırını yazan, ChatGPT'nin `89c2a6e6` yamasıyla `afp_native_finish` içine giren `afp_trophy_settle` çağrısıdır. Bu yama `journal.sql`'e girmeden canlıda kupa satırı oluşmaz; iletim kodu o zaman boşta kalır.
+- İstemci (`rc1/client.cjs`) yönetilen modda kupayı yalnız şu durumda uygular: sunucu sonucu `rewarded`, maç kimliği eşleşiyor, `ok`/`authoritative`/`applied` doğru, `duplicate` değil, `after` 0–20000 arası tam sayı. `profile.trophies = after` bir kez yazılır, kayıt başarısızsa eski değere döner, `afp:trophies-changed` yayılır, ödül satırına "Kupa ±d, toplam N" eklenir. Kupa hesabı istemcide yapılmaz.
+- Test: `AFP_RANK_PATCH=<rank-multi-patch.cjs>` ile `recovery.test.cjs` 12/12 (kazanan 100→125, kaybeden 100→80, makbuz ve bakiye defterle aynı); yama yoksa bu test atlanır, 11/11. `AFP_PAIR_TROPHY=1` ile VM çiftinde iki istemcinin `profile.trophies` değeri defterle aynı.
+- Geri alma: `host.cjs` içindeki `trophies()` ve `client.cjs` kupa bloğu geri alınır; veritabanına dokunulmaz.
+
 ## Geri alma
 `host.cjs`, `rc1/client.cjs`, `stage-server.cjs` ve `headless/vm-pair.cjs` değişikliklerini geri al; `journal.*`, `recovery.test.cjs` ve bu dosyayı sil. Canlıya uygulanmış bir şey yok.
 Çoklu 1v1 yalnız geri almak için: bu commit geri alınır (`git revert`) veya `AFP_DUEL_MAX=1` ile tek yuva; tek satırlık eski `journal.sql` ancak tablo boşken geri yüklenir.

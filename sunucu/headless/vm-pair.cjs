@@ -70,6 +70,13 @@ module.exports=async function pair(t,port,users,q){
  for(const c of clients)assert.equal(JSON.parse(c.win.localStorage.getItem('afpCloudLastSeenV1')).revision,2);
  if(process.env.AFP_PAIR_DROP==='1')assert(clients[0].opened.length>=2,'client did not reconnect');
  assert.equal((await q('select * from afp_mode_receipts')).rowCount,2);
+ // AFP_PAIR_TROPHY=1: each client shows the trophy total of its own ledger row for this match, applied once.
+ if(process.env.AFP_PAIR_TROPHY==='1')for(const [i,c] of clients.entries()){
+  const row=(await q('select delta,trophies_after from afp_trophy_ledger where user_id=$1',[users[i]])).rows;
+  assert.equal(row.length,1);
+  assert.equal(c.run('window.profile.trophies'),row[0].trophies_after);
+  assert.match(c.run("document.getElementById('rewardLine')?.textContent||''"),new RegExp('Kupa '+(row[0].delta>0?'\\+':'')+row[0].delta+', toplam '+row[0].trophies_after));
+ }
 
  if(process.env.AFP_PAIR_LOG)for(const c of clients)console.log("[pair]",JSON.stringify({sockets:c.opened.length,errors:c.errors.length,first:c.errors.slice(0,3),distinct:[...new Set(c.errors)],seen:JSON.parse(c.win.localStorage.getItem("afpCloudLastSeenV1"))}));
  return clients.map(c=>c.errors);
