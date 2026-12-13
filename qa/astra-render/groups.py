@@ -71,12 +71,26 @@ function push(K,M,V,alpha,flash,cl,outline){
 }
 
 def build(source, names):
-    if sha256(source).hexdigest() not in {LOCAL, COMBINED}:
+    digest=sha256(source).hexdigest()
+    if digest not in {LOCAL, COMBINED}:
         raise ValueError("Unknown QA input")
     result = source
     applied = []
     for name in names:
-        for a,b in GROUPS[name]:
+        edits=GROUPS[name]
+        if digest==COMBINED:
+            # 326 paints before the first tick and already has lane-depth barriers.
+            if name in ("entry","layers"):
+                continue
+            if name=="queue":
+                edits=[(a.replace("outline){","outline,grip=false){"),
+                        b.replace("outline){","outline,grip=false){")) for a,b in edits]
+            if name=="sampling":
+                edits=[("const bm = !pawWalk && img.naturalWidth >= 1000 ? hdUse(img, type) : null;",
+                        """const cached = !candidateAtlas && !pawWalk && img.naturalWidth >= 1000 ? hdUse(img, type) : null;
+   const bm = cached && (img._afBmCell >= meta.cell ||
+     size * Math.abs(ctx.getTransform().a) <= img._afBmCell) ? cached : null;""")]
+        for a,b in edits:
             old,new = a.encode(),b.encode()
             if result.count(old)!=1 or new in result:
                 raise ValueError((name,a))
