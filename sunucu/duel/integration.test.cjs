@@ -10,6 +10,8 @@ require('node:test')('two authenticated sockets to native referee to PostgreSQL,
  await q("insert into player_profiles(user_id,server_managed,save_data) select u,true,'{}' from unnest($1::uuid[]) u",[users]);
  const deck=JSON.parse(fs.readFileSync(process.env.AFP_DUEL_HTML,'utf8').match(/const AF3411_STARTER_MINION_IDS=(\[.*?\])/)[1]);
  const profile=JSON.stringify({preparedDeckTypes:deck,unlocked:Object.fromEntries(deck.map(k=>[k,true]))});
+ const drop=process.env.AFP_DROP_AT_ACK==='1'&&!process.env.AFP_PACKAGE_HTML;
+ let settlements=0;
  const auth=http.createServer(async(req,res)=>{
   const user=req.headers.authorization?.split(' ').pop();
   res.setHeader('Content-Type','application/json');
@@ -20,6 +22,12 @@ require('node:test')('two authenticated sockets to native referee to PostgreSQL,
   else if(req.url.startsWith('/rest/v1/rpc/afp_native_finish')){
    let body='';for await(const chunk of req)body+=chunk;
    const p=JSON.parse(body);
+   settlements++;
+   if(drop){
+    const closed=once(sockets[0],'close');
+    sockets[0].close();
+    await closed;
+   }
    data=(await q('select afp_native_finish($1,$2,$3,$4,$5,$6) n',[p.p_room,p.p_mode,p.p_users,p.p_winner,p.p_stage,p.p_captures])).rows[0].n;
   }else data=[];
   res.end(JSON.stringify(data));
@@ -46,8 +54,8 @@ require('node:test')('two authenticated sockets to native referee to PostgreSQL,
  if(process.env.AFP_PACKAGE_HTML)return require("./browser-pair.cjs")(t,port,users,q);
  const results=await Promise.all(users.map(accessToken=>new Promise((resolve,reject)=>{
   const s=new WebSocket('ws://127.0.0.1:'+port+'/ws');sockets.push(s);
-  s.on('open',()=>s.send(JSON.stringify({type:'hello',modeId:'arena',partySize:2,nativeDuel:1,accessToken,protocolVersion:1,buildId:'v3.60.26',clientVersionCode:322})));
-  s.on('close',()=>reject(Error('closed before result')));
+  s.on('open',()=>s.send(JSON.stringify({type:'hello',modeId:'arena',partySize:2,nativeDuel:1,accessToken,protocolVersion:1,buildId:'v3.60.26',clientVersionCode:326})));
+  s.on('close',()=>drop&&s===sockets[0]&&settlements===1?resolve(null):reject(Error('closed before result')));
   s.on('message',buf=>{
    const m=JSON.parse(buf);
    if(m.type==='server_error')reject(Error(m.code));
@@ -56,7 +64,10 @@ require('node:test')('two authenticated sockets to native referee to PostgreSQL,
    if(m.type==='battle_result')resolve(m);
   });
  })));
- assert.deepEqual(results[0].result,results[1].result);
- assert(results.every(m=>m.lastSeq>0));
- assert.equal((await q('select * from afp_mode_receipts where room=$1',[results[0].matchId])).rowCount,2);
+ assert.equal(settlements,1);
+ if(drop)assert.equal(results[0],null);
+ else assert.deepEqual(results[0].result,results[1].result);
+ assert([0,1,2].includes(results[1].result.winnerSeat));
+ assert(results.filter(Boolean).every(m=>m.lastSeq>0));
+ assert.equal((await q('select * from afp_mode_receipts where room=$1',[results[1].matchId])).rowCount,2);
 });
