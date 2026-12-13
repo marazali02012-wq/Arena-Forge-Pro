@@ -1,7 +1,8 @@
 'use strict';
 const {createHash}=require('node:crypto');
 const pin='35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b';
-async function postgresJournal(admin){
+async function postgresJournal(admin,env=process.env){
+ const ID=require('../headless/rng-split.cjs').engineId(pin,env,env.AFP_REFEREE_ENGINE==='vm');
  let room=null,seq=0,digest=null,users;
  async function rpc(op,data=null,hash=null){
    const out=await admin.rpc('afp_journal_four',{p_op:op,p_room:room,p_seq:seq,p_data:data,p_hash:hash});
@@ -11,7 +12,7 @@ async function postgresJournal(admin){
  const rows=await rpc('load');
  if(!Array.isArray(rows)||rows.length>1)throw Error('invalid_journal');
  const saved=rows.map(r=>{
-   if(r.pin!==pin||!Number.isSafeInteger(r.seq)||r.seq<0||r.seq>36000)throw Error('invalid_journal');
+   if(r.pin!==ID||!Number.isSafeInteger(r.seq)||r.seq<0||r.seq>36000)throw Error('invalid_journal');
    const setup=JSON.parse(r.setup);
    room=r.room;users=setup.users;seq=r.seq;digest=r.digest;
    if(seq&&!/^[a-f0-9]{64}$/.test(digest))throw Error('missing_digest');
@@ -25,7 +26,7 @@ async function postgresJournal(admin){
    async begin(id,setup){
      if(room)throw Error('journal_occupied');
      room=id;users=setup.users;seq=0;digest=null;
-     if(await rpc('open',JSON.stringify(setup),pin)!==0)throw Error('invalid_open');
+     if(await rpc('open',JSON.stringify(setup),ID)!==0)throw Error('invalid_open');
    },
    async record(id,input,state,expected){
      if(id!==room)throw Error('wrong_room');

@@ -43,13 +43,19 @@ async function accounts(n){
  await q("insert into player_profiles(user_id,server_managed,save_data) select u,true,'{}' from unnest($1::uuid[]) u",[users]);
  return users;
 }
-function stageServer(t){
+function stageServer(t,{ttl}={}){
  t.after(()=>q('delete from afp_running_duel'));
  const dir=fs.mkdtempSync('/tmp/afp-duel-rec-');
  require('../stage-server.cjs')(process.env.RENDER_SRC,dir+'/server');
  // Isolated timer only: 10 ms per referee step keeps a match a few seconds long.
  const file=dir+'/server/duel/host.cjs';
  fs.writeFileSync(file,fs.readFileSync(file,'utf8').replace('},100);','},10);'));
+ // Isolated queue clock only, so a capacity wait longer than the queue timeout fits in a test.
+ if(ttl){
+  const srv=dir+'/server/server.js',code=fs.readFileSync(srv,'utf8');
+  assert(code.includes('const QUEUE_TTL_MS = 60_000;'));
+  fs.writeFileSync(srv,code.replace('const QUEUE_TTL_MS = 60_000;','const QUEUE_TTL_MS = '+ttl+';'));
+ }
  t.after(()=>fs.rmSync(dir,{force:true,recursive:true}));
  return dir;
 }
@@ -81,8 +87,8 @@ function player(port,uid,{rejoin,quiet=false,onState}={}){
   ws.on('message',buf=>{
    const m=JSON.parse(buf);
    if(m.type==='server_error'){p.errors.push(m.code??m.message??'error');resolve(null)}
-   if(m.type==='queue_waiting')p.waiting=true;
-   if(m.type==='match_found')p.found.push(m);
+   if(m.type==='queue_waiting'){p.waiting=true;if(m.capacityWait)p.capacityWaits=(p.capacityWaits??0)+1}
+   if(m.type==='match_found'){p.found.push(m);p.foundAt??=Date.now()}
    if(m.type==='battle_state'){
     p.states.push({revision:m.revision,lastSeq:m.lastSeq,matchId:m.matchId});
     onState?.(m,p);
@@ -201,20 +207,22 @@ test('restart with nobody returning: bots finish and both accounts are settled',
  console.log('[restart-abandon]',{matchId,rssMiB:mem(s.pid)});
 });
 
-test('tampered journal: replay mismatch cancels without result and frees both accounts',{timeout:180000},async t=>{
+test('tampered journal: replay mismatch settles nothing and keeps the journal and both accounts held',{timeout:180000},async t=>{
  const dir=stageServer(t),[a,b]=await accounts(2),before=settlements;
  let s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres'}),matchId;
  const A=player(s.port,a),B=player(s.port,b,{onState:m=>{if(!matchId&&m.revision>=30){matchId=m.matchId;s.kill('SIGKILL')}}});
  await Promise.all([A.result,B.result]);
  await q("update afp_running_duel set digest=repeat('0',64)");
  s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres'});
- await until(async()=>(await running()).length===0,60000);
+ await until(()=>/durable journal retained/.test(s.log),60000);
+ // Quarantine: no result, no payment, the evidence row stays for inspection.
  assert.equal((await q('select 1 from afp_mode_matches where server_room_id=$1',[matchId])).rowCount,0);
  assert.equal(settlements,before);
- const C=player(s.port,a),D=player(s.port,b);
- await until(()=>C.found.length&&D.found.length);
- C.ws.close();D.ws.close();
+ assert.deepEqual((await running()).map(r=>r.room),[matchId]);
  assert.match(s.log,/recovery cancelled/);
+ // Both accounts stay held: a new queue attempt is refused instead of starting a second match.
+ const C=player(s.port,a);await C.result;
+ assert.equal(C.found.length,0);assert.deepEqual(C.errors,['account_already_in_queue_or_match']);
 });
 
 test('final step: a lost settlement keeps the journal, the restart settles it exactly once',{timeout:180000},async t=>{
@@ -248,4 +256,98 @@ test('final step: a lost settlement keeps the journal, the restart settles it ex
  await until(()=>C.found.length&&D.found.length);
  C.ws.close();D.ws.close();
  console.log('[final-step]',{matchId,journalSeq:row.seq,rssMiB:mem(s.pid)});
+});
+
+// Several duels at once: AFP_DUEL_MAX slots, each with its own journal row, referee, reconnect and settlement.
+async function queueOne(port,uid,opts){
+ const p=player(port,uid,opts);
+ await until(()=>p.waiting||p.found.length||p.errors.length,20000);
+ return p;
+}
+test('concurrent 1v1: three duels run together, the fourth pair waits past the queue clock and starts on a free slot',{timeout:240000},async t=>{
+ const dir=stageServer(t,{ttl:1500}),users=await accounts(8),before=settlements;
+ const s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres',AFP_DUEL_MAX:'3'});
+ const ps=[];let left=false,back=null;
+ for(let i=0;i<6;i++){
+  // Seat one of the first duel leaves once and comes back: the other duels never see it.
+  const opts=i===0?{onState:(m,p)=>{if(!left&&m.revision>=20){left=true;p.ws.close()}}}:{};
+  ps.push(await queueOne(s.port,users[i],opts));
+ }
+ await until(()=>ps.every(p=>p.found.length));
+ const ids=new Set(ps.map(p=>p.found[0].matchId));
+ assert.equal(ids.size,3);
+ assert.equal((await running()).length,3);
+ const late=[await queueOne(s.port,users[6]),await queueOne(s.port,users[7])];
+ assert(late.every(p=>p.waiting&&!p.found.length&&!p.errors.length));
+ // Longer than the 1.5 s queue clock while all three slots stay busy: still queued, nobody dropped.
+ const waitedFrom=Date.now();
+ await until(()=>left);
+ back=player(s.port,users[0],{rejoin:ps[0].found[0].matchId});
+ await until(()=>late[0].found.length||Date.now()-waitedFrom>4000,10000);
+ const results=await Promise.all([back.result,...ps.slice(1).map(p=>p.result),...late.map(p=>p.result)]);
+ assert(results.every(Boolean),'every player gets a result');
+ assert.equal(back.found[0].matchId,ps[0].found[0].matchId);
+ assert(late.every(p=>p.errors.length===0&&p.found.length===1));
+ const lateId=late[0].found[0].matchId;
+ assert.equal(late[1].found[0].matchId,lateId);assert(!ids.has(lateId));
+ // Started only after more than one queue clock (1.5 s) of capacity wait, with the wait refreshed, not expired.
+ assert(late[0].foundAt-waitedFrom>1500,'capacity wait shorter than the queue clock: '+(late[0].foundAt-waitedFrom));
+ assert(late.every(p=>p.capacityWaits>=1));
+ assert.equal(settlements-before,4);
+ for(const id of [...ids,lateId])assert.equal((await receipts(id)).length,2);
+ assert.equal((await running()).length,0);
+ console.log('[concurrent]',{matches:[...ids,lateId].length,waitedMs:late[0].foundAt-waitedFrom,capacityWaits:late.map(p=>p.capacityWaits),maxRss:mem(s.pid)});
+});
+
+test('server restart with two duels journaled: both are replayed and each is settled exactly once',{timeout:240000},async t=>{
+ const dir=stageServer(t),users=await accounts(4),before=settlements;
+ let s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres',AFP_DUEL_MAX:'2'}),killed=false;
+ const ps=[];
+ for(let i=0;i<4;i++)ps.push(await queueOne(s.port,users[i],i===3?{onState:m=>{if(!killed&&m.revision>=40){killed=true;s.kill('SIGKILL')}}}:{}));
+ await Promise.all(ps.map(p=>p.result));
+ const rows=await running();
+ assert.equal(rows.length,2);
+ assert.equal(settlements,before);
+ s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres',AFP_DUEL_MAX:'2'});
+ // One pair returns, the other is finished by bots.
+ const first=rows.find(r=>r.room===ps[0].found[0].matchId).room;
+ const back=[player(s.port,users[0],{rejoin:first}),player(s.port,users[1],{rejoin:first})];
+ const [ra,rb]=await Promise.all(back.map(p=>p.result));
+ assert(ra&&rb);assert.deepEqual(ra.result,rb.result);
+ await until(async()=>(await running()).length===0,120000);
+ assert.equal(settlements-before,2);
+ for(const r of rows)assert.equal((await q('select count(*)::int n from afp_mode_matches where server_room_id=$1',[r.room])).rows[0].n,1);
+ console.log('[restart-two]',{rooms:rows.map(r=>r.seq),rssMiB:mem(s.pid)});
+});
+
+test('journal: an account can be in one running duel only, and the table holds 64 rows at most',async t=>{
+ t.after(()=>q('delete from afp_running_duel'));
+ const [a,b,c]=await accounts(3),pin='35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b:vm-sim:rng2';
+ const setup=users=>JSON.stringify({mode:'arena',seed:1,users,profiles:[{},{}],stage:[1,1]});
+ const open=(room,users)=>q('select afp_journal_duel($1,$2,$3,$4,$5) a',['open',room,0,setup(users),pin]);
+ assert.equal((await open(randomUUID(),[a,b])).rows[0].a,0);
+ await assert.rejects(open(randomUUID(),[b,c]),/account_busy/);
+ const more=await accounts(126);
+ for(let i=0;i<126;i+=2)await open(randomUUID(),[more[i],more[i+1]]);
+ assert.equal((await running()).length,64);
+ const [x,y]=await accounts(2);
+ await assert.rejects(open(randomUUID(),[x,y]),/journal_full/);
+});
+
+test('CPU guard: while the event loop runs late, a new pair waits even below AFP_DUEL_MAX and starts after the running duel',{timeout:180000},async t=>{
+ // AFP_DUEL_LAG_MS=0 (isolated QA only) marks any measured delay as overload, so the guard is exercised without starving the CPU.
+ const s=await boot(t,stageServer(t),{AFP_DUEL_JOURNAL:'postgres',AFP_DUEL_MAX:'3',AFP_DUEL_LAG_MS:'0'}),users=await accounts(4),before=settlements;
+ await sleep(5500);
+ const first=[await queueOne(s.port,users[0],{quiet:true}),await queueOne(s.port,users[1],{quiet:true})];
+ await until(()=>first.every(p=>p.found.length));
+ const next=[await queueOne(s.port,users[2]),await queueOne(s.port,users[3])];
+ assert(next.every(p=>p.waiting&&!p.found.length&&!p.errors.length),'second pair must queue while the loop is late');
+ assert.equal((await running()).length,1);
+ const r=await Promise.all([...first,...next].map(p=>p.result));
+ assert(r.every(Boolean));
+ assert(next[0].foundAt>=first[0].foundAt);
+ assert.equal(next[0].found[0].matchId,next[1].found[0].matchId);
+ assert.notEqual(next[0].found[0].matchId,first[0].found[0].matchId);
+ assert.equal(settlements-before,2);
+ console.log('[cpu-guard]',{firstMs:Date.now()-first[0].foundAt});
 });

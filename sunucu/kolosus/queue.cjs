@@ -25,14 +25,21 @@ function createQueue(createMatch){
    if(request.matchId||waiting.has(userId)){socket.close(1008,'invalid queue entry');return true}
    waiting.set(userId,socket);
    socket.once('close',()=>{if(waiting.get(userId)===socket)waiting.delete(userId)});
+   tryStart();
+   return true;
+ }
+ // Full referee capacity keeps the four waiting (queue_waiting, same gateway expiry); a released room starts the next.
+ const later=()=>{try{tryStart()}catch(e){console.error('[colossus] queued room failed',e.message)}};
+ const full=()=>{const s=createMatch.status?.();return !!s&&s.reserved>=s.capacity};
+ function tryStart(){
    for(const [id,peer] of waiting)if(peer.readyState!==1)waiting.delete(id);
-   if(waiting.size<4){
+   if(waiting.size<4||full()){
      for(const peer of waiting.values())peer.send(JSON.stringify({type:'queue_waiting',partySize:4,queueSize:waiting.size}));
-     return true;
+     return;
    }
-   const id=randomUUID(),members=[...waiting];
-   waiting.clear();
-   const release=()=>{for(const [uid] of members)if(active.get(uid)?.id===id)active.delete(uid)};
+   const id=randomUUID(),members=[...waiting].slice(0,4);
+   for(const [uid] of members)waiting.delete(uid);
+   const release=()=>{for(const [uid] of members)if(active.get(uid)?.id===id)active.delete(uid);setImmediate(later)};
    try{
      const session=createMatch(id,members.map(([uid])=>uid),release);
      for(const [uid,peer] of members){
@@ -44,8 +51,7 @@ function createQueue(createMatch){
      for(const [,peer] of members)peer.close(1011,'room unavailable');
      throw err;
    }
-   return true;
  }
- return {route,has:id=>active.has(id)||waiting.has(id)};
+ return {route,has:id=>active.has(id)||waiting.has(id),waitingForRoom:id=>waiting.has(id)&&waiting.size>=4&&full()};
 }
 module.exports={createQueue};

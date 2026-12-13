@@ -4,12 +4,16 @@
 // time, round after round. After every round the test asks a preloaded probe (qa/soak-probe.cjs) for a full GC and the heap,
 // so a leak shows as heap growth across rounds. Only timers are accelerated; the simulation keeps 100 ms steps.
 // AFP_SOAK_ONLY=duel|four runs one host only (leak bisection). AFP_SOAK_ROUNDS (default 8), AFP_SOAK_TICK_MS (default 10), AFP_SOAK_OVERFLOW=1 adds a second 1v1 pair in round 1.
+// AFP_SOAK_DUELS=N starts N 1v1 pairs per round next to the 4-seat match (capacity: AFP_DUEL_MAX); each round reports process CPU.
 const {Client}=require('pg'),http=require('node:http'),fs=require('node:fs'),{once}=require('node:events'),{WebSocket}=require('ws');
 const {randomUUID,createHash}=require('node:crypto'),assert=require('node:assert/strict'),{test}=require('node:test');
 const {spawn}=require('node:child_process');
 const sleep=ms=>new Promise(r=>setTimeout(r,ms));
-const ROUNDS=Number(process.env.AFP_SOAK_ROUNDS||8),TICK=String(Number(process.env.AFP_SOAK_TICK_MS||10));
+const ROUNDS=Number(process.env.AFP_SOAK_ROUNDS||8),DUELS=Number(process.env.AFP_SOAK_DUELS||1),TICK=String(Number(process.env.AFP_SOAK_TICK_MS||10));
 const status=(pid,k)=>+fs.readFileSync('/proc/'+pid+'/status','utf8').match(RegExp(k+':\\s+(\\d+)'))[1]/1024;
+// Process CPU seconds (user+system) from /proc, for the per-round CPU share.
+const HZ=Number(require('node:child_process').execSync('getconf CLK_TCK'))||100;
+const cpuSec=pid=>{const f=fs.readFileSync('/proc/'+pid+'/stat','utf8').split(') ')[1].split(' ');return (+f[11]+ +f[12])/HZ};
 
 test('soak: concurrent 1v1 + 4-seat rounds under 512 MiB, one settlement per match, no heap growth',{timeout:3600000},async t=>{
  assert.equal(process.env.AFP_DISPOSABLE_DB,'yes');
@@ -59,6 +63,8 @@ test('soak: concurrent 1v1 + 4-seat rounds under 512 MiB, one settlement per mat
  let probe=null;child.stdout.on('data',d=>{const m=String(d).match(/\[probe\](\{.*\})/);if(m&&probe){probe(JSON.parse(m[1]));probe=null}});
  const heap=()=>new Promise(r=>{probe=r;child.kill('SIGUSR2')});
  let peakRss=0;const sampler=setInterval(()=>{try{peakRss=Math.max(peakRss,status(child.pid,'VmRSS'))}catch{}},100);t.after(()=>clearInterval(sampler));
+ // Event-loop delay p95 that the 1v1 CPU guard sees (health endpoint), highest value per round.
+ let maxLag=0;const lagger=setInterval(()=>{fetch('http://127.0.0.1:'+port+'/health').then(r=>r.json()).then(h=>{maxLag=Math.max(maxLag,h.duelCapacity?.lagMs??0)}).catch(()=>{})},1000);t.after(()=>clearInterval(lagger));
  const accounts=async k=>{const u=Array.from({length:k},()=>randomUUID());await q("insert into player_profiles(user_id,server_managed,save_data) select x,true,'{}' from unnest($1::uuid[]) x",[u]);return u};
  function client(uid,hello){
   const p={uid,errors:[]},ws=p.ws=new WebSocket('ws://127.0.0.1:'+port+'/ws');
@@ -79,9 +85,10 @@ test('soak: concurrent 1v1 + 4-seat rounds under 512 MiB, one settlement per mat
  const settled=room=>q('select count(*)::int n from afp_mode_matches where server_room_id=$1',[room]).then(r=>r.rows[0].n);
  const rounds=[],base=await heap();
  for(let r=1;r<=ROUNDS;r++){
-  const t0=Date.now(),[a,b]=await accounts(2),four=await accounts(4);
+  maxLag=0;
+  const t0=Date.now(),cpu0=cpuSec(child.pid),pair=await accounts(2*DUELS),four=await accounts(4);
   const only=process.env.AFP_SOAK_ONLY;
-  const duel=only==='four'?[]:[client(a,{type:'hello',modeId:'arena',partySize:2,nativeDuel:1}),client(b,{type:'hello',modeId:'arena',partySize:2,nativeDuel:1})];
+  const duel=only==='four'?[]:pair.map(u=>client(u,{type:'hello',modeId:'arena',partySize:2,nativeDuel:1}));
   const kol=only==='duel'?[]:four.map(u=>client(u,{type:'hello',modeId:'colossus',partySize:4}));
   let overflow=null;
   if(r===1&&process.env.AFP_SOAK_OVERFLOW==='1'){
@@ -89,14 +96,16 @@ test('soak: concurrent 1v1 + 4-seat rounds under 512 MiB, one settlement per mat
    overflow=[client(c,{type:'hello',modeId:'arena',partySize:2,nativeDuel:1}),client(d,{type:'hello',modeId:'arena',partySize:2,nativeDuel:1})];
   }
   const [dr,kr]=await Promise.all([Promise.all(duel.map(p=>p.result)),Promise.all(kol.map(p=>p.result))]);
-  const dRoom=dr[0]?.matchId,kRoom=kr[0]?.matchId;
+  const dRooms=[...new Set(dr.map(m=>m?.matchId))],kRoom=kr[0]?.matchId;
   assert(dr.every(Boolean),'1v1 round '+r+' ended without a result: '+JSON.stringify(duel.map(p=>p.errors)));
   assert(kr.every(Boolean),'4-seat round '+r+' ended without a result: '+JSON.stringify(kol.map(p=>p.errors)));
-  if(dr.length)assert.deepEqual(dr[0].result,dr[1].result);
+  // Every pair has its own match: one shared verdict per room, two seats each.
+  for(const id of dRooms){const both=dr.filter(m=>m.matchId===id);assert.equal(both.length,2);assert.deepEqual(both[0].result,both[1].result)}
+  if(dr.length)assert.equal(dRooms.length,DUELS);
   assert(kr.every(m=>JSON.stringify(m.result)===JSON.stringify(kr[0].result)));
   // Each match is written once, even with both hosts settling at the same time.
   await sleep(300);
-  if(dRoom)assert.equal(await settled(dRoom),1,'1v1 settlement count');
+  for(const id of dRooms)assert.equal(await settled(id),1,'1v1 settlement count');
   if(kRoom)assert.equal(await settled(kRoom),1,'4-seat settlement count');
   for(const p of [...duel,...kol])p.ws.close();
   let over=null;
@@ -104,8 +113,9 @@ test('soak: concurrent 1v1 + 4-seat rounds under 512 MiB, one settlement per mat
    over={outcome:over==='timeout'?'still waiting':over.every(Boolean)?'played after slot freed':'rejected',errors:overflow.map(p=>p.errors)};overflow.forEach(p=>p.ws.close())}
   await sleep(500);
   const running=(await q('select (select count(*) from afp_running_duel)+(select count(*) from afp_running_four) n').catch(()=>({rows:[{n:'?'}]}))).rows[0].n;
+  const wall=(Date.now()-t0)/1000,cpu=+((cpuSec(child.pid)-cpu0)/wall*100).toFixed(1);
   const h=await heap();
-  rounds.push({round:r,sec:+((Date.now()-t0)/1000).toFixed(1),duelWinner:dr[0]?.result.winnerSeat,duelRev:dr[0]?.revision,fourWinner:kr[0]?.result.winner??kr[0]?.result,
+  rounds.push({round:r,sec:+wall.toFixed(1),cpuPct:cpu,maxLagMs:maxLag,duels:dRooms.length,duelWinner:dr[0]?.result.winnerSeat,duelRev:dr[0]?.revision,fourWinner:kr[0]?.result.winner??kr[0]?.result,
    running:+running,...h,...(over?{overflow:over}:{})});
   console.log('[soak]',JSON.stringify(rounds.at(-1)));
  }
@@ -114,7 +124,7 @@ test('soak: concurrent 1v1 + 4-seat rounds under 512 MiB, one settlement per mat
  const pts=rounds.slice(1),mx=pts.reduce((a,x)=>a+x.round,0)/pts.length,my=pts.reduce((a,x)=>a+x.heapMiB,0)/pts.length;
  const slope=pts.reduce((a,x)=>a+(x.round-mx)*(x.heapMiB-my),0)/pts.reduce((a,x)=>a+(x.round-mx)**2,0);
  const summary={rounds:ROUNDS,tickMs:+TICK,baseHeapMiB:base.heapMiB,firstHeapMiB:rounds[0].heapMiB,lastHeapMiB:rounds.at(-1).heapMiB,heapSlopeMiBPerRound:+slope.toFixed(2),
-  peakRssMiB:+peakRss.toFixed(1),vmHwmMiB:+hwm.toFixed(1),rpc:calls};
+  duelsPerRound:DUELS,cpuPctPerRound:rounds.map(x=>x.cpuPct),peakRssMiB:+peakRss.toFixed(1),vmHwmMiB:+hwm.toFixed(1),rpc:calls};
  console.log('[soak summary]',JSON.stringify(summary));
  assert(hwm<512,'process high-water mark over 512 MiB');
  assert(rounds.every(x=>x.running===0),'a journal row stayed behind');

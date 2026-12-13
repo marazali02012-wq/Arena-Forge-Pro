@@ -14,8 +14,14 @@ function gateway({authClient,buildId,protocol,occupied,createMatch,ttl=60000}){
    if(occupied(user.id))throw Error('account_already_in_queue_or_match');
    ws.userId=user.id;ws.modeId='colossus';ws.fourSeat=true;
    if(!queue.route(user.id,ws,m)){ws.close(1008,'unsupported queue');return}
-   const timer=setTimeout(()=>{if(!ws.fourMatched)ws.close(4000,'queue expired')},ttl);
-   timer.unref();
+   // A player waiting only for a free referee room is not expired: the queue clock restarts while every room is busy.
+   let timer;
+   const arm=()=>{timer=setTimeout(()=>{
+     if(ws.fourMatched)return;
+     if(queue.waitingForRoom(user.id))return arm();
+     ws.close(4000,'queue expired');
+   },ttl);timer.unref()};
+   arm();
    ws.once('close',()=>clearTimeout(timer));
  }
  return {join,has:queue.has,status:createMatch.status};

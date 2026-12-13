@@ -18,14 +18,45 @@ tur sonunda `afp_running_duel` ve `afp_running_four` boş.
 
 80 maçın hepsi tek kez yerleşti; günlükte satır kalmadı. Tepe, 1. turda üçüncü bir 1v1 çiftinin bağlandığı anda.
 
-**Taşma davranışı:** 1v1 yuvası tek. Bir 1v1 sürerken eşleşen ikinci çift `MATCH_PERSISTENCE_FAILED`
-(`duel_unavailable`) alıp bağlantısı kapanıyor; kuyrukta beklemiyor. Bu ölçüldü, değiştirilmedi (yeni davranış kararı).
+**Taşma davranışı (eski, 1 yuva):** 1v1 yuvası tekken bir 1v1 sürerken eşleşen ikinci çift `MATCH_PERSISTENCE_FAILED`
+(`duel_unavailable`) alıp bağlantısı kapanıyordu. Bu artık yok: aşağıdaki çoklu 1v1 bölümüne bak.
+
+## Çoklu 1v1 ve kapasite (13 Aralık 2026, gerçek 100 ms adım)
+
+`AFP_SOAK_DUELS=N` ile her turda N adet 1v1 ve bir 2v2 Kolosus aynı anda oynandı (`AFP_SOAK_TICK_MS=100`, gerçek hız).
+Her maçın kendi günlük satırı, kendi hakemi ve tek sonucu var; hepsi `afp_mode_matches` tablosunda bir kez.
+
+| 1v1 sayısı (+1 2v2) | Süreç VmHWM | Süreç CPU (bu makinenin bir çekirdeği) | Olay döngüsü gecikmesi p95 |
+|---|---|---|---|
+| 1 | 255,9 MiB | %15 | ölçülmedi |
+| 2 | 279,9 MiB | %14,5 | ölçülmedi |
+| 3 | 296,2 MiB | %16,9 | ölçülmedi |
+| 4 | 321,5–324,8 MiB | %19–21 | en çok 14,8 ms (2 tur) |
+| 5 | 441,6 MiB | %19 | ölçülmedi |
+| 6 | 462,9 MiB | %26,9 | ölçülmedi |
+
+Hakem adımı başına CPU ortalama ~5 ms (açılış dahil 4,5–9,5 ms). Çalışan maç başına ~%5 çekirdek.
+10 ms hızlandırılmış testte 3 eşzamanlı 1v1 tepe RSS 339–364 MiB.
+
+**Karar:** varsayılan `AFP_DUEL_MAX=3`. Bellekte 3 eşzamanlı 1v1 + 1 2v2 en çok ~364 MiB; 512 MiB altında ~150 MiB pay.
+5 ve 6 sığdı ama pay 50–70 MiB'a düşüyor ve RSS doğrusal artmıyor. Kolosus PostgreSQL kipinde 1 oda.
+
+**CPU sınırı:** Render Free 0,1 CPU veriyor. Bu makinede 1 1v1 + 1 2v2 zaten ~%15 çekirdek kullanıyor. Render
+çekirdeği ölçülmedi; canlı ölçüm onaysız yapılmadı. Bu yüzden sunucuya bir CPU koruması eklendi: olay döngüsü son 5 sn
+içinde p95 50 ms'den (yarım hakem adımı) fazla gecikiyorsa `AFP_DUEL_MAX` dolmamış olsa bile yeni 1v1 başlamaz, oyuncular
+sırada bekler. Çalışan maçlar bunun için durdurulmaz. 4 1v1 + 1 2v2'de gecikme 14,8 ms'de kaldı, koruma devreye girmedi.
+
+**Sıra:** kapasite dolunca veya CPU koruması devredeyken yeni 1v1 oyuncuları normal sırada `queue_waiting` alır.
+60 sn sıra süresi bu bekleme boyunca her 5 sn yenilenir (`capacityWait:true`), yani oyuncu hata alıp atılmaz. Bir yuva
+boşalınca en uzun bekleyen uyumlu çift başlar. Rakip yokken eski 60 sn süre aynen geçerli. 2v2'de de dört oyuncu oda
+dolu diye kapatılmıyor; oda boşalınca sıradaki dört başlıyor.
 
 **Ölçüm tuzağı:** sunucu `--inspect` ile açılırsa hata konsol mesajları VM bağlamlarını tutar ve maç başına
 ~26 MiB büyüme görünür. Bu ölçüm hatasıdır, üretim davranışı değildir. Render'da `--inspect` kullanılmamalı.
 
-Ölçülmeyenler: Render kapsayıcısında cgroup ölçümü, Chromium hakemi, telefon.
+Ölçülmeyenler: Render kapsayıcısında cgroup ve CPU ölçümü, Chromium hakemi, telefon.
 
 Komut (özel paketler depoda yok):
 
     AFP_SOAK_ROUNDS=40 AFP_SOAK_OVERFLOW=1 tools/rec.sh sunucu/qa/soak.test.cjs
+    AFP_SOAK_ROUNDS=1 AFP_SOAK_TICK_MS=100 AFP_SOAK_DUELS=4 AFP_DUEL_MAX=4 tools/rec.sh sunucu/qa/soak.test.cjs
