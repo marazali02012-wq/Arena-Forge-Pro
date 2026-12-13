@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · P0 / Swing Hikâye Seferi 800 · QA
+
+- APK içi HTML `0372e5c31ea098215d5a94f1963cf17b1b5b2959a478cc018cef35391796c361`, 800×360 yerel Chromium. Aşama1 doğal mağlubiyet 42,37 oyun sn/1 kart, +40 kredi/+35 TP ve ayrı rehber sandığı. Gerçek Tekrar Dene aynı aşamayı açtı, önceki tek makbuz korunuyor.
+- Doğal zafer 36,77 oyun sn/8 kart, portal 32049–0, +282 kredi/+100 TP/0 kupa/+1 Hikâye Sayfası/+1 savaş sandığı; ekranda +2 kahraman parçası ve +1 kahraman eşyası. Devam Aşama2; iki soğuk süreç aynı 572 kredi/1 sayfa/2 savaş makbuzu. 3 exact HTTP, 0 sayfa/tick hatası.
+- Ham SHA `61af5d705b9cbe9193fdfb2cf4ea61ee4ba22bb12b05e706e117e2c045fa64a4`, 402899 B özel ZIP SHA `e4130568e9e89d2729c71b7d19d79df9ee969998fcd28570fbd63c518d2b96a4`, CRC/SHA/sahip yetkisi ve görseller doğrulandı. Ürün kaynağı, fiziksel Android, canlı ve Play değişmedi.
+
 ### 13 Aralık 2026 · P0 / Swing Gökyüzü Adaları 800 mağlubiyet · QA
 
 - APK kaynak HTML `0372e5c31ea098215d5a94f1963cf17b1b5b2959a478cc018cef35391796c361`, 800×360 yerel Chromium ve normal BOT. Ada1 doğal yenilgi 39,50 oyun sn/1 gerçek kart, portal 0–34824, +40 kredi/+35 TP/0 kupa/0 kristal; ayrıca başlangıç rehber sandığı.
