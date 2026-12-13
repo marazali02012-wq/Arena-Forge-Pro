@@ -32,11 +32,17 @@ require('node:test')('two authenticated sockets to native referee to PostgreSQL,
  fs.writeFileSync(file,fs.readFileSync(file,'utf8').replace('},100);','},1);'));
  const port=26000+Math.floor(Math.random()*3000);
  const child=require('node:child_process').spawn(process.execPath,[dir+'/server/server.js'],{stdio:['ignore','pipe','inherit'],env:{
-  ...process.env,PORT:port,NODE_PATH:src+'/node_modules:'+process.env.NODE_PATH,AFP_LOCAL_QA:'1',CHROMIUM:'/usr/bin/chromium',
+  ...process.env,AFP_FOUR_DB:dir+'/four.sqlite',PORT:port,NODE_PATH:src+'/node_modules:'+process.env.NODE_PATH,AFP_LOCAL_QA:'1',CHROMIUM:'/usr/bin/chromium',
   SUPABASE_URL:'http://127.0.0.1:'+auth.address().port,SUPABASE_SECRET_KEY:'local-only',SUPABASE_PUBLISHABLE_KEY:'test'}});
  const sockets=[];
  t.after(()=>{for(const s of sockets)s.terminate();child.kill();auth.close();fs.rmSync(dir,{force:true,recursive:true})});
- await new Promise(resolve=>child.stdout.on('data',d=>{if(String(d).includes('listening'))resolve()}));
+ await new Promise((resolve,reject)=>{
+  const exited=code=>reject(Error('local referee exited before listening: '+code));
+  child.once('exit',exited);
+  child.stdout.on('data',d=>{
+   if(String(d).includes('listening')){child.off('exit',exited);resolve()}
+  });
+ });
  if(process.env.AFP_PACKAGE_HTML)return require("./browser-pair.cjs")(t,port,users,q);
  const results=await Promise.all(users.map(accessToken=>new Promise((resolve,reject)=>{
   const s=new WebSocket('ws://127.0.0.1:'+port+'/ws');sockets.push(s);
