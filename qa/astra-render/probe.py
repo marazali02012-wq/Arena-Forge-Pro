@@ -1,4 +1,4 @@
-"""Run with python probe.py input.html output_dir [skin|shader|screens]. Offline Chromium only."""
+"""Run with python probe.py input.html output_dir [gait [sheet|rigs] [shader] | restore | screens | skin | shader]. Offline Chromium only."""
 import sys, pathlib, json, base64
 from playwright.sync_api import sync_playwright
 
@@ -57,6 +57,13 @@ with sync_playwright() as pw:
         print("re-entry",ev("lab.status()"),errors)
         sys.exit(0)
     if "gait" in sys.argv[3:]:
+        if 'rigs' in sys.argv[3:]:
+            p.wait_for_timeout(500)
+            rows=ev((root/'rigs.js').read_text())
+            print("meshes",len(rows),"frames",sum(r['frames'] for r in rows),errors)
+            (out/'meshes.json').write_text(json.dumps(rows))
+            print('exceptions',[r for r in rows if r['frames']!=32 or not r['visible'] or r['maxError']>2])
+            sys.exit(0)
         ev("x=>window.__afQAGL=x",'shader' in sys.argv)
         ev("window.__afSeed=97;window.__AF321_FIXED_DPR=true;lab.start();lab.mode(window.__afQAGL?'gl':'2d')")
         if 'sheet' not in sys.argv:
