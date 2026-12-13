@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Dot P0 / Karanlık Geçit 800 · QA, oyun yaması değil
+
+- Taban `57ac2d82ec2647957aeb4e80477fa2936ea7de0c`; istemci SHA-256 `bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b`. Ajan 4, izole 800×360 Chromium. Başlangıçta kilitli; test misafirine sadece erişim şartı (400 kupa, en iyi Kat 5, 5 geçmiş zafer) ve eğitim bayrağı verildi. Kilit açma ve maç mevcut arayüzden.
+- Doğal zafer 44,44 oyun sn/11 kart, portal 21689–0. +32 kupa, +125 TP, +2 Karanlık Mühür, +1 savaş sandığı. Ekranda +550 kredi = 125 maç +100 Sv2 +325 Kupa Yolu; +9 parça Kupa Yolu'ndan. Gizli Bölge şartına sayılan Karanlık zafer 0→1. Devam ile aynı mod.
+- İki ayrı soğuk süreçte 432 kupa/800 kredi/2 mühür/tek maç ve mod kaydı aynı; 3 HTTP tam kaynak, 0 hata, ayrı denetim PASS. Ham JSON `6f57076b5ebdfba0f30665d2ec5aec732fd090c074dd0729de63b71b5cef690c`, sahibi erişimli 345055 B ZIP SHA-256 `b7efd7be8d7d0156de8a3de6cfb5c01fee1d2da99aab8d5b34d1e104096e30d7`. CRC/ekranlar doğrulandı. Doğal erişim ilerleyişi, üçlü seri, 740, Android ve online açık. Kaynak ve yayın değişmedi.
+
 ### 13 Aralık 2026 · Dot P0 / Gizli Bölge 800 · kısmi QA, oyun yaması değil
 
 - Taban `57ac2d82ec2647957aeb4e80477fa2936ea7de0c`, tam istemci SHA-256 `bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b`. 800×360 gerçek yerel Chromium. Yeni misafir başlangıçta kilitli. Yalnız laboratuvar erişim önkoşulu: en iyi kat 10, geçerli geçmiş Karanlık Geçit açılışı 400/5/5 ve üç geçmiş Karanlık zaferi; gerçek cüzdan/ödül/sonuç ayarlanmadan UI ile kilit açıldı. İlk araç denemesi köprü kopyası nedeniyle maça girmedi; yalnız araç değişti.
