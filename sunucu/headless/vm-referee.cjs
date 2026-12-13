@@ -17,11 +17,11 @@ function extract(html){
  }
  return out;
 }
-function load(htmlPath,{nativePath,shims='',seed=1,html:given}={}){
+function load(htmlPath,{nativePath,shims='',seed=1,html:given,before,bundle:given2}={}){
  // A packed bundle (pack.cjs) carries the scripts already; the 121 MB HTML is never loaded.
- const bundle=/\.engine\.json$/.test(htmlPath)&&!given?JSON.parse(fs.readFileSync(htmlPath,'utf8')):null;
+ const bundle=given2??(/\.engine\.json$/.test(htmlPath)&&!given?JSON.parse(fs.readFileSync(htmlPath,'utf8')):null);
  const html=bundle?'':given??fs.readFileSync(htmlPath,'utf8');
- const scripts=bundle?bundle.scripts:extract(html);
+ const scripts=bundle?bundle.scripts.slice():extract(html);
  const native=fs.readFileSync(nativePath??path.join(__dirname,'../kolosus/native.js'),'utf8');
  // A built referee (sunucu/duel, 35ebb6a9) already carries afpFourSeat; then only the shims go in.
  const built=scripts.some(c=>/window\.afp(FourSeat|Duel)=function\(/.test(c));
@@ -34,7 +34,8 @@ function load(htmlPath,{nativePath,shims='',seed=1,html:given}={}){
  const win=createEnvironment();
  let s=seed>>>0;
  const ctx=vm.createContext(win);
- vm.runInContext(`Math.random=(()=>{let s=${s};return()=>(s=Math.imul(1664525,s)+1013904223>>>0)/4294967296})();`,ctx);
+ if(before)before(ctx);
+ else vm.runInContext(`Math.random=(()=>{let s=${s};return()=>(s=Math.imul(1664525,s)+1013904223>>>0)/4294967296})();`,ctx);
  const errors=[];
  scripts.forEach((code,i)=>{
   try{vm.runInContext(code,ctx,{filename:'inline-'+i+'.js'})}

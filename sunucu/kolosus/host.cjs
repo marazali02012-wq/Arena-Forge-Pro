@@ -4,8 +4,12 @@ const {createSession}=require('./session.cjs');
 const {openJournal}=require('./receipt.cjs');
 const PIN='35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b';
 function factory(env,admin,pg){
- const html=fs.readFileSync(env.AFP_FOUR_HTML);
- if(crypto.createHash('sha256').update(html).digest('hex')!==PIN)throw Error('wrong referee build');
+ // AFP_REFEREE_ENGINE=vm runs the packed referee in a Node VM (sunucu/headless); default stays Chromium.
+ const vmh=env.AFP_REFEREE_ENGINE==='vm'?require('../headless/browser.cjs'):null;
+ const pack=vmh?.readPack(env.AFP_FOUR_PACK,PIN);
+ if(pack&&pack.mode!=='four')throw Error('wrong four-seat pack');
+ const html=pack?vmh.packSource(pack):fs.readFileSync(env.AFP_FOUR_HTML);
+ if(!pack&&crypto.createHash('sha256').update(html).digest('hex')!==PIN)throw Error('wrong referee build');
  if(!pg&&!env.AFP_FOUR_DB)throw Error('persistent referee database required');
  const slots=require('./profiles.cjs').gearSlots(html);
  const journal=pg||openJournal(env.AFP_FOUR_DB);
@@ -25,12 +29,13 @@ function factory(env,admin,pg){
    finally{syncing=false}
  }
  setInterval(sync,15000).unref();void sync();
- const {chromium}=require('playwright');
- const server=http.createServer((req,res)=>{
+ const {chromium}=pack?{chromium:vmh.chromium(pack)}:require('playwright');
+ // The VM pack needs no page server.
+ const server=pack?null:http.createServer((req,res)=>{
    if(req.url!=='/'){res.writeHead(404);res.end();return}
    res.setHeader('Content-Type','text/html; charset=utf-8');res.end(html);
  });
- server.listen(0,'127.0.0.1');server.unref();
+ server?.listen(0,'127.0.0.1');server?.unref();
  let count=0,blocked=0;
  function createMatch(id,users,release,saved){
    if(count>=max)throw Error('referee_capacity');
@@ -101,7 +106,7 @@ function factory(env,admin,pg){
            let state=seed;
            Math.random=()=>((state=Math.imul(1664525,state)+1013904223>>>0)/4294967296);
          },seed);
-         await page.goto('http://127.0.0.1:'+server.address().port+'/');
+         await page.goto(server?'http://127.0.0.1:'+server.address().port+'/':'about:blank');
          await page.evaluate(([id,seed,profiles])=>{window.referee=afpFourSeat(true,id,seed,profiles);referee.start()},[id,seed,profiles]);
          if(closed)throw Error('room closed');
          if(!saved){durable=true;await log.begin(id,{users,profiles,seed})}

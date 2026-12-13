@@ -1,6 +1,6 @@
 # Tarayıcısız hakem · 13 Aralık 2026
 
-**Durum: çalışan deneme. Canlıya bağlı değil. Sunucudaki Chromium hakeminin yerine geçmedi.**
+**Durum: sunucu kodunda seçmeli. Varsayılan hâlâ Chromium. Canlı Render'a dağıtılmadı.**
 
 Amaç: Render Free 512 MiB içinde, Chromium olmadan aynı savaş kodunu çalıştırmak (R1 §2 COMBAT-LAB, R1.2 §12.7).
 Yöntem: 35ebb6a9 hakeminin satır içi betikleri Node `vm` içinde, görselsiz DOM/canvas taklidiyle çalışır.
@@ -11,6 +11,12 @@ Görseller lean327.cjs gibi 1 piksellik gif olur. Savaş kodu değiştirilmedi. 
 - `vm-referee.cjs`: betikleri çıkarır, tohumlu Math.random kurar, isteğe bağlı sim saati.
 - `pack.cjs`: çevrimdışı derleme adımı. 121 MB hakemi (pin 35ebb6a9) ~4 MB `four`/`arena` betik paketine çevirir.
 - `probe-vm.cjs`: qa/free327/probe.cjs ile aynı komut düzeni (`AFP_MODE=four|arena`).
+- `browser.cjs`: Playwright biçiminde `launch/newPage/addInitScript/goto/evaluate`. `duel/host.cjs` ve `kolosus/host.cjs` değişmeden aynı çağrıları yapar.
+- `vm-duel.test.cjs`: duel/referee.test.cjs ile aynı doğrulamalar, 4 mod, her mod iki kez aynı sonuç.
+
+## Açma
+`AFP_REFEREE_ENGINE=vm`, `AFP_DUEL_PACK=…/arena.engine.json`, `AFP_FOUR_PACK=…/four.engine.json`.
+Değişken yoksa davranış eskisiyle aynı (Chromium + AFP_DUEL_HTML/AFP_FOUR_HTML). stage-server bu klasörün yalnız çalışma kodunu kopyalar.
 
 **Paketler özel kaynaktan türetilir. `*.engine.json` herkese açık depoya konmaz (.gitignore).**
 
@@ -40,8 +46,17 @@ Free327'deki tam / küçültülmüş / Headless Shell farkıyla uyumlu; Chromium
 Etki: PostgreSQL yeniden oynatma, yeni süreçte saat farklı akarsa son özeti tutturamayabilir.
 `AFP_CLOCK=sim` hakemin saatini adım zamanına (`last`) bağlar; oyun kuralı değişmez ama canlı sonuçlar etkilenir. **Canlıya uygulanmadı, kullanıcı onayı gerekir.**
 
+## Sunucu testleri (VM, yerel, 13 Aralık)
+- `duel/integration.test.cjs`: stage-server ile gerçek server.js (7c123500) + iki WebSocket + VM hakem + tek kullanımlık PostgreSQL 16 `afp_native_finish`: geçti. `AFP_DROP_AT_ACK=1` (onay anında kopma) de geçti.
+- `kolosus/pg-restart.test.cjs`: PostgreSQL günlüğü, süreç çıkışı, yeni süreçte yeniden oynatma ve özet doğrulaması, ters sırada 4 koltuk dönüşü: geçti (sıra 13 → 22).
+- `kolosus/restart.test.cjs` (SQLite, iki eşzamanlı oda, 8 koltuk): geçti.
+- `vm-duel.test.cjs`: arena, secret, dark, flag; sahte sonuç reddi, tekrar hamle reddi, her mod iki koşuda aynı: geçti.
+- Tek süreçte 4 eşzamanlı maç (2× 2v2, 2× 1v1) tamamına kadar: tepe 245 MiB.
+- Eski regresyonlar: kolosus gateway/disconnect/delivery/session/queue/receipt/profiles geçti. result/trophy/cloud/patch-cloud/google testleri değişiklikten önce de bu ortamda veritabanı/ortam eksik diye düşüyor.
+- Çalıştırılamayan: Chromium istemcili `kolosus/native.test.cjs`, `browser-pair` yolu, Render cgroup ölçümü.
+
 ## Açık
-- Sunucuya bağlama (duel/host, kolosus/session aynı `step/view/play` arayüzüyle) ve Render cgroup altında ölçüm.
+- Render cgroup altında ölçüm (canlı dağıtım onay ister).
 - Chromium ile adım adım özet karşılaştırması.
 
 ## Geri dönüş
