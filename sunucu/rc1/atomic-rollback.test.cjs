@@ -1,0 +1,11 @@
+'use strict';
+const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),os=require('node:os'),path=require('node:path');
+const {compose,generate}=require('./atomic-rollback.cjs');
+const dir=process.env.AFP_RC1_DIR||__dirname,digest='a'.repeat(64);
+const count=(s,re)=>(s.match(re)||[]).length;
+test('exact three upstream blobs produce one transaction',()=>{const s=generate(dir,digest);assert.equal(count(s,/^BEGIN;$/gm),1);assert.equal(count(s,/^COMMIT;$/gm),1);assert.ok(s.startsWith('BEGIN;\n'));assert.ok(s.endsWith('COMMIT;\n'))});
+test('running-room and player-write guards survive composition',()=>{const s=generate(dir,digest);assert.match(s,/rc1_rollback_refused_running_match/);assert.equal(count(s,/rc1_rollback_refused_writes_exist/g),2);assert.match(s,/LOCK TABLE %s IN ACCESS EXCLUSIVE MODE/)});
+test('baseline fingerprint is checked before core DDL',()=>{const s=generate(dir,digest);assert.ok(s.includes("actual IS DISTINCT FROM '"+digest+"'"));assert.ok(s.indexOf('rc1_rollback_refused_baseline_changed')<s.indexOf('DROP FUNCTION public.afp_native_finish'));assert.ok(s.indexOf('END $drop$;')<s.indexOf('rc1_rollback_refused_baseline_changed'));assert.equal(count(s,/^COMMIT;$/gm),1)});
+test('reject invalid fingerprint',()=>assert.throws(()=>generate(dir,"a';COMMIT;--"),/invalid baseline/));
+for(const name of ['rollback-journals.sql','rollback.sql','rc15-rollback-guard.cjs'])test('refuse modified '+name,()=>{const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'afp-atomic-'));try{for(const f of ['rollback-journals.sql','rollback.sql','rc15-rollback-guard.cjs'])fs.copyFileSync(path.join(dir,f),path.join(tmp,f));fs.appendFileSync(path.join(tmp,name),'\n');assert.throws(()=>generate(tmp,digest),/source changed/)}finally{fs.rmSync(tmp,{recursive:true,force:true})}});
+test('reject early commit and extra rollback',()=>{for(const bad of ['BEGIN;\nCOMMIT;\nBEGIN;\nCOMMIT;','BEGIN;\nROLLBACK;\nCOMMIT;','BEGIN;\nCOMMIT;\nSELECT 1;'])assert.throws(()=>compose(bad,'BEGIN;\nSELECT 2;\nCOMMIT;'),/transaction/)});

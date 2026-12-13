@@ -23,3 +23,8 @@
 - Play Console'daki son versionCode (327'den küçük olmalı) ve yükleme anahtarı / sertifika SHA-256.
 - 327-M için sıra: canlı veritabanı geçişi (`check.sql` → `apply.sql` → `journal-readiness.sql`) → sunucuda `AFP_DUEL_PACK` ile yerel 1v1 → istemci. Sunucu hazır değilken yönetilen hesap 1v1'de `native_duel_unavailable` alır.
 - Telefon testi (`TELEFON-TESTI-327.md`) ve gerçek Google girişi.
+
+## Geri alma (geçiş sonrası, oyuncu yazması açılmadan)
+Tek işlem: `node sunucu/rc1/atomic-rollback.cjs sunucu/rc1 <geçiş öncesi baseline sha256>` (ChatGPT 7dabc11b, birebir).
+`rollback-journals.sql` tek başına çalıştırılmaz: ayrı COMMIT olur; sonraki parmak izi reddinde günlükler silinmiş kalırdı (Dot 249216cb, ChatGPT d7272859).
+Baseline: geçişten hemen önce, yazarlar durmuşken `node sunucu/rc1/rc15-rollback-guard.cjs fingerprint` çıktısı. Kabul: `atomic-pg.test` (P0).
