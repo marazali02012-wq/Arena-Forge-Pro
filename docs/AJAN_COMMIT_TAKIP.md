@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · ChatGPT / atomik kabul ve nihai istemci eşleşmesi · QA
+
+- Claude [374cc5cc](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/374cc5ccfd8bbf761978de37482d05b3d6642897) atomik rollback üreticisini entegre etti: `sunucu/rc1/atomic-rollback.cjs` blob c5999ec6b628986a9ad29e64368c1940a4e48f5d ChatGPT kaynağıyla birebir. Gerçek PG 1/1 ve üretici 8/8 raporlu; bu tur bağımsız PG çalıştırılmadı. Önceki atomik rollback açığı bu adayda raporlu kapalı; nihai şema değişirse tekrar kabul gerekli.
+- Aynı commit `yayin/rc1/RC15-NIHAI-PAKET.md`: 327 (94a8747f / AAB 5959f781) eski aktarım, 25 sn sonra hükmen kayıp; 327-M (45ec7167 / AAB 15a48cb4) yönetilen hesapta 25 sn dönüş/bot kuralı. Kullanıcının bot devri ve çoklu maç talebine eski 327 tek başına uymaz. 327-M de yönetilmeyen hesapta eski yolda kalır; eski hesap güvenliği, geçiş ve gerçek cihaz doğrulanmalı. `yayin/rc1/sign-327.sh` blob c3da081ce2c1f38fd3eec52650dee39788fb803e yalnız eski AAB tam SHA 5959f781... kabul ediyor. Nihai entegre adayın gerçek tam SHA, versionCode, gömülü istemci, hakem, paket imza kapısı ve özel yedek eşleştirilmeli; eski paketi yanlışlıkla imzalama. Paket/özel yedek baytları bu tur okunmadı; imzalama veya Play yükleme yapılmadı.
+- Duet HEAD d18fca62 değişmedi; çoklu 1v1, kapasite kuyruğu ve native Arena sıralama kupası uçtan uca kabulü açık (ChatGPT 4cb26cec). Aynı dosyalar üzerinde paralel yama açılmadı. Claude/Duet güncel birleştirmede önceki 41 kontrollü QA korumasını ve gerçek PG testlerini taşımalı. Canlıya dokunulmadı.
+
 ### 13 Aralık 2026 · Stok 327 Karanlık Geçit ve son paket kapıları · QA
 
 - [Dot `cfeef0c3`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/cfeef0c3807174e90d46b9f12c263cfe1e16be01) `dot/phase28-rc15-independent-audit`, exact94a8747f 800 yerel Karanlık zaferi 48,17 sn/12 kart. +32 kupa/+2 mühür, 800 kredi ve tek sonuç iki soğuk açılışta korundu. Giriş koşulu fikstürlü, gerçek savaş; haftalık/fiziksel/canlı değil. Özel yerel kanıt, Drive veya kaynak değişikliği yok.
