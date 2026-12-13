@@ -11,7 +11,7 @@ function factory(env,admin){
   if(new Set(users).size!==2)throw Error('duplicate_account');
   occupied=true;users.forEach(u=>reserved.add(u));
   const id=randomUUID(),seed=randomInt(1,2147483647),seq=[0,0],pending=[null,null];
-  let browser,game,task,busy=false,closed=false,revision=0;
+  let browser,game,task,busy=false,closed=false,settling=false,revision=0;
   function stop(){
    if(closed)return;
    closed=true;clearInterval(task);occupied=false;users.forEach(u=>reserved.delete(u));
@@ -21,7 +21,7 @@ function factory(env,admin){
   const send=(i,msg)=>peers[i].send(JSON.stringify({...msg,matchId:id,seat:i+1}));
   try{
    for(const [i,ws] of peers.entries()){
-    ws.once('close',stop);
+    ws.once('close',()=>{if(!settling)stop()});
     ws.duelInput=m=>{
      if(game&&m.type==='play'&&m.matchId===id&&m.seq===seq[i]+1&&!pending[i])pending[i]=m;
     };
@@ -48,17 +48,29 @@ function factory(env,admin){
      revision++;
      if(closed)return;
      if(verdict){
+      // A peer closing after the referee verdict cannot cancel delivery to its partner.
+      settling=true;
       const stage=profiles.map((p,i)=>mode==='arena'?Math.max(1,players[i].trophies):
        mode==='secret'?Math.min(3,Math.max(1,(p.af35Secret?.stage??0)+1)):0);
       const {data,error}=await admin.rpc('afp_native_finish',{p_room:id,p_mode:mode,p_users:users,
        p_winner:verdict.winnerSeat,p_stage:stage,p_captures:[verdict.captures[1],verdict.captures[2]]});
       if(error||![0,2].includes(data))throw Error('duel_settlement_failed');
+      for(const i of [0,1]){
+       const peer=peers[i];
+       if(peer.readyState!==1||peer.bufferedAmount>1024*1024)continue;
+       try{
+        const state=await game.view(i+1);
+        if(peer.readyState===1&&peer.bufferedAmount<=1024*1024)
+         send(i,{type:'battle_result',revision,lastSeq:seq[i],state,result:verdict});
+       }catch{/* A failed per-seat view or send must not hide the other seat's result. */}
+      }
+      stop();
+      return;
      }
      for(const i of [0,1]){
       if(peers[i].bufferedAmount>1024*1024)throw Error('slow_peer');
-      send(i,{type:verdict?'battle_result':'battle_state',revision,lastSeq:seq[i],state:await game.view(i+1),result:verdict});
+      send(i,{type:'battle_state',revision,lastSeq:seq[i],state:await game.view(i+1),result:verdict});
      }
-     if(verdict)stop();
     }catch{stop()}finally{busy=false}
    },100);
   }catch(e){stop();throw e}
