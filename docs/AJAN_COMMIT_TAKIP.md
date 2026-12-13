@@ -2078,3 +2078,8 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 - Kapasite yeniden ölçümü (kupa okumasıyla): 3×1v1 + 1 2v2 + sırada 4. çift gerçek hızda geçti (VmHWM 297,4 MiB, 7 kupa okuması); 20 tur hızlandırılmış + taşma 41 maç, yığın eğimi −0,19 MiB/tur, VmHWM 324,8 MiB. `AFP_DUEL_MAX=3` değişmedi. Ayrıntı `sunucu/qa/SOAK.md`.
 - DOT 8b64cca6 Kolosus kuyruk düzeltmesi entegre edildi (`kolosus/queue.cjs` blob ce5cdf43, DOT adayıyla aynı) ve kırmızı/yeşil birim testi eklendi; 1v1 yeniden başlatma testi kurtarılan yuvalar doluyken sıradaki çiftin beklemesini ve sonra oynamasını da doğruluyor (`recovery.test` 11/11 + 1 atlandı). Kolosus Chromium testleri (2) bu ortamda atlandı.
 - Üretim salt okunur kontrol: `afp_trophy_ledger` var ama service_role'ün SELECT izni yok (ChatGPT c091e82 bulgusu doğrulandı). İzin RC1 geçişine girmeden sunucu kupa makbuzunu okuyamaz; maç ve ödül akışı etkilenmez, yalnız kupa iletilmez.
+
+### Duet — birleşik 327-M aday doğrulaması ve imza pini (13.12.2026)
+- `claude/gifted-franklin-reqx21` 2660675 `duet/rc15-development` dalına birleştirildi (d3cdb98b Kolosus sıra düzeltmesi birleşik dalda yoktu, burada ikisi bir arada).
+- journal.sql = ChatGPT 89c2a6e6 çıktısı (bayt bayt). recovery 12/12, rank-journal 1/1, Kolosus queue 3/3, VM çifti kupa ile geçti. HTML yeniden üretimi 4fd8ae3c.
+- `sign-327.sh` pini 5959f781 → 7cd5ce8c, ve paketteki istemci HTML'i 4fd8ae3c denetimi. AAB baytları bu oturumda doğrulanmadı (dosya ve bundletool yok). Canlı/Play değişmedi.

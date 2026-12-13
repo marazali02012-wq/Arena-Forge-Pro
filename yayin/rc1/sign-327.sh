@@ -11,7 +11,15 @@ output=${2:?new signed bundle path required}
 dir=$(mktemp -d "$(dirname "$output")/.rc327.XXXXXXXX")
 trap 'rm -rf -- "$dir"' EXIT
 cp "$input" "$dir/input.aab"
-[[ $(sha256sum "$dir/input.aab"|cut -d' ' -f1) == 5959f781336551ae6c52371c8075a33b886902ae841a4b9c4c1ead2ae56e38a0 ]]
+# RC1.5 327-M unsigned bundle (Claude 2660675: two builds, same bytes). Stock 327 was 5959f781; revert this commit to sign it again.
+[[ $(sha256sum "$dir/input.aab"|cut -d' ' -f1) == 7cd5ce8cc3d16b2446ca38143b773a9450087eec4dff908ceb1cb9afdf2fe2c8 ]]
+# The bundle must carry the 327-M managed client HTML (sunucu/rc1/client.cjs on stock 94a8747f, Duet 971f3699).
+python3 -I - "$dir/input.aab" <<'PY'
+import hashlib,sys,zipfile
+with zipfile.ZipFile(sys.argv[1]) as z:
+    if hashlib.sha256(z.read('base/assets/www/index.html')).hexdigest()!='4fd8ae3ce5ef107ac297c9ed96d1bfcb1f987ea0b2c3a73c21f9e4b09cf3109e':
+        raise SystemExit('bundle does not carry the 327-M client HTML')
+PY
 java -jar "$BUNDLETOOL" validate --bundle="$dir/input.aab" >/dev/null
 bash "$root/tools/sign-aab.sh" "$dir/input.aab" "$dir/signed.aab"
 java -jar "$BUNDLETOOL" validate --bundle="$dir/signed.aab" >/dev/null

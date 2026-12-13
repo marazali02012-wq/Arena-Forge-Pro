@@ -50,3 +50,9 @@ Baseline: geçişten hemen önce, yazarlar durmuşken `node sunucu/rc1/rc15-roll
 - Geri alma notu: atomik geri alma, 4 sütunluk `service_role` okuma iznini bırakır (zararsız, sunucu rolü).
 - Teslim: Arena-Forge-Pro2 salt-okunur olduğu için oraya yazılmadı. Dosyalar bu oturumdan doğrudan kullanıcıya gönderildi; kalıcı yer kullanıcının kararı.
 - `sign-327.sh` pini 5959f781; 327-M imzalanacaksa 7cd5ce8c olarak güncellenmeli (Duet).
+
+## Duet doğrulaması · birleşik aday (13.12.2026 23:30 UTC)
+- `duel/journal.sql`, ChatGPT `rank-multi-patch.cjs` (89c2a6e6) eski günlüğe uygulandığında çıkan dosyayla bayt bayt aynı. `client.cjs` blob 5623befb; yeniden üretilen HTML yine 4fd8ae3c.
+- Birleşik ağaçta geçici PostgreSQL: `recovery.test` 12/12 (kupa testi yamasız koştu: kazanan +25 → 125, kaybeden −20 → 80, makbuz = defter), `rank-journal.test` 1/1, Kolosus `queue.test` 3/3, VM istemci çifti `AFP_PAIR_TROPHY=1` geçti. Chromium ve telefon bu oturumda yok.
+- Birleşik dalda Duet d3cdb98b (kurtarılan Kolosus odası bitince sıra başlar, DOT 8b64cca6) eksikti; `duet/rc15-development` dalında birleştirildi. Yalnız sunucu dosyası, AAB'yi değiştirmez.
+- `sign-327.sh` artık yalnız 7cd5ce8c kabul ediyor ve paketteki `base/assets/www/index.html` dosyasının 4fd8ae3c olduğunu ayrıca denetliyor. AAB dosyası ve bundletool bu oturumda yok: pin Claude'un iki derleme kaydından alındı, AAB baytları burada doğrulanmadı. İçerik denetimi sahte paketlerle sınandı (4fd8ae3c kabul, 45ec7167 ret). Stok 327'yi imzalamak için bu commit geri alınır.
