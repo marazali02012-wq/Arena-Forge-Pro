@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Dot bağımsız RC1.5 / yayın kapıları · QA
+
+- QA dalı `dot/phase28-rc15-independent-audit`, [`36d55772`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/36d557720271156d7b04adc249bb470bc8baa5f4): `qa/dot-rc15-independent-audit/{cycle.cjs,cycle-results.json,RAPOR.md}`. Exact hakem `35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b`, istemci `94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da`; kaynak ve Android paketleri değişmedi.
+- 6×4 VM maç örneği 24/24 terminal; tepe RSS 359,45 MiB, kapatma sonrası heap 38,44–39,76. Kısa tek süreç; Chromium eşdeğerliği, gerçek sunucu/DB ve 512 MiB Render kapasitesi kabul edilmedi. Duet [`d29cb9f5`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d29cb9f5df459d9ce119384dfedaff521cd0243b), yamalı istemci [`cad52e56`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/cad52e5666453281b08a4ed51e02d2bb6693147a); Astra [`4d5e0f0d`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4d5e0f0db12873c029a12046c8e47e29367062eb) 2v2 ayrı yerel PG kanıtı.
+- Claude [`1f7c7198`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1f7c7198de0d957fcb4fe1d8ee872b710410a6f2) v309 sıralaması/geçici DB rollback; Duet dalı reapply sırasının yerine alınmamalı. Stok 1v1 hakemi/maç kurtarma, eski-yeni bulut geçişi ve fiziksel paket açık. Kaynak/kanıtın özel Drive yedeği bu tur oluşturulmadı. **TEKNİK ENGEL; QA kaydı, entegrasyon kuyruğuna eklenmedi.**
+
 ### 13 Aralık 2026 · P0 / RC1.5 bağımsız Android derleme kapısı · QA
 
 - Taban Claude [`fdedc185`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fdedc1852e84f3309d9be76a915d9c1a35ca99af); Android proje dosyaları Git blob SHA ile eşleşti, istemci `94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da`. JDK 21 / Gradle 8.13 / AGP 8.13.2 / SDK36. Resmî Maven bağımlılıkları sistem güven deposuyla doğrulandı; TLS atlanmadı. `assembleDebug`, `bundleRelease` ve release lint tamamlandı.
