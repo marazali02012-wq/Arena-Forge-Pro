@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · RC1.5 M53 gerçek maç ve yayın kapısı güncellemesi · QA
+
+- [Dot `6d39319f`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6d39319f4b96ceda0840a8dc7f0ab0887b3f0c5d) `dot/phase28-rc15-independent-audit`: exact 94a8747f, M53 740 gerçek yerel BOT maçında 3/3 rakip seçme/isabet/sabitleme, 1,05 sn, daha yakın dostlar seçilmedi. Tek uygun rakip; çoklu rakip/bariyer/ters takım açık. CRC yerel kanıt, Drive yüklemesi veya kaynak değişikliği yok.
+- [ChatGPT `1fa9e693`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1fa9e693) ve `2bb2bdb4`: 1v1 son adım kurtarması ayrı QA, 7/7 kontrollü Node raporu. Duet dalına eklenmedi; gerçek PG/WS/hakem terminal kesintisi ve fiziksel APK açık. [Claude `02cbb4ea`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/02cbb4ea): raporlu 12 tablo/45 satır, izole 12/12 public restore; Auth/Storage tam yedeği değil ve ham özel dosya burada bağımsız doğrulanmadı. Paket, resmî dal ve canlı servis değişmedi.
+
 ### 13 Aralık 2026 · Stok 327 Sancak 800 ve yeni 1v1 kurtarma takibi · QA
 
 - [Dot `748231d2`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/748231d216dc182752fb3438e1c87de8a0b12bff) `dot/phase28-rc15-independent-audit`: exact 94a8747f Sancak 800 doğal mağlubiyet/tekrar/zafer, 53–90 → 90–22, iki soğuk açılış aynı 550 kredi/2 madalya/2 kayıt; çift ödül yok. Özel yerel kanıt, Drive yüklemesi yok; QA, kaynak/Android kabulü değil.
