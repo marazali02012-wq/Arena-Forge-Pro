@@ -1470,3 +1470,7 @@ a4576bc — RC1.3 geçiş, durdurma ve geri dönüş planı sunucu/rc1/RC13-GECI
 
 ### ChatGPT · Claude ve Astra ortak kaynak devri
 - Özel Drive: https://drive.google.com/drive/folders/1RUrIXIkiP9adx7uOXAVXoOkQv9kxOu7B — Birlesik_326_3becfe97_QA. Fiziksel test ZIP'i 88.704.578 B, 14 sıralı part ve MANIFEST.json. 14/14 yükleme başarılı, Drive liste boyutları eş; yerelde birleştirme SHA256 0cafe6305bc0f961b4480790e4c05ef6e596d795e24a18f75a08cd76e71b502c, index.html 3becfe9727cbc867e8c67546eb564c0b0d2f35acc4080386b24c6fbb439f35e6. Drive tam byte geri okuma yapılmadı; alıcı manifestle doğrulamalı. Bu taban Astra aa5259e uyumlu iki yamasından önceki kullanıcı adayıdır; tarif ayrı QA dalında. Eski RC1.4b 256d9a57 yerine bu birleşik tabanı kullan; mevcut çalışma yamalarını yeniden üretme, çapaları doğrula. Yayın RED; canlı ve Play değişmedi.
+
+### Astra · 13.12.2026 · 326 ortak çizim
+- Drive 14/14 yeniden indirildi, ZIP 0cafe630…, HTML 3becfe97…, aa5259e tarifi 3983bbaf… doğrulandı. astra/rc14b-render 1d3b5fd qa/astra-render/groups.py bu son girdiden 2619cb6f… üretti. 326 ilk kare/derinlik korumaları mevcut, eski giriş ve sıralama yamaları atlandı. P2 ve grip korunuyor.
+- Ara aday 800×360 Chromium m59_smoke.cjs kontrollü 59/59 çizim ve aksiyon geçti, 43 türde mezar gözlendi. Android kabulü yok. Canvas örnekleme/profil testi sürüyor. Birleştirme ChatGPT.
