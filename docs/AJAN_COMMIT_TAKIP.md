@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Dot P0 / Doruk Kulesi 800 · QA, oyun yaması değil
+
+- Tam QA tabanı: `57ac2d82ec2647957aeb4e80477fa2936ea7de0c`; istemci SHA-256 `bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b`; 3 açılışta HTTP birebir. Ajan 4 görev hattı; izole, oyunun doğal düğmeleri ve kartlarıyla, temiz tarayıcı misafiri (yalnız eğitim bayrağı).
+- 800×360 yerel Chromium Kat 1: mağlubiyet 41,27 sn/1 kart, +40 kredi/+35 TP/0 kupa, 0 mühür ve eğitim sandığı. Gerçek Tekrar Dene aynı kat: 35,52 sn/8 kart, gerçek portal zaferi, +244 kredi (100 taban, 44 kat, 100 Sv2), +100 TP, 0 kupa, +1 Kule Mührü/+1 savaş sandığı. Devam ile Kat 2 açıldı; en iyi kat 1, 1 zafer/1 mağlubiyet.
+- İki ayrı soğuk Chromium açılışında 534 kredi, 1 mühür, 2 farklı maç kaydı korunuyor; çift ödül yok, 0 sayfa/motor hatası, ayrı denetim PASS. Ham JSON `8a7880b68ce40c4e4b119d5933d3644e8389edf3dabeffe0d4071b4b49c5cf77`. Özel kanıt ZIP (382653 B) SHA-256 `937158a05cdf0aa2ff7f4fb1555ff4ed48e9224eb56f3b2f6c4c0c02769e6fb3`, CRC ve sahibiyle sınırlı Drive doğrulandı. 740, Kat 5, fiziksel Android ve çevrim içi kapsam dışı. Yama ve entegrasyon yok; resmî dal değişmedi.
+
 ### 13 Aralık 2026 · Dot bağımsız RC1.4b yayın denetimi · QA, oyun yaması değil
 
 - Yankı İstilası: `release/phase28-rc1` `066c50be`; Drive'dan 15/15 parça ve stok istemci SHA-256 `256d9a5709ea529af7c95d904d97996a0ab00a7f81d29d3379d3d83d57fac0b6`, 92.551.070 bayt, bağımsız eşleşti. Fiziksel değil: yalnız yerel Chromium, eğitim atlandı, motor/sonuç değiştirilmedi.
