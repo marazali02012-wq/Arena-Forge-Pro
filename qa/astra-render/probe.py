@@ -1,0 +1,66 @@
+"""Run with python probe.py input.html output_dir [batch]. Offline Chromium only."""
+import sys, pathlib, json, base64
+from playwright.sync_api import sync_playwright
+
+root = pathlib.Path(__file__).resolve().parent
+out = pathlib.Path(sys.argv[2])
+out.mkdir(exist_ok=True)
+source = pathlib.Path(sys.argv[1]).read_bytes()
+anchor = b'window.__AFP171Bridge={'
+assert source.count(anchor)==1
+source = source.replace(anchor,(root/'probe.js').read_bytes()+anchor)
+source = source.replace(b'return sprite || (state', b'u.trace=[state,frame];return sprite || (state')
+source = source.replace(b"glCanvas=document.createElement('canvas');",b"window.testGL=glCanvas=document.createElement('canvas');")
+with sync_playwright() as pw:
+    b=pw.chromium.launch(executable_path='/usr/bin/chromium',args=['--enable-unsafe-swiftshader'])
+    p=b.new_page(viewport=dict(width=800,height=360),device_scale_factor=2)
+    errors=[]
+    p.on('pageerror',lambda e:errors.append(str(e)[:180]))
+    p.route('**/*',lambda r:r.abort())
+    ev=p.evaluate
+    p.evaluate('()=>{let m=new Map();let storage={getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,String(v)),removeItem:k=>m.delete(k),clear:()=>m.clear(),key:i=>[...m.keys()][i],get length(){return m.size}};for(let k of ["localStorage","sessionStorage"])Object.defineProperty(window,k,{value:storage});let seed=23;Math.random=()=> (seed=seed*16807%2147483647)/2147483647;document.open()}')
+    s = source.decode()
+    for i in range(0, len(s), 1500000):
+        p.evaluate('x=>document.write(x)', s[i:i + 1500000])
+    p.evaluate('document.close()')
+    def snap(name):
+        data=ev("lab.canvas.toDataURL().split(',')[1]")
+        (out/(name+'.png')).write_bytes(base64.b64decode(data))
+    p.wait_for_timeout(800)
+    ev("Array.from(document.querySelectorAll('*')).find(e=>e.shadowRoot?.querySelector('[data-act=guest]'))?.shadowRoot.querySelector('[data-act=guest]').click()")
+    p.wait_for_timeout(1200)
+    print('home',ev('lab.status()'))
+    ev('lab.start()')
+    p.wait_for_timeout(400)
+    print('start',ev('lab.status()'))
+    ev("lab.setup(['afn_ayaz_kalkanlisi','af37_kilicli_asker','af37_orman_okcu'])")
+    p.wait_for_timeout(650)
+    print('rep',ev('lab.step(7)'))
+    snap('rep')
+    ev("lab.mixed();lab.mode('gl')")
+    print('mixed',ev('[lab.redraw(),lab.status(),!!window.testGL]'))
+    snap('mixed')
+    ev("lab.mode('2d')")
+    snap('fallback')
+    print('fallback',ev('lab.status()'))
+    ev("lab.mode('gl');lab.pause()")
+    print('pause',ev('lab.status()'))
+    ev("lab.resume();lab.exit()")
+    p.wait_for_timeout(350)
+    print('exit',ev('lab.status()'))
+    ev("lab.start()")
+    p.wait_for_timeout(350)
+    print('again',ev('lab.status()'),errors)
+    ev("lab.setup(['af37_kilicli_asker','af37_orman_okcu','afn_ayaz_kalkanlisi'])")
+    p.wait_for_timeout(350)
+    print("preload",ev('lab.status()'))
+    ev("lab.mode('gl')")
+    ev("window.loss=window.testGL.getContext('webgl').getExtension('WEBGL_lose_context');loss.loseContext()")
+    p.wait_for_timeout(150)
+    print("loss",ev("[lab.redraw(),lab.status(),lab.engine.diag.lost]"))
+    snap("loss")
+    ev("loss.restoreContext()")
+    p.wait_for_timeout(500)
+    print("restore",ev("[lab.redraw(),lab.status(),lab.engine.diag.lost]"))
+    snap("restore")
+    print("errors",errors)
