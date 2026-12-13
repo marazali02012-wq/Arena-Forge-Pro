@@ -7,6 +7,7 @@ CREATE TABLE public.afp_running_duel (
  room uuid PRIMARY KEY, pin text NOT NULL, setup text NOT NULL,
  users uuid[] NOT NULL CHECK(cardinality(users)=2),
  seq integer NOT NULL DEFAULT 0 CHECK(seq BETWEEN 0 AND 36000),
+ started_at timestamptz NOT NULL DEFAULT clock_timestamp(),
  digest text, commands jsonb NOT NULL DEFAULT '{}'::jsonb
 );
 ALTER TABLE public.afp_running_duel ENABLE ROW LEVEL SECURITY;
@@ -14,7 +15,7 @@ REVOKE ALL ON public.afp_running_duel FROM PUBLIC, anon, authenticated, service_
 
 CREATE FUNCTION public.afp_journal_duel(p_op text, p_room uuid, p_seq integer, p_data text, p_hash text)
 RETURNS jsonb LANGUAGE plpgsql SECURITY DEFINER SET search_path=pg_catalog AS $$
-DECLARE r public.afp_running_duel; s jsonb; f jsonb; v_users uuid[]; n int;
+DECLARE r public.afp_running_duel; s jsonb; f jsonb; v_users uuid[]; n int; winner int; rank_result jsonb;
 BEGIN
  IF p_op='load' THEN
    RETURN coalesce((SELECT jsonb_agg(to_jsonb(t) ORDER BY t.room) FROM public.afp_running_duel t),'[]'::jsonb);
@@ -63,6 +64,18 @@ BEGIN
    n:=public.afp_native_finish(p_room,s->>'mode',v_users,(f->>'winner')::int,
      ARRAY(SELECT jsonb_array_elements_text(s->'stage')::int),
      ARRAY[(f->'captures'->>0)::int,(f->'captures'->>1)::int]);
+   -- The existing trophy authority owns the award and anti-farm rules.
+   -- Journal steps and the DB clock jointly bound eligible duration.
+   IF s->>'mode'='arena' THEN
+     winner:=(f->>'winner')::int;
+     rank_result:=public.afp_trophy_settle(p_room::text,
+       v_users[CASE WHEN winner=2 THEN 2 ELSE 1 END],
+       v_users[CASE WHEN winner=2 THEN 1 ELSE 2 END],winner=0,
+       r.started_at,least(clock_timestamp(),r.started_at+r.seq*interval '100 milliseconds'));
+     IF rank_result->'ok' IS DISTINCT FROM 'true'::jsonb
+       AND coalesce(rank_result->>'reason','') NOT IN ('sure_gecersiz','eslesme_araligi_disi','ayni_rakip_siniri')
+     THEN RAISE EXCEPTION 'native_rank_settlement_failed'; END IF;
+   END IF;
    DELETE FROM public.afp_running_duel WHERE room=p_room;
    RETURN to_jsonb(n);
  END IF;
