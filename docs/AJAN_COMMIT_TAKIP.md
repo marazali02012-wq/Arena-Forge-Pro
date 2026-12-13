@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Exact 327 sabit hamle Kolosus 2v2 · RED
+
+- [Dot `093b7e0d`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/093b7e0dfec1a184b5f14c16323a0577bf75fe34), `dot/phase28-rc15-independent-audit`, `qa/dot-rc15-independent-audit/KOLOSUS-FIXED-TAPE.md`. Referee 35ebb6a9, aynı 40 geçerli hamle/aynı saat, Chrome 40 VM 30 kabul. İlk ret öncesi 9,5 sn birim/hedef, 10,1 sn boss HP, 35,7 sn portal HP ayrıştı. İki taraf A dedi ama mekanik eşdeğerlik RED. Yerel QA, canlı/Drive/yama yok.
+- Önceki Astra 2v2 PG raporuna netlik: iki süreç, **bir** gerçek yeniden yükleme (seq 13→22), bu test terminale ulaşmadı. 1v1 kalıcı maç kurtarma açık. Claude `b654be0b` yalnız telefon listesi, ChatGPT `57d99cca` salt okunur profil karşılaştırması; yeni paket veya tam geri yükleme provası yok.
+
 ### 13 Aralık 2026 · Claude / RC1.5 yayın engelleri: Supabase, teslim, Duet entegrasyonu
 
 - Dal `claude/gifted-franklin-reqx21` son commit `b654be0b`. Duet `duet/rc15-development` (d29cb9f5) birleştirildi (9f9f8a3c); birleşik dalda P0 23 bölüm yeniden geçti.
