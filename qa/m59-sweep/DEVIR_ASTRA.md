@@ -91,3 +91,20 @@ part13 a48ad1068180184a56123e73c099f7cf42324048cb4a2879c4d145e1d08349cf
 Birleştirme: `cat Arena_M59_Gorsel_Onarim_8b4465ad.zip.part* > a.zip && sha256sum a.zip`.
 
 Tam yedek yoksa: FL3 Drive parçaları ve depodaki betik zinciri çıkışı bayt bayt yeniden üretir.
+
+### Eksik parçaların yeniden üretimi
+
+Yükleme, Drive kotası dolduğu için kullanıcı kararıyla durduruldu. Drive'daki hiçbir yedek silinmedi.
+
+1. Yukarıdaki betik zinciriyle `aday.html` üret ve SHA-256'sının `8b4465ad…` olduğunu doğrula.
+2. Paket: `pkg/index.html` + `pkg/SHA256.txt` + bu klasördeki betikler ve `README.md`.
+3. Paketle ve böl: `zip -9 -r Arena_M59_Gorsel_Onarim_8b4465ad.zip pkg && split -b 6500000 -d -a 2 Arena_M59_Gorsel_Onarim_8b4465ad.zip Arena_M59_Gorsel_Onarim_8b4465ad.zip.part`
+
+ZIP içindeki zaman damgaları yüzünden yeniden üretilen ZIP ve parçalar yukarıdaki parça SHA'larıyla bayt bayt aynı olmayabilir. Bu yüzden Drive'daki part00–04 yeni parçalarla karıştırılmamalı. Kesin doğrulama ölçütü `index.html` SHA-256 değeridir.
+
+## Not · M07 yüksek çözünürlük ihtiyacı
+
+M07 Toprak Yarıcı'nın gerçek ayrıntısı için özgün tasarımın (kambur köstebek, sırtında bomba ve dinamit, başta gözlük) yeni bir kare setine ihtiyaç var:
+- 256 px hücre: idle, walk, attack, hurt ve death için 8'er kare; ayrıca earth-fbx yetenek kareleri.
+- Mevcut netleştirme geçici bir iyileştirmedir.
+- Drive'daki A03 seti farklı bir tasarım olduğu için kullanılmamalı.
