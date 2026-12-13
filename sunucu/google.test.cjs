@@ -1,5 +1,6 @@
 const vm=require('node:vm'),assert=require('node:assert/strict'),test=require('node:test');
-const html=require('./patch-google.cjs')(require('fs').readFileSync(process.env.AFP_HTML,'utf8'));
+const source=require('fs').readFileSync(process.env.AFP_HTML,'utf8');
+const html=process.env.AFP_PACKAGED==='1'?source:require('./patch-google.cjs')(source);
 const a=html.indexOf('/* Web-only Google OAuth with PKCE.');
 const script=new vm.Script(html.slice(a,html.indexOf('</script>',a)));
 for(const native of [false,true])test('late PKCE response preserves new attempt '+(native?'Android':'Web'),async()=>{
