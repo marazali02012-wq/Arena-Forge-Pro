@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · P0 / C55 hız adayı APK geri yükleme · QA
+
+- [Aday kaydı b63e198](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b63e198) ile uyumlu, özel yedekten birebir yeniden üretildi. Boyut 92.048.570 B; APK SHA-256 `8e3d50e7347304b5bc52d40818898e8efffd853c86221a1823d8c5b12b547e8e`; iç HTML SHA-256 `6acc19b7581eca8bb580b20321a59a27cfeab4b001b4399658c71bddfd7026a3` ve bağımsız yeniden üretilen kaynakla bayt eşitliği.
+- ZIP CRC, zipalign, aapt ve tek v2 apksigner doğrulandı. `com.arenaforgepro.game.v326test`, code326, min24/target36; temel ve Swing QA ile aynı paket kodu ve imza. Birlikte ayrı uygulamalar olarak kurulamazlar. Fiziksel kurulum, güncelleme ve geri dönüş denenmedi.
+- Sahip erişimli küçük kurtarma paketi duruyor ve doğrulandı. Tam APK yüklemesi Drive kota hatasıyla reddedildi. İndirilebilir tam C55 APK teslimi yok; ana dal, canlı ve Google Play değişmedi.
+
 ### 13 Aralık 2026 · P0 / Swing Sancak 800 · QA, oyun yaması değil
 
 - Ayrı Swing QA APK `baf157d2b85fc8374bc3f4ad24c2620e7e40d06c7501a23a6a36108601155d96`; içinden çıkarılan HTML `0372e5c31ea098215d5a94f1963cf17b1b5b2959a478cc018cef35391796c361`, 800×360 yerel Chromium. Kaynak: [QA manifesti a76667c8](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a76667c8a634376e19e4d6449ab5731a59735d92). Fiziksel APK çalıştırması değil.
