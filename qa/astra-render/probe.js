@@ -36,3 +36,13 @@ window.lab={
  },
  redraw(){draw(0);return units.map(u=>[u._vis?.px,u._af321?.trail?.length])}
 };
+window.lab.rigTest=(flash)=>{
+  units.length=0;
+  for(let lane=0;lane<3;lane++){
+    const type=['af37_kilicli_asker','af37_orman_okcu','af37_agir_zirhli'][lane];
+    units.push({team:'ally',lane,heroType:type,x:.5,phase:0,hp:100,maxHp:100,
+      isRoster:true,attackPeriod:1,cd:.3,hitFlash:flash});
+  }
+  draw(0);
+  return [AF321.diag.cpuSkinDraws,AF321.diag.cpuSkinBakes,AF321.diag.rendererKind,AF321.diag.drawCalls];
+};

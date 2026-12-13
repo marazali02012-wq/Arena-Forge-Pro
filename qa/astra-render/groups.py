@@ -7,6 +7,35 @@ LOCAL = "7aac0af85d48a5a9571c9debda8ca195b3ae4c02166fe746aadcc80a02078fdb"
 COMBINED = "3983bbafaa295721fc36d684b2c75bcd771d699428b01379f1e90356453da476"
 
 GROUPS = {
+    "cpu": [
+        # Keep the original raster size. Filter the source once per texture, before
+        # minification, instead of doing four texture reads per covered pixel.
+        ("g.drawImage(K.img,0,0);\n a=g.getImageData(0,0,512,256).data;",
+         """g.imageSmoothingEnabled=true;
+ // Pixel centers in this cache correspond to integer UV boundaries.
+ g.drawImage(K.img,-.5,-.5);
+ a=g.getImageData(0,0,512,256).data;"""),
+        ("Math.floor(u0+du1*t+du2*z))),sy=Math.max(0,Math.min(255,Math.floor(v0+dv1*t+dv2*z)))",
+         "Math.round(u0+du1*t+du2*z)-1)),sy=Math.max(0,Math.min(255,Math.round(v0+dv1*t+dv2*z)-1))"),
+        ("function af318SkinBake(K,M,V,cl,old){",
+         """// putImageData copies synchronously. Share one bounded scratch allocation.
+let afSkinScratch=new Uint8ClampedArray(0);
+function af318SkinBake(K,M,V,cl,old){"""),
+        ("const g=c.getContext('2d'),im=g.createImageData(w,h),out=im.data,tex=af318SkinTexture(K);",
+         """const g=c.getContext('2d'),length=w*h*4;
+ if(afSkinScratch.length<length)afSkinScratch=new Uint8ClampedArray(length);
+ const out=afSkinScratch.subarray(0,length);out.fill(0);
+ const im=new ImageData(out,w,h),tex=af318SkinTexture(K);"""),
+        ("if((!e||age>48)&&af318SkinMade<4", "if((!e||age>48||e.hits!==(key._afHits||0))&&af318SkinMade<4"),
+        ("if(n){e=n;af318SkinCache.set(key,e);",
+         "if(n){e=n;e.hits=key._afHits||0;af318SkinCache.set(key,e);"),
+        ("if(window.__AFP_TROPHY_ARENA_VIBRANCE===true&&'filter' in ctx)ctx.filter=afArenaTintFilter;",
+         """if('filter' in ctx){
+     const tone=window.__AFP_TROPHY_ARENA_VIBRANCE===true?afArenaTintFilter:'';
+     const glow=flash&&flash[3]>0?'brightness('+(1+Math.min(.42,flash[3]))+')':'';
+     ctx.filter=tone&&glow?tone+' '+glow:tone||glow||'none';
+   }"""),
+    ],
     "tone": [
         # Keep the shader in straight RGB through tone mapping. Saturation can
         # otherwise produce channels above alpha on translucent edges.
@@ -77,6 +106,8 @@ def build(source, names):
     result = source
     applied = []
     for name in names:
+        if digest==LOCAL and name=="cpu":
+            continue
         edits=GROUPS[name]
         if digest==COMBINED:
             # 326 paints before the first tick and already has lane-depth barriers.

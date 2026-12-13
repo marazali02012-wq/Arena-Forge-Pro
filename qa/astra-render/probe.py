@@ -1,4 +1,4 @@
-"""Run with python probe.py input.html output_dir [batch]. Offline Chromium only."""
+"""Run with python probe.py input.html output_dir [skin|shader]. Offline Chromium only."""
 import sys, pathlib, json, base64
 from playwright.sync_api import sync_playwright
 
@@ -11,6 +11,9 @@ assert source.count(anchor)==1
 source = source.replace(anchor,(root/'probe.js').read_bytes()+anchor)
 source = source.replace(b'return sprite || (state', b'u.trace=[state,frame];return sprite || (state')
 source = source.replace(b"glCanvas=document.createElement('canvas');",b"window.testGL=glCanvas=document.createElement('canvas');")
+if "shader" in sys.argv[3:]:
+    # QA only. Production still rejects software GL.
+    source=source.replace(b"if(software){diag.gl=false;",b"if(false){diag.gl=false;")
 with sync_playwright() as pw:
     b=pw.chromium.launch(executable_path='/usr/bin/chromium',args=['--enable-unsafe-swiftshader'])
     p=b.new_page(viewport=dict(width=800,height=360),device_scale_factor=2)
@@ -51,16 +54,22 @@ with sync_playwright() as pw:
     ev("lab.start()")
     p.wait_for_timeout(350)
     print('again',ev('lab.status()'),errors)
+    for name,flash in [("skin",0),("flash",.18)]:
+        print(name,ev("f=>lab.rigTest(f)",flash))
+        snap(name)
+    if "skin" in sys.argv[3:]:
+        print("errors",errors)
+        sys.exit(0)
     ev("lab.setup(['af37_kilicli_asker','af37_orman_okcu','afn_ayaz_kalkanlisi'])")
     p.wait_for_timeout(350)
     print("preload",ev('lab.status()'))
     ev("lab.mode('gl')")
     ev("window.loss=window.testGL.getContext('webgl').getExtension('WEBGL_lose_context');loss.loseContext()")
     p.wait_for_timeout(150)
-    print("loss",ev("[lab.redraw(),lab.status(),lab.engine.diag.lost]"))
+    print("loss",ev("[lab.redraw(),lab.status(),lab.engine.diag.lost,lab.engine.diag.drawCalls,lab.engine.diag.rendererKind]"))
     snap("loss")
     ev("loss.restoreContext()")
     p.wait_for_timeout(500)
-    print("restore",ev("[lab.redraw(),lab.status(),lab.engine.diag.lost]"))
+    print("restore",ev("[lab.redraw(),lab.status(),lab.engine.diag.lost,lab.engine.diag.drawCalls,lab.engine.diag.rendererKind]"))
     snap("restore")
     print("errors",errors)
