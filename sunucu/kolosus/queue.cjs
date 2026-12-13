@@ -7,7 +7,7 @@ function createQueue(createMatch){
  for(const saved of createMatch.saved||[]){
    const {id,users}=saved;
    if(users.length!==4||new Set(users).size!==4||users.some(uid=>active.has(uid)))throw Error('invalid saved roster');
-   const release=()=>{for(const uid of users)if(active.get(uid)?.id===id)active.delete(uid)};
+   const release=()=>{for(const uid of users)if(active.get(uid)?.id===id)active.delete(uid);setImmediate(()=>later())};
    const session=createMatch(id,users,release,saved);
    for(const uid of users)active.set(uid,{id,session});
  }
