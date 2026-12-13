@@ -36,6 +36,11 @@ test('soak: concurrent 1v1 + 4-seat rounds under 512 MiB, one settlement per mat
    if(url==='/auth/v1/user')data={id:user,is_anonymous:false};
    else if(url.startsWith('/rest/v1/afp_server_combat_profiles'))data=ids.map(user_id=>({user_id,revision:1,profile,source:'server_progression_v1',profile_sha256:createHash('sha256').update(profile).digest('hex')}));
    else if(url.startsWith('/rest/v1/player_profiles'))data=ids.map(user_id=>({user_id,server_managed:true}));
+   else if(url.startsWith('/rest/v1/afp_trophy_ledger?')){
+    // Trophy receipt read made by host.cjs at every 1v1 settlement; served from the real table when it exists.
+    calls.ledger=(calls.ledger||0)+1;const id=url.match(/match_id=eq\.([^&]+)/)?.[1];
+    try{data=(await q('select user_id,delta,trophies_after from public.afp_trophy_ledger where match_id=$1',[id])).rows}catch{data=[]}
+   }
    else if(url.startsWith('/rest/v1/rpc/')){
     let body='';for await(const c of req)body+=c;
     const name=url.split('/').pop().split('?')[0],args=JSON.parse(body||'{}'),keys=Object.keys(args);

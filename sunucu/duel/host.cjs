@@ -105,6 +105,17 @@ function factory(env,admin){
    revision++;
    return {verdict:out.verdict,views,hash};
   }
+  // The trophy ledger row written in the same settlement is this match's receipt, in the shape the 327 client
+  // already reads for online matches. No row (unranked mode, short match, pair limit) or a failed read sends none.
+  async function trophies(id,duplicate){
+   try{
+    const out=await admin.from('afp_trophy_ledger').select('user_id,delta,trophies_after').eq('match_id',id);
+    if(out.error||!Array.isArray(out.data))return [null,null];
+    return users.map(u=>{const row=out.data.find(x=>x.user_id===u);
+     return row&&Number.isInteger(row.delta)&&Number.isInteger(row.trophies_after)?{roomId:id,matchId:id,authoritative:true,ok:true,
+      applied:true,duplicate,delta:row.delta,after:row.trophies_after}:null});
+   }catch{return [null,null]}
+  }
   async function settle(r){
      // A peer closing after the referee verdict cannot cancel delivery to its partner.
      settling=true;clearInterval(task);
@@ -119,10 +130,11 @@ function factory(env,admin){
      }
      if(![0,2].includes(data))throw Error('duel_settlement_failed');
      durable=false;
+     const cups=await trophies(id,data===0);
      for(const i of [0,1]){
       const peer=peers[i];
       if(!peer||peer.readyState!==1||peer.bufferedAmount>1024*1024)continue;
-      try{send(i,{type:'battle_result',revision,lastSeq:seq[i],state:r.views[i],result:r.verdict})}
+      try{send(i,{type:'battle_result',revision,lastSeq:seq[i],state:r.views[i],result:r.verdict,...(cups[i]?{trophy:cups[i]}:{})})}
       catch{/* A failed per-seat send must not hide the other seat's result. */}
      }
      void stop();

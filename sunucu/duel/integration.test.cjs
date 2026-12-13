@@ -11,7 +11,8 @@ require('node:test')('two authenticated sockets to native referee to PostgreSQL,
  const deck=JSON.parse(fs.readFileSync(process.env.AFP_DUEL_HTML,'utf8').match(/const AF3411_STARTER_MINION_IDS=(\[.*?\])/)[1]);
  const profile=JSON.stringify({preparedDeckTypes:deck,unlocked:Object.fromEntries(deck.map(k=>[k,true]))});
  const drop=process.env.AFP_DROP_AT_ACK==='1'&&!process.env.AFP_PACKAGE_HTML;
- let settlements=0;
+ let settlements=0;const finished=new Map();
+ if(process.env.AFP_PAIR_TROPHY==='1')await q('insert into afp_player_trophies(user_id,trophies) select u,100 from unnest($1::uuid[]) u',[users]);
  const auth=http.createServer(async(req,res)=>{
   const user=req.headers.authorization?.split(' ').pop();
   res.setHeader('Content-Type','application/json');
@@ -29,6 +30,16 @@ require('node:test')('two authenticated sockets to native referee to PostgreSQL,
     await closed;
    }
    data=(await q('select afp_native_finish($1,$2,$3,$4,$5,$6) n',[p.p_room,p.p_mode,p.p_users,p.p_winner,p.p_stage,p.p_captures])).rows[0].n;
+   finished.set(p.p_room,p);
+  }else if(req.url.startsWith('/rest/v1/afp_trophy_ledger?')){
+   // AFP_PAIR_TROPHY=1: ledger fixture for the client delivery check. The real settlement inside the journal
+   // finish is covered by duel/recovery.test.cjs; here the existing trophy authority settles the finished room.
+   const room=decodeURIComponent(req.url).match(/match_id=eq\.([0-9a-f-]{36})/)?.[1],p=finished.get(room);
+   if(process.env.AFP_PAIR_TROPHY==='1'&&p&&p.p_mode==='arena'&&!(await q('select 1 from afp_trophy_ledger where match_id=$1',[room])).rowCount){
+    const w=p.p_winner===2?1:0;
+    await q("select afp_trophy_settle($1,$2,$3,$4,clock_timestamp()-interval '60 seconds',clock_timestamp())",[room,p.p_users[w],p.p_users[1-w],p.p_winner===0]);
+   }
+   data=(await q('select user_id,delta,trophies_after from afp_trophy_ledger where match_id=$1',[room])).rows;
   }else data=[];
   res.end(JSON.stringify(data));
  });

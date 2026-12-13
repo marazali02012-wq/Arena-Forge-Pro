@@ -56,6 +56,18 @@ dolu diye kapatılmıyor; oda boşalınca sıradaki dört başlıyor.
 
 Ölçülmeyenler: Render kapsayıcısında cgroup ve CPU ölçümü, Chromium hakemi, telefon.
 
+## Kupa iletiminden sonra yeniden ölçüm (13 Aralık 2026, 971f3699)
+Kupa makbuzu için her 1v1 sonunda bir `afp_trophy_ledger` okuması eklendi; test sahtesi bu okumayı gerçek tablodan yanıtlıyor ve sayıyor (`rpc.ledger`).
+
+| Koşu | Maç | Kupa okuması | Yığın (GC sonrası) | Eğim | VmHWM |
+|---|---|---|---|---|---|
+| 2 tur, gerçek 100 ms, 3×1v1 + 1 2v2 + sırada 4. çift | 7 1v1 + 2 2v2 | 7 | 52 → 60,3 MiB | — | 297,4 MiB |
+| 20 tur hızlandırılmış + taşma çifti | 21 1v1 + 20 2v2 | 21 | 60,4 → 60,8 MiB | −0,19 MiB/tur | 324,8 MiB |
+
+Dördüncü çift hata almadan sırada bekledi ve yuva boşalınca oynadı. Olay döngüsü gecikmesi en çok 11,5 ms, CPU koruması devreye girmedi.
+Sonuçlar önceki ölçümle aynı aralıkta; `AFP_DUEL_MAX=3` kararı değişmedi. Bu koşularda defter boştu (ChatGPT yaması
+`journal.sql`'de değil), yani ölçülen yük okumanın kendisi; dolu defterle iletim `recovery.test` içinde ayrıca test edildi.
+
 Komut (özel paketler depoda yok):
 
     AFP_SOAK_ROUNDS=40 AFP_SOAK_OVERFLOW=1 tools/rec.sh sunucu/qa/soak.test.cjs

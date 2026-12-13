@@ -41,8 +41,19 @@ function patch(src){
     localStorage.setItem('afpManagedOwner',row.server_managed===true?loginUid:'');`);
  edit('      endGame(v,txt,opts);',`      const managed=window.afpManagedMode?.()&&ctx?.matchId;
       const room=ctx?.matchId;
+      const fresh=!opts.suppressRewards;
       if(managed){opts.suppressRewards=true;opts.__rewardNote='Sunucu kaydı bekleniyor.';}
       endGame(v,txt,opts);
+      // Server trophy receipt for this match: applied once, only when it names this room and was paid now.
+      let cupNote='';const cup=info?.trophy;
+      if(managed&&st==='rewarded'&&fresh&&cup&&cup.ok===true&&cup.authoritative===true&&cup.applied===true&&cup.duplicate!==true&&
+         String(cup.roomId||cup.matchId||'')===String(room)&&Number.isInteger(cup.after)&&cup.after>=0&&cup.after<=20000&&Number.isInteger(cup.delta)){
+        const before=profile.trophies;profile.trophies=cup.after;
+        try{if(saveProfile()===false)throw Error('storage');cupNote=' Kupa '+(cup.delta>0?'+':'')+cup.delta+', toplam '+cup.after+'.';
+          window.dispatchEvent(new Event('afp:trophies-changed'));}
+        catch{profile.trophies=before}
+      }
+      {const line=$('rewardLine');if(line&&cupNote)line.textContent='Sunucu kaydı bekleniyor.'+cupNote;}
       if(managed&&st==='rewarded'){
         const ownerProfile=profile;
         window.afpReadMode(room,modeId,record=>{
@@ -55,7 +66,7 @@ function patch(src){
         }).catch(()=>false).then(ok=>{
           if(profile!==ownerProfile||playing)return;
           const line=$('rewardLine');
-          if(line)line.textContent=ok?'Mod ödülü sunucu kaydından alındı.':'Bulut kaydını kontrol et.';
+          if(line)line.textContent=(ok?'Mod ödülü sunucu kaydından alındı.':'Bulut kaydını kontrol et.')+cupNote;
           if(ok)window.__AFPModeRewardPanelRefreshV37858?.();
         });
       }`);
@@ -65,7 +76,7 @@ function patch(src){
          if(m.result){
            finished=true;
            const winner=m.result.winnerSeat;
-           api.finishAuthoritativeResult(winner===0?'draw':winner===m.seat?'win':'loss','',{state:'rewarded'});
+           api.finishAuthoritativeResult(winner===0?'draw':winner===m.seat?'win':'loss','',{state:'rewarded',trophy:m.trophy||null});
          }
          return;
        }
