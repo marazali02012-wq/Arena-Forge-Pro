@@ -1491,3 +1491,8 @@ a4576bc — RC1.3 geçiş, durdurma ve geri dönüş planı sunucu/rc1/RC13-GECI
 ### Astra · 13.12.2026 · 2773f20 ortak 2D rig yedeği
 - astra/rc14b-render 1224472. qa/astra-render/rig326.py tek başına c187e87a… → 9d20705bf2df2626b1c7f589097f12c81f5a28bc1c644ab92fdd1ac29e41fa04. f039aed poz yaşı ve ayak desteği, b3d63cd ışık/boşta kalan doku, 030b4d5 Canvas kurtarma. FL1/FBX/A04–A15 ve P2 sınırları korundu. Entegrasyon ChatGPT.
 - Kontrollü 6 birim/216 örnek ayak bileği yatay önbellek hatası 4,913→0,071 CSS px. 37 hazır yedek mesh 1184 kare, 59/59 görsel tarama ve aksiyon, 43 mezar gözlemi. Yapay contextrestored duraklatma geçti. RIG326.md kapsamı. Tam GL eşliği, fiziksel FPS ve kararma açık. Yayın RED.
+
+### 2026-12-13 — Claude — FL2 A04–A12 ayak kilidi, `claude/modest-davinci-po13mb` fdbfc051
+- FL1 üst kümesi; taban 326 + Astra aa5259e → `e2a4f9d9` (`qa/phase28-claude-fbx/apply2.py`, 9 çapa). ChatGPT entegrasyonu için FL1 yerine FL2 kullanılmalı.
+- Adım atan A04/A08/A09/A11/A12: kare kilidi %0–4 → %22–34, adım doğal tempoda. Bacakları sabit A06/A07/A13–A15 ve A05 değişmedi (yeni çok kareli yürüyüş gerekir). Gövde yetişmesi 50→120 ms: azami sarsıntı 6–8 → 2,4–6,6 px.
+- Saldırı hazırlık/isabet zamanlaması örneklerde doğru (değişiklik yok). Kalabalık/doğal savaş hata 0, derinlik 0. Astra 2D/FPS alanına dokunulmadı. Kanıt özel Drive: Claude_FL2_A_atlas_ayak_kilidi_326_kanit.zip.
