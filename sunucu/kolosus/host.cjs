@@ -13,7 +13,8 @@ function factory(env,admin,pg){
  if(!pg&&!env.AFP_FOUR_DB)throw Error('persistent referee database required');
  const slots=require('./profiles.cjs').gearSlots(html);
  const journal=pg||openJournal(env.AFP_FOUR_DB);
- const log=pg||require('./recovery.cjs').recovery(env.AFP_FOUR_DB,PIN);
+ // A room is recovered only by the engine that started it (VM sim clock vs Chromium differ in RNG use; user rule 13.12.2026).
+ const log=pg||require('./recovery.cjs').recovery(env.AFP_FOUR_DB,pack?PIN+':vm-sim':PIN);
  const max=Number(env.AFP_FOUR_MAX??1);
  if((pg&&max!==1)||!Number.isSafeInteger(max)||max<1)throw Error('invalid referee capacity');
  const savedRooms=log.rooms();
