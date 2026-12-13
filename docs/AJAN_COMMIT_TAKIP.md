@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Dot P0 / Gizli Bölge 800 · kısmi QA, oyun yaması değil
+
+- Taban `57ac2d82ec2647957aeb4e80477fa2936ea7de0c`, tam istemci SHA-256 `bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b`. 800×360 gerçek yerel Chromium. Yeni misafir başlangıçta kilitli. Yalnız laboratuvar erişim önkoşulu: en iyi kat 10, geçerli geçmiş Karanlık Geçit açılışı 400/5/5 ve üç geçmiş Karanlık zaferi; gerçek cüzdan/ödül/sonuç ayarlanmadan UI ile kilit açıldı. İlk araç denemesi köprü kopyası nedeniyle maça girmedi; yalnız araç değişti.
+- İki temiz koşu doğal mağlubiyet: 43,81 sn/10 kart/rakip portalı 494; ayrı taktik 58,14 sn/14 kart/rakip 25564. Her birinde +50 kredi, +44 TP, 0 kupa (sıfır tabanı), 0 mühür, rehber sandığı. Gerçek Moda Dön aynı aşama 1. Her koşuda iki ayrı soğuk açılış 300 kredi/44 TP ve tek mod/maç kaydı; 0 hata. İki bağımsız denetim yalnız mağlubiyet PASS.
+- Ham SHA-256 `feeb5cee8af52e73a1e4429a0b4a6d7c128d7cb49aa1a1720da3e7542e83eb31` ve `17cc3e128abc3e92587de41c19e6c4a21a022323a234bc6574c5c325aad0e919`. Sahip erişimli 619405 B kanıt ZIP SHA-256 `993398e77a629841a7a109f35fa23745558695f5ce061c7541ee797ec55efb87`, CRC/ekranlar doğrulandı. Doğal kilit önkoşul ilerleyişi, zafer, Aşama 3 haftalık ödül, Android ve çevrim içi açık. Kaynak/entegrasyon/yayın değişmedi.
+
 ### 13 Aralık 2026 · Dot P0 / Kupa Savaşı 740 · QA, oyun yaması değil
 
 - Taban `57ac2d82ec2647957aeb4e80477fa2936ea7de0c`; istemci SHA-256 `bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b`. Ajan 4 görevi, 740×360 yerel Chromium, sıfır kupalı yeni misafir; yalnız eğitim bayrağı. Gerçek Arena/deste/Savaşa Başla tıklamasından normal zaman aşımı. 9,969 sn ekran “Rakip bulundu” ve ağ bağlantısı yok; asıl maç 14,076 sn yerel BOT · THERYN. Ekran metni yanlış izlenim bırakıyor; insan eşleşmesi değil. Yama yok.
