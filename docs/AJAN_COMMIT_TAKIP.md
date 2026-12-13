@@ -1460,3 +1460,5 @@ a4576bc — RC1.3 geçiş, durdurma ve geri dönüş planı sunucu/rc1/RC13-GECI
 
 ### Astra · 13.12.2026 · astra/rc14b-render (7aa5e9c)
 - Ortak resize/Canvas, atlas örnekleme ve hareket zamanlaması incelemesi Astra’da. Ayrı yama tarifi, nihai birleştirme ChatGPT. Fiziksel test RED.
+- Astra adayları GitHub readback astra/rc14b-render fda8867 (resize), f779264 (aynı tick yürüyüş), e928adc (GL bant tamponu + test). ChatGPT için qa/astra-render/patch.py girdi.html yeni.html, geri dönüş orijinal HTML. Ortak dosyalara uygulanmadı.
+- R1 kontrollü Chromium savaş, depodaki 8edc9f61 (326 birleşik 3becfe97 değil). 740/800×360 DPR2 resize merkez alfa 0→255. 800, 3 koridor iki takım, takip edilen Ayaz 36 tekrar çizimde poz farkı 18→0, HP/isabet izi aynı. 16 GL flush gereksiz genişlik ataması 1→0. Android FPS, tam geçişler, renk/temas/saldırı, 326 çapa doğrulaması ve P2 regresyonu açık. Yayın RED.
