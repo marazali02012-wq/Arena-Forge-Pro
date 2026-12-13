@@ -2,7 +2,7 @@
 // Build a separate QA client. Never use production URLs as fallback.
 const fs=require('node:fs'),{createHash}=require('node:crypto'),{patch}=require('./client.cjs');
 function assertPackage(html){
- if(createHash('sha256').update(html).digest('hex')!=='4ec104aea13cd1e57f8cf4c000ba8c603ec1ba2229614176c1503f07f3cea7cf')throw Error('wrong RC1 input');
+ if(createHash('sha256').update(html).digest('hex')!=='bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b')throw Error('wrong RC1 input');
 }
 function build(html,{AFP_STAGE_REF:ref,AFP_STAGE_RENDER:host,AFP_STAGE_PUBLISHABLE:key}){
  if(!/^[a-z0-9]{20}$/.test(ref)||ref==='lvjivtnnclaotayncavj'||
