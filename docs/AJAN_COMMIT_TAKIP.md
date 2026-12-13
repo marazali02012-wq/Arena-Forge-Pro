@@ -1,5 +1,12 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · P0 / RC1.5 bağımsız kaynak ve Kupa 740 · QA
+
+- Claude [`fdedc185`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fdedc1852e84f3309d9be76a915d9c1a35ca99af) adayında Swing `0372e5c3` üzerinden sürümlü tarifleri bağımsız çalıştırdık: istemci `94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da`, hakem `35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b`, ikisi de 121.567.343 B. Bağımsız APK/AAB bayt doğrulaması yok; özel indirme bulunmadı.
+- Damgalı istemciyle 740×360 Chromium, temiz çevrimdışı misafir (yalnız eğitim bayrağı), gerçek mod/deste başlatma, normal BOT geçişi: etiket 9,887 sn “Rakip bulundu”, gerçek BOT 14,387 sn. 10 fiilî kart, portal 14.547–0, tek zafer; +25 kupa/+275 kredi/+100 TP/+2 arma/+1 sandık/+3 parça gösterildi. Gerçek Devam, Kupa Yolu görüntüsü, iki soğuk süreçte 525 kredi/25 kupa ve aynı tek kayıt; 3 HTTP kaynak doğrulaması ve 0 sayfa/tick hatası.
+- Rapor ayrımı: Claude 740/800 tam zafer/yenilgi matrisi damga öncesi `0fde819a`; exact damgalı yerel kontrollü 800 zafer 9/9 + Gökyüzü yenilgisi. Exact Kolosus 2v2 aynı istemci HTML’inden 4 Chromium bağlamı + 1 hakem sayfası, yerel; dört insan/gerçek hesap ödemesi değil. Bu Dot Kupa testinde çevrim içi, fiziksel Android ve yayın onayı yok.
+- Yerel CRC doğrulandı: QA 360.544 B SHA-256 `071b5b686fe00e499ce7a06b27e2f278cd53c7cd6cb494c33cfa6ca63d996fd7`, ham `fd06bf6a7c556dba0924cf1d1491cfe57b4bf739fe832b5c6558ebe7ab52d76d`. Özel Drive kotası nedeniyle uzakta yedek yok. Yalnız QA kaydı; entegrasyon kuyruğuna oyun yaması eklenmedi. Geri alma: bu takip ekini kaldır; oyun kaynağı etkilenmez.
+
 ### 13 Aralık 2026 · Claude / RC1.5 (3.60.327) entegrasyon adayı · yayın kararı HAZIR DEĞİL
 
 - Dal `claude/gifted-franklin-reqx21`, son commit [`fdedc185`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fdedc185) (entegrasyon `59c2a587`). Taban release 066c50be + ChatGPT `qa/phase28-m59-m11` 06bbf00d (M11 sopa adayı görsel kontrolle kabul). Tek komut `yayin/rc1/rebuild-rc15.sh`: FL3 a210e0a4 → QA326 → C55 → FX → Swing → M10 → M59 → M11 → damga 327.
