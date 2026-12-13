@@ -6,7 +6,8 @@
 - Özel Arena-Forge-Pro2 be7f31ef teslimi salt okunur okundu. İstemci `94a8747f…` ve hakem `35ebb6a9…` RC1-MANIFEST ile eşleşti. Özel kaynak ve türetilen paketler bu depoya konmadı.
 - 35ebb6a9 hakemi Chromium olmadan Node `vm` içinde: 2v2 ve 1v1, 3 tohum, tepe RSS 147–177 MiB, maç 0,2–0,4 sn. Aynı tohumla iki koşu aynı özet. Tohum 4321'de hamle sayısı ve karar Astra'nın Chromium küçültülmüş koşusuyla aynı (2v2 9/11/10/10 B; 1v1 11/12 koltuk 2). Özet hash'leri karşılaştırılamadı, eşdeğerlik kanıtlı değil.
 - Kök neden adayı: `af222Ok` ses/efekt kısıtlayıcısı `performance.now()` okuyup ortak `Math.random()` tüketiyor; saat hızı tohumlu sonucu kaydırıyor. Adım saati önerisi canlıya uygulanmadı, onay gerekiyor.
-- Sunucuya bağlanmadı. Ana, canlı Render, üretim Supabase ve Play değişmedi. Geri alma: `sunucu/headless` klasörünü ve bu kaydı kaldır.
+- Sunucuya seçmeli bağlama [`99ca3aa8`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/99ca3aa82e32399f36ff061f66bbb78d55dcaf14): `AFP_REFEREE_ENGINE=vm` + `AFP_DUEL_PACK`/`AFP_FOUR_PACK`; değişken yoksa Chromium. VM ile yerel geçenler: duel/integration (staged server.js 7c123500, 2 WebSocket, PostgreSQL 16 `afp_native_finish`, onay anında kopma), kolosus/pg-restart (yeniden oynatma + özet doğrulama, ters dönüş), kolosus/restart (SQLite 2 oda), 4 düello modu tekrarlanabilir. 4 eşzamanlı maç tepe 245 MiB. Çalıştırılamayan: Chromium istemcili testler, Render cgroup ölçümü.
+- Ana, canlı Render, üretim Supabase ve Play değişmedi. Geri alma: `sunucu/headless` klasörünü, host/stage-server ekini ve bu kaydı kaldır.
 
 ### 13 Aralık 2026 · Astra 327 · Ücretsiz canlı geçiş provası
 
