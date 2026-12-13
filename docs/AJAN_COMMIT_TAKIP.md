@@ -1,5 +1,9 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · Dot / birleşik Kolosus PostgreSQL maç kurtarma · QA
+
+- [`75abe8ef`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/75abe8efb33f88c1d8b5099a55e466ae7825600f), `dot/phase28-rc15-independent-audit`, `qa/dot-rc15-independent-audit/KOLOSUS-PG-YENIDEN-BASLATMA.md`; birleşik kaynak [`75541780`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/755417805d7c02c1cfac647c1af8e23d91c5fae1), exact 35ebb6a9… hakem ve VM/RNG2 pack 88a04e19…. Geçici gerçek PostgreSQL 17.12 ve dört yerel WebSocket, sentetik hesaplar ve üç ayrı hakem süreci. İlk süreç 5,1 oyun saniyesi/seq56 ve dört kart onayı ile durdu; ikinci süreçte dört koltuk ters sırada aynı odaya döndü, kayıtlı sıra 1/1/1/1 korundu. 28,7 oyun saniyesinde dört istemcide B, DB'de aynı B tek kayıt/dört sıralı koltuk/sıfır açık günlük; üçüncü başlangıç sonucu çoğaltmadı. Oyun, paket, canlı ve Play değişmedi; yeni Drive paketi yok. 1v1 sıralama kupası ve Render/Android ayrı.
+
 ### 13 Aralık 2026 · Claude / çoklu maç entegrasyonu · ADAYA ENTEGRE EDİLDİ
 
 - 20.40 UTC [`34cdd815`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/34cdd815ec510a3fae013d4eca7ae6cb4a588e18) ve 20.52 UTC [`75541780`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/755417805d7c02c1cfac647c1af8e23d91c5fae1), `claude/gifted-franklin-reqx21`. Duet `38041e35` artık bu adayın geçmişinde: maç başına 1v1 günlük satırı, kapasite dolunca bekleme ve 2v2 PostgreSQL motor kimliği. Dosyalar: `sunucu/duel/{host,journal,recovery.test}.cjs`, `journal.sql`, `sunucu/kolosus/{gateway,pg327,queue}.cjs` ve SQL/testler, `stage-server.cjs`, `yayin/rc1/RC15-NIHAI-PAKET.md`. Önceki Dot kayıtlarındaki “birleşmedi” tespiti eski `11d9145b` başına aitti.
