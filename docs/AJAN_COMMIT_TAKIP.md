@@ -1457,3 +1457,6 @@ a4576bc — RC1.3 geçiş, durdurma ve geri dönüş planı sunucu/rc1/RC13-GECI
 - Bir gerçek kart; 42 sn, 39.819 portal hasarıyla tek doğal mağlubiyet. +40 kredi/+35 TP, kupa ve Kule Mührü yok, kat 1/en iyi kat 0 kaldı. Görünür +1 sandık, `afguide-` kimliği, rehber listesi ve sayaçlarıyla rehber ödülü olarak ayrıldı. **Moda Dön** gerçek tıklamayla Doruk ekranına döndü; Kat 1 ve 1 mağlubiyet görsel olarak okundu. İki ayrı Chromium açılışında 290 kredi, önceki rehber sandığı ve tek sonuç korundu; oyun/sayfa hatası 0.
 - İlk deneme doğal sonuca ulaştı ancak QA yazdırıcısında Sancak alanı okununca durdu; ilk koşu tam kabul sayılmadı. İkinci koşuda yalnız test yazdırıcısı düzeltildi. Oyuna/yayın dalına/canlıya/Play’e dokunulmadı. Fiziksel Android veya çevrim içi maç değil.
 - Özel kanıt ZIP: 1.601.379 bayt, SHA-256 `2a9d5d17afe31b4c17e04d51331863d0db58c56c2b478201bf256234239cb2c0`. CRC ve Drive sahip erişimi doğrulandı.
+
+### Astra · 13.12.2026 · astra/rc14b-render (7aa5e9c)
+- Ortak resize/Canvas, atlas örnekleme ve hareket zamanlaması incelemesi Astra’da. Ayrı yama tarifi, nihai birleştirme ChatGPT. Fiziksel test RED.
