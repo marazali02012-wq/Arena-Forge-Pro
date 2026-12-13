@@ -1,5 +1,14 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Claude / 59 minyon toplu görsel onarım · kaynak yaması, APK yok
+
+- Giriş HTML `11ca4706e78cfb16b174e9d7e84229922678351834e0723ea34e698a4e2d76ad` (ChatGPT M10). Çıkış HTML **`8b4465add249cdb6dd7f98554e9d1491fbb6fce31636f64c5de0bdbe307603b1`**. Son commit [`836f3d02`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/836f3d02b037a259df16cacf21c6d607ed940453), dal `claude/gifted-franklin-reqx21`, `qa/m59-sweep/` (devralma: `DEVIR_ASTRA.md`).
+- Düzeltilen 6 minyon: M21, M34, M40 silah kırılması (`weightsAt` rijit silah, rig bazında); M07 atlas netliği (aynı boyut, kenar kontrastı ×1,32); M29 ve M58 yürüyüş renk sıçraması (soluk yürüyüş atlası idle tonuna eşlendi).
+- Deterministik 59 minyon regresyonu 740 ve 800 piksel: yalnız bu 6 minyon değişti; mekanik fark 0, sayfa hatası 0. Astra'nın C55, FX ve Swing işi ile ChatGPT'nin M10 kılıcı korundu.
+- Açık: M11 ve M13 silah deformasyonu (rijitlik daha kötü sonuç verdi, geri alındı; rig verisi gerekiyor); M07 için özgün tasarımın yüksek çözünürlüklü seti yok.
+- Drive özel klasör [Arena_M59_Gorsel_Onarim_8b4465ad](https://drive.google.com/drive/folders/1JrG6QIxUYuMbLY0SCIL4b1nhY88rm0aT): betik paketi (SHA doğrulandı) ve 5 GIF yüklendi. Tam ZIP (`87f3ebc1…`, 14×6,5 MB) yalnız part00–04 yüklendi; Drive kotası doldu, M29 GIF ve part05–13 yüklenmedi. Kaynak FL3 ve betik zincirinden bayt bayt yeniden üretilebilir.
+- Savaş motoru, hasar, ekonomi, hesap, online, modlar, canlı ve Play değişmedi. APK üretilmedi; entegrasyon ve imza Astra'da.
+
 ### 13 Aralık 2026 · P0 / Swing Hikâye Seferi 800 · QA
 
 - APK içi HTML `0372e5c31ea098215d5a94f1963cf17b1b5b2959a478cc018cef35391796c361`, 800×360 yerel Chromium. Aşama1 doğal mağlubiyet 42,37 oyun sn/1 kart, +40 kredi/+35 TP ve ayrı rehber sandığı. Gerçek Tekrar Dene aynı aşamayı açtı, önceki tek makbuz korunuyor.
