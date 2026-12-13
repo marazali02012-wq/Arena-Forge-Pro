@@ -1732,3 +1732,9 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 
 - **Yayın engeli / özellik eksikliği:** Resmî `066c50be` ve incelenen QA tabanı `3551ea5` üzerindeki `sunucu/kolosus/result.sql` aynı blobu kullanıyor (`3ff3ddc58af45dc5bcc1c6bf17b3c881b51e26f8`). Dört kişilik sonucu `ranked=false` olarak kaydeder ve maç/oyuncu satırları ekler. Bu akışta para, kupa veya takım ödülü yazımı yok. FL3 istemcisinde de ödül bastırılır; mevcut yapılandırma bir ödül yolu açmaz.
 - **İzole sonuç testi:** Resmî `receipt.cjs` blobu `d9b571b6463a5dbf8f17a8ebe60358aa62091955` Node/bellek içi SQLite ile yalnız B zaferi için tek yerel maç kaydı ve `afp_four_result` çağrı taslağı üretti. Yerel sahte alıcı bilinçli olarak kabul etmedi (bekleyen 1, iletilen 0). Gerçek ödeme veya gerçek DB testi değildir. Oyun mekaniği, ödeme miktarları ve yayın dalı değişmedi.
+
+### FL3 bağımsız QA — Doruk 800 mağlubiyet, tekrar ve zafer
+
+- **QA / oyun yaması değil:** FL3 HTML SHA-256 `a210e0a485a74e3f230c08a88f881e245df6d1a1797c2dc165330862dc6ef4b4`, izole Chromium 800×360, temiz sentetik misafir, varsayılan deste. Üç sunulan kaynak bağımsız hash kontrolünden geçti; tarayıcı hatası 0.
+- **PASS:** Doruk 1. kat doğal mağlubiyet 40 sn / 1 kart (+40 kredi/+35 TP). Gerçek **TEKRAR DENE** düğmesi aynı katı açtı. Doğal zafer 43 sn / 10 kart (rakip portal 0, kendi portal 39.819; +244 kredi/+100 TP, 0 kupa, 1 Kule Mührü, bir zafer sandığı). Krediler 250→290→534; rehber sandığı ayrı. İki farklı sonuç kaydı, 1 zafer/1 mağlubiyet. Gerçek **DEVAM** 2. katı açtı; iki soğuk açılışta mühürlü kayıt ve ödüller değişmedi. Bu 5. kat veya fiziksel cihaz kabulü değildir.
+- Özel Drive ZIP kanıtı 316760 B SHA-256 `5909e59bb19a6aab39e6f1741a5bd911729caded052f1e38d640a19df1996936`; ham SHA-256 `4267d29a4141b56604bc2a8aa9fc07b4c3648bcb5254859d928106537333478e`. Resmî dal, Play ve canlı servis değişmedi.
