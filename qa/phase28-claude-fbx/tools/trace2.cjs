@@ -1,0 +1,17 @@
+'use strict';
+const fs=require('node:fs'),{createServer}=require('node:http'),{chromium}=require('playwright');
+const [file,type]=process.argv.slice(2);
+const marker='})();\n\n\n\n</script>\n<script id="v246HeroicHomeLayout">';
+(async()=>{let s=fs.readFileSync(file,'utf8').replace(marker,fs.readFileSync(__dirname+'/footlab.js','utf8')+marker);
+ s=s.replace('const software=/swiftshader|','const software=/__qa_never__|');
+ const server=createServer((q,r)=>{r.setHeader('Content-Type','text/html; charset=utf-8');r.end(s);});await new Promise(r=>server.listen(0,'127.0.0.1',r));
+ const b=await chromium.launch({args:['--no-sandbox','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
+ try{const p=await b.newPage({viewport:{width:800,height:360}});await p.addInitScript(()=>{localStorage.setItem('afpFtueOffV1','1');});await p.route(/https?:\/\/(?!127\.0\.0\.1)/,r=>r.abort());
+  await p.goto('http://127.0.0.1:'+server.address().port+'/',{waitUntil:'domcontentloaded',timeout:120000});await p.waitForFunction(()=>window.afp309BootReady&&window.footLab,null,{timeout:120000});
+  const btn=p.locator('button[data-act="guest"]').first();await btn.click();await btn.waitFor({state:'hidden'});
+  const r=await p.evaluate(t=>{const tr=[];const n={af37_ates_elementali:'06',af37_buz_elementali:'07',af37_tas_devi:'15',af37_iskelet_savasci:'13'}[t];window['__A'+n+'Audit']=new WeakMap();
+   const orig=window.footLab.sole;let k=0;
+   window.__ftHook=(u,m)=>{const a=window['__A'+n+'Audit'].get(u);if(k++%20===0)tr.push([+u.x.toFixed(4),+(u.animMove||0).toFixed(2),a?a.key+':'+a.frame:null,u.hp|0,u._afEng?1:0,(u.stunUntil||0)>0?1:0,m&&+m.px.toFixed(1)]);};
+   const res=footLab.run(t,'ally',600,1,true);window.__ftHook=null;return {tr,frames:res.frames,samples:res.samples,v:res.speedPxPerF};},type);
+  console.log(JSON.stringify(r));
+ }finally{await b.close();server.close();}})().catch(e=>{console.error(e);process.exitCode=1});

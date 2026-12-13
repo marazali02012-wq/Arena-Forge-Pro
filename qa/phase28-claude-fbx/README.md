@@ -57,3 +57,28 @@ FL1 türleri τ=120 ms ile korunur (kilit %28–56). Kalabalık 740/800 ve doğa
 - Dokuz mod 800 + 740 düşük: 18/18 zafer, hata 0; ödül farkları RC1.4 kanıtıyla 9/9 aynı.
 - 60 sn kalabalık 740: çizilen 29,43 FPS (taban 29,45), çizim p50 12,5 ms, heap ≤301 MB, RSS ≤1,47 GB (taban 1,54), hata 0.
 - 4 ardışık maç: heap 93 MB sabit, DOM/dinleyici sabit.
+
+## Tur 4 — A06/A07/A15 kalibrasyonu, ölçüm düzeneği düzeltmesi, saldırı denetimi (taban `a210e0a4`, 3551ea5)
+Oyun koduna yeni yama YOK; bu turda kabul edilebilir ölçülü iyileştirme bulunmadı.
+
+### Düzenek kök nedeni ve düzeltmesi (FACT CHECK)
+- Bu ortamda oyun 30 FPS sınırında (`LOW_POWER_DEVICE`/kare sınırı): `tick()` her iki çağrıdan birinde ilerlemeden döner. Eski `footlab` her çağrıda çiziyordu → rig yolundaki atlaslarda (A06/A07/A13/A14/A15) her ikinci karede `moving=false` → `idle` karesi. Gerçek oyunda tick ilerlemezse çizim de yok: doğal döngüde (`tools/natural.cjs`) beş türde yürürken `walk` anahtarı %97–100 (GL ve 2D, 3becfe97 ve a210e0a4).
+- Düzeltme: yalnız `elapsed` ilerlediğinde çiz + sentetik saatte `lastPresentedFrame` sıfırlama. Sonrasında yürüyüş anahtarı %91–93.
+- `AFNewMinions` yolu (FL1/FL2 ölçümleri) Astra aa5259e tekrar-çizim düzeltmesi sayesinde etkilenmedi.
+
+### FL3 doğru ölçümle yeniden (önce b4ef73a9 → sonra a210e0a4, 800, GL, 700 adım)
+| Tür | kare kilidi | medyan kayma | net kayma |
+|---|---|---|---|
+| A05 Koçbaşı | %0 → %68 | 0,83 → 0 | 0,76 → −0,57 |
+| A13 İskelet Savaşçı | %5 → %10 | 0,94 → 0,94 | 0,79 → 0,70 |
+| A14 İskelet Kalkanlı | %1 → %0 | 1,03 → 1,03 | 0,78 → 0,68 (pencere 0,54 → 0,29) |
+Önceki raporda A13 "net 0,49 → 0,14" bozuk düzenekten geliyordu; düzeltildi. A05 kazancı doğrulandı; A13/A14 kazancı küçük ama zararsız (değişiklik geri alınmadı).
+
+### A06/A07/A15
+E ızgarası 0,4–1,5 (eski düzenek) sonuçsuz; düzeltilmiş düzenekte 4 karelik yürüyüşte ayak konumları simetrik açılıp kapanıyor (ör. Ateş arka −0,17→−0,22, ön 0,10→0,18), zemine göre ilerleyen basan ayak yok → kilit tablosu türetilemez, kalibrasyon ölçülebilir kazanç vermiyor. Değiştirilmedi (kural: yalnız ölçülebilir iyileştirme).
+
+### 59 tür saldırı–isabet denetimi (`tools/atkaudit.cjs`, 800, GL, iki taraflı düello)
+434 isabetin 422'sinde son 20 karede saldırı pozu var. 12 istisna: 1 sn aralıklı periyodik hasar (Gece Yırtıcısı, Saat Efendisi, Lav Golemi) ve A05 özel iniş (yetenek fazı aktif; A atlas çizicisi erken döndüğü için düzenek durumu göremez). Gerçek animasyon–isabet uyumsuzluğu kanıtlanmadı; değişiklik yok. Sayfa hatası 0.
+
+### KinemIQ
+Veri (`fbx59-tam-kapsam/m01-source-motion.json`, CC0, 18 eklem: bekleme/yürüyüş/kılıç/darbe) var; güncel adayda kullanılmıyor (M01 aktarımı ayrı test adayında kaldı). Rig'ler GL'de zaten IK/ayak kilidi kullanıyor; aktarım ölçülebilir kazanç kanıtı olmadan bu turda yapılmadı.

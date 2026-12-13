@@ -13,6 +13,7 @@ window.footLab=(()=>{
   return {cl:cl.map(c=>(bx+c)/sc),ground:y0,yBottom:(by+ymax)/sc,body:x0,px};
  }
  function run(type,team='ally',steps=300,lane=1,gl=false){
+  for(const n of ['06','07','13','14','15'])window['__A'+n+'Audit']=window['__A'+n+'Audit']||new WeakMap();let akW=0,akN=0;
   stop();window.__AF321_FORCE_2D=!gl;window.__AFPOnlineContext=null;window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;
   try{startGame('arena');}finally{window.__afVsPass=false;window.__AFPQueueFallbackBypass=false;}stop();
   units=[];try{af323Shots=[];af323Resolved=[];af285ResetBattleEffects();}catch(_){}
@@ -20,9 +21,9 @@ window.footLab=(()=>{
   const u={uid:9001,team,lane,x:team==='ally'?.12:.88,hp:s.hp*50,maxHp:s.hp*50,atk:0,power:s.power,speed:dir*s.speed,mass:s.mass,cd:9,attackPeriod:s.period,phase:0,heroType:type,level:s.level,isRoster:true,isHero:false,facingDir:dir,dots:{},spawnedAt:elapsed};
   units.push(u);try{af264Start(u)}catch(_){}
   if(gl){try{if(!AF321.hasGL()&&AF321.glInit)AF321.glInit();if(AF321.hasGL())af321Mode='gl';}catch(e){window.__glErr=String(e)}}else af321Mode='2d';
-  let ts=performance.now();last=ts;const rows=[];
+  let ts=performance.now();last=ts;try{lastPresentedFrame=ts-1000;}catch(_){}const rows=[];
   for(let k=0;k<steps;k++){
-   ts+=1000/60;{const d0=draw;draw=function(){};try{tick(ts);}finally{draw=d0;}}stop();units=units.filter(v=>v===u);if(!playing||u.hp<=0)break;
+   ts+=1000/60;const el0=elapsed;{const d0=draw;draw=function(){};try{tick(ts);}finally{draw=d0;}}stop();units=units.filter(v=>v===u);if(!playing||u.hp<=0)break;if(elapsed===el0){window.__flSkip=(window.__flSkip||0)+1;continue;} /* QA: only draw when the simulation advanced (30 fps cap) */
    ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,ctx.canvas.width,ctx.canvas.height);ctx.restore();
    try{if(gl&&typeof AF321!=='undefined')AF321.begin();drawHero(u);if(gl&&typeof AF321!=='undefined')af321Flush();}catch(e){rows.push({err:String(e)});break;}
    const mo2=window.__afnQA&&__afnQA.motion.get(u);const drawnX=laneX(u.x)+(u.facingDir||1)*((mo2&&Number.isFinite(mo2.flO))?mo2.flO:0);const m=sole(u);if(m)m.drawnX=drawnX;if(window.__ftHook)window.__ftHook(u,m);const mo=window.__afnQA&&__afnQA.motion.get(u);if(m)rows.push({k,x:u.x,move:u.animMove||0,walk:mo?+(+mo.walk).toFixed(3):null,...m});if(window.__trace)window.__trace.push([k,+u.x.toFixed(4),mo?+(+mo.walk).toFixed(3):null,u.animMove,u._afCrowdWantsMove,u.facingDir]);
@@ -60,7 +61,7 @@ window.footLab=(()=>{
   sd.sort((a,b)=>a-b);hover.sort((a,b)=>a-b);const med=v=>v.length?v[Math.floor(v.length/2)]:null;
   // fraction of matched sole samples that are locked (|ratio|<.25)
   const lockFrac=sd.length?sd.filter(r=>Math.abs(r)<.25).length/sd.length:null;
-  return {jerkMax,jerk95,winLock:winLock!=null?+winLock.toFixed(2):null,winLock25:winLock25!=null?+winLock25.toFixed(2):null,netDrift:netDrift!=null?+netDrift.toFixed(3):null,tracks:good.length,glErr:window.__glErr,hasGL:(()=>{try{return AF321.hasGL()}catch(_){return 'x'}})(),mode:af321Mode,type,team,frames:rows.length,samples:sd.length,ratioMed:med(sd)!=null?+med(sd).toFixed(3):null,lockFrac:lockFrac!=null?+lockFrac.toFixed(2):null,p25:sd.length?+sd[Math.floor(sd.length*.25)].toFixed(2):null,p75:sd.length?+sd[Math.floor(sd.length*.75)].toFixed(2):null,hoverMed:med(hover)!=null?+med(hover).toFixed(1):null,px:rows[0]&&+rows[0].px.toFixed(1),speedPxPerF:rows.length>2?+((rows[rows.length-1].body-rows[0].body)/(rows.length-1)).toFixed(2):null,err:rows.find(r=>r.err)?.err};
+  return {walkKeyRatio:akN?+(akW/akN).toFixed(3):null,jerkMax,jerk95,winLock:winLock!=null?+winLock.toFixed(2):null,winLock25:winLock25!=null?+winLock25.toFixed(2):null,netDrift:netDrift!=null?+netDrift.toFixed(3):null,tracks:good.length,glErr:window.__glErr,hasGL:(()=>{try{return AF321.hasGL()}catch(_){return 'x'}})(),mode:af321Mode,type,team,frames:rows.length,samples:sd.length,ratioMed:med(sd)!=null?+med(sd).toFixed(3):null,lockFrac:lockFrac!=null?+lockFrac.toFixed(2):null,p25:sd.length?+sd[Math.floor(sd.length*.25)].toFixed(2):null,p75:sd.length?+sd[Math.floor(sd.length*.75)].toFixed(2):null,hoverMed:med(hover)!=null?+med(hover).toFixed(1):null,px:rows[0]&&+rows[0].px.toFixed(1),speedPxPerF:rows.length>2?+((rows[rows.length-1].body-rows[0].body)/(rows.length-1)).toFixed(2):null,err:rows.find(r=>r.err)?.err};
  }
  return {run,sole};
 })();
@@ -86,14 +87,16 @@ window.footDuel=(type,frames=150)=>{
  const stop=()=>{if(af316Raf)cancelAnimationFrame(af316Raf)};stop();window.__AFPOnlineContext=null;window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;
  try{startGame('arena');}finally{window.__afVsPass=false;window.__AFPQueueFallbackBypass=false;}stop();units=[];
  const mk=(team,x)=>{const s=heroStats(type),dir=team==='ally'?1:-1;const u={uid:team==='ally'?9101:9102,team,lane:1,x,hp:s.hp*20,maxHp:s.hp*20,atk:s.atk,power:s.power,speed:dir*s.speed,mass:s.mass,cd:.4,attackPeriod:s.period,phase:0,heroType:type,level:s.level,isRoster:true,isHero:false,facingDir:dir,dots:{},spawnedAt:elapsed};units.push(u);try{af264Start(u)}catch(_){}return u;};
- const A=mk('ally',.44),B=mk('enemy',.56);let ts=performance.now();last=ts;const log=[];let hp0=B.hp;
- for(let k=0;k<frames;k++){ts+=1000/60;tick(ts);stop();
+ const A=mk('ally',.44),B=mk('enemy',.56);let ts=performance.now();last=ts;try{lastPresentedFrame=ts-1000;}catch(_){}const log=[];let hp0=B.hp;
+ for(let k=0;k<frames;k++){ts+=1000/60;const el0=elapsed;{const d0=draw;draw=function(){};try{tick(ts);}finally{draw=d0;}}stop();if(elapsed===el0)continue;
   ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,ctx.canvas.width,ctx.canvas.height);ctx.restore();
   try{drawHero(A);}catch(e){log.push({err:String(e)});break;}
   const mo=window.__afnQA&&__afnQA.motion.get(A);const au=window.__A11Audit?.get?.(A)||window.__A13Audit?.get?.(A);
   const hit=B.hp<hp0;hp0=B.hp;
   let img=null;if(window.__duelImg){const cv=ctx.canvas,sc=cv.width/cv.clientWidth,x0=laneX(A.x),y0=laneY(A.lane,x0),px=(A._vis&&A._vis.px)||H*.12;const c=document.createElement('canvas');c.width=Math.round(px*2*sc);c.height=Math.round(px*1.5*sc);const g=c.getContext('2d');g.fillStyle=hit?'#fdd':'#fff';g.fillRect(0,0,c.width,c.height);g.drawImage(cv,(x0-px*.6)*sc,(y0-px*1.3)*sc,c.width,c.height,0,0,c.width,c.height);img=c.toDataURL();}
-  log.push({k,t:+elapsed.toFixed(3),hit,eng:!!A._afEng,wind:A._af290WindEnd>elapsed,st:mo&&mo.qaS,fr:mo&&mo.qaF,a11:au?au.key+':'+au.frame:null,img});
+  let aud=null;for(const n of ['06','07','11','13','14','15']){const m2=window['__A'+n+'Audit'];const q=m2&&m2.get&&m2.get(A);if(q)aud=q.key+':'+q.frame;}
+  const rig=A._af321?{tau:A._af321.tau,wA:+(A._af321.wA||0).toFixed(2)}:null;
+  log.push({dot:hit?Object.keys(B.dots||{}).filter(k=>B.dots[k]&&(B.dots[k].until||B.dots[k].t||B.dots[k].left||1)).join(',')+'|'+Object.keys(B).filter(k=>/burn|bleed|poison|dot|Burn|Bleed|Poison/.test(k)&&B[k]).join(','):null,k,t:+elapsed.toFixed(3),hit,hurtB:B.hp<hp0,eng:!!A._afEng,wind:A._af290WindEnd>elapsed,st:mo&&mo.qaS,fr:mo&&mo.qaF,aud,rig,sp:A._af285S|0,img});
  }
  return log;
 };

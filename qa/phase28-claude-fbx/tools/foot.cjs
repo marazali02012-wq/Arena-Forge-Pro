@@ -11,7 +11,7 @@ const lab=fs.readFileSync(__dirname+'/footlab.js','utf8');
  const b=await chromium.launch({args:process.env.GL?['--no-sandbox','--disable-dev-shm-usage','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']:['--no-sandbox','--disable-dev-shm-usage','--disable-webgl','--disable-gpu']});
  try{
   const p=await b.newPage({viewport:{width:+vw,height:360}}),err=[];p.on('pageerror',e=>err.push(String(e).slice(0,200)));
-  await p.addInitScript((GLFLAG)=>{localStorage.setItem('afpFtueOffV1','1');window.__gl=GLFLAG;localStorage.setItem('arenaForgeProSettingsV274',JSON.stringify({lowGraphics:false,sound:false,music:false}));},!!process.env.GL);
+  await p.addInitScript(([GLFLAG,STEPS])=>{localStorage.setItem('afpFtueOffV1','1');window.__gl=GLFLAG;window.__steps=STEPS;localStorage.setItem('arenaForgeProSettingsV274',JSON.stringify({lowGraphics:false,sound:false,music:false}));},[!!process.env.GL,+(process.env.STEPS||300)]);
   await p.route(/https?:\/\/(?!127\.0\.0\.1)/,r=>r.abort());
   await p.goto('http://127.0.0.1:'+server.address().port+'/',{waitUntil:'domcontentloaded',timeout:120000});
   await p.waitForFunction(()=>window.afp309BootReady&&window.footLab,null,{timeout:120000});
@@ -22,7 +22,7 @@ const lab=fs.readFileSync(__dirname+'/footlab.js','utf8');
    // preload atlases then warm one run
    await p.evaluate(t=>{try{window.AFNewMinions&&AFNewMinions.preload&&AFNewMinions.preload(t,true)}catch(_){}},t);await p.waitForTimeout(600);
    await p.evaluate(t=>footLab.run(t,'ally',40,1,!!window.__gl),t);await p.waitForTimeout(400);
-   const r=await p.evaluate(t=>footLab.run(t,'ally',300,1,!!window.__gl),t);res.push(r);console.log(JSON.stringify(r));
+   const r=await p.evaluate(t=>footLab.run(t,'ally',+(window.__steps||300),1,!!window.__gl),t);res.push(r);console.log(JSON.stringify(r));
   }
   fs.writeFileSync(out,JSON.stringify({err,res},null,1));
  }finally{await b.close();server.close();}
