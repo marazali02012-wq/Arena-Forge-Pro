@@ -17,14 +17,18 @@ function extract(html){
  }
  return out;
 }
-function load(htmlPath,{nativePath,shims='',seed=1}={}){
- const html=fs.readFileSync(htmlPath,'utf8');
- const scripts=extract(html);
+function load(htmlPath,{nativePath,shims='',seed=1,html:given}={}){
+ // A packed bundle (pack.cjs) carries the scripts already; the 121 MB HTML is never loaded.
+ const bundle=/\.engine\.json$/.test(htmlPath)&&!given?JSON.parse(fs.readFileSync(htmlPath,'utf8')):null;
+ const html=bundle?'':given??fs.readFileSync(htmlPath,'utf8');
+ const scripts=bundle?bundle.scripts:extract(html);
  const native=fs.readFileSync(nativePath??path.join(__dirname,'../kolosus/native.js'),'utf8');
+ // A built referee (sunucu/duel, 35ebb6a9) already carries afpFourSeat; then only the shims go in.
+ const built=scripts.some(c=>/window\.afp(FourSeat|Duel)=function\(/.test(c));
  let inserted=0;
  for(let i=0;i<scripts.length;i++){
   const at=scripts[i].indexOf(ANCHOR);
-  if(at>=0){scripts[i]=scripts[i].slice(0,at)+shims+'\n'+native+'\n'+scripts[i].slice(at);inserted++}
+  if(at>=0){scripts[i]=scripts[i].slice(0,at)+shims+'\n'+(built?'':native)+'\n'+scripts[i].slice(at);inserted++}
  }
  if(inserted!==1)throw Error('anchor count '+inserted);
  const win=createEnvironment();
@@ -42,7 +46,7 @@ function load(htmlPath,{nativePath,shims='',seed=1}={}){
   if(!due.length)break;
   for(const [id,t] of due){win.__timers.list.delete(id);try{typeof t.f==='function'&&t.f(...t.a)}catch(e){errors.push({timer:id,msg:String(e.message).slice(0,200)})}}
  }
- return {win,ctx,errors,scriptCount:scripts.length};
+ return {win,ctx,errors,scriptCount:scripts.length,built};
 }
 module.exports={load,extract};
 if(require.main===module){
