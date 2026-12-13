@@ -3,6 +3,7 @@
 ### 13 Aralık 2026 · RC1.5 stok Doruk 800 · QA
 
 - [Dot `1f0511d7`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/1f0511d79ec239c29f07ebc3f58df5da816d354a), `dot/phase28-rc15-independent-audit`, `qa/dot-rc15-independent-audit/DORUK-800.md`. Stok SHA 94a8747f: doğal Kat 1 kayıp → gerçek tekrar → zafer → 2 süreç açılışı. 534 kredi, 1 mühür, 2 maç kaydı, Kat 2; çift ödeme yok. Yerel CRC/SHA kanıtı; Drive yüklemesi yok; QA, oyun yaması veya Android kabulü değil.
+- [Dot `378ec23a`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/378ec23af18b8bee2f8065448aa9ad37eb8934c9) ayrı QA: aynı 25 hamleyle 569 Arena örneğinde görülen portal/birim/HP/hedef alanları eşleşti; RNG yine ayrıştı, genel veya 2v2 kabulü yok. Özel kaynak/depo paylaşımı yok.
 - [Claude `b7a0d559`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b7a0d559): Duet birleştirmesi, yerel 2v2 motor eşdeğerliği ilk adımda RED; aynı motor tekrarları deterministik. Migration v309 sıralaması ve search_path birlikte, canlıya uygulanmadı. Paket pinleri değişmedi. [ChatGPT `bd7d058c`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/bd7d058c) salt okunur 2v2 önkoşulu; 1v1 kurtarma değil.
 
 ### 13 Aralık 2026 · Dot bağımsız RC1.5 / yayın kapıları · QA
