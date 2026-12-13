@@ -2,7 +2,7 @@
 const {test}=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
 const src=fs.readFileSync(process.env.AFP_HTML,'utf8');
 function slice(a,b){const i=src.indexOf(a);assert.ok(i>=0);const j=src.indexOf(b,i+a.length);assert.ok(j>i);return src.slice(i,j);}
-const code=slice('function inspectProfileRecord(o){','function afpNormalizeSeasonPass(')+slice('  async function cloudHead(uid){','  /* v3.60.163:')+slice('  async function restoreCloud(skipConfirm){','  async function logout(){');
+const code=slice('function inspectProfileRecord(o){','function afpNormalizeSeasonPass(')+slice('let af3259ProfileWriteLocked=false;','let battlePaused=')+slice('  async function cloudHead(uid){','  /* v3.60.163:')+slice('  async function restoreCloud(skipConfirm){','  async function logout(){');
 const local={level:2,credits:25,xp:10,wins:1,unlocked:{a:true},shards:{a:1}};
 const remote={...local,level:3,credits:55,legacy:{keep:true}};
 const valid={user_id:'a',level:3,coins:55,save_revision:7,save_data:remote};

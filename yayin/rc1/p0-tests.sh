@@ -6,15 +6,17 @@ set -eo pipefail
 OUT=$(readlink -f "$1"); RSRC=$(readlink -f "$2"); R=$(cd "$(dirname "$0")/../.." && pwd); S=$R/sunucu
 REF=$OUT/referee.html; PKG=$OUT/index.html
 # Reject unexpected artifacts before running any tests. Never derive expected hashes from input.
-[[ "$(sha256sum "$PKG" | cut -d' ' -f1)" = bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b ]]
-[[ "$(sha256sum "$REF" | cut -d' ' -f1)" = 5c193801a154a9def389f9224a9ac2f95e8a85ba7502f6f0f0cf376009b9795f ]]
-C5_candidates=("$OUT"/*-c5v2.html); C5=${C5_candidates[0]}; test -f "$C5"
+[[ "$(sha256sum "$PKG" | cut -d' ' -f1)" = 94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da ]]
+[[ "$(sha256sum "$REF" | cut -d' ' -f1)" = 35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b ]]
+C5_candidates=("$OUT"/*-c5v2.html); C5=${C5_candidates[0]}  # optional since RC1.5: only the patch-cloud patcher test needs the old A15+C5V2 input
 echo "== server DB chain (fresh disposable PostgreSQL)"; $R/yayin/rc1/fresh-pg.sh node --test --test-reporter=tap $R/yayin/rc1/server-db-chain.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
 cd $S
-echo "== Google PKCE + cloud patch on A15+C5V2 input"; AFP_HTML=$C5 node --test --test-reporter=tap google.test.cjs patch-cloud.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+echo "== Google PKCE race guards on the packaged HTML (AFP_PACKAGED, b72e1075)"; AFP_PACKAGED=1 AFP_HTML=$PKG node --test --test-reporter=tap google.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+if [[ -f "$C5" ]]; then echo "== cloud patcher on A15+C5V2 input"; AFP_HTML=$C5 node --test --test-reporter=tap patch-cloud.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+else echo "== cloud patcher: SKIP (no A15+C5V2 input; patch-cloud.cjs unchanged since RC1.4b 066c50be, cloud behaviour is tested on the package below)"; fi
 echo "== four-seat client handshake/rejoin"; AFP_HTML=$PKG node --test --test-reporter=tap kolosus/client.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
 echo "== interrupted 2v2 command return"; AFP_PACKAGE_HTML=$PKG node --test --test-reporter=tap qa/exit.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
-echo "== unit: queue/session/receipt/delivery/gateway/profiles/payout/ranked"; node --test --test-reporter=tap kolosus/queue.test.cjs kolosus/session.test.cjs kolosus/receipt.test.cjs kolosus/delivery.test.cjs kolosus/gateway.test.cjs kolosus/profiles.test.cjs champion/champion-payout-worker.test.cjs qa/ranked.test.cjs 2>&1 | grep -E "^# (tests|pass|fail)"
+echo "== unit: queue/session/disconnect/receipt/delivery/gateway/profiles/payout/ranked"; node --test --test-reporter=tap kolosus/queue.test.cjs kolosus/session.test.cjs kolosus/disconnect.test.cjs kolosus/receipt.test.cjs kolosus/delivery.test.cjs kolosus/gateway.test.cjs kolosus/profiles.test.cjs champion/champion-payout-worker.test.cjs qa/ranked.test.cjs 2>&1 | grep -E "^# (tests|pass|fail)"
 echo "== Kolosus 2v2 native match (4 Chromium clients + referee, RC package HTML)"; AFP_HTML=$PKG node $R/yayin/rc1/native_rc.cjs $S/kolosus/native.test.cjs 2>&1 | tail -12
 echo "== real server entry point, 4 seats, referee tick, rejoin, bot transition (isolated copy, referee pin = RC)"
 # Test exactly the pinned source. Do not rewrite the host or SQL test hashes.

@@ -64,6 +64,8 @@ test('after reset, manual backup requires consent and same-level cloud restore i
  const c=boot(data).c;
  let prompts=0,posts=0,restores=0,accept=false;
  Object.assign(c,{
+  // RC1.5: ChatGPT's manual cloud fence (QA326 manual326) reads the page constant PROFILE_KEY inside backupCloud.
+  PROFILE_KEY:KEY,
   session:{user:{id:'alice'}},requireSession(){},requireSameUid(id){assert.equal(id,'alice')},
   syncSessionFromStorage(){},currentProfile:()=>({credits:250,level:1}),
   localOwner:()=>'alice',confirmPriorAccountBackup:()=>true,
