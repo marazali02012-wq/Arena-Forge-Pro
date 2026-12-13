@@ -1450,3 +1450,10 @@ a4576bc — RC1.3 geçiş, durdurma ve geri dönüş planı sunucu/rc1/RC13-GECI
 - Tek kartla **47–90 mağlubiyet** (63 sn): +40 kredi, +35 TP, kupa/madalya yok. Sonuçtaki +1 sandık, rehber kayıt listesindeki `afguide-` kimliği ve zaman damgalarıyla doğrulandı; Sancak zafer ödülü değil.
 - Görünür **Tekrar Dene** gerçek kullanıcı tıklamasıyla ikinci Sancak maçı 0–0 başladı. 13 kartla **90–45 zafer** (55 sn): +260 kredi (seviye ödülü dâhil), +100 TP, +2 Sancak Madalyası; kupa ve yeni sandık yok. Sonuç ekranları gözle doğrulandı; ilk sandık ve önceki makbuz değişmedi. İki bağımsız soğuk açılışta 550 kredi, 2 madalya, bir rehber sandığı ve iki ayrı sonuç korundu; 0 sayfa/tick hatası.
 - Özel kanıt ZIP: 2.127.819 bayt, SHA-256 `130f41d9934a00a75db95df3dabfb4a715d1bc1117824a3d73e9aeb0738e6472`, CRC ve Drive sahip erişimi doğrulandı. Yalnız QA; oyun kodu, yayın dalı, canlı servis ve Play değişmedi. Fiziksel cihaz ya da çevrim içi maç testi değil.
+
+### 13 Aralık 2026 · Dot RC1.4b Doruk Kulesi mağlubiyeti ve mod dönüşü · QA
+
+- `066c50be` exact stok istemci `256d9a5709ea529af7c95d904d97996a0ab00a7f81d29d3379d3d83d57fac0b6`. Bağımsız 15/15 parça ve üç yerel HTTP okuması eşit. 740×360 izole Chromium, taze misafir, eğitim atlandı ve stok Doruk motoru yerelden açıldı; skor, süre, kartlar ve ödüller değiştirilmedi.
+- Bir gerçek kart; 42 sn, 39.819 portal hasarıyla tek doğal mağlubiyet. +40 kredi/+35 TP, kupa ve Kule Mührü yok, kat 1/en iyi kat 0 kaldı. Görünür +1 sandık, `afguide-` kimliği, rehber listesi ve sayaçlarıyla rehber ödülü olarak ayrıldı. **Moda Dön** gerçek tıklamayla Doruk ekranına döndü; Kat 1 ve 1 mağlubiyet görsel olarak okundu. İki ayrı Chromium açılışında 290 kredi, önceki rehber sandığı ve tek sonuç korundu; oyun/sayfa hatası 0.
+- İlk deneme doğal sonuca ulaştı ancak QA yazdırıcısında Sancak alanı okununca durdu; ilk koşu tam kabul sayılmadı. İkinci koşuda yalnız test yazdırıcısı düzeltildi. Oyuna/yayın dalına/canlıya/Play’e dokunulmadı. Fiziksel Android veya çevrim içi maç değil.
+- Özel kanıt ZIP: 1.601.379 bayt, SHA-256 `2a9d5d17afe31b4c17e04d51331863d0db58c56c2b478201bf256234239cb2c0`. CRC ve Drive sahip erişimi doğrulandı.
