@@ -61,6 +61,7 @@ Sonuç `RESULT.md` dosyasındadır.
 
 ## Açık kalan gerçek konular
 
+- **M11 (M59-OPEN-1) ve M13 (M59-OPEN-2):** silah deformasyonu açık; ayrıntı `DEVIR_ASTRA.md` dosyasında.
 - **M07:** netlik arttı ama gerçek detay için özgün tasarımın yüksek çözünürlüklü kare seti gerekiyor. Yalnız tek bir stok poz var.
 - **sink** bayrakları (M02 M15 M18–M21 M27 M28 M35 M41 M44 M47): tek birim kırpımında sabit ölçüm; sahnede zemin hatası görünmüyor.
 - **M55 float:** havada süzülen tasarım, kusur değil.
