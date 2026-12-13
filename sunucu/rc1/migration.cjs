@@ -17,6 +17,14 @@ function migration(action){
  CREATE TEMP TABLE rc_before ON COMMIT DROP AS
  SELECT count(*) n FROM public.player_profiles;
  ${sql.join('\n')}
+ -- CREATE OR REPLACE resets function settings, so harden after loading SQL.
+ ALTER FUNCTION public.afp_trophy_pair_ok(integer,integer) SET search_path = pg_catalog;
+ DO $clean$
+ BEGIN
+   IF to_regprocedure('public.afp__clean(text,integer)') IS NOT NULL THEN
+     ALTER FUNCTION public.afp__clean(text,integer) SET search_path = pg_catalog;
+   END IF;
+ END $clean$;
  DO $gate$
  BEGIN
  IF (SELECT n FROM rc_before)<>(SELECT count(*) FROM public.player_profiles)
