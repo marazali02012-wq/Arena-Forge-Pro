@@ -10,12 +10,17 @@ function createSession(matchId, engine, journal) {
   let started=false, result=null, revision=0;
   function publish(){
     revision++;
-    const roster=room.snapshot();
+    const roster=room.snapshot(), failed=[];
     for(const [id,{socket,seat,team}] of peers){
       if(socket.readyState!==1) continue;
-      socket.send(JSON.stringify({type:result?'battle_result':started?'battle_state':'lobby',
+      const payload=JSON.stringify({type:result?'battle_result':started?'battle_state':'lobby',
         matchId,revision,seat,team,roster,lastSeq:sequences.get(id)||0,
-        state:started?engine.viewFor(seat):null,result}));
+        state:started?engine.viewFor(seat):null,result});
+      try { socket.send(payload) } catch { failed.push(socket) }
+    }
+    // Close after broadcasting: a synchronous close can publish a newer roster.
+    for(const socket of failed){
+      if(socket.readyState===1)socket.terminate();
     }
   }
   function refresh(){
