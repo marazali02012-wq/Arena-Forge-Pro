@@ -43,3 +43,17 @@ Açık: fiziksel cihaz, A04–A15 atlasları (sahipleriyle), rig 2D yedeği.
 | Donuk Mızrakçı (A11) | %2 → %22 | 1,06 → 0,53 | 2,4 px |
 | Kapı Ustası (A12) | %1 → %31 | 1,06 → 0,43 | 4,4 px |
 FL1 türleri τ=120 ms ile korunur (kilit %28–56). Kalabalık 740/800 ve doğal maç: hata 0, derinlik 0, saldırı ve takılma tabanla eşit.
+
+## FL3 — 28e38da tabanı (ChatGPT FL2 + Astra RIG `b4ef73a9`, yeniden üretildi) → `a210e0a4…`
+`python3 apply3.py <b4ef73a9> <çıktı>`, 5 çapa. Zincir: 3983bbaf → Astra groups.py b5100c9d → FL1 c187e87a → Astra rig326 9d20705b → fair326 1554cb95 → FL1↔FL2 b4ef73a9 (bayt eşit).
+- Düzeltme (kök neden): önceki "A06/A07/A13–A15 bacakları sabit" sonucu test düzeneği hatasıydı (`tick()` içi çizim + ikinci çizim aynı karede `moving=false` → bekleme karesi). Atlasların gerçek 4 yürüme hücresi adım içeriyor; yeni kare üretimi gereksiz. Sentez prototipi (`tools/walk-synth-prototype.py`) yalnız kanıt, ürüne girmedi.
+- A05 Koçbaşı (gerçek Bull FBX, 24 kare): döngü 1,1 → 0,10 gövde boyu + kilit: kare kilidi %0 → %77, medyan kayma 0,83 → 0.
+- A13 İskelet Savaşçı (net kayma 0,49 → 0,14) ve A14 İskelet Kalkanlı (kilit %2 → %17): ekran pikselli DISTANCE-STRIDE. A06/A07/A15 ölçümde kazanç vermedi → değişmedi.
+- Saldırı/silah: örnek düellolarda hazırlık → isabet → toparlanma doğru; değişiklik yok. KinemIQ aktarımı yapılmadı (rig'ler GL'de zaten IK/ayak kilitli; insan klibi yalnız M01'de kabul edilmiş).
+
+### Nihai denetim (masaüstü Chromium, ağ kapalı; fiziksel Android YOK)
+- 59 tür smoke 740 dost / 800 düşman: 59/59, sayfa hatası 0.
+- 118 birim 59 tür toplu savaş: hata 0, çizim hatası 0, görünmez yalnız Kül Mandası yutması (kasıtlı); derinlik ters 763 (taban 805, 3becfe97 778).
+- Dokuz mod 800 + 740 düşük: 18/18 zafer, hata 0; ödül farkları RC1.4 kanıtıyla 9/9 aynı.
+- 60 sn kalabalık 740: çizilen 29,43 FPS (taban 29,45), çizim p50 12,5 ms, heap ≤301 MB, RSS ≤1,47 GB (taban 1,54), hata 0.
+- 4 ardışık maç: heap 93 MB sabit, DOM/dinleyici sabit.

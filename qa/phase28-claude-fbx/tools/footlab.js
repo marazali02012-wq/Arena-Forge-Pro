@@ -22,7 +22,7 @@ window.footLab=(()=>{
   if(gl){try{if(!AF321.hasGL()&&AF321.glInit)AF321.glInit();if(AF321.hasGL())af321Mode='gl';}catch(e){window.__glErr=String(e)}}else af321Mode='2d';
   let ts=performance.now();last=ts;const rows=[];
   for(let k=0;k<steps;k++){
-   ts+=1000/60;tick(ts);stop();units=units.filter(v=>v===u);if(!playing||u.hp<=0)break;
+   ts+=1000/60;{const d0=draw;draw=function(){};try{tick(ts);}finally{draw=d0;}}stop();units=units.filter(v=>v===u);if(!playing||u.hp<=0)break;
    ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,ctx.canvas.width,ctx.canvas.height);ctx.restore();
    try{if(gl&&typeof AF321!=='undefined')AF321.begin();drawHero(u);if(gl&&typeof AF321!=='undefined')af321Flush();}catch(e){rows.push({err:String(e)});break;}
    const mo2=window.__afnQA&&__afnQA.motion.get(u);const drawnX=laneX(u.x)+(u.facingDir||1)*((mo2&&Number.isFinite(mo2.flO))?mo2.flO:0);const m=sole(u);if(m)m.drawnX=drawnX;if(window.__ftHook)window.__ftHook(u,m);const mo=window.__afnQA&&__afnQA.motion.get(u);if(m)rows.push({k,x:u.x,move:u.animMove||0,walk:mo?+(+mo.walk).toFixed(3):null,...m});if(window.__trace)window.__trace.push([k,+u.x.toFixed(4),mo?+(+mo.walk).toFixed(3):null,u.animMove,u._afCrowdWantsMove,u.facingDir]);
