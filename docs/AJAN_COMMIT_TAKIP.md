@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · P0 / Swing Sancak 800 · QA, oyun yaması değil
+
+- Ayrı Swing QA APK `baf157d2b85fc8374bc3f4ad24c2620e7e40d06c7501a23a6a36108601155d96`; içinden çıkarılan HTML `0372e5c31ea098215d5a94f1963cf17b1b5b2959a478cc018cef35391796c361`, 800×360 yerel Chromium. Kaynak: [QA manifesti a76667c8](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a76667c8a634376e19e4d6449ab5731a59735d92). Fiziksel APK çalıştırması değil.
+- Normal giriş: 54,81 oyun sn/1 kart doğal mağlubiyet, +40 kredi/+35 TP. Gerçek Tekrar Dene: 46,91 oyun sn/11 kart doğal BOT zaferi 90–34; +260 kredi/+100 TP/+2 Sancak Madalyası/0 kupa. Gerçek Devam aynı moda döndü. İki soğuk açılış aynı 550 kredi/2 madalya/2 maç, üç exact HTTP doğrulaması ve 0 sayfa hatası.
+- Ham SHA `8c31e86db8f83434e055a4561c76e164bbb3872df5db124ca943809dc3b55a2a`; 399234 B özel kanıt ZIP'i: `a793b65588573b0d918c399f0d445838efd20303417ec6fb445c0f4bac8a7024`, CRC/SHA/erişim ve ekranlar doğrulandı. M10, canlı online, fiziksel Android ve resmî sürüm kapsam dışı; oyun dosyası değişmedi.
+
 ### 13 Aralık 2026 · Dot P0 / Gökyüzü Adaları 740 zafer · QA, oyun yaması değil
 
 - Taban `57ac2d82ec2647957aeb4e80477fa2936ea7de0c`, istemci SHA-256 `bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b`, 740×360 yerel Chromium. Ajan 4. Temiz misafir (yalnız eğitim bayrağı), normal ana üs/mod/Ada1 tıklamaları; sonuç, bakiye ve ilerleme ayarlanmadı.
