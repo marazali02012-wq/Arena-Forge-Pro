@@ -1,5 +1,14 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Astra RC1.5 327 · Canlı geçiş durduruldu
+
+- Claude fdedc185, ChatGPT ed356e65 (yalnız katalog kontrolü), kontrol f176d7de, Dot 50f2697 host eşit. AGENTS ve R1.2 0f139496, aktif liste tarandı. Ayrı kesin şartname bulunamadı. Minyon ve istemci değişmedi.
+- FL3 14 parçadan çıkarılan HTML a210e0a4 doğrulandı. Yeni istemci 94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da ve hakem 35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b eşleşti.
+- APK v327test d5e27ded7b8988417c2f78adf42badec56e4f4fbad3988510a5b4d1fbb423a6b debug imzası ve HTTP geri okuması geçti. İmzasız release APK badba3762c5eff906f4a0ee8a4e0157fb9472b100233d6a47946c640e705509a. İmzasız AAB 5959f781336551ae6c52371c8075a33b886902ae841a4b9c4c1ead2ae56e38a0 iki eş derleme ve bundletool geçti. Resmî kimlik com.arenaforgepro.game, 327. Anahtar erişimi ve Play Console kod kontrolü açık.
+- P0 51 TAP geçişi ve 4 Chromium + hakem aynı karar, bağlantı dönüşü ve ikinci işlem reddi. Eski C5 patcher girdisi yok. Yerel 1v1 iki soket, PostgreSQL ve ayrıca ACK kopması geçti. 2v2 yeniden başlama ve tek ödül kontrolleri ayrı düzeneklerde. Gerçek Google, dört hesapla uçtan uca ödül, Render kapasitesi ve Realme C55 doğrulanmadı. 800×360 giriş ekranı görsel kontrolü geçti.
+- 2155dc6c SQL search_path iki fonksiyon, izole PostgreSQL 19 profil, rollback, yetki sapması geçti. Önceki denetim QA 17/17 canlı 2/17. Onay sonrası canlıda yalnız korumalı geri dönüş kopyası oluşturuldu. 13 tablo ve 3 metadata, 1 profil eşleşti. Harici tam geri yükleme açık.
+- Sunucu 6be25e5 arşivlendi. 327 hazırlığı ve npm ci/check geçti. Render ücretsiz, kalıcı disk ve hakem ortamı eksik, yük servisi askıda. Eski istemci yazımlarını kırmamak için ana migration ve deploy uygulanmadı. Geri alma gerekmedi. Play yayını yok. Özel kopyalar Cloud ortamında, Drive değişmedi.
+
 ### 13 Aralık 2026 · P0 / RC1.5 bağımsız kaynak ve Kupa 740 · QA
 
 - Claude [`fdedc185`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fdedc1852e84f3309d9be76a915d9c1a35ca99af) adayında Swing `0372e5c3` üzerinden sürümlü tarifleri bağımsız çalıştırdık: istemci `94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da`, hakem `35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b`, ikisi de 121.567.343 B. Bağımsız APK/AAB bayt doğrulaması yok; özel indirme bulunmadı.
