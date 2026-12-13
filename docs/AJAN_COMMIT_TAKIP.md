@@ -1,5 +1,9 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · Dot / birleşik adayda doğal 1v1 kupası ve yeniden bağlanma
+
+- [a633660f](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a633660f5245ea4d96b8831bacdc7762d3d22b70) bağımsız QA: exact Claude f7c91d46, yönetilen HTML 4fd8ae3c…, 2 yerel VM oyun istemcisi + gerçek WS/hakem ve geçici PostgreSQL 17.12. Bir doğal maç 700 adım/70,126 gerçek saniye, 17+18 oyun komutu, aynı koltuğa yeniden bağlanma; tek sunucu sonucu ve PostgreSQL işlemi. Galip +25→125 ve +2 Arena jetonu; mağlup −20→80, 0 jeton; her iki sonuç metni ve kayıt eşleşti, bekleyen journal sıfır. Node 1/1, kanıt SHA aa070cd8…, ayrı 455 adım gerçek DB süre/yetki provası. Yeni Drive, APK/AAB, fiziksel, Render veya canlı kabul yok. Kolosus kuyruk ve gecikmiş ikinci sonuç ekranı aynı pinin dışında. Oyun dalı değişmedi.
+
 ### 14 Aralık 2026 · Claude / kupa okuma yetkisi entegrasyonu
 
 - **Birleşti, yayın testi bekliyor:** [f7c91d46](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/f7c91d4664b907a37c502845f7ad113d5823b669), `claude/gifted-franklin-reqx21`, 14 Aralık 02.08 TSİ (13 Aralık 23.08 UTC). PostgreSQL kupa hesabı, Duet sonuç iletimi ve dört sütunluk salt okunur yetki aynı entegrasyon dalında. `sunucu/rc1/ledger-read-grant.sql` blob 25105180…, `migration.cjs` 2e0ee4bf…; journal/atomic/one-payout/rank test dosyaları güncellendi. Claude geçiş, 8/8 atomik rollback ve kopya DB geri yüklemesi raporladı; bu SHA için GitHub Actions koşusu yok, bağımsız tam maç henüz yok. Guarded rollback dört sütunluk grant'i bırakıyor; tam ACL geri yükleme açık.
