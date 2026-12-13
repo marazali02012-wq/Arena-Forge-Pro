@@ -82,3 +82,26 @@ E ızgarası 0,4–1,5 (eski düzenek) sonuçsuz; düzeltilmiş düzenekte 4 kar
 
 ### KinemIQ
 Veri (`fbx59-tam-kapsam/m01-source-motion.json`, CC0, 18 eklem: bekleme/yürüyüş/kılıç/darbe) var; güncel adayda kullanılmıyor (M01 aktarımı ayrı test adayında kaldı). Rig'ler GL'de zaten IK/ayak kilidi kullanıyor; aktarım ölçülebilir kazanç kanıtı olmadan bu turda yapılmadı.
+
+## Tur 5 — WK2: A06/A07/A15 gerçek adım (taban `a210e0a4` → `023539ce`, `apply4.py`, 4 çapa)
+- Yöntem karşılaştırması (ALT3): FBX yeniden render — bu üç karakterin 3B modeli yok (sanat 2B boyalı) → uygulanamaz. Kemik rig — AF321 rig'leri eski tasarım sanatı; A atlas tasarımıyla uyumsuz → reddedildi. Çok kareli atlas — **seçildi**: her minyonun kendi bekleme karesinden kalça altı iki bacak bölgesi yumuşak harmanla (sigmoid) ayrılır, basan ayak +A→−A doğrusal geri, salınımda yumuşak ileri + kaldırma, gövde ağırlık aktarımı; kare başına zemin sabitleme (en alt nokta zeminde). 8 kare, %75 ölçek WebP (toplam ~415 KB gömülü), sanat pikselleri yeniden boyanmadı. Mevcut yürüme hücreleri yerinde açılıp kapandığı (zemine göre basan ayak yok) için yerine geçirildi; saldırı/hasar/yetenek kareleri aynı.
+- DISTANCE-STRIDE: döngü = 4A × ölçek (ekran px). FOOT-LOCK: kare içi kaydırma + 120 ms INERTIAL-BLEND.
+- Doğru düzenekle (30 FPS ilerlemeyen tick'te çizim yok), aynı seed, önce `a210e0a4` → sonra:
+
+| Tür | 800 kilit | 800 medyan kayma | 800 net | 740 kilit | 740 medyan |
+|---|---|---|---|---|---|
+| A06 Ateş Elementali | %1 → %18 | 0,98 → 0,39 | 1,00 → 0,69 | %0 → %20 | 1,06 → 0,42 |
+| A07 Buz Elementali | %0 → %11 | 0,86 → 0,43 | 0,70 → 0,42 | %0 → %17 | 0,93 → 0,47 |
+| A15 Taş Devi | %0 → %8 | 1,04 → 0,69 | 0,66 → 0,75 | %0 → %11 | 1,12 → 0,75 |
+Görsel: dünya sabit ayak şeritleri — önce kare boyunca kayma; sonra sırayla adım, ayaklar zemin çizgisinde (ilk sürümde 3/4 perspektif nedeniyle 2–3 px havada kalma görüldü, zemin sabitleme ile düzeltildi). A15 net kayma metriği hafif kötü, medyan ve görsel iyi.
+- Regresyon: 59/59 smoke 740 dost / 800 düşman, sayfa hatası 0; 118 birim savaş hata/çizim hatası 0 (derinlik 814, önceki koşular 763–805); dokuz mod 800 + 740 düşük 18/18, ödüller 9/9 aynı.
+
+### Saldırı–isabet: 12 istisnanın motor kaynağı (`tools/dmgsrc.cjs`, `hp` ayarlayıcı yığın izi)
+Normal saldırı `af323ApplyHit>attack`; özel yetenek `af285Dmg` (`af285Bite`, `af285PoolStep`, `af285AreaHit`); yutma/yakalama süreli hasarı `afp177Step`; periyodik etki `af327Tick`. 12 istisnanın tamamı yetenek/süreli/periyodik — normal saldırı pozu beklenmez. Yama yok.
+
+### Hasar alma / ölüm / mezar (`tools/death.cjs`, 59 tür, 740/800)
+- Ölen 53 türün hepsi sahadan kalkıyor, tek mezar (Ruh Çağırıcı 3: çağrılan ruhlar `af311UsesGrave` kuralıyla mezar bırakır, 3becfe97'de aynı — tasarım). Ölmeyen 6 tür kalkan/gömülme/gizlenme nedeniyle test süresi sınırı.
+- Hasar pozu: hedef saldırmıyorken 6/6 görünüyor; saldırırken saldırı pozu öncelikli (tasarım, 47 ms hafif tepki). Uzatma denemesi HR1 ölçülebilir hata düzeltmediği için REDDEDİLDİ.
+
+### KinemIQ M01 pilotu
+Bu turda yapılmadı (açık).

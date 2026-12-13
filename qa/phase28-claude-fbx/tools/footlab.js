@@ -87,7 +87,7 @@ window.footDuel=(type,frames=150)=>{
  const stop=()=>{if(af316Raf)cancelAnimationFrame(af316Raf)};stop();window.__AFPOnlineContext=null;window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;
  try{startGame('arena');}finally{window.__afVsPass=false;window.__AFPQueueFallbackBypass=false;}stop();units=[];
  const mk=(team,x)=>{const s=heroStats(type),dir=team==='ally'?1:-1;const u={uid:team==='ally'?9101:9102,team,lane:1,x,hp:s.hp*20,maxHp:s.hp*20,atk:s.atk,power:s.power,speed:dir*s.speed,mass:s.mass,cd:.4,attackPeriod:s.period,phase:0,heroType:type,level:s.level,isRoster:true,isHero:false,facingDir:dir,dots:{},spawnedAt:elapsed};units.push(u);try{af264Start(u)}catch(_){}return u;};
- const A=mk('ally',.44),B=mk('enemy',.56);let ts=performance.now();last=ts;try{lastPresentedFrame=ts-1000;}catch(_){}const log=[];let hp0=B.hp;
+ const A=mk('ally',.44),B=mk('enemy',.56);if(window.__dmgTrace){let hv=B.hp;Object.defineProperty(B,'hp',{configurable:true,get(){return hv},set(v){if(v<hv){const st=(new Error().stack||'').split('\n').slice(2,9).map(l=>(l.match(/at ([\w$.]+)/)||[])[1]).filter(Boolean).join('>');(window.__dmgLog=window.__dmgLog||[]).push({t:+elapsed.toFixed(3),d:+(hv-v).toFixed(1),src:st});}hv=v;}});}let ts=performance.now();last=ts;try{lastPresentedFrame=ts-1000;}catch(_){}const log=[];let hp0=B.hp;
  for(let k=0;k<frames;k++){ts+=1000/60;const el0=elapsed;{const d0=draw;draw=function(){};try{tick(ts);}finally{draw=d0;}}stop();if(elapsed===el0)continue;
   ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,ctx.canvas.width,ctx.canvas.height);ctx.restore();
   try{drawHero(A);}catch(e){log.push({err:String(e)});break;}
@@ -99,4 +99,21 @@ window.footDuel=(type,frames=150)=>{
   log.push({dot:hit?Object.keys(B.dots||{}).filter(k=>B.dots[k]&&(B.dots[k].until||B.dots[k].t||B.dots[k].left||1)).join(',')+'|'+Object.keys(B).filter(k=>/burn|bleed|poison|dot|Burn|Bleed|Poison/.test(k)&&B[k]).join(','):null,k,t:+elapsed.toFixed(3),hit,hurtB:B.hp<hp0,eng:!!A._afEng,wind:A._af290WindEnd>elapsed,st:mo&&mo.qaS,fr:mo&&mo.qaF,aud,rig,sp:A._af285S|0,img});
  }
  return log;
+};
+window.footDeath=(type,frames=420)=>{
+ const stop=()=>{if(af316Raf)cancelAnimationFrame(af316Raf)};stop();window.__AFPOnlineContext=null;window.__AFPQueueFallbackBypass=true;window.__afVsPass=true;
+ try{startGame('arena');}finally{window.__afVsPass=false;window.__AFPQueueFallbackBypass=false;}stop();units=[];fallenUnits.length=0;
+ const mk=(team,x,hpMul)=>{const s=heroStats(type),dir=team==='ally'?1:-1;const u={uid:team==='ally'?9201:9202,team,lane:1,x,hp:s.hp*hpMul,maxHp:s.hp*hpMul,atk:s.atk,power:s.power,speed:dir*s.speed,mass:s.mass,cd:.4,attackPeriod:s.period,phase:0,heroType:type,level:s.level,isRoster:true,isHero:false,facingDir:dir,dots:{},spawnedAt:elapsed};units.push(u);try{af264Start(u)}catch(_){}return u;};
+ const A=mk('ally',.44,30),B=mk('enemy',.56,1);B.atk=0;if(window.__passiveB){B.cd=999;B.attackPeriod=999;}B.hp=B.maxHp=Math.max(1,Math.min(B.hp,(A.atk||10)*3));
+ let ts=performance.now();last=ts;try{lastPresentedFrame=ts-1000;}catch(_){}let hp0=B.hp,firstHit=-1,hurtSeen=false,deathAt=-1,fallen0=0,graves=0,deathAnim=false,k2=0;
+ for(let k=0;k<frames;k++){ts+=1000/60;const el0=elapsed;{const d0=draw;draw=function(){};try{tick(ts);}finally{draw=d0;}}stop();if(elapsed===el0)continue;k2++;
+  ctx.save();ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,ctx.canvas.width,ctx.canvas.height);ctx.restore();
+  try{if(units.includes(B))drawHero(B);drawHero(A);drawFallenUnits(.033);}catch(e){return {type,err:String(e).slice(0,160)};}
+  const hit=B.hp<hp0;hp0=B.hp;if(hit&&firstHit<0&&B.hp>0)firstHit=k2;
+  if(firstHit>=0&&!hurtSeen&&k2-firstHit<=12&&B.hp>0){const mo=window.__afnQA&&__afnQA.motion.get(B);let aud=null;for(const n of ['04','05','06','07','08','09','11','12','13','14','15']){const m2=window['__A'+n+'Audit'];const q=m2&&m2.get&&m2.get(B);if(q)aud=q.key;}
+   if((mo&&(mo.qaS==='hurt'))||aud==='hurt'||(B._af321&&B._af321.hurt>.02))hurtSeen=true;}
+  if(B.hp<=0&&deathAt<0)deathAt=k2;
+  if(deathAt>=0){const gv=fallenUnits.filter(f=>f.grave).length;graves=Math.max(graves,gv);if(fallenUnits.some(f=>!f.grave))deathAnim=true;if(k2-deathAt>90)break;}
+ }
+ return {type,firstHit,hurtSeen,died:deathAt>=0,deathAnim,graves,removed:!units.includes(B)};
 };
