@@ -306,3 +306,42 @@ Kök neden kanıtı: reset-cloud testi düzeltmesiz 85a40a11… üzerinde bulut 
 Etkilenen testler: P0 21/21 (reset-cloud eklendi), ChatGPT hesap korumaları 61/61. Dokuz mod/minyon/performans tekrarlanmadı (oyun koduna dokunulmadı).
 Drive: https://drive.google.com/drive/folders/1bb7P-cMeL1pC1IeodAnnmbw55sjEUtKM (26 parça + manifest, geri okuma eşleşti). Önceki RC1.4 yedeği silinmedi.
 **Yayın onayı yok:** gerçek Google girişi ve fiziksel cihaz doğrulanmadı.
+
+## 13.12.2026 (7) — RC1.5 (3.60.327) entegrasyon adayı · yayın kararı: HAZIR DEĞİL
+Dal `claude/gifted-franklin-reqx21` (taban release 066c50be; ChatGPT `qa/phase28-m59-m11` 06bbf00d ve onun içindeki `qa/phase28-rc14b-restore-integration` a76667c8 dahil).
+Tek komut: `bash yayin/rc1/rebuild-rc15.sh FL3/index.html YENI_OZEL_KLASOR`. FL3 a210e0a4 → QA326 (Astra WK2/yankı/bulut/terk) bcd7f00e → C55 → FX → Swing 0372e5c3 →
+M10 11ca4706 → Claude M59 8b4465ad → ChatGPT M11 0fde819a → damga 327 + hakem 316. Her adım giriş hash kapılı.
+
+| Çıktı | SHA-256 | Bayt |
+|---|---|---|
+| paket HTML 3.60.327 | `94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da` | 121.567.343 |
+| hakem HTML | `35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b` | 121.567.343 |
+| imzasız AAB (65 giriş, bundletool doğrulandı, iki derleme bayt bayt aynı) | `5959f781336551ae6c52371c8075a33b886902ae841a4b9c4c1ead2ae56e38a0` | 89.800.102 |
+| test APK `com.arenaforgepro.game.v327test` (debug anahtarı) | `273bb21b061855ac87445159615a8a6557a4f8dea2463480cc2923f571a578a2` | 92.097.186 |
+
+Pinler yeni pakete/hakeme güncellendi: `sunucu/kolosus/host.cjs`, `sunucu/duel/referee.cjs`, `sunucu/rc1/prepare.sh`, `sunucu/qa/mode-ledger.test.cjs`, `sunucu/rc1/qa-bundle.sh`,
+`sunucu/rc1/stage-client.cjs`, `yayin/rc1/native_rc.cjs`, `yayin/rc1/p0-tests.sh`.
+
+**Testler (yerel; canlı Render/Supabase/Play'e yazılmadı):**
+- P0 23 bölüm, 0 hata (`evidence/p0-rc15.txt`): DB zinciri 7/7, Google PKCE paket üzerinde 2/2, dört koltuk el sıkışma, kesilen 2v2, birim 14/14 (Dot terminal teslim dahil),
+  Kolosus 2v2 4 Chromium istemci + hakem (4/4 aynı karar, boss isabeti, yeniden bağlanma, hata 0), gerçek sunucu girişi, kalıcı hakem günlüğü, SQL yetki/geçiş/63 sonuçlu defter,
+  düello hakemi ve PostgreSQL, şampiyon/düello bitişi/kayıt, imzalı devir, facts/journal, sıfırlama sonrası bulut koruması 2/2, geri yükleme/yazma yarışı 7/7, Google QA kimliği.
+- ChatGPT hesap/bulut korumaları 81/81. Ek: `qa/seed`, `qa/google-sync-qa`, `qa/social` (üretim fonksiyon tanımlarına karşı; salt okunur alındı, yerel geçici PostgreSQL).
+- Dokuz mod (`qa/rc15/nine.cjs`, gerçek motor, ağ kapalı, sonuç ayarı yok): 800/740 zafer 18/18 ve mağlubiyet 18/18; damgalı pakette 800 zafer 9/9.
+  Aynı tohumla taban bcd7f00e ile kart sırası ve ödül/defter farkları eşit (Arena/Kolosus süre ve sancak sandığı koşudan koşuya değişiyor: tabanın kendi tekrarı da farklı).
+- Gökyüzü sayacı: gerçek mağlubiyet sonrası hub 0Z/1M = profil defteri 0Z/1M (RC1.4b'deki tutarsızlık görülmedi).
+- 59 minyon smoke 740 müttefik / 800 düşman: 59/59 çizim + saldırı, 0 hata. 60 sn 42 birim kalabalık 740: 29,79 FPS (30 tavan), çizim p50 3,5 ms, kare p99 16 ms,
+  heap 295→242 MB, RSS ≤806 MB (masaüstü yazılımsal Canvas; Android değil).
+
+**Test düzeltmeleri (kök neden: ChatGPT QA326 manuel bulut çiti, Astra/ChatGPT testleri bundan önce yazılmıştı; ürün hatası değil):** reset-cloud sandbox'ına `PROFILE_KEY`,
+cloud-restore-guard'a `af3259ProfileWriteLocked` + yazma kapısı dilimi; write-lock 6. testte reddi önce manuel çitin vermesi kabul edildi (gönderim 0 ve bulut değişmedi doğrulaması duruyor);
+fixed-pins RC1.2 sabiti RC1.5 paketine. Hiçbir doğrulama gevşetilmedi.
+
+**Görsel kararlar:** ChatGPT M11 0fde819a kabul (özel/saldırı karelerinde sopa bütün, mekanik 0 fark, ölüm aynı). M13 balta bölge denemesi RED (normal saldırıda ağız kayboldu; kök neden
+saldırı pozunda silah kemiğinin uzaması). M12 ikinci darbe ve M13 açık; reddedilmiş M12 yaması geri getirilmedi.
+
+**Supabase (salt okunur):** üretim `lvjivtnnclaotayncavj` 17 migration, son v309; RC1 sunucu migrationları uygulanmamış. Paket yalnız üretim Supabase ve Render'ı gösteriyor.
+Advisor uyarıları (değiştirilmedi): 2 mutable search_path, 25 authenticated SECURITY DEFINER RPC, sızdırılmış parola koruması kapalı.
+
+**Açık ve kullanıcıya ait:** fiziksel Realme C55; gerçek Google girişi; üretim Supabase/Render geçişi (onay); dört gerçek oyunculu 2v2 ve canlı 1v1; Play Console son kodu (327 öneri),
+yükleme anahtarıyla imza ve yükleme; Drive kotası dolu olduğu için HTML/AAB/APK özel yedeği yüklenmedi (yerelde, tek komutla yeniden üretilebilir).

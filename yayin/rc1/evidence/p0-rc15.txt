@@ -1,0 +1,123 @@
+== server DB chain (fresh disposable PostgreSQL)
+ok 1 - settlement serializes conflicting accounts and binds the outcome
+ok 2 - approved final credits exactly once across concurrent wallet retries
+ok 3 - same-level device race, account switch and wallet revision
+ok 4 - verified final to worker to revisioned profile, no second payment
+ok 5 - four seats commit atomically once, reject conflicts and non-server roles
+ok 6 - harness: fresh auth.uid() for reward grants
+ok 7 - verified grants: revision conflict, pass, road, chest, shards, replay, team eligibility
+# pass 7
+# fail 0
+== Google PKCE race guards on the packaged HTML (AFP_PACKAGED, b72e1075)
+ok 1 - late PKCE response preserves new attempt Web
+ok 2 - late PKCE response preserves new attempt Android
+# pass 2
+# fail 0
+== cloud patcher: SKIP (no A15+C5V2 input; patch-cloud.cjs unchanged since RC1.4b 066c50be, cloud behaviour is tested on the package below)
+== four-seat client handshake/rejoin
+ok 1 - official socket, no guest, four-seat handshake and same room rejoin
+# pass 1
+# fail 0
+== interrupted 2v2 command return
+ok 1 - on interrupted 2v2 match, return command ownership to non-network modes exactly once
+# pass 1
+# fail 0
+== unit: queue/session/disconnect/receipt/delivery/gateway/profiles/payout/ranked
+# tests 14
+# pass 14
+# fail 0
+== Kolosus 2v2 native match (4 Chromium clients + referee, RC package HTML)
+  },
+  played: 4,
+  bossHit: true,
+  rejoined: true,
+  results: [
+    { matchId: 'native01', winner: 'A' },
+    { matchId: 'native01', winner: 'A' },
+    { matchId: 'native01', winner: 'A' },
+    { matchId: 'native01', winner: 'A' }
+  ],
+  errors: []
+}
+== real server entry point, 4 seats, referee tick, rejoin, bot transition (isolated copy, referee pin = RC)
+ok 1 - real Render entry point, local auth fixture, 4 seats, referee tick, authenticated rejoin and bot transition
+# pass 1
+# fail 0
+== Astra RC1 server: durable referee journal, restart and same-seat return over WebSocket (referee pin = RC)
+ok 1 - two concurrent RC1 referees survive process exit and recover eight seats and accepted sequences
+# pass 1
+# fail 0
+== Astra RC1 SQL: managed progression / nine-mode authorization (fresh disposable PostgreSQL)
+ok 1 - managed progression and nine-mode authorization with transactional rollback
+# pass 1
+# fail 0
+== Astra RC1 SQL: migration preflight/rollback/commit (fresh disposable PostgreSQL named rc1_rehearsal, as the test requires)
+ok 1 - RC1 preflight, rollback, privilege drift, commit and old profile preservation
+# pass 1
+# fail 0
+== Astra RC1 SQL: nine-mode ledger vs RC package reward function, 63 results (base schema = migration files before mode-ledger.sql)
+ok 1 - compare nine mode receipts to pinned RC1 reward function, replay and wrong role
+# pass 1
+# fail 0
+== Astra RC1 duel/client: stage client, receipt adapter, managed client, two-seat referee (RC package/referee)
+# tests 2
+# pass 2
+# fail 0
+ok 1 - staged managed client consumes native mirrored state and one authenticated result
+# pass 1
+# fail 0
+ok 1 - native two-seat referee computes terminal state without client verdicts
+# pass 1
+# fail 0
+== Astra RC1 duel: two authenticated sockets -> native referee -> PostgreSQL (base schema fixture)
+ok 1 - two authenticated sockets to native referee to PostgreSQL, client result ignored
+# pass 1
+# fail 0
+== Astra RC1 SQL: champion/ack.test.cjs (base schema fixture)
+ok 1 - champion ack requires actual account receipt after wallet commit and retry
+# pass 1
+# fail 0
+== Astra RC1 SQL: duel/finish.test.cjs (base schema fixture)
+ok 1 - native finish rolls back both seats, binds roster, rejects conflicting winner
+# pass 1
+# fail 0
+== Astra RC1 SQL: qa/enroll.test.cjs (base schema fixture)
+ok 1 - legacy snapshot is preserved, cancellation stops after payout
+# pass 1
+# fail 0
+== Astra RC1 SQL: signed enrollment + trusted profile publisher (rc1_rehearsal, base schema + production tournament roles + enroll.sql)
+ok 1 - signed enrollment and trusted profile publisher share a transaction
+# pass 1
+# fail 0
+== Astra RC1.2 SQL: qa/rc12/facts.test.cjs (base schema fixture)
+ok 1 - reject malformed native facts before any ledger write in all nine modes
+# pass 1
+# fail 0
+== Astra RC1.2 SQL: qa/rc12/journal.test.cjs (base schema fixture)
+ok 1 - batch overflow and lost PostgreSQL acknowledgement never duplicate a verdict
+# pass 1
+# fail 0
+== Astra RC1.4 reset keeps cloud progress (qa/rc12/reset-cloud.test.cjs)
+ok 1 - a fresh local level 1 cannot replace same-level cloud progress after reset
+ok 2 - after reset, manual backup requires consent and same-level cloud restore is offered
+# pass 2
+# fail 0
+== ChatGPT RC restore/write race (exact package HTML)
+ok 1 - accepted restore blocks stale in-memory save before reload and cloud write
+ok 2 - in-flight auto-sync head cannot post captured stale profile after restore
+ok 3 - cancelled restore leaves local saving enabled
+ok 4 - quota error before profile replacement releases only acquired lock
+ok 5 - metadata failure after replacement blocks stale writes
+ok 6 - manual backup waiting on its cloud head cannot send old profile after accepted restore
+ok 7 - a second restore cannot clear existing write lock
+# pass 7
+# fail 0
+== Astra Google QA identity (isolated PKCE, session-scoped logout)
+ok 1 - reject inactive provider and mismatched identity, validate PKCE and revoke only this session
+# pass 1
+# fail 0
+
+real	2m49.539s
+user	0m59.024s
+sys	0m29.558s
+exit 0

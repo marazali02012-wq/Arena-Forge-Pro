@@ -1,0 +1,78 @@
+{
+ "duration": 60.01,
+ "frames": 3537,
+ "fps": 58.94,
+ "renderedFps": 29.79,
+ "drawOver33": 0,
+ "drawOver16": 1,
+ "frameCost": {
+  "n": 2763,
+  "p50": 4.1,
+  "p95": 13.7,
+  "p99": 16,
+  "max": 44.1
+ },
+ "interval": {
+  "n": 3536,
+  "p50": 16.7,
+  "p95": 16.8,
+  "p99": 33.3,
+  "max": 66.78
+ },
+ "over33": 16,
+ "over50": 1,
+ "tick": {
+  "n": 3537,
+  "p50": 3,
+  "p95": 12.8,
+  "p99": 15.8,
+  "max": 44.1
+ },
+ "draw": {
+  "n": 1788,
+  "p50": 3.5,
+  "p95": 11.9,
+  "p99": 13.1,
+  "max": 26.8
+ },
+ "flush": null,
+ "breakdown": null,
+ "drawPlusFlush": null,
+ "heapMB": {
+  "start": 295.1,
+  "end": 242.4,
+  "max": 295.1
+ },
+ "units": 42,
+ "errors": 0,
+ "elapsed": 60,
+ "cells": null,
+ "skin": {
+  "vibrance": true,
+  "mode": "2d"
+ },
+ "diag": {
+  "low": true,
+  "cores": 4,
+  "mem": 16,
+  "cap": {
+   "ema": 6.348381018607316,
+   "cap": false,
+   "hi": 0,
+   "lo": 1780,
+   "n": 1786,
+   "t0": 0,
+   "worst": 82.6999999997206,
+   "last": 76447.6000000001
+  },
+  "renderMs": 33.333333333333336
+ },
+ "rssMB": {
+  "start": 720,
+  "end": 798,
+  "max": 806
+ },
+ "pageErrors": [],
+ "package": "94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da",
+ "note": "headless Chromium software Canvas, 4 cores, low-power 30 FPS cap; not Android FPS"
+}

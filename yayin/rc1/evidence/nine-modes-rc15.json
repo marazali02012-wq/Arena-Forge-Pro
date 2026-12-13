@@ -1,0 +1,1418 @@
+{
+ "note": "RC1.5 nine-mode engine matches, qa/rc15/nine.cjs (real engine, bot, card validation, network blocked, no HP/outcome overrides). Runner fixture sets campaign level 10, sky island 5, tower floor 5 before the match; level deltas in ledgers are fixture, not rewards.",
+ "wins_800_stamped_94a8747f": [
+  {
+   "mode": "arena",
+   "sha": "94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 33.96,
+   "cards": 8,
+   "spells": 2,
+   "profileDelta": {
+    "trophies": 25,
+    "wins": 1,
+    "credits": 275
+   },
+   "chests": 1,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "boss",
+   "sha": "94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "TAŞ KOLOSUS DEVRİLDİ · PORTAL YIKILDI.",
+   "simSeconds": 10.737,
+   "cards": 2,
+   "spells": 1,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 200
+   },
+   "chests": 1,
+   "ledgers": {
+    "colossus": {
+     "level": 1,
+     "highest": 1,
+     "wins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "campaign",
+   "sha": "94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 24.88,
+   "cards": 6,
+   "spells": 2,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 300
+   },
+   "chests": 1,
+   "ledgers": {
+    "campaign": {
+     "level": 11,
+     "highest": 10,
+     "wins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "dark",
+   "sha": "94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 44.8,
+   "cards": 10,
+   "spells": 3,
+   "profileDelta": {
+    "trophies": 32,
+    "wins": 1,
+    "credits": 550
+   },
+   "chests": 1,
+   "ledgers": {
+    "secret": {
+     "darkWins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "echo",
+   "sha": "94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "Ayna Celladı’nı yendin.",
+   "simSeconds": 120.68,
+   "cards": 30,
+   "spells": 7,
+   "profileDelta": {
+    "credits": 38
+   },
+   "chests": 0,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "flag",
+   "sha": "94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "SANCAK HÂKİMİYETİ KAZANILDI · 90 puana önce ulaştın.",
+   "simSeconds": 41.52,
+   "cards": 10,
+   "spells": 3,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 260
+   },
+   "chests": 1,
+   "ledgers": {
+    "flag": {
+     "matches": 1,
+     "wins": 1,
+     "best": 90
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "secret",
+   "sha": "94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 40.84,
+   "cards": 9,
+   "spells": 3,
+   "profileDelta": {
+    "trophies": 32,
+    "wins": 1,
+    "credits": 550
+   },
+   "chests": 1,
+   "ledgers": {
+    "secret": {
+     "stage": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "sky",
+   "sha": "94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 25,
+   "cards": 6,
+   "spells": 2,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 285
+   },
+   "chests": 1,
+   "ledgers": {
+    "sky": {
+     "level": 5,
+     "highest": 5,
+     "wins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "tower",
+   "sha": "94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 25.32,
+   "cards": 6,
+   "spells": 2,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 260,
+    "bestFloor": 5,
+    "towerFloor": 5
+   },
+   "chests": 1,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  }
+ ],
+ "wins_800_0fde819a": [
+  {
+   "mode": "arena",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 33.96,
+   "cards": 8,
+   "spells": 2,
+   "profileDelta": {
+    "trophies": 25,
+    "wins": 1,
+    "credits": 275
+   },
+   "chests": 1,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "boss",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "TAŞ KOLOSUS DEVRİLDİ · PORTAL YIKILDI.",
+   "simSeconds": 11.481,
+   "cards": 2,
+   "spells": 1,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 200
+   },
+   "chests": 1,
+   "ledgers": {
+    "colossus": {
+     "level": 1,
+     "highest": 1,
+     "wins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "campaign",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 24.88,
+   "cards": 6,
+   "spells": 2,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 300
+   },
+   "chests": 1,
+   "ledgers": {
+    "campaign": {
+     "level": 11,
+     "highest": 10,
+     "wins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "dark",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 44.8,
+   "cards": 10,
+   "spells": 3,
+   "profileDelta": {
+    "trophies": 32,
+    "wins": 1,
+    "credits": 550
+   },
+   "chests": 1,
+   "ledgers": {
+    "secret": {
+     "darkWins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "echo",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "Ayna Celladı’nı yendin.",
+   "simSeconds": 120.68,
+   "cards": 30,
+   "spells": 7,
+   "profileDelta": {
+    "credits": 38
+   },
+   "chests": 0,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "flag",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "SANCAK HÂKİMİYETİ KAZANILDI · 90 puana önce ulaştın.",
+   "simSeconds": 41.52,
+   "cards": 10,
+   "spells": 3,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 260
+   },
+   "chests": 0,
+   "ledgers": {
+    "flag": {
+     "matches": 1,
+     "wins": 1,
+     "best": 90
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "secret",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 40.84,
+   "cards": 9,
+   "spells": 3,
+   "profileDelta": {
+    "trophies": 32,
+    "wins": 1,
+    "credits": 550
+   },
+   "chests": 1,
+   "ledgers": {
+    "secret": {
+     "stage": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "sky",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 25,
+   "cards": 6,
+   "spells": 2,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 285
+   },
+   "chests": 1,
+   "ledgers": {
+    "sky": {
+     "level": 5,
+     "highest": 5,
+     "wins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "tower",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 25.32,
+   "cards": 6,
+   "spells": 2,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 260,
+    "bestFloor": 5,
+    "towerFloor": 5
+   },
+   "chests": 1,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  }
+ ],
+ "wins_740_low_0fde819a": [
+  {
+   "mode": "arena",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 34.8,
+   "cards": 8,
+   "spells": 2,
+   "profileDelta": {
+    "trophies": 25,
+    "wins": 1,
+    "credits": 275
+   },
+   "chests": 1,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "boss",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": true,
+   "why": "TAŞ KOLOSUS DEVRİLDİ · PORTAL YIKILDI.",
+   "simSeconds": 11.499,
+   "cards": 2,
+   "spells": 1,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 200
+   },
+   "chests": 1,
+   "ledgers": {
+    "colossus": {
+     "level": 1,
+     "highest": 1,
+     "wins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "campaign",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 24.88,
+   "cards": 6,
+   "spells": 2,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 300
+   },
+   "chests": 1,
+   "ledgers": {
+    "campaign": {
+     "level": 11,
+     "highest": 10,
+     "wins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "dark",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 44.8,
+   "cards": 10,
+   "spells": 3,
+   "profileDelta": {
+    "trophies": 32,
+    "wins": 1,
+    "credits": 550
+   },
+   "chests": 1,
+   "ledgers": {
+    "secret": {
+     "darkWins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "echo",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": true,
+   "why": "Ayna Celladı’nı yendin.",
+   "simSeconds": 120.68,
+   "cards": 30,
+   "spells": 7,
+   "profileDelta": {
+    "credits": 38
+   },
+   "chests": 0,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "flag",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": true,
+   "why": "SANCAK HÂKİMİYETİ KAZANILDI · 90 puana önce ulaştın.",
+   "simSeconds": 41.52,
+   "cards": 10,
+   "spells": 3,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 260
+   },
+   "chests": 1,
+   "ledgers": {
+    "flag": {
+     "matches": 1,
+     "wins": 1,
+     "best": 90
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "secret",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 40.84,
+   "cards": 9,
+   "spells": 3,
+   "profileDelta": {
+    "trophies": 32,
+    "wins": 1,
+    "credits": 550
+   },
+   "chests": 1,
+   "ledgers": {
+    "secret": {
+     "stage": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "sky",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 25,
+   "cards": 6,
+   "spells": 2,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 285
+   },
+   "chests": 1,
+   "ledgers": {
+    "sky": {
+     "level": 5,
+     "highest": 5,
+     "wins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "tower",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 25.32,
+   "cards": 6,
+   "spells": 2,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 260,
+    "bestFloor": 5,
+    "towerFloor": 5
+   },
+   "chests": 1,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  }
+ ],
+ "losses_800_0fde819a": [
+  {
+   "mode": "arena",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": false,
+   "why": "Portalların düştü. Rakip büyücü savunmanı aştı; destene ve kart seviyelerine göz",
+   "simSeconds": 39.6,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {
+    "credits": 40
+   },
+   "chests": 1,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "boss",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": false,
+   "why": "Portalların düştü. Rakip büyücü savunmanı aştı; destene ve kart seviyelerine göz",
+   "simSeconds": 50.233,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {
+    "credits": 40
+   },
+   "chests": 1,
+   "ledgers": {
+    "colossus": {
+     "losses": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "campaign",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 31.4,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 300
+   },
+   "chests": 1,
+   "ledgers": {
+    "campaign": {
+     "level": 11,
+     "highest": 10,
+     "wins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "dark",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": false,
+   "why": "Düello portallarının ortak canı tükendi.",
+   "simSeconds": 39.48,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {
+    "trophies": -10,
+    "credits": 375
+   },
+   "chests": 1,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "echo",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": false,
+   "why": "Savunma portalın düştü.",
+   "simSeconds": 44.72,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {},
+   "chests": 0,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "flag",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": false,
+   "why": "Rakip 90 bayrak puanına önce ulaştı.",
+   "simSeconds": 54.8,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {
+    "credits": 40
+   },
+   "chests": 1,
+   "ledgers": {
+    "flag": {
+     "matches": 1,
+     "losses": 1,
+     "best": 53
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "secret",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": false,
+   "why": "Düello portallarının ortak canı tükendi.",
+   "simSeconds": 39.48,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {
+    "trophies": -10,
+    "credits": 375
+   },
+   "chests": 1,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "sky",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": false,
+   "why": "Portalların düştü. Rakip büyücü savunmanı aştı; destene ve kart seviyelerine göz",
+   "simSeconds": 52.08,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {
+    "credits": 40
+   },
+   "chests": 1,
+   "ledgers": {
+    "sky": {
+     "level": 4,
+     "losses": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "tower",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": false,
+   "why": "Portalların düştü. Rakip büyücü savunmanı aştı; destene ve kart seviyelerine göz",
+   "simSeconds": 53.08,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {
+    "credits": 40,
+    "towerFloor": 4
+   },
+   "chests": 1,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  }
+ ],
+ "losses_740_low_0fde819a": [
+  {
+   "mode": "arena",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": false,
+   "why": "Portalların düştü. Rakip büyücü savunmanı aştı; destene ve kart seviyelerine göz",
+   "simSeconds": 39.6,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {
+    "credits": 40
+   },
+   "chests": 1,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "boss",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": false,
+   "why": "Portalların düştü. Rakip büyücü savunmanı aştı; destene ve kart seviyelerine göz",
+   "simSeconds": 50.849,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {
+    "credits": 40
+   },
+   "chests": 1,
+   "ledgers": {
+    "colossus": {
+     "losses": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "campaign",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 31.4,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 300
+   },
+   "chests": 1,
+   "ledgers": {
+    "campaign": {
+     "level": 11,
+     "highest": 10,
+     "wins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "dark",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": false,
+   "why": "Düello portallarının ortak canı tükendi.",
+   "simSeconds": 39.48,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {
+    "trophies": -10,
+    "credits": 375
+   },
+   "chests": 1,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "echo",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": false,
+   "why": "Savunma portalın düştü.",
+   "simSeconds": 44.72,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {},
+   "chests": 0,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "flag",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": false,
+   "why": "Rakip 90 bayrak puanına önce ulaştı.",
+   "simSeconds": 54.8,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {
+    "credits": 40
+   },
+   "chests": 0,
+   "ledgers": {
+    "flag": {
+     "matches": 1,
+     "losses": 1,
+     "best": 53
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "secret",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": false,
+   "why": "Düello portallarının ortak canı tükendi.",
+   "simSeconds": 39.48,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {
+    "trophies": -10,
+    "credits": 375
+   },
+   "chests": 1,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "sky",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": false,
+   "why": "Portalların düştü. Rakip büyücü savunmanı aştı; destene ve kart seviyelerine göz",
+   "simSeconds": 52.08,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {
+    "credits": 40
+   },
+   "chests": 1,
+   "ledgers": {
+    "sky": {
+     "level": 4,
+     "losses": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "tower",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": false,
+   "why": "Portalların düştü. Rakip büyücü savunmanı aştı; destene ve kart seviyelerine göz",
+   "simSeconds": 53.08,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {
+    "credits": 40,
+    "towerFloor": 4
+   },
+   "chests": 1,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  }
+ ],
+ "campaign_zero_card_losses": [
+  {
+   "mode": "campaign",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 740,
+   "low": true,
+   "seed": 51150,
+   "win": false,
+   "why": "Portalların düştü. Rakip büyücü savunmanı aştı; destene ve kart seviyelerine göz",
+   "simSeconds": 43.48,
+   "cards": 0,
+   "spells": 0,
+   "profileDelta": {},
+   "chests": 1,
+   "ledgers": {
+    "campaign": {
+     "level": 10,
+     "highest": 1,
+     "losses": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "campaign",
+   "sha": "0fde819a0fb7cdf1d234bcc638d8c16e3e327e4b556cfe2118305cc0b6a4f5db",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": false,
+   "why": "Portalların düştü. Rakip büyücü savunmanı aştı; destene ve kart seviyelerine göz",
+   "simSeconds": 43.48,
+   "cards": 0,
+   "spells": 0,
+   "profileDelta": {},
+   "chests": 1,
+   "ledgers": {
+    "campaign": {
+     "level": 10,
+     "highest": 1,
+     "losses": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  }
+ ],
+ "base_bcd7f00e_800_same_seed": [
+  {
+   "mode": "arena",
+   "sha": "bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 34.8,
+   "cards": 8,
+   "spells": 2,
+   "profileDelta": {
+    "trophies": 25,
+    "wins": 1,
+    "credits": 275
+   },
+   "chests": 1,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "boss",
+   "sha": "bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "TAŞ KOLOSUS DEVRİLDİ · PORTAL YIKILDI.",
+   "simSeconds": 11.515,
+   "cards": 2,
+   "spells": 1,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 200
+   },
+   "chests": 1,
+   "ledgers": {
+    "colossus": {
+     "level": 1,
+     "highest": 1,
+     "wins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "campaign",
+   "sha": "bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 24.88,
+   "cards": 6,
+   "spells": 2,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 300
+   },
+   "chests": 1,
+   "ledgers": {
+    "campaign": {
+     "level": 11,
+     "highest": 10,
+     "wins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "dark",
+   "sha": "bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 44.8,
+   "cards": 10,
+   "spells": 3,
+   "profileDelta": {
+    "trophies": 32,
+    "wins": 1,
+    "credits": 550
+   },
+   "chests": 1,
+   "ledgers": {
+    "secret": {
+     "darkWins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "echo",
+   "sha": "bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "Ayna Celladı’nı yendin.",
+   "simSeconds": 120.68,
+   "cards": 30,
+   "spells": 7,
+   "profileDelta": {
+    "credits": 38
+   },
+   "chests": 0,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "flag",
+   "sha": "bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "SANCAK HÂKİMİYETİ KAZANILDI · 90 puana önce ulaştın.",
+   "simSeconds": 41.52,
+   "cards": 10,
+   "spells": 3,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 260
+   },
+   "chests": 1,
+   "ledgers": {
+    "flag": {
+     "matches": 1,
+     "wins": 1,
+     "best": 90
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "secret",
+   "sha": "bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 40.84,
+   "cards": 9,
+   "spells": 3,
+   "profileDelta": {
+    "trophies": 32,
+    "wins": 1,
+    "credits": 550
+   },
+   "chests": 1,
+   "ledgers": {
+    "secret": {
+     "stage": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "sky",
+   "sha": "bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 25,
+   "cards": 6,
+   "spells": 2,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 285
+   },
+   "chests": 1,
+   "ledgers": {
+    "sky": {
+     "level": 5,
+     "highest": 5,
+     "wins": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  },
+  {
+   "mode": "tower",
+   "sha": "bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": true,
+   "why": "",
+   "simSeconds": 25.32,
+   "cards": 6,
+   "spells": 2,
+   "profileDelta": {
+    "wins": 1,
+    "credits": 260,
+    "bestFloor": 5,
+    "towerFloor": 5
+   },
+   "chests": 1,
+   "ledgers": {},
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  }
+ ],
+ "sky_counter_check_94a8747f": [
+  {
+   "mode": "sky",
+   "sha": "94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da",
+   "width": 800,
+   "low": false,
+   "seed": 51150,
+   "win": false,
+   "why": "Portalların düştü. Rakip büyücü savunmanı aştı; destene ve kart seviyelerine göz",
+   "simSeconds": 52.08,
+   "cards": 1,
+   "spells": 0,
+   "profileDelta": {
+    "credits": 40
+   },
+   "chests": 1,
+   "ledgers": {
+    "sky": {
+     "level": 4,
+     "losses": 1
+    }
+   },
+   "pageErrors": 0,
+   "tickErrors": 0,
+   "outgoing": []
+  }
+ ],
+ "sky_counter_check_detail": {
+  "hubStatusSky": {
+   "level": 5,
+   "highest": 0,
+   "wins": 0,
+   "losses": 1
+  },
+  "profileSky": {
+   "level": 5,
+   "highest": 0,
+   "wins": 0,
+   "losses": 1
+  },
+  "ledgerAfter": {
+   "level": 5,
+   "highest": 0,
+   "wins": 0,
+   "losses": 1
+  }
+ }
+}
