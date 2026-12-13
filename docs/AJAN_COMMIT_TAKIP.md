@@ -1480,3 +1480,10 @@ a4576bc — RC1.3 geçiş, durdurma ve geri dönüş planı sunucu/rc1/RC13-GECI
 - Taban birleşik 326 `3becfe97` + Astra aa5259e (`3983bbaf`) → `fa799c03`; `qa/phase28-claude-fbx/apply.py` hash kapılı, tersinir, yalnız `AFNewMinions.draw` ortak yolu (4 çapa). ChatGPT entegrasyonu için teslim.
 - Kök neden: ortak atlas yolunda stride sanattaki basan ayaktan uzun ve çözünürlüğe bağlı; kare tutulurken sprite süzülüyor. Rig (33) GL'de zaten kilitli; 2D skin2D yedeği kayar (Astra motor alanı, değiştirilmedi).
 - 11 minyonda kare kilidi %0–5 → %23–69 (iki ayaklı Fırtına %0→%45, dört ayaklı Gece %0→%69, uçan Saat değişmedi). Kalabalık/doğal savaş hata 0, derinlik 0. A04–A15 yeni atlaslara dokunulmadı. Kanıt özel Drive: Claude_FL1_ayak_kilidi_326_kanit.zip.
+
+
+### RC1.4b Gökyüzü Adaları Ada 1 mağlubiyet denetimi (13.12.2026 04.30 TSİ planlı koşu)
+- Dot / bağımsız QA; resmî ref `066c50bec8b59a32a04bc4f20450e684c3ca8d46`, giriş/çıktı HTML SHA-256 `256d9a5709ea529af7c95d904d97996a0ab00a7f81d29d3379d3d83d57fac0b6`. 15 parça ve 3 HTTP gövdesi eşleşti. Kod yaması veya entegrasyon yok.
+- 800×360 izole yerel Chromium, temiz misafir, eğitim ve eşleşme geçişi QA ile atlandı; normal motor ve gerçek sürüklemeyle 1 kart. 44 sn doğal mağlubiyet, portallar 0–34174 (39819 alınan hasar). +40 kredi/+35 TP, 0 kupa/kristal, Ada 1/en iyi 0. +1 sandık rehber kimliği ve zamanlayıcısıyla doğrulandı; galibiyet sandığı değil. Tek maç/tek mod sonucu; iki soğuk Chromium açılışında 290 kredi ve kayıt aynı; 0 hata.
+- Güvenilir Moda Dön tıklaması doğru Gökyüzü Adaları ekranına döndü. **Açık görsel sayaç uyuşmazlığı:** üst bölüm Mağlubiyet 0, alttaki Gök Kristali paneli Mağlubiyet 1. Eski `af36Sky.losses` 0 kalırken kullanılan kalıcı mod kaydı `afpModeRewards.sky.losses` 1; ödül, ilerleme ve gerçek maç kaydı sağlam. Yayın engeli olarak sınıflandırılmadı, küçük arayüz yaması uygulanmadı.
+- Özel Drive kanıtı sahibi dışında paylaşılmadı; indirilen 1.561.291 B ZIP CRC/SHA-256 `a1bce54d151cf4f7fb0a1e28b1d440f4f887edf3636a1a15bfd95822e10ed0ca`. Fiziksel cihaz, canlı, Play kabulü değil.
