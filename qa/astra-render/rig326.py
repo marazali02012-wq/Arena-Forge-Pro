@@ -5,6 +5,49 @@ from pathlib import Path
 
 BASE = 'c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dcaa5305e9'
 EDITS = [
+    ("""const af318SkinCache=new WeakMap(),af318TextureCache=new WeakMap();""",
+     """const af318SkinCache=new WeakMap(),af318TextureCache=new Map();
+// 512 x 256 RGBA. Avoid retaining all historical roster textures, but do
+// not evict a larger active crowd only to decode it again next frame.
+function afRigTexture(K,a,arena){
+ const now=performance.now();
+ if(af318TextureCache.size>=12){
+   for(const [kind,item] of af318TextureCache){
+     if(now-item.used>2000)af318TextureCache.delete(kind);
+   }
+ }
+ // Match uTone and the lower-body lighting ramp in the WebGL fragment shader.
+ // Keep straight-alpha samples until the existing weapon compositing step.
+ const tone=K.rig.tone||[1,1],sat=Math.min(1.24,tone[1]*(arena?1.18:1.10));
+ const lut=new Float32Array(256);
+ for(let i=0;i<256;i++)lut[i]=Math.pow(i/255,tone[0])*255;
+ for(let y=0;y<256;y++){
+   const v=(y+1-K.meta.base)/(K.Hs*.22)+1;
+   const shade=1-.16*sstep(.7,1,v);
+   for(let j=y*2048,end=j+2048;j<end;j+=4){
+     if(!a[j+3])continue;
+     const r=lut[a[j]],g=lut[a[j+1]],b=lut[a[j+2]];
+     const l=r*.2126+g*.7152+b*.0722;
+     a[j]=((l+(r-l)*sat-127.5)*1.025+127.5)*shade;
+     a[j+1]=((l+(g-l)*sat-127.5)*1.025+127.5)*shade;
+     a[j+2]=((l+(b-l)*sat-127.5)*1.025+127.5)*shade;
+   }
+ }
+ const entry={pixels:a,arena,used:now};
+ af318TextureCache.set(K,entry);
+ return a;
+}"""),
+    ("let a=af318TextureCache.get(K);if(a)return a;",
+     """const arena=window.__AFP_TROPHY_ARENA_VIBRANCE===true;
+ const entry=af318TextureCache.get(K);
+ if(entry&&entry.arena===arena){entry.used=performance.now();return entry.pixels;}"""),
+    ("a=g.getImageData(0,0,512,256).data;af318TextureCache.set(K,a);return a;",
+     "return afRigTexture(K,g.getImageData(0,0,512,256).data,arena);"),
+    ("""     const tone=window.__AFP_TROPHY_ARENA_VIBRANCE===true?afArenaTintFilter:'';
+     const glow=flash&&flash[3]>0?'brightness('+(1+Math.min(.42,flash[3]))+')':'';
+     ctx.filter=tone&&glow?tone+' '+glow:tone||glow||'none';""",
+     """     // Static tone is already baked. Preserve the P2 clip and live hit pulse.
+     ctx.filter=flash&&flash[3]>0?'brightness('+(1+Math.min(.42,flash[3]))+')':'none';"""),
     ("""function af318SkinBegin(){af318SkinBudgetStart=performance.now();af318SkinMade=0;}""",
      """// Reserve first access for a skipped, overdue unit. Do not reorder painting.
 let afSkinTurn=null,afSkinNext=null,afSkinWait=0;

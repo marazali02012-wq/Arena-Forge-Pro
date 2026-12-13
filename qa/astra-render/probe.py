@@ -39,13 +39,15 @@ with sync_playwright() as pw:
     p.wait_for_timeout(1200)
     print('home',ev('lab.status()'))
     if "gait" in sys.argv[3:]:
-        ev("window.__afSeed=97;window.__AF321_FIXED_DPR=true;lab.start();lab.mode('2d')")
-        ev("gait.init(['af37_kilicli_asker','af37_orman_okcu','af37_agir_zirhli'])")
-        p.wait_for_timeout(500)
-        r=ev("gait.run()")
-        (out/'walk.png').write_bytes(base64.b64decode(r.pop('png')))
-        (out/'walk.json').write_text(json.dumps(r))
-        print('walk',ev('lab.status()'))
+        ev("x=>window.__afQAGL=x",'shader' in sys.argv)
+        ev("window.__afSeed=97;window.__AF321_FIXED_DPR=true;lab.start();lab.mode(window.__afQAGL?'gl':'2d')")
+        if 'sheet' not in sys.argv:
+            ev("gait.init(['af37_kilicli_asker','af37_orman_okcu','af37_agir_zirhli'])")
+            p.wait_for_timeout(500)
+            r=ev("gait.run()")
+            (out/'walk.png').write_bytes(base64.b64decode(r.pop('png')))
+            (out/'walk.json').write_text(json.dumps(r))
+            print('walk',ev('lab.status()'))
         if 'sheet' in sys.argv:
             types=ev('gait.types()')
             rows=[]
@@ -53,12 +55,14 @@ with sync_playwright() as pw:
                 group=types[i:i+3]
                 ev("t=>gait.init(t)",group)
                 p.wait_for_timeout(280)
-                ev('lab.redraw()')
+                for _ in range(3):
+                    ev('lab.redraw()')
+                    p.wait_for_timeout(20)
                 r=ev('t=>gait.capture(t)',group)
                 rows+=r['rows']
                 (out/f"group{i:02}.png").write_bytes(base64.b64decode(r['png']))
             (out/'units.json').write_text(json.dumps(rows))
-            print(len(rows),[x for x in rows if not x[1]],ev('lab.status()'))
+            print(len(rows),[x for x in rows if not x[1]],ev('[lab.status(),lab.engine.diag.rendererKind,lab.engine.diag.drawCalls]'))
         print(errors)
         sys.exit(0)
     if "screens" in sys.argv[3:]:
