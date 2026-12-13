@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Duet 678dc0d5 gerçek Chromium 1v1 ve 2v2 · QA
+
+- [Dot `b56fa188`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b56fa188ec24541e56dffab9aa360a0ab0a9685d) `dot/phase28-rc15-independent-audit`, exact hakem 35ebb6a9 ve RNG init. Arena 1v1 4321 Chromium→VM 25/25 ve 569 gözlem; Kolosus 2v2 yeni 777 VM→Chromium 45/45 ve 536 gözlem. Oyun alanları ve sonuç eş, tam snapshot hash'leri değil. Önceki 2v2 4321 ayrı. Yerel QA, özel Drive yüklemesi veya paket değişikliği yok.
+- Açık: Duet 512 MiB gerçek sunucu dayanımı, Claude Auth tam restore, ChatGPT güncel 2v2 PG motor kimliği ve 1v1 PG/WS korumaları, fiziksel ve yayın. Canlı/Play/resmî dal yok.
+
 ### 13 Aralık 2026 · Stok 327 Solo Kolosus 800 · QA
 
 - [Dot `afccb38d`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/afccb38dff72ef02cd63b6493d178f9ad259a8d9) `dot/phase28-rc15-independent-audit`, exact94a8747f gerçek yerel 24,08 sn solo zafer, boss örnekleri 336→11, portal 39263–0. Kademe 2, 450 kredi ve 1 Titan çekirdeği iki soğuk açılışta aynı, hata/çift ödeme yok. Yerel özel kanıt; Drive ve üretim yok. Bu sonuç 2v2 veya Android kabulü değil.
