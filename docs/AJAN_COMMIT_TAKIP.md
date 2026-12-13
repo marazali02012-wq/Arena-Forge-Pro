@@ -1,5 +1,9 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Stok RC1.5 Gökyüzü Adaları 800 · QA
+
+- [Dot `e0ecb79c`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e0ecb79c853accb463eabf8d2b8bb74133df11e8) `dot/phase28-rc15-independent-audit`, exact 94a8747f gerçek yerel Ada 1 mağlubiyeti. Üst ve alt 0Z/1M, +40 kredi/+35 TP/0 kristal, iki soğuk açılış aynı. Yerel CRC kanıt; Drive, kaynak ve fiziksel/canlı değişiklik yok. QA, entegrasyon kuyruğu değil.
+
 ### 13 Aralık 2026 · RC1.5 M53 gerçek maç ve yayın kapısı güncellemesi · QA
 
 - [Dot `6d39319f`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6d39319f4b96ceda0840a8dc7f0ab0887b3f0c5d) `dot/phase28-rc15-independent-audit`: exact 94a8747f, M53 740 gerçek yerel BOT maçında 3/3 rakip seçme/isabet/sabitleme, 1,05 sn, daha yakın dostlar seçilmedi. Tek uygun rakip; çoklu rakip/bariyer/ters takım açık. CRC yerel kanıt, Drive yüklemesi veya kaynak değişikliği yok.
