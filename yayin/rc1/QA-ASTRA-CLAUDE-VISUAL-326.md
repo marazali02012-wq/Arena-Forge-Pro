@@ -1,0 +1,7 @@
+# 326 Astra + Claude birleşik görsel QA
+Taban 3983bbafaa295721fc36d684b2c75bcd771d699428b01379f1e90356453da476 (aa5259e).
+- Astra f6e1598 groups.py blob 53cba0f1560474a5b23deb4b756651c047a6c878: 18 benzersiz çapa, ters dönüş byte exact; yeniden üretim b5100c9dbe97c3de29a8eb98831fcdc873855515b3f7e3e83eaa7a0fc2f73c7d.
+- Claude d2b204cce67f42dad90fbc14c7a3a9a42cd176f2 FL1 blob ac2adc8fd5b281b4eef8b8d51a1c6133b662b4f9: 4 benzersiz çapa, ters dönüş byte exact; ayrı çıktı 0ba991f9a02ffcc39c37fd6cfbb389fd3b64025b1bcf4d71da70a32f8c1d10c3. Astra çıktısı üzerinde aynı 4 çapa ve ters dönüş PASS.
+- Birleşik HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dcaa5305e9 (121078330 B). 112 çalıştırılabilir script Node VM parse PASS (JSON vb. hariç). Queue Node VM testi 60x24 bağımsız pose snapshot, 1440→24 allocation, grip korundu. Kontrollü Chromium 800x360 DPR2, 6 Ayaz, 36 adım, poz değişikliği 0, page/draw error 0, aynı boyut resize merkez alfa 255→255. Bu sonuç gerçek doğal maç, 59/59 birleşik yeniden test, FBX üretimi veya fiziksel Android FPS değildir. 
+- Kullanıcı ZIP Arena_Forge_Pro_326_ASTRA_CLAUDE_GORSEL_TEST.zip 88705150 B, SHA256 116cd0a92be7b444076fbaaecac366ce357a33e3a41ba50535463a71f66c783d, CRC ve iç HTML doğrulandı. P2/hesap/denge korunur. Yeni hakem ve AAB yok, özel Drive yeni yedek yok. Yayın RED.
+- Yeniden üretim: aa5259e exact çıktı üzerinde Astra groups.py (f6e1598), sonra Claude FL1 edits (d2b204c, base hash kontrolü yalnız birleşik Astra pinine uyarlanır; 4 çapa ve ters dönüş zorunlu). Eski patch.py tekrar uygulanmaz.
