@@ -1,0 +1,9 @@
+'use strict';
+const fs=require('node:fs'),os=require('node:os'),path=require('node:path'),assert=require('node:assert/strict'),{test}=require('node:test');
+const {stage}=require('./stage-overlay.cjs');
+const files=[['sunucu/duel/host.cjs','host.cjs'],['sunucu/kolosus/pg327.cjs','pg327.cjs'],['sunucu/kolosus/pg327.sql','pg327.sql']];
+function fixture(t){const tmp=fs.mkdtempSync(path.join(os.tmpdir(),'afp-overlay-'));t.after(()=>fs.rmSync(tmp,{recursive:true,force:true}));const root=path.join(tmp,'source'),dest=path.join(tmp,'overlay');for(const [p,f] of files){const target=path.join(root,p);fs.mkdirSync(path.dirname(target),{recursive:true});fs.copyFileSync(path.join(process.env.AFP_EXACT_DIR||__dirname,f),target)}return {root,dest}}
+test('all three exact outputs; source untouched',t=>{const {root,dest}=fixture(t);const before=files.map(([p])=>fs.readFileSync(path.join(root,p)));const m=stage(root,dest);assert.equal(m.files.length,3);assert.deepEqual(JSON.parse(fs.readFileSync(path.join(dest,'manifest.json'))),m);assert.deepEqual(files.map(([p])=>fs.readFileSync(path.join(root,p))),before);for(const [p] of files)assert.ok(fs.statSync(path.join(dest,p)).size>0)});
+for(const [p] of files)test('changed source refuses entire overlay: '+p,t=>{const {root,dest}=fixture(t);fs.appendFileSync(path.join(root,p),'\n');assert.throws(()=>stage(root,dest),/upstream changed/);assert.equal(fs.existsSync(dest),false)});
+test('existing destination preserved',t=>{const {root,dest}=fixture(t);fs.mkdirSync(dest);fs.writeFileSync(path.join(dest,'keep'),'original');assert.throws(()=>stage(root,dest),/EEXIST/);assert.equal(fs.readFileSync(path.join(dest,'keep'),'utf8'),'original')});
+test('cannot write inside source',t=>{const {root}=fixture(t);assert.throws(()=>stage(root,path.join(root,'new')),/outside source/);assert.equal(fs.existsSync(path.join(root,'new')),false)});
