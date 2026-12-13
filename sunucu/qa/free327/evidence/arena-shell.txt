@@ -1,0 +1,8 @@
+{
+  mode: 'arena',
+  variant: 'packed',
+  seq: [ 0, 11, 12, 0, 0 ],
+  verdict: { winnerSeat: 2, captures: { '1': 0, '2': 0 } },
+  digest: '3c91aa287093e63dd5644e8606efee9b35455f4aadb196b6f50e82a54e0d5b1c'
+}
+{"args": ["arena", "packed"], "peakMiB": 561.0, "browserMiB": 417.5, "exit": 0}

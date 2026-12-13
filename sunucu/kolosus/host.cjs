@@ -3,15 +3,19 @@ const fs=require('node:fs'),crypto=require('node:crypto'),http=require('node:htt
 const {createSession}=require('./session.cjs');
 const {openJournal}=require('./receipt.cjs');
 const PIN='35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b';
-function factory(env,admin){
- const html=fs.readFileSync(env.AFP_FOUR_HTML);
- if(crypto.createHash('sha256').update(html).digest('hex')!==PIN)throw Error('wrong referee build');
- if(!env.AFP_FOUR_DB)throw Error('persistent referee database required');
+function factory(env,admin,pg){
+ // AFP_REFEREE_ENGINE=vm runs the packed referee in a Node VM (sunucu/headless); default stays Chromium.
+ const vmh=env.AFP_REFEREE_ENGINE==='vm'?require('../headless/browser.cjs'):null;
+ const pack=vmh?.readPack(env.AFP_FOUR_PACK,PIN);
+ if(pack&&pack.mode!=='four')throw Error('wrong four-seat pack');
+ const html=pack?vmh.packSource(pack):fs.readFileSync(env.AFP_FOUR_HTML);
+ if(!pack&&crypto.createHash('sha256').update(html).digest('hex')!==PIN)throw Error('wrong referee build');
+ if(!pg&&!env.AFP_FOUR_DB)throw Error('persistent referee database required');
  const slots=require('./profiles.cjs').gearSlots(html);
- const journal=openJournal(env.AFP_FOUR_DB);
- const log=require('./recovery.cjs').recovery(env.AFP_FOUR_DB,PIN);
+ const journal=pg||openJournal(env.AFP_FOUR_DB);
+ const log=pg||require('./recovery.cjs').recovery(env.AFP_FOUR_DB,PIN);
  const max=Number(env.AFP_FOUR_MAX??1);
- if(!Number.isSafeInteger(max)||max<1)throw Error('invalid referee capacity');
+ if((pg&&max!==1)||!Number.isSafeInteger(max)||max<1)throw Error('invalid referee capacity');
  const savedRooms=log.rooms();
  if(savedRooms.length>max)throw Error('insufficient recovery capacity');
  let syncing=false;
@@ -25,12 +29,13 @@ function factory(env,admin){
    finally{syncing=false}
  }
  setInterval(sync,15000).unref();void sync();
- const {chromium}=require('playwright');
- const server=http.createServer((req,res)=>{
+ const {chromium}=pack?{chromium:vmh.chromium(pack)}:require('playwright');
+ // The VM pack needs no page server.
+ const server=pack?null:http.createServer((req,res)=>{
    if(req.url!=='/'){res.writeHead(404);res.end();return}
    res.setHeader('Content-Type','text/html; charset=utf-8');res.end(html);
  });
- server.listen(0,'127.0.0.1');server.unref();
+ server?.listen(0,'127.0.0.1');server?.unref();
  let count=0,blocked=0;
  function createMatch(id,users,release,saved){
    if(count>=max)throw Error('referee_capacity');
@@ -51,7 +56,7 @@ function factory(env,admin){
      if(browser)void browser.close().catch(()=>{});
    }
    async function update(steps,play,bots=[],expected){
-     cache=await page.evaluate(([steps,play,bots])=>{
+     const next=await page.evaluate(([steps,play,bots])=>{
        const f=window.referee;
        const accepted=play?f.play(...play):false;
        for(const seat of bots){
@@ -63,11 +68,13 @@ function factory(env,admin){
        return {accepted,stats:f.advance(steps),views:[1,2,3,4].map(i=>f.viewFor(i))};
      },[steps,play,bots]);
      if(closed)throw Error('room closed');
-     if(play&&!cache.accepted){
+     if(play&&!next.accepted){
        if(expected!==undefined)throw Error('rejected replay');
-       return;
+       return false;
      }
-     log.record(id,[steps,play,bots],cache,expected);
+     await log.record(id,[steps,play,bots],next,expected);
+     cache=next;
+     return true;
    }
    async function frame(){
      if(busy||closed)return;
@@ -99,10 +106,10 @@ function factory(env,admin){
            let state=seed;
            Math.random=()=>((state=Math.imul(1664525,state)+1013904223>>>0)/4294967296);
          },seed);
-         await page.goto('http://127.0.0.1:'+server.address().port+'/');
+         await page.goto(server?'http://127.0.0.1:'+server.address().port+'/':'about:blank');
          await page.evaluate(([id,seed,profiles])=>{window.referee=afpFourSeat(true,id,seed,profiles);referee.start()},[id,seed,profiles]);
          if(closed)throw Error('room closed');
-         if(!saved){log.begin(id,{users,profiles,seed});durable=true}
+         if(!saved){durable=true;await log.begin(id,{users,profiles,seed})}
          if(saved?.events.length){
            for(const event of saved.events)await update(...JSON.parse(event.input),event.digest);
          }else await update(0);
@@ -111,11 +118,11 @@ function factory(env,admin){
        }catch(e){stop(1011);throw e}
      },
      async play(i,cmd){
-       try{await update(0,[i,cmd]);return cache.accepted}
+       try{return await update(0,[i,cmd])}
        catch(e){stop(1011);throw e}
      },
      viewFor:i=>cache.views[i-1],verdict:()=>cache.stats.verdict
-   },{commit(...args){journal.commit(...args);durable=false;log.clean()}});
+   },{async commit(...args){try{await journal.commit(...args);durable=false;log.clean()}catch(e){stop(1011);throw e}}});
    if(saved)session.restore(users,saved.events).catch(e=>{
      console.error('[colossus] recovery failed',id,e.message);stop(1011);
    });

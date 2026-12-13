@@ -9,13 +9,21 @@ function stage(src,dest){
    s=s.replace(anchor,()=>code+'\n'+anchor);
  }
  before('async function handleMessage(ws, message) {',`
-const nativeDuel=process.env.AFP_DUEL_HTML?require('./duel/host.cjs').factory(process.env,adminClient):null;
-const four = process.env.AFP_FOUR_HTML ? require('./kolosus/gateway.cjs').gateway({
+const nativeDuel=process.env.AFP_DUEL_HTML||process.env.AFP_DUEL_PACK?require('./duel/host.cjs').factory(process.env,adminClient):null;
+let four=null;
+async function restoreFour(){
+const pg=process.env.AFP_JOURNAL==='postgres'?
+ await require('./kolosus/pg327.cjs').postgresJournal(adminClient):null;
+if(pg&&(!(process.env.AFP_FOUR_HTML||process.env.AFP_FOUR_PACK)||process.env.AFP_FOUR_DB))throw Error('ambiguous_journal_config');
+four = process.env.AFP_FOUR_HTML||process.env.AFP_FOUR_PACK ? require('./kolosus/gateway.cjs').gateway({
  authClient,buildId:BUILD_ID,protocol:PROTOCOL_VERSION,ttl:QUEUE_TTL_MS,
  occupied:id=>nativeDuel?.has(id)||joiningUsers.has(id)||[...waitingQueues.values()].some(q=>q.some(e=>e.user.id===id))||
  [...activeRooms.values()].some(r=>!['finished','aborted'].includes(r.status)&&r.clients.has(id)),
- createMatch:require('./kolosus/host.cjs').factory(process.env,adminClient)
-}) : null;`);
+ createMatch:require('./kolosus/host.cjs').factory(process.env,adminClient,pg)
+}) : null;
+}`);
+ before("server.listen(PORT, '0.0.0.0', () => {", 'restoreFour().then(()=>{');
+ before('function shutdown() {',"}).catch(()=>{console.error('journal startup failed');process.exit(1)});");
  before("    if (message.type === 'rejoin') { await rejoinRoom",`    if(message.modeId==='colossus'&&message.partySize===4){
       if(!four)throw Error('colossus_unavailable');
       return four.join(ws,message);
@@ -54,6 +62,8 @@ const four = process.env.AFP_FOUR_HTML ? require('./kolosus/gateway.cjs').gatewa
  fs.cpSync(path.join(__dirname,'duel'),path.join(dest,'duel'),{recursive:true});
  fs.copyFileSync(path.join(__dirname,'ranked.cjs'),path.join(dest,'ranked.cjs'));
  fs.cpSync(path.join(__dirname,'kolosus'),path.join(dest,'kolosus'),{recursive:true});
+ // VM referee code only. Packs are private build output and are passed by path (AFP_*_PACK).
+ fs.cpSync(path.join(__dirname,'headless'),path.join(dest,'headless'),{recursive:true,filter:f=>!/\.engine\.json$|private-engine|\.test\.cjs$|probe-vm|pack\.cjs$/.test(f)});
  fs.writeFileSync(path.join(dest,'server.js'),s);
 }
 module.exports=stage;

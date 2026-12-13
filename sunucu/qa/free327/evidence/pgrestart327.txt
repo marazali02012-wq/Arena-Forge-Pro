@@ -1,0 +1,11 @@
+{ restart: 0, seq: 13, bytes: 89 }
+{ restart: 1, seq: 22, bytes: 89 }
+✔ PG restart with pinned Chromium, reverse rejoin and acknowledged command (16603.452606ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 16702.313512

@@ -1,0 +1,8 @@
+{
+  mode: 'four',
+  variant: 'packed',
+  seq: [ 0, 9, 11, 10, 10 ],
+  verdict: { winner: 'B' },
+  digest: 'e28019b1c5411d7d1a1c178a4e0610282c8ba12b8e69665f23b26d2ebbc48c68'
+}
+{"args": ["four", "packed"], "peakMiB": 625.1, "browserMiB": 455.6, "exit": 0}

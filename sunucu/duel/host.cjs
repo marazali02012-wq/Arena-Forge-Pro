@@ -2,8 +2,15 @@
 const {openDuel,compile}=require('./referee.cjs');
 const {gearSlots,loadProfiles}=require('../kolosus/profiles.cjs');
 const {randomInt,randomUUID}=require('node:crypto');
+// AFP_REFEREE_ENGINE=vm runs the packed referee in a Node VM (sunucu/headless); default stays Chromium.
+function engine(env){
+ if(env.AFP_REFEREE_ENGINE!=='vm')return {html:compile(env.AFP_DUEL_HTML),chromium:()=>require('playwright').chromium};
+ const vmh=require('../headless/browser.cjs'),pack=vmh.readPack(env.AFP_DUEL_PACK,'35ebb6a9a465aabe3f062fb00fbceb32c11d3098cb1a628bd27c5ec83798403b');
+ if(pack.mode!=='arena')throw Error('wrong duel pack');
+ return {html:vmh.packSource(pack),chromium:()=>vmh.chromium(pack)};
+}
 function factory(env,admin){
- const html=compile(env.AFP_DUEL_HTML),slots=gearSlots(html),reserved=new Set();
+ const ref=engine(env),html=ref.html,slots=gearSlots(html),reserved=new Set();
  let occupied=false;
  async function start(mode,players){
   if(occupied||players.length!==2||players.some(p=>!p.ws.nativeDuel||p.user.isGuest))throw Error('duel_unavailable');
@@ -31,7 +38,7 @@ function factory(env,admin){
    const {data,error}=await admin.from('player_profiles').select('user_id,server_managed').in('user_id',users);
    if(error||users.some(uid=>!data?.some(p=>p.user_id===uid&&p.server_managed===true)))throw Error('managed_pair_required');
    if(closed)return;
-   browser=await require('playwright').chromium.launch({executablePath:env.CHROMIUM,chromiumSandbox:env.AFP_LOCAL_QA!=='1',args:['--disable-gpu']});
+   browser=await ref.chromium().launch({executablePath:env.CHROMIUM,chromiumSandbox:env.AFP_LOCAL_QA!=='1',args:['--disable-gpu']});
    if(closed){await browser.close();return}
    game=await openDuel(browser,html,{mode,id,seed,profiles});
    if(closed)return;

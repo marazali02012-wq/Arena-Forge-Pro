@@ -1,0 +1,13 @@
+✔ a failed transport cannot hide the verdict or duplicate settlement on rejoin (3.501234ms)
+✔ verified Supabase identity overrides client claims; guests, stale builds, duplicates and hot accounts excluded (3.648155ms)
+✔ service-only compact recovery, stale writer, ordered seats, atomic result (88.59101ms)
+✔ match only four distinct online accounts and reserve rejoin seat (3.287952ms)
+✔ four sockets, private hands, reconnect, replay and final verdict (40.538938ms)
+ℹ tests 5
+ℹ suites 0
+ℹ pass 5
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 512.086949
