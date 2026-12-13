@@ -214,6 +214,11 @@ public final class GameActivity extends Activity {
         loading.setVisibility(View.VISIBLE);
         loading.setOnClickListener(v -> {
             loading.setOnClickListener(null);
+            if (game == null) {
+                recreate();
+                return;
+            }
+            loadingGeneration++;
             loadingFailed = false;
             loadingLabel.setText("Oyun dosyaları yükleniyor…");
             loadingProgress.setProgress(0);
@@ -517,6 +522,21 @@ public final class GameActivity extends Activity {
 
     private final class LocalGameClient extends WebViewClient {
         @Override
+        public boolean onRenderProcessGone(WebView view, android.webkit.RenderProcessGoneDetail detail) {
+            if (view != game) return true;
+            loadingGeneration++;
+            pageReady = false;
+            waitingForBack = false;
+            if (view.getParent() instanceof FrameLayout) {
+                ((FrameLayout) view.getParent()).removeView(view);
+            }
+            view.destroy();
+            game = null;
+            if (!isFinishing() && !isDestroyed()) showLoadError();
+            return true;
+        }
+
+        @Override
         public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest request) {
             Uri uri = request.getUrl();
             if (!isLocal(uri)) return null;
@@ -549,7 +569,13 @@ public final class GameActivity extends Activity {
         public void onPageStarted(WebView view, String url, android.graphics.Bitmap favicon) {
             if (START.equals(url)) {
                 pageReady = false;
-                loadingGeneration++;
+                final long generation = ++loadingGeneration;
+                // A stalled renderer may never deliver onPageFinished or a paint callback.
+                loading.postDelayed(() -> {
+                    if (!isDestroyed() && generation == loadingGeneration && !pageReady && !loadingFailed) {
+                        showLoadError();
+                    }
+                }, 60000);
             }
         }
 
