@@ -1534,3 +1534,10 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 - FL3 doğru ölçüm: A05 kilit %0→%68 doğrulandı; A13 net 0,79→0,70, A14 net 0,78→0,68 (küçük). Önceki A13 "0,49→0,14" iddiası düzeltildi.
 - A06/A07/A15: yürüyüş sanatında zemine göre ilerleyen basan ayak yok → kalibrasyon ölçülebilir kazanç vermedi, değiştirilmedi.
 - 59 tür saldırı–isabet: 434 isabetin 422'si pozla eşleşti, 12 istisna periyodik hasar/özel iniş; gerçek uyumsuzluk kanıtlanmadı. KinemIQ aktarımı kanıtlı kazanç olmadan yapılmadı. Kanıt özel Drive: Claude_Tur4_*.zip.
+
+
+### FL3 P0 bağımsız doğrulama — ilk dalga (13.12.2026)
+- Ortak QA `3551ea5903e12db3cce694eea9035a8eda1b2ff2`; FL3 HTML `a210e0a485a74e3f230c08a88f881e245df6d1a1797c2dc165330862dc6ef4b4` (121.082.850 B); resmî sürüm `066c50be` FL3 değil. Altı alan ayrı ajanlarla başlatıldı, bu satır oyun yaması değildir.
+- Bağımsız paket readback: sahibiyle sınırlı HTML ZIP (88.706.658 B, `2291272bc200ae72dc329a884274d4a628886d497751851c8d2f89251d39920f`), CRC ve HTML hash eşleşti. Mevcut imzasız QA AAB 14 parça (89.435.611 B, `24561d111d2bb35cdaa737209806852ceabca08275005ef86bb9d3f7580703e9`); parça hash'leri/CRC ve gömülü HTML birebir eşleşti. Beş ters düzenleme `b4ef73a9…` kaynağını birebir döndürdü; ileri uygulama kesin FL3'e döndü. Bu, telefon kurulumu veya canlı geri dönüş testi değildir.
+- Hesap: exact FL3 kaynakta eski RAM'in geri yüklenen kaydı ezmesine karşı Node VM 7/7; gerçek Google/cihaz testi değil. 2v2: QA HEAD sunucu kaynaklarıyla localhost 4 WebSocket koltuğu, 3'te başlamama, aynı koltuğa dönüş, 4 tek sonuç paketi, 1 SQLite makbuzu/1 mock RPC. Bu FL3 oyun istemcileri veya gerçek insanlar değil; FL3 eşleşmiş referee/kapsam kanıtı açık. 1v1 için çizim reçetesi kapsamı doğrulandı; runtime kabulü bekliyor.
+- Dokuz mod bağımsız koşuları ve Sky sayacı üzerinde çalışılıyor. Resmî dal, üretim, Play değişmedi. Özel kanıt bağlantısı bu kayda eklenmedi.
