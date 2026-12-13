@@ -1,0 +1,10 @@
+[
+  [ 'flag', 'flag', true ],
+  [ 'colossus', 'boss', true ],
+  [ 'tower', 'tower', true ],
+  [ 'campaign', 'campaign', true ],
+  [ 'sky', 'sky', true ],
+  [ 'dark', 'duel', true ],
+  [ 'secret', 'duel', true ],
+  [ 'echo', 'echo', true ]
+]
