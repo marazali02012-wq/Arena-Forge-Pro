@@ -1666,3 +1666,7 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 ### FL3 Gökyüzü Adaları 740 doğal zafer ve tutarlı sayaç
 - Exact FL3 `a210e0a485a74e3f230c08a88f881e245df6d1a1797c2dc165330862dc6ef4b4`: stok 740×360, temiz misafir, güvenilir gerçek giriş/ADA 1 ve AFP36 mode sky/level1. 35 sn doğal yerel BOT zaferi/9 gerçek kart. +265 kredi/+100 TP/0 kupa, 1 tek sonuçla +2 Gök Kristali; kazanılmış normal sandık yok, 1 rehber sandığı ayrı. DEVAM doğru ADA 2'yi açtı; üst/eski ve alt/ödül sayaçları ikisi 1 zafer/0 kayıp, iki soğuk açılış mühür ve para/ödül aynı. Önceki 800 köprü kaynaklı çelişki burada yok; eski kayıt taşıma, 800 zafer ve fiziksel ayrı.
 - Özel Drive ZIP 242.150 B `5ecd9945e0c33b5c2e0fc43cb0ca1ac77f1afb681ac013d8a4502ee088f968e5`, owner-only SHA/CRC readback. Oyun kodu, ana dal, canlı ve Play değişmedi.
+
+
+### FL3 Sancak 800 stok giriş doğal zaferi
+- Exact FL3 `a210e0a485a74e3f230c08a88f881e245df6d1a1797c2dc165330862dc6ef4b4`, 800×360 temiz misafir, gerçek Sancak düğmesi, stok doğrudan BOT (eşleşme/timer bayrağı değiştirilmedi). 61 sn/14 gerçek kart, üç bayrak altı sahiplik geçişi, doğal 90,01–68,66 zafer ve 2 dost ele geçirme. +260 kredi/+100 TP/0 kupa, 2 madalya bir makbuz, yalnız rehber sandığı. Güvenilir DEVAM doğru Sancak MAÇ1/ZAFER1/EN İYİ90; 2 soğuk açılış mühür aynı. 740 ikinci maç ve gerçek online Sancak/Android ayrı. Özel ZIP 219.939 B `6f86d9eb9e9c8b3e4fb55a6934b2d267cde523f413f7b6b2df3585c490322a3e`; SHA/CRC/ACL readback. Kod/resmî dal/canlı/Play değişmedi.
