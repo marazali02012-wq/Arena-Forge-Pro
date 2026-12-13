@@ -10,7 +10,7 @@ require('node:test')('one payout per player per match under concurrent and repla
  assert.equal(process.env.AFP_DISPOSABLE_DB,'yes');
  const db=new Pool({max:12});t.after(()=>db.end());
  const q=(s,a)=>db.query(s,a);
- await q(`do $$begin if not exists(select from pg_roles where rolname='anon') then create role anon;create role authenticated;create role service_role;end if;end$$;
+ await q(`do $$begin if not exists(select from pg_roles where rolname='anon') then create role anon;create role authenticated;create role service_role bypassrls;end if;end$$;
  create schema auth;create function auth.uid() returns uuid language sql as $$select null::uuid$$;
  create table player_profiles(id uuid primary key default gen_random_uuid(),created_at timestamptz,user_id uuid unique,nickname text,level int,coins int,save_data jsonb);
  create table afp_mode_matches(id uuid primary key default gen_random_uuid(),mode_id text not null,server_room_id text unique not null,status text,protocol_version int,build_id text not null,verified bool,result_json jsonb,created_at timestamptz,started_at timestamptz,finished_at timestamptz);

@@ -4,7 +4,7 @@ require('node:test')('RC1 preflight, rollback, privilege drift, commit and old p
  const c=new Client();await c.connect();t.after(()=>c.end());
  const q=s=>c.query(s);
  assert.equal((await q('select current_database() db')).rows[0].db,'rc1_rehearsal');
- await q(`do $$begin if not exists(select from pg_roles where rolname='anon') then create role anon;create role authenticated;create role service_role;end if;end$$;
+ await q(`do $$begin if not exists(select from pg_roles where rolname='anon') then create role anon;create role authenticated;create role service_role bypassrls;end if;end$$;
  create schema auth;create function auth.uid() returns uuid language sql as $$select null::uuid$$;
  create table player_profiles(id uuid primary key default gen_random_uuid(),created_at timestamptz,user_id uuid unique,nickname text,level int,coins int,save_data jsonb);
  grant insert,update,delete on player_profiles to authenticated;

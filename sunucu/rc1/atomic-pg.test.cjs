@@ -8,7 +8,7 @@ if(E.AFP_DISPOSABLE_DB!=='yes'||!/^\/[a-zA-Z0-9_./-]+\/afp-pg\.[a-zA-Z0-9]{8}$/.
 const dir=path.resolve(E.AFP_RC1_DIR||__dirname);
 function exact(file,pin){const raw=fs.readFileSync(file);assert.equal(createHash('sha1').update('blob '+raw.length+'\0').update(raw).digest('hex'),pin,'source changed: '+file);return raw.toString('utf8')}
 const migrationFile=path.join(dir,'migration.cjs');
-exact(migrationFile,'35181029948004b968956d1a27f782f97c5ecd15');
+exact(migrationFile,'2e0ee4bf4f7c2d913389d503a9360701a9b79253');
 const trophy=exact(path.join(dir,'../01_kupa_otorite.sql'),'4dd7441a477f6aec34b95fcb0fd8b4caad386b11');
 const guardFile=path.join(dir,'rc15-rollback-guard.cjs');
 exact(guardFile,'06a432ef9fe66730166d56127c2919497f1fb53a');
@@ -19,7 +19,7 @@ test('real PostgreSQL atomic rollback preserves journals on refusal and restores
  const q=(s,a)=>c.query(s,a);
  const target=(await q("select inet_server_addr() is null as local_socket,current_database() as db,current_user as usr,to_regclass('public.player_profiles') as profiles")).rows[0];
  assert.deepEqual(target,{local_socket:true,db:'rc1_rehearsal',usr:'postgres',profiles:null});
- await q(`create role anon nologin;create role authenticated nologin;create role service_role nologin;
+ await q(`create role anon nologin;create role authenticated nologin;create role service_role nologin bypassrls;
  create schema auth;create function auth.uid() returns uuid language sql as $$select null::uuid$$;
  create table public.player_profiles(id uuid primary key default gen_random_uuid(),created_at timestamptz,user_id uuid unique,nickname text,level int,coins int,save_data jsonb);
  grant insert,update,delete on public.player_profiles to authenticated;

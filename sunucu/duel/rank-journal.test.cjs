@@ -11,7 +11,7 @@ const E=process.env;
 if(E.AFP_DISPOSABLE_DB!=='yes'||!/^\/[a-zA-Z0-9_./-]+\/afp-pg\.[a-zA-Z0-9]{8}$/.test(E.PGHOST||'')||E.PGPORT!=='55432'||E.PGUSER!=='postgres'||E.PGDATABASE!=='rc1_rehearsal'||E.PGSERVICE||E.PGHOSTADDR)throw Error('disposable socket-only PostgreSQL required');
 const dir=path.resolve(E.AFP_RC1_DIR||path.join(__dirname,'../rc1'));
 const migrationFile=path.join(dir,'migration.cjs');
-assert.equal(blob(fs.readFileSync(migrationFile,'utf8')),'35181029948004b968956d1a27f782f97c5ecd15');
+assert.equal(blob(fs.readFileSync(migrationFile,'utf8')),'2e0ee4bf4f7c2d913389d503a9360701a9b79253');
 assert.equal(blob(fs.readFileSync(path.join(dir,'../01_kupa_otorite.sql'),'utf8')),'4dd7441a477f6aec34b95fcb0fd8b4caad386b11');
 assert.match(fs.readFileSync(path.join(dir,'../duel/journal.sql'),'utf8'),/public\.afp_trophy_settle\(p_room::text/);
 const req=createRequire(migrationFile),migration=req(migrationFile),{Pool}=req('pg');
@@ -21,7 +21,7 @@ test('native ranked journal: baseline red, candidate payouts, races and rollback
  const q=(s,a)=>db.query(s,a);
  const target=(await q("select inet_server_addr() is null as local_socket,current_database() as db,current_user as usr,to_regclass('public.player_profiles') as profiles")).rows[0];
  assert.deepEqual(target,{local_socket:true,db:'rc1_rehearsal',usr:'postgres',profiles:null});
- await q(`create role anon nologin;create role authenticated nologin;create role service_role nologin;
+ await q(`create role anon nologin;create role authenticated nologin;create role service_role nologin bypassrls;
  create schema auth;create function auth.uid() returns uuid language sql as $$select null::uuid$$;
  create table public.player_profiles(id uuid primary key default gen_random_uuid(),created_at timestamptz,user_id uuid unique,nickname text,level int,coins int,save_data jsonb);
  grant insert,update,delete on public.player_profiles to authenticated;

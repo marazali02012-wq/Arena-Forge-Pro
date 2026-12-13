@@ -13,7 +13,7 @@ require('node:test')('journals in the final migration: readiness, running-match 
  const c=new Client();await c.connect();t.after(()=>c.end());
  const q=(s,a)=>c.query(s,a);
  assert.equal((await q('select current_database() db')).rows[0].db,'rc1_rehearsal');
- await q(`do $$begin if not exists(select from pg_roles where rolname='anon') then create role anon;create role authenticated;create role service_role;end if;end$$;
+ await q(`do $$begin if not exists(select from pg_roles where rolname='anon') then create role anon;create role authenticated;create role service_role bypassrls;end if;end$$;
  create schema auth;create function auth.uid() returns uuid language sql as $$select null::uuid$$;
  create table player_profiles(id uuid primary key default gen_random_uuid(),created_at timestamptz,user_id uuid unique,nickname text,level int,coins int,save_data jsonb);
  grant insert,update,delete on player_profiles to authenticated;
@@ -28,6 +28,11 @@ require('node:test')('journals in the final migration: readiness, running-match 
  const before=await profiles();
  await q(migration('apply'));
  assert.equal(await rc1Objects(),'afp_claim_grant,afp_enrollment_backup,afp_four_result,afp_journal_duel,afp_journal_four,afp_mode_receipts,afp_native_finish,afp_reward_grants,afp_running_duel,afp_running_four,afp_save_profile,afp_settle_mode');
+ // ChatGPT c091e82f grant: the duel host (service_role) reads its trophy receipt columns; players cannot read the ledger.
+ await q("set role service_role; select match_id,user_id,delta,trophies_after from public.afp_trophy_ledger limit 0; reset role");
+ await assert.rejects(q("set role service_role; select note from public.afp_trophy_ledger limit 0").finally(()=>q('reset role')),/permission denied/);
+ for(const role of ['anon','authenticated'])
+  await assert.rejects(q(`set role ${role}; select delta from public.afp_trophy_ledger limit 0`).finally(()=>q('reset role')),/permission denied/);
  await q(READY); // ChatGPT gate: both journals present, RLS, SECURITY DEFINER + search_path, ACL, empty
  // Journals are service-only.
  for(const role of ['anon','authenticated'])

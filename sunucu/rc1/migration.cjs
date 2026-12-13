@@ -6,7 +6,10 @@ function migration(action){
  const ordered=['01_kupa_otorite.sql','supabase/v309_trophy_leaderboard.sql','cloud.sql','kolosus/result.sql','rewards.sql','mode-ledger.sql','enroll.sql','duel/finish.sql',
   // PostgreSQL match journals (1v1 after afp_native_finish, 2v2 after afp_four_result). Read as the files stand,
   // so a later journal schema (e.g. multi-room) is picked up; journal-readiness.sql and rollback-journals.sql re-check it.
-  'duel/journal.sql','kolosus/pg327.sql'];
+  'duel/journal.sql','kolosus/pg327.sql',
+  // ChatGPT c091e82f: service_role may read exactly the four ledger columns the duel host sends as the trophy receipt
+  // (production lacked it; verified read-only 13.12.2026). Pre/post gates keep anon/authenticated without access.
+  'rc1/ledger-read-grant.sql'];
  const sql=ordered.map(file=>{
    const src=fs.readFileSync(path.join(__dirname,'..',file),'utf8');
    const body=src.replace(/^BEGIN;\s*$/m,'').replace(/^COMMIT;\s*$/m,'');
