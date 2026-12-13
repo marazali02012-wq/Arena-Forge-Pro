@@ -10,12 +10,20 @@ function stage(src,dest){
  }
  before('async function handleMessage(ws, message) {',`
 const nativeDuel=process.env.AFP_DUEL_HTML?require('./duel/host.cjs').factory(process.env,adminClient):null;
-const four = process.env.AFP_FOUR_HTML ? require('./kolosus/gateway.cjs').gateway({
+let four=null;
+async function restoreFour(){
+const pg=process.env.AFP_JOURNAL==='postgres'?
+ await require('./kolosus/pg327.cjs').postgresJournal(adminClient):null;
+if(pg&&(!process.env.AFP_FOUR_HTML||process.env.AFP_FOUR_DB))throw Error('ambiguous_journal_config');
+four = process.env.AFP_FOUR_HTML ? require('./kolosus/gateway.cjs').gateway({
  authClient,buildId:BUILD_ID,protocol:PROTOCOL_VERSION,ttl:QUEUE_TTL_MS,
  occupied:id=>nativeDuel?.has(id)||joiningUsers.has(id)||[...waitingQueues.values()].some(q=>q.some(e=>e.user.id===id))||
  [...activeRooms.values()].some(r=>!['finished','aborted'].includes(r.status)&&r.clients.has(id)),
- createMatch:require('./kolosus/host.cjs').factory(process.env,adminClient)
-}) : null;`);
+ createMatch:require('./kolosus/host.cjs').factory(process.env,adminClient,pg)
+}) : null;
+}`);
+ before("server.listen(PORT, '0.0.0.0', () => {", 'restoreFour().then(()=>{');
+ before('function shutdown() {',"}).catch(()=>{console.error('journal startup failed');process.exit(1)});");
  before("    if (message.type === 'rejoin') { await rejoinRoom",`    if(message.modeId==='colossus'&&message.partySize===4){
       if(!four)throw Error('colossus_unavailable');
       return four.join(ws,message);

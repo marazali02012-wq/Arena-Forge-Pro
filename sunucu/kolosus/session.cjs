@@ -23,11 +23,12 @@ function createSession(matchId, engine, journal) {
       if(socket.readyState===1)socket.terminate();
     }
   }
-  function refresh(){
+  async function refresh(){
     if(!started||result)return;
     const verdict=engine.verdict();
     if(verdict && ['A','B','draw'].includes(verdict.winner)){
-      journal.commit(matchId,[...peers.keys()],verdict.winner);
+      const write=journal.commit(matchId,[...peers.keys()],verdict.winner);
+      if(write?.then)await write;
       result=Object.freeze({matchId,winner:verdict.winner});
     }
     publish();
@@ -61,7 +62,7 @@ function createSession(matchId, engine, journal) {
            !(Number.isSafeInteger(cardId)||typeof cardId==='string'))return;
         if(await engine.play(seat,teamCommand(team,{cardId,lane,x}))){
           sequences.set(id,msg.seq);
-          refresh();
+          await refresh();
         }else if(socket.readyState===1){
           socket.send(JSON.stringify({type:'play_rejected',matchId,seq:msg.seq}));
         }
@@ -85,9 +86,9 @@ function createSession(matchId, engine, journal) {
         sequences.set(id,(sequences.get(id)||0)+1);
       }
     }
-    chain=engine.start().then(()=>{started=true;refresh()});
+    chain=engine.start().then(async()=>{started=true;await refresh()});
     return chain;
   }
-  return {attach,refresh,restore,idle:()=>chain,step(fn){chain=chain.then(async()=>{if(started&&!result){await fn(room.snapshot());refresh()}});return chain}};
+  return {attach,refresh,restore,idle:()=>chain,step(fn){chain=chain.then(async()=>{if(started&&!result){await fn(room.snapshot());await refresh()}});return chain}};
 }
 module.exports={createSession};
