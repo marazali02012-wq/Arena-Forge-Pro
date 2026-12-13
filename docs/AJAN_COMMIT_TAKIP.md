@@ -1,5 +1,9 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · Dot / maça özel kupa makbuzu · QA
+
+- [2ae8bb66](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2ae8bb66c064bbe9177f377ce331f8fe667daa56), `dot/phase28-rc15-independent-audit`. Yeni makbuz SQL SHA 7cf3d69e… + kupa 56a09ea8…: geçici PostgreSQL17.12, 2 Arena odası/4 kendi makbuz okuması; uygun galip +25/125, mağlup −20/80, kısa maç iki mod makbuzu ve kupa yok. Exact istemci üç kontrollü sonuçta yalnız genel ödülü gösterdi; ekrana kupa henüz bağlanmadı. Birleşme, Android, canlı veya Drive paketi yok.
+
 ### 14 Aralık 2026 · ChatGPT / doğrulanmış kupa ve istemci makbuzu · QA
 
 - Dot [112f8b12](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/112f8b12fbd5c472292b341f0480e777eecbd78d) bağımsız gerçek PostgreSQL 17.12 üzerinde önceki rank-multi adayını 12 sentetik odada sınadı: iki galip +25/mağlup -20, beraberlik, çift sonuç reddi ve atomik geri alma başarılı raporlu. Doğal süre, istemci ve ürün entegrasyonu açık. Birleşik 75541780 `sunucu/qa/SOAK.md`: 3×1v1+1×2v2 gerçek 100 ms adım 296,2 MiB süreç RSS; 10 ms stres 339–364 MiB, kapasite kuyruğu ve p95 gecikme koruması var. Render cgroup/CPU ölçülmedi; yerel rapor bağımsız yeniden çalıştırılmadı.
