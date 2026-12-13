@@ -7,6 +7,28 @@ LOCAL = "7aac0af85d48a5a9571c9debda8ca195b3ae4c02166fe746aadcc80a02078fdb"
 COMBINED = "3983bbafaa295721fc36d684b2c75bcd771d699428b01379f1e90356453da476"
 
 GROUPS = {
+    "tone": [
+        # Keep the shader in straight RGB through tone mapping. Saturation can
+        # otherwise produce channels above alpha on translucent edges.
+        ("rgb*=mix(1.,.84,smoothstep(.7,1.,vG));rgb=mix(rgb,uFl.rgb,uFl.a);",
+         "rgb=(rgb-.5)*1.025+.5;rgb*=mix(1.,.84,smoothstep(.7,1.,vG));rgb=mix(rgb,uFl.rgb,uFl.a);"),
+        ("gl_FragColor=vec4(rgb*c.a,c.a)*uA;", "gl_FragColor=vec4(clamp(rgb,0.,1.)*c.a,c.a)*uA;"),
+        ("const R=K.rig;ctx.save();ctx.globalAlpha*=alpha;",
+         """const R=K.rig;ctx.save();try{
+  ctx.globalAlpha*=alpha;
+  ctx.imageSmoothingEnabled=true;"""),
+        ("ctx.save();ctx.transform(bt[0],bt[1],bt[2],bt[3],bt[4],bt[5]);",
+         "ctx.save();try{ctx.transform(bt[0],bt[1],bt[2],bt[3],bt[4],bt[5]);"),
+        ("bx[2]-bx[0],bx[3]-bx[1]);ctx.restore();}\n  ctx.restore();",
+         "bx[2]-bx[0],bx[3]-bx[1]);}finally{ctx.restore();}}\n  }finally{ctx.restore();}"),
+    ],
+    "sampling": [
+        ("if (bm) { const sc = img._afBmCell;",
+         """// Avoid enlarging a reduced bitmap when the original contains more detail.
+   const useBitmap = bm && (img._afBmCell >= meta.cell ||
+     size * Math.abs(ctx.getTransform().a) <= img._afBmCell);
+   if (useBitmap) { const sc = img._afBmCell;"""),
+    ],
     "layers": [
         ("const sprite=window.AFNewMinions.draw(u,ctx,elapsed,x,y,px);",
          """// Submit preceding rigs before painting the next foreground atlas.
