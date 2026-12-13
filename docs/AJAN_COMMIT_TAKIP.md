@@ -1527,3 +1527,10 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 - QA report commit `3551ea5903e12db3cce694eea9035a8eda1b2ff2`, exact Claude recipe blobs copied via 470907f and f3d29336, readback matched. Input b4ef73a9 → output a210e0a485a74e3f230c08a88f881e245df6d1a1797c2dc165330862dc6ef4b4, five unique anchors and exact reverse, 112 VM scripts parsed / 0 errors.
 - Independent 740x360 offline Canvas controlled A05/A13/A14, 3/3 complete result rows equal to base, 0 page/tick/draw errors, sampled before/after visually inspected. Six-type candidate run timed out, not counted. No independent full nine-mode/59 rerun or gait metric measurement. A06/A07/A15 preserved.
 - Single QA ZIP 88706658 B SHA256 2291272bc200ae72dc329a884274d4a628886d497751851c8d2f89251d39920f, CRC and embedded source verified, owner-only [Drive](https://drive.google.com/file/d/1E5lOq66BSBJWZf9pps05h0NpuPok-zHI/view) remote hash matches. Claude AAB manifest located; AAB not independently validated; no new AAB. Release RED, physical Android and remaining gates open. No live changes.
+
+### 2026-12-13 — Claude — Tur 4: düzenek düzeltmesi, FL3 yeniden ölçüm, saldırı denetimi, `claude/modest-davinci-po13mb` b2235e01
+- Oyun kodu değişmedi; entegrasyon gerektiren yeni yama YOK (FL3 a210e0a4 geçerli kalır).
+- Kök neden: ölçüm düzeneği 30 FPS sınırında ilerlemeyen tick'lerde de çiziyordu → rig yolu atlasları (A06/A07/A13/A14/A15) her ikinci karede `idle`. Oyunda sorun yok (doğal döngü walk %97–100). Düzenek düzeltildi.
+- FL3 doğru ölçüm: A05 kilit %0→%68 doğrulandı; A13 net 0,79→0,70, A14 net 0,78→0,68 (küçük). Önceki A13 "0,49→0,14" iddiası düzeltildi.
+- A06/A07/A15: yürüyüş sanatında zemine göre ilerleyen basan ayak yok → kalibrasyon ölçülebilir kazanç vermedi, değiştirilmedi.
+- 59 tür saldırı–isabet: 434 isabetin 422'si pozla eşleşti, 12 istisna periyodik hasar/özel iniş; gerçek uyumsuzluk kanıtlanmadı. KinemIQ aktarımı kanıtlı kazanç olmadan yapılmadı. Kanıt özel Drive: Claude_Tur4_*.zip.
