@@ -1,0 +1,13 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict'),{test}=require('node:test');
+const {patch}=require('./rank-journal-patch.cjs');
+const raw=fs.readFileSync(process.env.AFP_JOURNAL_SQL||__dirname+'/journal.sql','utf8');
+const out=patch(raw);
+test('pins original and refuses changed input',()=>assert.throws(()=>patch(raw+'\n'),/upstream changed/));
+test('server-owned clock column not from setup JSON',()=>{assert.match(out,/started_at timestamptz NOT NULL DEFAULT clock_timestamp\(\)/);assert.match(out,/INSERT INTO public.afp_running_duel\(room,pin,setup\)/)});
+test('only arena uses existing trophy authority',()=>{assert.match(out,/IF s->>'mode'='arena' THEN\s+winner:=/);assert.equal(out.match(/public\.afp_trophy_settle\(/g).length,1)});
+test('draw and either winner use distinct authoritative seats',()=>{assert.match(out,/users\[CASE WHEN winner=2 THEN 2 ELSE 1 END\]/);assert.match(out,/users\[CASE WHEN winner=2 THEN 1 ELSE 2 END\],winner=0/)});
+test('duration bounded by persisted steps and wall clock',()=>assert.match(out,/r\.started_at,least\(clock_timestamp\(\),r\.started_at\+r\.seq\*interval '100 milliseconds'\)/));
+test('only existing eligibility refusals can complete a match',()=>assert.match(out,/NOT IN \('sure_gecersiz','eslesme_araligi_disi','ayni_rakip_siniri'\)\s+THEN RAISE EXCEPTION 'native_rank_settlement_failed'/));
+test('mod reward then rank then deletion in same transaction',()=>{assert.ok(out.indexOf('n:=public.afp_native_finish')<out.indexOf('rank_result:=public.afp_trophy_settle'));assert.ok(out.indexOf('rank_result:=public.afp_trophy_settle')<out.lastIndexOf('DELETE FROM public.afp_running_duel'));assert.equal((out.match(/^BEGIN;$/gm)||[]).length,1);assert.equal((out.match(/^COMMIT;$/gm)||[]).length,1)});
+test('existing RPC role, stale writer and digest gates remain',()=>{for(const s of ["r.seq IS DISTINCT FROM p_seq","r.seq>0 AND r.digest=p_hash","FROM PUBLIC,anon,authenticated","TO service_role;","FOR UPDATE;"])assert.ok(out.includes(s))});
