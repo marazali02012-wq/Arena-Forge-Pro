@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · Dot / doğal Solo Kolosus ve kurtarılan oda kuyruğu · QA
+
+- [8b64cca6](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8b64cca6236910ef5657c529ebca7d4e11e458c2) ayrı kuyruk yaması; [4af5d8c8](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4af5d8c8c750953248b6ff64495ecdda4f7f2dd0) sonuç raporu. 75541780 eski: kurtarılan oda kapanınca 8 bekleyen zaman aşımına düştü; yerel gateway/oda test eşli aday: iki dörtlü sırayla başladı, kapasite 1, eski koltuk aynı. Exact RED/GREEN tekrar geçti, kaynak yaması SHA b17ab0fd…; birleşmedi. 45 ms test süresi, Render onayı değil.
+- Exact 327-M `45ec7167…`, 740×360 ağ kapalı gerçek Chromium, temiz misafir Solo Kolosus: 37,17 sn/9 hamle, +200 kredi/+100 TP/+1 Titan Çekirdeği/+1 sandık, kademe 2; iki soğuk açılışta tek makbuz. Özel ZIP SHA79506a25… / 521525 bayt, CRC doğru; yeni Drive teslimi yok. Üç Arena dışı ödül ve beş callback mock regresyonu ayrı. Canlı, Android ve 2v2 Solo kapsamı değil.
+
 ### 14 Aralık 2026 · Dot / maça özel kupa makbuzu · QA
 
 - [2ae8bb66](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2ae8bb66c064bbe9177f377ce331f8fe667daa56), `dot/phase28-rc15-independent-audit`. Yeni makbuz SQL SHA 7cf3d69e… + kupa 56a09ea8…: geçici PostgreSQL17.12, 2 Arena odası/4 kendi makbuz okuması; uygun galip +25/125, mağlup −20/80, kısa maç iki mod makbuzu ve kupa yok. Exact istemci üç kontrollü sonuçta yalnız genel ödülü gösterdi; ekrana kupa henüz bağlanmadı. Birleşme, Android, canlı veya Drive paketi yok.
