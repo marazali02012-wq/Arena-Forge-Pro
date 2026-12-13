@@ -1,4 +1,4 @@
-"""Run with python probe.py input.html output_dir [skin|shader]. Offline Chromium only."""
+"""Run with python probe.py input.html output_dir [skin|shader|screens]. Offline Chromium only."""
 import sys, pathlib, json, base64
 from playwright.sync_api import sync_playwright
 
@@ -21,7 +21,7 @@ with sync_playwright() as pw:
     p.on('pageerror',lambda e:errors.append(str(e)[:180]))
     p.route('**/*',lambda r:r.abort())
     ev=p.evaluate
-    p.evaluate('()=>{let m=new Map();let storage={getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,String(v)),removeItem:k=>m.delete(k),clear:()=>m.clear(),key:i=>[...m.keys()][i],get length(){return m.size}};for(let k of ["localStorage","sessionStorage"])Object.defineProperty(window,k,{value:storage});let seed=23;Math.random=()=> (seed=seed*16807%2147483647)/2147483647;document.open()}')
+    p.evaluate('()=>{let m=new Map();let storage={getItem:k=>m.get(k)??null,setItem:(k,v)=>m.set(k,String(v)),removeItem:k=>m.delete(k),clear:()=>m.clear(),key:i=>[...m.keys()][i],get length(){return m.size}};for(let k of ["localStorage","sessionStorage"])Object.defineProperty(window,k,{value:storage});let seed=23;Math.random=()=> (seed=seed*16807%2147483647)/2147483647;localStorage.setItem("afpFtueOffV1","1");document.open()}')
     s = source.decode()
     for i in range(0, len(s), 1500000):
         p.evaluate('x=>document.write(x)', s[i:i + 1500000])
@@ -33,6 +33,34 @@ with sync_playwright() as pw:
     ev("Array.from(document.querySelectorAll('*')).find(e=>e.shadowRoot?.querySelector('[data-act=guest]'))?.shadowRoot.querySelector('[data-act=guest]').click()")
     p.wait_for_timeout(1200)
     print('home',ev('lab.status()'))
+    if "screens" in sys.argv[3:]:
+        def screen(key):
+            p.screenshot(path=str(out/(key+'.png')),scale='css',timeout=8000)
+            print(key,ev('lab.status()'))
+        screen('01home')
+        ev("window.__AF321_FIXED_DPR=true;lab.start()")
+        screen('02entry')
+        ev("lab.setup(['afn_ayaz_kalkanlisi','af37_kilicli_asker','af37_orman_okcu'])")
+        p.wait_for_timeout(600)
+        # Wall time for 60 engine frames, not display FPS.
+        print("ticks",ev("""()=>{
+          lab.step(5);const samples=[];
+          for(let i=0;i<60;i++){
+            const t=performance.now();lab.step(1);samples.push(performance.now()-t);
+          }
+          samples.sort((a,b)=>a-b);
+          return {p50:samples[29],p95:samples[56],bakes:lab.engine.diag.cpuSkinBakes}
+        }"""))
+        screen('03battle')
+        ev('lab.pause()')
+        screen('04pause')
+        ev('lab.resume();lab.exit()')
+        p.wait_for_timeout(500)
+        screen('05menu')
+        ev('lab.start()')
+        screen('06restart')
+        print(errors)
+        sys.exit(0)
     ev('lab.start()')
     p.wait_for_timeout(400)
     print('start',ev('lab.status()'))
