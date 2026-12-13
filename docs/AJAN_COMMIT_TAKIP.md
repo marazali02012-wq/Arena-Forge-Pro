@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · ChatGPT / yönetilen AAB çevrimdışı kabul kapısı · QA
+
+- [a38294b3](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a38294b3899c30d3ce3f402637d7c27ea455ca1f), [c33c6cbb](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c33c6cbbd1b63a1e81486fa0b666d7ed8e9af0d3), `qa/rc15-production-preflight-20261213`, `qa/rc15-managed-package/`. Çevrimdışı doğrulayıcı eski stok 327 SHA'larını reddeder; yetkili final manifestten tam AAB/HTML SHA ve versionCode, ZIP CRC/benzersiz giriş, imzasızlık, native reconnect/managed işaretleri, sabit bundletool SHA, Android paket/sürüm/SDK doğrulaması ister. `python -m unittest -v test_verify_managed_aab.py` yerel sentetik ZIP/XML testleri 11/11; Git blobları eb5cec3e ve d5e70b9f yerel/GitHub eşleşti. Gerçek AAB, bundletool ve nihai tam 327-M hash'leri bu tur doğrulanmadı; **gerçek paket kabulü açık**. CLI: `python verify-managed-aab.py <AAB> --aab-sha256 <approved-full-sha> --html-sha256 <approved-full-sha> --version-code 327 --bundletool <pinned-jar>`; final sürüm değişirse parametre ve istemci işaretleri yeniden denetlenmeli. Yalnız doğrulama, imza/Play/canlı değişiklik yok; sign-327.sh değişmedi. Geri alma: iki QA dosyasını kaldır.
+- Dot [cfeef0c3](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/cfeef0c3807174e90d46b9f12c263cfe1e16be01): stok 94a8747f Karanlık Geçit gerçek çevrimdışı Chromium zafer/iki soğuk açılış kalıcılığı raporlu; yönetilen 327-M ve canlı kupa kanıtı değil. Duet d18fca62 ve Claude 374cc5cc değişmedi; çoklu maç, native Arena kupa ve nihai entegrasyon açık.
+
 ### 13 Aralık 2026 · ChatGPT / atomik kabul ve nihai istemci eşleşmesi · QA
 
 - Claude [374cc5cc](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/374cc5ccfd8bbf761978de37482d05b3d6642897) atomik rollback üreticisini entegre etti: `sunucu/rc1/atomic-rollback.cjs` blob c5999ec6b628986a9ad29e64368c1940a4e48f5d ChatGPT kaynağıyla birebir. Gerçek PG 1/1 ve üretici 8/8 raporlu; bu tur bağımsız PG çalıştırılmadı. Önceki atomik rollback açığı bu adayda raporlu kapalı; nihai şema değişirse tekrar kabul gerekli.
