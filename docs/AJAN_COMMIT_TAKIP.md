@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · Dot / kupa ve kuyruk dallarının bağımsız karşılaştırması · QA
+
+- [Duet d3cdb98b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d3cdb98b78c7595f967720230ab05d9bdd7f369f) Dot kuyruk yamasını gerçek `sunucu/kolosus/queue.cjs` içine aldı (blob ce5cdf43); bağımsız Node testi 3/3. Claude'un [3ceb8e78](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3ceb8e78673211702e4d8f1e57e822844efa0ab4) dalı 1v1 kupa işlemini ekledi ancak kuyruk blobu hâlâ f8c7b5c7. Room, session ve team blobları ortak. İki değişiklik tek adayda doğrulanmadı.
+- Duet'in [971f3699](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/971f36990e503a4d1398a7e9d6db16924fd4f2b1) istemci/sunucu dosyaları d3cdb98b ile birebir. İzole normal sonuç denetiminde +25 / −20 / 0 doğru gösterildi. Önceki maçın geciken mod makbuzu sonraki maçın sonuç yazısını değiştirebiliyor; mevcut bakiye değişmiyor. Gerçek cihaz, tam maç ve canlı kabulü yok. Önceden kayıtlı salt okunur ledger izin engeli ayrıca açık.
+- Claude 3ceb8e78 yalnızca sunucu SQL'i ve testleri: 327-M paket kimlikleri değişmedi; ekran yaması entegre edilirse yeni istemci ve Android paketleri gerekir. Yerel 297,4 MiB sayısı yalnız sunucu süreci ve önceki Duet yük profili; nihai birleşik aday veya Render 512 MiB kabulü değil.
+
 ### 14 Aralık 2026 · ChatGPT / kupa iletimi gerçek ACL engeli · QA
 
 - Duet [971f3699](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/971f36990e503a4d1398a7e9d6db16924fd4f2b1) ledger → battle_result.trophy → yönetilen istemci gösterimi, recovery 12/12 ve VM çift raporlu; gerçek 45 sn sınırı hızlandırılmış testte düşürülmüş, final şema entegrasyonu açık. Dot 4af5d8c8 Solo Kolosus gerçek Chromium ve 8b64cca6 kurtarılan 2v2 kuyruk yaması, ayrı aday.
