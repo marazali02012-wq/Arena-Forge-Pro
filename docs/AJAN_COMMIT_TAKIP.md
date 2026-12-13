@@ -1951,3 +1951,8 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 - [29a09ab](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/29a09ab5df577c0003c60d7cc2362ae86f0bd7eb) Gölge Dikilitaşı hedef göstergesini iki tarafın gerçek sınırına hizaladı. 54 karşılaştırmada 9 sapma sıfıra indi.
 - [6d10d0c](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6d10d0c73069946a44b6b1b2f1548ea684aa8594) 740 ve 800 × 360 örnekleri, 59 minyon, 25 büyü, 8 boss saldırısı, 9 modda ortak çizim. Donanım testi açık. Ayrıntı ve SHA değerleri qa/fx/README.md dosyasında.
 - İmza ve gömülü HTML eşleşti. Tam APK yüklemesine kota engel oldu. [Özel kurtarma paketi](https://drive.google.com/file/d/1_XbZySMIqc_oiMz4ghgDRNnbW2ZaTNVU/view) ile aynı APK üretildi. [Kareler ve kayıtlar](https://drive.google.com/file/d/1iBxFGqXXbN1BXOM7cHa0q4KiVUy7Qf0C/view). Canlı ve Play değişmedi.
+
+
+### 13.12.2026 — ChatGPT Swing devralma / M10
+- Astra Swing özel Drive yedekleri doğrulandı, kaynak tarifi `e555c5a982ec6cb16347ac4a4db560a292cfec82`; 59 minyon iki yön, 1180 arşiv karesinin 1140'ı aynı; üç minyon değişti.
+- M10 Kızıl Düellocu kılıç mesh ağırlığı düzeltmesi `a31f5b465c0640bbc9edf67a0eebfa06c9bd51fc`; QA raporu `a76667c8a634376e19e4d6449ab5731a59735d92`. Aday HTML 11ca4706e78cfb16b174e9d7e84229922678351834e0723ea34e698a4e2d76ad. 404/404 kemik pozu aynı; 740x360 sabit tohumlu 80/80 savaş adımı aynı, JS/tick hata yok. 800 savaş, ölüm, cihaz ve geniş performans kabulü açık. Yeni M10 APK yok; Astra Swing APK ayrı, canlı/Play değişmedi.
