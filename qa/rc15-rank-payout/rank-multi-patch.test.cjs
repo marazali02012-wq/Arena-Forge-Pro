@@ -1,0 +1,13 @@
+'use strict';
+const fs=require('node:fs'),assert=require('node:assert/strict'),{test}=require('node:test');
+const {patch,blob}=require('./rank-multi-patch.cjs');
+const raw=fs.readFileSync(process.env.AFP_JOURNAL_SQL||__dirname+'/journal.sql','utf8'),out=patch(raw);
+test('exact new multi-room source only',()=>{assert.equal(blob(raw),'ffcdfab7103c1dc56148215309a8d48ed693c06a');assert.throws(()=>patch(raw+'\n'),/upstream changed/)});
+test('clock is DB-owned, not client-supplied',()=>{assert.match(out,/started_at timestamptz NOT NULL DEFAULT clock_timestamp\(\)/);assert.match(out,/INSERT INTO public.afp_running_duel\(room,pin,setup,users\)/)});
+test('existing multi-room constraints preserved',()=>{for(const s of ['room uuid PRIMARY KEY','CHECK(cardinality(users)=2)','LOCK TABLE public.afp_running_duel IN SHARE ROW EXCLUSIVE MODE','t.users && v_users',"RAISE EXCEPTION 'account_busy'",'>=64',"RAISE EXCEPTION 'journal_full'",'WHERE room=p_room FOR UPDATE'])assert.ok(out.includes(s),s)});
+test('arena only and existing RPC used exactly once',()=>{assert.match(out,/IF s->>'mode'='arena' THEN\s+winner:=/);assert.equal(out.match(/public\.afp_trophy_settle\(/g).length,1)});
+test('winner seats and draw',()=>{assert.match(out,/v_users\[CASE WHEN winner=2 THEN 2 ELSE 1 END\]/);assert.match(out,/v_users\[CASE WHEN winner=2 THEN 1 ELSE 2 END\],winner=0/)});
+test('eligible duration bounded by persisted ticks and DB clock',()=>assert.match(out,/r\.started_at,least\(clock_timestamp\(\),r\.started_at\+r\.seq\*interval '100 milliseconds'\)/));
+test('existing eligibility refusals only, other failure raises',()=>assert.match(out,/NOT IN \('sure_gecersiz','eslesme_araligi_disi','ayni_rakip_siniri'\)\s+THEN RAISE EXCEPTION 'native_rank_settlement_failed'/));
+test('mode settlement, rank, journal delete in one transaction',()=>{assert.ok(out.indexOf('n:=public.afp_native_finish')<out.indexOf('rank_result:=public.afp_trophy_settle'));assert.ok(out.indexOf('rank_result:=public.afp_trophy_settle')<out.lastIndexOf('DELETE FROM public.afp_running_duel'));assert.equal((out.match(/^BEGIN;$/gm)||[]).length,1);assert.equal((out.match(/^COMMIT;$/gm)||[]).length,1)});
+test('existing ACL and stale/digest guards unchanged',()=>{for(const s of ['r.seq IS DISTINCT FROM p_seq','r.seq>0 AND r.digest=p_hash','FROM PUBLIC, anon, authenticated, service_role','FROM PUBLIC,anon,authenticated','TO service_role;','SET search_path=pg_catalog'])assert.ok(out.includes(s),s)});
