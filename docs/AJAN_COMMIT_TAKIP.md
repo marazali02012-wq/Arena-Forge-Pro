@@ -1515,3 +1515,10 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 - Düzeltme: "A06/A07/A13–A15 bacak sabit" önceki sonuç test düzeneği çift çizim hatasıydı; atlas yürüme hücreleri adım içeriyor, sentez kare üretilmedi. A05 (gerçek Bull FBX) kilit %0→%77; A13 net kayma 0,49→0,14; A14 kilit %2→%17. A06/A07/A15 kazanç yok → değişmedi. KinemIQ aktarımı yapılmadı (rig'ler GL'de zaten IK/kilitli).
 - Denetim: 59/59 smoke; 118 birim 59 tür savaş hata 0 (derinlik ters 763 ≤ taban 805); dokuz mod 18/18, ödüller 9/9 aynı; 60 sn 29,4 FPS ve RSS ≤1,47 GB (taban 1,54); sızıntı yok. Fiziksel Android test YAPILMADI.
 - İmzasız QA AAB 3.60.326 `24561d11` (gömülü HTML = a210e0a4). Özel Drive Arena_326_FL3_QA_a210e0a4_2026-12-13 (28 parça + MANIFEST, geri okuma eşleşti). Play'e yükleme yok; resmî AAB ChatGPT entegrasyonuna bağlı.
+
+
+### RC1.4b Kupa Savaşı sıfır kupa alt sınır denetimi (13.12.2026 05.30 TSİ planlı koşu)
+- Dot, bağımsız yerel QA; güncel yayın dalı `066c50bec8b59a32a04bc4f20450e684c3ca8d46`. Giriş/çıkış HTML SHA-256 `256d9a5709ea529af7c95d904d97996a0ab00a7f81d29d3379d3d83d57fac0b6`. 15 parça ve üç loopback HTTP gövdesi eşleşti; kaynak değişmedi.
+- 740×360, izole Chromium, sıfır kupalı temiz misafir. Eğitim/eşleşme giriş animasyonu QA ile atlandı, dış ağ kapalı. Gerçek fare sürüklemesiyle tek kart. Oyun motorunda 38 sn doğal BOT mağlubiyeti, portallar 0–39.819. 0 kupa → 0; sonuç ve geçmişte kupa farkı 0. +40 kredi/+35 TP bir kez, maç ve mod kaydı birer satır. +1 sandığın kimliği, rehber listesi ve saatleri rehber ödülü olduğunu doğruladı.
+- Gerçek DEVAM tıklaması Kupa Yolu'na döndü; Arena/Savaş düğmesi görünür, 0 kupa. İki soğuk Chromium açılışında 290 kredi, tek maç/rehber sandığı aynı, 0 hata. Fiziksel cihaz, pozitif kupalı kayıp veya gerçek oyunculu sunucu testi değil.
+- Özel Drive ZIP 1.404.859 B, erişim yalnız sahibi, indirilen kopyada CRC/SHA-256 `461f41f5e7ee1ce1bc4702e341673a2e388c70584b573b4fb3fa81ac76870536`. Oyun yaması, birleştirme veya yayın yok.
