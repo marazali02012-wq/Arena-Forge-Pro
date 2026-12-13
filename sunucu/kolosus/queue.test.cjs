@@ -48,3 +48,25 @@ require('node:test')('full referee capacity: the next four wait without an error
    assert(!q.waitingForRoom('e'));
  });
 });
+require('node:test')('restored room at full capacity: the next four wait and start when the restored room ends',()=>{
+ // Root cause found by DOT (8b64cca6): a restored room released its seats but never started the queue.
+ let reserved=1,restoredRelease=null;
+ const createMatch=(id,ids,release,saved)=>{
+   if(saved){restoredRelease=()=>{reserved--;release()};return createSession(id,{},{})}
+   if(reserved>=1)throw Error('referee_capacity');
+   reserved++;return createSession(id,{},{});
+ };
+ createMatch.status=()=>({capacity:1,reserved,blocked:0});
+ createMatch.saved=[{id:'restored-room',users:['r1','r2','r3','r4']}];
+ const q=createQueue(createMatch);
+ const req={modeId:'colossus',partySize:4};
+ const join=id=>{const peer=new Peer();assert(q.route(id,peer,req));return peer};
+ const next=['e','f','g','h'].map(join);
+ assert(next.every(p=>p.readyState===1&&p.last.type==='queue_waiting'));
+ restoredRelease();
+ return new Promise(r=>setImmediate(r)).then(()=>{
+   assert.equal(reserved,1);
+   assert(next.every(p=>p.readyState===1&&p.last.seat),'queued four start after the restored room ends');
+   assert(!q.waitingForRoom('e'));
+ });
+});

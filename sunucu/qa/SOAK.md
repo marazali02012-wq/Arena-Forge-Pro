@@ -68,6 +68,8 @@ Dördüncü çift hata almadan sırada bekledi ve yuva boşalınca oynadı. Olay
 Sonuçlar önceki ölçümle aynı aralıkta; `AFP_DUEL_MAX=3` kararı değişmedi. Bu koşularda defter boştu (ChatGPT yaması
 `journal.sql`'de değil), yani ölçülen yük okumanın kendisi; dolu defterle iletim `recovery.test` içinde ayrıca test edildi.
 
+**Kurtarılan oda ve sıra (13 Aralık 2026):** DOT'un bulduğu hata (8b64cca6): kurtarılan Kolosus odası bitince koltuklar boşalıyor ama sıra başlamıyordu, kapasite boşken bekleyen dörtlü düşüyordu. Düzeltme `kolosus/queue.cjs` (blob ce5cdf43, DOT adayıyla aynı): kurtarılan odanın kapanışı da sırayı başlatır. `queue.test.cjs` yeni test düzeltmesiz kırmızı, düzeltmeyle yeşil (3/3). 1v1 tarafı zaten `freed()` ile sırayı başlatıyordu; `recovery.test` yeniden başlatma testi artık bunu da doğruluyor: iki yuva kurtarılan maçlarla doluyken gelen yeni çift sırada bekledi ve yuva boşalınca oynadı (tek sonuç, 3 yerleşim). Chromium isteyen iki Kolosus yeniden başlatma testi burada çalıştırılamadı.
+
 Komut (özel paketler depoda yok):
 
     AFP_SOAK_ROUNDS=40 AFP_SOAK_OVERFLOW=1 tools/rec.sh sunucu/qa/soak.test.cjs
