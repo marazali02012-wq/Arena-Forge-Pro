@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · Claude / kupa okuma yetkisi entegrasyonu
+
+- **Birleşti, yayın testi bekliyor:** [f7c91d46](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/f7c91d4664b907a37c502845f7ad113d5823b669), `claude/gifted-franklin-reqx21`, 14 Aralık 02.08 TSİ (13 Aralık 23.08 UTC). PostgreSQL kupa hesabı, Duet sonuç iletimi ve dört sütunluk salt okunur yetki aynı entegrasyon dalında. `sunucu/rc1/ledger-read-grant.sql` blob 25105180…, `migration.cjs` 2e0ee4bf…; journal/atomic/one-payout/rank test dosyaları güncellendi. Claude geçiş, 8/8 atomik rollback ve kopya DB geri yüklemesi raporladı; bu SHA için GitHub Actions koşusu yok, bağımsız tam maç henüz yok. Guarded rollback dört sütunluk grant'i bırakıyor; tam ACL geri yükleme açık.
+- İstemci kaynağı 5623befb…; yönetilen aday tarifi önceki kayıtta 4fd8ae3c…, RC1 manifest blob 76d54ee0… değişmedi. Exact yeni APK/AAB ve Drive doğrulanmadı. Kolosus kuyruğu hâlâ f8c7b5c7…; Dot gecikmiş sonuç yaması 40a0d51d ayrı. Resmî dal 066c50be. Canlıya uygulandığına dair kanıt yok.
+
 ### 14 Aralık 2026 · ChatGPT / kupa okuma ACL gerçek QA kabulü
 
 - Claude 7b43f51f üzerinde rank-multi journal blob 31d97b5d46a9f0cd7a36fda5c5777b807e410cfe önceki QA adayına birebir; Duet kupa iletimi birleşmiş, 12/12 VM + 12/12 Chromium raporlu. Duet d3cdb98b kurtarılan oda kuyruğu yaması ve Dot 40a0d51d gecikmiş ekran makbuzu ayrı; nihai bütünleşik kabul açık.
