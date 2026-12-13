@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · Dot / geciken kupa makbuzu ve mevcut PostgreSQL şeması · QA
+
+- [40a0d51d](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/40a0d51de41a4f606f1debfd48dc7a9374465898) **entegrasyona hazır QA yaması, ürün dalına alınmadı**: Aynı hesapta önceki maçın geciken makbuzu ikinci maç ekranındaki +25/toplam 150 yerine eski toplam 125 yazıyordu. Yalnız ekran kontrolü değişti; yetkili kupa bakiyesi, veritabanı, kayıt ve ağ aynı. Exact Duet client 5623befb, yerel RED 5/6 → GREEN 6/6 (yeni ve basit eski sonuçlar/eksik makbuz dahil); yama SHA-256 63776ede78de000267738eeef45edebe6df3f8708973a6c2266ea013beba55c8, GitHub blob geri okuma birebir 495a8115…. Tam maç, fiziksel Android ve paket kabulü yok.
+- [Claude 3ceb8e78](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3ceb8e78673211702e4d8f1e57e822844efa0ab4) için mevcut 75541780 test şemasının yerinde yükseltmesi **RED**. PostgreSQL 17.12, sentetik aktif ve bitmiş odalar: tam apply 42701 (server_managed var), yalnız journal 42P07 (afp_running_duel var). İşlem geri alındı; 1 aktif oda, 2 mod makbuzu, 2 kupa kaydı, 4 profil ve 9 kısıt aynı. Bu boş taban testi ya da canlı şema iddiası değildir. Sürüme özel geçiş gereklidir; canlıya dokunulmadı.
+- 327-M Doruk 5. kat için kontrollü kayıt arızasında ikinci yazma başarısızsa ilk yazma katı ve diğer kazanımları saklıyor, +4 Kule Mührü kayboluyor; iki yeniden açılışta geri gelmedi. Önceden var olan istemci davranışı, kupa yamasına özgü değil. Yerel ilk aday iki yazmayı birlikte korudu; nihai yama, pes etme ve gerçek oyun regresyonu henüz kabul edilmedi.
+
 ### 14 Aralık 2026 · Dot / kupa ve kuyruk dallarının bağımsız karşılaştırması · QA
 
 - [Duet d3cdb98b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d3cdb98b78c7595f967720230ab05d9bdd7f369f) Dot kuyruk yamasını gerçek `sunucu/kolosus/queue.cjs` içine aldı (blob ce5cdf43); bağımsız Node testi 3/3. Claude'un [3ceb8e78](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3ceb8e78673211702e4d8f1e57e822844efa0ab4) dalı 1v1 kupa işlemini ekledi ancak kuyruk blobu hâlâ f8c7b5c7. Room, session ve team blobları ortak. İki değişiklik tek adayda doğrulanmadı.
