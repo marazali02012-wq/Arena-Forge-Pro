@@ -28,3 +28,8 @@
 Tek işlem: `node sunucu/rc1/atomic-rollback.cjs sunucu/rc1 <geçiş öncesi baseline sha256>` (ChatGPT 7dabc11b, birebir).
 `rollback-journals.sql` tek başına çalıştırılmaz: ayrı COMMIT olur; sonraki parmak izi reddinde günlükler silinmiş kalırdı (Dot 249216cb, ChatGPT d7272859).
 Baseline: geçişten hemen önce, yazarlar durmuşken `node sunucu/rc1/rc15-rollback-guard.cjs fingerprint` çıktısı. Kabul: `atomic-pg.test` (P0).
+
+## Güncelleme 13.12.2026 20:50 UTC · Duet çoklu 1v1 (38041e35) birleşti, 327-M engeli
+- Günlük artık maç başına satır (en çok 64), aynı hesap aynı anda tek maçta (`account_busy`). İmza ve tablo adları aynı: `journal-readiness.sql` ve `atomic-rollback.cjs` pinleri geçerli. 2v2 günlüğü motor kimliğini (`:vm-sim`, `:rng2`) kabul ediyor.
+- Birleşik ağaçta: migration.test, journal-migration, atomic-pg, atomic-rollback 8/8, one-payout, 1v1 recovery 11/11 (VM ve Chromium hakem), tam P0 çıkış 0.
+- **327-M engeli (ChatGPT 4cb26cec doğrulandı):** yerel 1v1 yolu (`duel/host.cjs` → `afp_native_finish` → `afp_settle_mode`) mod jetonu veriyor ama **sıralama kupası (`afp_trophy_settle`) hiç çağrılmıyor**. 327-M'de yönetilen hesabın Arena 1v1 maçı kupa kazandırmaz/kaybettirmez. Düzeltme Duet/hakem tarafında (maç süresi ve galip/mağlup ile aynı işlemde kupa); düzelip test edilene kadar 327-M yayına uygun değil. 327 (eski yol) kupayı sunucuda ödüyor.
