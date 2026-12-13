@@ -16,3 +16,9 @@
 ## Paket ve açık kapılar
 
 327-M istemci SHA-256 `45ec71673cc407a41471b8bfd779b8dd51b8bfda900ca08f298fc48c10ad0ad8` (121.571.997 bayt) stok `94a8747f…` ve exact `client.cjs` ile bağımsız yeniden üretildi. Yönetilen AAB `15a48cb4…` / test APK `ddaf53b9…` paket notunda var, dosya baytları bu tur doğrulanmadı. Manifest ve imzalama pini stok 327; `sign-327.sh` yönetilen adayı kabul etmez. Stok APK'yı yönetilen kabul sayma. Açık: kupa adayı entegrasyonu, aynı maçta sonuç ekranına kupanın iletilmesi, exact nihai paket ve Realme C55, gerçek Render bütçesi, sahibine şifreli arşiv. Yedek kuru provası gerçek arşiv teslimi değildir. Bu QA kaydı kaynak değiştirmez; geri alma yalnız bu dosyanın revert edilmesidir. Yeni Drive paketi yok.
+
+## Devam noktası: 740×360 temiz profil ve migration sınırı
+
+Gerçek misafir eğitimi bitti (FTUE 3, 300 kredi, 50 TP); yerel DEVAM Kupa Yolu'nu açtı. Takip koşularında renderer çökmedi, fakat test Kupa Yolu'ndaki gerçek GERİ düğmesini yanlış DOM bölgesinde aradı. Ekran gözle açık: üst sol GERİ; `[data-afx-back][aria-label="Geri"]` yol ekranı kapsayıcısının dışında. Son ekran SHA-256 `1ed406ca85b1bab1a44dfb6b336453e40f1d8ffdc92e10ed2d4cd5b4ad2c6872`. Solo Kolosus başlamadı; ürün hatası veya maç kabulü değil. Aynı hatalı düzeneği yeniden koşma. Sıradaki farklı koşu gerçek GERİ → ana ekran → Solo Kolosus, ardından doğal sonuç ve soğuk kayıt.
+
+Kupa provasında yalnız boş atılabilir schema günlüğü kuruldu. Aday SQL canlı çalışan tabloyu olduğu yerde yükselten migration değildir. Mevcut günlükleri koruyan geçiş, atomik geri alma ve yönetilen istemcinin gerçek kupa gösterimi ayrı kabul şartıdır.
