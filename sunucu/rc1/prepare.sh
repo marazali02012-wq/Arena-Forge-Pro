@@ -19,7 +19,8 @@ node --check "$dest/server/server.js"
 install -m 600 "$html" "$dest/referee.html"
 node sunucu/rc1/migration.cjs check >"$dest/check.sql"
 node sunucu/rc1/migration.cjs apply >"$dest/apply.sql"
+install -m 600 sunucu/rc1/journal-readiness.sql sunucu/rc1/rollback-journals.sql sunucu/rc1/rollback.sql "$dest/"
 git rev-parse HEAD >"$dest/game-commit"
 (cd "$dest" && find server -type f -print0 |sort -z | xargs -0 sha256sum >SHA256SUMS &&
- sha256sum check.sql apply.sql previous.tar referee.html game-commit >>SHA256SUMS &&
+ sha256sum check.sql apply.sql journal-readiness.sql rollback-journals.sql rollback.sql previous.tar referee.html game-commit >>SHA256SUMS &&
  sha256sum -c --quiet SHA256SUMS)
