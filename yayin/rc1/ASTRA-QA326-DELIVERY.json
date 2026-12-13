@@ -1,10 +1,10 @@
 {
   "date": "2026-12-13",
-  "status": "QA_ONLY",
+  "status": "PHONE_TEST_PENDING",
   "playPublished": false,
   "releaseReady": false,
   "branch": "qa/phase28-rc14b-restore-integration",
-  "source": "6fd11400fe28acbc2da50063cd879f42891d2791",
+  "source": "4731ee80c7472742f19e5fb2f9ee483950494510",
   "baseline": "57b324229efb0a53b8f4732cc83de3f57e592fc3",
   "applicationId": "com.arenaforgepro.game",
   "versionName": "3.60.326",
@@ -44,15 +44,62 @@
     "Two-room restart and eight recovered seats passed in isolation after timeout during concurrent QA",
     "Arena two-seat referee rejected client verdict and duplicate play",
     "PostgreSQL 19 isolated duel and four-seat atomic settlement, conflicting and duplicate requests",
-    "Managed adapter tested with staging patch and simulated receipt only"
+    "Managed adapter tested with staging patch and simulated receipt only",
+    "APK alignment, signature, manifest, embedded HTML byte equality to AAB and private index.html",
+    "Google settings 200, provider enabled. Real redirect and sign-in unverified",
+    "Dot terminal delivery 6/13 before to 13/13 after. Ordinary 1v1 local reconnect suite 9/9",
+    "Two staged Chromium clients with managed adapter, mocked auth, PostgreSQL 19, two receipts. Concurrent navigation timed out, passed alone",
+    "Local 326 WebSockets with disconnect while awaiting PostgreSQL ACK. One settlement, two seat receipts, remaining client received result",
+    "Private Android source restored from project ZIP and exact bundle, compared byte-for-byte to private HTML"
   ],
   "blockers": [
-    "Physical Android crash recovery, memory and frame time",
-    "Real Google login and account switch",
-    "End-to-end authenticated production-equivalent server test and deployment",
-    "Private Drive upload awaiting explicit approval",
-    "Separate definitive specification not located"
+    "Physical Android cold start, resume, memory and frame time",
+    "Real Google sign-in, return URI and account isolation",
+    "Live-equivalent multiplayer acceptance and separately authorized rollout. Managed adapter is staging only. Early native duel disconnect aborts before verdict.",
+    "2v2 reward approval after physical P0 acceptance. No new payout enabled."
   ],
-  "driveBackup": null,
-  "rollback": "Revert affected QA commit only. No production changes. Keep original private FL3 and RC1.4b backups."
+  "driveBackup": "https://drive.google.com/drive/folders/1gAPylFMf5FtC7oJC0ih6hnLlFJ8FL4Hs",
+  "rollback": "Revert affected QA commit only. No production changes. Keep original private FL3 and RC1.4b backups.",
+  "serverBase": "6be25e5bbb3471ef68896626e134787d7fda77de",
+  "dot": "50f2697f552802f97853834402e329a8b0a47097",
+  "files": [
+    {
+      "name": "AFP326-Android-project.zip",
+      "sha256": "108056ba7084abce38268ea4876baf4b3c79f2808c7ac4af7f4f4c08fbac8cd8",
+      "bytes": 207000,
+      "url": "https://drive.google.com/file/d/1bHbwV_AZVUXTa-rt-W64Mcl7ce1izWfY/view?usp=drivesdk"
+    },
+    {
+      "name": "ArenaForgePro-3.60.326-test.apk",
+      "sha256": "2c8c51227a1fc3cfedd79075f5223a5d3b4187236122608854f6b31a7ff5ee2a",
+      "bytes": 92047330,
+      "url": "https://drive.google.com/file/d/1GnpqgyphlDV2-KFHRm8nHkW5eh08EGuy/view?usp=drivesdk"
+    },
+    {
+      "name": "referee326.zip",
+      "sha256": "42d0df225cf6aec747971655ce960b7d2afcf1aa8cff199bc653604b2117f1ea",
+      "bytes": 91148531,
+      "url": "https://drive.google.com/file/d/1-DAFIUEFbmwLDwX_K12qeWofkLbxVfiF/view?usp=drivesdk"
+    },
+    {
+      "name": "ArenaForgePro-3.60.326-unsigned.aab",
+      "sha256": "9e65941023e61283346498299c55f488c2c73cb719810a5d19a2c52eeee373d5",
+      "bytes": 89749378,
+      "url": "https://drive.google.com/file/d/1wqe6pn2fx34r0fB-Osle7QjJlofLjnU8/view?usp=drivesdk"
+    },
+    {
+      "name": "AFP326-evidence.zip",
+      "bytes": 6511,
+      "url": "https://drive.google.com/file/d/1nfIpEflBYh2iQ4RiIc7nW1vXppkih6M8/view?usp=drivesdk",
+      "sha256": "b5b6114166654044b9946e2dba15456205f301bd16b053a29dd4706e0e099f9a"
+    }
+  ],
+  "testApk": {
+    "package": "com.arenaforgepro.game.v326test",
+    "versionName": "3.60.326-test",
+    "versionCode": 326,
+    "signature": "Android debug v2",
+    "callback": "com.arenaforgepro.game.v326test://auth-callback"
+  },
+  "restore": "Extract AFP326-Android-project.zip into a new folder, place the unsigned AAB there, run python3 restore.py. Standalone HTML exceeded upload limit and redundant full ZIP returned HTTP 403. No signing key included."
 }
