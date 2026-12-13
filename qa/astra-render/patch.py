@@ -11,6 +11,12 @@ def patch(source):
     }:
         raise ValueError("Unexpected client")
     edits = [
+        (b"const moving = !u._afBattleGhost && u.lane === st.lane && distance > .00001 && distance < .13;",
+         b"""const advanced = distance > .00001 && distance < .13;
+   // Repainting a paused tick must keep the planted foot without advancing the stride.
+   const moving = !u._afBattleGhost && u.lane === st.lane &&
+     (advanced || (distance === 0 && now === st.walkAt));
+   st.walkAt = moving ? now : null;"""),
         (b"function resize(){\n  if(window.__afpKbdHeld", b"""function resize(atDraw=false){
   // Reallocate only inside the next repaint. Resize events also fire while paused.
   if(playing && atDraw!==true){af3711ResizePending=true;return;}
