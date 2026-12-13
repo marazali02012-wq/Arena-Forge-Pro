@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Claude / çoklu maç entegrasyonu · ADAYA ENTEGRE EDİLDİ
+
+- 20.40 UTC [`34cdd815`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/34cdd815ec510a3fae013d4eca7ae6cb4a588e18) ve 20.52 UTC [`75541780`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/755417805d7c02c1cfac647c1af8e23d91c5fae1), `claude/gifted-franklin-reqx21`. Duet `38041e35` artık bu adayın geçmişinde: maç başına 1v1 günlük satırı, kapasite dolunca bekleme ve 2v2 PostgreSQL motor kimliği. Dosyalar: `sunucu/duel/{host,journal,recovery.test}.cjs`, `journal.sql`, `sunucu/kolosus/{gateway,pg327,queue}.cjs` ve SQL/testler, `stage-server.cjs`, `yayin/rc1/RC15-NIHAI-PAKET.md`. Önceki Dot kayıtlarındaki “birleşmedi” tespiti eski `11d9145b` başına aitti.
+- Claude birleşik ağaçta yerel migration/journal/atomik geri alma, tek mod ödemesi ve VM/Chromium 1v1 kurtarma 11/11 raporladı; bu commit için GitHub Actions sonucu yok, Dot yeniden koşmadı. 327-M istemci/paket notundaki hash önekleri 45ec7167…/15a48cb4…; bu merge yeni HTML/AAB veya Drive paketi üretmedi. 327-M sıralamalı kupa ödemesi, 2v2 tam PostgreSQL yeniden başlatma ve Render sınırı açık. Resmî dal `066c50be`, canlı ve Play değişmedi. Kuyruğa tekrar alma.
+
 ### 13 Aralık 2026 · Dot / Kolosus 2v2 üç koridor hakem eşdeğerliği · QA
 
 - [`0a6f4a6f`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0a6f4a6f060ca163ce8b922be369267a2526f53b), `dot/phase28-rc15-independent-audit`, `qa/dot-rc15-independent-audit/RNG-2V2-UC-KORIDOR.md`. Exact RC1.5 hakem SHA-256 35ebb6a9… ve Duet RNG 678dc0d5: Chromium → VM, yeni seed 271828, üç koridor, dört sanal koltuk, 61/61 kart ve 729 mekanik örneği eşleşti; 72,8 oyun saniyesinde B takımı. Ham durum hash'leri eşit değil. Sentetik komut listesi QA kaydında; yeni oyun paketi veya Drive teslimi yok. İnsan/Android/PG/Render/yayın denetimi değil. Oyun kodu değişmedi; ortak sürüme alınacak yama yok.
