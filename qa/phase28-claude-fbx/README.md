@@ -1,6 +1,6 @@
 # Faz 28 — Claude FBX/ayak kilidi: FL1 (atlas minyonları)
 
-Taban: birleşik 326 `3becfe97…` + Astra aa5259e (`3983bbaf…`). Çıktı `fa799c03…`. Uygulama: `python3 apply.py <taban> <çıktı>` (hash kapılı, ters dönüş bayt eşit).
+Taban: birleşik 326 `3becfe97…` + Astra aa5259e (`3983bbaf…`). Çıktı `0ba991f9…`. Uygulama: `python3 apply.py <taban> <çıktı>` (hash kapılı, ters dönüş bayt eşit).
 Yalnız çizim: birim x, hız, hedef, hasar, saldırı zamanı, kayıt, P2, mezar değişmez. 112 betik syntax PASS.
 
 ## Ayrım (59 minyon, yeni tabanda)
@@ -14,7 +14,8 @@ Yalnız çizim: birim x, hız, hedef, hasar, saldırı zamanı, kayıt, P2, meza
 - INERTIAL-BLEND: kare/durum değişimindeki sıçrama 50 ms üstel sönümle taşınır (ağırlık aktarımı).
 - Gece Yırtıcısı 32 kare pençe: döngü 48 → 26 atlas px (ölçülen).
 - Kapsam: Gölge Suikastçı, Ayaz Kalkanlısı, Buz Zurnacısı, Fırtına Bağlayıcı, Kar Fenercisi, Kutup Kırıcısı, Mantar Davulcusu, Ocak Dövücüsü, Sedef Pervane, Toprak Yarıcı + Gece Yırtıcısı.
-- Dışarıda: uçan Kırık Saat Efendisi (zemin teması yok), tekerlekli El Arabalı Topçu, A02 Kök Titanı; Alize/Kırağı/Bulut Dalgıcı pencere ölçüsünde kötüleşti → bekliyor.
+- Alize Bıçaklı yalnız DISTANCE-STRIDE (kilit kapalı): pencere 0,82 → 0,26, net kayma 0,79 → 0,56.
+- Dışarıda: uçan Kırık Saat Efendisi, tekerlekli El Arabalı Topçu, A02 Kök Titanı; Kırağı ve Bulut Dalgıcı (kazanç yok, değişmedi).
 
 ## Test (GL üretim yolu, 800×360, tek birim gerçek tick)
 | Tür | kare kilidi önce→sonra | medyan kayma oranı |

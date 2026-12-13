@@ -1,7 +1,7 @@
 """Apply FL1 on the exact combined 326 after Astra aa5259e. QA only; reversible; never overwrites."""
 import hashlib, json, subprocess, sys, pathlib
 BASE = "3983bbafaa295721fc36d684b2c75bcd771d699428b01379f1e90356453da476"  # 3becfe97 + Astra aa5259e
-OUT = "fa799c03aea5da5a83cebd4b440132703c91fd6977a23e246771e10f820c80dc"
+OUT = "0ba991f9a02ffcc39c37fd6cfbb389fd3b64025b1bcf4d71da70a32f8c1d10c3"
 src, dst = sys.argv[1], sys.argv[2]
 raw = pathlib.Path(src).read_bytes()
 if hashlib.sha256(raw).hexdigest() != BASE: sys.exit("unexpected base")

@@ -12,12 +12,13 @@ const FL={
  afn_mantar_davulcusu:[3, 38.5, 0, 25.5, 38, 10.5, 0, 28.5],
  afn_ocak_dovucusu:[56.5, 43.0, 0, 0, 0, 30, 0, 15],
  afn_sedef_pervane:[0, 7.5, 54.0, 15.0, 2.5, 0, 54.0, 0],
- afn_toprak_yarici:[0.5, 5.0, 0, 16, 12.5, 7.0, 0, 0]
+ afn_toprak_yarici:[0.5, 5.0, 0, 16, 12.5, 7.0, 0, 0],
+ afn_alize_bicakli:[48.5, 11.5, 5.5, 14, 19.5, 16.0, 0, 18.5]
 };
 const PAW=26; // gece_yirticisi 32-frame paw atlas: measured planted-paw travel per cycle (was 48)
 const helper=`
  /* CLAUDE-FL1: atlas DISTANCE-STRIDE + FOOT-LOCK + INERTIAL-BLEND (yalnız çizim). */
- const afFL=${JSON.stringify(FL)},afFLLock=1,afFLTau=.05;
+ const afFL=${JSON.stringify(FL)},afFLStrideOnly={afn_alize_bicakli:1},afFLLock=1,afFLTau=.05;
  function afFLE(type){const D=afFL[type];return D?D.reduce((a,b)=>a+b,0):0;}
  function afFLStep(st,type,x,px,facing,moving){
    const E=afFLE(type);if(!E)return false;
@@ -28,7 +29,7 @@ const helper=`
  function afFLOffset(st,type,state,frame,px,now){
    const D=afFL[type];if(!D)return 0;let target=0;
    if(state==='walk'){const E=afFLE(type);let P=0,m=0,c=0;for(let f=0;f<8;f++){if(f===frame)P=c;m+=c-E*(f+.5)/8;c+=D[f];}
-     target=(P-E*st.walk-m/8)*px/geometry[type].height*afFLLock;}
+     target=(P-E*st.walk-m/8)*px/geometry[type].height*afFLLock*(afFLStrideOnly[type]?0:1);}
    const dt=Math.max(0,Math.min(.1,now-(Number.isFinite(st.flT)?st.flT:now)));st.flT=now;
    if(st.flF!==frame||st.flS!==state){st.flB=(Number.isFinite(st.flO)?st.flO:target)-target;st.flF=frame;st.flS=state;}
    st.flB=(st.flB||0)*Math.exp(-dt/afFLTau);st.flO=target+st.flB;
