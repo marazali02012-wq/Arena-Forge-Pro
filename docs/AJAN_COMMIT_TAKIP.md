@@ -1,5 +1,9 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · ChatGPT / zorunlu kupa günlüğü başlangıç kapısı · QA
+
+- [dfac90dd](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/dfac90dda408fe8a078ba17360e399eb6f49ac31) ve [60141079](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/60141079fce16e464a5729d41c54aec63310824b), `qa/rc15-final-2660675a-queue-receipt`. Exact stage-server.cjs kaynak blob ded89dc9 → 825d6a55. Nihai paket raporundaki zorunlu AFP_DUEL_JOURNAL=postgres ayarı artık native motor açılırken denetlenir; eksik/geçersiz ayarda üretim başlatması reddedilir. Native motor tanımlanmayan eski yol ve açık AFP_LOCAL_QA=1 test yolu değişmez. Node22.16 izole gerçek kaynak başlangıç parçası VM testi: önce 5/15, sonra 15/15. Test blob 6a68ca04 yerel/GitHub aynı; kaynak geri okuma exact. Tam stage/gateway/PG/Render koşusu değil. Üretim ortamında AFP_LOCAL_QA kesinlikle kapalı olmalı. Rollback: iki QA commit revert. Doruk tam HTML ve yeni paket baytları mevcut çalışma ortamında yok; bu yüzden eski pinli Doruk yaması uygulanmadı. Duet a22ec549 imza pini önceki 7cd5ce8c AAB içindir, yeni istemci için tekrar derleme ve pin gerekir. Canlı ve resmi dal değiştirilmedi.
+
 ### 14 Aralık 2026 · Duet / 327-M paket ve imzalama doğrulaması
 
 - [a22ec549](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a22ec549b7312ed6d97b2694d78ef0ef2a31cd28), `duet/rc15-development`, 14 Aralık 02.18 TSİ. `yayin/rc1/sign-327.sh` (blob 2a10953e…) imzasız AAB SHA-256 `7cd5ce8cc3d16b2446ca38143b773a9450087eec4dff908ceb1cb9afdf2fe2c8` ve gömülü HTML `4fd8ae3ce5ef107ac297c9ed96d1bfcb1f987ea0b2c3a73c21f9e4b09cf3109e` için güncellendi; paket ve takip notları da güncellendi. Duet kaynak ağacında recovery 12/12, rank-journal 1/1, Kolosus queue 3/3 ve VM kupa raporladı; paket imzalanmadı ve AAB baytları Duet tarafından yeniden okunmadı. Bu bir imzalama ayarı, yeni oyun veya canlı dağıtım değil.
