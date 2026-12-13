@@ -49,7 +49,7 @@ function element(tag,doc){
   setAttributeNS(n,k,v){this['@'+k]=String(v)},getAttributeNS(n,k){return this['@'+k]??null},hasChildNodes(){return this.children.length>0},normalize(){},
   compareDocumentPosition(){return 0},getAnimations(){return []},showModal(){},show(){},close(){},select(){},setSelectionRange(){},checkVisibility(){return true},insertAdjacentText(){},getAttribute(k){return this['@'+k]??null},removeAttribute(k){delete this['@'+k]},hasAttribute(k){return '@'+k in this},
   addEventListener(t,f){(listeners[t]??=[]).push(f)},removeEventListener(){},dispatchEvent(){return true},
-  querySelector(){return null},querySelectorAll(){return []},getElementsByTagName(){return []},getElementsByClassName(){return []},closest(){return null},matches(){return false},contains(){return false},
+  querySelector(sel){if(!doc.__autoQuery)return null;const m=this.__q??=new Map();if(!m.has(sel))m.set(sel,element('div',doc));return m.get(sel)},querySelectorAll(){return []},getElementsByTagName(){return []},getElementsByClassName(){return []},closest(){return null},matches(){return false},contains(){return false},
   getBoundingClientRect(){return {x:0,y:0,left:0,top:0,right:740,bottom:360,width:740,height:360}},getClientRects(){return []},
   focus(){},blur(){},click(){},scrollIntoView(){},scrollTo(){},animate(){return makeStub('anim')},
   requestFullscreen(){return Promise.resolve()},attachShadow(){const r=element('shadow',doc);this.shadowRoot=r;return r},setPointerCapture(){},releasePointerCapture(){},
@@ -60,9 +60,11 @@ function element(tag,doc){
  };
  return el;
 }
-function createEnvironment({width=740,height=360,seedRandom}={}){
+// autoQuery: element.querySelector returns a stub child instead of null (client UI code only; the referee keeps null).
+function createEnvironment({width=740,height=360,seedRandom,autoQuery=false}={}){
  const byId=new Map();
  const doc={
+  __autoQuery:autoQuery,
   readyState:'complete',visibilityState:'visible',hidden:false,cookie:'',title:'',
   createElement:t=>element(t,doc),createElementNS:(n,t)=>element(t,doc),createTextNode:t=>({nodeType:3,textContent:String(t)}),
   createDocumentFragment:()=>element('fragment',doc),createEvent:()=>({initEvent(){}}),

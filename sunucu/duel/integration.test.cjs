@@ -51,7 +51,7 @@ require('node:test')('two authenticated sockets to native referee to PostgreSQL,
    if(String(d).includes('listening')){child.off('exit',exited);resolve()}
   });
  });
- if(process.env.AFP_PACKAGE_HTML)return require("./browser-pair.cjs")(t,port,users,q);
+ if(process.env.AFP_PACKAGE_HTML)return require(process.env.AFP_CLIENT_ENGINE==='vm'?'../headless/vm-pair.cjs':'./browser-pair.cjs')(t,port,users,q);
  const results=await Promise.all(users.map(accessToken=>new Promise((resolve,reject)=>{
   const s=new WebSocket('ws://127.0.0.1:'+port+'/ws');sockets.push(s);
   s.on('open',()=>s.send(JSON.stringify({type:'hello',modeId:'arena',partySize:2,nativeDuel:1,accessToken,protocolVersion:1,buildId:'v3.60.26',clientVersionCode:326})));

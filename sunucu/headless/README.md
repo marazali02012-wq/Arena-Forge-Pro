@@ -13,6 +13,7 @@ Görseller lean327.cjs gibi 1 piksellik gif olur. Savaş kodu değiştirilmedi. 
 - `probe-vm.cjs`: qa/free327/probe.cjs ile aynı komut düzeni (`AFP_MODE=four|arena`).
 - `browser.cjs`: Playwright biçiminde `launch/newPage/addInitScript/goto/evaluate`. `duel/host.cjs` ve `kolosus/host.cjs` değişmeden aynı çağrıları yapar.
 - `vm-duel.test.cjs`: duel/referee.test.cjs ile aynı doğrulamalar, 4 mod, her mod iki kez aynı sonuç.
+- `vm-pair.cjs`: duel/browser-pair.cjs'in VM karşılığı. rc1/client.cjs yamalı 327 istemcisi (94a8747f) iki Node VM'de gerçek `ws` ve zamanlayıcılarla çalışır. `AFP_CLIENT_ENGINE=vm` ile duel/integration.test.cjs bu yolu kullanır.
 
 ## Açma
 `AFP_REFEREE_ENGINE=vm`, `AFP_DUEL_PACK=…/arena.engine.json`, `AFP_FOUR_PACK=…/four.engine.json`.
@@ -61,3 +62,9 @@ Etki: PostgreSQL yeniden oynatma, yeni süreçte saat farklı akarsa son özeti 
 
 ## Geri dönüş
 Klasör bağımsız. Hiçbir sunucu dosyası bunu çağırmıyor. Silmek yeterli.
+
+## 327 istemci bağlantısı (yerel, `AFP_CLIENT_ENGINE=vm`)
+`AFP_PACKAGE_HTML=…/index.html` (94a8747f), `AFP_REFEREE_ENGINE=vm`, geçici PostgreSQL 16, sahnelenmiş server.js.
+İki istemci `AFPModeQueueV2.startModeQueue('arena','duel')` ile kuyruğa girdi, `nativeDuel:1` ile eşleşti, hakem sonucu `afp_native_finish` ile yazıldı, iki makbuz oluştu, iki istemcinin bulut revizyonu 2 oldu. İki kez geçti (4,9 sn ve 5,4 sn).
+İstemcinin görsel arayüz betiklerinin bir kısmı taklit DOM'da hata verir (`CSS is not defined` gibi). Bunlar ağ ve maç yolunu etkilemedi.
+Bu bir telefon veya tarayıcı testi değildir. Yamalı istemci yeni APK/AAB demektir; yayın kararı kullanıcınındır.
