@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · Dot P0 / Kupa Savaşı 740 · QA, oyun yaması değil
+
+- Taban `57ac2d82ec2647957aeb4e80477fa2936ea7de0c`; istemci SHA-256 `bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b`. Ajan 4 görevi, 740×360 yerel Chromium, sıfır kupalı yeni misafir; yalnız eğitim bayrağı. Gerçek Arena/deste/Savaşa Başla tıklamasından normal zaman aşımı. 9,969 sn ekran “Rakip bulundu” ve ağ bağlantısı yok; asıl maç 14,076 sn yerel BOT · THERYN. Ekran metni yanlış izlenim bırakıyor; insan eşleşmesi değil. Yama yok.
+- Doğal zafer 38,26 oyun sn/9 kart, 17787–0 portal. +25 kupa, +275 kredi (100 zafer +100 Sv2 +75 25-kupa ödülü), +100 TP, +2 Arena Arması, +1 savaş sandığı, +3 Kehribar Şövalye parçası. Devam ile Kupa Yolu, 25-kupa ödülü ALINDI. İki ayrı soğuk açılışta 25 kupa/525 kredi/2 arma ve tek maç ile mod kaydı korundu. 3 HTTP açılışı tam SHA, 0 hata, ayrı denetim PASS.
+- Ham JSON `43d65d0f985ae0f2aefe315940ff62913c135d58bd5ce2ea8fc4e1a6f75e48a5`; sahip erişimli özel arşiv (361294 B) `588dd1d287c743c8f24cedb22b3e9249b6b73b4e85a5b1b7eef1dad69869993c`, CRC/SHA ve ekranlar doğrulandı. 800 piksel, insan/online sunucu ve Android kapsam dışı. Kaynak, ortak QA ve resmî yayın değişmedi.
+
 ### 13 Aralık 2026 · Dot P0 / Doruk Kulesi 800 · QA, oyun yaması değil
 
 - Tam QA tabanı: `57ac2d82ec2647957aeb4e80477fa2936ea7de0c`; istemci SHA-256 `bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b`; 3 açılışta HTTP birebir. Ajan 4 görev hattı; izole, oyunun doğal düğmeleri ve kartlarıyla, temiz tarayıcı misafiri (yalnız eğitim bayrağı).
