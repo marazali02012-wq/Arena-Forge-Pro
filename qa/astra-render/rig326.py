@@ -5,6 +5,15 @@ from pathlib import Path
 
 BASE = 'c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dcaa5305e9'
 EDITS = [
+    ("let battlefieldCacheCanvas=null,battlefieldCacheKey='',battlefieldBackgroundRenders=0;",
+     """let battlefieldCacheCanvas=null,battlefieldCacheKey='',battlefieldBackgroundRenders=0;
+// Restoring a 2D context resets its backing pixels and transform. Paused
+// battles do not have a rendering tick to repair this frame automatically.
+canvas.addEventListener('contextrestored',()=>{
+  battlefieldCacheCanvas=null;battlefieldCacheKey='';
+  ctx.setTransform(DPR,0,0,DPR,0,0);
+  if(playing&&window.__AFPBattleSceneFrameReady)draw(0);
+});"""),
     ("""const af318SkinCache=new WeakMap(),af318TextureCache=new WeakMap();""",
      """const af318SkinCache=new WeakMap(),af318TextureCache=new Map();
 // 512 x 256 RGBA. Avoid retaining all historical roster textures, but do

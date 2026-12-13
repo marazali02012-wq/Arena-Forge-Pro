@@ -38,6 +38,24 @@ with sync_playwright() as pw:
     ev("Array.from(document.querySelectorAll('*')).find(e=>e.shadowRoot?.querySelector('[data-act=guest]'))?.shadowRoot.querySelector('[data-act=guest]').click()")
     p.wait_for_timeout(1200)
     print('home',ev('lab.status()'))
+    if "restore" in sys.argv[3:]:
+        ev("window.__afSeed=97;lab.start();lab.mode('2d');lab.setup(['af37_kilicli_asker'])")
+        p.wait_for_timeout(400)
+        ev("lab.step(2);lab.pause()")
+        # Inject a cleared backing store and a recovery event, not a hardware GPU loss.
+        fault="""()=>{const {canvas,ctx}=lab;
+            const center=()=>Array.from(ctx.getImageData(canvas.width/2,canvas.height/2,1,1).data);
+            const before=center();ctx.reset();const blank=center();
+            canvas.dispatchEvent(new Event('contextrestored'));
+            return [before,blank,center(),ctx.getTransform().a,lab.status()]}"""
+        print("paused",ev(fault))
+        snap("paused")
+        ev("lab.resume();lab.exit()")
+        p.wait_for_timeout(350)
+        print("menu",ev(fault))
+        ev("lab.start();lab.step(2)")
+        print("re-entry",ev("lab.status()"),errors)
+        sys.exit(0)
     if "gait" in sys.argv[3:]:
         ev("x=>window.__afQAGL=x",'shader' in sys.argv)
         ev("window.__afSeed=97;window.__AF321_FIXED_DPR=true;lab.start();lab.mode(window.__afQAGL?'gl':'2d')")
