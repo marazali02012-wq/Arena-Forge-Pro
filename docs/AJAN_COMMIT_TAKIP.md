@@ -1756,3 +1756,9 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 
 ### Kolosus 2v2 — ödül araştırması / sonraki işler (kullanıcı talebi)
 - Araştırma 9a93ce5553391ddf5cf29080c19f47d82be52974, docs/KOLOSUS_2V2_ODUL_ARASTIRMASI_2026-12-13.md. Supercell resmi kaynakları, tarihsel Heroic Raid ve nitel topluluk geri bildirimleri. Ödülsüz mod önerilmiyor; mevcut P0 işleri aksatmadan minimum sunucu-otoriteli kredi/TP/Titan paketi daha sonra yayın kapısında değerlendirilecek. Miktarlar taslak, onay/ekonomi/atomik makbuz ve gerçek dört oyunculu kabul bekliyor. Ana kupa yoluna dokunma. Geniş ödül yolu, haftalık hedef, rozet/kozmetik ve ayrı lig P1/P2 ertelendi. Yeni ekonomi/oyun kodu, canlı, AAB veya Play değişikliği yok.
+
+### FL3 bağımsız QA — Gökyüzü Adaları 800 doğal zafer
+
+- **QA / oyun yaması değil:** FL3 HTML SHA-256 `a210e0a485a74e3f230c08a88f881e245df6d1a1797c2dc165330862dc6ef4b4`. İzole Chromium 800×360, temiz sentetik misafir, normal Ada1 girişi ve stok deste. 40 sn, 10 geçerli kart, kendi portal 27.507 / rakip 0; doğal zafer, çıkış 0.
+- **PASS:** 250→515 kredi (165 maç +100 seviye), +100 TP, 0 kupa, +2 Gök Kristali tek makbuz. Üst ve alt sayaç eşit: 1 zafer/0 mağlubiyet. Rehber sandığı ayrı; olağan zafer sandığı yazılmadı. Gerçek **DEVAM** ile Ada2, iki soğuk açılışta mühürlü kayıt ve ödül korunuyor. Önceki 800 mağlubiyetin soğuk açılışı ve fiziksel Android bu koşu ile kapatılmadı.
+- Özel Drive kanıtı 250926 B SHA-256 `e71d91beed0b1e5486b58a74758ba21c0de863f7942afee4e4eaa954cda47f05`; ham SHA-256 `195acbe3d6b916592572143f54ebe59b6d8d82113d87dfbd19390d2da8164da5`. Resmî dal, canlı servis ve Play değişmedi.
