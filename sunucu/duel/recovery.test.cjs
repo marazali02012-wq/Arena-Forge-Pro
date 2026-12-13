@@ -357,8 +357,11 @@ test('CPU guard: while the event loop runs late, a new pair waits even below AFP
 
 // Needs the trophy settlement inside the journal finish (QA candidate qa/rc15-rank-payout/rank-multi-patch.cjs,
 // path in AFP_RANK_PATCH). The test swaps it into this disposable database only and puts journal.sql back after.
-test('arena trophies: each seat receives its own ledger receipt in battle_result, once',{timeout:180000,skip:!process.env.AFP_RANK_PATCH},async t=>{
- const sql=require(process.env.AFP_RANK_PATCH).patch(fs.readFileSync(__dirname+'/journal.sql','utf8'));
+// Claude: journal.sql already carries ChatGPT 89c2a6e6 (integrated 3ceb8e78), so the test runs on the shipped file;
+// AFP_RANK_PATCH still patches an unpatched journal.
+const shippedJournal=fs.readFileSync(__dirname+'/journal.sql','utf8'),rankShipped=/public\.afp_trophy_settle\(/.test(shippedJournal);
+test('arena trophies: each seat receives its own ledger receipt in battle_result, once',{timeout:180000,skip:!process.env.AFP_RANK_PATCH&&!rankShipped},async t=>{
+ const sql=rankShipped?shippedJournal:require(process.env.AFP_RANK_PATCH).patch(shippedJournal);
  const swap=async text=>{await q('BEGIN; DROP FUNCTION public.afp_journal_duel(text,uuid,integer,text,text); DROP TABLE public.afp_running_duel; COMMIT;');await q(text)};
  await q('delete from afp_running_duel');await swap(sql);
  const min=(await q("select value from afp_trophy_config where key='min_duration_s'")).rows[0].value;
