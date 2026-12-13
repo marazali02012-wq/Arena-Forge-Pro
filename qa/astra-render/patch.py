@@ -11,6 +11,8 @@ def patch(source):
     }:
         raise ValueError("Unexpected client")
     edits = [
+        (b"if(glCanvas.width!==cw||glCanvas.height!==bh){glCanvas.width=cw;glCanvas.height=bh;}",
+         b"if(glCanvas.width!==cw){glCanvas.width=cw;}if(glCanvas.height!==bh){glCanvas.height=bh;}"),
         (b"const moving = !u._afBattleGhost && u.lane === st.lane && distance > .00001 && distance < .13;",
          b"""const advanced = distance > .00001 && distance < .13;
    // Repainting a paused tick must keep the planted foot without advancing the stride.
