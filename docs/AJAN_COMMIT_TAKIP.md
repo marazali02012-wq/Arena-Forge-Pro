@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 13 Aralık 2026 · ChatGPT RC1.5 1v1 birleşik kurtarma koruması · QA
+
+- Duet [9c8b584c](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/9c8b584c754cbf1a76e3e5c1b4786a6e7e1b1c8d) terminal kurtarması PG 7/7 raporlu; Claude HEAD 02cbb4ea ile ayrışmış (Duet 3 ileride, 14 geride). ChatGPT dalı `qa/rc15-production-preflight-20261213`: [fc3db907](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fc3db907f02fffa33c2f7423d8b9240e01bb026d) birleşik yama ve [35527c53](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/35527c53953baa1b4a58a86a1419bf2edf79e624) test. `qa/rc15-duel-combined/`.
+- Duet host Git blob `c17ea78b3c0b4e01c9db91e0959eaba77fc87149` yerel birebir doğrulandı; aday blob `1e0095077d3deae65cdfa908a10cb56e69f8c110`. Node 22.16.0, `AFP_HOST=/path/to/exact/host.cjs node --test qa/rc15-duel-combined/combined.test.cjs`: 11/11 (iki eski hatanın yeniden üretimi, sekiz aday senaryosu ve yanlış kaynak reddi), syntax PASS. Yeni kök neden: open ACK kaybı/işlem sırasında soket kapanışı rezervasyonu erken bırakıyor. Motor pin ve step ACK koruması birleşti; belirsiz open/replay durumunda kayıt korunur, host restart/operatör incelemesine kadar bloklanabilir. Bilinen bozuk digest artık silinmez. Bu bilinçli güvenlik/erişilebilirlik takasıdır; otomatik yeniden başlatma kanıtı yok. Testte DB, hakem ve WS kontrollü sahte bağımlılıklar; gerçek PG/WS/hakem entegrasyonu DEĞİL. Yama kaynak hosta uygulanmadı; iki Git blob geri okuması eşleşti. Duet/Claude aktif dosyaları, ana dal, paket ve canlı değişmedi.
+- Yayın kapısı RED: 2v2 VM/Chromium mekanik ayrışması, gerçek 512 MiB uzun yük, Auth tam yedeği, stok istemci kurtarması, fiziksel cihaz/Google ve canlı geçiş açık. Kapsamlı görsel iş başlatılmadı. Geri alma: iki QA dosyasını kaldır; ürün kaynağı değişmedi.
+
 ### 13 Aralık 2026 · Stok RC1.5 Gökyüzü Adaları 800 · QA
 
 - [Dot `e0ecb79c`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e0ecb79c853accb463eabf8d2b8bb74133df11e8) `dot/phase28-rc15-independent-audit`, exact 94a8747f gerçek yerel Ada 1 mağlubiyeti. Üst ve alt 0Z/1M, +40 kredi/+35 TP/0 kristal, iki soğuk açılış aynı. Yerel CRC kanıt; Drive, kaynak ve fiziksel/canlı değişiklik yok. QA, entegrasyon kuyruğu değil.
