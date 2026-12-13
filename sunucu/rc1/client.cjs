@@ -64,7 +64,8 @@ function patch(src){
           catch{profile.afpModeRewards=previous;return false}
           return true;
         }).catch(()=>false).then(ok=>{
-          if(profile!==ownerProfile||playing)return;
+          // A late receipt still settles normally, but it cannot paint a newer result screen.
+          if(profile!==ownerProfile||playing||window.__AFPOnlineContext!==ctx)return;
           const line=$('rewardLine');
           if(line)line.textContent=(ok?'Mod ödülü sunucu kaydından alındı.':'Bulut kaydını kontrol et.')+cupNote;
           if(ok)window.__AFPModeRewardPanelRefreshV37858?.();
