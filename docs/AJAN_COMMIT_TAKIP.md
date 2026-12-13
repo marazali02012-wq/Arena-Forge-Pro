@@ -1861,3 +1861,9 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 - HTML eski/yeni aynı: `bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b`; hakem aynı: `5c193801a154a9def389f9224a9ac2f95e8a85ba7502f6f0f0cf376009b9795f`.
 - Sunucu dosyası SHA-256: `6e3927f3055396a1003560525590abcc3b80b43999db8f5feefefe0944575209` → `9e9f7288f228422d1ddd6a57e7c05dae135691e7aab8b92f19c77ceb0743eb11`.
 - Bağımsız Node VM: önce 6/13, sonra 13/13. Socket, hakem ve DB onayı test ikizleri. Ödül çağrısı tekrar etmedi; gerçek DB ve WebSocket iletim kanıtı değil. Özel Drive ZIP var, SHA `6c5d4698016adc5a9d38a64a2b9884d029a1054e6baffafdb38eeb366ea64513`; yalnız sahip ve CRC doğrulandı. Geri dönüş: yalnız QA'da bu commit'i geri al.
+
+### Astra QA326 · Hikâye Seferi 800×360 · Yalnız test kanıtı
+- Taban [`57ac2d82ec2647957aeb4e80477fa2936ea7de0c`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/57ac2d82ec2647957aeb4e80477fa2936ea7de0c); HTML `bcd7f00e339883499fba614eb1c5e0ba45a8d32c272341adcb5dbc6a45ca119b` (121.501.966 B). Ürün kaynak değişikliği yok, entegrasyon kuyruğuna eklenmedi.
+- Çevrimdışı 800×360 Chromium, izole yeni misafir başlangıcı (yalnız eğitim atlama). Mağlubiyet 46,98 sn / 1 kart: +40 kredi/+35 TP, 0 kupa, 1 rehber sandığı. Gerçek Tekrar Dene ile aynı aşama; doğal zafer 47,69 sn / 11 kart: +282 kredi (+seviye), +100 TP, 1 Hikâye Sayfası, 1 savaş sandığı, 0 kupa. Gerçek Devam ile aşama 2.
+- İki soğuk süreç açılışında 572 kredi, 1 sayfa, 1 mağlubiyet + 1 zafer makbuzu kalıcı; üç HTTP HTML kontrolü aynı, 0 tarayıcı hatası. Üç oyun karesi görsel incelendi. 740×360, gerçek Android ve çevrim içi kapsam dışı.
+- 213.102 B sahibiyle sınırlı Drive kanıtı SHA-256 `bee08543ff039745da87a1ed425495f789aaf813109a4bd6e52802714f8b91c8`, CRC doğrulandı; ham gözlem `7a60466e139f2a19046872cc89dba3a85e36664a6b1e0a1180d933a0fe8f225c`.
