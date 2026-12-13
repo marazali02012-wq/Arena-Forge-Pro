@@ -1,0 +1,25 @@
+# RC1.5 nihai paket hazırlığı · Claude · 13.12.2026
+
+İki aday hazır. İkisi de versionCode 327, `com.arenaforgepro.game`. **Play'e yalnız biri yüklenir; seçim kullanıcının.** Dosyalar yalnız özel depoda (Arena-Forge-Pro2, dal `claude/gifted-franklin-reqx21`).
+
+| aday | istemci HTML | imzasız AAB | test APK | 1v1 yolu |
+|---|---|---|---|---|
+| 327 | 94a8747f… | 5959f781… (`teslim/`) | 273bb21b… | eski aktarma yolu: 25 sn bekleme, sonra hükmen kayıp |
+| 327-M | 45ec7167… = `rc1/client.cjs` yaması (deterministik) | 15a48cb4… (`teslim/aday-yonetilen/`) | ddaf53b9… | yönetilen hesapta sunucu hakemi, 25 sn dönüş, sonra bot (onaylı kural) |
+
+327-M yaması yalnız sunucu yönetimine geçmiş hesapta çalışır; diğer oyuncular eski yolda kalır. Canlı adresler değişmedi.
+
+## Doğrulama (327-M)
+- `build_aab.sh`: bundletool validate, paket/sürüm/SDK, imza yok, HTML birebir. Test APK debug anahtarı 30aeef0c….
+- Dokuz mod 800 px, tohum 51150 (gerçek motor, ağ kapalı): 9/9 galibiyet, 0 sayfa hatası, 0 dış istek.
+- P0: yönetilen istemci (`qa/managed.test`) ve iki Chromium istemcili 1v1 (`duel/integration.test`) geçti.
+
+## İmzalama (kuru prova, atılık anahtar, anahtar silindi)
+- `sign-327.sh` + `tools/sign-aab.sh`: 5959f781 imzalandı, bundletool validate, içerik (META-INF hariç) değişmedi.
+- Play sertifikası tutmayan anahtar reddedildi.
+- `sign-327.sh` yalnız 5959f781 kabul ediyor. 327-M seçilirse pin 15a48cb4 olarak güncellenmeli (Duet dosyası; değiştirilmedi).
+
+## Kullanıcıda kalanlar
+- Play Console'daki son versionCode (327'den küçük olmalı) ve yükleme anahtarı / sertifika SHA-256.
+- 327-M için sıra: canlı veritabanı geçişi (`check.sql` → `apply.sql` → `journal-readiness.sql`) → sunucuda `AFP_DUEL_PACK` ile yerel 1v1 → istemci. Sunucu hazır değilken yönetilen hesap 1v1'de `native_duel_unavailable` alır.
+- Telefon testi (`TELEFON-TESTI-327.md`) ve gerçek Google girişi.
