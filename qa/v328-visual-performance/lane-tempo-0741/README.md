@@ -1,0 +1,15 @@
+# V328: ground, tempo and contact FX
+Controlled source QA only; game source/atlases are private and not included here. R4 input SHA-256 `c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743`. No game deployment, APK, online, physical Realme C55 or natural 740/800 match evidence. Each isolated candidate restores exact private R4 or can be discarded, without touching the stock game.
+
+| Target | Corrected issue | Tests | Exact isolated SHA-256 |
+|---|---|---|---|
+| M41 Ateş Büyücüsü | Existing sheet #4 uses local actual bomb lane and ground x, not a later caster/target lane. No ring restoration, extra paint or change to mirrored payload. | 144 | d9fa0f4cd825fa682d68a0aa9ed4fe40f949c25aa546c4eb1ff4d622de4753a7 |
+| M56 Mantar Davulcusu | Ground sheet #34 requires a real tempo value/expiry change. Narrower than the first experiment: other event descriptors intentionally unchanged. | 84 | 0796d4d19f4cc9eaf2a5bdf2ebe845f984d23819dabc614aaed0c23cf192ae69 |
+| Ateş Elementali (M30 motion/aux) | Ground contact now recognizes ice-shield depletion as a real impact even if HP and burn do not change. | 72 | 2ef89b3227916ff1de7cfa78ac067a35ea1d58b4fa7e981c21f603cfcf40e83e |
+| M15 Ork Savaşçısı | Actual signed retreat travel determines slash marks, not team default facing. Controlled target crossing; natural reachability open. | 24 | 040bc363f327269bd865f3a26bd56df2784b91621b7647aade413225221cc6dd |
+| M42 Gölge Büyücüsü | Local hit visual no longer follows a different nearby body; its eligible same-lane actual victim or the recorded ground point. | 360 | 7d053551acdc92670ea07757830e10bd89686409f5028aa19fad7add1122aac6 |
+| M51 Kar Feneri | Heal ring follows actual local beneficiary only; no owner in a mirrored descriptor means its recorded event point. Healing/numeric labels unchanged. | 108 | e24a4dd4eeea7b598bcb9fd078c5df6336461abbd8acd688ec74c4557022740c |
+
+Run `node m41.cjs "$R4"`, `node m42.cjs "$R4"`, `node ice.cjs "$R4"`, `node m15.cjs "$R4"`; M41/M42 support `--write` from a private output directory. M56/M51: run guard on two copies of the same authorized input (`python3 guard.py "$R4" "$R4"`) then extract stock and candidate into separate JS fixtures. For streaming M56 use `extract.py - - <candidate-sha>`; for M51 use `extract.py - <candidate-sha>`. Run corresponding `node trace.cjs stock.js candidate.js`. Do not publish generated assets/output.
+Private M41+M56 rehearsal SHA `a9e6c065469e238e35904b0bcff50727b94e78cf9bf7dd4eb3923e36e94f9bd8` (`sh compose.sh R4.html M41.html NEW_PRIVATE_DIRECTORY`); entire affected inline script syntax checked; M56 output in paired build is byte-identical to its isolated test trace. This does not replace previous six-patch replay or authorize deployment.
+**Conflict:** M42 and M51 both replace the shared lib position expression, as do some older candidates. Do not blindly merge; add a single ordered dispatcher and replay all affected cards first. M41 changes only local drawing; remote lane correction would need its own design/test.
