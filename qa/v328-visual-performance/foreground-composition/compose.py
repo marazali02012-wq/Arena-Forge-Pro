@@ -14,6 +14,7 @@ p.add_argument("--mixed-recipe", type=Path, help="Include the verified mixed-inp
 p.add_argument("--discount-recipe", type=Path, help="Add effective-cost and target-hint patches together")
 p.add_argument("--hint-recipe", type=Path)
 p.add_argument("--escape-recipe", type=Path, help="Add offline held-Escape guard atop the five-fix composition")
+p.add_argument("--ward-recipe", type=Path, help="Add the Turkish ward target hint for touch and keyboard")
 p.add_argument("--reverse", action="store_true")
 p.add_argument("--emit", action="store_true", help="Emit verified binary bytes to stdout; no output until hashes match")
 a=p.parse_args()
@@ -44,6 +45,14 @@ if a.escape_recipe:
         raise SystemExit("Inconsistent Escape recipe")
     rules.append(esc)
     after="ed181d48b622c556b060eeb63264a99f38f60bbfd367d4c9868c0b12e3e48a77"
+if a.ward_recipe:
+    if not a.escape_recipe:
+        raise SystemExit("The ward recipe requires the full six-fix plan")
+    ward=json.loads(a.ward_recipe.read_text())
+    if ward["base"]!=before or ward["candidate"]!="c36edf5c424f5d725bbbb9d0b0cd70abd5ac82e54243b3a0507c724a950ec890":
+        raise SystemExit("Inconsistent ward recipe")
+    rules.extend(ward["steps"])
+    after=ward["candidate"]
 old,new="old","new"
 if a.reverse:
     before,after=after,before

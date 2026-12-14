@@ -1,0 +1,14 @@
+{
+  "base": "aec19030ea041b4445eff65043f61fcb78749d9642c470e564efdfa42fca19cd",
+  "candidate": "c36edf5c424f5d725bbbb9d0b0cd70abd5ac82e54243b3a0507c724a950ec890",
+  "steps": [
+    {
+      "old": "if(af327S&&af327S.armed>=0){const r=AFP_LocalMatchAdapter.send({side:'ally',type:'castAbility',slot:af327S.armed,lane:ln,x:af327DefaultX(af327S.armed,ln)});if(!r.ok&&r.msg)showNotice(r.msg);return;}",
+      "new": "if(af327S&&af327S.armed>=0){const slot=af327S.armed,sp=af327S.abil[slot]?.sp;const r=AFP_LocalMatchAdapter.send({side:'ally',type:'castAbility',slot,lane:ln,x:af327DefaultX(slot,ln)});af327SpellRejectNotice(r,sp);return;}"
+    },
+    {
+      "old": "const r=AFP_LocalMatchAdapter.send({side:'ally',type:'castAbility',slot:s.armed,lane,x:wx});if(!r.ok&&r.msg)showNotice(r.msg);return true;\n}\n/* ---------------- HUD ---------------- */",
+      "new": "const sp=s.abil[s.armed]?.sp;\n const r=AFP_LocalMatchAdapter.send({side:'ally',type:'castAbility',slot:s.armed,lane,x:wx});af327SpellRejectNotice(r,sp);return true;\n}\nfunction af327SpellRejectNotice(r,sp){\n if(!r||r.ok||!r.msg)return;\n showNotice(sp?.id==='va_cyclone'&&r.code==='ability'&&r.msg==='Bu koridordaki portal yıkıldı; korunamaz.'&&window.AFPLang?.get()!=='en'?'PORTAL YIKILDI':r.msg);\n}\n/* ---------------- HUD ---------------- */"
+    }
+  ]
+}

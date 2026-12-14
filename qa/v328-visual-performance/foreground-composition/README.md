@@ -14,3 +14,7 @@ Exact output: 121,581,746 bytes / SHA-256 `d2ab98108a083e70281a7e371fe5fe5e797af
 ## Add the accepted offline Escape fix
 
 Append `--escape-recipe ../held-escape/held-escape-edit.json` to the full command above. SHA-256 `ed181d48b622c556b060eeb63264a99f38f60bbfd367d4c9868c0b12e3e48a77`, 121,581,893 bytes. The complete six-fix stream was emitted privately to memory, syntax-checked for the changed inline motor, reversed to the original SHA and cross-checked alongside the still-supported five-fix mode. Passing the Escape recipe without the full five-fix plan produces no bytes. This is source/package preparation, not a finished V328 APK, on-device test or deployment.
+
+## Add Fırtına Siperi notice parity
+
+Append `--ward-recipe ../ward-parity/direct-edit.json` to the full six-fix command. Exact SHA-256 `c36edf5c424f5d725bbbb9d0b0cd70abd5ac82e54243b3a0507c724a950ec890`, 121,582,177 bytes. Emitted full private stream hash, changed-script syntax and byte-exact reversal verified; six-fix mode unchanged. File was not persisted or distributed. APK and native playtesting are pending.

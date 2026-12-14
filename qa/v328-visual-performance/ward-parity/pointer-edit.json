@@ -1,0 +1,13 @@
+{
+  "base": "3810c58dc4715f2b027696035a3eb8fdd70c23e961eafbfc2052ba7c712b6775",
+  "candidate": "2ac6b0b02cdf6187cc4691197b21ee84c280a2612eeb8d462d7eb8b1c86c6ee8",
+  "offset": 93942878,
+  "old": "const r=AFP_LocalMatchAdapter.send({side:'ally',type:'castAbility',slot:s.armed,lane,x:wx});if(!r.ok&&r.msg)showNotice(r.msg);return true;\n}\n/* ---------------- HUD ---------------- */",
+  "new": "const sp=s.abil[s.armed]?.sp;\n const r=AFP_LocalMatchAdapter.send({side:'ally',type:'castAbility',slot:s.armed,lane,x:wx});if(!r.ok&&r.msg)showNotice(sp?.id==='va_cyclone'&&r.code==='ability'&&r.msg==='Bu koridordaki portal yıkıldı; korunamaz.'&&window.AFPLang?.get()!=='en'?'PORTAL YIKILDI':r.msg);return true;\n}\n/* ---------------- HUD ---------------- */",
+  "reverse": {
+    "base": "2ac6b0b02cdf6187cc4691197b21ee84c280a2612eeb8d462d7eb8b1c86c6ee8",
+    "candidate": "3810c58dc4715f2b027696035a3eb8fdd70c23e961eafbfc2052ba7c712b6775",
+    "old": "const sp=s.abil[s.armed]?.sp;\n const r=AFP_LocalMatchAdapter.send({side:'ally',type:'castAbility',slot:s.armed,lane,x:wx});if(!r.ok&&r.msg)showNotice(sp?.id==='va_cyclone'&&r.code==='ability'&&r.msg==='Bu koridordaki portal yıkıldı; korunamaz.'&&window.AFPLang?.get()!=='en'?'PORTAL YIKILDI':r.msg);return true;\n}\n/* ---------------- HUD ---------------- */",
+    "new": "const r=AFP_LocalMatchAdapter.send({side:'ally',type:'castAbility',slot:s.armed,lane,x:wx});if(!r.ok&&r.msg)showNotice(r.msg);return true;\n}\n/* ---------------- HUD ---------------- */"
+  }
+}
