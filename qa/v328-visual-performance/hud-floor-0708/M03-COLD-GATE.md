@@ -1,0 +1,5 @@
+# M03 · doymuş çizim bütçesinde soğuk yay koruması
+
+R4 SHA `c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743`. 8f7de0… önceki aday sıcak yay katmanlarıyla başarılıydı; özel Canvas yolu için katman hazırlama hakkı dolu olduğunda göğüs-tek-parça yedeği daha kötüydü. Bu ayrı yeni aday, ancak tam gerekli RGBA/tint ve önceden ayrıştırılmış parçalar varsa eski kareyi bırakır; yoksa stok bake'i ilk normal bütçe açılışına kadar tutar. Katman kontrolünde yeni oluşturma, decode veya cache silme yok.
+
+`node guard.cjs R4.html PRIVATE.html`: `950587baf711b02bf7db5344f42266e37498595ad0272cb1b692e372484d1225`; ters exact. `../refill-0704/m03-prepare.py` ile özel klasörde fixture üret ve `node fallback-guard.cjs R4.html`; 16 sıcak yerleştirme (iki ayna, düşük/güçlü, iki ölçek, renk yolu) ve 4 soğuk kabul. Önceki RED 8,81 px tek parça yerine soğukta mevcut kare korunuyor; ilk boş bake yenileniyor. Renk hazır modeli stub; oyun rasteri veya maliyet ölçümü değil. Kaynak proof log `ff60d674…`. Yayın yok, oyun veya gerçek mekanik değişmedi. 

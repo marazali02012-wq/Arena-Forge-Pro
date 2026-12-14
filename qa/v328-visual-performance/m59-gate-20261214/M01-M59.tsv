@@ -1,7 +1,7 @@
 M	Kaynak kimliği	Kaynak varlığı	Tam görsel kabul	Son durum	Not
 M01	af37_kilicli_asker	Doğrulandı (1f178f69)	HAYIR	AÇIK	Doğal tarama yok; kontrollü R4 örtüşme (%64–66) ve ayrı özgün katman engeli.
 M02	af37_agir_zirhli	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
-M03	af37_orman_okcu	Doğrulandı (1f178f69)	HAYIR	BEKLEMEDE	Sıcak yay katmanları fallback doğru; soğuk/dolu bütçe eskiye göre 8,81 px sert gövde riski.
+M03	af37_orman_okcu	Doğrulandı (1f178f69)	HAYIR	ADAY	Sıcak ve soğuk bütçe koruması 20 kaynak vakası; native kabul açık.
 M04	afn_sicrayan_kocbasi	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M05	afn_alize_bicakli	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M06	afn_bulut_dalgici	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
