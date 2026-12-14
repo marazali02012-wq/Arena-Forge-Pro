@@ -1,5 +1,12 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · V328 · Dot M17 ve M47 kaynak adayları
+- [`ded71e39`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ded71e390bdc5600af409988b3ecc9277e350cf5), `development/v328-visual-performance`, **TEST BEKLİYOR** (bağımsız kaynak denetimi geçti, ortak özel aday ve gerçek maç doğrulaması açık).
+- M17: Tam emilen normal darbenin temas/toparlanma karesi; 144 kontrollü kaynak senaryosu, 36 düzeltme. M47: İptal edilen yerel filiz; 168 kontrollü kaynak senaryosu, 120 düzeltme. Hasar, iyileştirme, savaş sonucu ve ağ verisi aynı.
+- Kaynak Dot SHA-256 `428a859faf92c3f42215a08f39f65d92d642e643381e201e518c2542981aa171` → birleşik özel aday `b2048745f36e5df8e530c2808119644cd3c43a60a16c96a333212013daa6f821`; üç ayrık çapa, JS sözdizimi ve birebir geri dönüş doğrulandı. Dosyalar: `qa/v328-visual-performance/m17-m47-contact-and-cancel/` (reçete, test ve kanıtlar). Yeni Drive yedeği yok; özel HTML yayımlanmadı. Akış `4f9539d0` ortak HTML ile birleştirilmedi; Android/tam maç yok.
+- Ayrı denetimler: M05, M08, M31, M40 yeni yama gerektirmedi. M12 mızrak piksellerinin yerel kaynak atlasında örtülmesi doğrulandı, ayrı el/sap katmanı yok. M20 mezar/alev örtüşmesi ölçüldü, sıra korundu. M56 yoğun ağ kuyruğu yalnız kaynak simülasyonunda gözlendi, ağ değişmedi.
+
+
 ## 14 Aralık 13:50–13:55 TSİ · V328 dört görsel düzeltme
  
 - [`d2be7ff2b573d0cd33efb19bed6597e9a8a2e090`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d2be7ff2b573d0cd33efb19bed6597e9a8a2e090) ve [`ba92db0d047929b688c6ad1ff63242c3af0e8417`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ba92db0d047929b688c6ad1ff63242c3af0e8417) · `development/v328-visual-performance` · **TEST BEKLİYOR**. `m19-m39-m58-visual-candidate/` ve `m02-m19-m39-m58-composition/`: exact `6d87242cb84785a2dcd277aa93b8cd9b408fd83f17e8683cce5a7432ff80648d` → `428a859faf92c3f42215a08f39f65d92d642e643381e201e518c2542981aa171`, +650 B, dokuz ayrı aralık, JS sözdizimi ve birebir geri alma. M02'nin hedef kaybında yer efekti (30); M19 gövde gizliyken buz kubbesi (48); M39 geçersiz hedef mühürleri (108); M58 kırmızı takım çenesinde 10,4 CSS px ayna sapması (72). Kaynak fixture; çalışma dalında uygulanabilir tarif var, canlı üretim, Android, Drive ve doğal maç yok.
