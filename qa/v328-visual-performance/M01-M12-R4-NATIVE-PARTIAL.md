@@ -1,0 +1,8 @@
+# V328 M01/M12 · exact R4 native controlled witnesses
+
+Exact HTML c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743. Native Chromium 2D Canvas, scripted fixtures, not ordinary menu-driven match, Android or full visual approval. Game code unchanged.
+
+- M01 Kılıçlı Asker: first probe traced mechanics but screenshots had auth overlay. Hardened rerun used visible battle frames only; 12 private JPEGs, 0 errors, 740 upper lane and 800 lower lane, paired near/far silhouettes, front natural hit 156→150 at 14.68 s, x gap .00032. Actual raster alpha≥128 near-over-far body coverage prepare/hit/recover is 25.4/48.6/47.9% upper and 42.9/64.3/66.1% lower; lower rear head region 0/7.0/13.6%, upper zero. Lower case rear silhouette partly lost. Hit pose was baked 40 ms earlier; recovery was current. Not identical to earlier equal-x case. No shield masking or global order change inferred. First candidate should be local upper-body recovery separation; preserve feet, grip, damage and pose timing. Receipt SHA-256 `2f30b46022ee3110cfd821114e6bc020ac7861ce8a9f106b5ec4bc30facdedde`.
+- M12 Mızrak Ustası: 740×360 ally middle lane only, actual two hits same target HP 112→94 at 2.190 s then 94→78 at 2.340 s. Selected pose REC, 3 real frames, no overlay/error. Second thrust visually subtle/upward, no clear second thrust in witness. Projected shaft length remained 54.889 px; support-hand projection 1.522→5.761→9.442 px, but projected tip orientation does not match raster shaft. Do not infer actual grip defect or approve rigid-shaft patch from proxy; inspect actual selected renderer/source first, preserve both hits. Receipt SHA-256 `c08958ba3833873af64faad2f1c46ca10ac8f871cf79365481f2b5293a5e2edd`.
+
+No art or build modified; evidence frames kept private.
