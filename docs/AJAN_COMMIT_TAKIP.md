@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+## 14 Aralık 13:46–13:49 TSİ · V328 M18 ve birleşik kaynak QA
+ 
+- [`2d65c6472591a1666af61d6ea497bc092902d459`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2d65c6472591a1666af61d6ea497bc092902d459) · `development/v328-visual-performance` · **TEST BEKLİYOR**. `m18-cast-ground-anchor/`: `93470ce581ebbd1d78420dcb3594f9d2d5d5b83040805cab0d59e3d4e97ea115` → `6d87242cb84785a2dcd277aa93b8cd9b408fd83f17e8683cce5a7432ff80648d`, +74 bayt; M18 ilk üç çıkış karesi gerçek yere sabitlendi, hasar/isabet/süre/ağ verisi değişmedi. 36 kaynak vakası ve mevcut aynalı ağ efekti; birebir geri alma. `m09-m22-m43-cue-candidate/final-runtime/`: exact önceki birleşik kaynakta 36+48+384 kontrol geçti. `m13-layer-gate/`: 48 sentetik çift el geometri örneği ve altı negatif fixture; yeni çizim yapılmadı. M38 72 ve M54 96 kontrollü kayıtta yeni hata görülmedi. M04 eski atlas kırpması yok; doğrulanmamış çevrimiçi poz geçişi için ağ değiştirilmedi. Doğal maç/Android/Drive/yayın yok.
+ 
+
 ## 14 Aralık 13:40–13:45 TSİ · Dot V328 efekt adayı
 
 - [`4b328d34a3c3449cb7ea4e39ad41ccf85f373304`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4b328d34a3c3449cb7ea4e39ad41ccf85f373304) · `development/v328-visual-performance`: **TEST BEKLİYOR**, `m09-m22-m43-cue-candidate/`. Exact `9e3423c1fe6e7d1419cdcd753ca012184bdeacae5e7d26db2e35c49c937814a6` → `93470ce581ebbd1d78420dcb3594f9d2d5d5b83040805cab0d59e3d4e97ea115`, +398 bayt; dört eşsiz aralık, JS sözdizimi ve geri alma doğrulandı. M09 36 kaynak çifti/24 yanlış yıldız seti yok; M22 48/36 yanlış kubbe yok ve erken bırakma 12; M43 384/144 kayıp giderildi, 240 kontrol eş. Doğal maç, Android ve Drive yok; paket/yayın değil.
