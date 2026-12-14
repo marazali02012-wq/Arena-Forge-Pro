@@ -1,5 +1,12 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+## 14 Aralık 13:35–13:39 TSİ · Dot V328
+
+- [`b8edb04fb15218695dd7b63728be1df4cbfd6206`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b8edb04fb15218695dd7b63728be1df4cbfd6206) · `development/v328-visual-performance` · **QA, TEST BEKLİYOR**. `m10-m34-m59-composition/final-runtime/` içinde exact birleşik HTML `9e3423c1fe6e7d1419cdcd753ca012184bdeacae5e7d26db2e35c49c937814a6` kontrollü kaynak koşuları: M10 4/4 ilk raster ve iki normal temas/39 bake, M34 48/48 ve 24 doğru halka, M59 420/420 sonraki kare. Oyun HTML'si, Play, Drive, telefon ve doğal maç yok.
+- M01: özgün ayrı baş/omuz katmanları bulunamadı, kontrollü ilk toparlanma karesi eski poz; M07: hücre 80×80 ama gövde 47–51 özgün piksel, filtre zaten yüksek kalite; M12: 48 kaynak zamanlama koşusu geçer, mızrak görseli ayrı katman gerektiriyor; M13: 480 pozda mevcut sol kolun erişimi yetersiz, zorla tutuş reddedildi. Bu maddelere yama/nihai kabul yok.
+- 89.066.532 baytlık ZIP akışta ölçüldü; indirme dosyası yüklenmedi. Telefon kabulü açık. Özel dosya paylaşımı herkese açık depoda veya Actions'ta yapılmadı.
+
+
 ## 14 Aralık 13:31–13:35 TSİ · Dot V328
 
 | Ajan / görev | Dal ve commit | Geliştirme, kanıt | Durum |
