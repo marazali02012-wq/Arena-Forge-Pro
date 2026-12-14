@@ -1,0 +1,32 @@
+{
+  "M19": {
+    "base": "6d87242cb84785a2dcd277aa93b8cd9b408fd83f17e8683cce5a7432ff80648d",
+    "candidate": "b3fc2bc93c0f5dd5052d01c6d3f4ee45fd2f5563a6ef619084b411da9e0ed6a8",
+    "old": "  if(u.heroType==='afn_ayaz_kalkanlisi'&&(u._afp177CaptiveBy||u._afp177CaptiveUntil>elapsed))return;\n  const im=af285DomeImg(u._af285DomeC|0);if(!im)return;",
+    "new": "  if(u.heroType==='afn_ayaz_kalkanlisi'&&(u._afp177CaptiveBy||u._afp177CaptiveUntil>elapsed))return;\n  if(u.heroType==='af37_buz_muhafizi'&&u._af285DomeC===2&&(u._afp177CaptiveBy||u._afp177CaptiveUntil>elapsed))return;\n  const im=af285DomeImg(u._af285DomeC|0);if(!im)return;"
+  },
+  "M58": {
+    "base": "6d87242cb84785a2dcd277aa93b8cd9b408fd83f17e8683cce5a7432ff80648d",
+    "candidate": "17ea3da17d9c1460e20081d181ffc4a79198f62effa21d620ea37e4b73628254",
+    "old": "afM58Jaw(x-b.px*.13,y,b.px*.27,af285Dir(h.u),.17,.11,0,lite)",
+    "new": "afM58Jaw(x-af285Dir(h.u)*b.px*.13,y,b.px*.27,af285Dir(h.u),.17,.11,0,lite)"
+  },
+  "M39": {
+    "base": "6d87242cb84785a2dcd277aa93b8cd9b408fd83f17e8683cce5a7432ff80648d",
+    "candidate": "cccf386511a5af9409975745d1b304707258fe8a2e9d6a0ab3b17cebcd1cf04a",
+    "changes": [
+      {
+        "old": "const afM39ContactDraw=AF285_VFX.ability_burst;",
+        "new": "const afM39SealReceipt=new WeakSet();\nconst afM39ContactDraw=AF285_VFX.ability_burst;"
+      },
+      {
+        "old": "    af327Timed(t,'vuln','vulnUntil',t.isBoss?.065:.18,2.25);",
+        "new": "    afM39SealReceipt.add(c);\n    af327Timed(t,'vuln','vulnUntil',t.isBoss?.065:.18,2.25);"
+      },
+      {
+        "old": "    const m29=u.heroType==='afn_kok_titani'&&e.s===30&&when==='impact';",
+        "new": "    if(u.heroType==='mage'&&e.s===29&&when==='impact'&&!afM39SealReceipt.has(c))continue;\n    const m29=u.heroType==='afn_kok_titani'&&e.s===30&&when==='impact';"
+      }
+    ]
+  }
+}

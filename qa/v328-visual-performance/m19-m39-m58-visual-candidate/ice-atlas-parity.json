@@ -1,0 +1,12 @@
+{
+  "hash": "6d87242cb84785a2dcd277aa93b8cd9b408fd83f17e8683cce5a7432ff80648d",
+  "controls": 252,
+  "fixed": 36,
+  "kinds": {
+    "m18-impact": 72,
+    "m14-counter": 72,
+    "m22-break": 72,
+    "m18-cast": 72
+  },
+  "scope": "existing shared ice atlas renderer, controlled neighboring units, no natural match or Android"
+}
