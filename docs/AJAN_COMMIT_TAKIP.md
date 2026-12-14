@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · Dot / Doruk atomik kayıt R3 · QA
+
+- R2 yerine exact 60141079 üzerine [5dc4b96e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/5dc4b96e86792ade0acd101f80ae1891e5fabb80), [eeb20144](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/eeb20144f99a393cecde621c642b974444be773d), [ca03427f rapor](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ca03427f594eec9ceb7f47ec1d3ac39d546ca722). Taban bde23bbd…, yeni SHA-256 `1ea980703be1f7db37f93bbd89c9a4dbb24bbd88bbe8acf4c147257724b6654e`. Kat ve mühür tek profil yazımı; R2 kapsam hatası testte RED, R3 6 kontrollü senaryo GREEN (ilk/yardımcı yazma, tekrar, pes/ödülsüz).
+- Exact R3 800×360 çevrimdışı Chromium: temiz misafir, beş doğal zafer; 5. kat +4 mühür/+160 kredi/+100 TP/+4 kahraman parçası, 6. kat. İki soğuk açılış 6. kat/8 mühür/1260 kredi/5 kayıt; 0 hata; ödül görseli doğrulandı. ZIP SHA a28a7425… CRC; yeni Drive teslim edilmedi. **Entegrasyona hazır QA**, Claude/Duet/ana ve yayın dalı değişmedi. Eski AAB bu HTML değildir; yeni APK/AAB ve Android doğrulaması açık. R2 `3d27d339` artık entegrasyon adayı değil.
+
 ### 14 Aralık 2026 · ChatGPT / a22 ortak kaynakla QA paket kapısı
 
 - Dot [c78f9d7b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c78f9d7bd87925f798b79de7a1e07f041f0655c3) 22 eş Kolosus/VM blobuyla 8 yerel sentetik WS istemcisi ve gerçek PG17.12: kurtarılan oda doğal bitti, tek sonuç, doğru dört koltuk, sıradaki dört aynı bağlantılarda yeni odaya geçti, kapasite 1. İkinci final ve Render/telefon yok. QA 60141079 istemci bağımsız SHA-256 bde23bbdc67d641790646c434cac67abfea3357e4966c1ead09f76eff2140d88; eski 4fd8ae3c ve AAB 7cd5ce8c farklı.
