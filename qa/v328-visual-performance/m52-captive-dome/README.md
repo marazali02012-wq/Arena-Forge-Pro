@@ -1,0 +1,7 @@
+# V328 M52 captive ward overlay
+
+M58 capture can leave three points of a real M52 shield on a hidden recipient. The actual procedural rivets already honor capture, but the separate generic dome painter still paints. Guard *only* that local receipt's matching recipient and shield period in the dome renderer. This does not affect the static impact sheet, the ownerless renderer, shield HP/duration, capture, or wire data.
+
+On private Dot cd46, 72 paired source cases: 48 valid capture cases with one or two recipients lose only the stale local dome; 24 replacement controls use a stronger and longer independently granted shield on the captive and stay unchanged. Release restores the still-active M52 dome. The expiry/amount cue distinguishes that replacement but is not an independent exact token for different grants with coincident values. Render calls are captured by a mock Canvas host, not claimed as real match or Android.
+
+Use `node hash.cjs < PRIVATE_CD46.html` for exact pins and `node extract.cjs < PRIVATE_CD46.html | node check.cjs` for replay. Candidate `154b0550d24ffc2ffe0b4aa7b02022aaeb5fe2649e276db8a990d24240d318cf`, +167 bytes and exact inverse. Shared private candidate not modified or verified; no assets/package/Play/live changes.

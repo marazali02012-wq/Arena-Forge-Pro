@@ -1,0 +1,12 @@
+const fs=require('fs'),a=require('assert/strict'),sha=b=>require('crypto').createHash('sha256').update(b).digest('hex'),b=fs.readFileSync(0);
+a.equal(sha(b),'cd46d4cf4f6ab0e7cf5c38a965514d3812b55aab6c1f3fa91d6d45d12e6798f7');
+const s=b.toString(),cut=(p,q)=>{const i=s.indexOf(p),j=s.indexOf(q,i+p.length);a(i>=0&&j>i,p);return s.slice(i,j);};
+const f=k=>{const l=s.match(new RegExp('(?:^|\\n) *function '+k+'\\([^\\n]+'))[0].trim();return (l.match(/\{/g)||[]).length===(l.match(/\}/g)||[]).length?l:cut(l,'\n}')+'\n}';};
+const methods='af285Allies af285Dir af285Retarget af285Phase af285Begin af285BeginCast af285Impact af285Bolt af285Pos af285BoneWall af327Shield af285Busy af285PoseOf afM52Reset afM52PortalRepair afM52Wall afM52Tri afM52Rivet afM52Lift afM52Draw afp298Emit af285NetFx af285ApplyNetFx af285Bite afp177Release af285ValidTarget af285Hittable af285Pushable afM58Hit afM58Hold'.split(' ');
+const parts=methods.map(f);
+for(const key of ['const afM52Kind=','const M52_LOCK=','let afM52Portals=','const afM52Sheet=','const AFP298_BODYFX =','const afM58Kind=','let afM58Bites='])parts.push(cut(key,';')+';');
+for(const key of ['AF285_DEFS.afn_kapi_ustasi=','AF285_VFX.sheetfx = function'])parts.push(cut(key,'\n};')+'\n};');
+parts.push(cut('AF285_CUE.dome=function(u){','\n};')+'\n};');
+const map=s.match(/afn_kapi_ustasi:\s*\[\{s:2,[^\n]+/)[0].replace(/,$/,'');parts.push('const AFP298_MAP={'+map+'};');
+const hooks=cut('const B = af285BeginCast;','\n})();');parts.push('(function(){\n'+hooks+'\n})();');
+console.log(parts.join('\n'));
