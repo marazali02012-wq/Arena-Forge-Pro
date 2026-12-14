@@ -1,8 +1,8 @@
 # Realme C55 telefon testi · 3.60.327-M + Doruk R4 (QA)
 
-**DURUM: KURULUMA HENÜZ HAZIR DEĞİL.** Önceki 327 test APK'ları (832d5e3f dahil) bu aday için geçersizdir. Nihai test APK yeniden derlenip SHA-256, paket kimliği, imza ve içindeki HTML doğrulanmadan eski APK'yı kurarak yeni adayı onaylama.
+**DURUM: KURULUMA HAZIR (14.12.2026, Claude).** Test APK SHA-256 `01f0d534d4e83a5dc3bfebd53f11a830be69bb8c0520be31f8546ad87e820ac4`, paket `com.arenaforgepro.game.v327test`, debug anahtarı 30aeef0c…, içindeki HTML aşağıdaki değer. Önceki 327 test APK'ları (1b352253, 832d5e3f dahil) geçersiz; kurulu eski test APK'nın yerine geçer. Play'deki oyun etkilenmez.
 
-Doğru adayın gömülü HTML SHA-256 değeri: `c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743`. APK SHA-256 henüz yok; onaylı teslimden sonra `RC1-MANIFEST.json` içindeki `selected_candidate.test_apk_sha256` ile eşleşmelidir. Test paketi `com.arenaforgepro.game.v327test` olmalı; Play uygulaması kaldırılmaz, verileri silinmez. Test için ayrı hesap veya misafir kullan; canlı oyuncu verisini değiştiren işlemler yalnız yetkili izole QA ortamında.
+Doğru adayın gömülü HTML SHA-256 değeri: `c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743`. APK SHA-256 `RC1-MANIFEST.json` içindeki `selected_candidate.test_apk_sha256` ile eşleşmelidir. Test paketi `com.arenaforgepro.game.v327test` olmalı; Play uygulaması kaldırılmaz, verileri silinmez. Test için ayrı hesap veya misafir kullan; canlı oyuncu verisini değiştiren işlemler yalnız yetkili izole QA ortamında.
 
 Her maddeyi **geçti / kaldı** diye işaretle. Kalanların ekran görüntüsünü veya kısa videosunu gönder.
 

@@ -3,8 +3,8 @@
 set -euo pipefail
 umask 077
 # This QA tree includes Dot's Doruk R4 and late-result client, not the 7cd5ce8c or 65b8b721 bundles.
-# Replace this sentinel only after rebuilding and independently verifying the exact candidate.
-EXPECTED_AAB_SHA256=UNAPPROVED
+# Claude 14.12.2026: rebuilt twice (identical), embedded HTML c4170a64 verified, verify-managed-aab PASS, 18/18 nine-mode gate, P0.
+EXPECTED_AAB_SHA256=fe9dd08d22388e659bf25fa47de04270897e81b386943004df41c5dd8a55d29f
 [[ "$EXPECTED_AAB_SHA256" =~ ^[0-9a-f]{64}$ ]] || { echo '327-M QA: final AAB hash not approved; signing blocked' >&2; exit 1; }
 root=$(cd "$(dirname "$0")/../.." && pwd)
 input=$(realpath "${1:?unsigned RC1.5 bundle required}")

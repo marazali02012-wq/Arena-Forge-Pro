@@ -1,0 +1,308 @@
+{
+ "date": "2026-12-14",
+ "by": "Claude",
+ "candidate": "3.60.327-M + Dot Doruk R4",
+ "html_sha256": "c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743",
+ "html_bytes": 121575617,
+ "aab_unsigned_sha256": "fe9dd08d22388e659bf25fa47de04270897e81b386943004df41c5dd8a55d29f",
+ "aab_second_build_sha256": "fe9dd08d22388e659bf25fa47de04270897e81b386943004df41c5dd8a55d29f",
+ "test_apk_sha256": "01f0d534d4e83a5dc3bfebd53f11a830be69bb8c0520be31f8546ad87e820ac4",
+ "embedded_html_in_aab_and_apk": "c4170a64 (both)",
+ "verify_managed_aab": "PASS",
+ "sign_dry_run": {
+  "final": "signed (throwaway key, deleted)",
+  "refused": [
+   "65b8b721",
+   "7cd5ce8c",
+   "5959f781",
+   "wrong certificate"
+  ]
+ },
+ "nine_mode_gate": {
+  "tool": "qa/rc15/final-nine-gate.cjs",
+  "result": "PASS 18/18",
+  "seed": 51150,
+  "runs": {
+   "740/arena": {
+    "win": true,
+    "t": 33.96,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 8
+   },
+   "740/flag": {
+    "win": true,
+    "t": 41.52,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 10
+   },
+   "740/boss": {
+    "win": true,
+    "t": 11.504,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 2
+   },
+   "740/echo": {
+    "win": true,
+    "t": 120.68,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 30
+   },
+   "740/tower": {
+    "win": true,
+    "t": 25.32,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 6
+   },
+   "740/campaign": {
+    "win": true,
+    "t": 24.88,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 6
+   },
+   "740/sky": {
+    "win": true,
+    "t": 25,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 6
+   },
+   "740/dark": {
+    "win": true,
+    "t": 44.8,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 10
+   },
+   "740/secret": {
+    "win": true,
+    "t": 40.84,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 9
+   },
+   "800/arena": {
+    "win": true,
+    "t": 33.96,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 8
+   },
+   "800/flag": {
+    "win": true,
+    "t": 41.52,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 10
+   },
+   "800/boss": {
+    "win": true,
+    "t": 11.496,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 2
+   },
+   "800/echo": {
+    "win": true,
+    "t": 120.68,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 30
+   },
+   "800/tower": {
+    "win": true,
+    "t": 25.32,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 6
+   },
+   "800/campaign": {
+    "win": true,
+    "t": 24.88,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 6
+   },
+   "800/sky": {
+    "win": true,
+    "t": 25,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 6
+   },
+   "800/dark": {
+    "win": true,
+    "t": 44.8,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 10
+   },
+   "800/secret": {
+    "win": true,
+    "t": 40.84,
+    "errors": 0,
+    "outgoing": 0,
+    "cards": 9
+   }
+  },
+  "contact_sheets_sha256": {
+   "740": "007fe5dca36751a201d4b4a82e04e4f72a7ddac44d9464cb2080f923de9c4d92",
+   "800": "afef64c48432f1af492481a7869e9d8d7885751962c00e0b59f403e74b3187d9"
+  },
+  "visual_review": "Claude reviewed open/combat/end frames of all 18 runs: rewards panels, HUD, no overflow or missing buttons"
+ },
+ "doruk": {
+  "dot_tests": {
+   "result_r4": "4/4",
+   "transactions": "normal, first/second write failure, forfeit, unauthorized context, suppressed: pass"
+  },
+  "browser_chromium_800": {
+   "win": "floor 5->6, +260 credits, +4 seals; stored; two cold reopens identical; second endGame: no change",
+   "loss": "floor 5, loss recorded, 0 seals; persisted",
+   "save_failure": "all saves fail at match end: floor/credits/seals unchanged, nothing partial stored, KAYIT BAŞARISIZ screen with no reward tiles"
+  }
+ },
+ "p0": "exit 0, 28 sections, 0 failures (incl. PostgreSQL journal requirement 15/15, trophy journal, atomic rollback, one-payout)",
+ "render_free_capacity": {
+  "service": "afp-rc15-capacity-qa (free, isolated, no DB/secrets; suspended after the run)",
+  "cgroup_memory_max": "536870912",
+  "node": "v26.15.0",
+  "phases": [
+   {
+    "name": "1v1",
+    "verdicts": "1/1",
+    "stepMs": {
+     "p50": 1.51,
+     "p95": 3.89,
+     "max": 100.04
+    },
+    "loopLagMs": {
+     "p50": 20.1,
+     "p99": 22.6,
+     "max": 200.5
+    },
+    "peakRssMiB": 148.9,
+    "heapAfterGcMiB": 30.9,
+    "bootMs": [
+     2108
+    ]
+   },
+   {
+    "name": "2v2",
+    "verdicts": "1/1",
+    "stepMs": {
+     "p50": 2.1,
+     "p95": 5.57,
+     "max": 289.73
+    },
+    "loopLagMs": {
+     "p50": 20.1,
+     "p99": 23.1,
+     "max": 305.7
+    },
+    "peakRssMiB": 176.1,
+    "heapAfterGcMiB": 30,
+    "bootMs": [
+     1602
+    ]
+   },
+   {
+    "name": "1v1+2v2",
+    "verdicts": "2/2",
+    "stepMs": {
+     "p50": 1.48,
+     "p95": 4.04,
+     "max": 299.6
+    },
+    "loopLagMs": {
+     "p50": 20.1,
+     "p99": 26.5,
+     "max": 397.9
+    },
+    "peakRssMiB": 198.6,
+    "heapAfterGcMiB": 29.9,
+    "bootMs": [
+     1597,
+     1797
+    ]
+   },
+   {
+    "name": "2x1v1+2x2v2",
+    "verdicts": "4/4",
+    "stepMs": {
+     "p50": 1.85,
+     "p95": 6.29,
+     "max": 595.58
+    },
+    "loopLagMs": {
+     "p50": 20.1,
+     "p99": 96.9,
+     "max": 896.5
+    },
+    "peakRssMiB": 249.3,
+    "heapAfterGcMiB": 21.2,
+    "bootMs": [
+     1496,
+     1099,
+     2010,
+     1591
+    ]
+   },
+   {
+    "name": "repeat-1",
+    "verdicts": "4/4",
+    "stepMs": {
+     "p50": 1.73,
+     "p95": 6.39,
+     "max": 600.28
+    },
+    "loopLagMs": {
+     "p50": 20.1,
+     "p99": 86.6,
+     "max": 805.3
+    },
+    "peakRssMiB": 249.3,
+    "heapAfterGcMiB": 30.2,
+    "bootMs": [
+     1803,
+     1096,
+     1712,
+     1391
+    ]
+   },
+   {
+    "name": "repeat-2",
+    "verdicts": "4/4",
+    "stepMs": {
+     "p50": 1.77,
+     "p95": 7.51,
+     "max": 400.24
+    },
+    "loopLagMs": {
+     "p50": 20.1,
+     "p99": 101.4,
+     "max": 1003.5
+    },
+    "peakRssMiB": 249.3,
+    "heapAfterGcMiB": 30.2,
+    "bootMs": [
+     1805,
+     1397,
+     2207,
+     996
+    ]
+   }
+  ],
+  "note": "VM referee 35ebb6a9 via headless/browser.cjs; no PostgreSQL/WebSocket in this probe (covered by Duet soak). 4 concurrent matches: peak RSS 249 MiB of 512; CPU stalls up to ~1 s loop lag on 0.1 CPU."
+ },
+ "not_done": [
+  "physical Android + Google sign-in",
+  "owner public key for the encrypted backup",
+  "live DB migration / Render production / Play (owner approval)"
+ ]
+}

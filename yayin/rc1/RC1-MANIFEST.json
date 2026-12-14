@@ -216,25 +216,24 @@
   "M07 için özgün tasarımın yüksek çözünürlüklü seti yok",
   "Drive kotası dolu: HTML/AAB/APK özel yedeği yüklenmedi",
   "Play Console son sürüm kodu doğrulanmadı (327 öneri); AAB yükleme anahtarıyla imzalanmadı",
-  "327-M + Doruk R4 exact HTML dokuz mod regresyonu ve birleşik Chromium/PG recovery açık",
-  "Yeni 327-M APK/AAB henüz üretilmedi; eski paketler geçersiz; sign-327.sh UNAPPROVED",
-  "Render Free 512 MiB gerçek yük ve sahip anahtarlı şifreli yedek açık"
+  "Sahip anahtarlı şifreli yedek: sahibin OpenPGP açık anahtarı bekleniyor",
+  "Fiziksel Android (Realme C55) + Google giriş: TELEFON-TESTI-327.md"
  ],
- "release_decision": "HAZIR DEĞİL — seçilen 327-M + Dot Doruk R4; nihai APK/AAB ve kabul kapıları açık",
+ "release_decision": "HAZIR DEĞİL (yalnız sahibin işleri kaldı) — 327-M + Doruk R4 derlendi ve doğrulandı; fiziksel Android, sahip anahtarlı yedek ve canlı geçiş onayı bekleniyor",
  "selected_candidate": {
-  "status": "BLOCKED",
+  "status": "BUILT_AND_VERIFIED_NOT_RELEASED",
   "version_code": 327,
   "source_qa_commit": "8d45d7b3ae8de0fb763ab2986508d4559e463d3a",
   "branch": "qa/rc15-final-2660675a-queue-receipt",
   "stock_html_sha256": "94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da",
   "managed_base_html_sha256": "bde23bbdc67d641790646c434cac67abfea3357e4966c1ead09f76eff2140d88",
   "expected_final_html_sha256": "c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743",
-  "final_html_evidence": "Dot 2b008045 / c8c08589; exact R4 QA build recipe; real binary not independently rebuilt in ChatGPT",
+  "final_html_evidence": "Claude 14.12.2026 rebuilt exact c4170a64 (121575617 B) with build-327m.cjs; AAB twice identical; evidence yayin/rc1/evidence/rc15-r4-final.json",
   "build_command": "node yayin/rc1/build-327m.cjs STOCK_index.html OUT.html",
-  "aab_unsigned_sha256": null,
-  "test_apk_sha256": null,
+  "aab_unsigned_sha256": "fe9dd08d22388e659bf25fa47de04270897e81b386943004df41c5dd8a55d29f",
+  "test_apk_sha256": "01f0d534d4e83a5dc3bfebd53f11a830be69bb8c0520be31f8546ad87e820ac4",
   "signed_aab_sha256": null,
-  "signing_allowed": false,
+  "signing_allowed": true,
   "previous_packages_allowed": false,
   "obsolete_aab_sha256_prefixes": [
    "5959f781",
@@ -243,19 +242,17 @@
    "65b8b721"
   ],
   "required": [
-   "Exact selected HTML regeneration and 9-mode Chromium regression",
-   "Combined P0 and Chromium recovery",
-   "New APK/AAB byte verification and signature checks",
-   "Render Free measured 512 MiB capacity",
-   "Owner-key encrypted backup and restore",
    "Physical Android and Google sign-in",
-   "Owner-authorized production transition"
+   "Owner-key encrypted backup and restore",
+   "Owner-authorized production transition (DB migration, Render with AFP_DUEL_JOURNAL=postgres, Play)"
   ],
   "doruk_r3_intermediate_sha256": "1ea980703be1f7db37f93bbd89c9a4dbb24bbd88bbe8acf4c147257724b6654e",
   "obsolete_test_apk_sha256_prefixes": [
    "1b352253",
    "832d5e3f"
-  ]
+  ],
+  "final_html_sha256": "c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743",
+  "signing_note": "sign-327.sh accepts only fe9dd08d with embedded c4170a64; Play upload key and certificate SHA-256 from the owner required"
  },
  "outputs_scope": "Historical stock 327 only. outputs and tests below are not current 327-M + Doruk R4 package approval. Do not sign or install their historical packages as final."
 }

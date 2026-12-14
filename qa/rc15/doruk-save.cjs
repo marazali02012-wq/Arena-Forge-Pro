@@ -30,6 +30,7 @@ window.nineQA=(()=>{
  bosses:units.filter(u=>u.hp>0&&(u.isBoss||u._af205Boss||u._afpColossus||/coloss|golem_boss/i.test(u.heroType||u.enemyType||''))).map(u=>[u._afpBossArtKey||u.heroType||u.enemyType||u.type||'',+u.hp,u.lane]),flag:af36Run.flags?JSON.parse(JSON.stringify(af36Run.flags)):null,wave:gameMode==='echo'&&af203Run?{n:af203Run.wave,waiting:!!af203Run.waiting,active:!!af203Run.active}:null,errors:window.__arenaForgeTickErrors||0});
  const doruk=()=>({floor:profile.towerFloor,best:profile.bestFloor,credits:profile.credits,tower:JSON.stringify(profile.afpModeRewards?.tower??null),seals:JSON.stringify(profile.af328Seals??profile.af328?.seals??null),pending:JSON.stringify(typeof af328Pending!=='undefined'?af328Pending:null)});
  window.__doruk=[];
+ window.__nineEnd=function(){return endGame.apply(this,arguments)};
  endGame=function(v,why,opt){
   const active=playing,pre=active?snap():null;
   const b=doruk();const fail=window.__FAILSAVE&&active&&gameMode==='tower';let saves=0;const o=saveProfile;
@@ -208,6 +209,10 @@ async function main(){
   try{console.log('DORUK',mode,JSON.stringify(await p.evaluate(()=>window.__doruk)))}catch(e){console.log('DORUK-ERR',String(e))}
   try{const rd=()=>p.evaluate(()=>{const s=JSON.parse(localStorage.getItem('arenaForgeProProfileV19')||'{}');return {storedFloor:s.towerFloor,storedTower:s.afpModeRewards?.tower?.tokens??null,storedCredits:s.credits,live:typeof profile!=='undefined'?{floor:profile.towerFloor,tower:profile.afpModeRewards?.tower?.tokens??null,credits:profile.credits}:null}});
    console.log('PERSIST-1',JSON.stringify(await rd()));
+   if(process.env.DOUBLE==='1'){ // a second terminal call for the same match must not pay again
+    const again=await p.evaluate(()=>{const g=()=>({floor:profile.towerFloor,credits:profile.credits,tower:profile.afpModeRewards?.tower?.tokens??null,seals:JSON.stringify(profile.af328Seals??null)});const b=g();let err=null;try{window.__nineEnd(true)}catch(e){err=String(e)}return {before:b,after:g(),err}});
+    console.log('DOUBLE',JSON.stringify(again));
+   }
    for(let k=2;k<=3;k++){await p.reload();await p.waitForFunction(()=>typeof profile!=='undefined'&&profile&&'towerFloor' in profile,null,{timeout:60000});console.log('PERSIST-'+k,JSON.stringify(await rd()));}
   }catch(e){console.log('PERSIST-ERR',String(e).slice(0,200))}
   console.log(mode,JSON.stringify({status:data.error?'error':data.tally?.length===1&&!data.errors?.length&&!data.summary?.errors?'terminal':'open',t:data.summary?.time,r:data.tally?.[0]?.result,why:data.tally?.[0]?.why,cards:data.moves?.filter(x=>x.type).length,spells:data.moves?.filter(x=>x.spell).length,kind:data.initial?.snap?.kind,flag:data.tally?.[0]?.snap?.flag?.score,waves:data.trans?.length,e:data.errors?.length}));

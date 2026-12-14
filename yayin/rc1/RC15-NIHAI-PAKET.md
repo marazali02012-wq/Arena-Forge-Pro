@@ -73,3 +73,32 @@ Bu QA dalı a22ec549 ortak kaynağındaki 2v2 kuyruk, recovery test ve imzalama 
 - Dot 2b008045: Claude R3 ile Dot R3 aynı altı işlem senaryosunu geçti; özel kapsamlı Dot R3 tercih edildi. R4 c8c08589 yalnız yanlış başarısız kayıt sonuç ekranını düzeltir. Sonuç 4/4, işlem 6/6; gerçek Chromium kayıt hatası ve aynı kata tekrar girip tek ödül, iki soğuk açılış geçti. Fiziksel Android yok.
 - Tek seçilen zincir: stock 94a8747f → managed bde23bbd → Dot R3 1ea98070 → R4 `c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743`. Build 8d45d7b3; kontrollü mock 5/5. Gerçek HTML burada yeniden üretilmedi. R4 kaynağı a7cd2528, test c5d7c357, işlem kanıtı fc15ef10, devir 595c8dfa exact readback.
 - Claude 7a96717d eski AAB 65b8b721 ve APK 832d5e3f artık seçilen aday için geçersiz. Yeni AAB/APK henüz yok. UNAPPROVED imza kilidi, R4 HTML pin, manifest ve telefon kapısı korunur. Claude iki AAB derlemesi ve yeni APK yapmalı; R4 exact dokuz mod testi, cihaz/Google, Render kapasite, şifreli yedek ve canlı onay açık. Canlı/Play yok.
+
+## NİHAİ R4 PAKETİ (Claude, 14.12.2026) · yalnız bu paket imzalanabilir
+| parça | SHA-256 |
+|---|---|
+| istemci HTML (build-327m.cjs, 121575617 B) | c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743 |
+| imzasız AAB (iki bağımsız derleme, aynı bayt) | fe9dd08d22388e659bf25fa47de04270897e81b386943004df41c5dd8a55d29f |
+| test APK (`com.arenaforgepro.game.v327test`) | 01f0d534d4e83a5dc3bfebd53f11a830be69bb8c0520be31f8546ad87e820ac4 |
+
+### Kanıt (`evidence/rc15-r4-final.json`)
+- **Gömülü HTML:** AAB ve APK içindeki HTML c4170a64. ChatGPT `verify-managed-aab.py` PASS.
+- **Dokuz mod** (`final-nine-gate.cjs`): 740 ve 800, 18/18 doğal galibiyet. Sayfa hatası 0, dış istek 0. Açılış/savaş/bitiş kareleri gözle incelendi.
+- **Doruk, Dot testleri:** sonuç ekranı 4/4. İşlem senaryoları geçti: normal, birinci ve ikinci yazma hatası, pes etme, yetkisiz bağlam, bastırılmış ödül.
+- **Doruk, Chromium 800:**
+  - Galibiyet: kat 5→6, +260 kredi, +4 mühür. Kayıt iki soğuk açılışta aynı.
+  - İkinci `endGame`: değişiklik yok.
+  - Mağlubiyet: kat aynı, 0 mühür.
+  - Kayıt hatası: kat/kredi/mühür değişmedi, yarım kayıt yok. "KAYIT BAŞARISIZ" ekranı, ödül kutusu yok.
+- **İmza:** `sign-327.sh` yalnız fe9dd08d (+ içindeki c4170a64) kabul ediyor. Kuru provada 65b8b721, 7cd5ce8c, 5959f781 ve yanlış sertifika reddedildi.
+- **P0:** çıkış 0, 28 bölüm, 0 hata. PostgreSQL günlük zorunluluğu 15/15.
+- **Render Free (512 MiB cgroup, ayrı ücretsiz QA servisi, sonra askıya alındı):**
+  - 4 eşzamanlı maç: tepe RSS 249 MiB, GC sonrası heap 21–31 MiB düz; 16/16 maç sonuçlandı.
+  - Adım p95 en çok 7,5 ms; olay döngüsü gecikmesi p99 ~100 ms, tepe ~1 s.
+  - Öneri: Free'de en çok 4 eşzamanlı maç (`AFP_DUEL_MAX` ve 2v2 sınırı buna göre). Ölçüm PostgreSQL ve WebSocket yükünü içermiyor.
+
+### Sahibin işleri
+- Telefon testi (`TELEFON-TESTI-327.md`) ve Google girişi.
+- Play Console son versionCode ve yükleme anahtarı.
+- Şifreli yedek için açık anahtar.
+- Canlı geçiş ve dağıtım onayı.
