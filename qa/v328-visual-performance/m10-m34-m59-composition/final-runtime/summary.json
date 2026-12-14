@@ -1,0 +1,13 @@
+{
+  "m10": {
+    "firstFresh": 4
+  },
+  "m34": {
+    "cases": 48,
+    "hitMarks": 24
+  },
+  "m59": {
+    "cases": 420,
+    "oldFailures": 420
+  }
+}
