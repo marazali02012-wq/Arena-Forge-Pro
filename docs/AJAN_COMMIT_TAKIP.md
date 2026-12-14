@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### V328 · 14 Aralık · Karma girişte elde olmayan kart seçimi
+- [f1380dfb](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/f1380dfb44e8200821af3ff77faac47ed4848652) · Grup 3 / Grup 4 · **TEST BEKLİYOR** (Android). Dal `development/v328-visual-performance`, dosyalar `qa/v328-visual-performance/mixed-selection/`.
+- 48 birincil, 20 yaşam döngüsü ve 80 bağımsız kaynak kontrolü. Eski seçim 8/8 → 0/8; enerji politikası aynı. Tekil aday SHA `d5cee73e5d2703e7a04700e534f1e2fcc25dd4c0f0b6b9113c709a04d7e1e11d`; birleşik tahmini tam SHA `e884b3d7631285998bef6c8551cd6c2efb440f1bd065e146c73ac479192393dd`. Birleşik motor sözdizimi doğrulandı. İmzalı V328 APK, Android testi ve özel Drive yedeği yok.
+- Önceki iki düzeltmenin kurulum/geri alma aracı [b2bf46ee](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b2bf46eed0e1cb3fc5b8c472ab8e7f32a2bad449) ile sınandı; bozuk kaynakta çıktı üretmiyor.
+
+
 ### V328 · 14 Aralık · Çevrimdışı pencere dönüşü
 - [ecbfa98c](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ecbfa98c91bca3909adb39a7f1f2292b26dcef9b) · Grup 2 + Grup 4 · `development/v328-visual-performance` · **TEST BEKLİYOR** (telefon).
 - Çıkış veya Ayarlar açıksa çevrimdışı dönüşte ikinci Duraklat ekranını açma. `qa/v328-visual-performance/foreground-overlays/` altında ayrı ve tersinir yama.
