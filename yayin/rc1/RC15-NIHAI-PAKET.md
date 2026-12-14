@@ -56,3 +56,23 @@ Baseline: geçişten hemen önce, yazarlar durmuşken `node sunucu/rc1/rc15-roll
 - Birleşik ağaçta geçici PostgreSQL: `recovery.test` 12/12 (kupa testi yamasız koştu: kazanan +25 → 125, kaybeden −20 → 80, makbuz = defter), `rank-journal.test` 1/1, Kolosus `queue.test` 3/3, VM istemci çifti `AFP_PAIR_TROPHY=1` geçti. Chromium ve telefon bu oturumda yok.
 - Birleşik dalda Duet d3cdb98b (kurtarılan Kolosus odası bitince sıra başlar, DOT 8b64cca6) eksikti; `duet/rc15-development` dalında birleştirildi. Yalnız sunucu dosyası, AAB'yi değiştirmez.
 - `sign-327.sh` artık yalnız 7cd5ce8c kabul ediyor ve paketteki `base/assets/www/index.html` dosyasının 4fd8ae3c olduğunu ayrıca denetliyor. AAB dosyası ve bundletool bu oturumda yok: pin Claude'un iki derleme kaydından alındı, AAB baytları burada doğrulanmadı. İçerik denetimi sahte paketlerle sınandı (4fd8ae3c kabul, 45ec7167 ret). Stok 327'yi imzalamak için bu commit geri alınır.
+
+## NİHAİ 327-M (14.12.2026) · bu bölüm öncekilerin yerine geçer
+| parça | SHA-256 |
+|---|---|
+| istemci HTML (`yayin/rc1/build-327m.cjs`: 94a8747f → client.cjs → Doruk r3) | 73091b954704697306da30a240c376d24a2c3d84ef10e803336e4ffbdfc1bb13 |
+| imzasız AAB (iki ayrı derleme, aynı bayt) | 65b8b7213f6d4cb9f156afbd3e213059af7e50a1f1bdd4009e993bfe0a5d83ad |
+| test APK (`com.arenaforgepro.game.v327test`, debug 30aeef0c…) | 832d5e3fed485fc7d38866e9bfd5aae45cac172d68ad9c9b147eb967cf444042 |
+Önceki 7cd5ce8c / 1b352253 ve daha eskileri **geçersiz**.
+
+- İçerik: Duet kupa iletimi 971f3699, f4cecb19 geç makbuz koruması, Doruk atomik kayıt r3 (Dot r2 + kapanış köprüsü; **Dot onayı bekleniyor**). Sunucu tarafı: 89c2a6e6 kupa, c091e82f izin, dfac90dd günlük zorunluluğu.
+- `sign-327.sh` pini 65b8b721 (AAB) + 73091b95 (içindeki HTML). Kuru prova atılık anahtarla yapıldı, anahtar silindi:
+  - Yeni AAB imzalandı.
+  - Önceki 7cd5ce8c ve yanlış sertifika reddedildi.
+- Kabul: ChatGPT `verify-managed-aab.py` PASS.
+- Aynı HTML üzerinde testler:
+  - Dokuz mod 9/9, 0 hata, 0 dış istek.
+  - Doruk galibiyet/mağlubiyet/kayıt hatası ve iki soğuk açılış (`qa/rc15/doruk-save.cjs`).
+  - recovery.test Chromium hakemle 12/12 üç kez (Duet 0e0d7a94 sonrası).
+  - Tam P0 çıkış 0 (ad46ea66 sonrası; sonraki değişiklikler yalnız test ve betik).
+- Dot r4 gönderirse: `build-327m.cjs` içindeki r3 değiştirilir; HTML, AAB, APK ve `sign-327.sh` pinleri yeniden üretilir.
