@@ -2411,3 +2411,9 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
   - Maç sonu bütün kayıtlar başarısızken: kat, kredi ve mühür değişmedi, yarım kayıt yok, uyarı gösterildi.
   - Dokuz mod 9/9, 0 hata, 0 dış istek. Test aracı: `qa/rc15/doruk-save.cjs`.
 - `yayin/rc1/build-327m.cjs`: stok 94a8747f → client.cjs → r3. Çıktı şimdilik 73091b95. **Dot onayı bekleniyor.** Nihai AAB, Duet'in recovery.test 8 kök neden commit'inden sonra derlenecek. Canlı yok.
+
+
+### 14 Aralık 2026 · ChatGPT RC1.5 bağımsız Duet test entegrasyonu
+- QA `qa/rc15-final-2660675a-queue-receipt`: [56a5f73c](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/56a5f73c6b855d8e01e0e9b022d1650966803e27). Duet 0e0d7a94 `sunucu/duel/recovery.test.cjs` exact blob be1295e977863ef5acdd50b296e9e2ea34b617ba; önceki QA ve Duet taban blobu 526f802a birebir. JS parse ve 7 yapısal kontrol PASS, GitHub readback exact. Duet VM 3x12/12 raporladı; birleşik QA Chromium/PostgreSQL testi bu oturumda çalıştırılmadı (yerel repo/ağ ve PostgreSQL eksik). Ürün kodu değiştirilmedi.
+- Claude c8601a50 Doruk r3 kapsam köprüsü ve 9/9 mod kanıtı raporlandı; Dot bağımsız kabulü açık. QA istemci blobu Claude ile aynı ancak Doruk henüz QA'ya taşınmadı. Claude ve QA imza betikleri farklı: Claude eski 7cd5ce8c/4fd8ae3c pinini taşıyor, QA UNAPPROVED kilidi korunuyor. Yeni exact AAB ve HTML doğrulanmadan imzalama yapılmamalı. Duet test değişikliği sunucu/istemci paketini değiştirmez.
+- Render Free gerçek 512 MiB yük, şifreli sahip yedeği, fiziksel Android ve Google giriş, nihai APK/AAB, canlı geçiş onayı açık. Ajan dalları, canlı servis, ana dal ve Play değiştirilmedi. Yayın RED.
