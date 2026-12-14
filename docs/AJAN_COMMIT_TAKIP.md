@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık · Dot V328 · performans RED/GREEN tanılama ve altı grup
+
+- [ea52a89b QA ve izole aday](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ea52a89bacb7c0235809a83c7c3593967d8b7cb7), dal `development/v328-visual-performance`, exact R4 `c4170a64…`; yedi dosya `qa/v328-visual-performance/`. 740×360 doğal yerel BOT 38,67 sn, 10 kart, 13 tepe birim, 57,17 ortalama görülen kare/s, p95 16,8 / p99 33,4 / max 83,3 ms. Ayrı 800×360 render-only 10/20/30/50 pilot p95 çizim 3,1/4,4/4,5/5,2 ms; 6 sn, 30/60/120 matris sürüyor. Cihaz/FPS, GPU ve sızıntı açık; optimize edildi iddiası yok.
+- Altı grup eski kanıtı ve sıradaki açıkları ayırdı. M48 izole **TEST BEKLİYOR**: wrong pink 12→0, 24/24 mekanik eşit; aday SHA 9e6fbe41…; doğal BOT/Canvas kabulü yok, oyuna uygulanmadı. Özel kareler public'e yok; R4 paketleri değişmedi, yeni Drive yedeği yok. Canlı/Play yok.
+
 ### 14 Aralık · Dot · R4 dokuz mod regresyonu
 
 - [05319d2b test kanıtı](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/05319d2b9917fad6c944c10e8e8d7bcc3f2468a0) · exact c4170a64…: yerel kontrollü Chromium 740×360 ve 800×360, dokuz mod × iki boyut **18/18**, 604 özel kare, sıfır sayfa/motor/ağ hatası. Doruk 5 iki boyutta +4 mühür, başarı ekranında eski hata yok. Günlük SHA b8fd876e…; canlı, Android ve yeni paket bu testin dışında. Yalnız test kaydı; oyun yaması değil.
