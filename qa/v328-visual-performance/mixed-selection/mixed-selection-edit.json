@@ -1,0 +1,22 @@
+{
+  "base": "aec19030ea041b4445eff65043f61fcb78749d9642c470e564efdfa42fca19cd",
+  "candidate": "d5cee73e5d2703e7a04700e534f1e2fcc25dd4c0f0b6b9113c709a04d7e1e11d",
+  "steps": [
+    {
+      "old": "  // A cancelled drag does not leave a selected card or mutate hand/energy state.\n  selectedBattleCardId=d.previousSelectedId;selectedBattleSlot=d.previousSelectedSlot;selectedBattleType=d.previousSelectedType;\n",
+      "new": "  // Drag start does not change selection. Keep the live choice, not a snapshot from pointerdown.\n  afBattleSyncLiveSelection();\n"
+    },
+    {
+      "old": "    const previous={id:d.previousSelectedId,slot:d.previousSelectedSlot,type:d.previousSelectedType,lane:selectedLane,laneChosen,tutorialStep};",
+      "new": "    const previous={id:selectedBattleCardId,lane:selectedLane,laneChosen,tutorialStep};"
+    },
+    {
+      "old": "      selectedBattleCardId=previous.id;selectedBattleSlot=previous.slot;selectedBattleType=previous.type;",
+      "new": "      selectedBattleCardId=previous.id;afBattleSyncLiveSelection();"
+    },
+    {
+      "old": "function afBattleDragCancel(d){\n",
+      "new": "function afBattleSyncLiveSelection(){\n  const slot=battleHandSlots.indexOf(selectedBattleCardId),card=slot<0?null:battleCardMap[selectedBattleCardId];\n  selectedBattleSlot=card?slot:-1;\n  if(card)selectedBattleType=card.type;\n  else{selectedBattleCardId=null;selectedBattleType='';}\n}\nfunction afBattleDragCancel(d){\n"
+    }
+  ]
+}

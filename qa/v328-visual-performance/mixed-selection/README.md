@@ -1,0 +1,7 @@
+# Mixed touch / keyboard or controller card selection (QA only)
+
+Exact private base aec19030. If a card selected by another input is removed while a touch drag is pending, cancellation must not restore the stale selection. A live selection is resolved by card ID from the current hand; if still live, use its current slot. Valid card play and energy policy are not changed.
+
+Run `node mixed-selection.cjs /path/to/exact-private-touch-input.html` for 48 fixture cases. Stale selection 8/8 to 0/8; newer live choices preserved in all 16 targeted cancellation/rejection cases. For the 20 lifecycle cases, run `node mixed-lifecycle.cjs /path/to/exact-private-touch-input.html` after placing the adjacent manual-pause recipe from the earlier QA directory next to the script if needed. Independently verified 80 drag/disarm cases, including manual pause and visibility. Extracted engine plus synthetic input/device only.
+
+Individual SHA in the recipe. With the two earlier foreground/manual-pause edits, the six disjoint anchors project to SHA-256 `e884b3d7631285998bef6c8551cd6c2efb440f1bd065e146c73ac479192393dd` (121,581,751 B); inline motor JS syntax valid after composition. Reverse each anchor on exact known output only. No published binary, native Android result, or release.
