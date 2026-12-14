@@ -79,7 +79,7 @@ async function boot(t,dir,env={}){
  return child;
 }
 // A scripted 327-style client: plays its first card on every tenth revision.
-function player(port,uid,{rejoin,quiet=false,onState}={}){
+function player(port,uid,{rejoin,quiet=false,onState,hold}={}){
  const p={uid,states:[],found:[],errors:[],sent:0};
  const ws=p.ws=new WebSocket('ws://127.0.0.1:'+port+'/ws');
  p.result=new Promise((resolve,reject)=>{
@@ -95,7 +95,7 @@ function player(port,uid,{rejoin,quiet=false,onState}={}){
    if(m.type==='battle_state'){
     p.states.push({revision:m.revision,lastSeq:m.lastSeq,matchId:m.matchId});
     onState?.(m,p);
-    if(!quiet&&ws.readyState===1&&m.revision%10===1){
+    if(!quiet&&!hold?.()&&ws.readyState===1&&m.revision%10===1){
      p.sent++;
      ws.send(JSON.stringify({matchId:m.matchId,type:'play',seq:m.lastSeq+1,cardId:m.state.own.hand[Math.floor(m.revision/10)%4],lane:1,x:.35}));
     }
@@ -267,26 +267,41 @@ async function queueOne(port,uid,opts){
  await until(()=>p.waiting||p.found.length||p.errors.length,20000);
  return p;
 }
+// The three running duels are held (their players send no cards, and the leaving seat returns inside the 2 s bot window)
+// until the fourth pair has waited longer than the queue clock. Before, the test relied on the duels lasting long enough
+// on their own: with the 10 ms test clock a duel lasts a few seconds, seat one left at revision 20 and its bot then
+// won quickly, and when referee start-ups are staggered (slow Chromium launches under load) the first duel ended
+// before the third started or before the fourth pair queued (2 of 7 Chromium runs).
+// AFP_REC_STAGGER_MS (test only) delays each later pair to reproduce that stagger with the VM referee.
 test('concurrent 1v1: three duels run together, the fourth pair waits past the queue clock and starts on a free slot',{timeout:240000},async t=>{
  const dir=stageServer(t,{ttl:1500}),users=await accounts(8),before=settlements;
  const s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres',AFP_DUEL_MAX:'3'});
- const ps=[];let left=false,back=null;
+ const stagger=Number(process.env.AFP_REC_STAGGER_MS||0);
+ const gate={open:false},hold=()=>!gate.open;
+ const ps=[];let back=null;
  for(let i=0;i<6;i++){
-  // Seat one of the first duel leaves once and comes back: the other duels never see it.
-  const opts=i===0?{onState:(m,p)=>{if(!left&&m.revision>=20){left=true;p.ws.close()}}}:{};
-  ps.push(await queueOne(s.port,users[i],opts));
+  if(stagger&&i&&i%2===0)await sleep(stagger);
+  ps.push(await queueOne(s.port,users[i],{hold}));
  }
  await until(()=>ps.every(p=>p.found.length));
  const ids=new Set(ps.map(p=>p.found[0].matchId));
  assert.equal(ids.size,3);
- assert.equal((await running()).length,3);
+ assert.equal((await running()).length,3,'a held duel ended before all three ran: referee start-ups were further apart than a passive match lasts (VM: ok at 8 s per pair, not at 15 s)');
  const late=[await queueOne(s.port,users[6]),await queueOne(s.port,users[7])];
  assert(late.every(p=>p.waiting&&!p.found.length&&!p.errors.length));
- // Longer than the 1.5 s queue clock while all three slots stay busy: still queued, nobody dropped.
  const waitedFrom=Date.now();
- await until(()=>left);
- back=player(s.port,users[0],{rejoin:ps[0].found[0].matchId});
- await until(()=>late[0].found.length||Date.now()-waitedFrom>4000,10000);
+ // Seat one of the first duel leaves once and comes back within the bot window: the other duels never see it.
+ ps[0].ws.close();
+ assert.equal(await ps[0].result,null);
+ back=player(s.port,users[0],{hold,rejoin:ps[0].found[0].matchId});
+ await until(()=>back.found.length||back.errors.length,20000);
+ // Longer than the 1.5 s queue clock while all three slots stay busy: still queued, refreshed, nobody dropped.
+ await until(()=>Date.now()-waitedFrom>2500&&late.every(p=>p.capacityWaits>=1),20000);
+ const held=(await running()).length;
+ assert.equal(held,3,'a held duel ended on its own');
+ assert(late.every(p=>p.waiting&&!p.found.length&&!p.errors.length),'the fourth pair left the queue while every slot was busy');
+ const heldRevisions=[back,...ps.slice(1)].map(p=>p.states.at(-1)?.revision);
+ gate.open=true;
  const results=await Promise.all([back.result,...ps.slice(1).map(p=>p.result),...late.map(p=>p.result)]);
  assert(results.every(Boolean),'every player gets a result');
  assert.equal(back.found[0].matchId,ps[0].found[0].matchId);
@@ -295,11 +310,10 @@ test('concurrent 1v1: three duels run together, the fourth pair waits past the q
  assert.equal(late[1].found[0].matchId,lateId);assert(!ids.has(lateId));
  // Started only after more than one queue clock (1.5 s) of capacity wait, with the wait refreshed, not expired.
  assert(late[0].foundAt-waitedFrom>1500,'capacity wait shorter than the queue clock: '+(late[0].foundAt-waitedFrom));
- assert(late.every(p=>p.capacityWaits>=1));
  assert.equal(settlements-before,4);
  for(const id of [...ids,lateId])assert.equal((await receipts(id)).length,2);
  assert.equal((await running()).length,0);
- console.log('[concurrent]',{matches:[...ids,lateId].length,waitedMs:late[0].foundAt-waitedFrom,capacityWaits:late.map(p=>p.capacityWaits),maxRss:mem(s.pid)});
+ console.log('[concurrent]',{matches:[...ids,lateId].length,stagger,heldRevisions,waitedMs:late[0].foundAt-waitedFrom,capacityWaits:late.map(p=>p.capacityWaits),maxRss:mem(s.pid)});
 });
 
 test('server restart with two duels journaled: both are replayed and each is settled exactly once; a new pair waits for a restored slot',{timeout:240000},async t=>{
