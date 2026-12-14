@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+## 14 Aralık 13:40–13:45 TSİ · Dot V328 efekt adayı
+
+- [`4b328d34a3c3449cb7ea4e39ad41ccf85f373304`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4b328d34a3c3449cb7ea4e39ad41ccf85f373304) · `development/v328-visual-performance`: **TEST BEKLİYOR**, `m09-m22-m43-cue-candidate/`. Exact `9e3423c1fe6e7d1419cdcd753ca012184bdeacae5e7d26db2e35c49c937814a6` → `93470ce581ebbd1d78420dcb3594f9d2d5d5b83040805cab0d59e3d4e97ea115`, +398 bayt; dört eşsiz aralık, JS sözdizimi ve geri alma doğrulandı. M09 36 kaynak çifti/24 yanlış yıldız seti yok; M22 48/36 yanlış kubbe yok ve erken bırakma 12; M43 384/144 kayıp giderildi, 240 kontrol eş. Doğal maç, Android ve Drive yok; paket/yayın değil.
+- M14 eski işaret erken karşı saldırıdan sonra sürüyor, geri açılmadı. M52 192 kontrollü, doğal gömülme tanığı yok. M11 72 mezar kaydı değişmedi; M16/M17 DPR-only 16 kaynak koşusunda evre korunuyor, fiziksel sıçrama kanıtı yok.
+
+
 ## 14 Aralık 13:40–13:43 TSİ · V328 çizim hazırlığı
 
 - [`7518a46a48253e84a3406107d179b96ce7402c56`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7518a46a48253e84a3406107d179b96ce7402c56), `development/v328-visual-performance`: **QA araçları, yeni çizim yok**. `m01-m07-art-gates/` M01 için özgün katman kayıt kılavuzu ve 4/4 teknik kontrol; M07 için kaynak/ölçü/şeffaflık, zemin teması ve CAST yokluğu denetimi. Bir geçerli sentetik paket kabul, 13+ negatif kontrol reddi. Altı önerilen M07 atlasının aynı anda açık ham RGBA farkı +15,625 MiB; cihaz ölçümü değil. Özel PNG/HTML, oyun varlıkları, Drive ve yayın yok. V328 exact `9e3423c1fe6e7d1419cdcd753ca012184bdeacae5e7d26db2e35c49c937814a6` değişmedi.
