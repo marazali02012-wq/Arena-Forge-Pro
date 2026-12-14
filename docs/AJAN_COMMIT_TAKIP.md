@@ -1,5 +1,9 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık · Dot V328 · yeni doğrulama kapıları
+
+- [a4bc87d9 QA](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a4bc87d92b75568e670e5d2a7a719138879f38d9) exact R4: 50 birim checkpoint tanısı HTML açılmadan kesildi; oyun/CPU/GPU nedeni kanıtlanmadı. M21 gerçek maçta sahaya çıkmadı, izole deste fixture overwritei bulundu ve giderildi; M37 ilk denemede eksik deste başlat düğümü doğrulandı. M01 uygun ayrı özgün parçalar yok; görünüm değiştiren eski sanat reddedildi. M48 doğal maç öncesi tarayıcı kapandı; izole Canvas 48/48 ayrı. Kaynak değişmedi, sürüm/Play yok, yeni Drive yok.
+
 ### 14 Aralık · Dot V328 · M01/M12 gerçek çizim tanılaması
 
 - [647db7aa QA](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/647db7aa0f83e2e43851f0166fa418b0b9c042b5) exact R4 c4170a64…; M01 görünür 12 savaş karesi, 800 alt koridorda arka gövde isabet/toparlanma %64/%66 örtüldü, 156→150 isabet aynı. M12 740 orta koridor 150 ms arayla gerçek iki isabet 112→94→78; ikinci hamle silik, hesaplanan uç ve görünen uç uyumsuz. Kontrollü Chromium, tam doğal maç/telefon/görsel kabul değil, oyun yaması yok, özel kareler public'e yok.
