@@ -1,5 +1,9 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık · Dot V328 · M12 gerçek çizilen mızrak
+
+- [3099970d QA](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3099970dff1be563b4359fc033282174c34431a8) R4 740 orta koridor kontrollü gerçek Canvas: aynı hedef 112→94→78, 150 ms; gerçek gövde ağı, ayrı silah doku plakası yok, mızrak ucu–alt sap 40,7→33,3→29,1 CSS px, uçla gövde üst çizimi ayrımı açık. Kanıt 83135ef5…; yama/oyun kabulü yok. Ayrı M21 doğal 40 s zaferde kart mevcut ama 5 enerjiye erişmeden bitti; kalkan kanıtı yok. Özel kareler public'e yok, Drive yok.
+
 ### 14 Aralık · Dot V328 · yeni doğrulama kapıları
 
 - [a4bc87d9 QA](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a4bc87d92b75568e670e5d2a7a719138879f38d9) exact R4: 50 birim checkpoint tanısı HTML açılmadan kesildi; oyun/CPU/GPU nedeni kanıtlanmadı. M21 gerçek maçta sahaya çıkmadı, izole deste fixture overwritei bulundu ve giderildi; M37 ilk denemede eksik deste başlat düğümü doğrulandı. M01 uygun ayrı özgün parçalar yok; görünüm değiştiren eski sanat reddedildi. M48 doğal maç öncesi tarayıcı kapandı; izole Canvas 48/48 ayrı. Kaynak değişmedi, sürüm/Play yok, yeni Drive yok.
