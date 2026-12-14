@@ -1,0 +1,90 @@
+{
+  "base": "f9304ffda349797e7e4f3d14b6b972f0ec4e399e1de7431eb626af7f4cd6ca05",
+  "groups": [
+    {
+      "name": "M05/M09",
+      "candidate": "8f05cc07a4742bb87f2706fc0044473d45cd795fb8a91893f3f401c768e50d71",
+      "edits": [
+        [
+          "   { const ab = (!u._afBattleGhost && typeof window.__AF285Pose === 'function') ? window.__AF285Pose(u) : null;",
+          "   // Match the bulk atlas guard: invalid Alize dash REC must not paint a skill strike.\n   const alizeRecWithoutLanding = type==='afn_alize_bicakli' && (u._af285S|0)===3 && !(u._af290RearUntil>now);\n   { const ab = (!u._afBattleGhost && !alizeRecWithoutLanding && typeof window.__AF285Pose === 'function') ? window.__AF285Pose(u) : null;"
+        ],
+        [
+          "const useSpecial = type === 'afn_alize_bicakli' && state === 'attack' && !u._afBattleGhost && (u._af285S | 0) > 0;",
+          "const useSpecial = type === 'afn_alize_bicakli' && state === 'attack' && !u._afBattleGhost && (u._af285S | 0) > 0 && !alizeRecWithoutLanding;"
+        ],
+        [
+          "AF285_CONVERTED.add('af37_cuce_savasci');",
+          "const afM09HammerContact=new WeakMap();\nAF285_CONVERTED.add('af37_cuce_savasci');"
+        ],
+        [
+          "    af285Dmg(u,t,u.atk*.7,true,'#ffd9a0');\n    if(af285Stun(u,t,.6))t._af285Dizzy=t.stunUntil;\n    af285Emit('hammer_smash',u,{x0:t.x,life:.45});",
+          "    const contactX=t.x,contactLane=t.lane,shield=t.absorb||0,ice=t._af264Ice||0;\n    const dealt=af285Dmg(u,t,u.atk*.7,true,'#ffd9a0');\n    const stunned=af285Stun(u,t,.6);\n    if(stunned)t._af285Dizzy=t.stunUntil;\n    if(dealt>0||stunned||(t.absorb||0)<shield||(t._af264Ice||0)<ice)\n      afM09HammerContact.set(c,{x:contactX,lane:contactLane});\n    af285Emit('hammer_smash',u,{x0:t.x,life:.45});"
+        ],
+        [
+          "    if(gate)x=gate.x;",
+          "    if(gate)x=gate.x;\n    const hammer=u.heroType==='af37_cuce_savasci'&&e.s===8&&when==='impact';\n    const hammerContact=hammer&&afM09HammerContact.get(c);\n    if(hammer&&!hammerContact)continue;\n    if(hammerContact)x=hammerContact.x;"
+        ],
+        [
+          "lane: frost ? contact.lane : gate ? gate.lane : beat ? c.lane : u.lane,",
+          "lane: hammerContact ? hammerContact.lane : frost ? contact.lane : gate ? gate.lane : beat ? c.lane : u.lane,"
+        ]
+      ]
+    },
+    {
+      "name": "M14/M15",
+      "candidate": "213ac54f4b64b5520f6cb7cda2c4659c97566613f2d602a9103c7d42b28872f8",
+      "edits": [
+        [
+          "const afM53PostImpactOwners=new WeakMap();",
+          "const afM53PostImpactOwners=new WeakMap();\nconst afM14CounterOwners=new WeakMap();"
+        ],
+        [
+          "  af285LibEmit(tgt,'fx_ice_slash',att.x,tgt.lane,.44,3,9,1.1);",
+          "  const slash=af285LibEmit(tgt,'fx_ice_slash',att.x,tgt.lane,.44,3,9,1.1);\n  if(slash&&tgt.heroType==='af37_samuray')afM14CounterOwners.set(slash,att);"
+        ],
+        [
+          "  const pos=healImpact?(healOwner?af285Pos(healOwner):c):ayazBreak?(ayaz?.last||c):flaskImpact?(followFlask?af285Pos(victim):c):shadowOwner?(followShadow?af285Pos(shadowOwner):c):ground?c:(t?af285Pos(t):c);",
+          "  const counter=f.card==='af37_samuray'&&name==='fx_ice_slash'&&from===3&&to===9;\n  const attacker=counter?afM14CounterOwners.get(f):null;\n  const followCounter=attacker&&units.includes(attacker)&&af285Hittable(attacker)&&attacker.team!==f.team&&attacker.lane===f.lane&&Math.abs(attacker.x-f.x0)<.012;\n  const pos=counter?(followCounter?af285Pos(attacker):c):healImpact?(healOwner?af285Pos(healOwner):c):ayazBreak?(ayaz?.last||c):flaskImpact?(followFlask?af285Pos(victim):c):shadowOwner?(followShadow?af285Pos(shadowOwner):c):ground?c:(t?af285Pos(t):c);"
+        ],
+        [
+          "x=b.x+(f.team==='ally'?1:-1)*px*.15;ctx.beginPath();",
+          "x=b.x+(f.card==='af37_ork_savasci'&&f.x1!==f.x0?(f.x1>f.x0?1:-1):(f.team==='ally'?1:-1))*px*.15;ctx.beginPath();"
+        ]
+      ]
+    },
+    {
+      "name": "M23",
+      "candidate": "e88ef498a5e32fd9267f953528ec6a3a80c60b4f070c0499f0fe564e5708ee09",
+      "edits": [
+        [
+          "AF285_DEFS.afn_kehribar_sovalye={",
+          "const afM23CoverReceipt=new WeakSet();\nAF285_DEFS.afn_kehribar_sovalye={"
+        ],
+        [
+          "    t._af285CoverBy=u;t._af285CoverUntil=elapsed+2.8;",
+          "    t._af285CoverBy=u;t._af285CoverUntil=elapsed+2.8;afM23CoverReceipt.add(c);"
+        ],
+        [
+          "    const gateAtlas=u.heroType==='afn_kapi_ustasi'",
+          "    if(u.heroType==='afn_kehribar_sovalye'&&e.s===6&&when==='impact'&&!afM23CoverReceipt.has(c))continue;\n    const gateAtlas=u.heroType==='afn_kapi_ustasi'"
+        ]
+      ]
+    },
+    {
+      "name": "M50/M54",
+      "candidate": "095691f8a30d32bc2c1e4e369571636dfc78f3b5ed1b5a9727a92b5a5c2a6a6b",
+      "edits": [
+        [
+          "  if(!go&&!fr)continue;",
+          "  if((!go&&!fr)||!af264Targetable(v)||(v._afp177CaptiveUntil||0)>elapsed||af264Buried(v)||(playing&&v.team==='enemy'&&af264Hidden(v)))continue;"
+        ],
+        [
+          "if(t.hp<=0||t.team===f.team||t.lane!==f.lane||!units.includes(t))return false;\n  if(b.done)return true;",
+          "if(t.hp<=0||t._afp177CaptiveBy||t.team===f.team||t.lane!==f.lane||!units.includes(t))return false;\n  if(b.done)return true;"
+        ]
+      ]
+    }
+  ],
+  "combined": "97280b127ebb27eabb739bfafb1871ad4bafdd4a63594a372793f6e1a08d5ae8"
+}
