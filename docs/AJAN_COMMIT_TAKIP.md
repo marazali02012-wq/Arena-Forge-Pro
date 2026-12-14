@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### V328 · 14 Aralık · Yıkık portal uyarısı
+- [eb5aa9c6](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/eb5aa9c6543fd662f258ab092273c5b2fd7875f1) · Grup 1 / Grup 4 · **TEST BEKLİYOR** (Android). Dal `development/v328-visual-performance`; `ward-parity/` ve `foreground-composition/` doğrulama dosyaları. 144 eşli ve 56 bağımsız kaynak kontrolü: Türkçe Fırtına Siperi uyarısı dokunma, sürükleme ve klavyede okunur; komut verisi, motor tanısı ve diğer uyarılar değişmedi.
+- 7 doğrulanmış QA yamasının birebir yeniden üretimi ve geri alma: `c36edf5c424f5d725bbbb9d0b0cd70abd5ac82e54243b3a0507c724a950ec890` / 121.582.177 B. [184eaff5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/184eaff54a4900f50c0d6e74e187e61a7d4724c5) önceki altılı doğrulama. Özel Drive yedeği ve gerçek cihaz sonucu yok.
+
+
 ### V328 · 14 Aralık · Escape tuş tekrarı
 - [d78fb33d](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d78fb33d50919ce35cb7f836627a3d6afa73b67a) · Grup 3 / Grup 4 · **TEST BEKLİYOR** (Android). Çevrimdışı duraklatma tekrarları yoksayılır; taze basış, çevrim içi ret ve Yankı beklemesi korunur. 20 eşli + 12 bağımsız kaynak kontrolü.
 - [ea4e6890](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ea4e6890b1bd62d54434c213c79da09289f58093) beş yamanın gerçek byte akışı ve tersini doğruladı; d2ab9810 adayı 32 birleşik kaynak örneğini geçti. Escape dahil hesaplanan birleşik `ed181d48b622c556b060eeb63264a99f38f60bbfd367d4c9868c0b12e3e48a77`, henüz APK veya gerçek telefon kabulü değil.
