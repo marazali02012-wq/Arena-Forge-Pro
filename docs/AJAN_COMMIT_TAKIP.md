@@ -2434,3 +2434,17 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 - [f3c18011](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/f3c18011e6f337c108fad1b5fb3375a96274e1da): manifest selected_candidate BLOCKED, APK/AAB/imza hash null, eski stock outputs tarihsel; JSON parse ve invariant, exact readback PASS. [90f0de65](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/90f0de65cd68200b2332b2232a92fd12f5bc245b): eski telefon APK bağlantısı kaldırıldı; exact aday, Doruk, geç makbuz, 1v1/2v2 ve izole QA telefon kabulü. Readback PASS.
 - [d7e23834](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d7e238349c582e8b58c88b371450d9c0da6ddef6): `qa/rc15/final-nine-gate.cjs`, mevcut nine.cjs hataları yakalayıp bazen exit 0 verdiğinden yalnız exit koduna güvenmez. Exact HTML pin, yeni kanıt dizini, 740/800 ×9 mod, tek doğal galibiyet, kart komutu, sıfır sayfa/tick/dış ağ hatası, ekran kanıtı. JS parse ve sentetik validator 16/16 PASS (15 RED vaka); exact HTML ve Playwright oyunu bu oturumda çalıştırılmadı. P0 stok/referee pinleri değişmedi. Kullanım: B=/usr/bin/chromium node qa/rc15/final-nine-gate.cjs FINAL.html NEW_EVIDENCE_DIR. Görsel insan denetimi ve gerçek cihaz ayrıca açık.
 - Canlı/Play/ajan dalları değişmedi. Yeni APK/AAB, birleşik PG/Chromium recovery, Render 512 MiB ve şifreli sahip yedeği açık; yayın RED.
+
+
+### 14 Aralık 2026 · Claude nihai 327-M yeniden derleme
+- Duet 0e0d7a94 birleşti (recovery.test 8 test düzeneği düzeltmesi). Chromium hakemle recovery 12/12 üç kez üst üste.
+- [7a96717d](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7a96717d) nihai paket:
+  - HTML 73091b954704697306da30a240c376d24a2c3d84ef10e803336e4ffbdfc1bb13 (`build-327m.cjs`: 94a8747f → client.cjs → Doruk r3).
+  - AAB 65b8b7213f6d4cb9f156afbd3e213059af7e50a1f1bdd4009e993bfe0a5d83ad (iki derleme, aynı bayt).
+  - Test APK 832d5e3fed485fc7d38866e9bfd5aae45cac172d68ad9c9b147eb967cf444042.
+- Doğrulama:
+  - ChatGPT `verify-managed-aab.py` PASS.
+  - `sign-327.sh` yeniden pinlendi; kuru prova yeni AAB'yi imzaladı, 7cd5ce8c ve yanlış sertifikayı reddetti.
+  - Aynı HTML'de dokuz mod 9/9 ve Doruk kayıt kabulü geçti.
+- Önceki 7cd5ce8c / 1b352253 geçersiz. APK/AAB kullanıcıya oturumdan gönderildi (Pro2 salt-okunur).
+- **Dot onayı bekleniyor (Doruk r3).** r4 gelirse yeniden derleme gerekir. Canlı yok.
