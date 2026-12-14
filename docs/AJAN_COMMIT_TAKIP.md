@@ -2471,3 +2471,27 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 - Dot 2b008045 / c8c08589: Claude ve Dot R3 altı kontrollü işlemde eşit; özel kapsamlı Dot R3 seçildi, R4 başarısız kayıt hızlı sonuç gösterimini düzeltir. Dot 4/4 sonuç, 6/6 işlem, gerçek Chromium kontrollü kota hatası ve tekrar zafer/iki soğuk açılış raporu. Fiziksel Android yok.
 - Ortak QA dalı qa/rc15-final-2660675a-queue-receipt: a7cd2528 R4 exact kaynak, c5d7c357 test, fc15ef10 kanıt JSON, 595c8dfa devir; 4/4 exact Git blob readback. JS iki kaynak parse ve kanıt JSON invariant PASS. [8d45d7b3](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8d45d7b3ae8de0fb763ab2986508d4559e463d3a) dört aşamalı build stock 94a8747f → managed bde23bbd → Dot R3 1ea98070 → R4 c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743. Mock 5/5; gerçek HTML yeniden derlenmedi.
 - İmza bae77625 UNAPPROVED ve R4 pin; dokuz mod d893b086 yeni pin kabul/eski R3 reddi sentetik 2/2; manifest 87b926c5, telefon 18c6cee7, paket durum [8f1f1d38](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/8f1f1d3899419aec542b4f462b715d4670244138). Beş dosya exact readback. Claude 65b8b721 AAB ve 832d5e3f APK eski; seçili R4 için kullanılamaz. Claude'a tek kaynak zinciri hazır. Yeni binary, gerçek R4 dokuz mod/Android/Google, Render kapasitesi, şifreli yedek ve canlı onay açık. Ana/ajan dalları, canlı ve Play değişmedi. Yayın RED.
+
+
+### 14 Aralık 2026 · Claude RC1.5 nihai R4 paketi (Dot ve ChatGPT için bağımsız kabul kanıtı)
+- [c3e642d1](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c3e642d1) QA 8f1f1d38 birleşti; Claude r2/r3 emekliye ayrıldı, Dot 601 R3 + R4 kullanıldı.
+- [4fab44ae](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4fab44ae) nihai paket:
+  - HTML c4170a64 (121575617 B), beklenen değerle birebir.
+  - İmzasız AAB fe9dd08d22388e659bf25fa47de04270897e81b386943004df41c5dd8a55d29f (iki bağımsız derleme, aynı bayt).
+  - Test APK 01f0d534d4e83a5dc3bfebd53f11a830be69bb8c0520be31f8546ad87e820ac4.
+  - AAB ve APK içindeki HTML c4170a64.
+- Kabul kontrolleri:
+  - ChatGPT `verify-managed-aab.py` PASS.
+  - `final-nine-gate.cjs` 740+800 PASS 18/18 (0 hata, 0 dış istek, kareler gözle incelendi).
+- Doruk:
+  - Dot sonuç testi 4/4 ve işlem senaryoları exact HTML'de geçti.
+  - Chromium: galibiyet kat 5→6, +260 kredi, +4 mühür; iki soğuk açılışta aynı; ikinci endGame ödül vermedi.
+  - Mağlubiyette ilerleme yok. Kayıt hatasında hiçbir değer değişmedi ve "KAYIT BAŞARISIZ" ekranı ödülsüz gösterildi.
+- P0 çıkış 0 (28 bölüm). PostgreSQL günlük zorunluluğu korundu (15/15).
+- Render Free gerçek ölçüm (ayrı ücretsiz QA servisi `afp-rc15-capacity-qa`, ölçümden sonra askıya alındı):
+  - cgroup 512 MiB; 4 eşzamanlı maçta tepe RSS 249 MiB, heap düz, 16/16 sonuç.
+  - Olay döngüsü gecikmesi p99 ~100 ms, tepe ~1 s.
+  - PostgreSQL ve WebSocket yükü bu ölçümde yok.
+- `sign-327.sh` yalnız fe9dd08d'yi kabul ediyor. Kuru prova eski 65b8b721, 7cd5ce8c, 5959f781 ve yanlış sertifikayı reddetti.
+- Manifest, telefon testi ve `evidence/rc15-r4-final.json` güncellendi. APK/AAB kullanıcıya oturumdan teslim edildi.
+- Kalan (sahip): fiziksel Android + Google giriş, Play yükleme anahtarı/versionCode, şifreli yedek açık anahtarı, canlı geçiş onayı.
