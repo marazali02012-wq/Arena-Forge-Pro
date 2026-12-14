@@ -1,0 +1,24 @@
+'use strict';
+const fs=require('node:fs'),a=require('node:assert/strict'),crypto=require('node:crypto');
+const [base,next]=process.argv.slice(2).map(p=>fs.readFileSync(p));const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+a.equal(hash(base),'ea96f350444d151001bd8f3606dee62deab8805b7bece0f1ffff01c456123fe4');a.equal(hash(next),'8102bc2b2ae76a218028b8ca0b4b07193c0f8f62eb0b6849bbd0536cec761c77');
+function read(b,s,e){const i=b.indexOf(s),j=b.indexOf(e,i+Buffer.byteLength(s));a(i>=0&&j>i);a.equal(b.lastIndexOf(s),i);return b.subarray(i,j).toString();}
+function func(b,s){return read(b,s,'\n}')+'\n}';}
+// Keep tick, draw and billing source exactly unchanged.
+a.equal(func(base,'function tick(ts){'),func(next,'function tick(ts){'));
+a.equal(func(base,'function draw(dt=1/60){'),func(next,'function draw(dt=1/60){'));
+a.equal(read(base,'<script id="AFP_PLAY_BILLING_V360175">','</script>'),read(next,'<script id="AFP_PLAY_BILLING_V360175">','</script>'));
+const old=func(base,'function drawFallenUnits(dt){'),neu=read(next,'function af328StepFallen(dt,paint){','function af328AgeFallenOnly(dt){')+'function af328AgeFallenOnly(dt){af328StepFallen(dt,false);}';
+const wire=read(base,'graves:fallenUnits.filter(', ',...(flags?').slice(7);a.equal(wire,read(next,'graves:fallenUnits.filter(', ',...(flags?').slice(7));
+function fixture(src,seed,policy={}){return new Function('seed','policy',`let fallenUnits=seed.map(o=>({...o})),LOW_POWER_DEVICE=!!policy.low,playing=true,window={__AFPOnlineContext:{active:!!policy.online}},units=Array(policy.n||0),HERO_INFO={M:{}};let seen=[];const laneX=x=>x*740,laneY=()=>150;function afp177DrawDeath(f){seen.push([f.af310DeathId,f.life]);if(policy.boom===f.af310DeathId)throw Error('paint boom');return true;}\n`+src+`;return {paint:drawFallenUnits,age:typeof af328AgeFallenOnly==='function'?af328AgeFallenOnly:null,read:()=>fallenUnits.map(f=>[f.af310DeathId,f.life]),readWire:()=>`+wire+`,seen:()=>seen.slice()};`)(seed,policy);}
+const rec=(id,grave,life)=>({grave,af310DeathId:id,life,max:1,heroType:'M',team:'ally',lane:1,x:.5});
+const seed=[rec(7,true,.025),rec(20,true,.075),...Array.from({length:18},(_,i)=>rec(i+101,false,.025+.01*i))];let grave=0;
+for(const policy of [{},{low:true,online:true,n:16},{low:true,online:true,n:15},{low:true,online:false,n:18},{low:false,online:true,n:25}]){const x=fixture(old,seed,policy),y=fixture(neu,seed,policy),z=fixture(neu,seed,policy);for(const dt of [0,1/60,1/60,.1]){x.paint(dt);y.paint(dt);z.age(dt);a.deepEqual(y.read(),x.read());a.deepEqual(y.readWire(),x.readWire());a.deepEqual(y.seen(),x.seen());a.deepEqual(z.read(),x.read());a.deepEqual(z.readWire(),x.readWire());a.deepEqual(z.seen(),[]);grave++;}}
+{const x=fixture(old,seed,{boom:102}),y=fixture(neu,seed,{boom:102});for(const p of [x,y])a.throws(()=>p.paint(1/60),/paint boom/);a.deepEqual(y.read(),x.read());a.deepEqual(y.readWire(),x.readWire());a.deepEqual(y.seen(),x.seen());grave++;}
+function sampler(b,low,cap,mode='original',fixed=false){const src=(b===next?'let afV328PerfCapMode=null;\n':'')+func(b,'function af321PerfSample(ms){');return new Function('low','cap','mode','fixed',`let now=0,drops=0,LOW_POWER_DEVICE=low,DPR=2,af321LastDraw=0,af321IvEma=0,af321PerfEma=0,af321PerfSlow=0,af3711ResizePending=false,window={__AF321_FIXED_DPR:fixed},console={info(){}},af222W={cap},AF321={degradeDPR(){drops++;return true;},preferredDPR(){return 1.5;}},performance={now:()=>now};const afV328RenderMode=()=>mode;`+src+`;return {run:(n,iv,ms)=>{for(let i=0;i<n;i++){now+=iv;af321PerfSample(ms);}},cap:v=>af222W.cap=v,read:()=>({drops,slow:af321PerfSlow,iv:af321IvEma})};`)(low,cap,mode,fixed);}
+let perf=0;for(const [low,cap] of [[false,false],[false,true],[true,false],[true,true]])for(const mode of ['original','balanced','performance'])for(const fixed of [false,true]){const y=sampler(next,low,cap,mode,fixed);y.run(400,1000/(low||cap?30:60),2);a.equal(y.read().drops,0);perf++;}
+for(const [low,cap] of [[false,false],[false,true],[true,false]]){for(const [iv,ms] of [[75,2],[1000/(low||cap?30:60),50]]){const y=sampler(next,low,cap);y.run(400,iv,ms);a(y.read().drops>0);perf++;}}
+{const x=sampler(base,false,true),y=sampler(next,false,true);x.run(180,1000/30,2);y.run(180,1000/30,2);a.equal(x.read().drops,1);a.equal(y.read().drops,0);perf++;}
+{const y=sampler(next,false,false);y.run(200,1000/60,2);y.cap(true);y.run(200,1000/30,2);y.cap(false);y.run(200,1000/60,2);a.equal(y.read().drops,0);perf++;}
+{const y=sampler(next,false,false);y.run(145,1000/60,50);a.equal(y.read().drops,0);y.cap(true);y.run(1,1000/30,2);a.equal(y.read().slow,0);y.run(200,1000/30,2);a.equal(y.read().drops,0);perf++;}
+console.log(JSON.stringify({grave,perf,sourceParity:4,scope:'actual extracted functions, controlled mock clock/canvas; no real battle or measured FPS'}));
