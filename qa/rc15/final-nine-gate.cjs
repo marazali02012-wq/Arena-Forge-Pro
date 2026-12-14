@@ -1,7 +1,7 @@
 'use strict';
-// Fail closed on final 327-M + Doruk R3 evidence. Reuse nine.cjs; do not accept its exit code alone.
+// Fail closed on final 327-M + Doruk R4 evidence. Reuse nine.cjs; do not accept its exit code alone.
 // Usage: B=/usr/bin/chromium node qa/rc15/final-nine-gate.cjs FINAL.html NEW_EVIDENCE_DIR
-const PIN='1ea980703be1f7db37f93bbd89c9a4dbb24bbd88bbe8acf4c147257724b6654e';
+const PIN='c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743';
 const MODES=['arena','flag','boss','echo','tower','campaign','sky','dark','secret'];
 const SEED=51150;
 function validate(d,mode,width){
