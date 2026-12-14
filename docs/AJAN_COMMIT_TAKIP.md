@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · V328 · M16 temas ve toparlanma
+- [`f13735c9`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/f13735c97ec59bf3bd5b2b02983bcd2877d7565d) · `development/v328-visual-performance` · **TEST BEKLİYOR**. Tamamen emilen M16 normal vuruşunda gerçek temas ve toparlanma kareleri geri geldi. 84 eşleştirilmiş kaynak/atlas kontrolü, 12 düzeltme ve 72 değişmeyen kontrol (M17 dahil). Hasar ve kalkan değişmedi.
+- Kaynak `b3194a830b75adcec63711c798ef180892caf83aa3f2db382384efd8ed0b0245` → özel Dot aday `fae02a8c4662672048b75e18ec1cd633287a4bb0e5156c2b73a511cd6d9e3750`; 153 bayt, sözdizimi ve birebir geri dönüş. Dosyalar `qa/v328-visual-performance/m16-absorbed-contact/`; Drive/ortak tam maç/Android yok.
+- M09, M36, M55, M57 ek hedefli denetimlerde yeni yama gerektirmedi. 50 birim testinde 50 çizim çağrısı, 50 yeni raster değildir; 36 normal savaşçı sınırı ve dört CPU raster bütçesi korunuyor. Doğal maç ölçümü yok.
+
+
 ### 14 Aralık 2026 · V328 · M21 yerel altın kubbe
 - [`3852e807`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3852e807d78975576f1de01fad97e7b8cc5d062c) · `development/v328-visual-performance` · **TEST BEKLİYOR**. Yakalanan minyonun M21 kubbesi artık çizilmez ve görünür komşu kubbeyi soluklaştırmaz. 60 eşleştirilmiş kaynak/görüntü testi: 24 düzeltme, 36 koruma. Hasar, kalkan miktarı, kırılma zamanı ve ağ kopyası değişmedi.
 - Kaynak `154b0550d24ffc2ffe0b4aa7b02022aaeb5fe2649e276db8a990d24240d318cf` → özel Dot aday `b3194a830b75adcec63711c798ef180892caf83aa3f2db382384efd8ed0b0245`; +517 bayt, sözdizimi ve birebir geri dönüş doğrulandı. Dosyalar `qa/v328-visual-performance/m21-captive-gold-dome/`; yeni Drive yedeği yok, özel oyun yayımlanmadı, ortak aday/tam maç/Android açık.
