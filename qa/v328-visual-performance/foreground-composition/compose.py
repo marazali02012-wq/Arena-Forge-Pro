@@ -13,6 +13,7 @@ p.add_argument("overlay_recipe", type=Path)
 p.add_argument("--mixed-recipe", type=Path, help="Include the verified mixed-input selection fix")
 p.add_argument("--discount-recipe", type=Path, help="Add effective-cost and target-hint patches together")
 p.add_argument("--hint-recipe", type=Path)
+p.add_argument("--escape-recipe", type=Path, help="Add offline held-Escape guard atop the five-fix composition")
 p.add_argument("--reverse", action="store_true")
 p.add_argument("--emit", action="store_true", help="Emit verified binary bytes to stdout; no output until hashes match")
 a=p.parse_args()
@@ -35,6 +36,14 @@ if a.discount_recipe:
         raise SystemExit("Inconsistent discount and hint recipes")
     rules.extend(discount["steps"]+[hint])
     after="d2ab98108a083e70281a7e371fe5fe5e797af7441c3d694144a71879eaee235b"
+if a.escape_recipe:
+    if not a.discount_recipe:
+        raise SystemExit("Escape recipe requires the full five-fix plan")
+    esc=json.loads(a.escape_recipe.read_text())
+    if esc["base"]!=before or esc["candidate"]!="d801cedbbcbdc517893fc1d22f921180b662270225d42fe33c54788c5735c6eb":
+        raise SystemExit("Inconsistent Escape recipe")
+    rules.append(esc)
+    after="ed181d48b622c556b060eeb63264a99f38f60bbfd367d4c9868c0b12e3e48a77"
 old,new="old","new"
 if a.reverse:
     before,after=after,before
