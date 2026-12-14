@@ -10,3 +10,4 @@
 | Minyon | Sonuç |
 |---|---|
 | M28 Lav Golemi | `m28_lav_skin.py`, ayrıntı `M28_SONUC.md` |
+| M23 Kehribar Şövalye | `m23_kehribar_olcek.py`, ayrıntı `M23_SONUC.md` |

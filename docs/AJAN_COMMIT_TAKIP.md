@@ -2090,3 +2090,9 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 - Kök neden: yumruk kenarı köşeleri ROOT/karşı baldıra, sağ uyluk kenarı ön kola bağlıydı; kasık köşeleri iki bacağa karışıktı. Yalnız bu rig'de opt-in deri ağırlığı düzeltmesi; poz, eklem, efekt noktası, atlas, hasar, menzil, zamanlama aynı.
 - Puan 7/10 → 9/10. 740 ve 800'de tohumlu bot savaşı: mekanik fark 0/308, olaylar ve ölüm anı aynı, M21–M30'un diğer 9 minyonu piksel olarak aynı, 0 hata. Gerilme puanı −76 %, 8 katı aşan gerilme −95 %. Üçgen sayısı aynı, köşe +64 (%3,5). Telefon testi yok; R4'teki sink-13/14 ölçümü değişmedi.
 - Kanıt `/mnt/project-files/v328/evidence/M21-M30/M28/` (önce/sonra GIF, anahtar kareler, ısı haritası). Ayrıntı `qa/v328-m21-m30/M28_SONUC.md`.
+
+### 14 Aralık 2026 · V328 Ajan 3 · M23 Kehribar Şövalye saldırı boyu
+- Dal `development/v328-minions-M21-M30`. Yama `qa/v328-m21-m30/m23_kehribar_olcek.py`, giriş R4 c4170a64 (M28 adayı üstüne de uygulanır). Aday HTML 75fb0a6fd57799324c46c406552d3747fcd964dff6a32168fa03d0dba6c529ec (özel, depoda yok).
+- Kök neden: çömelmiş saldırı sayfası ayakta idle ile aynı toplam boya ölçekleniyordu; saldırıda gövde ve kılıç ~1,3 kat büyüyordu. Yalnız saldırı sayfasının pikselleri 0,87 ile çizilir; can çubuğu, efekt noktaları, hasar, menzil, zamanlama aynı.
+- Puan 8/10 → 9/10. 740 ve 800'de tohumlu bot savaşı: mekanik fark 0/308, olaylar ve ölüm anı aynı, diğer 9 minyon piksel olarak aynı, 0 hata. Çizim çağrısı aynı. Telefon testi yok.
+- Kanıt `/mnt/project-files/v328/evidence/M21-M30/M23/`. Ayrıntı `qa/v328-m21-m30/M23_SONUC.md`.
