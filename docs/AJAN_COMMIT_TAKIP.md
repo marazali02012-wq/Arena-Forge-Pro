@@ -1,5 +1,12 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · V328 Duet devri, birleşik özel QA — HOLD
+Duet a0247585 ve sunucu 0c1f4ab7 esas alınarak son mağaza HTML'si a47712c7… birebir üretildi. Yalnız portal duruşu d22398d8… (FPS düzeltmeleri dahil) ve yerel çift teslim korumasıyla birleşik özel aday: 4782a50813b094bce563e86686f8e9113f21d4c3957cc57de9cc989cec538c93, 121.660.769 bayt. Satış kapalı. 200 mağaza, 127 ölçek, 28 ödeme çekirdeği, 15 kayıt arızası, 25 yeni satın alma akışı, 816 sınır +816 yerleştirme +108 özel mod +648 yürüyüş senaryosu kontrollü testleri geçti. Gerçek ödeme/maç/ekran değil. Genel kesin iade süresi mesajı kaldırıldı. Geniş doğuş yaması dahil edilmedi. Özel R4 kurtarma ZIP SHA a8902629efefddcde5648834f3ff161d524cb0badb10d58b01f076cf366f78a9, 89.738 bayt; birebir geri üretildi, yerel. Android 328 taslak sahne HTML 97cc44fa2348ec44b6c6937147298e8f5ce574bfbf277f61916cc03327133f33; native a0247585. SDK/Gradle eksik; AAB üretilmedi. Play sürüm uygunluğu, gerçek cihaz/görsel/ödeme, sunucu fizik eşliği, iade akışı açık. Canlı DB/Render/Play değişmedi.
+- [feefde94](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/feefde94e808f19e446fb79924393952e7c7243b) birleşim tarifi.
+- [5fbbd827](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/5fbbd8275ec0c82b92149b6b455bb3962a17bda0) satın alma akışı testi.
+- [85d3a4ad](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/85d3a4ad3881fc8fc4e4d4969396af32d09c33b6) Android kaynak hazırlığı.
+- [33ef3e60](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/33ef3e60d03f8dee79889206fe16825ce1b04d85) sonuç ve kabul engelleri.
+
 ### 14 Aralık 2026 · V328 yalnız portal duruşu — ayrı QA, gerçek maç HOLD
 Kullanıcı doğuş/kart yerleştirme değişikliği istemedi; geniş portal adayı d5b1c2e3 geçersiz, yalnız duruş adayı esas. FPS tabanı 26f00f9a… → özel HTML d22398d88848ddca34ff351e188679134322ed36e7587253f8e93c70c74610c1 (121.646.618 B). Eski duruşa .015 dünya X ek mesafesi, iki takım/üç koridor; 740/800 genişlikte ek 9.324/10.08 CSS px. Bu, gövde-duvar gerçek görsel mesafesi değildir. 816 sınır + 816 yerleştirme +108 özel mod karşılaştırması, 648 yaklaşma/duruş/yıkılan portal sonrası geçiş senaryosu (253.458 adım) kontrollü fonksiyon testlerinde geçti. Gerçek maç, görsel, online ve sunucu parity açık. Duet a47712c7 ve ödeme onarımı ayrı; satış kapalı, AAB ve canlı değişmedi.
 - [b87fac37](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b87fac37913c9333c3aa46ea2cb80aa06fee031b) · yalnız duruş tarifi.
