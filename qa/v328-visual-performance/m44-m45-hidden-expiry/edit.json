@@ -1,0 +1,24 @@
+{
+  "changes": [
+    {
+      "old": "function af327Fx(f){const s=af327S;",
+      "new": "const afM44M45HiddenExpiry=new WeakSet();\nfunction af327Fx(f){const s=af327S;"
+    },
+    {
+      "old": "  if(k==='blink'){const [x,y]=af327Pt",
+      "new": "  if(k==='blink'){if(afM44M45HiddenExpiry.has(f))continue;const [x,y]=af327Pt"
+    },
+    {
+      "old": "  if(u.isSummon&&u.hp>0&&elapsed>=u.summonUntil){u.hp=0;u.killedBy=null;u._expired=1;afV310WallAdd(u,2);af327Fx({kind:'blink',lane:u.lane,x0:u.x,life:.5,color:'#a6ff9c'});continue;}",
+      "new": "  if(u.isSummon&&u.hp>0&&elapsed>=u.summonUntil){u.hp=0;u.killedBy=null;u._expired=1;afV310WallAdd(u,2);const f={kind:'blink',lane:u.lane,x0:u.x,life:.5,color:'#a6ff9c'},owner=u._af285SummonBy?.heroType;if(u._afp177CaptiveBy&&(owner==='af37_nekromanci'||owner==='af37_ruh_cagirici'))afM44M45HiddenExpiry.add(f);af327Fx(f);continue;}"
+    }
+  ],
+  "base": "4b17d15e52dc19be394f72f771ffa0a5ef34909ea7938656e792e499f534f337",
+  "sha": "6b0f20f8de036a2d315c0d6d573523692aaa07aedbc1ef0333697c53e0311099",
+  "rollback": "4b17d15e52dc19be394f72f771ffa0a5ef34909ea7938656e792e499f534f337",
+  "delta": 233,
+  "rows": 720,
+  "fixed": 96,
+  "negative": 624,
+  "scope": "Exact spawn helper, real M58 bite/release/absorb, actual expiry branch and blink projection, scripted clocks, mocked Canvas; no native/full match. No change to genuine visible expiry, unit removal, death flags, queues/caps or wire."
+}
