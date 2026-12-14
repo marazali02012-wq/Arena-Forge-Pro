@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+## 14 Aralık 13:40–13:43 TSİ · V328 çizim hazırlığı
+
+- [`7518a46a48253e84a3406107d179b96ce7402c56`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7518a46a48253e84a3406107d179b96ce7402c56), `development/v328-visual-performance`: **QA araçları, yeni çizim yok**. `m01-m07-art-gates/` M01 için özgün katman kayıt kılavuzu ve 4/4 teknik kontrol; M07 için kaynak/ölçü/şeffaflık, zemin teması ve CAST yokluğu denetimi. Bir geçerli sentetik paket kabul, 13+ negatif kontrol reddi. Altı önerilen M07 atlasının aynı anda açık ham RGBA farkı +15,625 MiB; cihaz ölçümü değil. Özel PNG/HTML, oyun varlıkları, Drive ve yayın yok. V328 exact `9e3423c1fe6e7d1419cdcd753ca012184bdeacae5e7d26db2e35c49c937814a6` değişmedi.
+
+
 ## 14 Aralık 13:35–13:39 TSİ · Dot V328
 
 - [`b8edb04fb15218695dd7b63728be1df4cbfd6206`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b8edb04fb15218695dd7b63728be1df4cbfd6206) · `development/v328-visual-performance` · **QA, TEST BEKLİYOR**. `m10-m34-m59-composition/final-runtime/` içinde exact birleşik HTML `9e3423c1fe6e7d1419cdcd753ca012184bdeacae5e7d26db2e35c49c937814a6` kontrollü kaynak koşuları: M10 4/4 ilk raster ve iki normal temas/39 bake, M34 48/48 ve 24 doğru halka, M59 420/420 sonraki kare. Oyun HTML'si, Play, Drive, telefon ve doğal maç yok.
