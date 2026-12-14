@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · Dot / birleşik Kolosus sıra doğrulaması ve QA istemci SHA
+
+- [c78f9d7b](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c78f9d7bd87925f798b79de7a1e07f041f0655c3) bağımsız yerel test: 60141079 QA ve a22ec549 Claude/Duet için aynı 22 Kolosus/VM çalışma dosyası, kuyruk ce5cdf43. Gerçek WS/PG17.12/yerel VM hakem ve 8 sentetik istemci; kurtarılan dört koltuk aynı, ilk doğal maç 34,2 oyun sn, dört A sonucu ve tek kalıcı maç. Kapasite 1, bekleyen diğer dört istemci aynı socket ile yeni odaya girdi ve 28,163 sn içinde dört kart kabul edildi. Exit 0, log SHA 7fe76423…. İkinci maç sonu, ödül, cihaz/Render ve canlı kapsam dışı.
+- Exact 60141079 istemci blobu 2569c1a7… ile yeniden üretilen HTML SHA-256 `bde23bbdc67d641790646c434cac67abfea3357e4966c1ead09f76eff2140d88` (121573056 bayt). Geciken sonuç koruması dahil, Doruk dahil değil. Önceki 7cd5ce8c AAB hâlâ 4fd8ae3c… istemciyi taşır; yeni AAB/APK/Drive veya fiziksel kabul yok. Rapor dışında oyun dalı ve canlı değişmedi.
+
 ### 14 Aralık 2026 · ChatGPT / Render salt okunur yayın engeli ve paket teslimi
 
 - Render gerçek servis yapılandırması ve son deployment sorgusu: `arena-forge-online-server` Free, Oregon, 1 instance, main otomatik deploy açık, `node server.js`; canlı commit 6be25e5bbb3471ef68896626e134787d7fda77de (27.11.2026). `afp-rc1-relay-qa` Free Frankfurt, autoDeploy=no, `node qa-load.cjs`, aynı eski commit; `afp-rc1-load-qa` aynı eski commit ve suspended. Dolayısıyla mevcut QA Render servisi nihai 60141079 ağacının gerçek kapasite kanıtı değildir. Canlı CPU/RAM limit ve usage sorgusu 13.12 23:00–23:45 UTC aralığında dört boş seri döndürdü; ölçüm yapılmış sayılmaz. Ana sunucu main'e hiçbir commit/deploy, QA resume/deploy veya ayar değişikliği yapılmadı. Duet izole QA'da son birleşik sunucu + doğru PostgreSQL günlük ayarları ve sentetik hesaplarla test etmeli; maliyet/üretim onayı sınırları korunur.
