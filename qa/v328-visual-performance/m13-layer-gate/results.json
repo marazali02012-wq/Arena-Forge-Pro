@@ -1,0 +1,95 @@
+{
+  "scope": "geometry only, not art acceptance",
+  "samples": 48,
+  "source": "93470ce581ebbd1d78420dcb3594f9d2d5d5b83040805cab0d59e3d4e97ea115",
+  "fixtures": {
+    "PASS": [],
+    "GAP": [
+      [
+        [
+          740,
+          360,
+          1,
+          0,
+          0
+        ],
+        [
+          "near_wrist_gap",
+          "near_arm_stretch"
+        ]
+      ]
+    ],
+    "STRETCH": [
+      [
+        [
+          740,
+          360,
+          1,
+          0,
+          0
+        ],
+        [
+          "far_arm_stretch"
+        ]
+      ]
+    ],
+    "ORDER": [
+      [
+        [
+          740,
+          360,
+          1,
+          0,
+          0
+        ],
+        [
+          "layer_order"
+        ]
+      ]
+    ],
+    "SLIDING": [
+      [
+        [
+          740,
+          360,
+          1,
+          0,
+          0
+        ],
+        [
+          "far_wrist_gap",
+          "far_socket_slide",
+          "overlapping_hands"
+        ]
+      ]
+    ],
+    "SQUASH": [
+      [
+        [
+          740,
+          360,
+          1,
+          0,
+          0
+        ],
+        [
+          "shaft_length"
+        ]
+      ]
+    ],
+    "MISSING": [
+      [
+        [
+          800,
+          360,
+          -1,
+          3,
+          10
+        ],
+        [
+          "missing_frame"
+        ]
+      ]
+    ]
+  }
+}
