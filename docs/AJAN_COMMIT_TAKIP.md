@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### V328 · 14 Aralık · İndirimli kart ve hedef uyarısı
+- [7f4ad75e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7f4ad75e1dffd02856bdf0cb26e727b9508bf4cf) · Grup 1, 3 ve 4 · **TEST BEKLİYOR** (Android). Dal `development/v328-visual-performance`, dosyalar `qa/v328-visual-performance/discount-and-target-hint/`.
+- Enter/A seçiminde 48 eşli + 24 bağımsız kaynak kontrolü; gerçek komut maliyeti değişmedi. Gölge Dikilitaşı uyarısı 12 hedefli + 48 değişmeyen uyarı testi. Gerçek maç/FPS/telefon testi yok.
+- [97f40e8d](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/97f40e8da799f9be3222f04b64feedff2c657f7f) üç önceki düzeltmeyi tam byte akışında ve geri dönüşte doğruladı. Beş düzeltmenin hesaplanan birleşimi `d2ab98108a083e70281a7e371fe5fe5e797af7441c3d694144a71879eaee235b` (121.581.746 B); ayrı test ve tersine alma tarifleri mevcut. Yayın ve Drive paketi yok.
+
+
 ### V328 · 14 Aralık · Karma girişte elde olmayan kart seçimi
 - [f1380dfb](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/f1380dfb44e8200821af3ff77faac47ed4848652) · Grup 3 / Grup 4 · **TEST BEKLİYOR** (Android). Dal `development/v328-visual-performance`, dosyalar `qa/v328-visual-performance/mixed-selection/`.
 - 48 birincil, 20 yaşam döngüsü ve 80 bağımsız kaynak kontrolü. Eski seçim 8/8 → 0/8; enerji politikası aynı. Tekil aday SHA `d5cee73e5d2703e7a04700e534f1e2fcc25dd4c0f0b6b9113c709a04d7e1e11d`; birleşik tahmini tam SHA `e884b3d7631285998bef6c8551cd6c2efb440f1bd065e146c73ac479192393dd`. Birleşik motor sözdizimi doğrulandı. İmzalı V328 APK, Android testi ve özel Drive yedeği yok.
