@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+## 14 Aralık 13:50–13:55 TSİ · V328 dört görsel düzeltme
+ 
+- [`d2be7ff2b573d0cd33efb19bed6597e9a8a2e090`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d2be7ff2b573d0cd33efb19bed6597e9a8a2e090) ve [`ba92db0d047929b688c6ad1ff63242c3af0e8417`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ba92db0d047929b688c6ad1ff63242c3af0e8417) · `development/v328-visual-performance` · **TEST BEKLİYOR**. `m19-m39-m58-visual-candidate/` ve `m02-m19-m39-m58-composition/`: exact `6d87242cb84785a2dcd277aa93b8cd9b408fd83f17e8683cce5a7432ff80648d` → `428a859faf92c3f42215a08f39f65d92d642e643381e201e518c2542981aa171`, +650 B, dokuz ayrı aralık, JS sözdizimi ve birebir geri alma. M02'nin hedef kaybında yer efekti (30); M19 gövde gizliyken buz kubbesi (48); M39 geçersiz hedef mühürleri (108); M58 kırmızı takım çenesinde 10,4 CSS px ayna sapması (72). Kaynak fixture; çalışma dalında uygulanabilir tarif var, canlı üretim, Android, Drive ve doğal maç yok.
+- M15 36 ve M50 96 kontrolünde yeni hata yok; M18 aynı atlası kullanan diğer yollarla 252 kaynak kontrolünde eş, 36 düzeltilen çıkış karesi korunuyor. Hasar, kalkan, süre, Play ve R4 değişmedi.
+ 
+
 ## 14 Aralık 13:46–13:49 TSİ · V328 M18 ve birleşik kaynak QA
  
 - [`2d65c6472591a1666af61d6ea497bc092902d459`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2d65c6472591a1666af61d6ea497bc092902d459) · `development/v328-visual-performance` · **TEST BEKLİYOR**. `m18-cast-ground-anchor/`: `93470ce581ebbd1d78420dcb3594f9d2d5d5b83040805cab0d59e3d4e97ea115` → `6d87242cb84785a2dcd277aa93b8cd9b408fd83f17e8683cce5a7432ff80648d`, +74 bayt; M18 ilk üç çıkış karesi gerçek yere sabitlendi, hasar/isabet/süre/ağ verisi değişmedi. 36 kaynak vakası ve mevcut aynalı ağ efekti; birebir geri alma. `m09-m22-m43-cue-candidate/final-runtime/`: exact önceki birleşik kaynakta 36+48+384 kontrol geçti. `m13-layer-gate/`: 48 sentetik çift el geometri örneği ve altı negatif fixture; yeni çizim yapılmadı. M38 72 ve M54 96 kontrollü kayıtta yeni hata görülmedi. M04 eski atlas kırpması yok; doğrulanmamış çevrimiçi poz geçişi için ağ değiştirilmedi. Doğal maç/Android/Drive/yayın yok.
