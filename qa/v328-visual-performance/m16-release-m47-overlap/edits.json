@@ -1,0 +1,48 @@
+{
+  "M16": {
+    "base": "4b17d15e52dc19be394f72f771ffa0a5ef34909ea7938656e792e499f534f337",
+    "candidate": "175ea452250be2ea136d2273827c8c249eec36421da64f6a211bc5f19e24c3ce",
+    "changes": [
+      {
+        "old": "function afA13Draw(u,R,C,x,y,px,k2){",
+        "new": "const afA13ReleaseGait=new WeakMap();\nfunction afA13Draw(u,R,C,x,y,px,k2){"
+      },
+      {
+        "old": " let st=afA13State.get(u);if(!st){st={x:u.x,lane:u.lane,hp:u.hp,gait:0,hurt:-Infinity};afA13State.set(u,st);}",
+        "new": " let st=afA13State.get(u);if(!st){st={x:u.x,lane:u.lane,hp:u.hp,gait:0,hurt:-Infinity};afA13State.set(u,st);}\n const releaseGait=afA13ReleaseGait.get(u);if(releaseGait){afA13ReleaseGait.delete(u);st.x=releaseGait.x;st.lane=releaseGait.lane;}"
+      },
+      {
+        "old": "    held.x=Math.max(.035,Math.min(.965,eater.x+(held.team==='ally' ? -.042 : .042)));",
+        "new": "    held.x=Math.max(.035,Math.min(.965,eater.x+(held.team==='ally' ? -.042 : .042)));\n    if(held.heroType==='af37_iskelet_savasci')afA13ReleaseGait.set(held,{x:held.x,lane:held.lane});"
+      }
+    ]
+  },
+  "M44M45": {
+    "base": "4b17d15e52dc19be394f72f771ffa0a5ef34909ea7938656e792e499f534f337",
+    "candidate": "6b0f20f8de036a2d315c0d6d573523692aaa07aedbc1ef0333697c53e0311099",
+    "changes": [
+      {
+        "old": "function af327Fx(f){const s=af327S;",
+        "new": "const afM44M45HiddenExpiry=new WeakSet();\nfunction af327Fx(f){const s=af327S;"
+      },
+      {
+        "old": "  if(k==='blink'){const [x,y]=af327Pt",
+        "new": "  if(k==='blink'){if(afM44M45HiddenExpiry.has(f))continue;const [x,y]=af327Pt"
+      },
+      {
+        "old": "  if(u.isSummon&&u.hp>0&&elapsed>=u.summonUntil){u.hp=0;u.killedBy=null;u._expired=1;afV310WallAdd(u,2);af327Fx({kind:'blink',lane:u.lane,x0:u.x,life:.5,color:'#a6ff9c'});continue;}",
+        "new": "  if(u.isSummon&&u.hp>0&&elapsed>=u.summonUntil){u.hp=0;u.killedBy=null;u._expired=1;afV310WallAdd(u,2);const f={kind:'blink',lane:u.lane,x0:u.x,life:.5,color:'#a6ff9c'},owner=u._af285SummonBy?.heroType;if(u._afp177CaptiveBy&&(owner==='af37_nekromanci'||owner==='af37_ruh_cagirici'))afM44M45HiddenExpiry.add(f);af327Fx(f);continue;}"
+      }
+    ]
+  },
+  "M47": {
+    "base": "4b17d15e52dc19be394f72f771ffa0a5ef34909ea7938656e792e499f534f337",
+    "candidate": "a2d281ba1a9f4bc7c14aad14d45a0f73f711000d7532f73c78063f4eb80e262c",
+    "changes": [
+      {
+        "old": "    af327Timed(t,'hot','hotUntil',t.maxHp*.16/3,3,false,c);",
+        "new": "    const rate=t.maxHp*.16/3,prior=t.hotUntil,owner=afM47HotOwner.get(t);\n    const overlap=prior>elapsed&&owner?.until===prior&&t.hot===rate;\n    af327Timed(t,'hot','hotUntil',rate,3,false,c);\n    if(overlap)afM47HotOwner.set(t,{cast:c,until:t.hotUntil});"
+      }
+    ]
+  }
+}
