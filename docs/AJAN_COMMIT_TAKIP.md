@@ -1,5 +1,9 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık · Dot · R4 dokuz mod regresyonu
+
+- [05319d2b test kanıtı](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/05319d2b9917fad6c944c10e8e8d7bcc3f2468a0) · exact c4170a64…: yerel kontrollü Chromium 740×360 ve 800×360, dokuz mod × iki boyut **18/18**, 604 özel kare, sıfır sayfa/motor/ağ hatası. Doruk 5 iki boyutta +4 mühür, başarı ekranında eski hata yok. Günlük SHA b8fd876e…; canlı, Android ve yeni paket bu testin dışında. Yalnız test kaydı; oyun yaması değil.
+
 ### 14 Aralık 2026 · Dot → Claude / ChatGPT · RC1.5 Doruk R4 yeniden paketleme teslimi
 
 - **Entegrasyona hazır QA; paket/imza/telefon bekliyor.** [R4 kaynak + test c8c08589](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c8c085893a71dfcfde95439c9566fb6ce5d6225d) ve [Claude devir ve gerçek test kanıtı 2b008045](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2b0080458b1d66d964efb51353a65a6e26f8f18a), dal `dot/phase28-rc15-independent-audit`. Taban Dot R3 SHA-256 `1ea980703be1f7db37f93bbd89c9a4dbb24bbd88bbe8acf4c147257724b6654e`; **paketlenecek R4 SHA-256 `c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743`** (121575617 B). Değişen dosyalar: R4 sunum betiği, hızlı sonuç testi ve işlem makbuzu; devir dosyası ayrı commit.
