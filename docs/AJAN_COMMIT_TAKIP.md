@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · V328 · Dot M52 ve ölçüm bağlantısı
+- [`a7f6542f`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a7f6542fc872f2e3b528f63e4aa59d1e0a74063d) · `development/v328-visual-performance` · **TEST BEKLİYOR**. M52 yerel kalkan kubbesi: 72 kaynak senaryosu, 48 görünürlük düzeltmesi ve 24 daha güçlü kalkan kontrolü. Ağ/oyun kuralları aynı. Özel Dot kaynak `cd46d4cf4f6ab0e7cf5c38a965514d3812b55aab6c1f3fa91d6d45d12e6798f7` → aday `154b0550d24ffc2ffe0b4aa7b02022aaeb5fe2649e276db8a990d24240d318cf`; sözdizimi ve birebir geri dönüş geçti. Dosyalar `qa/v328-visual-performance/m52-captive-dome/`, yeni Drive kopyası yok; ortak/tam maç/Android bekliyor.
+- [`c242623b`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c242623b5171743c5a4acb648d32aa0983dd06e8) · **yalnız QA**: `hitch-probe-wiring/` eski test düzeneğine zaman damgalı ölçüm bağlandı; üç simüle test geçti. Eski 233 ms boşluğun nedeni hâlâ doğrulanmadı.
+- Ayrı: M03 yön çevirmede gereksiz yay çizim yolu 32 kontrollü kaynak vakasında görüldü, öneri 64 gerçek poz farkı kontrolünü korudu; tam ortak özel adayda denenmedi ve uygulanmadı. M27, M32, M44/M45 yeni hata göstermedi; M06 için ham maç kaydı erişilemedi.
+
+
 ### 14 Aralık 2026 · V328 · Dot M42 ve takılma ölçümü
 - [`41842baf`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/41842baf0bf690bcea22e3996ec769db683d0c5a) · `development/v328-visual-performance` · **TEST BEKLİYOR** (özel Dot kaynak adayı; ortak aday/tam maç/Android açık). M42: yutulan hedefin temas işareti gizlenir; 216 kaynak senaryosu, 72 düzeltme ve 144 koruma. Hasar, kalkan, durum etkileri ve ağ verisi aynı.
 - Dot SHA-256 `b2048745f36e5df8e530c2808119644cd3c43a60a16c96a333212013daa6f821` → `cd46d4cf4f6ab0e7cf5c38a965514d3812b55aab6c1f3fa91d6d45d12e6798f7`; birebir geri alma ve söz dizimi doğrulandı. Dosyalar: `qa/v328-visual-performance/m42-captive-contact/`. Yeni Drive yedeği yok, özel HTML yayımlanmadı.
