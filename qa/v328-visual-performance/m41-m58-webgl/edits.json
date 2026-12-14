@@ -1,0 +1,40 @@
+{
+  "M41": {
+    "base": "81492cfdffa306aba6ca7104e4d56e3139aafcac7ef5dcdaac10214c6217161c",
+    "candidate": "1a3b0670435bfc74ccde9cbe30e43cf8fac542752a3205e3dc36b90954bca0f4",
+    "changes": [
+      {
+        "old": "const afM41RingByCast=new WeakMap(),afM41RingBySheet=new WeakMap();",
+        "new": "const afM41RingByCast=new WeakMap(),afM41RingBySheet=new WeakMap(),afM41FlightOwner=new WeakMap();"
+      },
+      {
+        "old": "  onCast(u,c){af285Emit('fireball',u,{x1:c.x,life:this.cast});},",
+        "new": "  onCast(u,c){afM41FlightOwner.set(af285Emit('fireball',u,{x1:c.x,life:this.cast}),{caster:u,cast:c});},"
+      },
+      {
+        "old": "AF285_VFX.fireball=function(f,p){",
+        "new": "AF285_VFX.fireball=function(f,p){\n  const owner=afM41FlightOwner.get(f);\n  if(owner&&!owner.cast.done&&(owner.caster._af285C!==owner.cast||!units.includes(owner.caster)))return;"
+      }
+    ]
+  },
+  "M58": {
+    "base": "81492cfdffa306aba6ca7104e4d56e3139aafcac7ef5dcdaac10214c6217161c",
+    "candidate": "85a18a5aa1682aad03dea06771016426f00e4ccc77ad7b477a1759741cd2c790",
+    "changes": [
+      {
+        "old": "afM58Bites.push({uid:t.uid,source:u.uid,",
+        "new": "afM58Bites.push({uid:t.uid,target:t,source:u.uid,"
+      },
+      {
+        "old": "afM58Bites.some(b=>b.uid===v.uid)",
+        "new": "afM58Bites.some(b=>b.target===v)"
+      }
+    ]
+  },
+  "WebGL": {
+    "base": "81492cfdffa306aba6ca7104e4d56e3139aafcac7ef5dcdaac10214c6217161c",
+    "candidate": "e98ba3995015adff66708dd8fe6d8267e87d5729ca0cd811859cd32d3852d5f8",
+    "old": "const af316Cuts=af316DepthCuts(af320Order);let af316Lane=-1;let af320BodyOrder=af320Order;",
+    "new": "let af316Lane=-1;let af320BodyOrder=af320Order;"
+  }
+}
