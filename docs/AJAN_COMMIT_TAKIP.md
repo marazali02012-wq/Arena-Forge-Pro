@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · V328 · M49 kök işareti + M16 özel birleşik aday
+- [`b2b1d9db`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b2b1d9dbde0fc86c77f7baf3cb0603b359dfe2a6) · `development/v328-visual-performance` · **TEST BEKLİYOR**. M49, yutulan hedefin yerel kök işaretini gizler; zincir isabeti, hasar ve ağ verisi aynı. Ayrı kaynaktaki 192 eşleştirilmiş kontrol: 96 düzeltme, 96 koruma. M16 84 ayrı kontrolü önceki satırda.
+- Kaynak `b3194a830b75adcec63711c798ef180892caf83aa3f2db382384efd8ed0b0245` → özel M16+M49 aday `81492cfdffa306aba6ca7104e4d56e3139aafcac7ef5dcdaac10214c6217161c`. Beş ayrık çapa, sözdizimi ve birebir geri dönüş geçti. Dosyalar `qa/v328-visual-performance/m49-captive-root-m16-composition/`; özel HTML/Drive/ortak aday/tam maç/Android doğrulaması yok.
+
+
 ### 14 Aralık 2026 · V328 · M16 temas ve toparlanma
 - [`f13735c9`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/f13735c97ec59bf3bd5b2b02983bcd2877d7565d) · `development/v328-visual-performance` · **TEST BEKLİYOR**. Tamamen emilen M16 normal vuruşunda gerçek temas ve toparlanma kareleri geri geldi. 84 eşleştirilmiş kaynak/atlas kontrolü, 12 düzeltme ve 72 değişmeyen kontrol (M17 dahil). Hasar ve kalkan değişmedi.
 - Kaynak `b3194a830b75adcec63711c798ef180892caf83aa3f2db382384efd8ed0b0245` → özel Dot aday `fae02a8c4662672048b75e18ec1cd633287a4bb0e5156c2b73a511cd6d9e3750`; 153 bayt, sözdizimi ve birebir geri dönüş. Dosyalar `qa/v328-visual-performance/m16-absorbed-contact/`; Drive/ortak tam maç/Android yok.
