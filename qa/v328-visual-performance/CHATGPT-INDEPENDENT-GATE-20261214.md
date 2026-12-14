@@ -1,0 +1,18 @@
+# V328 — ChatGPT bağımsız kaynak kabul kapısı · 14.12.2026
+
+Denetim tabanı 1f178f69; komut merkezi bd46c880. AGENTS.md (iki dal), R1.2 rehberi ve M59-MOTION-CLAUDE-DEVIR.md okundu. Yetkili şartnamenin son kararları incelendi; uzun tarihçe bütünüyle yeniden okunmadı. R4 ve telefon adayının gerçek baytları/87 sn video bu oturumda elde edilmedi. Eski v310-source/index.html blob 80b1a265… 65.694.077 karakterdir ve incelenen altı V328 fonksiyonu yoktur; yanlış tabanda test yapılmadı. Tarayıcı güvenlik engeli tekrar denenmedi/aşılmadı.
+
+## Bağımsız kaynak incelemesi (çalıştırma değil)
+- c1a3cee1 + 085f7b85: patch exact telefon SHA ile kilitli; ters dönüş kontrolü ve yalnız altı fonksiyon değişikliği var. 84/84 eski rapor, bu oturumda yeniden koşulmadı. M16/M17/M26/M30/M31 yürüyüş seçimi testi afWK.draw ve afFL3 için daima false döndürüyor; mevcut WK2/FL3 gerçek çizim önceliğini kapsamıyor. Test audit key ve drawImage çağrısı sayısını okuyor; gerçek ayak, el, piksel, hasar tepkisi veya ölüm/mezar kabulü değil. Hareket sırasında hurt bastırılıyor, dolayısıyla görünür isabet tepkisi kaybolabilir. Tekrarlı çizim testi aynı elapsed için bir tekrar; dönüş/lane değişimi, kesilen hareket, sonlu olmayan zaman, farklı tick ve ölüm senaryoları ayrı gerekli.
+- af318SkinDraw testinde hit/turn/lane stale girdilerinin false döndürmesi kontrol ediliyor; gerçek çağıran fonksiyonun fallback görüntüsü, önceki özel efektler, draw bütçesi ve kare süresi çalıştırılmıyor. same/cold/refresh senaryoları eski/yeni eşli; mutlak görsel doğruluk değil. Bu nedenle hareket adayı beklemede, ürüne entegrasyon RED (kabul kanıtı yok; işlevsel kusur kesinleşmiş demek değil).
+- A08–A12 ec1abd0a: 100 karelik görünür RGBA/alfa eşitliği ve ters dönüş kontrolü var. Kaynak/dest dikdörtgeni değişiyor. Aynı optimizasyon sınıfındaki A05 a413be8e gerçek Canvas 6912 vakanın 5504'ünde fark üretmiş (maks alfa farkı 124/255). A08–A12 için kusur henüz ölçülmedi, ancak eski kaynak eşitliği yeterli değildir; birleşik aday beklemede. Görsel kabul olmadan kırpma veya silme yok.
+- WK2 e53b398d ve R4 f468af08 tekrar uygulanmayacak; mevcut devir raporu R4'te üç WK2 çağrısının eşleştiğini bildiriyor. A15 net kayma metriği kötüleşmiş; gerçek raster açık. Altı Dot görsel dalı HEAD 6b8f8c84/e8e1c910/79591e6b/3bea123a/c010120b/2eedca29; önceki kayıtla aynı. Astra 327 4d5e0f0d (sunucu geri dönüş/bellek) ve 0c067eb3 (takip) görsel kapsamına taşınmadı.
+- Dot 05319d2b exact R4 18/18 (9 mod × 2 çözünürlük) kontrollü yerel zafer kanıtı; V328 adayı, normal menü, kayıp, online veya telefon kabulü değil. 233,3 ms rAF aralığı ölçülen draw çağrısı değil; GC/raster/scheduler ayrıştırılmamış. 50×120 sn masaüstü fixture PSS 1048,7 MiB; C55 sonucu değildir.
+
+## Sonraki kabul sırası
+1. Exact ad263967… telefon HTML ve orijinal video; yama ters dönüş ve SHA; mevcut R4 paketi ayrı tutulur.
+2. M01 önce/sonra gerçek raster; M07/M12/M13 ardından M16/M17/M26/M30/M31. WK2 aktif, iki takım/üç koridor/740+800; gerçek contact/HP, yürüyüş, hurt, ölüm/mezar, efekt ve hasar yazıları. Motion patch ve cache patch ayrı ayrı test, gerçek caller fallback ve duruş/atak geçişi.
+3. A05 RED korunur; A08–A12 her biri gerçek Canvas farklı DPR/ölçek/filtre ile ayrı kabul; başarısız olanı geri al. FPS/RAM kazancı ayrıca ölçülür.
+4. Aynı 10/20/30/50 kadro ve seed 30/60/120 sn; p95 frame-time, PSS/GC ve fiziksel C55. 9 mod regresyonu; HTML kabulünden sonra APK/imzasız AAB.
+
+Bu işlem yalnız bağımsız kaynak denetim kaydıdır. Yeni oyun yaması, gerçek maç, görsel kalite puanı, APK/AAB, canlı/Play değişikliği veya yeni 59/59 kabul yok. Dot'un dosyaları değiştirilmedi.
