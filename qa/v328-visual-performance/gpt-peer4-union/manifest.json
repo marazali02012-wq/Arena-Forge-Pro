@@ -1,0 +1,40 @@
+{
+  "bases": [
+    "428a859faf92c3f42215a08f39f65d92d642e643381e201e518c2542981aa171",
+    "582a746f8705155797b2fd751e90f28b22d86dd528ae20eb339c23eb8a8037ef"
+  ],
+  "dotStages": [
+    "b2048745f36e5df8e530c2808119644cd3c43a60a16c96a333212013daa6f821",
+    "cd46d4cf4f6ab0e7cf5c38a965514d3812b55aab6c1f3fa91d6d45d12e6798f7",
+    "154b0550d24ffc2ffe0b4aa7b02022aaeb5fe2649e276db8a990d24240d318cf"
+  ],
+  "common": "1462517642df0c9f2ab71bc4ee191c2956c295e700e60d53f90fcda89cd8e670",
+  "groups": [
+    [
+      {
+        "old": "  {const af327d=af327Incoming(u,target,damage,'hit');if(af327d<0)return;damage=af327d>0?Math.max(1,Math.round(af327d)):0;}",
+        "new": "  {const a14Absorb=u.heroType==='af37_iskelet_kalkanli'?(target.absorb||0):0;const af327d=af327Incoming(u,target,damage,'hit');if(af327d<0)return;damage=af327d>0?Math.max(1,Math.round(af327d)):0;if(!damage&&a14Absorb>0&&a14Absorb>(target.absorb||0))u._afA14ContactAt=elapsed;}"
+      },
+      {
+        "old": "afM47VineSproutOwners.set(f,c);",
+        "new": "afM47VineSproutOwners.set(f,{caster:u,cast:c});"
+      },
+      {
+        "old": "  const c=afM47VineSproutOwners.get(f),u=c?.t;",
+        "new": "  const owner=afM47VineSproutOwners.get(f),c=owner?.cast,u=c?.t;\n  if(owner&&(!(owner.caster.hp>0)||owner.caster._af285C!==c||!units.includes(owner.caster)))return;"
+      }
+    ],
+    [
+      {
+        "old": "  const followShadow=shadowOwner&&shadowOwner.team!==f.team",
+        "new": "  if(shadowOwner?._afp177CaptiveBy)return;\n  const followShadow=shadowOwner&&shadowOwner.team!==f.team"
+      }
+    ],
+    [
+      {
+        "old": "  if(u.heroType==='afn_ayaz_kalkanlisi'&&(u._afp177CaptiveBy||u._afp177CaptiveUntil>elapsed))return;",
+        "new": "  if(u.heroType==='afn_ayaz_kalkanlisi'&&(u._afp177CaptiveBy||u._afp177CaptiveUntil>elapsed))return;\n  const ward52=afM52Walls.get(u);\n  if(ward52&&ward52.until===u.absorbUntil&&(u.absorb||0)<=ward52.amount&&(u._afp177CaptiveBy||u._afp177CaptiveUntil>elapsed))return;"
+      }
+    ]
+  ]
+}
