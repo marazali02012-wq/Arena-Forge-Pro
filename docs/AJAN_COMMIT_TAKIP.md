@@ -2372,3 +2372,13 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 - [2660675a](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2660675a) Nihai 327-M: HTML 4fd8ae3c (Duet ile aynı), AAB 7cd5ce8c (iki derleme aynı bayt), test APK 1b352253. ChatGPT `verify-managed-aab.py` PASS; dokuz mod 9/9, 0 hata. Önceki 327-M (15a48cb4) geçersiz. Pro2 salt-okunur, oraya yazılmadı; APK/AAB kullanıcıya oturumdan gönderildi.
 - Şart: canlı sunucuda `AFP_DUEL_JOURNAL=postgres` (günlüksüz yol kupa vermez). Şifreli yedek: betikler ve kuru prova hazır, sahibin OpenPGP açık anahtarı bekleniyor.
 - `sign-327.sh` pini 7cd5ce8c olarak güncellenmeli (Duet). Canlı yok. Yayın: canlı geçiş, dağıtım, imza ve telefon onayı bekliyor.
+
+
+### 14 Aralık 2026 · Claude Duet d3cdb98b + a22ec549 nihai dalda
+- Duet `duet/rc15-development` a22ec549 `claude/gifted-franklin-reqx21`'e ileri sarımla alındı (Duet dalımı önceden birleştirmişti). İçerik: d3cdb98b (kurtarılan 2v2 odası bitince sıra başlar, Dot 8b64cca6) + a22ec549 (`sign-327.sh` 7cd5ce8c pini, paketteki HTML 4fd8ae3c denetimi). AAB değişmedi.
+- Testler:
+  - `kolosus/queue.test` 3/3.
+  - `sign-327.sh` kuru prova (atılık anahtar, silindi): 7cd5ce8c imzalandı, stok 5959f781 reddedildi.
+  - duel recovery 12/12 VM; Chromium hakemle 12/12 (iki tam koşu).
+  - Tam P0 çıkış 0.
+- Kararsız test (Duet'e): `recovery.test` 8 "üç düello + kuyrukta dördüncü çift", Chromium hakemde bu ortamda 7 tam koşunun 2'sinde düştü; VM hakemde 0/6, tek başına hep geçti. Geçen koşularda bekleme 6,4–8,4 sn (1,5 sn eşiğin çok üstünde): zaman eşiği değil, yük altında `until`/sonuç bekleme süresi olası. Üretim hakemi VM (`AFP_CLOCK=sim`). Kayıt için çıktı yakalanmadı. Canlı yok.
