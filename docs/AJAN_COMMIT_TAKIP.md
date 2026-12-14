@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık · Dot V328 · uzun ölçüm ve M48 Canvas
+
+- [70a151a9](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/70a151a9631492bc00c5a70f66466897eced378e) exact R4 c4170a64… 800×360 2D çizim yükü: 10/20/30 birim 120 sn tamamlandı, 30/60/120 pencereleri; yaklaşık 60 rAF/s, 120 s p95 çizim 2,4/2,7/3,0 ms. Ölçülen en ağır bölüm gövde çizimi; 50 aşamasında Chromium renderer kapandı, neden/kök/telefon dolayısıyla açık. İzole 50 tek-koşu aracı. Oyun değişikliği yok.
+- [dc751fa6](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/dc751fa6d0be8785f977cce54c8428ad0939b644) M48 c4170a64…→9e6fbe41… gerçek Canvas/izole fixture 48/48, 24 blokta yanlış pembe yok, gerçek infaz/normal renk ve koordinatlar aynı, 0 sayfa hatası. Doğal bot testi bekleniyor; oyun kaynaklarına eklenmedi. Özel PNG ve rapor kanıtı public’e konmadı, Drive yedeği oluşturulmadı. M53 bağlantısı exact R4’te zaten var; tekrar port yok.
+
 ### 14 Aralık · Dot V328 · performans RED/GREEN tanılama ve altı grup
 
 - [ea52a89b QA ve izole aday](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ea52a89bacb7c0235809a83c7c3593967d8b7cb7), dal `development/v328-visual-performance`, exact R4 `c4170a64…`; yedi dosya `qa/v328-visual-performance/`. 740×360 doğal yerel BOT 38,67 sn, 10 kart, 13 tepe birim, 57,17 ortalama görülen kare/s, p95 16,8 / p99 33,4 / max 83,3 ms. Ayrı 800×360 render-only 10/20/30/50 pilot p95 çizim 3,1/4,4/4,5/5,2 ms; 6 sn, 30/60/120 matris sürüyor. Cihaz/FPS, GPU ve sızıntı açık; optimize edildi iddiası yok.
