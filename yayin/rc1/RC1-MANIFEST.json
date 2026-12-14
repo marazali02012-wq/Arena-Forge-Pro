@@ -1,5 +1,5 @@
 {
- "release": "Arena Forge Pro Faz 28 RC1.5 327-M + Doruk R3 (QA; yayın onayı yok)",
+ "release": "Arena Forge Pro Faz 28 RC1.5 327-M + Doruk R4 (QA; yayın onayı yok)",
  "version_name": "3.60.327",
  "version_code": 327,
  "date": "2026-12-14",
@@ -216,20 +216,20 @@
   "M07 için özgün tasarımın yüksek çözünürlüklü seti yok",
   "Drive kotası dolu: HTML/AAB/APK özel yedeği yüklenmedi",
   "Play Console son sürüm kodu doğrulanmadı (327 öneri); AAB yükleme anahtarıyla imzalanmadı",
-  "327-M + Doruk R3 exact HTML dokuz mod regresyonu ve birleşik Chromium/PG recovery açık",
+  "327-M + Doruk R4 exact HTML dokuz mod regresyonu ve birleşik Chromium/PG recovery açık",
   "Yeni 327-M APK/AAB henüz üretilmedi; eski paketler geçersiz; sign-327.sh UNAPPROVED",
   "Render Free 512 MiB gerçek yük ve sahip anahtarlı şifreli yedek açık"
  ],
- "release_decision": "HAZIR DEĞİL — seçilen 327-M + Dot Doruk R3; nihai APK/AAB ve kabul kapıları açık",
+ "release_decision": "HAZIR DEĞİL — seçilen 327-M + Dot Doruk R4; nihai APK/AAB ve kabul kapıları açık",
  "selected_candidate": {
   "status": "BLOCKED",
   "version_code": 327,
-  "source_qa_commit": "9a9bb51a456a64c1d7a649452c86dc68ddc2e2f2",
+  "source_qa_commit": "8d45d7b3ae8de0fb763ab2986508d4559e463d3a",
   "branch": "qa/rc15-final-2660675a-queue-receipt",
   "stock_html_sha256": "94a8747f45e986498c8d38d91d1d527a26df0fb700a7c5883f64591a3afc21da",
   "managed_base_html_sha256": "bde23bbdc67d641790646c434cac67abfea3357e4966c1ead09f76eff2140d88",
-  "expected_final_html_sha256": "1ea980703be1f7db37f93bbd89c9a4dbb24bbd88bbe8acf4c147257724b6654e",
-  "final_html_evidence": "Dot ca03427f; exact QA build recipe, binary not independently rebuilt in ChatGPT",
+  "expected_final_html_sha256": "c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743",
+  "final_html_evidence": "Dot 2b008045 / c8c08589; exact R4 QA build recipe; real binary not independently rebuilt in ChatGPT",
   "build_command": "node yayin/rc1/build-327m.cjs STOCK_index.html OUT.html",
   "aab_unsigned_sha256": null,
   "test_apk_sha256": null,
@@ -239,7 +239,8 @@
   "obsolete_aab_sha256_prefixes": [
    "5959f781",
    "15a48cb4",
-   "7cd5ce8c"
+   "7cd5ce8c",
+   "65b8b721"
   ],
   "required": [
    "Exact selected HTML regeneration and 9-mode Chromium regression",
@@ -249,7 +250,12 @@
    "Owner-key encrypted backup and restore",
    "Physical Android and Google sign-in",
    "Owner-authorized production transition"
+  ],
+  "doruk_r3_intermediate_sha256": "1ea980703be1f7db37f93bbd89c9a4dbb24bbd88bbe8acf4c147257724b6654e",
+  "obsolete_test_apk_sha256_prefixes": [
+   "1b352253",
+   "832d5e3f"
   ]
  },
- "outputs_scope": "Historical stock 327 only. outputs and tests below are not current 327-M + Doruk R3 package approval. Do not sign or install their historical packages as final."
+ "outputs_scope": "Historical stock 327 only. outputs and tests below are not current 327-M + Doruk R4 package approval. Do not sign or install their historical packages as final."
 }
