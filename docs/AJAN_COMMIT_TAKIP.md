@@ -1,5 +1,13 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · Claude (Duet) · V328 Ajan 4 · M40 Mavi Büyücü · KABUL
+
+- Dal `development/v328-minions-M31-M40`. Bu kayıt M40 yamasıyla aynı commit'te. M35 kaydı [`7598110`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7598110).
+- Kusur: saldırıda asa başı (kristal ve altın pençe) bıçak gibi yana çekiliyor. Kök neden: rijit asa başı dairesi 20 px, parıltı ve pençe dışarıda.
+- Düzeltme `qa/v328-m31-m40/m40_staff_head.py`: daire 35 px; ortak rijit kuralda şapka kutusu dışarıda bırakılır (yoksa şapka kenarı asaya yapışıyordu). R4 çıktısı `86321baf…652804`; M35 ile birlikte `2b95fec7…590617`, sıra fark etmez.
+- Puan 6,5/10 → 9/10. M40 mekanik fark 0 (740 ve 800). Aynı kuralı taşıyan M21 ve M34'te kareler birebir aynı. Çizim maliyeti değişmedi. Gerçek bot maçı 740 ve 800 hatasız.
+- Kanıt: proje klasörü `v328/evidence/M31-M40/M40/`.
+
 ### 14 Aralık 2026 · Claude (Duet) · V328 Ajan 4 · M35 Savaş Mühendisi · KABUL
 
 - Dal `development/v328-minions-M31-M40`, taban entegrasyon `627e0fa` ve R4 `c4170a64…`. Bu kayıt M35 yamasıyla aynı commit'te.
