@@ -1,0 +1,13 @@
+{
+  "base": "aec19030ea041b4445eff65043f61fcb78749d9642c470e564efdfa42fca19cd",
+  "candidate": "3810c58dc4715f2b027696035a3eb8fdd70c23e961eafbfc2052ba7c712b6775",
+  "byteOffset": 93253955,
+  "old": "s.armed=slot;showNotice(s.abil[slot].sp.n+(s.abil[slot].sp.id==='al_clone'?': kendi yarı sahanda istediğin noktaya dokun.':': hedef koridora dokun.'));updateHUD();",
+  "new": "s.armed=slot;showNotice(s.abil[slot].sp.id==='al_clone'?'Kendi yarı sahana dokun':s.abil[slot].sp.n+': hedef koridora dokun.');updateHUD();",
+  "reverse": {
+    "base": "3810c58dc4715f2b027696035a3eb8fdd70c23e961eafbfc2052ba7c712b6775",
+    "candidate": "aec19030ea041b4445eff65043f61fcb78749d9642c470e564efdfa42fca19cd",
+    "old": "s.armed=slot;showNotice(s.abil[slot].sp.id==='al_clone'?'Kendi yarı sahana dokun':s.abil[slot].sp.n+': hedef koridora dokun.');updateHUD();",
+    "new": "s.armed=slot;showNotice(s.abil[slot].sp.n+(s.abil[slot].sp.id==='al_clone'?': kendi yarı sahanda istediğin noktaya dokun.':': hedef koridora dokun.'));updateHUD();"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "base": "aec19030ea041b4445eff65043f61fcb78749d9642c470e564efdfa42fca19cd",
+  "candidate": "eff553c6179b1822315b6de97b0f1fdab42cbdf8095eb47e42be93396e57febe",
+  "steps": [
+    {
+      "old": "if(c&&energyCost(c.type)<=gold){found=idx;break}",
+      "new": "if(c&&af334CardCost(c.type,'ally')<=gold){found=idx;break}"
+    },
+    {
+      "old": "return c&&energyCost(c.type)<=gold});if(slot>=0)",
+      "new": "return c&&af334CardCost(c.type,'ally')<=gold});if(slot>=0)"
+    }
+  ]
+}
