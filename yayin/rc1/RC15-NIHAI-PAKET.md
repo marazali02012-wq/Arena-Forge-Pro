@@ -60,3 +60,11 @@ Baseline: geçişten hemen önce, yazarlar durmuşken `node sunucu/rc1/rc15-roll
 ## QA birleşimi — yeni paket bekliyor (14 Aralık)
 
 Bu QA dalı a22ec549 ortak kaynağındaki 2v2 kuyruk, recovery test ve imzalama değişikliklerini, gecikmiş sonuç ekranı koruması ve zorunlu PostgreSQL günlük korumasıyla birlikte taşır. Dot c78f9d7b bağımsız olarak yeni istemci SHA-256 `bde23bbdc67d641790646c434cac67abfea3357e4966c1ead09f76eff2140d88` (121573056 bayt) üretti. Önceki AAB `7cd5ce8c…` bu istemciyi içermez. Yeni APK/AAB baytları, Doruk düzeltmesi ve tam kabul bekliyor. İmza betiği yeni AAB SHA-256 onaylanıncaya kadar kapalıdır; eski paketi yeni aday olarak imzalama. Doruk eklenirse HTML pini de yeniden doğrulanır. Kararsız Chromium çoklu maç testi Duet'te açık. Canlı/Play dağıtımı yok.
+
+## QA birleşimi — Doruk R3 seçildi (14 Aralık 2026)
+
+- Aktif QA kaynak zinciri: `56a5f73c` Duet test düzeltmesi, Dot exact patch `bc1dd6ea`, regresyon `98e2899c`, rapor `d704714f`, build tarifi `7ec239f3`, imzalama kilidi `4cea1d9d`.
+- **Seçilen istemci:** stock 94a8747f → yönetilen bde23bbd → Dot R3 SHA-256 `1ea980703be1f7db37f93bbd89c9a4dbb24bbd88bbe8acf4c147257724b6654e`. Claude c8601a50 R3 (73091b95…) farklı bir yamadır; ikisi birleştirilmez. Dot ca03427f: 6 kontrollü senaryo, 5 doğal Chromium kule zaferi, iki soğuk açılış; kaynak ve rapor birebir taşındı. Dokuz modun bu exact HTML ile tam regresyonu açık.
+- Üretim tarifi: `node yayin/rc1/build-327m.cjs STOCK_index.html OUT.html`. Üç aşamada sabit SHA, çıktı üzerine yazma yok. Kontrollü mock test 4/4: doğru zincir ve üç yanlış hash reddi; gerçek 121 MB HTML bu oturumda yeniden üretilmedi.
+- Yeni APK/AAB: **yok**. Eski 7cd5ce8c ve 15a48cb4 AAB'ler geçersiz. `sign-327.sh` yeni HTML pinli, AAB `UNAPPROVED`; bağımsız yeni paket doğrulaması olmadan imzalanamaz. Claude/Duet eski imza pinleri bu aday için kullanılmaz.
+- Duet 0e0d7a94: VM test düzeneği kök neden düzeltmesi ve 3×12/12 raporu; birleşik Chromium/PG tekrar testi açık. PostgreSQL zorunlu günlük koruması korunur. Gerçek Render 512 MiB yük, sahip anahtarlı şifreli yedek, fiziksel Android/Google giriş, yeni paket ve canlı geçiş onayı açık. **Yayın RED.**
