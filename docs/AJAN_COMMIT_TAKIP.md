@@ -3148,3 +3148,7 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 
 ### V328 · Dot · İmzasız AAB kontrolü (QA)
 - [`da3d1a0d`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/da3d1a0d201f619f521bdac89eb01bf025c374ba) · `qa/v328-dot-final-aab-gate` · `qa/v328-visual-performance/final-aab-gate-20261214/` · `feefde94` özel adayının `4782a508` oyun SHA-256’sı, aynı AAB’den manifest, kopya ZIP girdileri ve imza girdileri denetlenir. 11/11 yerel örnek test geçti; gerçek Android derlemesi ve bundletool çalıştırması yok. Oyun, kaynak yedeği ve yayın dalı değişmedi. Araç QA için hazır; ürün kabulü bekliyor.
+
+### V328 · Dot · AAB kabul kapısı ve paralel denetim
+- [`62204167`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/62204167c867fa8989ef077321ccbedf680494f4) · `qa/v328-dot-final-aab-gate` · [`85d3a4ad`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/85d3a4ad3881fc8fc4e4d4969396af32d09c33b6) sürüm etiketi hazırlığıyla uyum: yalnız başlık/meta tersine çevrildiğinde `4782a508` kaynak karması birebir eşleşmeli. Hata ayıklamalı ve versionCodeMajor sıfır olmayan paketler reddedilir. 16/16 örnek test; gerçek AAB/bundletool çalıştırması ve özel yedek bu turda yok. Yalnız QA, oyun ve yayın değişmedi.
+- Portal duruş adayı: konum sınırı dışındaki muaf birimlerin hedef kilidi/alan hasarı eşikleri ve istemci–hakem uyumu gerçek maçta doğrulanmalı. Manuel 30/60, 740/800 mağaza dokunmatiği, gerçek Android paket ve savaş kabulü hâlâ açık.
