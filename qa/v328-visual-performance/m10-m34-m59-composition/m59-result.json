@@ -1,0 +1,19 @@
+{
+  "base": "af55c35500020bde51a38e9bae5d718d4b695f978a066132bdf9e56d6eabf8d8",
+  "candidate": "79cbb00515f43d302cfb1f35013f5356f9d2ac335eeb2d59fce3338087d423d6",
+  "rollback": "af55c35500020bde51a38e9bae5d718d4b695f978a066132bdf9e56d6eabf8d8",
+  "delta": 350,
+  "cases": 420,
+  "red": 420,
+  "max": 3.429527513068251,
+  "per": {
+    "idle": 60,
+    "walk": 60,
+    "hurt": 60,
+    "normal": 60,
+    "wind": 60,
+    "special": 60,
+    "walkToSpecial": 60
+  },
+  "scope": "exact source body and atlas math, mock Canvas, transient alternate projection only"
+}

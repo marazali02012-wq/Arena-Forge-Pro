@@ -1,0 +1,6 @@
+{
+  "old": "k===\"ability_burst\"?function(f,p){if(f.card===\"afn_el_arabali_topcu\")return draw(f,p);}",
+  "new": "k===\"ability_burst\"?function(f,p){if(f.card===\"afn_el_arabali_topcu\"||(f.card===\"af37_muhendis_nisanci\"&&f.a===3&&f.b===.45))return draw(f,p);}",
+  "delta": 56,
+  "sha": "2c60322d68361a7e78834475c30603ef5058abde0fec799e1dd8d0b61eb6986a"
+}

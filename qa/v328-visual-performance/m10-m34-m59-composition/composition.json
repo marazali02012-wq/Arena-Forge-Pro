@@ -1,0 +1,51 @@
+{
+  "base": "af55c35500020bde51a38e9bae5d718d4b695f978a066132bdf9e56d6eabf8d8",
+  "baseBytes": 121583804,
+  "candidate": "9e3423c1fe6e7d1419cdcd753ca012184bdeacae5e7d26db2e35c49c937814a6",
+  "candidateBytes": 121584428,
+  "rollback": "af55c35500020bde51a38e9bae5d718d4b695f978a066132bdf9e56d6eabf8d8",
+  "delta": 624,
+  "individuals": {
+    "M10": "772f1a54be17c7927cf04c73a2ee45b17c706a2ba30d999656dc1a7a95f62032",
+    "M59": "79cbb00515f43d302cfb1f35013f5356f9d2ac335eeb2d59fce3338087d423d6",
+    "M34": "2c60322d68361a7e78834475c30603ef5058abde0fec799e1dd8d0b61eb6986a"
+  },
+  "syntax": {
+    "base": [
+      175127,
+      45239917,
+      46366131
+    ],
+    "candidate": [
+      175345,
+      45240267,
+      46366187
+    ]
+  },
+  "edits": [
+    {
+      "name": "M10",
+      "p": 13640535,
+      "old": 67,
+      "new": 268
+    },
+    {
+      "name": "M10",
+      "p": 13641056,
+      "old": 51,
+      "new": 68
+    },
+    {
+      "name": "M59",
+      "p": 58909669,
+      "old": 156,
+      "new": 506
+    },
+    {
+      "name": "M34",
+      "p": 97401500,
+      "old": 87,
+      "new": 143
+    }
+  ]
+}
