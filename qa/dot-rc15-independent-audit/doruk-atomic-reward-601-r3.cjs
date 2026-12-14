@@ -1,15 +1,12 @@
-// Dot 3d27d339 (qa/dot-rc15-independent-audit/doruk-atomic-reward-r2.cjs), integrated by Claude 14.12.2026.
-// Only change: the pin moves from the old managed HTML 45ec7167 to the current one (stock 94a8747f + sunucu/rc1/client.cjs).
-// Equivalence: Dot's edits produce identical changes on both bases (bridge diff identical before/after the edits).
 'use strict';
 const fs=require('node:fs'),assert=require('node:assert/strict'),{createHash}=require('node:crypto');
 const pin='bde23bbdc67d641790646c434cac67abfea3357e4966c1ead09f76eff2140d88';
 function patch(src){
  assert.equal(createHash('sha256').update(src).digest('hex'),pin);
  function edit(a,b){assert.equal(src.split(a).length,2,a);src=src.replace(a,()=>b);}
- edit('function grantProgression(outcome,trophy=null){','function grantProgression(outcome,trophy=null,towerModeEligible=false){\n  const towerMode=towerModeEligible&&gameMode===\'tower\'&&afpModeRewardModeV37858()===\'tower\';\n  const towerStage=towerMode?afpModeRewardStageV37858(\'tower\'):0;\n  const towerBefore=towerMode?JSON.parse(JSON.stringify(profile)):null;\n  const towerPending=towerMode?af328Pending:null;');
+ edit('function grantProgression(outcome,trophy=null){','let afpTowerAtomicHooks=null;\nfunction grantProgression(outcome,trophy=null,towerModeEligible=false){\n  const towerMode=towerModeEligible&&gameMode===\'tower\'&&afpTowerAtomicHooks?.mode()===\'tower\';\n  const towerStage=towerMode?afpTowerAtomicHooks.stage(\'tower\'):0;\n  const towerBefore=towerMode?JSON.parse(JSON.stringify(profile)):null;\n  const towerPending=towerMode?af328Pending:null;');
  edit('  const progressSaved=saveProfile();updateProfileUI();battleReward=gain;',`  // Commit the Doruk stage and its mode ledger in the same authoritative profile write.
-  const towerAward=towerMode?afpApplyModeSpecificRewardV37858('tower',win,isDraw,towerStage):null;
+  const towerAward=towerMode?afpTowerAtomicHooks.apply('tower',win,isDraw,towerStage):null;
   const progressSaved=saveProfile();
   if(towerMode&&progressSaved===false){
     afpSeasonRestore(towerBefore);af328Pending=towerPending;battleReward=0;towerRewardNote='';
@@ -34,7 +31,10 @@ function patch(src){
  `  if(reward.towerSaveFailed)$('endText').textContent=reward.towerModeNote;
   else if(reward.towerModeNote)$('endText').textContent+=' · '+reward.towerModeNote;
   const victoryPick=$('victoryPick');if(victoryPick){victoryPick.hidden=true;const oldChestResult=$('victoryPickResult');if(oldChestResult)oldChestResult.textContent='';}if(won&&!options.suppressRewards&&!reward.towerSaveFailed)afRenderVictoryPick();`);
- edit('  if(mode&&!suppressed){\n   const icon=','  if(mode&&mode!==\'tower\'&&!suppressed){\n   const icon=');
+ edit('const afpEndGameBeforeModeRewardV37858=endGame;',`// Bridge private reward helpers to the existing progression code without globals.
+afpTowerAtomicHooks=Object.freeze({mode:afpModeRewardModeV37858,stage:afpModeRewardStageV37858,apply:afpApplyModeSpecificRewardV37858});
+const afpEndGameBeforeModeRewardV37858=endGame;`);
+ edit('  if(mode&&!suppressed){\n   const icon=','  if(mode&&(mode!==\'tower\'||!afpTowerAtomicHooks)&&!suppressed){\n   const icon=');
  return src;
 }
 if(require.main===module)fs.writeFileSync(process.argv[3],patch(fs.readFileSync(process.argv[2],'utf8')),{flag:'wx',mode:0o600});

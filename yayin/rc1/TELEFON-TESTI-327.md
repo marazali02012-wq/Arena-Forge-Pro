@@ -1,6 +1,8 @@
-# Realme C55 telefon testi · 3.60.327 test APK (bilgisayar gerekmez)
+# Realme C55 telefon testi · 3.60.327-M + Doruk R4 (QA)
 
-**Kurulum:** Telefonda GitHub'a giriş yap → `Arena-Forge-Pro2` deposu → dal `claude/gifted-franklin-reqx21` → `teslim/ArenaForgePro-3.60.327-test.apk` → indir → kur. Ayrı uygulama olarak kurulur (`…v327test`); Play'deki oyuna dokunmaz.
+**DURUM: KURULUMA HENÜZ HAZIR DEĞİL.** Önceki 327 test APK'ları (832d5e3f dahil) bu aday için geçersizdir. Nihai test APK yeniden derlenip SHA-256, paket kimliği, imza ve içindeki HTML doğrulanmadan eski APK'yı kurarak yeni adayı onaylama.
+
+Doğru adayın gömülü HTML SHA-256 değeri: `c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743`. APK SHA-256 henüz yok; onaylı teslimden sonra `RC1-MANIFEST.json` içindeki `selected_candidate.test_apk_sha256` ile eşleşmelidir. Test paketi `com.arenaforgepro.game.v327test` olmalı; Play uygulaması kaldırılmaz, verileri silinmez. Test için ayrı hesap veya misafir kullan; canlı oyuncu verisini değiştiren işlemler yalnız yetkili izole QA ortamında.
 
 Her maddeyi **geçti / kaldı** diye işaretle. Kalanların ekran görüntüsünü veya kısa videosunu gönder.
 
@@ -16,3 +18,12 @@ Her maddeyi **geçti / kaldı** diye işaretle. Kalanların ekran görüntüsün
 10. **Çevrim içi (ikinci telefon/kişi gerekir):** 1v1 ve 2v2 eşleşme, maç sonu ve kopup tekrar bağlanma.
 
 **Not:** Çevrim içi maçlar canlı sunucu RC1 geçişi yapılmadan tam çalışmayabilir (bu beklenen bir durum, hata olarak bildir ama paniğe gerek yok).
+
+
+## Ek kabul (exact 327-M + Doruk R4)
+11. Doruk: 1–5. katları doğal maçlarla kazan; 6. katı aç. 5. kat mührünü bir kez al. Kat/kredi/mühür değerlerini not et, uygulamayı iki kez tamamen kapatıp aç; değerler korunmalı. Yenilgi katı ilerletmemeli, çift ödül olmamalı.
+12. 1v1: izole yetkili QA sunucusunda kazanma/kaybetme, tek kupa makbuzu, 25 sn dönüş ve geç gelen önceki maç sonucunun yeni ekranı değiştirmemesi.
+13. 2v2: dört test oyuncusuyla tek sonuç, koltukların korunması, kopma/dönüş ve dolu kapasitede sıranın korunması. QA sunucu yetkilendirilmediyse testi BLOKE say, başarılı sayma.
+14. Sonuç: APK SHA-256, cihaz, mod, önce/sonra değerler ve ekran kaydıyla her madde GEÇTİ/KALDI/BLOKE. Tarayıcı veya stok APK testi bu fiziksel kabulün yerine geçmez.
+
+15. R4: başarısız kayıt testi yalnız izole Android QA ortamında kontrollü kayıt hatasıyla; KAYIT BAŞARISIZ yazısı, ödül kutusu yok, kat/kredi/mühür değişmez. Normal tekrar maçta tek ödül ve uyarının silinmesi. Gerçek cihaz depolamasını doldurma veya canlı oyuncu verisini bozma.

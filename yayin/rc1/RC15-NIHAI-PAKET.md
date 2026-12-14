@@ -57,22 +57,19 @@ Baseline: geçişten hemen önce, yazarlar durmuşken `node sunucu/rc1/rc15-roll
 - Birleşik dalda Duet d3cdb98b (kurtarılan Kolosus odası bitince sıra başlar, DOT 8b64cca6) eksikti; `duet/rc15-development` dalında birleştirildi. Yalnız sunucu dosyası, AAB'yi değiştirmez.
 - `sign-327.sh` artık yalnız 7cd5ce8c kabul ediyor ve paketteki `base/assets/www/index.html` dosyasının 4fd8ae3c olduğunu ayrıca denetliyor. AAB dosyası ve bundletool bu oturumda yok: pin Claude'un iki derleme kaydından alındı, AAB baytları burada doğrulanmadı. İçerik denetimi sahte paketlerle sınandı (4fd8ae3c kabul, 45ec7167 ret). Stok 327'yi imzalamak için bu commit geri alınır.
 
-## NİHAİ 327-M (14.12.2026) · bu bölüm öncekilerin yerine geçer
-| parça | SHA-256 |
-|---|---|
-| istemci HTML (`yayin/rc1/build-327m.cjs`: 94a8747f → client.cjs → Doruk r3) | 73091b954704697306da30a240c376d24a2c3d84ef10e803336e4ffbdfc1bb13 |
-| imzasız AAB (iki ayrı derleme, aynı bayt) | 65b8b7213f6d4cb9f156afbd3e213059af7e50a1f1bdd4009e993bfe0a5d83ad |
-| test APK (`com.arenaforgepro.game.v327test`, debug 30aeef0c…) | 832d5e3fed485fc7d38866e9bfd5aae45cac172d68ad9c9b147eb967cf444042 |
-Önceki 7cd5ce8c / 1b352253 ve daha eskileri **geçersiz**.
+## QA birleşimi — yeni paket bekliyor (14 Aralık)
 
-- İçerik: Duet kupa iletimi 971f3699, f4cecb19 geç makbuz koruması, Doruk atomik kayıt r3 (Dot r2 + kapanış köprüsü; **Dot onayı bekleniyor**). Sunucu tarafı: 89c2a6e6 kupa, c091e82f izin, dfac90dd günlük zorunluluğu.
-- `sign-327.sh` pini 65b8b721 (AAB) + 73091b95 (içindeki HTML). Kuru prova atılık anahtarla yapıldı, anahtar silindi:
-  - Yeni AAB imzalandı.
-  - Önceki 7cd5ce8c ve yanlış sertifika reddedildi.
-- Kabul: ChatGPT `verify-managed-aab.py` PASS.
-- Aynı HTML üzerinde testler:
-  - Dokuz mod 9/9, 0 hata, 0 dış istek.
-  - Doruk galibiyet/mağlubiyet/kayıt hatası ve iki soğuk açılış (`qa/rc15/doruk-save.cjs`).
-  - recovery.test Chromium hakemle 12/12 üç kez (Duet 0e0d7a94 sonrası).
-  - Tam P0 çıkış 0 (ad46ea66 sonrası; sonraki değişiklikler yalnız test ve betik).
-- Dot r4 gönderirse: `build-327m.cjs` içindeki r3 değiştirilir; HTML, AAB, APK ve `sign-327.sh` pinleri yeniden üretilir.
+Bu QA dalı a22ec549 ortak kaynağındaki 2v2 kuyruk, recovery test ve imzalama değişikliklerini, gecikmiş sonuç ekranı koruması ve zorunlu PostgreSQL günlük korumasıyla birlikte taşır. Dot c78f9d7b bağımsız olarak yeni istemci SHA-256 `bde23bbdc67d641790646c434cac67abfea3357e4966c1ead09f76eff2140d88` (121573056 bayt) üretti. Önceki AAB `7cd5ce8c…` bu istemciyi içermez. Yeni APK/AAB baytları, Doruk düzeltmesi ve tam kabul bekliyor. İmza betiği yeni AAB SHA-256 onaylanıncaya kadar kapalıdır; eski paketi yeni aday olarak imzalama. Doruk eklenirse HTML pini de yeniden doğrulanır. Kararsız Chromium çoklu maç testi Duet'te açık. Canlı/Play dağıtımı yok.
+
+## QA birleşimi — Doruk R3 seçildi (14 Aralık 2026)
+
+- Aktif QA kaynak zinciri: `56a5f73c` Duet test düzeltmesi, Dot exact patch `bc1dd6ea`, regresyon `98e2899c`, rapor `d704714f`, build tarifi `7ec239f3`, imzalama kilidi `4cea1d9d`.
+- **Seçilen istemci:** stock 94a8747f → yönetilen bde23bbd → Dot R3 SHA-256 `1ea980703be1f7db37f93bbd89c9a4dbb24bbd88bbe8acf4c147257724b6654e`. Claude c8601a50 R3 (73091b95…) farklı bir yamadır; ikisi birleştirilmez. Dot ca03427f: 6 kontrollü senaryo, 5 doğal Chromium kule zaferi, iki soğuk açılış; kaynak ve rapor birebir taşındı. Dokuz modun bu exact HTML ile tam regresyonu açık.
+- Üretim tarifi: `node yayin/rc1/build-327m.cjs STOCK_index.html OUT.html`. Üç aşamada sabit SHA, çıktı üzerine yazma yok. Kontrollü mock test 4/4: doğru zincir ve üç yanlış hash reddi; gerçek 121 MB HTML bu oturumda yeniden üretilmedi.
+- Yeni APK/AAB: **yok**. Eski 7cd5ce8c ve 15a48cb4 AAB'ler geçersiz. `sign-327.sh` yeni HTML pinli, AAB `UNAPPROVED`; bağımsız yeni paket doğrulaması olmadan imzalanamaz. Claude/Duet eski imza pinleri bu aday için kullanılmaz.
+- Duet 0e0d7a94: VM test düzeneği kök neden düzeltmesi ve 3×12/12 raporu; birleşik Chromium/PG tekrar testi açık. PostgreSQL zorunlu günlük koruması korunur. Gerçek Render 512 MiB yük, sahip anahtarlı şifreli yedek, fiziksel Android/Google giriş, yeni paket ve canlı geçiş onayı açık. **Yayın RED.**
+
+## QA güncellemesi — Dot R4 seçildi (14 Aralık 2026)
+- Dot 2b008045: Claude R3 ile Dot R3 aynı altı işlem senaryosunu geçti; özel kapsamlı Dot R3 tercih edildi. R4 c8c08589 yalnız yanlış başarısız kayıt sonuç ekranını düzeltir. Sonuç 4/4, işlem 6/6; gerçek Chromium kayıt hatası ve aynı kata tekrar girip tek ödül, iki soğuk açılış geçti. Fiziksel Android yok.
+- Tek seçilen zincir: stock 94a8747f → managed bde23bbd → Dot R3 1ea98070 → R4 `c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743`. Build 8d45d7b3; kontrollü mock 5/5. Gerçek HTML burada yeniden üretilmedi. R4 kaynağı a7cd2528, test c5d7c357, işlem kanıtı fc15ef10, devir 595c8dfa exact readback.
+- Claude 7a96717d eski AAB 65b8b721 ve APK 832d5e3f artık seçilen aday için geçersiz. Yeni AAB/APK henüz yok. UNAPPROVED imza kilidi, R4 HTML pin, manifest ve telefon kapısı korunur. Claude iki AAB derlemesi ve yeni APK yapmalı; R4 exact dokuz mod testi, cihaz/Google, Render kapasite, şifreli yedek ve canlı onay açık. Canlı/Play yok.
