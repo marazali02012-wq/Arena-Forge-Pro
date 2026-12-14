@@ -1,0 +1,213 @@
+{
+  "sourceSHA256": "c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743",
+  "rows": [
+    {
+      "mode": "2d",
+      "facing": 1,
+      "candidate": false,
+      "walk": {
+        "pose": "walk",
+        "atlas": "WK2",
+        "frame": 0,
+        "phase": 0,
+        "x": -167.095
+      },
+      "hurtFrames": [
+        16,
+        17,
+        19
+      ],
+      "resume": {
+        "pose": "walk",
+        "atlas": "WK2",
+        "frame": 2,
+        "phase": 0.2596855699045476,
+        "x": -167.8752544722602
+      },
+      "deceased": null,
+      "paintOrder": "save → draw"
+    },
+    {
+      "mode": "2d",
+      "facing": 1,
+      "candidate": true,
+      "walk": {
+        "pose": "walk",
+        "atlas": "WK2",
+        "frame": 0,
+        "phase": 0.028074115665356544,
+        "x": -171.095
+      },
+      "hurtFrames": [
+        16,
+        17,
+        19
+      ],
+      "resume": {
+        "pose": "walk",
+        "atlas": "WK2",
+        "frame": 0,
+        "phase": 0.04912970241437435,
+        "x": -174.09500000000006
+      },
+      "deceased": null,
+      "paintOrder": "save → draw"
+    },
+    {
+      "mode": "2d",
+      "facing": -1,
+      "candidate": false,
+      "walk": {
+        "pose": "walk",
+        "atlas": "WK2",
+        "frame": 0,
+        "phase": 0,
+        "x": -167.095
+      },
+      "hurtFrames": [
+        16,
+        17,
+        19
+      ],
+      "resume": {
+        "pose": "walk",
+        "atlas": "WK2",
+        "frame": 2,
+        "phase": 0.25968556990454805,
+        "x": -167.87525447226022
+      },
+      "deceased": null,
+      "paintOrder": "save → draw"
+    },
+    {
+      "mode": "2d",
+      "facing": -1,
+      "candidate": true,
+      "walk": {
+        "pose": "walk",
+        "atlas": "WK2",
+        "frame": 0,
+        "phase": 0.028074115665356544,
+        "x": -171.095
+      },
+      "hurtFrames": [
+        16,
+        17,
+        19
+      ],
+      "resume": {
+        "pose": "walk",
+        "atlas": "WK2",
+        "frame": 0,
+        "phase": 0.049129702414373554,
+        "x": -174.09499999999994
+      },
+      "deceased": null,
+      "paintOrder": "save → draw"
+    },
+    {
+      "mode": "gl",
+      "facing": 1,
+      "candidate": false,
+      "walk": {
+        "pose": "walk",
+        "atlas": "WK2",
+        "frame": 0,
+        "phase": 0,
+        "x": -167.095
+      },
+      "hurtFrames": [
+        16,
+        17,
+        19
+      ],
+      "resume": {
+        "pose": "walk",
+        "atlas": "WK2",
+        "frame": 2,
+        "phase": 0.2596855699045476,
+        "x": -167.8752544722602
+      },
+      "deceased": null,
+      "paintOrder": "flush → begin → save → draw"
+    },
+    {
+      "mode": "gl",
+      "facing": 1,
+      "candidate": true,
+      "walk": {
+        "pose": "walk",
+        "atlas": "WK2",
+        "frame": 0,
+        "phase": 0.028074115665356544,
+        "x": -171.095
+      },
+      "hurtFrames": [
+        16,
+        17,
+        19
+      ],
+      "resume": {
+        "pose": "walk",
+        "atlas": "WK2",
+        "frame": 0,
+        "phase": 0.04912970241437435,
+        "x": -174.09500000000006
+      },
+      "deceased": null,
+      "paintOrder": "flush → begin → save → draw"
+    },
+    {
+      "mode": "gl",
+      "facing": -1,
+      "candidate": false,
+      "walk": {
+        "pose": "walk",
+        "atlas": "WK2",
+        "frame": 0,
+        "phase": 0,
+        "x": -167.095
+      },
+      "hurtFrames": [
+        16,
+        17,
+        19
+      ],
+      "resume": {
+        "pose": "walk",
+        "atlas": "WK2",
+        "frame": 2,
+        "phase": 0.25968556990454805,
+        "x": -167.87525447226022
+      },
+      "deceased": null,
+      "paintOrder": "flush → begin → save → draw"
+    },
+    {
+      "mode": "gl",
+      "facing": -1,
+      "candidate": true,
+      "walk": {
+        "pose": "walk",
+        "atlas": "WK2",
+        "frame": 0,
+        "phase": 0.028074115665356544,
+        "x": -171.095
+      },
+      "hurtFrames": [
+        16,
+        17,
+        19
+      ],
+      "resume": {
+        "pose": "walk",
+        "atlas": "WK2",
+        "frame": 0,
+        "phase": 0.049129702414373554,
+        "x": -174.09499999999994
+      },
+      "deceased": null,
+      "paintOrder": "flush → begin → save → draw"
+    }
+  ]
+}
