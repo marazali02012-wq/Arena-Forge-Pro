@@ -1,5 +1,7 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+- **2026-12-14 V328 Dot M59 genişlik + yön**: [`fe1d189a`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fe1d189a55708392be26bc0f2e0e032793146bc0) ayrı QA `eda6102c` → `d4fe58e5`. 24 kontrollü sapma düzeldi + 32 eş kontrol; aynı koridorda çizim geçmişi, kanca/çekme/hasar değişmedi. Tam ortak HTML, doğal maç, gerçek yeniden boyutlandırma ve C55 kanıtı yok.
+
 - **2026-12-14 V328 Dot M59 genişlik geçişi**: [`a00251b4`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a00251b4252c411f142cac51e7479d716e03f1c9) ayrı yerel QA `0df03858` → `eda6102c`; 24 sabit yükseklik/genişlik değişiminde yürüyüş geçmişi düzeldi, 48 ek sınır kontrolü. Genişlik değişimiyle aynı anda yön dönülürse eski sapma kalıyor; kanca/isabet ve dünya hareketi değişmedi. Ortak HTML, doğal maç ve C55 onayı yok.
 
 - **2026-12-14 Dot 6bce89 kaynak ayrımı**: [`6bce89a6`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6bce89a6bb572fa02095ac783d9d750cb4f8b51b) ortak hedef `1db49175`. Yayınlanan birleşim tarifi M05 temas/konum, M41, M44/M45, M53, M58 ve WebGL düzenlemelerini içeriyor; tekrar uygulama. M16'nın eski kalkan teması ayrı; M16 bırakılma pozu ve M47 çakışan şifa düzeltmesi bu tarifte yok, [ayrı Dot adayında](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/f75f6ccd0f9a7ac9aa4fd98a8f2d1df6e8d5ff40). 432 vaka kayıtlı test kapsamı; ortak özel HTML ve tam maç/C55 bağımsız doğrulanmadı. M35 etiketi önceki M34 isabet kodu ayrımını değiştirmiyor.
