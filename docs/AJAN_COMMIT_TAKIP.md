@@ -2392,3 +2392,17 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
   - duel recovery 12/12 VM; Chromium hakemle 12/12 (iki tam koşu).
   - Tam P0 çıkış 0.
 - Kararsız test (Duet'e): `recovery.test` 8 "üç düello + kuyrukta dördüncü çift", Chromium hakemde bu ortamda 7 tam koşunun 2'sinde düştü; VM hakemde 0/6, tek başına hep geçti. Geçen koşularda bekleme 6,4–8,4 sn (1,5 sn eşiğin çok üstünde): zaman eşiği değil, yük altında `until`/sonuç bekleme süresi olası. Üretim hakemi VM (`AFP_CLOCK=sim`). Kayıt için çıktı yakalanmadı. Canlı yok.
+
+
+### 14 Aralık 2026 · Claude f4cecb19 + 60141079 entegre, Doruk r2 hatası ve r3
+- [ad46ea66](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ad46ea66) `qa/rc15-final-2660675a-queue-receipt` birleşti:
+  - f4cecb19: geç gelen makbuz yeni maç ekranını boyamaz.
+  - dfac90dd/60141079: PostgreSQL günlüğü olmadan dereceli yerel 1v1 başlamaz.
+  - Testler: late-result 6/6, stage-journal-guard 15/15, queue 3/3, recovery 12/12 (VM), tam P0 çıkış 0 (c43d5682 ile P0'a eklendi).
+- [c8601a50](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c8601a50) **Dot r2 (3d27d339) kullanılmadı:** Chromium'da her kule maç sonu `ReferenceError: afpModeRewardModeV37858 is not defined` veriyor (grantProgression, kapanış içindeki yardımcıları göremiyor), maç bitmiyor. Statik denetimde görünmüyordu.
+- **r3 = r2 + `window.__AFPTowerAtomicV37858` köprüsü** (kapanış içinde). Chromium, tohum 51150:
+  - Galibiyet: kat 5→6, +260 kredi, +4 Kule Mührü; kayıt ve iki soğuk açılışta aynı.
+  - Mağlubiyet: kat aynı, yenilgi kaydı, 0 mühür.
+  - Maç sonu bütün kayıtlar başarısızken: kat, kredi ve mühür değişmedi, yarım kayıt yok, uyarı gösterildi.
+  - Dokuz mod 9/9, 0 hata, 0 dış istek. Test aracı: `qa/rc15/doruk-save.cjs`.
+- `yayin/rc1/build-327m.cjs`: stok 94a8747f → client.cjs → r3. Çıktı şimdilik 73091b95. **Dot onayı bekleniyor.** Nihai AAB, Duet'in recovery.test 8 kök neden commit'inden sonra derlenecek. Canlı yok.
