@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" role="img" aria-labelledby="title">
+<title id="title">M01 Kılıçlı Asker çizim hizalama rehberi</title>
+<rect width="800" height="470" fill="#101728"/><g font-family="sans-serif" fill="#e5ecfa"><text x="29" y="34" font-size="23">M01  •  Baş ve omuz kayıt kılavuzu</text><text x="29" y="58" font-size="13">Şema, oyun çizimi değil. Konturlar öneri; ankrajlar canlı rig kaynaklı.</text></g>
+<g id="side" transform="translate(30 80)"><rect width="355" height="305" rx="10" fill="#19243a"/><text x="16" y="25" font-family="sans-serif" fill="#e5ecfa" font-size="15">Yan profil</text><g transform="translate(49 43)">
+<path d="M0 226H256M123 0V245" stroke="#8292a9" stroke-dasharray="4 5"/><path d="M88 226L100 190 122 146 134 140 146 146 148 192 158 226 M104 104L90 130 80 152 148 196 M150 100L158 124 164 132" fill="none" stroke="#7186a8" stroke-width="1.4"/>
+<g id="side-far-shoulder"><path d="M146 91Q158 89 161 100L159 110 145 111Z" fill="#9ca5dc" fill-opacity=".34" stroke="#9ca5dc" stroke-width="1.5"/></g>
+<g id="side-torso-underlap"><path d="M124 93L138 93 153 100 147 133 134 148 117 135 105 110Z" fill="#65b5cf" fill-opacity=".34" stroke="#65b5cf" stroke-width="1.5"/></g>
+<g id="side-head"><path d="M130 49Q149 49 150 68L154 74 147 78Q143 94 130 94 109 91 110 72 108 55 130 49Z" fill="#6bc8a0" fill-opacity=".34" stroke="#6bc8a0" stroke-width="1.5"/></g>
+<g id="side-near-shoulder"><path d="M100 96Q113 93 120 104L114 114 99 117 94 107Z" fill="#dc9b82" fill-opacity=".34" stroke="#dc9b82" stroke-width="1.5"/></g>
+<path d="M122 68Q132 62 144 67L141 82Q132 87 122 81Z" fill="none" stroke="#e5ecfa" stroke-dasharray="2 2"/>
+<circle data-anchor="head" cx="130.0" cy="72.0" r="2.7" fill="#f3f6fc"/>
+<text x="135.0" y="68.0" fill="#e5ecfa" font-family="sans-serif" font-size="9">H</text>
+<circle data-anchor="neck" cx="130.0" cy="96.0" r="2.7" fill="#f3f6fc"/>
+<text x="135.0" y="92.0" fill="#e5ecfa" font-family="sans-serif" font-size="9">N</text>
+<circle data-anchor="pelvis" cx="134.0" cy="140.0" r="2.7" fill="#f3f6fc"/>
+<circle data-anchor="Lshoulder" cx="104.0" cy="104.0" r="2.7" fill="#f3f6fc"/>
+<text x="109.0" y="100.0" fill="#e5ecfa" font-family="sans-serif" font-size="9">SL</text>
+<circle data-anchor="Rshoulder" cx="150.0" cy="100.0" r="2.7" fill="#f3f6fc"/>
+<text x="155.0" y="96.0" fill="#e5ecfa" font-family="sans-serif" font-size="9">SR</text>
+<circle data-anchor="Lelbow" cx="90.0" cy="130.0" r="2.7" fill="#f3f6fc"/>
+<circle data-anchor="Relbow" cx="158.0" cy="124.0" r="2.7" fill="#f3f6fc"/>
+<circle data-anchor="swordGrip" cx="80.0" cy="152.0" r="2.7" fill="#f3f6fc"/>
+<text x="85.0" y="148.0" fill="#e5ecfa" font-family="sans-serif" font-size="9">G</text>
+<circle data-anchor="shieldGrip" cx="164.0" cy="132.0" r="2.7" fill="#f3f6fc"/>
+<text x="169.0" y="128.0" fill="#e5ecfa" font-family="sans-serif" font-size="9">K</text>
+<circle data-anchor="Lfoot" cx="88.0" cy="226.0" r="2.7" fill="#f3f6fc"/>
+<text x="93.0" y="222.0" fill="#e5ecfa" font-family="sans-serif" font-size="9">FL</text>
+<circle data-anchor="Rfoot" cx="158.0" cy="226.0" r="2.7" fill="#f3f6fc"/>
+<text x="163.0" y="222.0" fill="#e5ecfa" font-family="sans-serif" font-size="9">FR</text>
+<circle data-anchor="swordTip" cx="148" cy="196" r="2.7" fill="#f3f6fc"/>
+<text x="153" y="192" fill="#e5ecfa" font-family="sans-serif" font-size="9">U</text>
+<circle data-anchor="shieldCenter" cx="168" cy="132" r="2.7" fill="#f3f6fc"/>
+</g></g>
+<g id="three-quarter" transform="translate(415 80)"><rect width="355" height="305" rx="10" fill="#19243a"/><text x="16" y="25" font-family="sans-serif" fill="#e5ecfa" font-size="15">Üç çeyrek</text><g transform="translate(49 43)">
+<path d="M0 226H256M123 0V245" stroke="#8292a9" stroke-dasharray="4 5"/><path d="M88 226L100 190 122 146 134 140 146 146 148 192 158 226 M104 104L90 130 80 152 148 196 M150 100L158 124 164 132" fill="none" stroke="#7186a8" stroke-width="1.4"/>
+<g id="three-quarter-far-shoulder"><path d="M145 91Q157 88 166 102L163 112 145 114Z" fill="#9ca5dc" fill-opacity=".34" stroke="#9ca5dc" stroke-width="1.5"/></g>
+<g id="three-quarter-torso-underlap"><path d="M120 93L141 92 157 104 148 131 134 148 117 136 103 109Z" fill="#65b5cf" fill-opacity=".34" stroke="#65b5cf" stroke-width="1.5"/></g>
+<g id="three-quarter-head"><path d="M130 51Q145 50 152 64L150 77Q145 92 130 94 112 91 108 77 104 60 121 53Z" fill="#6bc8a0" fill-opacity=".34" stroke="#6bc8a0" stroke-width="1.5"/></g>
+<g id="three-quarter-near-shoulder"><path d="M95 97Q108 90 122 103L116 116 99 121 92 110Z" fill="#dc9b82" fill-opacity=".34" stroke="#dc9b82" stroke-width="1.5"/></g>
+<path d="M122 68Q132 62 144 67L141 82Q132 87 122 81Z" fill="none" stroke="#e5ecfa" stroke-dasharray="2 2"/>
+<circle data-anchor="head" cx="130.0" cy="72.0" r="2.7" fill="#f3f6fc"/>
+<text x="135.0" y="68.0" fill="#e5ecfa" font-family="sans-serif" font-size="9">H</text>
+<circle data-anchor="neck" cx="130.0" cy="96.0" r="2.7" fill="#f3f6fc"/>
+<text x="135.0" y="92.0" fill="#e5ecfa" font-family="sans-serif" font-size="9">N</text>
+<circle data-anchor="pelvis" cx="134.0" cy="140.0" r="2.7" fill="#f3f6fc"/>
+<circle data-anchor="Lshoulder" cx="104.0" cy="104.0" r="2.7" fill="#f3f6fc"/>
+<text x="109.0" y="100.0" fill="#e5ecfa" font-family="sans-serif" font-size="9">SL</text>
+<circle data-anchor="Rshoulder" cx="150.0" cy="100.0" r="2.7" fill="#f3f6fc"/>
+<text x="155.0" y="96.0" fill="#e5ecfa" font-family="sans-serif" font-size="9">SR</text>
+<circle data-anchor="Lelbow" cx="90.0" cy="130.0" r="2.7" fill="#f3f6fc"/>
+<circle data-anchor="Relbow" cx="158.0" cy="124.0" r="2.7" fill="#f3f6fc"/>
+<circle data-anchor="swordGrip" cx="80.0" cy="152.0" r="2.7" fill="#f3f6fc"/>
+<text x="85.0" y="148.0" fill="#e5ecfa" font-family="sans-serif" font-size="9">G</text>
+<circle data-anchor="shieldGrip" cx="164.0" cy="132.0" r="2.7" fill="#f3f6fc"/>
+<text x="169.0" y="128.0" fill="#e5ecfa" font-family="sans-serif" font-size="9">K</text>
+<circle data-anchor="Lfoot" cx="88.0" cy="226.0" r="2.7" fill="#f3f6fc"/>
+<text x="93.0" y="222.0" fill="#e5ecfa" font-family="sans-serif" font-size="9">FL</text>
+<circle data-anchor="Rfoot" cx="158.0" cy="226.0" r="2.7" fill="#f3f6fc"/>
+<text x="163.0" y="222.0" fill="#e5ecfa" font-family="sans-serif" font-size="9">FR</text>
+<circle data-anchor="swordTip" cx="148" cy="196" r="2.7" fill="#f3f6fc"/>
+<text x="153" y="192" fill="#e5ecfa" font-family="sans-serif" font-size="9">U</text>
+<circle data-anchor="shieldCenter" cx="168" cy="132" r="2.7" fill="#f3f6fc"/>
+</g></g>
+<circle cx="34" cy="405" r="5" fill="#9ca5dc"/><text x="45" y="410" fill="#dce5f7" font-family="sans-serif" font-size="13">Uzak omuz</text>
+<circle cx="200" cy="405" r="5" fill="#65b5cf"/><text x="211" y="410" fill="#dce5f7" font-family="sans-serif" font-size="13">Tam gövde altı</text>
+<circle cx="366" cy="405" r="5" fill="#6bc8a0"/><text x="377" y="410" fill="#dce5f7" font-family="sans-serif" font-size="13">Baş ve saç</text>
+<circle cx="532" cy="405" r="5" fill="#dc9b82"/><text x="543" y="410" fill="#dce5f7" font-family="sans-serif" font-size="13">Yakın omuz</text>
+<text x="29" y="439" fill="#aabbd3" font-family="sans-serif" font-size="12">H baş, N boyun, SL/SR rig omuzları, G kılıç tutuşu, K kalkan tutuşu, U kılıç ucu, FL/FR ayak</text></svg>

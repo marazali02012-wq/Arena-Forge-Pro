@@ -1,0 +1,9 @@
+# M07 Toprak Yarıcı — gerçek çizim giriş kapısı
+
+`python gate.py PAKET DOGRULANMIS-ONAY.json` · `python selftest.py` · Python + Pillow.
+
+Paketin kökünde `manifest.json` ve altı set bulunur: `idle`, `walk`, `attack`, `hurt`, `death`, `bulk`. Her sette `SET.body.png`, `SET.detail.png` ve bunların birebir RGBA birleşimi `SET.png` olur. İlk beş set 4×2, bulk 8×5; hücre 240×240. Faz tablosu sabit: normal 9 hazırlık +15 saldırı, özel WIND 24–29, CAST yok/gövde görünmez, REC 30–39. Doğru manifest alanları gate.py içindeki META; exact branch HTML kimliği reference.json içinde. 3× ölçeklenmiş referans 147 ve bulk zemin ekseni 189. Art geometrisi/soketleri kod entegrasyonunda ayrıca doğrulanır; çizim faz süreleri değiştirilmez.
+
+Bağımsız görsel denetçi gerçek masterı ve orijinal çizim ayrıntılarını görüp katman SHA-256 değerlerini **paket dışında** sabitler. Onay JSON alanları: `minion`, `sourceSHA`, `master`, `review: "original-native-poses-reviewed"`, `layers: {"idle.body.png":"sha256", ...}`. Gate katman hashlerini ve birebir alfa birleştirmesini kontrol eder. Piksel testinden sanatçı kimliği veya çizim özgünlüğü çıkarılamaz. Adayla birlikte gelen ya da incelenmemiş onay güvenilir sayılmaz. İnceleme ham 80 px rasterin yeniden örneklenmesini reddetmeli; yeni gerçek çizim detayları ve karakter devamlılığı açık olmalı.
+
+M07 kaynak: 359.182 bayt sıkıştırılmış WebP toplamı. Düzleştirilmiş setlerin tamamı bellekteyse teorik RGBA: 2.048.000 → 18.432.000 bayt (+16.384.000 bayt, +15,625 MiB). Artış 9×; tek bulk RGBA 1.024.000 → 9.216.000 bayt. Katman dosyaları yalnızca inceleme içindir; oyuna sadece düzleştirilmiş altı set aday olur. PNG dosya boyutları var olan aday üzerinden ölçülür. Basit sentetik çizimin sıkışması gerçek sanat bütçesini temsil etmez. WebView belleği, yükleme/takılma, renk, ayak temasının hareketi ve CAST gövde gizliliği testleri ayrı cihaz/oyun kapılarında bekler.
