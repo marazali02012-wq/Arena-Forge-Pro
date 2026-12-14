@@ -1,5 +1,9 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### V328 · Aday kapsamı ve kalan 25 minyon
+- [c146c6a0](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c146c6a098622fa68e7268ffecd81cded9d2b99b) · `development/v328-visual-performance` · QA planı, oyun yaması değil. 18 Dot + 11 eş çalışma (M14/M41 ortak) + 7 farklı atlas vakası = 34 farklı ID. [59 satırlık çizelge](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/c146c6a098622fa68e7268ffecd81cded9d2b99b/qa/v328-visual-performance/remaining-minions-0845/coverage.tsv) ve grup görevleri kaydedildi. 34 aday kapsamı, tam görsel kabul değildir. E762 özel kaynak burada açılmadı; c36/9ece ayrı. Android ve doğal maç kabulü açık.
+
+
 ### V328 · M16/M17 tuval geri yükleme
 - [4f098aec](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4f098aec4db1ee3eebbdd72567f35225578cc81b) · Grup 2 / Grup 4 · **TEST BEKLİYOR** (gerçek maç/Android). Dal `development/v328-visual-performance`, `m16m17-context-repaint/`. Tuval aynı anda ve aynı görünümde geri yüklenirse önceki yürüyüş karesi korunur. Gerçek yeniden boyutlandırma, hasar, ölüm, saldırı ve sonraki adım değişmedi.
 - 44 eşli kaynak testi (8 düzeldi, 36 aynı), 20 bağımsız kontrol. Kaynak `c36edf5c424f5d725bbbb9d0b0cd70abd5ac82e54243b3a0507c724a950ec890` → aday `9ece550909d808eb384f1a69159a5e9f3a4762a40163720a0f38e4257f88bab8`. Geri alma ve etkilenen motor sözdizimi doğrulandı. Özel dosya yayınlanmadı; Android veya Drive kanıtı yok.
