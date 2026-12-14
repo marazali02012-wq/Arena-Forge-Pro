@@ -1,0 +1,26 @@
+{
+  "M05": {
+    "base": "67026d92db0e830aa429f5429ed2447cb9c92f544894174f3d9290688d490b28",
+    "candidate": "2f0f7e3b1ae7320d263efeb696d38cc2d27658fa7e596f24aff62d6b4819e8e2",
+    "changes": [
+      {
+        "old": "  const ground=(f.card==='afn_ocak_dovucusu'&&name==='fx_302_forge'&&from===0&&to===15)||(f.card==='afn_sicrayan_kocbasi'&&name==='fx_302_ram')||(f.card==='af37_alev_muhafizi'&&name==='fx_fire_shield')||(f.card==='afn_kutup_kiricisi'&&name==='fx_302_ice')||(f.card==='af37_buz_sovalyesi'&&name==='fx_ice_slash'&&from===0&&to===2);",
+        "new": "  const ground=(f.card==='afn_alize_bicakli'&&name==='fx_ice_slash'&&from===3&&to===10)||(f.card==='afn_ocak_dovucusu'&&name==='fx_302_forge'&&from===0&&to===15)||(f.card==='afn_sicrayan_kocbasi'&&name==='fx_302_ram')||(f.card==='af37_alev_muhafizi'&&name==='fx_fire_shield')||(f.card==='afn_kutup_kiricisi'&&name==='fx_302_ice')||(f.card==='af37_buz_sovalyesi'&&name==='fx_ice_slash'&&from===0&&to===2);"
+      }
+    ]
+  },
+  "M53": {
+    "base": "67026d92db0e830aa429f5429ed2447cb9c92f544894174f3d9290688d490b28",
+    "candidate": "e9784abffe7499f85a6792aa27ffc302d9114aa4fee277695166542ac89a0187",
+    "changes": [
+      {
+        "old": "afM53Lines.set(u,{uid:u.uid,team:u.team,lane:u.lane,x0:u.x,x1:c.x,t0:elapsed,life:dur});",
+        "new": "afM53Lines.set(u,{uid:u.uid,team:u.team,lane:u.lane,x0:u.x,x1:c.x,t0:elapsed,life:dur,cast:c});"
+      },
+      {
+        "old": "const f=afM53Lines.get(v);\n  const p=f?(elapsed-f.t0)/f.life:-1;",
+        "new": "const f=afM53Lines.get(v);\n  const p=f&&(f.cast.done||v._af285C===f.cast)?(elapsed-f.t0)/f.life:-1;"
+      }
+    ]
+  }
+}
