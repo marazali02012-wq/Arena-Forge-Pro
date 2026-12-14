@@ -2,6 +2,10 @@
 # Local signing only. The trusted upload certificate must come from Play Console.
 set -euo pipefail
 umask 077
+# This QA tree has the newer late-result client, not the 7cd5ce8c bundle.
+# Replace this sentinel only after rebuilding and independently verifying the exact candidate.
+EXPECTED_AAB_SHA256=UNAPPROVED
+[[ "$EXPECTED_AAB_SHA256" =~ ^[0-9a-f]{64}$ ]] || { echo '327-M QA: final AAB hash not approved; signing blocked' >&2; exit 1; }
 root=$(cd "$(dirname "$0")/../.." && pwd)
 input=$(realpath "${1:?unsigned RC1.5 bundle required}")
 output=${2:?new signed bundle path required}
@@ -11,7 +15,14 @@ output=${2:?new signed bundle path required}
 dir=$(mktemp -d "$(dirname "$output")/.rc327.XXXXXXXX")
 trap 'rm -rf -- "$dir"' EXIT
 cp "$input" "$dir/input.aab"
-[[ $(sha256sum "$dir/input.aab"|cut -d' ' -f1) == 5959f781336551ae6c52371c8075a33b886902ae841a4b9c4c1ead2ae56e38a0 ]]
+[[ $(sha256sum "$dir/input.aab"|cut -d' ' -f1) == "$EXPECTED_AAB_SHA256" ]]
+# Exact managed client independently reproduced by Dot c78f9d7b from QA 60141079.
+python3 -I - "$dir/input.aab" <<'PY'
+import hashlib,sys,zipfile
+with zipfile.ZipFile(sys.argv[1]) as z:
+    if hashlib.sha256(z.read('base/assets/www/index.html')).hexdigest()!='bde23bbdc67d641790646c434cac67abfea3357e4966c1ead09f76eff2140d88':
+        raise SystemExit('bundle does not carry the 327-M client HTML')
+PY
 java -jar "$BUNDLETOOL" validate --bundle="$dir/input.aab" >/dev/null
 bash "$root/tools/sign-aab.sh" "$dir/input.aab" "$dir/signed.aab"
 java -jar "$BUNDLETOOL" validate --bundle="$dir/signed.aab" >/dev/null
