@@ -1,0 +1,28 @@
+{
+  "changes": [
+    {
+      "old": "  const m53Owner=f.card==='afn_kiragi_dokuyucusu'&&name==='fx_storm_bind'?afM53PostImpactOwners.get(f):null;",
+      "new": "  const m49Root=f.card===afM49Kind&&name==='fx_storm_bind'?afM49RootGlyphs.get(f):null;\n  if(m49Root?._afp177CaptiveBy)return;\n  const m53Owner=f.card==='afn_kiragi_dokuyucusu'&&name==='fx_storm_bind'?afM53PostImpactOwners.get(f):null;"
+    },
+    {
+      "old": "let afM49Roots=new WeakMap();",
+      "new": "let afM49Roots=new WeakMap();\nconst afM49RootGlyphs=new WeakMap();"
+    },
+    {
+      "old": "  if(!v||v.hp<=0)continue;\n  const z=afM49Roots.get(v);",
+      "new": "  if(!v||v.hp<=0||v._afp177CaptiveBy)continue;\n  const z=afM49Roots.get(v);"
+    },
+    {
+      "old": "afM49Roots.set(v,{end:v._af264RootUntil});af285LibEmit(u,'fx_storm_bind',v.x,v.lane,.62,3,11,1.5);",
+      "new": "afM49Roots.set(v,{end:v._af264RootUntil});const glyph=af285LibEmit(u,'fx_storm_bind',v.x,v.lane,.62,3,11,1.5);if(glyph)afM49RootGlyphs.set(glyph,v);"
+    }
+  ],
+  "base": "b3194a830b75adcec63711c798ef180892caf83aa3f2db382384efd8ed0b0245",
+  "sha": "4bc674eca11ec4394183651c1220314c3c006a4b3f4faa935b8ef7d4ab24a430",
+  "rollback": "b3194a830b75adcec63711c798ef180892caf83aa3f2db382384efd8ed0b0245",
+  "delta": 234,
+  "rows": 192,
+  "fixed": 96,
+  "neg": 96,
+  "scope": "Actual first/second hop scheduler, root acceptance, actual M58 capture/release, exact local root/atlas/chain renderers, payload parity. Mock Canvas, damage receipts, and battle clock; no natural match or physical Android."
+}

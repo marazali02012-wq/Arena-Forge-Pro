@@ -1,0 +1,5 @@
+# M49 capture root visual and M16 private composition
+
+M49's valid second chain contact can attach local root crystals and a root atlas to a victim. Hide only that live body-owned rendering while M58 has the target; the committed chain endpoint, living status, damage, wire data and ownerless playback remain. Early release resumes a still-active marker; expiry stays expired.
+
+From exact private b319 source on stdin, `node m49-check.cjs --recipe` runs 192 paired source tests (96 corrections, 96 unchanged, real scheduler/capture code with controlled Canvas, clocks and damage fixtures). `node compose.cjs` uses five disjoint M16/M49 anchors, checks each exact individual SHA, validates affected inline JS and verifies byte-exact inverse. Combined SHA `81492cfdffa306aba6ca7104e4d56e3139aafcac7ef5dcdaac10214c6217161c`, 121586952 bytes. `--emit` materializes private bytes only. Individual runtime tests were on the shared b319 input, not a full new combined match. No private assets/HTML, Android, common candidate or live release.
