@@ -1,0 +1,22 @@
+{
+  "M17": {
+    "base": "428a859faf92c3f42215a08f39f65d92d642e643381e201e518c2542981aa171",
+    "candidate": "0a8ff2d26f96381e01d48f08cd58473e4c75c731fc37e6ddf46a38aea9c5b4f7",
+    "old": "  {const af327d=af327Incoming(u,target,damage,'hit');if(af327d<0)return;damage=af327d>0?Math.max(1,Math.round(af327d)):0;}",
+    "new": "  {const a14Absorb=u.heroType==='af37_iskelet_kalkanli'?(target.absorb||0):0;const af327d=af327Incoming(u,target,damage,'hit');if(af327d<0)return;damage=af327d>0?Math.max(1,Math.round(af327d)):0;if(!damage&&a14Absorb>0&&a14Absorb>(target.absorb||0))u._afA14ContactAt=elapsed;}"
+  },
+  "M47": {
+    "base": "428a859faf92c3f42215a08f39f65d92d642e643381e201e518c2542981aa171",
+    "candidate": "42ec304553bb85c3a4b7f704eba4f721bbe10c6d234b0c08bce2034242d5382b",
+    "changes": [
+      {
+        "old": "afM47VineSproutOwners.set(f,c);",
+        "new": "afM47VineSproutOwners.set(f,{caster:u,cast:c});"
+      },
+      {
+        "old": "  const c=afM47VineSproutOwners.get(f),u=c?.t;",
+        "new": "  const owner=afM47VineSproutOwners.get(f),c=owner?.cast,u=c?.t;\n  if(owner&&(!(owner.caster.hp>0)||owner.caster._af285C!==c||!units.includes(owner.caster)))return;"
+      }
+    ]
+  }
+}

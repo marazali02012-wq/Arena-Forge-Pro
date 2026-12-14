@@ -1,0 +1,10 @@
+{
+  "base": "428a859faf92c3f42215a08f39f65d92d642e643381e201e518c2542981aa171",
+  "sha": "42ec304553bb85c3a4b7f704eba4f721bbe10c6d234b0c08bce2034242d5382b",
+  "rollback": "428a859faf92c3f42215a08f39f65d92d642e643381e201e518c2542981aa171",
+  "bytes": 134,
+  "rows": 168,
+  "fixed": 120,
+  "neg": 48,
+  "scope": "Actual scheduler, local cue renderer/dispatcher and mirrored payload. Mock Canvas, scripted geometry/clocks, stub heal receipt; no phone/full match. Only local stale preparations suppressed."
+}

@@ -1,0 +1,8 @@
+# V328: M17 contact on absorb and M47 local cancel cue
+
+Two independently reversible rendering deltas on private Dot input `428a859f…`, not an edit of the newer peer common source `4f9539d0…`. Full pins and three nonoverlapping anchors are in edits.json and compose-result.json. Combined SHA-256 `b2048745f36e5df8e530c2808119644cd3c43a60a16c96a333212013daa6f821` (121585838 bytes); reverse reproduces the exact input. Affected inline script parses before and after.
+
+- M17: a legal melee hit entirely absorbed by a shield kept target HP unchanged, so A14 dropped from wind-up straight to idle. The accepted zero-remaining-damage path now records contact only when positive absorb was actually spent. 144 paired source fixtures, 36 real full/exact/fractional absorbs restore contact and recovery, 108 controls unchanged. HP, absorb, damage text and statistics agree.
+- M47: local sprout kept painting after its cast was invalid, even with an unrelated valid cast in the same arena. Its existing local owner record additionally records the caster; paint requires the original live current cast. 168 paired scheduler/renderer fixtures, 120 stale cues removed and 48 unchanged controls; healing, events, wire JSON and ownerless receiver rendering agree. This is specifically a local correction, not a remote expiry change.
+
+Reproduce: feed exact private Dot HTML on stdin to `node m17-check.cjs`, `node m47-check.cjs` and `node compose.cjs`. Add `--emit` only to the composer to produce the private candidate. Fixtures exercise extracted production JavaScript with mock Canvas/host/health adapters, not an unassisted match or Android. No assets, private HTML, package, release, live or Play changes.
