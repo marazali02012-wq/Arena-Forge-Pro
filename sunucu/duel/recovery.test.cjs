@@ -302,8 +302,8 @@ test('concurrent 1v1: three duels run together, the fourth pair waits past the q
  console.log('[concurrent]',{matches:[...ids,lateId].length,waitedMs:late[0].foundAt-waitedFrom,capacityWaits:late.map(p=>p.capacityWaits),maxRss:mem(s.pid)});
 });
 
-test('server restart with two duels journaled: both are replayed and each is settled exactly once',{timeout:240000},async t=>{
- const dir=stageServer(t),users=await accounts(4),before=settlements;
+test('server restart with two duels journaled: both are replayed and each is settled exactly once; a new pair waits for a restored slot',{timeout:240000},async t=>{
+ const dir=stageServer(t),users=await accounts(6),before=settlements;
  let s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres',AFP_DUEL_MAX:'2'}),killed=false;
  const ps=[];
  for(let i=0;i<4;i++)ps.push(await queueOne(s.port,users[i],i===3?{onState:m=>{if(!killed&&m.revision>=40){killed=true;s.kill('SIGKILL')}}}:{}));
@@ -312,15 +312,22 @@ test('server restart with two duels journaled: both are replayed and each is set
  assert.equal(rows.length,2);
  assert.equal(settlements,before);
  s=await boot(t,dir,{AFP_DUEL_JOURNAL:'postgres',AFP_DUEL_MAX:'2'});
+ // Both slots are held by restored duels: a new pair is queued, not dropped, and starts when one of them settles.
+ const fresh=[await queueOne(s.port,users[4]),await queueOne(s.port,users[5])];
+ assert(fresh.every(p=>p.waiting&&!p.found.length&&!p.errors.length));
  // One pair returns, the other is finished by bots.
  const first=rows.find(r=>r.room===ps[0].found[0].matchId).room;
  const back=[player(s.port,users[0],{rejoin:first}),player(s.port,users[1],{rejoin:first})];
  const [ra,rb]=await Promise.all(back.map(p=>p.result));
  assert(ra&&rb);assert.deepEqual(ra.result,rb.result);
+ const fr=await Promise.all(fresh.map(p=>p.result));
+ assert(fr.every(Boolean)&&fresh.every(p=>p.errors.length===0&&p.found.length===1),'the queued pair plays after a restored duel ends');
+ assert.equal(fresh[0].found[0].matchId,fresh[1].found[0].matchId);
+ assert(!rows.some(r=>r.room===fresh[0].found[0].matchId));
  await until(async()=>(await running()).length===0,120000);
- assert.equal(settlements-before,2);
+ assert.equal(settlements-before,3);
  for(const r of rows)assert.equal((await q('select count(*)::int n from afp_mode_matches where server_room_id=$1',[r.room])).rows[0].n,1);
- console.log('[restart-two]',{rooms:rows.map(r=>r.seq),rssMiB:mem(s.pid)});
+ console.log('[restart-two]',{rooms:rows.map(r=>r.seq),queuedPair:fresh[0].found[0].matchId,rssMiB:mem(s.pid)});
 });
 
 test('journal: an account can be in one running duel only, and the table holds 64 rows at most',async t=>{
