@@ -1,0 +1,11 @@
+# V328 private consolidated renderer rehearsal
+
+The 11 source fixes below now share one reversible **private QA candidate**, not an installed game, a physical phone acceptance, online acceptance, or a release. No proprietary HTML/atlas output is stored here.
+
+`python3 assemble.py PRIVATE_R4 PRIVATE_SIX_FIX PRIVATE_M42_M51_INTERMEDIATE PRIVATE_M41_M56_PAIR CACHED_M36_PATCH NEW_PRIVATE_OUTPUT`
+
+- R4 c4170a64…; six-fix 3f113fd7… (M04, M25, M47, M49, M55, M57); M42/M51 pinned intermediate 06f223c8… from shared-lib-0744 (assembler also applies exact local concealment guard); M41/M56 pair a9e6c065… from lane-tempo-0741; M36 patch from contact-muzzle-0739, standalone 326912c0….
+- Master SHA-256 `f9304ffda349797e7e4f3d14b6b972f0ec4e399e1de7431eb626af7f4cd6ca05` (121,579,308 bytes); pre-M36 `57e0200182ce7dd74a07cb044e44d7147f7576d50e272650a07ae519ece7a15a`. Rollback: use the immutable input(s); assembler asserts exact inverse of the intermediate to the six-fix digest before adding M36. Colliding M41/M57 body assignment explicitly ordered; M25's forge position condition preserved.
+- Exact master three affected full inline scripts parsed. Replayed controlled 18+48+360+144+24+108+156+84+108+84+528+264 = **1,926** cases (including overlapping regression suites, not unique matches). M04 frame trace still exact. The 264 cases assert master AFP298 emitter/draw sections are exact byte matches of independently composed trio and exercise them. M36's three renderer regions are separately validated nonoverlapping with the six-fix base; performance is not claimed from this rehearsal.
+- Replay helpers in this directory take the input pin and private master; M42 also needs the canonical 59-entry motion-order file. M55/M56/M51 extract procedures and M57 network/source fixtures in prior QA directories. None of these emulate a full match.
+- Held for next revision: M05/M09 pair, M14/M15 + shared lib position, M23 saturating queue case, M50/M54 overlap independently passed their respective small compositions but not included in this master. No dead/legacy M19/M30, A05 rejected crop, broad WK2/cache or old M36 live-pose edits. M41 corrects a **local** paint only; sender's stored/mirrored wrong-lane packet not corrected. Remote M51 concealment is not guaranteed. No quote of active users, no performance/FPS improvement claim.
