@@ -1,5 +1,12 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · V328 Ajan 2 · M19 Buz Muhafızı kabul adayı
+
+- Dal `development/v328-minions-M11-M20`, taban R4 `c4170a64…` (kaynak `f468af08`). Özel HTML ve atlas depoya konmadı; yama betiği `qa/v328-m11-m20/m19_blade_layer.py` girdiyi ve çıktıyı (`81c17458…`) hash ile sabitler.
+- M11–M20 R4 denetimi ve puanları `qa/v328-m11-m20/README.md` içinde (M19 3,5; M12 ve M14 5; M13 ve M18 6).
+- M19: kılıç sert ayrı katmana alındı, saldırı anahtarları `thrust`. Puan 3,5 → 9. Başsız Chromium'da gerçek bot savaşı 800×360 ve 740×360; izole çizim RNG'si ile durum/x/can/olay/ölüm kayıtları birebir aynı, hata 0. Kanıt `/mnt/project-files/v328/evidence/M11-M20/M19/`.
+- Ana, canlı, Play ve APK/AAB değişmedi. Entegrasyon dalına birleştirme entegrasyon ajanında.
+
 ### 13 Aralık 2026 · Claude (Duet) · RC1.5 tarayıcısız hakem · yayın kararı HAZIR DEĞİL
 
 - Dal `duet/rc15-development`, taban Astra [`4d5e0f0d`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4d5e0f0d). Önceki deneme [`dc92ce49`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/dc92ce498b27a34591404ffe33420d056f85ff5f), çalışan hakem [`c92eb759`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c92eb759ffad4ca12c99b92c988ed71e2bdcb9a2) (`sunucu/headless`).
