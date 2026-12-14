@@ -1,0 +1,7 @@
+{
+  "recipe_sha256": "7b1f363f7c2217686ca67616ac7c86490baeedbb9fa7974352219aa9edc1a2f0",
+  "old_anchor_sha256": "de4021b7e6747ded7164b869d0cb8e87e64a95377a8d929dc016fc57d65b7509",
+  "delta": 10,
+  "recipe_synthetic_tests": 5,
+  "actual_private_application": false
+}
