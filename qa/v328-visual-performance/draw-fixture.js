@@ -31,7 +31,13 @@ window.__v328RenderFixture=async function(count,seconds){
       next=requestAnimationFrame(step);
     };next=requestAnimationFrame(step);
    });
-   return {count,seconds,frame,draws,long,heap,wall_ms:performance.now()-start,templates:source.length,
+   // Capture before finally restores original actors; outside timed measurement.
+   const wall_ms=performance.now()-start;
+   const canvas=document.querySelector('#game');
+   if(units!==drawFixture||units.length!==count||!canvas||typeof canvas.toDataURL!=='function')throw Error('fixture evidence unavailable');
+   const canvasPng=canvas.toDataURL('image/png');
+   if(!canvasPng.startsWith('data:image/png;base64,'))throw Error('fixture canvas capture failed');
+   return {count,seconds,frame,draws,long,heap,wall_ms,templates:source.length,canvasPng,canvasWidth:canvas.width,canvasHeight:canvas.height,
       renderMode:typeof af321Mode==='undefined'?null:af321Mode,drawErrors:window.__afDrawErrors??0,
       sections:window.__v328SectionTotals??null,
       renderer:document.querySelector('#game')?.width??0,tickErrors:window.__arenaForgeTickErrors??0};
