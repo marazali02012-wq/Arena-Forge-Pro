@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### V328 · 14 Aralık · Escape tuş tekrarı
+- [d78fb33d](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d78fb33d50919ce35cb7f836627a3d6afa73b67a) · Grup 3 / Grup 4 · **TEST BEKLİYOR** (Android). Çevrimdışı duraklatma tekrarları yoksayılır; taze basış, çevrim içi ret ve Yankı beklemesi korunur. 20 eşli + 12 bağımsız kaynak kontrolü.
+- [ea4e6890](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ea4e6890b1bd62d54434c213c79da09289f58093) beş yamanın gerçek byte akışı ve tersini doğruladı; d2ab9810 adayı 32 birleşik kaynak örneğini geçti. Escape dahil hesaplanan birleşik `ed181d48b622c556b060eeb63264a99f38f60bbfd367d4c9868c0b12e3e48a77`, henüz APK veya gerçek telefon kabulü değil.
+
+
 ### V328 · 14 Aralık · İndirimli kart ve hedef uyarısı
 - [7f4ad75e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/7f4ad75e1dffd02856bdf0cb26e727b9508bf4cf) · Grup 1, 3 ve 4 · **TEST BEKLİYOR** (Android). Dal `development/v328-visual-performance`, dosyalar `qa/v328-visual-performance/discount-and-target-hint/`.
 - Enter/A seçiminde 48 eşli + 24 bağımsız kaynak kontrolü; gerçek komut maliyeti değişmedi. Gölge Dikilitaşı uyarısı 12 hedefli + 48 değişmeyen uyarı testi. Gerçek maç/FPS/telefon testi yok.
