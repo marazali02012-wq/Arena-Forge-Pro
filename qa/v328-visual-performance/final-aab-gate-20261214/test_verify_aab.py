@@ -9,10 +9,12 @@ import zipfile
 
 import verify_aab as gate
 
-PAYLOAD = b"<p>fixture</p>"
+PAYLOAD = (b'<meta name="afp-build" content="v3.60.327"><title>Arena Forge Pro v3.60.327</title>'
+           b'<p>fixture</p>')
+STAGED = PAYLOAD.replace(b'3.60.327', b'3.60.328')
 XML = b'''<manifest xmlns:android="http://schemas.android.com/apk/res/android"
 package="com.arenaforgepro.game" android:versionCode="328" android:versionName="3.60.328">
-<uses-sdk android:minSdkVersion="24" android:targetSdkVersion="36"/></manifest>'''
+<uses-sdk android:minSdkVersion="24" android:targetSdkVersion="36"/><application/></manifest>'''
 
 class GateTests(unittest.TestCase):
     def setUp(self):
@@ -21,7 +23,7 @@ class GateTests(unittest.TestCase):
         self.file = Path(td.name) / "sample.aab"
         self.jar = Path(td.name) / "bundletool.jar"
 
-    def make(self, *, omit=None, added=(), html=PAYLOAD):
+    def make(self, *, omit=None, added=(), html=STAGED):
         with warnings.catch_warnings(), zipfile.ZipFile(self.file, "w") as z:
             warnings.simplefilter("ignore", UserWarning)
             for n in gate.REQUIRED - {omit}:
@@ -37,15 +39,15 @@ class GateTests(unittest.TestCase):
 
     def test_exact_fixture(self):
         self.make()
-        self.assertEqual(self.check()["htmlSha256"], sha256(PAYLOAD).hexdigest())
+        self.assertEqual(self.check()["htmlSha256"], sha256(STAGED).hexdigest())
 
     def test_reject_equal_size_stale_game(self):
         self.make(html=PAYLOAD.replace(b"fixture", b"another"))
-        with self.assertRaisesRegex(ValueError, "SHA-256"):
+        with self.assertRaisesRegex(ValueError, "meta/title|SHA-256"):
             self.check()
 
     def test_reject_wrong_size(self):
-        self.make(html=PAYLOAD + b"!")
+        self.make(html=PAYLOAD + b"!" * 17)
         with self.assertRaisesRegex(ValueError, "size"):
             self.check()
 
@@ -80,6 +82,37 @@ class GateTests(unittest.TestCase):
             with self.subTest(x=x):
                 with self.assertRaises(ValueError):
                     self.check(XML.replace(x, y))
+
+    def test_version_staging_reversal(self):
+        staged = PAYLOAD.replace(b'3.60.327', b'3.60.328')
+        self.make(html=staged)
+        r = self.check()
+        self.assertEqual(r["htmlMode"], "staged-version-only")
+        self.assertEqual(r["htmlSha256"], sha256(staged).hexdigest())
+
+    def test_reject_unstaged_html(self):
+        self.make(html=PAYLOAD)
+        with self.assertRaisesRegex(ValueError, "meta/title"):
+            self.check()
+
+    def test_reject_wrong_staging_title(self):
+        self.make(html=PAYLOAD.replace(b'3.60.327', b'3.60.329'))
+        with self.assertRaisesRegex(ValueError, "meta/title"):
+            self.check()
+
+    def test_reject_changed_game_with_correct_staging(self):
+        self.make(html=PAYLOAD.replace(b'3.60.327', b'3.60.328').replace(b'fixture', b'another'))
+        with self.assertRaisesRegex(ValueError, "SHA-256"):
+            self.check()
+
+    def test_reject_major_and_debug_manifests(self):
+        self.make()
+        for xml, message in [
+            (XML.replace(b'android:versionCode=', b'android:versionCodeMajor="1" android:versionCode='), "versionCodeMajor"),
+            (XML.replace(b'<application/>', b'<application android:debuggable="true"/>'), "debuggable"),
+        ]:
+            with self.assertRaisesRegex(ValueError, message):
+                self.check(xml)
 
     def test_bundletool_failure_does_not_decode_manifest(self):
         with patch.object(subprocess, "run", side_effect=subprocess.CalledProcessError(1, "java")) as run:
