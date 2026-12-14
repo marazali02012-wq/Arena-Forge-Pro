@@ -13,7 +13,10 @@ function stage(src,dest){
    s=s.replace(anchor,()=>code);
  }
  before('async function handleMessage(ws, message) {',`
-const nativeDuel=process.env.AFP_DUEL_HTML||process.env.AFP_DUEL_PACK?require('./duel/host.cjs').factory(process.env,adminClient):null;
+// Ranked native Arena requires durable PostgreSQL settlement outside isolated QA.
+const nativeConfigured=Boolean(process.env.AFP_DUEL_HTML||process.env.AFP_DUEL_PACK);
+if(nativeConfigured&&process.env.AFP_LOCAL_QA!=='1'&&process.env.AFP_DUEL_JOURNAL!=='postgres')throw Error('native_duel_postgres_required');
+const nativeDuel=nativeConfigured?require('./duel/host.cjs').factory(process.env,adminClient):null;
 // Full 1v1 capacity keeps players in the ordinary queue (queue_waiting, same 60 s expiry); a freed slot pairs
 // the longest-waiting compatible players. A match is never started past AFP_DUEL_MAX, and nobody is dropped for it.
 function drainNativeDuels(){
