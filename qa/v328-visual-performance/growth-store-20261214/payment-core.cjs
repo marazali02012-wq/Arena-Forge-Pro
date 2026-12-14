@@ -15,8 +15,8 @@ const fail=code=>{throw new Error(code)};
 function sku(id){if(typeof id!=='string'||!Object.hasOwn(PACKS,id))fail('unknown_product');return PACKS[id];}
 function createVerifier({store,play,enabled=false,allowTest=false}){
  function guard(uid){if(!enabled)fail('sales_disabled');if(typeof uid!=='string'||!uid.length||uid.length>128)fail('authentication_required');}
- function prepare(uid,id,target){guard(uid);const p=sku(id);if(p.pass?target!=null:typeof target!=='string'||!target.match(/^[a-z][a-z0-9_]{0,79}$/))fail('invalid_target');
-  const intent=randomBytes(32).toString('hex');store.prepare({intent,uid,id,target:target??null,pack:p});return {intent,accountId:accountIdFor(uid)};
+ async function prepare(uid,id,target){guard(uid);const p=sku(id);if(p.pass?target!=null:typeof target!=='string'||!target.match(/^[a-z][a-z0-9_]{0,79}$/))fail('invalid_target');
+  const intent=randomBytes(32).toString('hex');await store.prepare({intent,uid,id,target:target??null,pack:p});return {intent,accountId:accountIdFor(uid)};
  }
  async function verify(uid,id,token){guard(uid);const pack=sku(id);if(typeof token!=='string'||!(/^[A-Za-z0-9._\-:=+\/]{12,4096}$/).test(token))fail('invalid_token');
   const digest=hash(token);const p=await play.getProduct(id,token); // Adapter MUST query pinned app package and SKU.
@@ -27,17 +27,17 @@ function createVerifier({store,play,enabled=false,allowTest=false}){
   if(p.quantity!==undefined&&p.quantity!==1)fail('quantity_unsupported');
   const intent=p.obfuscatedExternalProfileId;
   if(typeof intent!=='string'||!(/^[0-9a-f]{64}$/).test(intent))fail('intent_missing');
-  const bound=store.readIntent(intent);if(!bound||bound.uid!==uid||bound.id!==id)fail('intent_mismatch');
+  const bound=await store.readIntent(intent);if(!bound||bound.uid!==uid||bound.id!==id)fail('intent_mismatch');
   if(p.purchaseState===2)return {status:'PENDING'};
   if(p.purchaseState!==0)fail('purchase_not_completed');
   if(p.consumptionState!==0&&p.consumptionState!==1)fail('unknown_consumption_state');
   // A previously consumed token without a local receipt is not safe to re-grant.
-  const receipt=store.commitVerified({digest,intent,uid,id,pack,consumed:p.consumptionState===1});
+  const receipt=await store.commitVerified({digest,intent,uid,id,pack,consumed:p.consumptionState===1});
   if(receipt.finalized)return {status:'DELIVERED',duplicate:true,revision:receipt.revision};
   // Commit must precede consume; failed consume does not undo or repeat the grant.
   let ok=p.consumptionState===1;
   if(!ok){try{ok=(await play.consume(id,token))===true;}catch(_){ok=false;}}
-  if(ok)store.finalize({digest,uid,id});
+  if(ok)await store.finalize({digest,uid,id});
   return {status:ok?'DELIVERED':'DELIVERED_FINALIZE_PENDING',duplicate:receipt.duplicate,revision:receipt.revision};
  }
  return {prepare,verify};
