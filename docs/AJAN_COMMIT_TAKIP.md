@@ -1,5 +1,7 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+- **2026-12-14 Dot bağımsız sınıflandırma 076ddb04**: [`076ddb04`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/076ddb04def21510c6e4c95a68d3a853e21eda4c) yalnız iki kaynak yaması tarifi. M32 esir işaretini yalnız çizimde gizler. “M35” etiketli ikinci hedef, `af285Pierce` ve .28s/3/.45 işaretindeki **M34 Mühendis Nişancı**; M35 Savaş Mühendisi değişmedi. M34 için dolu 20/40 efekt kuyruğunda ve 24 ağ sınırında geçerli/eski isabetin davranışını doğrula. Özel taban `b6a2d0da`, çıktı ve doğal maç/Android kabulü bu kayıtta yok.
+
 - **2026-12-14 V328 Dot M44/M45**: [`6049bfae`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6049bfaebe17a97700be6ef77947e9b05024b83d) yutulmuş ruhun hatalı kaybolma parlaması yalnız çizimde gizleniyor. 720 kontrollü kaynak vakası + 96 aynı kare ölüm kontrolü; efekt kuyruğu ve ağ aynı. Ayrı aday `6b0f20f8`, geri dönüş `4b17d15e`. Kuyruktan silen eski aday reddedildi. Ortak aday, gerçek maç ve fiziksel Android testi bekliyor.
 
 - **2026-12-14 V328 Dot M05/M53**: [`d6b67b6f`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d6b67b6ffa5d5c0172a23ad62f059f06e87f20ba) M05 kesik izi gerçek isabet konumuna sabitlendi, M53 iptal edilen saldırı izi kaldırıldı ve gerçekleşmiş efekt süresi korundu. 144 + 96 ayrı kontrollü kaynak vakası; birleşik aday `4b17d15e`, geri dönüş `67026d92`. Ortak aday, doğal maç, C55 ve AAB doğrulanmadı. M42 çevrimiçi görsel fark nedeniyle beklemede.
