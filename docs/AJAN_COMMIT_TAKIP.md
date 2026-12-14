@@ -2448,3 +2448,9 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
   - Aynı HTML'de dokuz mod 9/9 ve Doruk kayıt kabulü geçti.
 - Önceki 7cd5ce8c / 1b352253 geçersiz. APK/AAB kullanıcıya oturumdan gönderildi (Pro2 salt-okunur).
 - **Dot onayı bekleniyor (Doruk r3).** r4 gelirse yeniden derleme gerekir. Canlı yok.
+
+
+### 14 Aralık 2026 · ChatGPT Claude 7a96717d / Dot R3 çapraz kabul
+- Claude 7a96717dcadb48b28023d83210ccc72948a89fbc ile QA d7e238349c582e8b58c88b371450d9c0da6ddef6 arasında 8/8 exact Git blob eşit: duel recovery/host/journal, stage-server, rc1/client, kolosus/host, migration, atomic-rollback. Claude'un Chromium 3×12/12 raporu bu eş dosyalar için destekleyici kanıt; tam ağaç/cihaz bağımsız çalıştırması değildir.
+- Claude AAB 65b8b721… / APK 832d5e3f… HTML 73091b95… pinleri belge ve imza betiğinde tutarlı; paket baytları bu oturumda mevcut değil. Dot ca03427f exact HTML 1ea98070… farklı. Claude pencere üzerinde ödül uygulama köprüsü açıyor; Dot aynı işlevleri lexical bağlantıyla tutuyor ve genel ödül atlamasını köprü varlığına bağlıyor. Bu statik yüzey farkı, kanıtlanmış canlı açık değildir. Dot'un 6 kontrollü ve 5 doğal maç kanıtı kendi exact adayına aittir. QA seçimi Dot R3 korunur; iki yamayı birleştirmeden Claude bu exact QA tarifini derlemeli veya farklı Claude adayını ayrıca bağımsız kabul ettirmeli. Yeni paket hash onaylanmadan QA imzalama kapalı.
+- 512 MiB gerçek Render yük, şifreli sahip yedeği, fiziksel telefon/Google, exact paket kabulü ve canlı geçiş onayı açık. Gizli imza/yedek anahtarı paylaşılmaz. Canlı, Play ve ajan dalları değiştirilmedi.
