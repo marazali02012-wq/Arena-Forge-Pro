@@ -1,0 +1,11 @@
+{
+  "base": "154b0550d24ffc2ffe0b4aa7b02022aaeb5fe2649e276db8a990d24240d318cf",
+  "candidate": "b3194a830b75adcec63711c798ef180892caf83aa3f2db382384efd8ed0b0245",
+  "bytes": 121586565,
+  "delta": 517,
+  "rollback": "154b0550d24ffc2ffe0b4aa7b02022aaeb5fe2649e276db8a990d24240d318cf",
+  "syntax": [
+    1,
+    1
+  ]
+}

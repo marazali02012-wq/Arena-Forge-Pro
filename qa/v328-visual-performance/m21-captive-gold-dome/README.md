@@ -1,0 +1,7 @@
+# M21 captive gold dome and adjacent opacity
+
+The M21 grant's gold dome remains visible after a valid M58 capture; even the shield-break tile paints on the hidden actor and its overlap dims a neighboring visible dome. Track only authored M21 local grants, keep original timers, suppress a current captive M21 draw and do not count it in the opacity budget. Other nearby units, stronger replacement, ownerless replica, release, HP, shield and expiry are unchanged.
+
+Start with exact private Dot source 154b pin in hash.json. With `@napi-rs/canvas` already available, run `node check.cjs < PRIVATE_154B.html > red.json`, `node check.cjs --green < PRIVATE_154B.html > green.json`, then `node compare.cjs` from this directory. The green fixture applies source changes internally; do not feed it the materialized candidate. Use `node verify.cjs < PRIVATE_154B.html` for candidate SHA, syntax and exact inverse. `--emit` outputs private HTML only.
+
+60 paired source/Skia cases: 24 active or breaking captive draws removed, with the surviving neighbor pixel-identical to the no-hidden-draw reference; 36 controls unchanged. Local-only. No real full match, Android or common private source acceptance. No private files or assets attached.

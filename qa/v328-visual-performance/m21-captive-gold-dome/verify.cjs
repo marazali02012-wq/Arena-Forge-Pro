@@ -1,0 +1,7 @@
+const f=require('fs'),a=require('assert/strict'),vm=require('vm'),h=x=>require('crypto').createHash('sha256').update(x).digest('hex'),d=require('./edit.cjs');
+const stock=f.readFileSync(0),base=h(stock);a.equal(base,'154b0550d24ffc2ffe0b4aa7b02022aaeb5fe2649e276db8a990d24240d318cf');
+function replace(b,recipe){const rows=recipe.map(x=>{const from=Buffer.from(x.old),i=b.indexOf(from);a(i>=0&&i===b.lastIndexOf(from),x.old);return {i,from,to:Buffer.from(x.new)};}).sort((x,y)=>x.i-y.i);
+ let cursor=0;const chunks=[];for(const r of rows){a(r.i>=cursor);chunks.push(b.subarray(cursor,r.i),r.to);cursor=r.i+r.from.length;}return [Buffer.concat([...chunks,b.subarray(cursor)]),rows.map(x=>x.i)];}
+const [patched,offsets]=replace(stock,d);a(replace(patched,d.map(x=>({new:x.old,old:x.new})))[0].equals(stock));
+const s0=new Set(),s1=new Set();let delta=0;for(let i=0;i<offsets.length;i++){for(const [b,p,seen] of [[stock,offsets[i],s0],[patched,offsets[i]+delta,s1]]){const l=b.lastIndexOf('\n<script',p),r=b.indexOf('\n</script>',p);a(l>0&&r>p&&b.lastIndexOf('\n</script>',p)<l);if(!seen.has(l)){new vm.Script(b.subarray(b.indexOf('>',l)+1,r).toString());seen.add(l);}}const q=d.map(x=>[stock.indexOf(x.old),x]).find(x=>x[0]===offsets[i])[1];delta+=Buffer.byteLength(q.new)-Buffer.byteLength(q.old);}
+if(process.argv.includes('--emit'))process.stdout.write(patched);else console.log(JSON.stringify({base,candidate:h(patched),bytes:patched.length,delta,rollback:base,syntax:[s0.size,s1.size]},null,2));
