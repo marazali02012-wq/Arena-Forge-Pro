@@ -1,0 +1,65 @@
+{
+  "html": "c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743",
+  "snippets": "98fcf16f484d54b15e55766895ecbeae86a6d7aac48be658d5f70905e8f7ac9b",
+  "normal": {
+    "failedWrite": 0,
+    "after": [
+      6,
+      1200,
+      135,
+      4,
+      4
+    ],
+    "writes": [
+      true,
+      true,
+      true
+    ],
+    "coldOpens": 2
+  },
+  "firstMainFails": {
+    "failedWrite": 1,
+    "after": [
+      5,
+      1040,
+      35,
+      0,
+      0
+    ],
+    "writes": [
+      false
+    ],
+    "coldOpens": 2
+  },
+  "secondFollowupFails": {
+    "failedWrite": 2,
+    "after": [
+      6,
+      1200,
+      135,
+      4,
+      4
+    ],
+    "writes": [
+      true,
+      false,
+      true
+    ],
+    "coldOpens": 2
+  },
+  "forfeit": {
+    "ordinaryEndWrites": 0,
+    "forfeitLossesAdded": 1,
+    "rewardTokens": 0,
+    "coldOpens": 2
+  },
+  "activeUnknown": {
+    "writes": 0,
+    "coldOpens": 2
+  },
+  "suppressed": {
+    "writes": 0,
+    "coldOpens": 2
+  },
+  "scope": "Exact progression, result save guards and collectible wrapper over synthetic terminal/local file dependencies; no whole app, physical Android or live testing"
+}
