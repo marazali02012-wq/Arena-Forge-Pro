@@ -1,5 +1,16 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+## 14 Aralık 13:31–13:35 TSİ · Dot V328
+
+| Ajan / görev | Dal ve commit | Geliştirme, kanıt | Durum |
+| --- | --- | --- | --- |
+| Dot M10 | [`5ed43361e78b76e4c13d314ad49262f4ef72f054`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/5ed43361e78b76e4c13d314ad49262f4ef72f054) · `development/v328-visual-performance` | `m10-recovery-cache/`: af55c355… → 772f1a54…; kontrollü kaynak 4/4 + 12 bütçe regresyonu, geri alma birebir. | TEST BEKLİYOR · doğal maç/C55 yok, Drive yeni paket yok |
+| Dot QA | [`fc0ed242d918933df8b0dfb520793adce88ba87c`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fc0ed242d918933df8b0dfb520793adce88ba87c) · `development/v328-visual-performance` | `m59-matrix-0850/`: plan/rapor/kareyi kaynak SHA'sına bağladı; 354 sentetik rapor, eski veya yanlış aday reddi. Oyun yaması değil. | QA aracı hazır; gerçek tarama çalışmadı |
+| Dot M10/M34/M59 | [`9ecdf3d125ecfec42fd136dbef8cf4144ec59c81`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/9ecdf3d125ecfec42fd136dbef8cf4144ec59c81) · `development/v328-visual-performance` | `m10-m34-m59-composition/`: exact `af55c35500020bde51a38e9bae5d718d4b695f978a066132bdf9e56d6eabf8d8` → `9e3423c1fe6e7d1419cdcd753ca012184bdeacae5e7d26db2e35c49c937814a6`; M34 48 kaynak olayı, M59 420 karşılaştırma, dört ayrı aralık, üç JS bloğu, geri alma birebir. | TEST BEKLİYOR · özel kaynak adayı, ortak oyun/Play yok, yeni Drive paketi yok |
+
+M06: 4,31 px iki ayağın ortak kutusundan geldi; gerçek destek 65 px gövde ölçeğinde 0,78 px. M03: 16,22–16,66 px ters yöne çevirilen asimetrik çizim; güvenli yama yok. M41: yoğun sentetik efekt kuyruğunda uyarı kaybı, gerçek BOT yoğunluğu kanıtı yok. M20: mevcut mezar katmanı korunur. Bunlar genel minyon kabulü değildir.
+
+
 ### V328 · M29 kök isabeti ve M46 zehir görseli
 - [e1144d0e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e1144d0e87ed8b8ce2980c45e79e23162d6561b3) · Grup 3/6 ve 5/4 · `development/v328-visual-performance` · **TEST BEKLİYOR** (gerçek maç/Android). Dosyalar `qa/v328-visual-performance/m29-m46-target-vfx/`. M29 özel kök görseli gerçek ilk kökü izler; etkisiz kökte hazırlık dışında görsel yok. M46 sahipli zehir görseli gizlenen hedefi izlemez, isabet konumunda kalır.
 - M29 72 eşli + 72 bağımsız, M46 240 eşli + 108 bağımsız kaynak senaryosu. Hasar, kök/zehir süresi ve mevcut ağ paketi yapısı korunur. `a865dcc751e25a2bd225c55efa2f5c33de96c5ff139676360d1b3e5c9f9c31c2` → `af55c35500020bde51a38e9bae5d718d4b695f978a066132bdf9e56d6eabf8d8` (121.583.804 B), yedi ayrık anchor, script33 ve ters akış doğrulandı. Gerçek maç, Android, yayın ve Drive yedeği yok.
