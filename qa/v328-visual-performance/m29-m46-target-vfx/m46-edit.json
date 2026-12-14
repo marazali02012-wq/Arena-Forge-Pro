@@ -1,0 +1,10 @@
+{
+  "base": "a865dcc751e25a2bd225c55efa2f5c33de96c5ff139676360d1b3e5c9f9c31c2",
+  "changes": [
+    {
+      "old": "const followFlask=victim&&victim.team!==f.team&&victim.lane===f.lane&&victim.hp>0&&Math.abs(victim.x-f.x0)<.012&&units.includes(victim);",
+      "new": "const followFlask=victim&&victim.team!==f.team&&victim.lane===f.lane&&victim.hp>0&&Math.abs(victim.x-f.x0)<.012&&units.includes(victim)&&!victim._afp177CaptiveBy&&!(victim._afp177CaptiveUntil>elapsed)&&!afp179IsBuried(victim)&&!af264Buried(victim)&&!(playing&&victim.team==='enemy'&&af264Hidden(victim));"
+    }
+  ],
+  "scope": "M46 receipt flash render owner gate only"
+}

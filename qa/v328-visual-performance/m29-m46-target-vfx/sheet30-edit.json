@@ -1,0 +1,31 @@
+{
+  "base": "a865dcc751e25a2bd225c55efa2f5c33de96c5ff139676360d1b3e5c9f9c31c2",
+  "changes": [
+    {
+      "old": "const afA02VineVictims=new WeakMap();",
+      "new": "const afA02VineVictims=new WeakMap(),afM29SheetContact=new WeakMap();"
+    },
+    {
+      "old": "      if(af264Root(t,1.2)){\n        const effect=af285LibEmit(u,'fx_vines12'",
+      "new": "      if(af264Root(t,1.2)){\n        if(!afM29SheetContact.has(c))afM29SheetContact.set(c,{x:t.x,lane:t.lane});\n        const effect=af285LibEmit(u,'fx_vines12'"
+    },
+    {
+      "old": "    afp298Img(e.s);\n    const dir = u.team === 'ally' ? 1 : -1;",
+      "new": "    const m29=u.heroType==='afn_kok_titani'&&e.s===30&&when==='impact';\n    const rootContact=m29&&afM29SheetContact.get(c);\n    if(m29&&!rootContact)continue;\n    afp298Img(e.s);\n    const dir = u.team === 'ally' ? 1 : -1;"
+    },
+    {
+      "old": "    if(hammerContact)x=hammerContact.x;\n    if(puppet)x=puppet.t.x;",
+      "new": "    if(hammerContact)x=hammerContact.x;\n    if(rootContact)x=rootContact.x;\n    if(puppet)x=puppet.t.x;"
+    },
+    {
+      "old": "gate ? gate.lane : beat ? c.lane : u.lane, x0:",
+      "new": "gate ? gate.lane : rootContact ? rootContact.lane : beat ? c.lane : u.lane, x0:"
+    },
+    {
+      "old": "    const tx = c && c.t && c.t.hp > 0 ? c.t.x : (c && Number.isFinite(c.x) ? c.x : u.x + dir * .2);",
+      "new": "    const tx = rootContact ? rootContact.x : c && c.t && c.t.hp > 0 ? c.t.x : (c && Number.isFinite(c.x) ? c.x : u.x + dir * .2);"
+    }
+  ],
+  "candidate": "0a664b68022bd1d706c31928cf2f1da84067da97fc355a153ef37ffdeab89de7",
+  "rollback": "a865dcc751e25a2bd225c55efa2f5c33de96c5ff139676360d1b3e5c9f9c31c2"
+}

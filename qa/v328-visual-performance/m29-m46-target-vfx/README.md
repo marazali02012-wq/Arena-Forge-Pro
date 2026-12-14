@@ -1,0 +1,8 @@
+# M29 confirmed root visual and M46 poison hit anchor
+
+Exact private input a865dcc751e25a2bd225c55efa2f5c33de96c5ff139676360d1b3e5c9f9c31c2; combined candidate af55c35500020bde51a38e9bae5d718d4b695f978a066132bdf9e56d6eabf8d8, 121,583,804 bytes. Seven distinct anchors. Full forward and reverse private streams, plus changed inline script 33 syntax, were verified. No complete private HTML or proprietary art is in this commit.
+
+- M29: only the impact vine atlas uses the first successful root receipt; no root means no impact sheet. Keep the preparation telegraph, one-sheet budget, existing root caps, timings, damage, and wire shape. 72 before/after source cases and 72 independent comparisons with the exact combined output, including 36 no-new-root cases.
+- M46: an owned poison hit atlas uses its original hit location when the nearby enemy holder is hidden or buried; other controls preserve prior drawing. Keep hit text, poison duration, target health, and existing packet fields. 240 paired and 108 independent source cases. Source does not establish that all buried art is entirely invisible on the phone.
+
+Tests accept the input stream on stdin: node sheet30.cjs and node m46-gate.cjs. node compose.cjs checks the exact input and output without writing; add --emit for output to a new private file (never overwrite input), and --reverse with exact candidate bytes to check or restore. Real match, Android, FPS, full visual acceptance and release are still open.
