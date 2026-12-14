@@ -35,6 +35,8 @@ echo "== Claude RC1.5 SQL: one payout per player per match (12 parallel 1v1/2v2 
 AFP_PG_DBNAME=rc1_rehearsal $R/yayin/rc1/fresh-pg.sh node --test --test-reporter=tap $T/sunucu/qa/one-payout.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
 echo "== ChatGPT RC1.5 native 1v1 ranked trophies through the journal (89c2a6e6 integrated, 7bf4ec90 acceptance)"
 AFP_PG_DBNAME=rc1_rehearsal $R/yayin/rc1/fresh-pg.sh node --test --test-reporter=tap $T/sunucu/duel/rank-journal.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
+echo "== Dot/ChatGPT late receipt guard (f4cecb19) and ranked native duel requires the PostgreSQL journal (dfac90dd/60141079)"
+node --test --test-reporter=tap $T/sunucu/rc1/late-result.test.cjs $T/sunucu/stage-journal-guard.test.cjs 2>&1 | grep -E "^# (pass|fail)"
 echo "== ChatGPT RC1.5 atomic rollback (journals + guarded core in one transaction): generator 8 + real PostgreSQL acceptance"
 node --test --test-reporter=tap $T/sunucu/rc1/atomic-rollback.test.cjs 2>&1 | grep -E "^# (pass|fail)"
 AFP_PG_DBNAME=rc1_rehearsal $R/yayin/rc1/fresh-pg.sh node --test --test-reporter=tap $T/sunucu/rc1/atomic-pg.test.cjs 2>&1 | grep -E "^(not )?ok|^# (pass|fail)"
