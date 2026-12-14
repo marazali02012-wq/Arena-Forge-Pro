@@ -7,6 +7,8 @@ import re
 
 import verify_aab as gate
 
+EXPECTED_NATIVE_COMMIT = "a0247585151eae37367452110823a5e21db125c4"
+
 META = re.compile(rb'(<meta name="afp-build" content=")v3\.60\.327("\s*/?>)')
 TITLE = b'<title>Arena Forge Pro v3.60.327</title>'
 
@@ -24,7 +26,11 @@ def stage(raw, version_code):
     embedded_hash, _ = gate.verify_html(html, version_code, tag.decode())
     return html, {"sourceSha256": gate.PIN, "stagedHtmlSha256": embedded_hash,
                   "stagedBytes": len(html), "versionCode": version_code,
-                  "versionName": tag.decode(), "salesEnabled": False, "bundleBuilt": False}
+                  "versionName": tag.decode(), "salesEnabled": False, "bundleBuilt": False,
+                  "native_commit": EXPECTED_NATIVE_COMMIT, "native_commit_verified": False,
+                  "app_id": gate.APP, "version_code": version_code,
+                  "source_sha256": gate.PIN, "staged_html_sha256": embedded_hash, "bytes": len(html),
+                  "sales_enabled": False, "play_version_verified": False, "aab_built": False}
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)

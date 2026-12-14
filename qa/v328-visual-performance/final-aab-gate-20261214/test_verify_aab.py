@@ -8,7 +8,7 @@ from unittest.mock import patch
 import zipfile
 
 import verify_aab as gate
-from prepare_android import stage
+from prepare_android import stage, EXPECTED_NATIVE_COMMIT
 
 PAYLOAD = (b'<meta name="afp-build" content="v3.60.327"><title>Arena Forge Pro v3.60.327</title>'
            b'<p>fixture</p>')
@@ -146,6 +146,18 @@ class StageTests(unittest.TestCase):
             self.assertEqual(html, STAGED + b'<script>const GROWTH_SALES=false;</script>')
             self.assertFalse(receipt["bundleBuilt"])
             self.assertEqual(receipt["sourceSha256"], gate.PIN)
+
+    def test_stage_receipt_preserves_metadata_without_claiming_native_or_play_verification(self):
+        original = PAYLOAD + b'<script>const GROWTH_SALES=false;</script>'
+        with patch.object(gate, "PIN", sha256(original).hexdigest()), patch.object(gate, "HTML_SIZE", len(original)):
+            html, receipt = stage(original, 328)
+        self.assertEqual(receipt["native_commit"], EXPECTED_NATIVE_COMMIT)
+        self.assertEqual(receipt["app_id"], gate.APP)
+        self.assertEqual(receipt["staged_html_sha256"], sha256(html).hexdigest())
+        self.assertEqual(receipt["sourceSha256"], receipt["source_sha256"])
+        self.assertFalse(receipt["native_commit_verified"])
+        self.assertFalse(receipt["play_version_verified"])
+        self.assertFalse(receipt["aab_built"])
 
     def test_pointer_rejects_old_or_arbitrary_inputs(self):
         with self.assertRaisesRegex(ValueError, "pinned current"):
