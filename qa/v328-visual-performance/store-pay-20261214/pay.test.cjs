@@ -79,6 +79,15 @@ const grant=(rev,g={})=>({ok:true,status:'DELIVERED',duplicate:false,revision:re
   ok(w.S.onNativeEvent({type:'pending'})&&w.el.innerHTML.includes('Ödeme bekleniyor'),'pending message');ok(w.S.onNativeEvent({type:'cancelled'})&&w.el.innerHTML.includes('Ücret alınmadı'),'cancel message');ok(w.S.onNativeEvent({type:'error',retryable:true})&&w.el.innerHTML.includes('tekrar dene'),'retryable error message');
   ok(w.S.onNativeEvent({type:'purchase',productId:'evil',purchaseToken:'tok-123456789012'})===false&&w.S.onNativeEvent({type:'purchase',productId:'afp_growth_small_v1',purchaseToken:'x'})===false,'malformed purchase rejected');
   ok(w.S.onNativeEvent('{bad json')===false,'bad json rejected');}
+ // 9b. Sezon değişti / minyon artık uygun değil: ödül yok, tüketim yok, kullanıcıya otomatik iade bilgisi.
+ {const w=world();await ready(w);w.server.verify.push({status:409,error:'season_ineligible'});w.S.onNativeEvent({type:'purchase',productId:'afp_premium_season_v1',purchaseToken:'tok-s9-123456789012'});await flush();
+  ok(queue(w).length===0&&w.profile.seasonPass.premiumUnlocked===false&&w.el.innerHTML.includes('otomatik iade'),'season change: no grant, refund note');
+  w.server.verify.push({status:403,error:'account_mismatch'});w.S.onNativeEvent({type:'purchase',productId:'afp_growth_small_v1',purchaseToken:'tok-am-123456789012'});await flush();
+  ok(w.profile.credits===250&&w.el.innerHTML.includes('o hesapla giriş')&&!w.el.innerHTML.includes('otomatik iade'),'other account purchase explained');
+  ok(/<select data-afp-growth-target="1"[^>]*max-width:100%/.test(w.S.render()),'selector cannot overflow card width');}
+ // 9c. Bilet bu sezon (ör. 5.000 krediyle) açıksa Play bileti satın alınamaz.
+ {const w=world({profile:{credits:250,shards:{},afpMG:{runes:{}},seasonPass:{season:8,premiumUnlocked:true}}});await ready(w);const h=w.S.render();
+  ok(h.includes('BU SEZON AÇIK')&&!h.includes('data-afp-growth-buy="afp_premium_season_v1"'),'owned pass not offered');await w.S.buy('afp_premium_season_v1');ok(!w.log.some(x=>x[1]==='/prepare'),'owned pass no prepare');}
  // 10. Hesap değişince eski hesabın kuyruğu yeni hesapla gönderilmez; geri dönünce gönderilir.
  {const w=world();await ready(w);w.server.verify.push(new Error('offline'));w.S.onNativeEvent({type:'purchase',productId:'afp_growth_small_v1',purchaseToken:'tok-123456789012'});await flush();
   w.setSession('u2');const before=w.log.filter(x=>x[1]==='/verify').length;w.S.onNativeEvent({type:'restore_complete',count:1});await flush();ok(w.log.filter(x=>x[1]==='/verify').length===before&&queue(w).length===1,'other account does not send queued token');

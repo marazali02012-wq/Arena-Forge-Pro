@@ -14,12 +14,13 @@
   try{return PREP_HERO_TYPES.filter(t=>HERO_INFO[t]&&AF59_ACTIVE_SET.has(t)&&isUnlocked(t)&&!afp182PassOnly(t)&&heroLevel(t)<30).map(t=>({id:t,label:String(HERO_INFO[t].name||t)}));}catch(_){return [];}
  }
  function gGuard(){const a=account(),id=a?.id||'';if(id!==gUid){gUid=id;gPrices=Object.create(null);gTarget='';gInfo='';}return a;}
+ function gPassOwned(){try{return !!(typeof profile==='object'&&profile&&profile.seasonPass&&profile.seasonPass.premiumUnlocked===true);}catch(_){return false;}}
  function gPaint(){const el=document.getElementById('afp175PlayShelf');if(el)el.innerHTML=renderGrowthPreview();}
  function gStatus(s){gInfo=String(s||'').slice(0,200);gPaint();}
  const GERR={sales_disabled:'Satış şu an kapalı.',unauthorized:'Oturum süresi doldu; yeniden giriş yap.',ineligible:'Bu minyona paket alınamaz (kilitli, en üst seviyede veya bilete özel).',
   season_ineligible:'Bu sezonun premium bileti zaten açık veya sezon değişti.',balance_limit:'Bakiye üst sınırı aşılacağı için paket alınamaz.',rate_limited:'Çok fazla deneme yapıldı; biraz sonra tekrar dene.',
   profile_required:'Önce Ayarlar › Kayıt › Buluta yedekle ile hesabını eşitle.',consistent_profile_required:'Bulut kaydı tutarsız; önce buluta yedekle.',purchase_revoked:'Bu ödeme iade edilmiş; paket verilmez.',
-  account_mismatch:'Ödeme başka bir hesaba ait.',test_purchase:'Test ödemeleri bu sürümde kabul edilmiyor.'};
+  account_mismatch:'Bu ödeme başka bir oyun hesabına ait; o hesapla giriş yapınca teslim edilir.',test_purchase:'Test ödemeleri bu sürümde kabul edilmiyor.'};
  const gErr=e=>GERR[e&&e.message]||'İşlem tamamlanamadı. Ücret alındıysa paket otomatik yeniden denenecek.';
  async function gCall(path,payload,uid){
   const a=gGuard();if(!a)throw Error('unauthorized');
@@ -88,7 +89,7 @@
      drop=true;
      const how=gApply(r,a.id);
      gStatus(how==='applied'||how==='already'?'Paket hesabına teslim edildi.':'Paket hesabına teslim edildi. Bu cihaza almak için Ayarlar › Kayıt › Buluttan geri yükle.');
-    }catch(e){if(e.final){drop=true;gStatus(gErr(e));}else gStatus('Teslim doğrulanamadı; bağlantı gelince yeniden denenecek.');}
+    }catch(e){if(e.final){drop=true;gStatus(gErr(e)+(e.message==='purchase_revoked'||e.message==='account_mismatch'?'':' Paket verilmediği için Google Play bu ödemeyi 3 gün içinde otomatik iade eder.'));}else gStatus('Teslim doğrulanamadı; bağlantı gelince yeniden denenecek.');}
     if(drop)gSaveQueue(gQueue().filter(x=>x.token!==item.token));
    }
   }finally{gDrain=false;gPaint();}
@@ -99,6 +100,7 @@
   const a=gGuard();if(!a)return gStatus('Satın alma için hesapla giriş yap.');
   const p=GROWTH.find(x=>x.id===id);
   if(!gPrices[id])return gStatus('Google Play fiyatı henüz alınmadı.');
+  if(p.seasonPass&&gPassOwned())return gStatus(GERR.season_ineligible);
   let target=null;
   if(!p.seasonPass){target=gTarget;if(!growthTargets().some(t=>t.id===target))return gStatus('Önce parça verilecek açık minyonu seç.');}
   const seen=gSeen(a.id);if(!seen)return gStatus(GERR.profile_required);
@@ -143,10 +145,11 @@
   if(GROWTH_SALES===true)queueMicrotask(()=>gCheckServer(false));
   if(gTarget&&!targets.some(t=>t.id===gTarget))gTarget='';
   const choices=targets.map(t=>'<option value="'+esc(t.id)+'"'+(t.id===gTarget?' selected':'')+'>'+esc(t.label)+'</option>').join('');
-  const selector='<label class="afp175-note">Parça hedefi <select data-afp-growth-target="1" aria-label="Açık minyon seç"'+(!targets.length?' disabled':'')+'><option value="">'+(targets.length?'Açık minyon seç':'Uygun açık minyon yok')+'</option>'+choices+'</select></label>';
+  const selector='<label class="afp175-note">Parça hedefi <select data-afp-growth-target="1" aria-label="Açık minyon seç" style="display:block;max-width:100%;min-height:30px;margin-top:3px;font:600 11px/1.2 system-ui,sans-serif"'+(!targets.length?' disabled':'')+'><option value="">'+(targets.length?'Açık minyon seç':'Uygun açık minyon yok')+'</option>'+choices+'</select></label>';
   const cards=GROWTH.map(p=>{const desc=p.seasonPass?'Mevcut sezonun premium ödül yolu. 5.000 krediyle açma seçeneği korunur.':esc(p.credits)+' kredi · '+esc(p.shards)+' seçili açık minyon parçası<br>'+p.runes.map((n,i)=>esc(n)+' '+runeNames[i]+' rünü').join(' · ');
    const price=on&&gPrices[p.id]?esc(gPrices[p.id]):'Taslak fiyat: '+gTry(p.tryKurus);
    const btn=!on?'<button type="button" disabled aria-disabled="true" data-afp-growth-preview="'+esc(p.id)+'">SATIŞ KAPALI</button>'
+    :(p.seasonPass&&gPassOwned())?'<button type="button" disabled aria-disabled="true">BU SEZON AÇIK</button>'
     :'<button type="button" data-afp-growth-buy="'+esc(p.id)+'"'+(!a||gBusy||!gPrices[p.id]||(!p.seasonPass&&!gTarget)?' disabled':'')+'>GOOGLE PLAY İLE AL</button>';
    return '<article class="afp175-product"><b>'+esc(p.label)+'</b><small>'+desc+'</small><span>'+price+'</span>'+btn+'</article>';
   }).join('');

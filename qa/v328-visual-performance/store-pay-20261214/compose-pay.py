@@ -5,7 +5,7 @@ import hashlib,re,sys,subprocess,os,json,importlib.util
 HERE=Path(__file__).resolve().parent
 PREVIEW='f8c8090fb095bdf5798cac86e72c74fe41c791f20c1c96b94afe2d812d3e793c'
 FIVE='ea96f350444d151001bd8f3606dee62deab8805b7bece0f1ffff01c456123fe4'
-PAY_FROM_FIVE='efad1b04b558dc46548fa514af08af9dfaf7bb614d72651a6833cd20a229fd19'
+PAY_FROM_FIVE='a47712c7062ab9de00473254215bd77d5822f7f70a152c20256e64d0a0fcdffb'
 TEST_BASE='64fbc0db'
 sha=lambda b:hashlib.sha256(b).hexdigest()
 spec=importlib.util.spec_from_file_location('growth_preview',HERE.parent/'growth-store-20261214'/'compose.py');G=importlib.util.module_from_spec(spec);spec.loader.exec_module(G)
@@ -19,7 +19,7 @@ def pay(raw):
  out=s[:a]+js+s[b:]
  return out.encode()
 if __name__=='__main__':
- args=sys.argv[1:];test='--test-base' in args;args=[x for x in args if x!='--test-base']
+ args=sys.argv[1:];test='--test-base' in args;lic='--license-test' in args;args=[x for x in args if x not in ('--test-base','--license-test')]
  raw=Path(args[0]).read_bytes()
  if test:
   assert sha(raw).startswith(TEST_BASE),'test tabanı 64fbc0db olmalı'
@@ -31,5 +31,9 @@ if __name__=='__main__':
  changed=[i for i,(x,y) in enumerate(zip(a,b)) if x[1]!=y[1]];assert changed==([19,33] if test else [19]),changed
  if sha(raw)==FIVE:assert sha(out)==PAY_FROM_FIVE,sha(out)
  for i in changed:subprocess.run(['node','--check'],input=b[i][1],check=True)
+ if lic:
+  # Yalnız Play iç test kanalındaki lisans testleri için: istemci bayrağı açılır. Sunucu bayrağı ayrıca gerekir. Yayın paketi DEĞİLDİR.
+  assert not test and out.count(b'const GROWTH_SALES=false;')==1
+  out=out.replace(b'const GROWTH_SALES=false;',b'const GROWTH_SALES=true; /* LISANS TESTI KOPYASI - YAYINLAMA */',1)
  with os.fdopen(os.open(args[1],os.O_WRONLY|os.O_CREAT|os.O_EXCL,0o600),'wb') as f:f.write(out)
- print(json.dumps({'input':sha(raw),'preview':sha(mid),'sha':sha(out),'bytes':len(out),'changedScripts':changed,'testOnly':test}))
+ print(json.dumps({'input':sha(raw),'preview':sha(mid),'sha':sha(out),'bytes':len(out),'changedScripts':changed,'testOnly':test,'licenseTest':lic}))
