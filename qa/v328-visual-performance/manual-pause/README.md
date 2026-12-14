@@ -1,0 +1,5 @@
+# V328 manual pause / stale card drag (QA only)
+
+Apply this small reversible source edit only to private touch input `aec19030ea041b4445eff65043f61fcb78749d9642c470e564efdfa42fca19cd`. The byte-stream projection of the candidate is `8e58132f5b1b053249b4c4e13fe723adc54924d4fb826f14c0cfee1291e8ebcb` (121,581,445 bytes, +64); no complete HTML is published or materialized here. Unique anchor and byte-exact reverse verified. The one affected inline motor script passed Node syntax validation.
+
+Run `node manual-pause.cjs /path/to/exact-private-touch-input.html`. Twenty paired source/fixture cases at 740×360 and 800×360 and two scales: stale drag spent a card in all eight explicit pause/resume cases before, zero after. Intentional fresh play after resume still spent one. Rejected online pause and normal background callbacks kept their tested guards, save/redraw behavior, and existing cancel handling. Scope is only accepted manual overlay pauses. No Android interaction, full match, FPS, or release acceptance. Keep the previous HTML available; undo by swapping anchors and input/output SHA-256 checks.

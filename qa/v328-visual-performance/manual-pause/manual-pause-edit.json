@@ -1,0 +1,7 @@
+{
+  "base": "aec19030ea041b4445eff65043f61fcb78749d9642c470e564efdfa42fca19cd",
+  "candidate": "8e58132f5b1b053249b4c4e13fe723adc54924d4fb826f14c0cfee1291e8ebcb",
+  "old": " /* v3.60.68 */battlePaused=true;try{const t=$('af328PauseTip');",
+  "new": " /* v3.60.68 */battlePaused=true;if(showOverlay)try{afBattleDragAbort('manual-pause');}catch(_){}try{const t=$('af328PauseTip');",
+  "reverse": "Swap new and old using candidate as input digest and base as output digest."
+}
