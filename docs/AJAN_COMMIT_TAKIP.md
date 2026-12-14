@@ -1,5 +1,13 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · Claude (Duet) · V328 Ajan 4 · M35 Savaş Mühendisi · KABUL
+
+- Dal `development/v328-minions-M31-M40`, taban entegrasyon `627e0fa` ve R4 `c4170a64…`. Bu kayıt M35 yamasıyla aynı commit'te.
+- Kusur: saldırı ve özel harekette top namlusu yırtılıyor. Kök neden: sağ kol rig noktaları topun üstünde, silah şeridi dar.
+- Düzeltme `qa/v328-m31-m40/m35_cannon.py`: namlu ve tutan yumruk göğüs kemiğine rijit (`R.afRigidBox`). R4 çıktısı `9f6db62d…cc94b`, ters yama birebir.
+- Puan 6/10 → 9/10. Mekanik fark 0 (740 ve 800, 308 adım satırı, isabet/özel/ölüm aynı). Çizim maliyeti değişmedi. Gerçek bot maçı 740 ve 800 hatasız.
+- Kanıt: proje klasörü `v328/evidence/M31-M40/M35/`. Özel HTML ve görüntüler depoya konmadı.
+
 ### 13 Aralık 2026 · Claude (Duet) · RC1.5 tarayıcısız hakem · yayın kararı HAZIR DEĞİL
 
 - Dal `duet/rc15-development`, taban Astra [`4d5e0f0d`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4d5e0f0d). Önceki deneme [`dc92ce49`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/dc92ce498b27a34591404ffe33420d056f85ff5f), çalışan hakem [`c92eb759`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c92eb759ffad4ca12c99b92c988ed71e2bdcb9a2) (`sunucu/headless`).
