@@ -36,6 +36,7 @@ saldırı, özel, sersemleme, ölüm/mezar, iki takım) verildi. Hedef 9/10.
 - Mekanik: izole çizim RNG'si ile tohumlu bot savaşı 800 ve 740'ta müttefik 135 + rakip 173 kayıt (durum, x, can),
   olaylar ve ölüm anı birebir aynı; hata 0. Bayraklar tabanla aynı (`sink-11`), yeni bayrak yok.
 - Aynı koşuda M18 ve M20 kareleri piksel olarak değişmedi (yalnız M19 değişti).
+- WebGL yanında zorunlu 2D Canvas yolu (`__AF321_FORCE_2D`, CPU deri önbelleği af318SkinBake) da denendi: kılıç katmanı aynı biçimde sert ve gövdenin önünde çiziliyor.
 - Atlas 14,9 → 16,4 KB WebP; ek 4 köşeli tek dörtgen, çizim maliyeti pratikte aynı.
 - Kalan not: etek yeni bir çizim ayrıntısı; özel hamle de artık yatay uzanış.
 - Girdi `c4170a64…`, çıktı `81c17458…` (numpy 2.5.3, Pillow 13.0.0).
