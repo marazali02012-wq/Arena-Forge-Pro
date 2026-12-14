@@ -1,5 +1,11 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · V328 · Dot M42 ve takılma ölçümü
+- [`41842baf`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/41842baf0bf690bcea22e3996ec769db683d0c5a) · `development/v328-visual-performance` · **TEST BEKLİYOR** (özel Dot kaynak adayı; ortak aday/tam maç/Android açık). M42: yutulan hedefin temas işareti gizlenir; 216 kaynak senaryosu, 72 düzeltme ve 144 koruma. Hasar, kalkan, durum etkileri ve ağ verisi aynı.
+- Dot SHA-256 `b2048745f36e5df8e530c2808119644cd3c43a60a16c96a333212013daa6f821` → `cd46d4cf4f6ab0e7cf5c38a965514d3812b55aab6c1f3fa91d6d45d12e6798f7`; birebir geri alma ve söz dizimi doğrulandı. Dosyalar: `qa/v328-visual-performance/m42-captive-contact/`. Yeni Drive yedeği yok, özel HTML yayımlanmadı.
+- Ayrı QA: `hitch-probe/` 4 sentetik kontrol; önceki 233,3 ms boşluğun nedeni belirlenmedi. M01/M07 uygun özgün kaynak eksik; ortak 8aebbf54 baytları erişilemediği için M17 emilme→bağlam geri yükleme birleşik doğrulaması açık. M11/M33/M47 ek kaynak kontrollerinde yeni yama gerekmedi.
+
+
 ### 14 Aralık 2026 · V328 · Dot M17 ve M47 kaynak adayları
 - [`ded71e39`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ded71e390bdc5600af409988b3ecc9277e350cf5), `development/v328-visual-performance`, **TEST BEKLİYOR** (bağımsız kaynak denetimi geçti, ortak özel aday ve gerçek maç doğrulaması açık).
 - M17: Tam emilen normal darbenin temas/toparlanma karesi; 144 kontrollü kaynak senaryosu, 36 düzeltme. M47: İptal edilen yerel filiz; 168 kontrollü kaynak senaryosu, 120 düzeltme. Hasar, iyileştirme, savaş sonucu ve ağ verisi aynı.
