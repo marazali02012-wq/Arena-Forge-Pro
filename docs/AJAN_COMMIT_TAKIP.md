@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### V328 · M29 kök isabeti ve M46 zehir görseli
+- [e1144d0e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e1144d0e87ed8b8ce2980c45e79e23162d6561b3) · Grup 3/6 ve 5/4 · `development/v328-visual-performance` · **TEST BEKLİYOR** (gerçek maç/Android). Dosyalar `qa/v328-visual-performance/m29-m46-target-vfx/`. M29 özel kök görseli gerçek ilk kökü izler; etkisiz kökte hazırlık dışında görsel yok. M46 sahipli zehir görseli gizlenen hedefi izlemez, isabet konumunda kalır.
+- M29 72 eşli + 72 bağımsız, M46 240 eşli + 108 bağımsız kaynak senaryosu. Hasar, kök/zehir süresi ve mevcut ağ paketi yapısı korunur. `a865dcc751e25a2bd225c55efa2f5c33de96c5ff139676360d1b3e5c9f9c31c2` → `af55c35500020bde51a38e9bae5d718d4b695f978a066132bdf9e56d6eabf8d8` (121.583.804 B), yedi ayrık anchor, script33 ve ters akış doğrulandı. Gerçek maç, Android, yayın ve Drive yedeği yok.
+
+
 ### V328 · M44/M45 doğuş ve M53 tutulma görselleri
 - [41871f25](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/41871f25115f6d5a3b5670180e7ae5b8424ae817) · Grup 5/4 ve Grup 6/2 · `development/v328-visual-performance` · **TEST BEKLİYOR** (doğal savaş/Android). Dosyalar `qa/v328-visual-performance/m44-m45-m53-vfx/`. Yerel doğuş ışığı gerçek iskeletin merkezine taşındı, tutulan hedefin sahipli buz katmanı gizlendi; oyun mekaniği ve geçerli ağ çıktısı değişmedi.
 - M44/M45 1.344 eşli + 216 bağımsız kaynak testi, M53 60 + 72 bağımsız vaka. Exact `9ece550909d808eb384f1a69159a5e9f3a4762a40163720a0f38e4257f88bab8` → `a865dcc751e25a2bd225c55efa2f5c33de96c5ff139676360d1b3e5c9f9c31c2` (121.583.262 B), dört ayrık anchor, gerçek byte akışı ve ters dönüş, script33 sözdizimi doğrulandı. Ayrı e762 HTML yüklenmedi veya değiştirilmedi. Doğal maç, telefon ve Drive yedeği yok.
