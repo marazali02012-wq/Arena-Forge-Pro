@@ -1,5 +1,9 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık · Dot V328 · tarayıcı kontrolü ve WebGL tarama adayı
+
+- [4e061321 QA](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4e06132110ab756f27159f69ab1845428b47955e): aynı Chromium 4 KB/32 MiB/121.575.617 B etkisiz HTML 3/3 açtı; dosya boyutu tek başına bu koşuda çökme üretmedi, oyun/yoğun sahne kök nedeni açık. [52d37acd](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/52d37acd0c92154a7171aa79a9cd507c61a8d6c2) izole WebGL taraması fark testi bağımsız 64/64; 50 nesne senaryosunda 153 gereksiz çözümleyici çağrısı çıkarıldı, FPS ve gerçek piksel ölçülmedi; 2D çökmesini açıklamaz. Aday SHA 01cf6119…, oyuna/pakete alınmadı. Fiziksel Android/Drive yok.
+
 ### 14 Aralık · Dot V328 · M53 tek hedef doğal tanıklığı
 
 - [9c065ef9 QA](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/9c065ef90634eb1cc7dab7d9bc04334099432eaf) exact R4, 740 çevrimdışı normal BOT tam maç, 10 kabul edilen sürükleme. Tek köklemenin 34 gerçek karesinde makbuz hedefi/efekt merkezi eşleşti ve yakın dost birime sapmadı. İki uygun rakip yok, yanlış-sıra vakası **gözlenmedi**, tam kabul yok. Özel kanıt 7b702557…; oyun yaması, Drive yüklemesi, cihaz/Play yok.
