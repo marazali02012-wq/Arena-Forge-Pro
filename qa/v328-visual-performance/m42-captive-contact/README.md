@@ -1,0 +1,5 @@
+# V328: M42 local contact cue while captive
+
+On exact private Dot b204, M42's valid contact glyph remained at the last ground position when M58 swallowed this very target. The receipt-owned local painter now skips a captive owner's glyph. Early release resumes a still-live cue; expiry does not restart. A different captive, a truly shielded hit, ordinary attack dodge vs magic, immunity and the ownerless network renderer retain prior behavior. No mechanic, damage, duration, wire or other visual edits.
+
+Feed private b204 HTML to `node check.cjs --recipe` and `node compose.cjs` on stdin; `--emit` on the composer creates the private candidate. 216 paired scripted source cases (72 corrected, 144 unchanged); syntax passed and rollback is byte-exact. SHA-256 and anchors in the JSON. Does not alter or claim verification on the private 8aebbf54 common artifact. No phone, natural match, private HTML upload, package, live or publication changes.

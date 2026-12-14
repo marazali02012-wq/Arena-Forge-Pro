@@ -1,0 +1,19 @@
+{
+  "base": "b2048745f36e5df8e530c2808119644cd3c43a60a16c96a333212013daa6f821",
+  "candidate": "cd46d4cf4f6ab0e7cf5c38a965514d3812b55aab6c1f3fa91d6d45d12e6798f7",
+  "bytes": 121585881,
+  "delta": 43,
+  "rollback": "b2048745f36e5df8e530c2808119644cd3c43a60a16c96a333212013daa6f821",
+  "syntax": {
+    "before": 1,
+    "after": 1
+  },
+  "edits": [
+    [
+      "M42",
+      97074424,
+      59,
+      102
+    ]
+  ]
+}
