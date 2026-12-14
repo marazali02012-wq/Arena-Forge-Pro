@@ -12,7 +12,7 @@ function summarize(frames){
   const a=frames[i-1],b=frames[i],dt=b[0]-a[0];
   if(!Number.isFinite(dt)||dt<=0)throw Error("invalid frame timestamp");
   groups.all.push(dt);
-  if(a[1]===b[1]&&Object.hasOwn(groups,String(b[1])))groups[b[1]].push(dt);
+  if(a[1]===b[1]&&Object.prototype.hasOwnProperty.call(groups,String(b[1])))groups[b[1]].push(dt);
  }
  return Object.fromEntries(Object.entries(groups).map(([key,v])=>{
   if(!v.length)return [key,{intervals:0,observedSeconds:0,meanFps:null,p50Ms:null,p95Ms:null,over33ms:null,over16ms:null}];
@@ -22,10 +22,14 @@ function summarize(frames){
 }
 function install(read){
  let current=null,raf=0,observer=null;
+ const onVisibility=()=>{if(document.visibilityState!=="visible")stop("hidden");};
+ const onPageHide=()=>stop("page-hidden");
  function stop(reason){
   if(!current||current.status!=="recording")return;
   current.status=reason;
   cancelAnimationFrame(raf);
+  document.removeEventListener("visibilitychange",onVisibility);
+  window.removeEventListener("pagehide",onPageHide);
   if(observer){for(const e of observer.takeRecords())current.longTasks.push([e.startTime,e.duration]);observer.disconnect();observer=null;}
  }
  function sample(t){
@@ -54,6 +58,8 @@ function install(read){
      observer=new PerformanceObserver(list=>{for(const e of list.getEntries())current.longTasks.push([e.startTime,e.duration]);});
      observer.observe({entryTypes:["longtask"]});current.longTaskSupported=true;
    }}catch(e){observer=null;}
+   document.addEventListener("visibilitychange",onVisibility);
+   window.addEventListener("pagehide",onPageHide);
    raf=requestAnimationFrame(sample);
    return {status:current.status,seconds,mode:s.mode};
   },
