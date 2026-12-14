@@ -9,8 +9,8 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 HTML = "base/assets/www/index.html"
-PIN = "4782a50813b094bce563e86686f8e9113f21d4c3957cc57de9cc989cec538c93"
-HTML_SIZE = 121660769
+PIN = "0cfaa994b55302c83635c46ef18135189dca3ec4f340130227d51d93638a9e11"
+HTML_SIZE = 121662283
 REQUIRED = {HTML, "BundleConfig.pb", "base/manifest/AndroidManifest.xml",
             "base/dex/classes.dex", "base/resources.pb"}
 ANDROID = "{http://schemas.android.com/apk/res/android}"

@@ -1,14 +1,13 @@
-# V328 unsigned AAB check (QA only)
+# V328 private Android staging and unsigned AAB gate
 
-Companion to the private final union in `feefde94` (HTML `4782a50813b094bce563e86686f8e9113f21d4c3957cc57de9cc989cec538c93`, 121660769 bytes). This tool does not build, sign, install, or upload a bundle.
+Tracks seller-disclosure candidate `f63b2c2f`: exact private HTML `0cfaa994b55302c83635c46ef18135189dca3ec4f340130227d51d93638a9e11`, 121662283 bytes, sales off. Previous `4782a508` build input/recovery is now stale for this branch. No game data in this repo.
 
 ```sh
 python3 -m unittest discover -s qa/v328-visual-performance/final-aab-gate-20261214 -v
-python3 qa/v328-visual-performance/final-aab-gate-20261214/verify_aab.py /path/to/private.aab --bundletool /path/to/bundletool.jar --version-code EXPECTED_CODE --version-name EXPECTED_NAME
+python3 qa/v328-visual-performance/final-aab-gate-20261214/prepare_android.py /private/source.html EXPECTED_CODE /private/new-stage
+python3 qa/v328-visual-performance/final-aab-gate-20261214/verify_aab.py /private/app.aab --bundletool /local/bundletool.jar --version-code EXPECTED_CODE --version-name EXPECTED_NAME
 ```
 
-Supply the intentional Android version from the build plan, not an inferred version. The tool reads the manifest from the **same** AAB via bundletool; it requires the expected app ID, code/name, min SDK 24 and target SDK 36, version-only staged HTML whose title/meta rollback yields the exact approved bytes, no JAR signature material, and valid ZIP structure/CRC. It reports checksums for handoff, without writing any files.
+Confirm the version code separately. Staging rejects any input outside the exact pin and changes only the title/meta version. The AAB validator rejects stale source, mismatched versions, debug manifests, nonzero major version, and JAR signature entries. It requires bundletool's own structure and manifest checks from the actual AAB, not a sidecar receipt. It does not prove the runtime opens that asset; verify by launch on a test device.
 
-16 local fixture tests pass. Bundletool calls are mocked in those tests; a real bundle, real manifest validation, real device, matches and Play are **not** verified here. No assets, credentials or private links committed. Delete or revert these three QA files to roll back; no build pipeline or game change.
-
-Aligned with staging `85d3a4ad`. Release manifest must not be debuggable and `versionCodeMajor` must be absent or zero. Reports both staged and original SHA-256; unstaged HTML is rejected. This is not native-wrapper provenance or launch validation.
+19 local fixtures pass; neither the real private HTML nor a real Android bundle is included, built, or verified here. No Play, sales or live changes. To return to prior-pinned checker use `62204167`.

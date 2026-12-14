@@ -8,6 +8,7 @@ from unittest.mock import patch
 import zipfile
 
 import verify_aab as gate
+from prepare_android import stage
 
 PAYLOAD = (b'<meta name="afp-build" content="v3.60.327"><title>Arena Forge Pro v3.60.327</title>'
            b'<p>fixture</p>')
@@ -136,6 +137,25 @@ class GateTests(unittest.TestCase):
              patch.object(gate, "digest_file", side_effect=["before", "after"]):
             with self.assertRaisesRegex(ValueError, "bundle changed"):
                 gate.verify(self.file, self.jar, 328, "3.60.328")
+
+class StageTests(unittest.TestCase):
+    def test_stage_and_inverse(self):
+        original = PAYLOAD + b'<script>const GROWTH_SALES=false;</script>'
+        with patch.object(gate, "PIN", sha256(original).hexdigest()), patch.object(gate, "HTML_SIZE", len(original)):
+            html, receipt = stage(original, 328)
+            self.assertEqual(html, STAGED + b'<script>const GROWTH_SALES=false;</script>')
+            self.assertFalse(receipt["bundleBuilt"])
+            self.assertEqual(receipt["sourceSha256"], gate.PIN)
+
+    def test_pointer_rejects_old_or_arbitrary_inputs(self):
+        with self.assertRaisesRegex(ValueError, "pinned current"):
+            stage(PAYLOAD, 328)
+
+    def test_reject_active_sales_even_with_matching_source(self):
+        original = PAYLOAD + b'<script>const GROWTH_SALES=true;</script>'
+        with patch.object(gate, "PIN", sha256(original).hexdigest()), patch.object(gate, "HTML_SIZE", len(original)):
+            with self.assertRaisesRegex(ValueError, "sales must be disabled"):
+                stage(original, 328)
 
 if __name__ == "__main__":
     unittest.main()
