@@ -1,0 +1,9 @@
+{
+  "hash": "86527d1e24d94a3f87dca85c236aee0c2e1dc85c16e598ca2d32c63d643929c1",
+  "candidate": "67026d92db0e830aa429f5429ed2447cb9c92f544894174f3d9290688d490b28",
+  "rollback": "86527d1e24d94a3f87dca85c236aee0c2e1dc85c16e598ca2d32c63d643929c1",
+  "syntax": true,
+  "delta": 116,
+  "cases": 84,
+  "parity8149": true
+}

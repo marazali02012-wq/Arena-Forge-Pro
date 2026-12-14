@@ -1,0 +1,14 @@
+{
+  "base": "86527d1e24d94a3f87dca85c236aee0c2e1dc85c16e598ca2d32c63d643929c1",
+  "candidate": "67026d92db0e830aa429f5429ed2447cb9c92f544894174f3d9290688d490b28",
+  "changes": [
+    {
+      "old": "    af285Dmg(u,t,u.atk*.95,true,'#d4f8ff');",
+      "new": "    const absorb=t.absorb||0,ice=t._af264Ice||0;\n    const dealt=af285Dmg(u,t,u.atk*.95,true,'#d4f8ff');"
+    },
+    {
+      "old": "    af285LibEmit(u,'fx_ice_slash',t.x,t.lane,.42,3,10,1.22);",
+      "new": "    if(dealt>0||(t.absorb||0)<absorb||(t._af264Ice||0)<ice)af285LibEmit(u,'fx_ice_slash',t.x,t.lane,.42,3,10,1.22);"
+    }
+  ]
+}
