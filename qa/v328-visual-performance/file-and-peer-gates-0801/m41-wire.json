@@ -1,0 +1,18 @@
+{
+  "cases": 180,
+  "wireChangedOnly": 48,
+  "remoteFixed": 48,
+  "remoteIdentical": 132,
+  "pressureDrops": 60,
+  "changedFieldSet": [
+    "lane",
+    "lane+x0"
+  ],
+  "master": "97280b127ebb27eabb739bfafb1871ad4bafdd4a63594a372793f6e1a08d5ae8",
+  "candidateSha": "375607be52fe4f107eccdddfabe5d8e2e64d439f8d10175416cdf740e7290a21",
+  "bytes": 121580983,
+  "patchOffset": 105280509,
+  "sourceReversalExact": true,
+  "wireCode": "6d0d4fe4e9cb5d3179a2f8c21c22ca129949e692ac2fc7b14306b481e4d2659b",
+  "scope": "Exact master M41/AFP298 source emitter, verified exact FX serializer/reader unchanged, private wired source replay only. No candidate file written, network/server/protocol changes or native/visual validation."
+}
