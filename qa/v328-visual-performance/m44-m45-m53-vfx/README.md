@@ -1,0 +1,8 @@
+# V328 M44/M45 birth light and M53 captive effect QA
+
+Exact private input 9ece550909d808eb384f1a69159a5e9f3a4762a40163720a0f38e4257f88bab8. Two fixes, four nonoverlapping byte anchors; exact combined candidate a865dcc751e25a2bd225c55efa2f5c33de96c5ff139676360d1b3e5c9f9c31c2 (121,583,262 B). The full stream was produced in memory, changed inline script 33 passed Node syntax validation, and reversing the emitted stream recovered 9ece byte-for-byte. No complete game or private art in this commit.
+
+- M44/M45: draw the procedural birth ring at the skeleton's real spawn point, not the intermediate home-half clamp. The ordinary summon helper default, actor positions/count/lifetime/HP/damage, and serialized legitimate effects are unchanged. 1,344 paired source fixtures and 216 independent front-target/mirror cases.
+- M53: hide the owned atlas while M58 legitimately carries its recipient. On early release restore only still-live effects; opaque/ownerless packets and combat are unchanged. 60 original cases, 72 independent release and lifetime cases on current exact input.
+
+With the exact private bytes on stdin, run node compose.cjs for digest, or node compose.cjs --emit for verified output. For exact candidate stdin, --reverse verifies and restores the base; append --emit only into a new private output, never overwrite the input. Tests: node m44-m45.cjs - and node m53-release.cjs on independent base streams. All results are source/controlled Canvas, not an Android run, visible match or release. The separate peer e762 file was not opened or modified.

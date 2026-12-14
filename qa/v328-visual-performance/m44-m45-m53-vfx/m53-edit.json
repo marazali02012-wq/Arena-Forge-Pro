@@ -1,0 +1,10 @@
+{
+  "base": "9ece550909d808eb384f1a69159a5e9f3a4762a40163720a0f38e4257f88bab8",
+  "candidate": "bdb069cbf88d58b4eec255245ca8817bacf167e8273a43df1b5876284c65e536",
+  "changes": [
+    {
+      "old": "if(m53Owner&&(!units.includes(m53Owner.target)||m53Owner.target.hp<=0||m53Owner.target.lane!==f.lane||m53Owner.target._af264RootUntil!==m53Owner.until||m53Owner.until<=elapsed))return;",
+      "new": "if(m53Owner&&(!units.includes(m53Owner.target)||m53Owner.target.hp<=0||m53Owner.target._afp177CaptiveBy||m53Owner.target.lane!==f.lane||m53Owner.target._af264RootUntil!==m53Owner.until||m53Owner.until<=elapsed))return;"
+    }
+  ]
+}
