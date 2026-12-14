@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### V328 · M44/M45 doğuş ve M53 tutulma görselleri
+- [41871f25](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/41871f25115f6d5a3b5670180e7ae5b8424ae817) · Grup 5/4 ve Grup 6/2 · `development/v328-visual-performance` · **TEST BEKLİYOR** (doğal savaş/Android). Dosyalar `qa/v328-visual-performance/m44-m45-m53-vfx/`. Yerel doğuş ışığı gerçek iskeletin merkezine taşındı, tutulan hedefin sahipli buz katmanı gizlendi; oyun mekaniği ve geçerli ağ çıktısı değişmedi.
+- M44/M45 1.344 eşli + 216 bağımsız kaynak testi, M53 60 + 72 bağımsız vaka. Exact `9ece550909d808eb384f1a69159a5e9f3a4762a40163720a0f38e4257f88bab8` → `a865dcc751e25a2bd225c55efa2f5c33de96c5ff139676360d1b3e5c9f9c31c2` (121.583.262 B), dört ayrık anchor, gerçek byte akışı ve ters dönüş, script33 sözdizimi doğrulandı. Ayrı e762 HTML yüklenmedi veya değiştirilmedi. Doğal maç, telefon ve Drive yedeği yok.
+
+
 ### V328 · Aday kapsamı ve kalan 25 minyon
 - [c146c6a0](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c146c6a098622fa68e7268ffecd81cded9d2b99b) · `development/v328-visual-performance` · QA planı, oyun yaması değil. 18 Dot + 11 eş çalışma (M14/M41 ortak) + 7 farklı atlas vakası = 34 farklı ID. [59 satırlık çizelge](https://github.com/marazali02012-wq/Arena-Forge-Pro/blob/c146c6a098622fa68e7268ffecd81cded9d2b99b/qa/v328-visual-performance/remaining-minions-0845/coverage.tsv) ve grup görevleri kaydedildi. 34 aday kapsamı, tam görsel kabul değildir. E762 özel kaynak burada açılmadı; c36/9ece ayrı. Android ve doğal maç kabulü açık.
 
