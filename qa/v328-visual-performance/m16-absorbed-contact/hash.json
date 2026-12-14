@@ -1,0 +1,7 @@
+{
+  "base": "b3194a830b75adcec63711c798ef180892caf83aa3f2db382384efd8ed0b0245",
+  "candidate": "fae02a8c4662672048b75e18ec1cd633287a4bb0e5156c2b73a511cd6d9e3750",
+  "delta": 153,
+  "rollback": "b3194a830b75adcec63711c798ef180892caf83aa3f2db382384efd8ed0b0245",
+  "parsed": true
+}

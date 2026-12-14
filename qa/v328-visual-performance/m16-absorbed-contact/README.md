@@ -1,0 +1,5 @@
+# V328 M16 fully absorbed normal hit
+
+Exact private Dot b319 input. A valid M16 normal attack that loses all damage to shield entered idle without the authored contact (10) and recovery (11) frames. Latch the A13 visual receipt only if an accepted zero-remaining-damage hit actually consumes shield. Existing M17 receipt, visible HP hit, shield amount/duration and control cases remain unchanged.
+
+Feed private b319 HTML on STDIN to `node check.cjs` (requires locally available @napi-rs/canvas) for 84 paired source and actual atlas raster checks: 12 full-absorb cases corrected, 72 controls unchanged. Use `node verify.cjs` on the same input for hash, exact inverse and syntax. `--emit` produces private output only. No source HTML, assets, package, Android, natural match or common candidate was published or accepted here.
