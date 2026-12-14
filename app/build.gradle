@@ -44,6 +44,8 @@ android {
 }
 
 dependencies {
+    // Align the merged Kotlin stdlib and its transitive jdk7/jdk8 compatibility modules.
+    implementation platform('org.jetbrains.kotlin:kotlin-bom:1.8.22')
     implementation 'com.google.android.play:app-update:2.1.0'
     // V328 mağaza: Google Play Billing Library 9.1.0 (güncel sürüm, developer.android.com 14.12.2026)
     implementation 'com.android.billingclient:billing:9.1.0'
