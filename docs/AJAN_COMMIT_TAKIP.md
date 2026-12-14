@@ -1,5 +1,9 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık · Dot V328 · M01/M12 gerçek çizim tanılaması
+
+- [647db7aa QA](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/647db7aa0f83e2e43851f0166fa418b0b9c042b5) exact R4 c4170a64…; M01 görünür 12 savaş karesi, 800 alt koridorda arka gövde isabet/toparlanma %64/%66 örtüldü, 156→150 isabet aynı. M12 740 orta koridor 150 ms arayla gerçek iki isabet 112→94→78; ikinci hamle silik, hesaplanan uç ve görünen uç uyumsuz. Kontrollü Chromium, tam doğal maç/telefon/görsel kabul değil, oyun yaması yok, özel kareler public'e yok.
+
 ### 14 Aralık · Dot V328 · uzun ölçüm ve M48 Canvas
 
 - [70a151a9](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/70a151a9631492bc00c5a70f66466897eced378e) exact R4 c4170a64… 800×360 2D çizim yükü: 10/20/30 birim 120 sn tamamlandı, 30/60/120 pencereleri; yaklaşık 60 rAF/s, 120 s p95 çizim 2,4/2,7/3,0 ms. Ölçülen en ağır bölüm gövde çizimi; 50 aşamasında Chromium renderer kapandı, neden/kök/telefon dolayısıyla açık. İzole 50 tek-koşu aracı. Oyun değişikliği yok.
