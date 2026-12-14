@@ -5,6 +5,7 @@ from pathlib import Path
 from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
 from threading import Thread
 from urllib.request import urlopen
+from fixture_checkpoint import CheckpointLog
 PIN='c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743'
 def check(x,m):
     if not x: raise ValueError(m)
@@ -33,6 +34,7 @@ def main():
     wire=src[:d0]+(DIR/'draw-fixture.js').read_bytes()+body+src[d1:]
     wire_sha=h(wire)
     out=arg.output;out.mkdir(mode=0o700);raw=out/'raw';raw.mkdir()
+    checkpoint=CheckpointLog(raw/'fixture-checkpoints.jsonl')
     class Handler(BaseHTTPRequestHandler):
         def log_message(self,*_):pass
         def do_GET(self):
@@ -75,6 +77,7 @@ def main():
         def install(p):p.evaluate('window.__seferProof='+obs)
         c,p=new(first_launch=True)
         guest(p);install(p);print('guest ready',flush=True)
+        p.expose_function('__v328ReportProgress',checkpoint.record)
         results['before']=p.evaluate('window.__seferProof.get()')
         p.evaluate("""()=>{window.__seferProof.hook();document.addEventListener('click',e=>{const b=e.target.closest('#afxModeScreen [data-afx-ms=start]');if(b)window.__nativeSeferStart={trusted:e.isTrusted,text:b.textContent.trim()};},true);}""")
         cover=p.locator('button[data-home-action="mode:tower"]:visible').first
@@ -114,10 +117,17 @@ def main():
             roster=s['snap']['units']
             if len(roster)>=8 and s['battle']['deployed']>=3:
               for n in (10,20,30,50):
-                perf_session=c.new_cdp_session(p);perf_session.send('Performance.enable')
-                before=perf_session.send('Performance.getMetrics')['metrics']
-                stats=p.evaluate("([n,t])=>window.__v328RenderFixture(n,t)",[n,arg.seconds])
-                stats['cdpBefore']=before;stats['cdpAfter']=perf_session.send('Performance.getMetrics')['metrics'];perf_session.detach()
+                checkpoint.record({'phase':'host-start','count':n,'seconds':arg.seconds})
+                try:
+                    perf_session=c.new_cdp_session(p);perf_session.send('Performance.enable')
+                    before=perf_session.send('Performance.getMetrics')['metrics']
+                    stats=p.evaluate("([n,t])=>window.__v328RenderFixture(n,t)",[n,arg.seconds])
+                    stats['cdpBefore']=before;stats['cdpAfter']=perf_session.send('Performance.getMetrics')['metrics'];perf_session.detach()
+                except Exception as exc:
+                    checkpoint.record({'phase':'host-error','count':n,'seconds':arg.seconds,'error_type':type(exc).__name__,'error':str(exc)[:500]})
+                    raise
+                check(stats['count']==n and stats['seconds']==arg.seconds and stats['frame'] and stats['draws'],'incomplete fixture telemetry')
+                check(stats['drawErrors']==0 and stats['tickErrors']==0,'fixture runtime errors')
                 # Canvas evidence captured before copied actors were restored.
                 import base64, struct
                 prefix='data:image/png;base64,'
@@ -129,7 +139,9 @@ def main():
                 proof=raw/f'fixture-{n}-canvas.png'
                 proof.write_bytes(png)
                 stats['canvasEvidence']=ref(proof)
-                dump(raw/f'load-{n}.json',stats);print('matrix',n,len(stats['frame']),flush=True)
+                dump(raw/f'load-{n}.json',stats)
+                checkpoint.record({'phase':'host-complete','count':n,'seconds':arg.seconds,'result':ref(raw/f'load-{n}.json')})
+                print('matrix',n,len(stats['frame']),flush=True)
               result['stopped_real_match_at']=s['snap'].get('elapsed',None)
               return result
             if len(s['terms'])>=round_no:raise ValueError('no warm actor fixture before terminal')
