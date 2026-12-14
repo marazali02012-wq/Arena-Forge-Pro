@@ -1,5 +1,7 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+- **2026-12-14 V328 Dot M05/M53**: [`d6b67b6f`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d6b67b6ffa5d5c0172a23ad62f059f06e87f20ba) M05 kesik izi gerçek isabet konumuna sabitlendi, M53 iptal edilen saldırı izi kaldırıldı ve gerçekleşmiş efekt süresi korundu. 144 + 96 ayrı kontrollü kaynak vakası; birleşik aday `4b17d15e`, geri dönüş `67026d92`. Ortak aday, doğal maç, C55 ve AAB doğrulanmadı. M42 çevrimiçi görsel fark nedeniyle beklemede.
+
 - **2026-12-14 V328 Dot M05**: [`e25acfbb`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e25acfbb9fec9887238245e4cba3a1e62e7b568e) bağışık hedefin sahte temas efektini engeller; 84 kontrollü kaynak vakası, 24 düzeltme, gerçekten hasar emen kalkan tepkisi korunur. Ayrı aday `67026d92`, ters uygulama `86527d1e` ile birebir. Ortak aday, gerçek maç ve fiziksel Android onayı yok.
 
 - **2026-12-14 V328 Dot QA**: [`26314fd8`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/26314fd879a81a4415579b364309fb0c5d929c72) M41 iptal edilen yerel ateş topu, M58 çift çene görseli, kullanılmayan WebGL taraması. 144 + 48 + 96 kontrollü kaynak vakası; ayrı aday HTML `86527d1e`; ortak aday, doğal maç, C55 ve AAB doğrulanmadı. M04 çevrimiçi yön eşliği bekliyor; M12 özgün ayrık mızrak/el katmanı yok.
