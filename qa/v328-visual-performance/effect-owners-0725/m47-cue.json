@@ -1,0 +1,8 @@
+{
+  "cases": 144,
+  "wrongWind": 144,
+  "retargetChanged": 36,
+  "baseline": "c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743",
+  "candidateExactFragments": "e9d6afd3605c62ca31f5ea3a2c1e926c28cb9c2274142aa06dd0db99c692f91d",
+  "scope": "Actual plan/retarget/heal/queue/cue source, Canvas draw endpoints traced, incoming VFX/sounds mocked; no browser, network, natural match or full Android proof"
+}
