@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### V328 · M16/M17 tuval geri yükleme
+- [4f098aec](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4f098aec4db1ee3eebbdd72567f35225578cc81b) · Grup 2 / Grup 4 · **TEST BEKLİYOR** (gerçek maç/Android). Dal `development/v328-visual-performance`, `m16m17-context-repaint/`. Tuval aynı anda ve aynı görünümde geri yüklenirse önceki yürüyüş karesi korunur. Gerçek yeniden boyutlandırma, hasar, ölüm, saldırı ve sonraki adım değişmedi.
+- 44 eşli kaynak testi (8 düzeldi, 36 aynı), 20 bağımsız kontrol. Kaynak `c36edf5c424f5d725bbbb9d0b0cd70abd5ac82e54243b3a0507c724a950ec890` → aday `9ece550909d808eb384f1a69159a5e9f3a4762a40163720a0f38e4257f88bab8`. Geri alma ve etkilenen motor sözdizimi doğrulandı. Özel dosya yayınlanmadı; Android veya Drive kanıtı yok.
+
+
 ### V328 · 14 Aralık · Yıkık portal uyarısı
 - [eb5aa9c6](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/eb5aa9c6543fd662f258ab092273c5b2fd7875f1) · Grup 1 / Grup 4 · **TEST BEKLİYOR** (Android). Dal `development/v328-visual-performance`; `ward-parity/` ve `foreground-composition/` doğrulama dosyaları. 144 eşli ve 56 bağımsız kaynak kontrolü: Türkçe Fırtına Siperi uyarısı dokunma, sürükleme ve klavyede okunur; komut verisi, motor tanısı ve diğer uyarılar değişmedi.
 - 7 doğrulanmış QA yamasının birebir yeniden üretimi ve geri alma: `c36edf5c424f5d725bbbb9d0b0cd70abd5ac82e54243b3a0507c724a950ec890` / 121.582.177 B. [184eaff5](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/184eaff54a4900f50c0d6e74e187e61a7d4724c5) önceki altılı doğrulama. Özel Drive yedeği ve gerçek cihaz sonucu yok.
