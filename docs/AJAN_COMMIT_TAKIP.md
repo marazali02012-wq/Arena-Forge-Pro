@@ -1,5 +1,7 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+- **2026-12-14 V328 Dot M16 karşı istemci**: [`2001af12`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2001af12e10a72223d2c1c12873bdd4406bd3292) · `qa/v328-dot-m41-m58-webgl` · ayrı kaynak tarifi ve QA, ortak aday değil. `0df03858…` → `f64d17bd7f8e1550d23ee6d8b278aefe2b72ad4936a2dda5d004232c45afdbd3`; eski 12 hatalı ilk çizim, yeni 84 kontrollü vaka ve birebir geri alma doğrulandı. Canlı, Android ve Drive yedeği doğrulanmadı.
+
 - **2026-12-14 V328 Dot M59 genişlik + yön**: [`fe1d189a`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/fe1d189a55708392be26bc0f2e0e032793146bc0) ayrı QA `eda6102c` → `d4fe58e5`. 24 kontrollü sapma düzeldi + 32 eş kontrol; aynı koridorda çizim geçmişi, kanca/çekme/hasar değişmedi. Tam ortak HTML, doğal maç, gerçek yeniden boyutlandırma ve C55 kanıtı yok.
 
 - **2026-12-14 V328 Dot M59 genişlik geçişi**: [`a00251b4`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a00251b4252c411f142cac51e7479d716e03f1c9) ayrı yerel QA `0df03858` → `eda6102c`; 24 sabit yükseklik/genişlik değişiminde yürüyüş geçmişi düzeldi, 48 ek sınır kontrolü. Genişlik değişimiyle aynı anda yön dönülürse eski sapma kalıyor; kanca/isabet ve dünya hareketi değişmedi. Ortak HTML, doğal maç ve C55 onayı yok.
