@@ -1,0 +1,18 @@
+[
+  {
+    "old": " const releaseGait=afA13ReleaseGait.get(u);if(releaseGait){afA13ReleaseGait.delete(u);st.x=releaseGait.x;st.lane=releaseGait.lane;}",
+    "new": " const releaseGait=afA13ReleaseGait.get(u);if(releaseGait){afA13ReleaseGait.delete(u);st.x=releaseGait.x;st.lane=releaseGait.lane;if(releaseGait.peer){st.fl3X=x-(st.lane===u.lane?laneX(u.x)-laneX(st.x):0);st.walkAt=null;st.restoreWalkTime=null;st.drawAt=null;}}"
+  },
+  {
+    "old": "    const mirrored=[];\n    for(const raw of snapshot.units.slice(0,60)){",
+    "new": "    const mirrored=[],a13Released=new Set();\n    for(const raw of snapshot.units.slice(0,60)){"
+  },
+  {
+    "old": "      const u=old&&old.heroType===String(raw.type||'')?old:{};\n      const x=1-clamp",
+    "new": "      const u=old&&old.heroType===String(raw.type||'')?old:{};\n      if(u===old&&u.heroType==='af37_iskelet_savasci'&&u.hp>0&&u._afp177CaptiveBy&&u._afp177CaptiveBy._afp177Held===u&&Number(raw.hp)>0&&clamp(raw.af291Captor,0,100000000,0)===0&&clamp(raw._afp177CaptiveUntil,0,3600,0)===0)a13Released.add(u);\n      const x=1-clamp"
+  },
+  {
+    "old": "      }else {u.af291Captor=0;u._afp177CaptiveUntil=0;}\n    }\n    units=mirrored;",
+    "new": "      }else {u.af291Captor=0;u._afp177CaptiveUntil=0;if(a13Released.has(u))afA13ReleaseGait.set(u,{x:u.x,lane:u.lane,peer:true});}\n    }\n    units=mirrored;"
+  }
+]
