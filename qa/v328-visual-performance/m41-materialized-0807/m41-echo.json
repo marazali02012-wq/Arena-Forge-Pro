@@ -1,0 +1,9 @@
+{
+  "cases": 96,
+  "peerCorrect": 480,
+  "expiredClosed": 96,
+  "oldSceneRefused": 96,
+  "baseline": "97280b127ebb27eabb739bfafb1871ad4bafdd4a63594a372793f6e1a08d5ae8",
+  "patched": "375607be52fe4f107eccdddfabe5d8e2e64d439f8d10175416cdf740e7290a21",
+  "scope": "Exact materialized files, full applyOnlineSnapshot receiver and FX dispatcher, actual reset/scheduled callback loop at scripted local clocks; synthetic authority snapshots and echo-mode lifecycle fixture only; no supported live Echo multiplayer claim, network, browser, or HTML output."
+}
