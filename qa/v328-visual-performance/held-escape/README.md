@@ -1,0 +1,3 @@
+# Offline Escape repeat guard (QA only)
+
+Run `node held-escape.cjs EXACT_PRIVATE_AEC19030.html`. Twenty paired source cases and twelve independent checks: accepted offline pause no longer toggles on held Escape repeated keydown; a fresh keydown still resumes. Online and disguised online denial, Echo wait, Enter and controller handling are kept. One reversible anchor; see recipe for individual SHA-256. With the five earlier fixes, ten disjoint anchors project to `ed181d48b622c556b060eeb63264a99f38f60bbfd367d4c9868c0b12e3e48a77`. The five-fix build and rollback tool is unchanged. Source fixtures, not Android/browser input cadence, no native test or release.

@@ -1,0 +1,6 @@
+{
+  "base": "aec19030ea041b4445eff65043f61fcb78749d9642c470e564efdfa42fca19cd",
+  "candidate": "d801cedbbcbdc517893fc1d22f921180b662270225d42fe33c54788c5735c6eb",
+  "old": "if(e.key==='Escape'){if(playing){e.preventDefault();if(battlePaused&&",
+  "new": "if(e.key==='Escape'){if(playing){e.preventDefault();if(e.repeat&&!(window.__AFPDisguisedMatchActive||window.__AFPUseModeNetworkV1&&window.__AFPOnlineContext&&window.__AFPOnlineContext.active))return;if(battlePaused&&"
+}
