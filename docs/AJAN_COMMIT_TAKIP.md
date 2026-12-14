@@ -1,5 +1,7 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+- **2026-12-14 V328 Dot QA**: [`26314fd8`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/26314fd879a81a4415579b364309fb0c5d929c72) M41 iptal edilen yerel ateş topu, M58 çift çene görseli, kullanılmayan WebGL taraması. 144 + 48 + 96 kontrollü kaynak vakası; ayrı aday HTML `86527d1e`; ortak aday, doğal maç, C55 ve AAB doğrulanmadı. M04 çevrimiçi yön eşliği bekliyor; M12 özgün ayrık mızrak/el katmanı yok.
+
 ### 14 Aralık 2026 · V328 · M49 kök işareti + M16 özel birleşik aday
 - [`b2b1d9db`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/b2b1d9dbde0fc86c77f7baf3cb0603b359dfe2a6) · `development/v328-visual-performance` · **TEST BEKLİYOR**. M49, yutulan hedefin yerel kök işaretini gizler; zincir isabeti, hasar ve ağ verisi aynı. Ayrı kaynaktaki 192 eşleştirilmiş kontrol: 96 düzeltme, 96 koruma. M16 84 ayrı kontrolü önceki satırda.
 - Kaynak `b3194a830b75adcec63711c798ef180892caf83aa3f2db382384efd8ed0b0245` → özel M16+M49 aday `81492cfdffa306aba6ca7104e4d56e3139aafcac7ef5dcdaac10214c6217161c`. Beş ayrık çapa, sözdizimi ve birebir geri dönüş geçti. Dosyalar `qa/v328-visual-performance/m49-captive-root-m16-composition/`; özel HTML/Drive/ortak aday/tam maç/Android doğrulaması yok.
