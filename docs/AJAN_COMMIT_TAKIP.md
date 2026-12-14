@@ -2409,7 +2409,7 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
   - f4cecb19: geç gelen makbuz yeni maç ekranını boyamaz.
   - dfac90dd/60141079: PostgreSQL günlüğü olmadan dereceli yerel 1v1 başlamaz.
   - Testler: late-result 6/6, stage-journal-guard 15/15, queue 3/3, recovery 12/12 (VM), tam P0 çıkış 0 (c43d5682 ile P0'a eklendi).
-- [c8601a50](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c8601a50) **Dot r2 (3d27d339) kullanılmadı:** Chromium'da her kule maç sonu `ReferenceError: afpModeRewardModeV37858 is not defined` veriyor (grantProgression, kapanış içindeki yardımcıları göremiyor), maç bitmiyor. Statik denetimde görünmüyordu.
+- [c8601a50](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c8601a501a6755c6f66688f55a5f876e5092fcdb) **Dot r2 (3d27d339) kullanılmadı:** Chromium'da her kule maç sonu `ReferenceError: afpModeRewardModeV37858 is not defined` veriyor (grantProgression, kapanış içindeki yardımcıları göremiyor), maç bitmiyor. Statik denetimde görünmüyordu.
 - **r3 = r2 + `window.__AFPTowerAtomicV37858` köprüsü** (kapanış içinde). Chromium, tohum 51150:
   - Galibiyet: kat 5→6, +260 kredi, +4 Kule Mührü; kayıt ve iki soğuk açılışta aynı.
   - Mağlubiyet: kat aynı, yenilgi kaydı, 0 mühür.
@@ -2419,7 +2419,7 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 
 
 ### 14 Aralık 2026 · ChatGPT RC1.5 bağımsız Duet test entegrasyonu
-- QA `qa/rc15-final-2660675a-queue-receipt`: [56a5f73c](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/56a5f73c6b855d8e01e0e9b022d1650966803e27). Duet 0e0d7a94 `sunucu/duel/recovery.test.cjs` exact blob be1295e977863ef5acdd50b296e9e2ea34b617ba; önceki QA ve Duet taban blobu 526f802a birebir. JS parse ve 7 yapısal kontrol PASS, GitHub readback exact. Duet VM 3x12/12 raporladı; birleşik QA Chromium/PostgreSQL testi bu oturumda çalıştırılmadı (yerel repo/ağ ve PostgreSQL eksik). Ürün kodu değiştirilmedi.
+- QA `qa/rc15-final-2660675a-queue-receipt`: [56a5f73c](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/56a5f73c6b855d8e01e0e9b022d1650966803e27). Duet [0e0d7a94](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/0e0d7a940fa3e9fc3a04187a11db1c9fdb4be0c8) (03.22 TSİ) `sunucu/duel/recovery.test.cjs` exact blob be1295e977863ef5acdd50b296e9e2ea34b617ba; önceki QA ve Duet taban blobu 526f802a birebir. JS parse ve 7 yapısal kontrol PASS, GitHub readback exact. Duet VM 3x12/12 raporladı; birleşik QA Chromium/PostgreSQL testi bu oturumda çalıştırılmadı (yerel repo/ağ ve PostgreSQL eksik). Ürün kodu değiştirilmedi.
 - Claude c8601a50 Doruk r3 kapsam köprüsü ve 9/9 mod kanıtı raporlandı; Dot bağımsız kabulü açık. QA istemci blobu Claude ile aynı ancak Doruk henüz QA'ya taşınmadı. Claude ve QA imza betikleri farklı: Claude eski 7cd5ce8c/4fd8ae3c pinini taşıyor, QA UNAPPROVED kilidi korunuyor. Yeni exact AAB ve HTML doğrulanmadan imzalama yapılmamalı. Duet test değişikliği sunucu/istemci paketini değiştirmez.
 - Render Free gerçek 512 MiB yük, şifreli sahip yedeği, fiziksel Android ve Google giriş, nihai APK/AAB, canlı geçiş onayı açık. Ajan dalları, canlı servis, ana dal ve Play değiştirilmedi. Yayın RED.
 
