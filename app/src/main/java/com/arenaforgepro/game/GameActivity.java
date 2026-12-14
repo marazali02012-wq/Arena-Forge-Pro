@@ -56,6 +56,7 @@ public final class GameActivity extends Activity {
     private AlertDialog exitDialog;
     private AlertDialog gameDialog;
     private PlayUpdateGate updateGate;
+    private PlayBillingBridge billingBridge;
 
     @Override
     @SuppressLint("SetJavaScriptEnabled")
@@ -125,6 +126,12 @@ public final class GameActivity extends Activity {
         }
         // v3.60.306: "Google ile devam et" için güvenli köprü (yalnız yerel oyun sayfası; yalnız Supabase Google giriş adresi açılır).
         game.addJavascriptInterface(new AuthBridge(), "AFPAndroidAuth");
+        // V328: Google Play Billing köprüsü. Ödül vermez, tüketmez; jetonu sunucu doğrulaması için oyuna iletir.
+        billingBridge = new PlayBillingBridge(this, new PlayBillingBridge.PageAccess() {
+            @Override public WebView game() { return game; }
+            @Override public boolean isLocalPage(Uri uri) { return isLocal(uri); }
+        });
+        game.addJavascriptInterface(billingBridge, "AFPPlayNative");
         captureAuthCallback(getIntent());
         game.loadUrl(START);
         if (BuildConfig.DIAG) startLayoutDiagnostics(root);
@@ -440,6 +447,7 @@ public final class GameActivity extends Activity {
         super.onResume();
         if (game != null) game.onResume();
         if (updateGate != null) updateGate.onResume();
+        if (billingBridge != null) billingBridge.onResume();
     }
 
     @Override
@@ -452,6 +460,7 @@ public final class GameActivity extends Activity {
     @Override
     protected void onDestroy() {
         if (updateGate != null) updateGate.destroy();
+        if (billingBridge != null) { billingBridge.destroy(); billingBridge = null; }
         if (game != null) {
             ((FrameLayout) game.getParent()).removeView(game);
             game.destroy();
@@ -562,6 +571,7 @@ public final class GameActivity extends Activity {
 
         @Override
         public void onPageStarted(WebView view, String url, android.graphics.Bitmap favicon) {
+            if (view == game && billingBridge != null) billingBridge.onPageChanged(url);
             if (START.equals(url)) {
                 pageReady = false;
                 final long generation = ++loadingGeneration;
