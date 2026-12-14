@@ -1,5 +1,12 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### V328 · 14 Aralık · Duraklatmada bekleyen kart
+- [9ebf00a8](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/9ebf00a8fe3a317ea67dba3a860114160f98a7fd) · Grup 3 · `development/v328-visual-performance` · **TEST BEKLİYOR** (telefon).
+- Değişiklik: Yalnız çevrimdışı, ekrandan kabul edilen duraklatmada bekleyen kart sürüklemesini iptal et. Test ve küçük tersinir yama: `qa/v328-visual-performance/manual-pause/`.
+- Kaynak SHA-256 `aec19030ea041b4445eff65043f61fcb78749d9642c470e564efdfa42fca19cd`; hesaplanan aday `8e58132f5b1b053249b4c4e13fe723adc54924d4fb826f14c0cfee1291e8ebcb`.
+- 20 eşleştirilmiş kaynak testi: yanlış kart harcaması 8/8 → 0/8; yeni sürükleme, arka plan ve çevrim içi duraklatma korumaları eşleşti. Gerçek savaş/telefon onayı ve Drive paket yedeği yok.
+
+
 ### 14 Aralık · Dot V328 · tarayıcı kontrolü ve WebGL tarama adayı
 
 - [4e061321 QA](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4e06132110ab756f27159f69ab1845428b47955e): aynı Chromium 4 KB/32 MiB/121.575.617 B etkisiz HTML 3/3 açtı; dosya boyutu tek başına bu koşuda çökme üretmedi, oyun/yoğun sahne kök nedeni açık. [52d37acd](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/52d37acd0c92154a7171aa79a9cd507c61a8d6c2) izole WebGL taraması fark testi bağımsız 64/64; 50 nesne senaryosunda 153 gereksiz çözümleyici çağrısı çıkarıldı, FPS ve gerçek piksel ölçülmedi; 2D çökmesini açıklamaz. Aday SHA 01cf6119…, oyuna/pakete alınmadı. Fiziksel Android/Drive yok.
