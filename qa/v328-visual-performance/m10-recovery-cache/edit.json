@@ -1,0 +1,13 @@
+{
+  "base": "af55c35500020bde51a38e9bae5d718d4b695f978a066132bdf9e56d6eabf8d8",
+  "changes": [
+    {
+      "old": " const due=changed||age>48||(walking&&simAge>=30&&phase!==e.phase);",
+      "new": " const m10Rec=key.heroType==='af37_kizil_duellocu'&&K.name===key.heroType&&key._af285S===3&&!!st?.P?.bulkGrip;\n const m10Released=e?.m10Rec&&!key._af285S&&!st?.P?.bulkGrip&&st?.tau==null;\n const due=changed||m10Released||age>48||(walking&&simAge>=30&&phase!==e.phase);"
+    },
+    {
+      "old": "     e.phase=phase;e.side=side;e.planted=!!walking;",
+      "new": "     e.phase=phase;e.side=side;e.planted=!!walking; e.m10Rec=m10Rec;"
+    }
+  ]
+}

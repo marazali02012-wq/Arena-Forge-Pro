@@ -1,0 +1,172 @@
+{
+  "red": [
+    {
+      "width": 740,
+      "team": "enemy",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 3,
+      "firstFrameBaked": false
+    },
+    {
+      "width": 740,
+      "team": "ally",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 3,
+      "firstFrameBaked": false
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 3,
+      "firstFrameBaked": false
+    },
+    {
+      "width": 800,
+      "team": "ally",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 3,
+      "firstFrameBaked": false
+    }
+  ],
+  "green": [
+    {
+      "width": 740,
+      "team": "enemy",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 0,
+      "firstFrameBaked": true
+    },
+    {
+      "width": 740,
+      "team": "ally",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 0,
+      "firstFrameBaked": true
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 0,
+      "firstFrameBaked": true
+    },
+    {
+      "width": 800,
+      "team": "ally",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 0,
+      "firstFrameBaked": true
+    }
+  ],
+  "cap": [
+    {
+      "width": 740,
+      "team": "enemy",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 1,
+      "firstFrameBaked": false
+    },
+    {
+      "width": 740,
+      "team": "ally",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 1,
+      "firstFrameBaked": false
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 1,
+      "firstFrameBaked": false
+    },
+    {
+      "width": 800,
+      "team": "ally",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 1,
+      "firstFrameBaked": false
+    }
+  ],
+  "time": [
+    {
+      "width": 740,
+      "team": "enemy",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 1,
+      "firstFrameBaked": false
+    },
+    {
+      "width": 740,
+      "team": "ally",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 1,
+      "firstFrameBaked": false
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 1,
+      "firstFrameBaked": false
+    },
+    {
+      "width": 800,
+      "team": "ally",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 1,
+      "firstFrameBaked": false
+    }
+  ],
+  "turn": [
+    {
+      "width": 740,
+      "team": "enemy",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 1,
+      "firstFrameBaked": false
+    },
+    {
+      "width": 740,
+      "team": "ally",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 1,
+      "firstFrameBaked": false
+    },
+    {
+      "width": 800,
+      "team": "enemy",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 1,
+      "firstFrameBaked": false
+    },
+    {
+      "width": 800,
+      "team": "ally",
+      "normalHits": 2,
+      "bakes": 39,
+      "firstFreshAfterRecovery": 1,
+      "firstFrameBaked": false
+    }
+  ]
+}
