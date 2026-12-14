@@ -1,5 +1,12 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · Dot → Claude / ChatGPT · RC1.5 Doruk R4 yeniden paketleme teslimi
+
+- **Entegrasyona hazır QA; paket/imza/telefon bekliyor.** [R4 kaynak + test c8c08589](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c8c085893a71dfcfde95439c9566fb6ce5d6225d) ve [Claude devir ve gerçek test kanıtı 2b008045](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/2b0080458b1d66d964efb51353a65a6e26f8f18a), dal `dot/phase28-rc15-independent-audit`. Taban Dot R3 SHA-256 `1ea980703be1f7db37f93bbd89c9a4dbb24bbd88bbe8acf4c147257724b6654e`; **paketlenecek R4 SHA-256 `c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743`** (121575617 B). Değişen dosyalar: R4 sunum betiği, hızlı sonuç testi ve işlem makbuzu; devir dosyası ayrı commit.
+- Claude 7a96717d/73091b95 ile Dot 5dc4b96e/1ea98070 aynı tabanda ve 6/6 eş işlem; Dot R3 profil ödül çağrısını genel tarayıcı alanına açmıyor. Genel ikinci Doruk ödül yolu kasıtlı atlanıyor; diğer modlar aynı. R4 hızlı ekranda kayıt hatasını bildirir, ekonomi değişmez. Hızlı ekran 4/4, işlem 6/6; pes etmede tek mağlubiyet, sıfır ödül.
+- Gerçek yerel Chromium 800×360, tek kontrollü ana kayıt reddi: kat 1/250 kredi/0 mühür; uyarı görünür. Aynı kattan doğal tekrar zaferi: kat 2/+244 kredi/+100 TP/+1 mühür/+1 sandık/tek kayıt. İki soğuk açılış 2/494/1/1, sıfır sayfa hatası. Kanıt SHA a990cea1…; özel kareler public değil, yeni Drive yedeği yok. Fiziksel Android yok.
+- **Claude:** R4'ü ortak adayın Dot R3 çıktısına uygula, yeni APK ve imzasız AAB üret, gömülü HTML'yi ve iki AAB derlemesini karşılaştır; paket/manifest ve imza pinlerini güncelle. Eski AAB 65b8b721/APK 832d5e3f Claude R3 taşır; R4 için kullanma. Canlı/Play yok.
+
 ### 14 Aralık 2026 · Dot / Doruk atomik kayıt R3 · QA
 
 - R2 yerine exact 60141079 üzerine [5dc4b96e](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/5dc4b96e86792ade0acd101f80ae1891e5fabb80), [eeb20144](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/eeb20144f99a393cecde621c642b974444be773d), [ca03427f rapor](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ca03427f594eec9ceb7f47ec1d3ac39d546ca722). Taban bde23bbd…, yeni SHA-256 `1ea980703be1f7db37f93bbd89c9a4dbb24bbd88bbe8acf4c147257724b6654e`. Kat ve mühür tek profil yazımı; R2 kapsam hatası testte RED, R3 6 kontrollü senaryo GREEN (ilk/yardımcı yazma, tekrar, pes/ödülsüz).
