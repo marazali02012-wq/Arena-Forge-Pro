@@ -1,5 +1,7 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+- **2026-12-14 V328 Dot M44/M45**: [`6049bfae`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/6049bfaebe17a97700be6ef77947e9b05024b83d) yutulmuş ruhun hatalı kaybolma parlaması yalnız çizimde gizleniyor. 720 kontrollü kaynak vakası + 96 aynı kare ölüm kontrolü; efekt kuyruğu ve ağ aynı. Ayrı aday `6b0f20f8`, geri dönüş `4b17d15e`. Kuyruktan silen eski aday reddedildi. Ortak aday, gerçek maç ve fiziksel Android testi bekliyor.
+
 - **2026-12-14 V328 Dot M05/M53**: [`d6b67b6f`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/d6b67b6ffa5d5c0172a23ad62f059f06e87f20ba) M05 kesik izi gerçek isabet konumuna sabitlendi, M53 iptal edilen saldırı izi kaldırıldı ve gerçekleşmiş efekt süresi korundu. 144 + 96 ayrı kontrollü kaynak vakası; birleşik aday `4b17d15e`, geri dönüş `67026d92`. Ortak aday, doğal maç, C55 ve AAB doğrulanmadı. M42 çevrimiçi görsel fark nedeniyle beklemede.
 
 - **2026-12-14 V328 Dot M05**: [`e25acfbb`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/e25acfbb9fec9887238245e4cba3a1e62e7b568e) bağışık hedefin sahte temas efektini engeller; 84 kontrollü kaynak vakası, 24 düzeltme, gerçekten hasar emen kalkan tepkisi korunur. Ayrı aday `67026d92`, ters uygulama `86527d1e` ile birebir. Ortak aday, gerçek maç ve fiziksel Android onayı yok.
