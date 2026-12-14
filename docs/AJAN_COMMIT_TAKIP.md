@@ -1,5 +1,10 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · V328 · M03 yön normalizasyonu devir kapısı
+- [`a6fed42f`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a6fed42f22555e145781f1311aa1d8035c7e4f95) · `development/v328-visual-performance` · **TEST BEKLİYOR; QA tarifi, oyun yaması uygulanmadı**. M03 koşullu +10 B düzeltme ve geri alma, beş sentetik kontrol geçti. Önceden 32 yön eşleştirmesi ve 64 gerçek poz farkı kaynak kontrolü. Gereken özel ortak HTML `8aebbf54fcb4c9e02d9d7ea8cfa05b1a3de7b2997a4c4b5ad87f266ecb862250` erişilemedi; yeni aday hash'i, Drive yedeği veya maç/Android kabulü yok. Dosyalar `qa/v328-visual-performance/m03-mirror-gate/`.
+- 154b üzerinde M25 hazır düzeltme 48 kapsamlı kontrol, M37 48 kaynak kontrolü, M54 yakalama koruması mevcut. Mevcut 50 birimlik sentetik ölçümde dört p95 4,4/4,3/4,3/4,5 ms; tek 233,3 ms boşluk ve bellek artışının kökü belirsiz. Aynı süreçte ana üsse dönüş/yeni maç örneği yok; tekrar tarayıcı koşulmadı.
+
+
 ### 14 Aralık 2026 · V328 · Dot M52 ve ölçüm bağlantısı
 - [`a7f6542f`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/a7f6542fc872f2e3b528f63e4aa59d1e0a74063d) · `development/v328-visual-performance` · **TEST BEKLİYOR**. M52 yerel kalkan kubbesi: 72 kaynak senaryosu, 48 görünürlük düzeltmesi ve 24 daha güçlü kalkan kontrolü. Ağ/oyun kuralları aynı. Özel Dot kaynak `cd46d4cf4f6ab0e7cf5c38a965514d3812b55aab6c1f3fa91d6d45d12e6798f7` → aday `154b0550d24ffc2ffe0b4aa7b02022aaeb5fe2649e276db8a990d24240d318cf`; sözdizimi ve birebir geri dönüş geçti. Dosyalar `qa/v328-visual-performance/m52-captive-dome/`, yeni Drive kopyası yok; ortak/tam maç/Android bekliyor.
 - [`c242623b`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c242623b5171743c5a4acb648d32aa0983dd06e8) · **yalnız QA**: `hitch-probe-wiring/` eski test düzeneğine zaman damgalı ölçüm bağlandı; üç simüle test geçti. Eski 233 ms boşluğun nedeni hâlâ doğrulanmadı.
