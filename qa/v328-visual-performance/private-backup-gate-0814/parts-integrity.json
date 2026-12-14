@@ -1,0 +1,28 @@
+{
+  "type": "byte parts of ordinary single-file ZIP; concatenate 01,02,03 in order before extracting",
+  "zip_sha256": "e81616f362594ac5924b63271c705d673520a00aa75ae99ce901860299c7d9ca",
+  "html_sha256": "54ba781a9f15525d13366a3974449355369cfa19a7d33c75525ac1ce0d1410e8",
+  "html_bytes": 121581009,
+  "parts": [
+    {
+      "name": "V328-54ba781a-QA.zip.part01",
+      "bytes": 29999999,
+      "sha256": "d544217e7e0d409a7c26945bfee370fb404b7ffb880a019ceadf22a5af5e534d",
+      "md5": "47568bb270580d3f468346b497637f09"
+    },
+    {
+      "name": "V328-54ba781a-QA.zip.part02",
+      "bytes": 29999999,
+      "sha256": "50c64cd72903a848241322d94c2cb5ee0b7f21dec033ee946094444f98d6ba8a",
+      "md5": "bafec26139d339c61083615dff67fb5c"
+    },
+    {
+      "name": "V328-54ba781a-QA.zip.part03",
+      "bytes": 28986925,
+      "sha256": "21684fa82d8a866619da2da77cea394dd374b7b12ba1dddacd4783b89c6c38e3",
+      "md5": "54dc10ba8ccd7cd515f53e4227cb3c05"
+    }
+  ],
+  "android_verified": false,
+  "real_match_verified": false
+}
