@@ -14,25 +14,42 @@ window.__v328RenderFixture=async function(count,seconds){
     return {...b,x:.19+(i%17)*.037,lane:i%3,hp:b.hp,maxHp:b.maxHp};
   });
   const frame=[],draws=[],long=[],heap=[],heapNow=()=>performance.memory?.usedJSHeapSize??null;
-  let first=0,lastRaf=0,lastHeap=0,next,start=performance.now();
+  let first=null,lastRaf=null,lastHeap=null,next,start=performance.now(),lastReport=-5000,pending=null,reportError=null,maxGap=0;
+  // Optional QA host binding: small durable checkpoints, not game state or full images.
+  const progress=(phase,elapsed)=>{
+   if(typeof window.__v328ReportProgress!=='function'||pending)return;
+   const snapshot={phase,count,seconds,elapsed_ms:elapsed,frames:frame.length,draws:draws.length,
+     heap_bytes:heapNow(),max_gap_ms:maxGap,draw_errors:window.__afDrawErrors??0,tick_errors:window.__arenaForgeTickErrors??0};
+   try{pending=Promise.resolve(window.__v328ReportProgress(snapshot)).catch(e=>{reportError=String(e);}).finally(()=>{pending=null;});}
+   catch(e){reportError=String(e);}
+  };
   const obs=new PerformanceObserver(list=>{for(const x of list.getEntries())long.push(x.duration);});
   try{obs.observe({type:'longtask'});}catch(_){}
   try{
    units=drawFixture;window.__v328SectionTotals=Object.create(null);
+   progress('start',0);
    await new Promise((resolve,reject)=>{
     const step=t=>{
-      if(!first)first=t;
-      if(lastRaf)frame.push([t-first,t-lastRaf]);
-      if(t-lastHeap>=1000){lastHeap=t;heap.push([t-first,heapNow()]);}
+      if(reportError){reject(Error('checkpoint failed: '+reportError));return;}
+      if(document.visibilityState==='hidden'){reject(Error('fixture became hidden'));return;}
+      if(first===null)first=t;
+      if(lastRaf!==null){const gap=t-lastRaf;frame.push([t-first,gap]);maxGap=Math.max(maxGap,gap);}
+      if(lastHeap===null||t-lastHeap>=1000){lastHeap=t;heap.push([t-first,heapNow()]);}
       lastRaf=t;
       try{const a=performance.now();draw(1/60);draws.push([t-first,performance.now()-a]);}
       catch(e){reject(e);return;}
+      if(t-first-lastReport>=5000&&!pending){lastReport=t-first;progress('sample',t-first);}
       if(t-first>=seconds*1000){resolve();return;}
       next=requestAnimationFrame(step);
     };next=requestAnimationFrame(step);
    });
    // Capture before finally restores original actors; outside timed measurement.
    const wall_ms=performance.now()-start;
+   if(pending)await pending;
+   if(reportError)throw Error('checkpoint failed: '+reportError);
+   progress('measurement-complete',lastRaf-first);
+   if(pending)await pending;
+   if(reportError)throw Error('checkpoint failed: '+reportError);
    const canvas=document.querySelector('#game');
    if(units!==drawFixture||units.length!==count||!canvas||typeof canvas.toDataURL!=='function')throw Error('fixture evidence unavailable');
    const canvasPng=canvas.toDataURL('image/png');
