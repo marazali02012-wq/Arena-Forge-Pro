@@ -1,0 +1,9 @@
+# V328 native preflight — 7b4b5257
+
+**HOLD — no AAB produced.** No signing, Play upload, production DB or Render change.
+
+- Confirmed development HEAD `7b4b5257deecb4727fc2e305175b6ad61c9a74d2` and command-centre source pins at `5b2a9ad0`. Native input files read back and verified against 11 Git blob IDs. The repository asset HTML is 68,596,006 bytes, not the expected V328 HTML. Repository versionCode is 309; tested local preflight uses 328 only. App ID com.arenaforgepro.game, release minSdk 24, compileSdk/targetSdk 36.
+- Android 36 platform and build-tools 36.0.0 present, Gradle 8.13 launches with a fresh working cache. Initial Gradle native compile blocked resolving the Android plugin marker in the configured repositories. No Gradle success is claimed here.
+- Downloaded actual Google Maven `com.android.billingclient:billing:9.1.0` AAR, ZIP integrity passes, SHA-256 `d28286d4e4c18725510980de01211d9b72501e7146d96817fa0c9999af9b0d22`. `PlayBillingBridge.java` compiled with JDK 21 javac `--release 17 -Xlint:all` using its actual classes.jar and the Android 36 SDK (exit 0, 3 class files). This is neither a full Gradle build nor a payment test.
+- Expected private HTML SHA-256 `9f20da187de7884237b81ee6b722797e3c43017522070a9ce86918d67c109524`; expected Android-staged HTML `754415513f293570049cd8f5fd50aa9c5f17fd1ced40c5af8abcf7e0760273f9`. Neither byte stream nor current recovery ZIP was accessible from this workspace. Sales-off is recorded upstream and must be rechecked against the exact source at packaging. Play Console redirected to Google account sign-in; version-code availability remains unverified.
+- On source handoff: check both pins and sales off, stage into fresh checkout, run `:app:bundleRelease` without signing and verify bundletool validate, base manifest, billing permission, archive integrity, embedded HTML, signer absence and final SHA-256. Upload only privately after verification. Do not package the older repository asset.
