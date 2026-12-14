@@ -1,7 +1,7 @@
 M	Kaynak kimliği	Kaynak varlığı	Tam görsel kabul	Son durum	Not
 M01	af37_kilicli_asker	Doğrulandı (1f178f69)	HAYIR	AÇIK	Doğal tarama yok; kontrollü R4 örtüşme (%64–66) ve ayrı özgün katman engeli.
 M02	af37_agir_zirhli	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
-M03	af37_orman_okcu	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
+M03	af37_orman_okcu	Doğrulandı (1f178f69)	HAYIR	ADAY	Yayın çizim önbelleği geç yükleniyor: ~8 px; izole aday 20 örnekte eski çizim 1,47 px altı.
 M04	afn_sicrayan_kocbasi	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M05	afn_alize_bicakli	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M06	afn_bulut_dalgici	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
@@ -11,7 +11,7 @@ M09	af37_cuce_savasci	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 t
 M10	af37_kizil_duellocu	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M11	af37_dovus_ustasi	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M12	af37_dovus_ustasi_ii	Doğrulandı (1f178f69)	HAYIR	AÇIK	112→94→78 gerçek kontrollü isabet; üst/alt sap farklı kemikte, ayrı mızrak lazım.
-M13	af37_elit_kadin_savasci	Doğrulandı (1f178f69)	HAYIR	AÇIK	Kavrama silah kemiğinde, balta ağzı gövdede; ayrı maskenin nötr eşitliği açık.
+M13	af37_elit_kadin_savasci	Doğrulandı (1f178f69)	HAYIR	RED	İki distal-ağız maskesi sap-el birleşiminde boşluk veya üst üste binme üretti.
 M14	af37_samuray	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M15	af37_ork_savasci	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M16	af37_iskelet_savasci	Doğrulandı (1f178f69)	HAYIR	ADAY	Dar aynı-tick yürüyüş koruması; 56/64→64/64 kaynak.
@@ -24,19 +24,19 @@ M22	afn_ayaz_kalkanlisi	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4
 M23	afn_kehribar_sovalye	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M24	afn_kutup_kiricisi	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M25	afn_ocak_dovucusu	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
-M26	af37_tas_devi	Doğrulandı (1f178f69)	HAYIR	ADAY	WK2 faz çıpası, hasardan sonra 2→0. Eski geniş yama RED.
+M26	af37_tas_devi	Doğrulandı (1f178f69)	HAYIR	ADAY	Hurt + gerçek yeni adım faz çıpası; eski yeniden-çizim karşıörneği giderildi.
 M27	af37_kristal_golem	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M28	af37_lav_golemi	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M29	afn_kok_titani	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
-M30	af37_ates_elementali	Doğrulandı (1f178f69)	HAYIR	ADAY	WK2 faz çıpası, ilk normal adım aynı. Ayrı redraw adayı birleştirilmedi.
-M31	af37_buz_elementali	Doğrulandı (1f178f69)	HAYIR	ADAY	Dar WK2 faz çıpası ve özel atlas önizleme.
+M30	af37_ates_elementali	Doğrulandı (1f178f69)	HAYIR	ADAY	Eski çıpa RED; zaman/oyun ve ekran adımı korumalı yeni aday.
+M31	af37_buz_elementali	Doğrulandı (1f178f69)	HAYIR	ADAY	Ortak korumalı WK2 faz çıpası; özel atlas önce/sonra var.
 M32	af37_kesifci	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M33	af37_arbaletci	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M34	af37_muhendis_nisanci	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M35	af37_savas_muhendisi	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M36	af37_alev_silahcisi	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M37	afn_el_arabali_topcu	Doğrulandı (1f178f69)	HAYIR	AÇIK	Mevcut efekt korunuyor; gerçek rakip BOT/hasar+efekt tanıklığı açık.
-M38	afn_donuk_mizrakci	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
+M38	afn_donuk_mizrakci	Doğrulandı (1f178f69)	HAYIR	KORUNDU	Normal saldırı yakın dövüş; mermi adayı ulaşılmaz, özel yol ayrı.
 M39	mage	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M40	af37_mavi_buyucu	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M41	af37_ates_buyucusu	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
@@ -57,4 +57,4 @@ M55	afn_kirik_saat_efendisi	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exac
 M56	afn_mantar_davulcusu	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M57	afn_sedef_pervane	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
 M58	afn_gece_yirticisi	Doğrulandı (1f178f69)	HAYIR	BEKLİYOR	Güncel exact R4 tam doğal iki-yön/üç-koridor kabulü kaydı yok.
-M59	afn_zincir_kiran	Doğrulandı (1f178f69)	HAYIR	ADAY	48 kontrollü doğal motor fazı örneği; ayrı reel-only 80 ms kaynak deneyi.
+M59	afn_zincir_kiran	Doğrulandı (1f178f69)	HAYIR	ADAY	İzole zincir çekiş görsel tarifi ve 168 koruma vakası; gerçek savaş açık.
