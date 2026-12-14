@@ -1,5 +1,12 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### V328 · 14 Aralık · Çevrimdışı pencere dönüşü
+- [ecbfa98c](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/ecbfa98c91bca3909adb39a7f1f2292b26dcef9b) · Grup 2 + Grup 4 · `development/v328-visual-performance` · **TEST BEKLİYOR** (telefon).
+- Çıkış veya Ayarlar açıksa çevrimdışı dönüşte ikinci Duraklat ekranını açma. `qa/v328-visual-performance/foreground-overlays/` altında ayrı ve tersinir yama.
+- Kaynak `aec19030ea041b4445eff65043f61fcb78749d9642c470e564efdfa42fca19cd`; yalnız pencere `d6dbeae72eb764c0b126b3bff1462ea08c73240e4e4906d5a6251e5c6330fe8d`; manuel duraklatmayla hesaplanan birleşik `98031ceb16ba783a85df45c765c8502650264c9147b1d62dd1b6abf0ae33f2b8`.
+- 40 eşli kaynak senaryosu ve bağımsız 40 kontrol geçti; Hayır/Geri/Yankı/çevrim içi korundu. Birleşik motor ayrıştırma ve tersine dönüş doğrulandı. Android, gerçek maç ve Drive henüz yok.
+
+
 ### V328 · 14 Aralık · Duraklatmada bekleyen kart
 - [9ebf00a8](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/9ebf00a8fe3a317ea67dba3a860114160f98a7fd) · Grup 3 · `development/v328-visual-performance` · **TEST BEKLİYOR** (telefon).
 - Değişiklik: Yalnız çevrimdışı, ekrandan kabul edilen duraklatmada bekleyen kart sürüklemesini iptal et. Test ve küçük tersinir yama: `qa/v328-visual-performance/manual-pause/`.
