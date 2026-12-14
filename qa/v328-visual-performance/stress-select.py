@@ -119,8 +119,18 @@ def main():
                 before=perf_session.send('Performance.getMetrics')['metrics']
                 stats=p.evaluate("([n,t])=>window.__v328RenderFixture(n,t)",[n,arg.seconds])
                 stats['cdpBefore']=before;stats['cdpAfter']=perf_session.send('Performance.getMetrics')['metrics'];perf_session.detach()
+                # Canvas evidence captured before copied actors were restored.
+                import base64, struct
+                prefix='data:image/png;base64,'
+                payload=stats.pop('canvasPng')
+                check(payload.startswith(prefix),'invalid fixture PNG data URL')
+                png=base64.b64decode(payload[len(prefix):],validate=True)
+                check(len(png)>=33 and png[:8]==b'\x89PNG\r\n\x1a\n' and png[12:16]==b'IHDR','invalid fixture PNG header')
+                check(struct.unpack('>II',png[16:24])==(stats['canvasWidth'],stats['canvasHeight']),'fixture PNG dimension mismatch')
+                proof=raw/f'fixture-{n}-canvas.png'
+                proof.write_bytes(png)
+                stats['canvasEvidence']=ref(proof)
                 dump(raw/f'load-{n}.json',stats);print('matrix',n,len(stats['frame']),flush=True)
-                if n==50:shot('fixture-50-return')
               result['stopped_real_match_at']=s['snap'].get('elapsed',None)
               return result
             if len(s['terms'])>=round_no:raise ValueError('no warm actor fixture before terminal')
