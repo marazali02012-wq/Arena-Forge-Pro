@@ -1,0 +1,32 @@
+{
+  "source": "c36edf5c424f5d725bbbb9d0b0cd70abd5ac82e54243b3a0507c724a950ec890",
+  "output": "9ece550909d808eb384f1a69159a5e9f3a4762a40163720a0f38e4257f88bab8",
+  "offsets": [
+    {
+      "offset": 60553878,
+      "old": 436,
+      "new": 590
+    },
+    {
+      "offset": 65361318,
+      "old": 144,
+      "new": 419
+    },
+    {
+      "offset": 65362346,
+      "old": 101,
+      "new": 263
+    },
+    {
+      "offset": 67763819,
+      "old": 144,
+      "new": 419
+    },
+    {
+      "offset": 67764951,
+      "old": 101,
+      "new": 263
+    }
+  ],
+  "inverse": "c36edf5c424f5d725bbbb9d0b0cd70abd5ac82e54243b3a0507c724a950ec890"
+}
