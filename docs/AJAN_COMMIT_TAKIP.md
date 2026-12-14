@@ -1,5 +1,13 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık 2026 · V328 ödeme QA, canlı açılış HOLD
+`development/v328-visual-performance`; ayrı HTML `f8c8090f…` değişmedi. Üretici geçici yerel SQLite ve taklit Google servisiyle 28/28 kontrol, tek süreçte 40 eşzamanlı doğrulamadan tek kayıt bildirdi. Bu test gerçek ödeme, dağıtık sunucu, fiziksel cihaz veya PostgreSQL kanıtı değil. Satış kapalı, taslak fiyatlar onaylı değil, AAB ve ortak oyun değişmedi. Yeni harici yedek doğrulanmadı.
+- 2026-12-14T18:26:19Z · [`c32aeccd`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c32aeccd77ee3b4bb27f3d5c7de2260ef6c6df6e) · QA V328: record isolated purchase safety tests and production gates [skip ci] · `qa/v328-visual-performance/growth-store-20261214/PAYMENT-QA.md`.
+- 2026-12-14T18:25:56Z · [`cac75038`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/cac7503857659b7729be2df207ad9de3b6177455) · QA V328: verify async payment adapter and transaction rollback [skip ci] · `qa/v328-visual-performance/growth-store-20261214/payment-core.test.cjs`.
+- 2026-12-14T18:25:53Z · [`4a62482a`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/4a62482a2ac67f21aac86fc87ea6a24bd177dd21) · QA V328: await durable purchase storage adapter [skip ci] · `qa/v328-visual-performance/growth-store-20261214/payment-core.cjs`.
+- 2026-12-14T18:25:20Z · [`782e4007`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/782e4007d3d4a083e7b4249db0df2b123288d535) · QA V328: 28 isolated transactional purchase tests [skip ci] · `qa/v328-visual-performance/growth-store-20261214/payment-core.test.cjs`.
+- 2026-12-14T18:24:29Z · [`c9e306fb`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/c9e306fb3a76cca2acdf9cddaaa6b23bfc12703d) · QA V328: fail-closed growth purchase verification contract [skip ci] · `qa/v328-visual-performance/growth-store-20261214/payment-core.cjs`.
+
 ### 14 Aralık 2026 · V328 ayrı mağaza önizlemesi, satış kapalı
 `development/v328-visual-performance`; özel önizleme girdisi `00fa35d5…` → ayrı `f8c8090fb095bdf5798cac86e72c74fe41c791f20c1c96b94afe2d812d3e793c` (121.641.498 B). Üretici 200 kontrollü VM kontrolü, kapalı satın alma düğmeleri, iki değişen betikte sözdizimi ve birebir geri alma bildirdi. Fiziksel cihaz, gerçek ödeme, yayın ve AAB yok; taslak fiyatlar onaylı değil. Yerel özel ZIP CRC/SHA kayıtlı, harici yedek doğrulanmadı. Ortak oyun adayına alınmadı.
 - 2026-12-14T17:59:02Z · [`627e0fa5`](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/627e0fa5aef796063421abc91b025219f841f6f4) · QA V328: record store preview tests, native and server payment gates [skip ci] · `qa/v328-visual-performance/growth-store-20261214/README.md`.
