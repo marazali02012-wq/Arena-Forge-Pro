@@ -1,0 +1,10 @@
+{
+  "scope": "Exact source Node VM; mocked dependencies and Canvas calls, not bot game/device",
+  "count": 24,
+  "falsePinkBefore": 12,
+  "falsePinkAfter": 0,
+  "trueExecutionsPreserved": 6,
+  "normalPreserved": 6,
+  "mechanicsAndDashTraceEqual": 24,
+  "candidateSHA256": "9e6fbe41c74c6134ed4697242f536629501f2815a378bc03687ab073784cca51"
+}

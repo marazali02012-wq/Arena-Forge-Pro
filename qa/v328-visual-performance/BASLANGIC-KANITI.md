@@ -1,0 +1,17 @@
+# V328: R4 koruma ve ilk P0 ölçüm kapısı
+Taban `f468af08`, HTML SHA-256 `c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743`. R4 kaynaklarına ve paketlere dokunulmadı. Manifest R4 AAB `fe9dd08d…` ve APK `01f0d534…` bekliyor; bu oturumda paket baytları yeniden doğrulanmadı. Bu dizin QA araçları ve izole adaydır; V328 oyun kaynak değişikliği veya APK/AAB değildir.
+
+## Performans
+- Exact R4, normal görünür arayüz ve kart bırakmayla 740×360 yerel Doruk BOT maçı: 38,67 oyun sn, 10 kart, tepe 13 birim, doğal zafer, 0 sayfa hatası. Aktif savaşta 2.204 tarayıcı kare aralığı: 57,17 ort. rAF/s, p95 16,8 ms, p99 33,4 ms, en kötü 83,3 ms. CDP ana iş parçacığı görev toplamı 17,43 s/38,75 s, JS çalışma 5,80 s. JS heap 109,88→114,09 MB: RAM veya sızıntı kanıtı değil. İlk 800 px ağır CPU-profili denemesinde renderer kapandı; ürün hatası/telefonda çökme olarak gösterilmedi. 740 px natural kanıt `4e77752e8615199cd81d7d13b997f77c138a994b5d940bd03b4258ad3b1a31cf`.
+- 800×360 test kopyası, dokuz doğal savaş birimi şablonu, simülasyon durduruldu; yalnız 10/20/30/50 kopyalı çizim pilotu, 6 s/yoğunluk. Çizim çağrısı p95 sırasıyla 3,1 / 4,4 / 4,5 / 5,2 ms; 50 birimde rAF 58,5/s, seyrek 83,3 ms kesinti. Bu pilotta kaydedilen piksel görüntüsü 50 birimlik sahne; normal 50 birim savaşı değildir. `load-50.json` SHA `d2765e7aa0670577c9bdc13ce8593977fc26baed5c094489d63d938c201d2917`. 30/60/120 s ve çizim bölümü zamanları `stress-matrix.py` ile sürüyor. GPU/telefon, doğal 20/30/50, bellek sızıntısı ve gerçek 30/60 FPS cihaz hedefi açık. Bu sayılardan kök neden veya iyileşme iddia edilmez.
+- Çalıştırma: yerel Python Playwright ve Chromium, `python natural-lite.py R4.html NEW_DIR 740 --chrome /path/chromium`, ya da `python stress-matrix.py R4.html NEW_DIR 800 --seconds 120 --chrome /path/chromium`. Yalnız loopback servis; özel kaynak/test kareleri public değil. Mevcut çıkışın üzerine yazmaz. Yük düzeneğinin kopya HTML SHA'sı ayrıca kaydedilir.
+
+## Altı minyon grubu: önceki işi tekrar taşıma
+- M01–M10: M01 Kılıçlı Asker. Önce 5f73a717 ölçümünü exact R4'te yap; 135f6adf baş/baş örtüşmesi, kalkanı maskelemek çözüm değil. M02'ye kabulden önce geçme.
+- M11–M20: M12 Mızrak Ustası ikinci isabeti. a42d99a eski dik mızrak 17,04 CSS px sıçradı; R4'e geri getirme. Eski 2 isabet mekanik kanıtını koru, exact el/şaft kontrolü gerekli.
+- M21–M30: R4’te M21 kalkan makbuzu, M28 gerçek havuz çizim bağı ve M30 alçak alev mevcut, eski yamaları alma. M21 doğal doğru alıcı kapısı; M30 boş efekt kuyruğu koşulu doğal maçta henüz gözlenmedi.
+- M31–M40: M37 6e1fd2b R4 kaynakta zaten var. Müttefik geçmiş kanıt var, doğal karşı tarafta isabet/zemin efekti ve hasar yazısı açık.
+- M41–M50: M46 doğru zehir alıcısı R4'te var. M48 izole renk adayı: 24 çift kaynak senaryosu, yanlış pembe 12→0; doğru infaz 6 ve normal 6 aynı; 24/24 mekanik/atılma/hasar yazısı aynı. `m48-false-execution-color.cjs` yalnız tam R4 kabul eder, ters diff eşitliği doğrulanır. Aday HTML `9e6fbe41c74c6134ed4697242f536629501f2815a378bc03687ab073784cca51` **Canvas 740/800 ve doğal bot kabulü bekliyor, pakete alınmadı**.
+- M51–M59: M53 izole Canvas olumlu; R4 doğal testte iki uygun rakip ve gerçek köklenenin çizim sırasında ilk olmaması gerekli. M58 mevcut renk korunur; M59 eski tarayıcı başlatılamaması kusur kanıtı değil.
+
+R1.2 PERF-BUDGET, TRACE-DEBUG, FRAME-AUDIT, ASSET-GATE, kök neden/RED ve önce-sonra kapısı. 59 doğal minyon, dokuz tam maç, online 1v1/2v2, gerçek Android ve APK/AAB V328 kabulü tamamlanmadı. Canlı, Play veya sürüm dalı değişmedi.
