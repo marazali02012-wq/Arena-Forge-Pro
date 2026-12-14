@@ -1,0 +1,12 @@
+'use strict';
+const fs=require('node:fs'),a=require('node:assert/strict'),vm=require('node:vm'),crypto=require('node:crypto');
+const raw=fs.readFileSync(process.argv[2]);a.equal(crypto.createHash('sha256').update(raw).digest('hex'),'464ba52a05a9c56e4a5db6fc67d1df8c26969a296b376bd8ae18d4eecea6e710');
+const s=raw.toString(),policy=fs.readFileSync(require('node:path').join(__dirname,'policy.html'),'utf8').trim();let n=0;const check=(ok,name)=>{a.ok(ok,name);n++;};
+const start=s.indexOf('function af328Info(kind){'),end=s.indexOf('\nfunction af328Row(',start);a(start>=0&&end>start);
+let rendered='',closed=false;const button={};const context={af328Overlay:(id,html)=>{a.equal(id,'af328Info');rendered=html;return {querySelector:q=>q==='[data-af328-close]'?button:null};},af328Close:id=>{a.equal(id,'af328Info');closed=true;},af328Diag:()=>'',af328E:t=>t};
+vm.runInNewContext(s.slice(start,end)+'\naf328Info("privacy");',context);
+check(rendered.includes(policy),'settings policy');check(typeof button.onclick==='function','close control');button.onclick();check(closed,'close dispatch');
+const native=s.match(/<dialog id="afpAndroidPrivacy"[\s\S]*?<\/dialog>/)[0];check(native.includes(policy),'entry privacy matches settings');check(native.includes('<form method="dialog"><button type="submit">Kapat</button></form>'),'native dialog close');
+for(const h of ['Gizlilik ve veri güvenliği','Genel kullanım koşulları','Hesap ve güvenlik','Adil oyun ve yaptırımlar','Sohbet ve topluluk güvenliği','Satın alma, iade ve dijital haklar','Fikri mülkiyet ve lisans','Güncellemeler ve hizmet sürekliliği','Yerel kayıt, hesap silme ve destek'])check(policy.includes('<h3>'+h+'</h3>'),h);
+check(s.includes('Genel kullanım, topluluk, hesap güvenliği ve gizlilik koşulları Ayarlar → Gizlilik ve koşullar bölümündedir.'),'store pointer');check(!s.includes('gerçek parayla satın alma yoktur'),'stale promise removed');check(!s.includes('Giriş yapmazsan hiçbir veri gönderilmez.'),'stale privacy absolute removed');check((s.match(/const GROWTH_SALES=false;/g)||[]).length===1,'sales off');check(policy.includes('normal iade veya şikâyet tek başına hile değildir'),'legal refund not punished');
+console.log(JSON.stringify({checks:n,scope:'actual settings function; static native markup; mock overlay; no browser or legal acceptance'}));
