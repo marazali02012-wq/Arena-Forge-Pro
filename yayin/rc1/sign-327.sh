@@ -2,7 +2,7 @@
 # Local signing only. The trusted upload certificate must come from Play Console.
 set -euo pipefail
 umask 077
-# This QA tree includes Dot's Doruk R3 and late-result client, not the 7cd5ce8c bundle.
+# This QA tree includes Dot's Doruk R4 and late-result client, not the 7cd5ce8c or 65b8b721 bundles.
 # Replace this sentinel only after rebuilding and independently verifying the exact candidate.
 EXPECTED_AAB_SHA256=UNAPPROVED
 [[ "$EXPECTED_AAB_SHA256" =~ ^[0-9a-f]{64}$ ]] || { echo '327-M QA: final AAB hash not approved; signing blocked' >&2; exit 1; }
@@ -16,11 +16,11 @@ dir=$(mktemp -d "$(dirname "$output")/.rc327.XXXXXXXX")
 trap 'rm -rf -- "$dir"' EXIT
 cp "$input" "$dir/input.aab"
 [[ $(sha256sum "$dir/input.aab"|cut -d' ' -f1) == "$EXPECTED_AAB_SHA256" ]]
-# Exact managed + Doruk R3 client independently reproduced by Dot ca03427f.
+# Exact managed + Doruk R4 client independently reproduced by Dot 2b008045.
 python3 -I - "$dir/input.aab" <<'PY'
 import hashlib,sys,zipfile
 with zipfile.ZipFile(sys.argv[1]) as z:
-    if hashlib.sha256(z.read('base/assets/www/index.html')).hexdigest()!='1ea980703be1f7db37f93bbd89c9a4dbb24bbd88bbe8acf4c147257724b6654e':
+    if hashlib.sha256(z.read('base/assets/www/index.html')).hexdigest()!='c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743':
         raise SystemExit('bundle does not carry the 327-M client HTML')
 PY
 java -jar "$BUNDLETOOL" validate --bundle="$dir/input.aab" >/dev/null
