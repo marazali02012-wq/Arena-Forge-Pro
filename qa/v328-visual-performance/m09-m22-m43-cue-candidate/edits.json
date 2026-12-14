@@ -1,0 +1,28 @@
+{
+  "M09": {
+    "base": "9e3423c1fe6e7d1419cdcd753ca012184bdeacae5e7d26db2e35c49c937814a6",
+    "old": "if(!(u._af285Dizzy>elapsed)||!((u.stunUntil||0)>elapsed))return;",
+    "new": "if(u._afp177CaptiveBy||!(u._af285Dizzy>elapsed)||!((u.stunUntil||0)>elapsed))return;",
+    "candidate": "d644108180d85275ea4aa23520bb56ff3123febbc11ae81be9844997552550d2"
+  },
+  "M22": {
+    "base": "9e3423c1fe6e7d1419cdcd753ca012184bdeacae5e7d26db2e35c49c937814a6",
+    "old": "  const im=af285DomeImg(u._af285DomeC|0);if(!im)return;",
+    "new": "  if(u.heroType==='afn_ayaz_kalkanlisi'&&(u._afp177CaptiveBy||u._afp177CaptiveUntil>elapsed))return;\n  const im=af285DomeImg(u._af285DomeC|0);if(!im)return;",
+    "candidate": "2e0d3e93cf3d9912cc48053175fe6d15abb6b22751ebf591df0fedc92d094b42"
+  },
+  "M43": {
+    "base": "9e3423c1fe6e7d1419cdcd753ca012184bdeacae5e7d26db2e35c49c937814a6",
+    "candidate": "6d4d40451a19f409463a705d6c4fe4cda0fce422ab3baf9ec40c037838cd2b80",
+    "changes": [
+      {
+        "old": " function start(p,s){\n   if(p.unitImpact&&units.length>=16){",
+        "new": " function start(p,s){\n   if(p.unitImpact&&p.m43Impact&&active.length>=(units.length>=16?(LOW_POWER_DEVICE?3:6):cap())){\n     for(let i=active.length-1;i>=0;i--)if((elapsed-active[i].start)/active[i].duration>=1)active.splice(i,1);\n   }\n   if(p.unitImpact&&units.length>=16){"
+      },
+      {
+        "old": "alpha:.42,duration:.15,unitImpact:true});",
+        "new": "alpha:.42,duration:.15,unitImpact:true,m43Impact:u.heroType==='af37_isik_sifacisi'&&key==='heal_glow'});"
+      }
+    ]
+  }
+}

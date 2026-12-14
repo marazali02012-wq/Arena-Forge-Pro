@@ -1,0 +1,10 @@
+{
+  "base": "9e3423c1fe6e7d1419cdcd753ca012184bdeacae5e7d26db2e35c49c937814a6",
+  "candidate": "6d4d40451a19f409463a705d6c4fe4cda0fce422ab3baf9ec40c037838cd2b80",
+  "rollback": "9e3423c1fe6e7d1419cdcd753ca012184bdeacae5e7d26db2e35c49c937814a6",
+  "delta": 277,
+  "checked": 384,
+  "fixed": 144,
+  "neg": 240,
+  "scope": "Exact AFX source/expiry filter and valid positive-hit callsite assertion. Mock Canvas, ready atlas, scripted simulation-before-paint hit timings, no real phone or natural full match."
+}

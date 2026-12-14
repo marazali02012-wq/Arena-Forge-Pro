@@ -1,0 +1,14 @@
+{
+  "M09": {
+    "base": "9e3423c1fe6e7d1419cdcd753ca012184bdeacae5e7d26db2e35c49c937814a6",
+    "sha": "d644108180d85275ea4aa23520bb56ff3123febbc11ae81be9844997552550d2",
+    "cases": 36,
+    "red": 24
+  },
+  "M22": {
+    "base": "9e3423c1fe6e7d1419cdcd753ca012184bdeacae5e7d26db2e35c49c937814a6",
+    "sha": "2e0d3e93cf3d9912cc48053175fe6d15abb6b22751ebf591df0fedc92d094b42",
+    "delta": 101,
+    "cases": 48
+  }
+}
