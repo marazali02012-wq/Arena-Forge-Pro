@@ -1,5 +1,9 @@
 # Arena Forge Pro · Faz 28 ajan commit takibi
 
+### 14 Aralık · Dot V328 · M53 tek hedef doğal tanıklığı
+
+- [9c065ef9 QA](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/9c065ef90634eb1cc7dab7d9bc04334099432eaf) exact R4, 740 çevrimdışı normal BOT tam maç, 10 kabul edilen sürükleme. Tek köklemenin 34 gerçek karesinde makbuz hedefi/efekt merkezi eşleşti ve yakın dost birime sapmadı. İki uygun rakip yok, yanlış-sıra vakası **gözlenmedi**, tam kabul yok. Özel kanıt 7b702557…; oyun yaması, Drive yüklemesi, cihaz/Play yok.
+
 ### 14 Aralık · Dot V328 · M12 gerçek çizilen mızrak
 
 - [3099970d QA](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/3099970dff1be563b4359fc033282174c34431a8) R4 740 orta koridor kontrollü gerçek Canvas: aynı hedef 112→94→78, 150 ms; gerçek gövde ağı, ayrı silah doku plakası yok, mızrak ucu–alt sap 40,7→33,3→29,1 CSS px, uçla gövde üst çizimi ayrımı açık. Kanıt 83135ef5…; yama/oyun kabulü yok. Ayrı M21 doğal 40 s zaferde kart mevcut ama 5 enerjiye erişmeden bitti; kalkan kanıtı yok. Özel kareler public'e yok, Drive yok.
