@@ -1,0 +1,11 @@
+{
+  "cases": 960,
+  "draws": 2688,
+  "stockScans": 2688,
+  "fastScans": 0,
+  "decoyWrong": 24,
+  "base": "c4170a64f1c1a954935dd79c1db3e5ae088392501d9bd40f53b045f8bb938743",
+  "renderSource": "26ea555164195ffeced90448c3a34caf869b3d740ad408b46d9caa6cac93c9d6",
+  "branchVariant": "b6578e2f4ff4fd4bdcf3e2c814130ea227096c7e9b8e6ea22d8c368e069c9c28",
+  "scope": "exact source VM; damage dispatch real; incoming, DOT scheduling and renderer output stubbed/traced; two explicitly scripted teams and crowd cases; no actual match, raster, online or remote actions"
+}
