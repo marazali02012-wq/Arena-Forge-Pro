@@ -3275,3 +3275,8 @@ Yukarıdakiler bağımsız ChatGPT QA kaynak ve raporlarıdır. Önceki Dot kay�
 
 - Google Play Console, 328 (3.60.328) sürümünü Kapalı test – Alpha kanalında etkin ve belirli test kullanıcılarına açık gösterdi. Bu doğrulama kullanıma sunulmuş V328 paketine aittir; genel yayın veya fiziksel cihaz testi değildir. R14 bu pakette yok. Sales-off ve canlı altyapı değişmedi.
 - V329 R14 bağımsız özel QA adayı HTML `c0fe71529a8baf65feb0ee51119d5ea1ffd30499d6062c90152e4cfce1b18395`, taban R12 `9443c93bee7cec47872896265e1d01a00e88604c901593576fcf513d429f6310`. Altı mağaza ekranında kabartmalı arayüz ve özgün 3D geometri tabanlı simgeler; gerçek Chromium 740×360/800×360, her iki genişlikte beş farklı görünür portal karesi, hareket azaltma, kapalı fiyat/ödüller ve profil değişmezliği doğrulandı. Karakter portreleri 2D. Özel kaynak, model ve ekran kanıtı ayrı; Android ve dağıtım yok.
+
+
+### 15 Aralık 2026 · V329 R15 kullanıcı seçimi: 3D yalnız Sezon Bileti
+
+- R14 tüm mağaza 3D tasarımı aday dışında bırakıldı. R15 HTML `83a0e7374bc03615fe64f4c9d135af96cb520e181be60602d2413c9a0a6ed6e9`; 3D portal, sezon rozeti ve kredi görseli yalnız Sezon Bileti’nde, Öne Çıkanlar/Görünümler/Yadigârlar/Etkinlik/Sandıklar önceki görünümü koruyor. Gerçek Chromium 740×360 ve 800×360: mağaza 3D simgeleri yok, sezonda beş farklı portal karesi; hareket azaltma kontrolü geçti. Ödül koşulları, fiyatlar, satış kilitleri ve Play Alpha değişmedi. Özel kaynak ve kanıt ayrı; yayın yok.
