@@ -3269,3 +3269,9 @@ Yukarıdakiler bağımsız ChatGPT QA kaynak ve raporlarıdır. Önceki Dot kay�
 
 - Sunucu [ba367cb3f15e791406ec6fc72c9549be2edabea6](https://github.com/marazali02012-wq/arena-forge-online-server/commit/ba367cb3f15e791406ec6fc72c9549be2edabea6) QA kaydı; iki gerçek kaynak yaması iade taraması ve kontrol noktasında. Dot: iki kaynak blobu doğrulandı; önce/sonra `prepare` ve `verify` birebir; R5 retry `2e71e3a4269e97c6e604fe92ddb2cb3dfe6a1de7b6a1234bda6cf9234ccf1cb9` ile 5/5 katalog miktarı, fiyat ve beklenen teslim durumları eşleşti. Sunucu ekibi 50/50 yerel taklit test bildirdi; Dot bu 50 testi yeniden çalıştırmadı. Gerçek ödeme, iade, Android ve üretim yok; satış açma onayı değil.
 - R11 ayrı özel mağaza adayı `fbcf1265e7d06f6c619d4dfaa55525f8964a3c922171dc5fedcb96705498a337`; dört pakete ayrı İçeriği gör düğmesi. 740×360 ve 800×360 Chromium, sekiz doğru paket önizlemesi, portrenin ve kaynak miktarlarının doğrulanması, dokunmatik raf ve fiyatlar, profil/ağ değişimi yok. Özel kaynak ve görsel kayıt doğrulandı; Drive yedeği yok. İki satış kilidi kapalı, dağıtım yapılmadı.
+
+
+### 15 Aralık 2026 · V328 Alpha etkin, V329 R14 mağaza ayrı
+
+- Google Play Console, 328 (3.60.328) sürümünü Kapalı test – Alpha kanalında etkin ve belirli test kullanıcılarına açık gösterdi. Bu doğrulama kullanıma sunulmuş V328 paketine aittir; genel yayın veya fiziksel cihaz testi değildir. R14 bu pakette yok. Sales-off ve canlı altyapı değişmedi.
+- V329 R14 bağımsız özel QA adayı HTML `c0fe71529a8baf65feb0ee51119d5ea1ffd30499d6062c90152e4cfce1b18395`, taban R12 `9443c93bee7cec47872896265e1d01a00e88604c901593576fcf513d429f6310`. Altı mağaza ekranında kabartmalı arayüz ve özgün 3D geometri tabanlı simgeler; gerçek Chromium 740×360/800×360, her iki genişlikte beş farklı görünür portal karesi, hareket azaltma, kapalı fiyat/ödüller ve profil değişmezliği doğrulandı. Karakter portreleri 2D. Özel kaynak, model ve ekran kanıtı ayrı; Android ve dağıtım yok.
