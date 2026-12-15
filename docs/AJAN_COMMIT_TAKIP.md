@@ -3263,3 +3263,9 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 - 2026-12-15T01:22:38Z · ChatGPT · `qa/v329-gpt-shop-closed-gate-20261215` · [47a69d8e5cb776839e52a53412c45dfa47f9639c](https://github.com/marazali02012-wq/Arena-Forge-Pro/commit/47a69d8e5cb776839e52a53412c45dfa47f9639c) · `qa/v329-store/payment-drain-race/QA.md` · **QA KAYDI**: aynı `633280898a99d84a40578986f1babeb6cf791b7edcb2018704ad4f137f5b4851` → `b520a678e5f74e2748db96e9f5aa950c0bbf5da87b7b89fed30f7e8c2f8904b9`; izole VM 10/50 → 50/50, toplam 510/510 bildirildi.
 
 Yukarıdakiler bağımsız ChatGPT QA kaynak ve raporlarıdır. Önceki Dot kayıtlarında bu dört değişiklik ayrı R5 adayına taşınmış ve yerel olarak doğrulanmıştır (c75d48bb); üretim entegrasyonu yok, kuyruğa tekrar eklenmez. Özel yerel aktarım ZIP’leri raporlandı, Drive doğrulanmadı. Gerçek Android/Play/sunucu/iade geçidi açık, satış kapalı.
+
+
+### 15 Aralık 2026 · V329 R5 iade sözleşmesi ve R11 ürün önizlemesi
+
+- Sunucu [ba367cb3f15e791406ec6fc72c9549be2edabea6](https://github.com/marazali02012-wq/arena-forge-online-server/commit/ba367cb3f15e791406ec6fc72c9549be2edabea6) QA kaydı; iki gerçek kaynak yaması iade taraması ve kontrol noktasında. Dot: iki kaynak blobu doğrulandı; önce/sonra `prepare` ve `verify` birebir; R5 retry `2e71e3a4269e97c6e604fe92ddb2cb3dfe6a1de7b6a1234bda6cf9234ccf1cb9` ile 5/5 katalog miktarı, fiyat ve beklenen teslim durumları eşleşti. Sunucu ekibi 50/50 yerel taklit test bildirdi; Dot bu 50 testi yeniden çalıştırmadı. Gerçek ödeme, iade, Android ve üretim yok; satış açma onayı değil.
+- R11 ayrı özel mağaza adayı `fbcf1265e7d06f6c619d4dfaa55525f8964a3c922171dc5fedcb96705498a337`; dört pakete ayrı İçeriği gör düğmesi. 740×360 ve 800×360 Chromium, sekiz doğru paket önizlemesi, portrenin ve kaynak miktarlarının doğrulanması, dokunmatik raf ve fiyatlar, profil/ağ değişimi yok. Özel kaynak ve görsel kayıt doğrulandı; Drive yedeği yok. İki satış kilidi kapalı, dağıtım yapılmadı.
