@@ -1,0 +1,9 @@
+# V329 ödeme kuyruğu — hesap ayrımı ve kurtarma QA
+
+HOLD: satış açma onayı değildir. Ayrı yerel R3 ödeme QA tabanı `573b0c4fa8dd33e59c7f0a654badb73ce616c0015f28b7a76c56a79d4452a516`; kuyruk güvenliği adayı `a49a6b572b3e94cd8923dee4e6ddb9ff7ef319cd0a70f1653cd7964f6180b7ee`. Ters yama tabanı birebir geri verir. Üç benzersiz kaynak ankrajı. Fiyat, katalog, görsel renderer, ödeme başlatma, iki satış bayrağı ve Alpha değişmedi.
+
+Kök neden: kuyruk dedupe ve silme yalnız token üzerinden yapılıyor; diğer hesap/SKU kayıtlarını engelleyebiliyor veya silebiliyor. Ayrıca bütün final 4xx hatalarında makbuz kaybediliyor. Yama: hesap+SKU+token kapsamı; hesap değişirse yanıt işlemeyi kes; yalnız sunucu doğrulamalı purchase_revoked terminal; diğer belirsiz makbuzları yeniden doğrulama için koru. Bu yaklaşımın kuyruk kapasitesi (mevcut 20 kayıt), kalıcı tekrar ve sunucu uzlaştırması hâlâ ayrıca denetlenmeli.
+
+Node izole VM: eski 15/70, yeni 70/70. Beş SKU, hesap değiştirme, doğru hesapta restore, farklı SKU, bekleyen ödeme, tekrar finalize, hesap/intent/makbuz uyuşmazlığı, iade ve bağlantı hatası. Önceki makbuz doğrulaması 75/75; tam billing script kapalı satış 240/240; sıfır mock native/network çağrısı, storage veya profil değişimi. JS syntax PASS. Gerçek Android/Play/DB/iade denenmedi. Yeni ekran denetimi yok; renderer kaynak olarak birebir korunuyor.
+
+Dot R5 kaydı `15058a6793c045ebfebdec295a2c45bbc288d0db`, özel R5 HTML SHA `7e65e8972f3f802efdb48b153cd555787a94f6d34519a3ed97c17524da4d76e4`. R5 özel kaynak elde değil; entegrasyon iddia edilmiyor. Dot'a özel ZIP `V329-odeme-kuyruk-QA.zip` (patch.py, test.cjs, closed-test.cjs, RED/GREEN kanıtları) ile önceki R3 makbuz yamasını kontrollü devret; güncel R5'e yalnız benzersiz ankrajlarla uygula ve 70+75+240 regresyonu yeniden çalıştır. Satış kapalı; fiyat/ekonomi/Alpha/canlı sistem korunur.
