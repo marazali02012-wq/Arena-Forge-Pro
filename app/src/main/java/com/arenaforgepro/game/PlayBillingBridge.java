@@ -138,6 +138,7 @@ final class PlayBillingBridge {
 
     @JavascriptInterface
     public boolean buy(String productId, String accountId, String intent) {
+        if (!BuildConfig.NEW_GROWTH_PURCHASES_ENABLED) return false;
         if (!isReady() || productId == null || !PRODUCTS.contains(productId)) return false;
         if (accountId == null || !HEX64.matcher(accountId).matches()) return false;
         if (intent == null || !HEX64.matcher(intent).matches()) return false;
@@ -196,6 +197,7 @@ final class PlayBillingBridge {
     }
 
     private void launch(String productId, String accountId, String intent) {
+        if (!BuildConfig.NEW_GROWTH_PURCHASES_ENABLED) { emit(errorCode("sales_disabled", -1)); return; }
         if (billing == null || flowActive) {
             emit(errorCode("busy", -1));
             return;
