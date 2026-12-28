@@ -50,4 +50,13 @@ dependencies {
     // V328 mağaza: Google Play Billing Library 9.1.0 (güncel sürüm, developer.android.com 14.12.2026)
     implementation 'com.android.billingclient:billing:9.1.0'
     implementation 'androidx.fragment:fragment:1.2.1'
+    // 330 ve 331 AAB'leriyle aynı çalışma zamanı bağımlılıkları (qa/v331-dot-visual-aab/BUILD.md)
+    implementation 'androidx.core:core-ktx:1.15.0'
+    implementation 'androidx.lifecycle:lifecycle-livedata:2.6.2'
+    implementation 'androidx.lifecycle:lifecycle-livedata-core:2.6.2'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel:2.6.2'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2'
+    implementation 'androidx.savedstate:savedstate:1.2.1'
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib-jdk7:1.8.22'
+    implementation 'org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.8.22'
 }
