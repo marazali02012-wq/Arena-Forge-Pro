@@ -17,6 +17,7 @@ android {
         targetSdk 36
         versionCode appVersionCode
         versionName "3.60.${appVersionCode}"
+        buildConfigField 'boolean', 'NEW_GROWTH_PURCHASES_ENABLED', 'false'
     }
 
     // Kurulu orijinal uygulamayla imza cakismasin diye yalnizca test APK'si
