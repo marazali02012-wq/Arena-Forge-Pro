@@ -2087,3 +2087,6 @@ Base exact 2773f20 HTML c187e87ac447c46ef12d4bc78753d111abb62edc4e3d5450a72554dc
 
 ### 348 imzasız AAB (28.12.2026)
 - `qa/v348-aab`: 8477f062 kabuğu + 348 oyun HTML'i; ayrıntı `qa/v348-aab/BUILD.md`. Cihazda denenmedi, imzalanmadı, Play'e yüklenmedi.
+
+### 349 imzasız AAB (28.12.2026)
+- `qa/v349-aab`: aynı Android kabuğu + 349 oyun HTML'i; ayrıntı `qa/v349-aab/BUILD.md`. Cihazda denenmedi, imzalanmadı, Play'e yüklenmedi.
